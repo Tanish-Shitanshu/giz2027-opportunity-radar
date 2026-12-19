@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 516892-2026
+Notice type: cn-standard
+Publication date: 2026-07-27+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Tunnel, Schächte und Unterführungen – Berlin TXL - UTR - Regenwasserkanal Nord-Süd
+Notice title [ENG]: Germany – Construction work for tunnels, shafts and subways – Berlin TXL - UTR - Regenwasserkanal Nord-Süd
+Procedure title [DEU]: Berlin TXL - UTR - Regenwasserkanal Nord-Süd
+Buyer [DEU]: Berlin TXL Management GmbH
+CPV: 45221200, 45221230, 45231000, 45112000, 45247110, 45000000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: 7652d0c2-fd68-40bd-ad30-3f0d39780fc3
+Official language: DEU
+
+Procedure description [DEU]:
+Der ehemalige Flughafen Tegel macht Platz für Berlin. Auf dem 500 ha großen Areal entstehen ein Forschungs­- und Industriepark für urbane Technologien: Berlin TXL Urban Tech Republic und ein neues Wohnviertel: das Schumacher Quartier. Mit der Entwicklung und dem Management der Urban Tech Republic und des Schumacher Quartiers hat das Land Berlin die Tegel Projekt GmbH beauftrag. Neubau eines Trennbauwerkes; Neubau von 19 Kammerbauwerken und 2 Einsteigschächten, Neubau von ca. 884m Stahlbeton-/PRC- Vortriebsrohren DN 300-1600 in geschlossener Bauweise; Neulegung von ca. 615 m Brauchwasserleitung DN 100 GGG und 30 m Abwasserdruckleitung DN 150 PE in offener Bauweise; ca. 717 m² provisorische Fahrbahnwiederherstellung in Asphaltbauweise
+Lot title [DEU]: Berlin TXL - UTR - Regenwasserkanal Nord-Süd
+
+Lot description [DEU]:
+Der ehemalige Flughafen Tegel macht Platz für Berlin. Auf dem 500 ha großen Areal entstehen ein Forschungs­- und Industriepark für urbane Technologien: Berlin TXL Urban Tech Republic und ein neues Wohnviertel: das Schumacher Quartier. Mit der Entwicklung und dem Management der Urban Tech Republic und des Schumacher Quartiers hat das Land Berlin die Tegel Projekt GmbH beauftrag. Neubau eines Trennbauwerkes; Neubau von 19 Kammerbauwerken und 2 Einsteigschächten, Neubau von ca. 884m Stahlbeton-/PRC- Vortriebsrohren DN 300-1600 in geschlossener Bauweise; Neulegung von ca. 615 m Brauchwasserleitung DN 100 GGG und 30 m Abwasserdruckleitung DN 150 PE in offener Bauweise; ca. 717 m² provisorische Fahrbahnwiederherstellung in Asphaltbauweise

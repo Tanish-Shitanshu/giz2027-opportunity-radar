@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 181956-2026
+Notice type: cn-standard
+Publication date: 2026-03-17+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Erd- und Rohbauarbeiten
+Procedure title [DEU]: Erd- und Rohbauarbeiten
+Buyer [DEU]: Stadt Ulm - Zentrale Vergabestelle VOB (ZVOB)
+CPV: 45200000, 45214000
+Place of performance (NUTS): DE144
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-20+02:00
+Procedure identifier: 8523a32a-3395-423f-b269-35564dd47bd4
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer zweizügigen Grundschule mit Mensa und Gymnastikhalle. Die Grundschule wird als dreigeschossiger Holzbau auf einer Stahlbeton-Bodenplatte mit Teilunterkellerung auf Perimeterdämmung errichtet. Das Gebäude erhält eine hochwärmegedämmte Hülle (Effizienzgebäude 40 - Standard). Der Neubau wird nach den Kriterien der Deutschen Gesellschaft für Nachhaltiges Bauen (DGNB Version 2023) zertifiziert. Darüber hinaus wird eine Zertifizierung nach QNG durchgeführt. Dies erfordert die Einhaltung von Vorgaben zur Qualität hinsichtlich Umwelt, Ökonomie und Soziokulturellen Themen.
+Lot title [DEU]: Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau einer zweizügigen Grundschule mit Mensa und Gymnastikhalle. Die Grundschule wird als dreigeschossiger Holzbau auf einer Stahlbeton-Bodenplatte mit Teilunterkellerung auf Perimeterdämmung errichtet. Das Gebäude erhält eine hochwärmegedämmte Hülle (Effizienzgebäude 40 - Standard). Der Neubau wird nach den Kriterien der Deutschen Gesellschaft für Nachhaltiges Bauen (DGNB Version 2023) zertifiziert. Darüber hinaus wird eine Zertifizierung nach QNG durchgeführt. Dies erfordert die Einhaltung von Vorgaben zur Qualität hinsichtlich Umwelt, Ökonomie und Soziokulturellen Themen.

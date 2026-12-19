@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 873321-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – B 2 Rückbau Bw 33 über den agra-Park südl. Leipzig Abbruch BW 33, TBW 1 (West)
+Notice title [ENG]: Germany – Construction work for bridges – B 2 Rückbau Bw 33 über den agra-Park südl. Leipzig Abbruch BW 33, TBW 1 (West)
+Procedure title [DEU]: B 2 Rückbau Bw 33 über den agra-Park südl. Leipzig Abbruch BW 33, TBW 1 (West)
+Buyer [DEU]: Landesamt für Straßenbau und Verkehr, Niederlassung Leipzig
+CPV: 45221100
+Place of performance (NUTS): DED52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: fb28b3af-048d-40a1-82a9-440f9686f8a8
+Official language: DEU
+
+Procedure description [DEU]:
+Rückbau Bw 33 über den agra-Park südl. Leipzig Abbruch BW 33, TBW 1 (West)
+Lot title [DEU]: B 2 Rückbau Bw 33 über den agra-Park südl. Leipzig Abbruch BW 33, TBW 1 (West)
+
+Lot description [DEU]:
+Asphaltschichten herstellen 3.200 m2 Vorschubrüstung liefern, vorhalten 1 psch Hifsstützen montieren, vorhalten 17 Strück Kernbohrungen DU 50 mm 748 m Sägeschnitte herstellen 1.900 m2 Asphalt entsorgen (17 03 02) 600 to Stahlbeton entsorgen (Z0 - Z2) 7.500 to

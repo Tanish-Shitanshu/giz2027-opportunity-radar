@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 241537-2026
+Notice type: pin-only
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Bau von Bürogebäuden – Errichtung eines Erweiterungsgebäudes der Kreisverwaltung Ahrweiler
+Notice title [ENG]: Germany – Office block construction work – Errichtung eines Erweiterungsgebäudes der Kreisverwaltung Ahrweiler
+Procedure title [DEU]: Errichtung eines Erweiterungsgebäudes der Kreisverwaltung Ahrweiler
+Buyer [DEU]: Kreisverwaltung Ahrweiler -Abt. ESG-
+CPV: 45213150
+Place of performance (NUTS): DEB12
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung Verwaltungsgebäude als Holzbau mit Stahlbetontragkonstruktion auf Bohrpfahlgründung GRI ohne Parkplatzflächen ca. 2600m3 mit 4 Etagen EG (Parkzonenbereich), 1.OG, 2. OG und 3. OG sowie ein Kellerraum als Technikbereich mit ca. 55m3 BRI. Baugelände vorbereiten bestehend aus Planum herrichten für Pfahlbohrarbeiten Baustelleneinrichtung (2 bis 3 Container, 1 Kran, Bauzaun 250 m Bauzaun, tlw.in Holzbauweise, Baustromeinrichtung, Bauwassereinrichtung und Baubeleuchtung) Bohrpfahlarbeiten 42 Stk D90cm ca. 520m und D120cm ca. 100m, Kellybohrungen mit Rohren, Baugrubenherstellung (ca. 2800m²Aushub für Kopfbalken, Keller und TG-Einfahrt geböscht) Stahlbetonarbeiten (ca. 110m² Bodenplatten, ca. 1600m² Stahlbetondecken, 360m2 Spannbetondeckenelemente 20 Stück Tiefgründung mit Brunnenringen, ca. 120 m Elementwände mit Kerndämmung, Stützwand an TG-Einfahrt, TG-Rampenkonstuktion als Stahlbetonausführung, ca.900m² Sauberkeitsschicht, ca. 1000 m² Stahlbeton - Wände, Wandartige Träger, Attika, Aufzugwände, Treppenhauswände, ca.260m Stützen Stahlbeton und andere div. Betonteile, Erdungs- und Blitzschutzleitungen, Elektroleerrohre, Leerdosen in Betonbauteilen, Grundleitungen, Leerohre, Kanalbauteile im Aussenbereich zwischen den Pfahlgründungen, Mauerwerksarbeiten (40m² nichttragende Wände aus Kalksandstein) Keller und Gründung in WU-Bauweise mit Fugenbändern. Abdichtungsarbeiten tlw. mit Perimeterdämmung an Fundamenten, Bodenplatten, Stützen.

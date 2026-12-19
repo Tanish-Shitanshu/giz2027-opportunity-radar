@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 697553-2026
+Notice type: cn-standard
+Publication date: 2026-10-09+02:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Erweiterung Waldstadt-GS (27), Los 13.2 - Schwachstromanlagen, Potsdam
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Erweiterung Waldstadt-GS (27), Los 13.2 - Schwachstromanlagen, Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 13.2 - Schwachstromanlagen, Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45311000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-19+01:00
+Procedure identifier: b54eff1a-3765-45c7-8ef8-b5e675fa7891
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude. Nach Fertigstellung des Neubaus zieht die Schule von dem Bestand in diesen um. Anschließend erfolgt die Sanierung des 3-geschossigen Bestandes mit Teilunterkellerung, welche vorwiegend als Technikfläche genutz wird. Der Bestand umfass eine BGF von ca. 3000 m². Als gesamte Bauszeit vom Neubau über den Bestand bis hin zu den Außenanlagen einschließlich Inbetriebnahme und Mängelbeseitigung werden nach aktuelle Planung ca. 33 Monate veranschlagt.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 13.2 - Schwachstromanlagen, Potsdam
+
+Lot description [DEU]:
+Die Leistung umfasst für die Elektroinstallation der Kostengruppe 450 - Fernmelde- und informationstechnische Anlagen u.a.: - 1 St Videotürsprechanlage - 1 St Türsteuerung (ca. 20 Elektrosicherheitsschlösser mit kuppelbarer Klinke, ca. 12 Fluchttürsteuerungen, 2 Stelen zur Aufnahme von Türöffnertastern) - 1 St Elektroakustische Norfallwarnsystem (19"-Schrank 42 HE mit Verstärker, Notstromversorgung, Havarieverstärker, Player, Systemsprechstelle, ca. 200 Lautsprecher, 12 Lautspreche für die Sporthalle, 3 Mikrofone, 7 Außenlautsprecher) - 1 St BMA (1 Zentrale für Erweiterungsbau, 1 Unterzentrale für Bestandsgebäude, Feuerwehrperipherie, 225 akustische Signalgeber, 70 optische Signalgeber, ca. 300 automatische Melder, ca. 60 nichtautomatische Melder, ca. 115 Parallelanzeigen - 1 EMA (1 Zentrale, 4 HF-Leser, ca. 15 Türmodule, ca. 40 Magent- und Riegelkontakte, ca. 25 Bewegungsmelder) - passives Datennetz (4 St 19"-42HE Schränke, ca. 25.000 m Datenkabel, ca. 260 Datendosen)

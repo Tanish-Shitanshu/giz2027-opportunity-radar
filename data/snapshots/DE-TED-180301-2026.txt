@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 180301-2026
+Notice type: can-standard
+Publication date: 2026-03-16+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Rohbauarbeiten - VE 201
+Notice title [ENG]: Germany – Building construction work – Rohbauarbeiten - VE 201
+Procedure title [DEU]: Rohbauarbeiten - VE 201
+Buyer [DEU]: Stadt Fürth
+Winner [DEU]: Anton Schick GmbH
+CPV: 45210000
+Place of performance (NUTS): DE253
+Procedure type: open
+Contract nature: works
+Total value: 2066448.6 EUR
+Result value: 2066448.6 EUR
+Procedure identifier: 845600d4-5f97-4f26-8109-02d7c4411757
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Fürth plant den Neubau einer Dreifachturnhalle in Fürth-Stadeln. Gegenstand der Ausschreibung sind die Rohbauarbeiten, mit u.a. folgenden Leistungen: - Erdarbeiten Freimachen und Baugrube - Gründungspolster Schaumglasschotter - WU-Bodenplatte mit FBVS - Wände, Decken und Unterzüge Ortbeton - Decken aus Spannbetonhohldielen - Stb.-Vollfertigteile Tribüne und Treppe - Innenwänder KS-Mauerwerk - Ringerder, Fundamenterder und Einlegearbeiten Elektro - Grundleitungen - Abwasserleitungen und -schächte im Außenbereich
+Lot title [DEU]: Rohbauarbeiten - VE 201
+
+Lot description [DEU]:
+Die Stadt Fürth plant den Neubau einer Dreifachturnhalle in Fürth-Stadeln. Gegenstand der Ausschreibung sind die Rohbauarbeiten, mit u.a. folgenden Leistungen: - Erdarbeiten Freimachen und Baugrube - Gründungspolster Schaumglasschotter - WU-Bodenplatte mit FBVS - Wände, Decken und Unterzüge Ortbeton - Decken aus Spannbetonhohldielen - Stb.-Vollfertigteile Tribüne und Treppe - Innenwänder KS-Mauerwerk - Ringerder, Fundamenterder und Einlegearbeiten Elektro - Grundleitungen - Abwasserleitungen und -schächte im Außenbereich

@@ -1,0 +1,16 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 776992-2026
+Notice type: pin-only
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Einbau von Fensterläden – Sanierung einer Shutteranlage im JRC Karlsruhe
+Notice title [ENG]: Germany – Installation of shutters – Sanierung einer Shutteranlage im JRC Karlsruhe
+Procedure title [DEU]: Sanierung einer Shutteranlage im JRC Karlsruhe
+Buyer [DEU]: Europäische Kommission, Gemeinsame Forschungsstelle (JRC)
+CPV: 45421142, 50700000, 50710000, 50711000, 50712000, 50000000
+Contract nature: works
+Total value: 400000 EUR
+Estimated value: 400000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Das JRC Karlsruhe plant die komplette Shutteranlage (Sonnenschutz) des Verwaltungsgebäude des Flügels NCO komplett zu sanieren. Der Vertrag umfasst im wesentlichen den Austausch der Motoren und den mechanischen Antrieben.

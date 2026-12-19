@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 859179-2026
+Notice type: cn-standard
+Publication date: 2026-12-10+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Verwaltungsgebäude 09.26a - VE 81 Bodenbeschichtung
+Notice title [ENG]: Germany – Construction work – Verwaltungsgebäude 09.26a - VE 81 Bodenbeschichtung
+Procedure title [DEU]: Verwaltungsgebäude 09.26a - VE 81 Bodenbeschichtung
+Buyer [DEU]: Kreis Recklinghausen, Der Landrat
+CPV: 45000000, 45442300
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: b1723406-1e8c-4548-b4bd-69e9b4769070
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung von Bodenbeschichtungsarbeiten im Neubau eines dreigeschossigen Verwaltungsgebäudes mit Technikgeschoss. Die Leistungen umfassen die Untergrundvorbereitung von waagerechten und geneigten Stahlbetonflächen sowie die Herstellung mehrlagiger 2K-Epoxidharzsysteme, unter Anderem OS8 und WHG-Beschichtungen, einschließlich Sockelanstriche, Hohlkehlen und ergänzender Nebenarbeiten. Im Wesentlichen bestehend aus: - Untergrundreinigung von Stahlbeton- und Mauerwerksflächen, ca. 810 m2 - Untergrund kugelstrahlen und absaugen, ca. 810 m2 - OS8-Beschichtungssystem, ca. 502 m2 - 2K-Epoxidhazsystem, ca. 232 m2 - WHG-Beschichtungssystem, ca. 77 m2 - Sockelbeschichtung für die verschiedenen Systeme, ca. 450 m - Hohlkehlen, ca. 420 m - Schutzabdeckungen angrenzender Bauteile, ca. 100 m2 Besonderheiten der Maßnahme - Hohe Anforderungen an Haftzugfestigkeit, Restfeuchte und Rutschhemmung (R10 bis R12/V4) - Ausführung auf WU-Betonbodenplatte und Boden mit Industriefußbodenheizung, teilweise mit Gefälle von bis zu 5% - WHG-Beschichtungen mit Ableitfähigkeit, bauaufsichtlicher Zulassung und Nachweis durch unabhängigen Sachverständigen. Mit der Ausführung ist zu beginnen innerhalb von 12 Werktagen nach Zugang der Aufforderung durch den Auftraggeber (§ 5 Absatz 2 Satz 2 VOB/B), die innerhalb eines Zeitraums von drei Monaten nach Zuschlagserteilung ergeht. Die Aufforderung wird Ihnen unter diesen Voraussetzungen voraussichtlich bis zum 11.03.2027 zugehen; Ihr Auskunftsrecht gemäß § 5 Absatz 2 Satz 1 VOB/B bleibt hiervon unberührt. Die Leistung ist zu vollenden (abnahmereif fertig zu stellen) innerhalb von 242 Werktagen nach vorstehend angekreuzter Frist für den Ausführungsbeginn. 1.2 Verbindliche Fristen (=Vertragsfristen) gemäß § 5 Absatz 1 VOB/B sind: - vorstehende Frist für den Ausführungsbeginn - vorstehende Frist für die Vollendung (abnahmereife Fertigstellung) der Leistung Weitere Details entnehmen Sie bitte den Ausschreibungsunterlagen.
+Lot title [DEU]: Verwaltungsgebäude 09.26a - VE 81 Bodenbeschichtung
+
+Lot description [DEU]:
+Ausführung von Bodenbeschichtungsarbeiten im Neubau eines dreigeschossigen Verwaltungsgebäudes mit Technikgeschoss. Die Leistungen umfassen die Untergrundvorbereitung von waagerechten und geneigten Stahlbetonflächen sowie die Herstellung mehrlagiger 2K-Epoxidharzsysteme, unter Anderem OS8 und WHG-Beschichtungen, einschließlich Sockelanstriche, Hohlkehlen und ergänzender Nebenarbeiten. Im Wesentlichen bestehend aus: - Untergrundreinigung von Stahlbeton- und Mauerwerksflächen, ca. 810 m2 - Untergrund kugelstrahlen und absaugen, ca. 810 m2 - OS8-Beschichtungssystem, ca. 502 m2 - 2K-Epoxidhazsystem, ca. 232 m2 - WHG-Beschichtungssystem, ca. 77 m2 - Sockelbeschichtung für die verschiedenen Systeme, ca. 450 m - Hohlkehlen, ca. 420 m - Schutzabdeckungen angrenzender Bauteile, ca. 100 m2 Besonderheiten der Maßnahme - Hohe Anforderungen an Haftzugfestigkeit, Restfeuchte und Rutschhemmung (R10 bis R12/V4) - Ausführung auf WU-Betonbodenplatte und Boden mit Industriefußbodenheizung, teilweise mit Gefälle von bis zu 5% - WHG-Beschichtungen mit Ableitfähigkeit, bauaufsichtlicher Zulassung und Nachweis durch unabhängigen Sachverständigen Weitere Details entnehmen Sie bitte den Ausschreibungsunterlagen.

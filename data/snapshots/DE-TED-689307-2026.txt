@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 689307-2026
+Notice type: can-standard
+Publication date: 2026-10-07+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Modernisierung Olgastraße BA2+3 Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Modernisierung Olgastraße BA2+3 Rohbauarbeiten
+Procedure title [DEU]: Modernisierung Olgastraße BA2+3 Rohbauarbeiten
+Buyer [DEU]: Staatl. Hochbauamt Stuttgart
+Winner [DEU]: Projektbau Matthias Regner GmbH
+CPV: 45223220
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 932408.58 EUR
+Result value: 932408.58 EUR
+Estimated value: 1512275.02 EUR
+Procedure identifier: 7ba7ffd9-a115-406c-b9ce-c4cd0bb97be4
+Official language: DEU
+
+Procedure description [DEU]:
+BA2+3 Rohbauarbeiten
+Lot title [DEU]: BA2+3 Rohbauarbeiten
+
+Lot description [DEU]:
+Modernisierung der denkmalgeschützten Gebäude Olgastraße 9 (Umnutzung zum Wohnungsbau) und Olgastraße 13 (Büro- und Verwaltungsgebäude) in Stuttgart Lieferung/Aufbau, Vorhalten, Abbau für Baustelleneinrichtung Olgastraße 9 und 13: inkl. Schutzzaun (72m), Tor (107m), Treppentürme (2 Stk.), Bautreppenanlage (1 Stk.), Turmdrehkran (1 Stk.), Schuttrutsche (2 Stk, 9m), Absetzbecken (5m³), Beleuchtung (8Stk.), Bürocontainer (1 Stk.), Sanitärcontainer (1 Stk.), Warmlufterzeuger (1 Stk.), Bauwasser (2 Stk.), -abwasser (2 Stk.) und Baustromverteiler (15 Stk.) Abbruch/Rohbau Olgastraße 9: Abdeckungen (ca.400m²), Traggerüst (37m³),, Abbruch Innenwände Betonstein (ca. 36m³), Fertigteilsturz einbauen (14 Stk.), Abbrechen von Türelementenn (25 Stk.), Abbruch Fenster (39 Stk.), Abbruch Decken- /Wandbekleidungen inkl. Traglattung/Ständerwerk (ca. 100m²), Abbruch Böden (ca. 515m²), Durchbrüche und Kernbohrungen (ca. 200 Stk.), Durchbruch Decke herstellen (16m²), Pumpensumpf herstellen (1Stk.), Schächte Grundleitungen öffnen und schließen (3 Stk.), Montagegrube schließen (ca. 7m³), Mauerwerksöffnungen schließen (11 Stk.), Mauerwerkswand mauern (67m²) Abbruch/Rohbau Olgastraße 13: Abdeckungen (ca. 2.530m²), Schutzgeländer Treppe (62m), Leergerüst neuer Aufzug (1 Stk.), Schutzabdeckung Zargen (254 Stk.), Abbruch Innenwände Mauerziegel (ca. 42m³), Fertigteilsturz einbauen (60Stk.), Durchbrüche Mauerwerk (18Stk.), Abbruch Leichtbauwände (ca. 685m²), Abbruch Türen inkl. Zargen (113 Stk.), Ausbau Innentüren inkl. Lagerung und Wiedereinbau(150 Stk.), Ausbau Fenster (77 Stk.), Abbruch Decken-/Wandbekleidung inkl. Traglattung/Ständerwerk (ca. 358m²), Abbruch Boden (ca. 2.050m²),, Rückbau Bodenbelag Treppe (ca. 77 Setzstufen), Rückbau Holztreppe (1 Stk.), Entfernen Tapete (5.000m²), Erneuerung Grundleitungen mit Herstellung Grube/Erdaushub (ca. 35m³), Verfüllen und Schliessen der Bodenplatte, Schaht un Schatgrube Aufzug (1 Stk), Mauerwerk Innenwand (ca. 214m²), Türöffnung schliessen (23 Stk)

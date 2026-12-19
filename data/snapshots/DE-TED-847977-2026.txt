@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 847977-2026
+Notice type: cn-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten
+Notice title [ENG]: Germany – Landscaping work – Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten
+Procedure title [DEU]: Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten
+Buyer [DEU]: Landkreis Göttingen
+CPV: 45112700, 45000000, 45112500, 45112710, 45112730, 45233222, 45233250, 45236000, 45342000, 77300000, 77310000
+Place of performance (NUTS): DE91C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-14+01:00
+Procedure identifier: 24e83eea-83ac-4df7-87d7-ec04816db00a
+Official language: DEU
+
+Procedure description [DEU]:
+Landschaftsbau und Pflasterarbeiten, Hauptmaßnahme Herstellung der Außenanlagen
+Lot title [DEU]: Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten
+
+Lot description [DEU]:
+Erdarbeiten: ca. 900 m3 Gründungen aus Stahlbeton: ca. 50 m3 Schottertragschichten: 5.200 m3 Bordanlagen/Einfassungen: ca. 1.300 m Betonstein-Pflasterarbeiten: ca. 10.400 m2 Asphaltarbeiten: ca. 650 m2 Verkehrsflächen aus Beton: ca. 190 m2 Stabgitterzaun Höhe 2m: ca. 685 m Winkelstützwände: ca. 60 m Beton-Treppenstufen: ca. 30 m Geländer/Handläufe: ca. 40 m Kastenrinnen und Gossen: ca. 815 m Leitungs-/Kabelgräben: ca. 1.000 m 1x Wertstoff-Einhausung 12,70x1,65x2,30 m div. Fahrradbügel, Abfallbehälter, Poller, Fahnenmasten, Bänke Oberbodenarbeiten: ca. 1.900 m3 Baumpflanzungen: ca. 51 Stk Grünflächen (Landschaftsrasen, Wiesen, Sträucher): ca. 5.300 m2

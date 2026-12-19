@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 849021-2026
+Notice type: pin-only
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Elektrotechnikinstallation – CCP Sanierung der Allgemein- und Sicherheitsbeleuchtung
+Notice title [ENG]: Germany – Electrical engineering installation works – CCP Sanierung der Allgemein- und Sicherheitsbeleuchtung
+Procedure title [DEU]: CCP Sanierung der Allgemein- und Sicherheitsbeleuchtung
+Buyer [DEU]: Zentrale Vergabestelle
+CPV: 45315100, 45311100, 45315600, 45315700, 45317000, 31518200, 31527260
+Place of performance (NUTS): DE129
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Elektrotechnik Beleuchtungssanierung CCP großer/kleiner Saal/ Foyer Erneuerung von 908 Beleuchtungspunkten inklusive Anpassung/Erneuerung der Niederspannungsschaltanlage. Installation von 510lfm Lichtkanal mit Sonderaufnahme. Auftrennung der Allgemein und Sicherheitsbeleuchtung. Technische Anlagen Elektrische Anlagen Sicherheitsbeleuchtungsanlagen Niederspannungsschaltanlagen Beleuchtungsanlagen

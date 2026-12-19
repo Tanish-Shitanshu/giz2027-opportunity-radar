@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 543667-2026
+Notice type: cn-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Rückbau der Illerbrücke bei Hirschdorf
+Notice title [ENG]: Germany – Demolition work – Rückbau der Illerbrücke bei Hirschdorf
+Procedure title [DEU]: Rückbau der Illerbrücke bei Hirschdorf
+Buyer [DEU]: Stadt Kempten (Allgäu)
+CPV: 45111100, 44212100, 45233120
+Place of performance (NUTS): DE273
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-08+02:00
+Procedure identifier: 9b872fb6-a4cb-44de-9684-8466ee8f8d58
+Official language: DEU
+
+Procedure description [DEU]:
+Hauptmassen --- Brückenbau: Baugruben ca. 2.600 m³, Abbruch Stahlbeton ca. 750 m³, Abbruch Spannbeton ca. 420 m³, Vorschüttung im Bachbett 1.500 m³, Bachbett- und Ufersicherung mit Wasserbausteinen ca. 2.500 to --- Straßenbau: Erdbau ca. 4.500 m³, Rückbau Asphaltbefestigung ca. 1.600 m², Asphaltbefestigung herstellen ca. 720 m²
+Lot title [DEU]: Rückbau der Illerbrücke bei Hirschdorf
+
+Lot description [DEU]:
+Hauptmassen --- Brückenbau: Baugruben ca. 2.600 m³, Abbruch Stahlbeton ca. 750 m³, Abbruch Spannbeton ca. 420 m³, Vorschüttung im Bachbett 1.500 m³, Bachbett- und Ufersicherung mit Wasserbausteinen ca. 2.500 to --- Straßenbau: Erdbau ca. 4.500 m³, Rückbau Asphaltbefestigung ca. 1.600 m², Asphaltbefestigung herstellen ca. 720 m²

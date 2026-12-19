@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 265215-2026
+Notice type: cn-standard
+Publication date: 2026-04-17+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten (Fußboden) – A353.11.01 Estrich
+Notice title [ENG]: Germany – Floor-screed works – A353.11.01 Estrich
+Procedure title [DEU]: A353.11.01 Estrich
+Buyer [DEU]: Landratsamt Mühldorf am Inn - FB 13 Kommunaler Hochbau
+CPV: 45262321, 45262320
+Place of performance (NUTS): DE21G
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-19+02:00
+Procedure identifier: 2f55ed55-0967-4b38-81e5-d8321d2b254f
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 10.500m² Calciumsulfat-Fließestrich inkl Dämmung auf Stahlbeton bzw massiven Holzdecken
+Lot title [DEU]: A353.11.01 Estrich
+
+Lot description [DEU]:
+ca. 10.500m² Calciumsulfat-Fließestrich inkl Dämmung auf Stahlbeton bzw massiven Holzdecken

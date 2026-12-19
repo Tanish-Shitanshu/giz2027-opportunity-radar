@@ -1,0 +1,14 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 837162-2026
+Notice type: pin-only
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Stahlkonstruktionen – Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M: isoliert und erdbebensicher
+Notice title [ENG]: Germany – Structural steelworks – Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M: isoliert und erdbebensicher
+Procedure title [DEU]: Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M: isoliert und erdbebensicher
+Buyer [DEU]: Europäische Kommission, Gemeinsame Forschungsstelle (JRC)
+CPV: 45223210, 44000000, 44111520, 45324000, 51700000
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+In den Verteilergängen von Flügel M wird eine schwere Stahlunterkonstruktion an der Rohdecke abgehängt. Sie dient als Tragkonstruktion für eine Brandschutzunterdecke, die gesondert ausgeschrieben und zu einem späteren Zeitpunkt montiert wird. Die Stahlunterkonstruktion muss die geltenden funktionalen Sicherheitsanforderungen erfüllen, insbesondere die Anforderungen an den Feuerwiderstand und die Erdbebensicherheit. Diese Ausschreibung umfasst auch die Bekleidung der Stahlunterkonstruktion mit Gipsbrandschutzplatten, damit die Stahlunterkonstruktion den geforderten Feuerwiderstand erreicht.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 195637-2026
+Notice type: can-standard
+Publication date: 2026-03-20+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Umbau und Sanierung Grundschule an der Bastau in Minden - Abbruch / Rohbau
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Umbau und Sanierung Grundschule an der Bastau in Minden - Abbruch / Rohbau
+Procedure title [DEU]: Umbau und Sanierung Grundschule an der Bastau in Minden - Abbruch / Rohbau
+Buyer [DEU]: Stadt Minden über Kreis Minden-Lübbecke
+Winner [DEU]: WesterBau e.K.
+CPV: 45110000
+Place of performance (NUTS): DEA46
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 3e8fd4bd-3abb-4366-a1fc-bc81a0713d4c
+Official language: DEU
+
+Procedure description [DEU]:
+Ca. 240 lfdm Bauzaun Ca. 200 lfdm Sockelfreilegung/Abklebung/Verfüllung Ca. 530 lfdm Abbruch Waschbetonfassaden h= bis 150 cm, einschl. Dämmung Ca. 165 lfdm PCB-haltige Fugen entfernen Ca. 230 m2 Abbruch Verblendmauerwerk einschl. Dämmung Ca. 270 m2 Freilegung Sockel + Dämmung und Verfüllung Ca. 12 m3 Abbruch Stahlbetonsohle und -decken Ca. 2900 m2 Bodenbelagsabbruch, teilweise mit Estrich Ca. 2500 m2 Abbruch Abhangdecken (Raster, Holz, Gipskarton), teilweise KMF-haltig Ca. 80 St Abbruch von Innentüren einschl. Zargen Erstellung diverser Öffnungen, Öffnungsvergrößerungen, Abfangungen und Ausmauerungen 3 Stück Stahlbeton-Fertigteil-Lichtschächte 341/100/180 + 250/100/180 cm 4 Stück Kunststoff-Lichtschächte Ca. 260 m2 KS-Mauerwerk Ca. 18 to Baustahl Ca. 270 m2 Kalkzement-Innenputz
+Lot title [DEU]: Umbau und Sanierung Grundschule an der Bastau in Minden - Abbruch / Rohbau
+
+Lot description [DEU]:
+Ca. 240 lfdm Bauzaun Ca. 200 lfdm Sockelfreilegung/Abklebung/Verfüllung Ca. 530 lfdm Abbruch Waschbetonfassaden h= bis 150 cm, einschl. Dämmung Ca. 165 lfdm PCB-haltige Fugen entfernen Ca. 230 m2 Abbruch Verblendmauerwerk einschl. Dämmung Ca. 270 m2 Freilegung Sockel + Dämmung und Verfüllung Ca. 12 m3 Abbruch Stahlbetonsohle und -decken Ca. 2900 m2 Bodenbelagsabbruch, teilweise mit Estrich Ca. 2500 m2 Abbruch Abhangdecken (Raster, Holz, Gipskarton), teilweise KMF-haltig Ca. 80 St Abbruch von Innentüren einschl. Zargen Erstellung diverser Öffnungen, Öffnungsvergrößerungen, Abfangungen und Ausmauerungen 3 Stück Stahlbeton-Fertigteil-Lichtschächte 341/100/180 + 250/100/180 cm 4 Stück Kunststoff-Lichtschächte Ca. 260 m2 KS-Mauerwerk Ca. 18 to Baustahl Ca. 270 m2 Kalkzement-Innenputz

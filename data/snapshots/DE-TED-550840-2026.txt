@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 550840-2026
+Notice type: can-standard
+Publication date: 2026-08-10+02:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – Instandsetzung Parkhaus Augustinerplatz Sanitär- und Luftungstechnik
+Notice title [ENG]: Germany – Ventilation installation work – Instandsetzung Parkhaus Augustinerplatz Sanitär- und Luftungstechnik
+Procedure title [DEU]: Instandsetzung Parkhaus Augustinerplatz Sanitär- und Luftungstechnik
+Buyer [DEU]: Stadtwerke Konstanz GmbH
+Winner [DEU]: Franz Lohr GmbH
+CPV: 45331210, 45332400
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Procedure identifier: cb0465a1-fc38-4c9c-8bfc-efdad7134541
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitärtechnik 18 381 und Lüftungstechnik 18 379
+Lot title [DEU]: Instandsetzung Parkhaus Augustinerplatz Sanitär- und Luftungstechnik
+
+Lot description [DEU]:
+Die Stadtwerke Konstanz GmbH beabsichtigt die Tiefgarage Augustinerplatz in Konstanz instand zu setzen. Die Tiefgarage dient als öffentliche Garage. Zur Durchführung des Bauvorhabens sind umfangreiche Instandsetzungsarbeiten erforderlich. Bauwerksdaten: Anzahl Parkebenen: 4 Vollgeschosse (Ebene A - H) Anzahl Stellplätze: 288 Nutzfläche: ca. 8000 m² (inkl. Zufahrt) Baujahr: 1989-1992 Konstruktion: Stahlbeton Umfang/Art der Instandsetzungsarbeiten: - Komplette neu Montage der Haustechnik - Abwasseranlagen - Wasseranlagen - Nass/Trocken Feuerlöschleitung - Lüftungsanlage - Kälteanlage

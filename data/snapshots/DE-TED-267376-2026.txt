@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 267376-2026
+Notice type: cn-standard
+Publication date: 2026-04-20+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Stahlbauarbeiten
+Notice title [ENG]: Germany – Metalworking – Stahlbauarbeiten
+Procedure title [DEU]: Stahlbauarbeiten
+Buyer [DEU]: Zweckverband Schulzentrum
+CPV: 45262670
+Place of performance (NUTS): DE267
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-19+02:00
+Procedure identifier: 0700846c-a39d-4ab8-aedf-251f20c52afb
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbauarbeiten
+Lot title [DEU]: Stahlbauarbeiten
+
+Lot description [DEU]:
+-Ergänzungen u. Anpassungen an der bestehenden Dach-Tragschale Trapezblech: 210 m_ Ergänzungen u. Anpassungen der Dach-Tragschale aus Trapezblech einschl. Randversteifung freier Ränder -Ergänzungen u. Anpassungen am bestehenden Dach-Tragwerk aus Stahl- Fachwerkträgern: 2 Stück_Wechsel aus Walzprofil HEA 160 zwischen den Stahlfachwerk-Nebenträgern mm zum Schließen der alte Oberlicht-Öffnungen -Wand-Tragwerk aus Walz- und Hohlprofilen als Unterkonstruktion für die bauseitige Kassetten-Innenschale der bestehenden Sporthalle: 52 Stück_Stahl-Stützen RRO 120/60/4 mm L 2,80 m als Wand-Tragwerk für Tragschale Wand (Kassetten-Innenschale Halle) Ost+West, Nord+Süd 16 Stück_Stahl-Stützen HEA 140 L 3,95 m als Wand-Tragwerk für Tragschale Wand (Kassetten-Innenschale Halle), Ost+West 85 m_Stahl-Profil U 160 als horizontales Tragprofil an Stahl-Fassadenstützen im Sturzbereich der PR-Fassade 60 Stück_Stahl-Z-Profil 360x15/..400 mm für Boden-Anschluss Fassaden-Pfosten an Stahlbeton-Aufkantung Nord Achse C/1-4 -Ortsfeste Leitern im Außenbereich: 1 Stück_Ortsfeste Steigleiter DIN 18799 Steighöhe 4,0 m , auf das Flachdach über Foyer OG einschl. Rückenschutz und Überstieg über die die Attika 1 Stück_Ortsfeste Steigleiter DIN 18799 Steighöhe 4,0 m , auf das Flachdach über Halle OG einschl. Rückenschutz und Überstieg über Attika

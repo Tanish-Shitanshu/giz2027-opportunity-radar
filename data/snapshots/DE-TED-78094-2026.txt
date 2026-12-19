@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 78094-2026
+Notice type: can-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ersatzneubau Bauwerk 6
+Notice title [ENG]: Germany – Construction work – Ersatzneubau Bauwerk 6
+Procedure title [DEU]: Ersatzneubau Bauwerk 6
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+Winner [DEU]: Amand Bau NRW GmbH & Co. KG
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA14, DEA12
+Procedure type: open
+Contract nature: works
+Procedure identifier: 807d4d61-da3c-4f54-a2f9-e713cc95f79e
+Official language: DEU
+
+Procedure description [DEU]:
+A 3, AK Kaiserberg (A40), Ersatzneubau Bauwerk 6 Die ausgeschriebenen Leistungen dieses Loses umfassen den Ersatzneubau des Brückenbauwerks BW 6 (Rampenbauwerk (Überführung Rampe E über Rampe F) von Venlo kommend in FR Arnheim BW-Nr.4506-823). Der Ersatzneubau des Bauwerks (BW) 6 ist Bestandteil der Gesamtmaßnahme "Erneuerung des AK Kaiserberg". Der Ersatzneubau wird auf Grund der Neutrassierung der Rampe E ca. 70 m südöstlich des Bestands errichtet. Die versetzte Lage bedingt zwangsläufig einen Ersatzneubau. Das Bestandsbauwerk wird abgebrochen. Als Tragsystem wurde ein einfeldiger, integraler Rahmen mit einer Spannweite von 13,0 m und einer mittleren Höhe der Rahmenstiele von ca. 7,4 m gewählt. Die Spannweite bezieht sich auf die Gradiente der Rampe E. Für den Rahmenriegel wurde eine Stahlbeton-Vollplatte mit einer konstanten Bauhöhe von 70 cm gewählt.An den Bauwerksenden wird diese unter 45° angevoutet. Die Voutenhöhe am Widerlageranschnitt beträgt 1,7 m und wurde nach statischen Erfordernissen festgelegt. Die max. Schlankheit des Tragwerks liegt bei ca. 19.
+Lot title [DEU]: Ersatzneubau Bauwerk 6
+
+Lot description [DEU]:
+Ersatzneubau Bauwerk 6 Menge Art der Leistung Rückbau Bestandsbauwerk 6 ca. 93 m Rückbau Geländer auf Überbau/FW mit Drahtgitterfüllung bzw. Holmgeländer ca. 93 m Rückbau Schutzeinrichtung auf Überbau/FW ca. 230 m2 Rückbau Belag und Abdichtung (inkl. handverlegte Randstreifen) ca. 305 m3 Rückbau Überbau (Stahlbeton) ca. 840 m3 Rückbau Widerlager, Stützwände, Kappen (Stahlbeton) Herstellung Ersatzneubau Bauwerk 9 Erdbauarbeiten ca. 145 m3 Oberboden abtragen ca.4.000 m3 Baugrubenaushub Homogenbereiche Lös-A (inkl. Damm-Abgrabung) ca. 6.030 m3 Bauwerkshinterfüllung und Herstellung Böschung Entwässerungsarbeiten ca. 610 m2 Dränschicht an erdberührten Flächen von Bauwerken herstellen ca. 51 m Grundrohr für Dränschicht herstellen Schalung- und Betonierarbeiten ca. 256 m2 Herstellung Beton für Sauberkeitsschicht für die Fundamente der Widerlager/ Flügelwände ca. 1.645 m2 Herstellung Schalung für Fundamente, Widerlager/ Stützwände, Überbau und Kappen. Schalungsart und Schalungsverlauf nach Unterlagen des AG ca. 157 to Herstellung Betonstahl B500B für Fundamente, Widerlager/ Stützwände, Überbau und Kappen. ca. 1.251 m3 Hestellung bewehrten Beton für Fundamente, Widerlager/ Stützwände, Überbau und Kappen. Betonsorte inkl. Expositionsklasse nach Unterlagen des AG. Abdichtungs- und Asphaltarbeiten ca. 215 m2 Betonoberfläche (Fahrbahnplatte) vorbereiten, versiegeln und abdichten ca. 55 m2 Schutzlage unter Kappen herstellen ca. 156 m2 Asphaltschutzschicht (d=7,0 cm, MA 11 S) herstellen ca. 156m2 Asphaltdeckschicht (d=3,5 cm, SMA 8 S) herstellen

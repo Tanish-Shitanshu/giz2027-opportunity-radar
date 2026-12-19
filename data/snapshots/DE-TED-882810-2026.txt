@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882810-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Pforzheim, Amtsgericht, Erweiterungsbau für Konsolidierung Fensterbauarbeiten, DIN 18355, 18357, 18360, 18361
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Pforzheim, Amtsgericht, Erweiterungsbau für Konsolidierung Fensterbauarbeiten, DIN 18355, 18357, 18360, 18361
+Procedure title [DEU]: Pforzheim, Amtsgericht, Erweiterungsbau für Konsolidierung Fensterbauarbeiten, DIN 18355, 18357, 18360, 18361
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Pforzheim
+CPV: 45421100
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Total value: 720000 EUR
+Estimated value: 720000 EUR
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 28875a33-f3a1-410a-9902-9f71a2f8514b
+Official language: DEU
+
+Procedure description [DEU]:
+Fensterbauarbeiten, DIN 18355, 18357, 18360, 18361
+Lot title [DEU]: Fensterbauarbeiten, DIN 18355, 18357, 18360, 18361
+
+Lot description [DEU]:
+Fenster und Türen teilweise mit Sicherheitsanforderungen, RC3, RC2,P4A 106 St Holz-Alu Fenster, 118 St gedämmte Holzpaneele, 28 St Holz-Alu Rundfenster, 3 St Außentüren Holz, 2 St Holz-Alu Türen, 5 St Stahlblechtüren davon 4 kalt 1 warm, 3 St Podestfenster aus PR-Stahlprofilen, ca. 21 m2 Pfosten-Riegelfassade Stahlhohlprofile warm, ca. 85 m2 Pfosten-Riegelfassade Flachstahl kalt Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

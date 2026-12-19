@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 208567-2026
+Notice type: cn-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Wärmedämmarbeiten – Putzarbeiten, WDVS - Neubau Zusammenlegung Müllstationen
+Notice title [ENG]: Germany – Thermal insulation work – Putzarbeiten, WDVS - Neubau Zusammenlegung Müllstationen
+Procedure title [DEU]: Putzarbeiten, WDVS - Neubau Zusammenlegung Müllstationen
+Buyer [DEU]: Universitätsklinikum Düsseldorf
+CPV: 45321000, 45323000, 45410000, 45442100, 45443000
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-27+02:00
+Procedure identifier: a7cdef52-d7b7-410a-8d62-e9c3596fc548
+Official language: DEU
+
+Procedure description [DEU]:
+Das Universitätsklinikum Düsseldorf plant den Bau einer zentralen Abfallsammelstelle, diese wird an der Stelle des heute bestehenden Gebäudes 18.15 errichtet werden. Die Zentrale Abfallsammelstelle (kurz ZAS) besteht aus einem rechteckigen Baukörper mit einer Kantenlänge von 56 x 56,50 m, welcher von einer Lochblechfassade allseitig eingefasst wird. Der Baukörper unterteilt sich in einen nach oben offenem Innenhof, um den ein L-förmiger zweigeschossiger Einbau angeordnet ist. Das Bauwerk wird in Stahlbeton Massivbauweise errichtet, das Tragwerk des teilüberdachten Hofes wird in Stahlbauweise errichtet. Die Erschließung für Fahrzeuge erfolgt über großes Ein- und Ausfahrtstore, die Erschließung für Personen erfolgt über ein, im zweigeschossigen Einbau verorteten Treppenkern mit Hydraulikaufzug. Das Bauwerk wird im Untergrund von Kanälen gekreuzt (ein Medientunnel und ein Kanal für den automatischen Warentransport), sowie auf einer in Teilen abgebrochene Bunkeranlage errichtet. Hieraus resultiert eine komplexe Gründungssituation über ein System aus Stützen, wandartigen Trägern und Bodenplatten. Das Gebäude erhält im UG einen Anschluss an den Kanal für automatischen Warentransport, sowie einen Entladungsbahnhof im EG. Alle tragenden Wände werden in Stahlbeton ausgeführt, nichttragende Innenwände werden aus 24er Porenbeton, Innenwände in Sanitärbereichen in Leichtbauweise errichtet.
+Lot title [DEU]: Putzarbeiten, WDVS - Neubau Zusammenlegung Müllstationen
+
+Lot description [DEU]:
+In diesem LV werden die Putz u. Wärmedämmarbeiten für den Neubau ausgeschrieben. Das Leistungsverzeichnis beinhaltet das Erstellen eines WDVS, Verputzen von Stahlbeton-Außenwänden, Innendämmarbeiten sowie Innenputzarbeiten, Dämmung von Decken in Kleinstflächen sowie das Anbringen von Schalldämmplatten. BGF: 3.650,00 m² BRI: 26.850,00 m³ Ca. 250 m² Wärmedämmverbundsystem Ca. 360 m² Außenputz auf Stahlbeton SB1 Ca. 250 m² Innendämmung mit Innenputz Ca. 1500 m² Innenputz auf Beton / Porenbetonsteinen Ca. 200 m² Schalldämmplatten

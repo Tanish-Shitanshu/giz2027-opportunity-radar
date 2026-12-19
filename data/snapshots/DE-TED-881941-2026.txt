@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881941-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Herstellung von Pfählen – Baugrube und Spezialtiefbau
+Notice title [ENG]: Germany – Pile-fabrication work – Baugrube und Spezialtiefbau
+Procedure title [DEU]: Baugrube und Spezialtiefbau
+Buyer [DEU]: Städtische Klinikum "St. Georg" Leipzig
+Winner [DEU]: Bietergemeinschaft GP Spezialtiefbau Gmbh und GP Verkehrswegebau GmbH
+CPV: 45262426, 45262210, 45262212
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Total value: 1246382.21 EUR
+Result value: 1246382.21 EUR
+Estimated value: 1246382.21 EUR
+Procedure identifier: 6c6af981-a194-4435-9341-78609e3786bd
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung eines Multifunktionsgebäudes (Rettungszentrum Nord) u. dessen Verkehrserschließung. Städtisches Klinikum "St. Georg" Leipzig Delitzscher Straße 141, 04129 Leipzig Das Städt. Klinikum "St. Georg" Leipzig beabsichtigt am Standort Eutritzsch zur Verbesserung der medizinischen Versorgung ein Multifiktionsbebäude (RZN) zu errichten. Das Baufeld befindet sich im nördlichen Teil des Klinikums.
+Lot title [DEU]: Baugrube und Spezialtiefbau
+
+Lot description [DEU]:
+Bauvorhaben: Neubau Rettungszentrum Nord Städt. Klinikum "St. Georg" Leipzig Delitzscher Straße 141, 04129 Leipzig Los: 335 Baugrube und Spezialtiefbau Das Städt. Klinikum "St. Georg" Leipzig beabsichtigt die Errichtung eines Multifunktionsgebäude und dessen Verkehrserschließung am Standort Eutritzsch. Das Baufeld befindet sich im nördlichen Teil des Klinikums. Bestandteile der ausgeschriebenen Leistungen sind unter anderem: Baugrube - Oberboden abtragen laden fördern lagern 1.000 m² - Boden Baugrube lösen fördern lagern mit Gerät 5.100 m³ - Planum herstellen 3.400 m² - Sicherung der Böschung 600 m² - Einbau Schottertragschicht im Mittel 50 cm 4.250 m² Spezialtiefbau - Bohrpfahlgründung Bohrpfahllänge 18 m, DN 880 mm 28 Stück - Bohrpfahlgründung Bohrpfahllänge 16,5 m, DN 880 mm 46 Stück - Bohrpfahlgründung Bohrpfahllänge 18 m, DN 620 mm 33 Stück - Bohrpfahlgründung Bohrpfahllänge 16,5 m, DN 620 mm 131 Stück - Bohrpfahlköpfe auf 50 cm abspitzen DN 880 mm 66 Stück - Bohrpfahlköpfe auf 50 cm abspitzen DN 620 mm 164 Stück - Trägerbohlenwand Verbautiefe 8 bis 9 m 49 m - Trägerbohlenwand Verbautiefe 7 bis 8 m 12 m Entsorgung - Aushubmaterial BM-0 nach EBV 905 to - Aushubmaterial BM-F0* nach EBV 2.810 to - Aushubmaterial BM-F1 nach EBV 540 to - Aushubmaterial BM-F2 nach EBV 750 to - Aushubmaterial BM-F3 nach EBV 2.375 to - Aushubmaterial Schotter 0 - 32 mm entsorgen 1.700 to - Aushubmaterial DKI bis DKIII nach DepV 995 to - Entsorgung Bohrgut BM-0 nach EBV 125 to - Entsorgung Bohrgut BM-F0* nach EBV 360 to - Entsorgung Bohrgut BM-F1 nach EBV 240 to - Entsorgung Bohrgut BM-F2 nach EBV 125 to - Entsorgung Bohrgut BM-F3 nach EBV 1.070 to - Entsorgung Bohrgut DKI bis DKIII nach DepV 985 to Alle Bauteile verstehen sich inkl. den im LV beschriebenen Dienstleistungen.

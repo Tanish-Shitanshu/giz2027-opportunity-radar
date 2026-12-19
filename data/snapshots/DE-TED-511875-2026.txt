@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 511875-2026
+Notice type: can-standard
+Publication date: 2026-07-23+02:00
+Notice title [DEU]: Deutschland – Installation von Sanitäreinrichtungen – Neubau Wohngebäude mit Kinderhaus; Gewerk: Lüftungs- und Sanitärarbeiten
+Notice title [ENG]: Germany – Sanitary fixture installation work – Neubau Wohngebäude mit Kinderhaus; Gewerk: Lüftungs- und Sanitärarbeiten
+Procedure title [DEU]: Neubau Wohngebäude mit Kinderhaus; Gewerk: Lüftungs- und Sanitärarbeiten
+Buyer [DEU]: Wohnbau Pfullingen
+Winner [DEU]: Schulz GmbH
+CPV: 45332400
+Place of performance (NUTS): DE141
+Procedure type: open
+Contract nature: works
+Procedure identifier: ca5c74fd-9203-4752-8b26-0dedb4513e45
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Wohngebäude mit Kinderhaus; Gewerk: Lüftungs- und Sanitärarbeiten
+Lot title [DEU]: Neubau Wohngebäude mit Kinderhaus; Gewerk: Lüftungs- und Sanitärarbeiten
+
+Lot description [DEU]:
+Der Neubau in der Großen Heerstraße in Pfullingen umfasst 40 Wohnungen sowie eine dreigruppige Kindertageseinrichtung. Auf einem massiven Erdge- schoss in Stahlbeton entstehen vier unterschiedlich hohe Wohngebäude in Massiv-Holzbauweise. Die Architektur setzt auf einfache, effiziente Grundrisse, übereinanderliegende Modulbäder und eine klare konstruktive Struktur. Die hinterlüfteten Holzfassaden erhalten eine Lasur, welche zur innenhofzuge- wandten Seite eine stärkere Farbgebung erhält. Ein aufgeständerter Lauben- gang erschließt alle Wohnungen und bietet durch Öffnungen und Begrünung Erschließungsfläche und Aufenthaltsfläche zugleich. Die Kindertageseinrich- tung im Erdgeschoss verfügt über einen geschützten Außenbereich zum 3/8 Kanal. Das Projekt verbindet funktionale, nachhaltige Holzbauweise mit einer klaren architektonischen Haltung und einem starken Fokus auf gemeinschaftli- che Räume und natürliche Materialien. Für das Gewerk Sanitär- und Lüftungsarbeiten fallen folgende Leistungen an: - Anschluss der Modulbäder - 5 Kinder Toiletten - 6 Waschrinnen - 19 Toiletten - 18 Waschbecken - 9 Handwaschbecken - 2 Urinale - 8 Duschen - 3 Ausgussbecken - 1 beh. Toilette - 1 beh. Waschtisch - Vorwandinstallationen - Steig- und Verteilleitungen - Schmutzwasserleitungen - 40 Einzelraumabluftventilatoren - 2 Abluftanlagen Kindergarten - Zu- und Abluftanlage mit Haube für die Küche - Enthärtungsanlage

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 329342-2026
+Notice type: cn-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – erweiterte Rohbauarbeiten
+Procedure title [DEU]: erweiterte Rohbauarbeiten
+Buyer [DEU]: Bezirksamt Tempelhof-Schöneberg von Berlin
+CPV: 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-15+02:00
+Procedure identifier: 7585d448-e23e-443a-94f8-ab80c0354996
+Official language: DEU
+
+Procedure description [DEU]:
+"Erweiterte Rohbauarbeiten für den Neubau eines Erweiterungsbaus der Marienfelder Grundschule. Der Naubau umfasst ein BRI von ca. 12.968 m³." Menge ME Kurztext 400 m2 Oberboden abtragen 975 m3 Boden für Baugrube lösen fördern entsorgen 360 m3 Bodenaustausch Kies-Sandgemisch 210 m3 Verfüllung Arbeitsräume Baugrube 950 m2 Kapillarbrechende Schottertragschutzschicht 80 m3 Ortbeton Auffüllung 422 m3 Ortbeton Streifen- und Einzelfundamente, Fundamentplatte 937,5 t Betonstabstahl- und stahlmatte B500A 1640 m2 Ortbeton Außenwand 35 m3 Ortbeton Außenstützen 760 m2 Ortbeton Innenwand 110 m Ortbeton Innenstützen 93 m Ortbeton Unterzug 755 m3 Ortbeton Deckenplatten 8 St Fertigteil-Treppenläufe, gerade 950 m3 Traggerüste Bemessungsklasse B 907 m2 KS-Innenmauerwerk 1 St Baustromanlage / Wegebeleuchtung 1 St Baustellenbeleuchtung 510 m Ringerder/Maschenerder/Fundamenterder 230 m Potentialausgleich mit Tiefenerder 600 m Einlegeinstallation Elektro
+Lot title [DEU]: erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+"Erweiterte Rohbauarbeiten für den Neubau eines Erweiterungsbaus der Marienfelder Grundschule. Der Naubau umfasst ein BRI von ca. 12.968 m³." Menge ME Kurztext 400 m2 Oberboden abtragen 975 m3 Boden für Baugrube lösen fördern entsorgen 360 m3 Bodenaustausch Kies-Sandgemisch 210 m3 Verfüllung Arbeitsräume Baugrube 950 m2 Kapillarbrechende Schottertragschutzschicht 80 m3 Ortbeton Auffüllung 422 m3 Ortbeton Streifen- und Einzelfundamente, Fundamentplatte 937,5 t Betonstabstahl- und stahlmatte B500A 1640 m2 Ortbeton Außenwand 35 m3 Ortbeton Außenstützen 760 m2 Ortbeton Innenwand 110 m Ortbeton Innenstützen 93 m Ortbeton Unterzug 755 m3 Ortbeton Deckenplatten 8 St Fertigteil-Treppenläufe, gerade 950 m3 Traggerüste Bemessungsklasse B 907 m2 KS-Innenmauerwerk 1 St Baustromanlage / Wegebeleuchtung 1 St Baustellenbeleuchtung 510 m Ringerder/Maschenerder/Fundamenterder 230 m Potentialausgleich mit Tiefenerder 600 m Einlegeinstallation Elektro

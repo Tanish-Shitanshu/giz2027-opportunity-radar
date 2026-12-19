@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 591949-2026
+Notice type: can-standard
+Publication date: 2026-08-27+02:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Sanierung und Umbau Grundschule Süd Altötting LV_O1_Abbrucharbeiten
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Sanierung und Umbau Grundschule Süd Altötting LV_O1_Abbrucharbeiten
+Procedure title [DEU]: Sanierung und Umbau Grundschule Süd Altötting LV_O1_Abbrucharbeiten
+Buyer [DEU]: Stadt Altötting
+Winner [DEU]: Firrma Rizgar GmbH München
+CPV: 45110000
+Place of performance (NUTS): DE214
+Procedure type: open
+Contract nature: works
+Total value: 476488 EUR
+Result value: 476488 EUR
+Procedure identifier: d42aafa4-43c9-4e8a-91cf-c75286bb1cb0
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten
+Lot title [DEU]: Umbau und Sanierung Grundschule Süd Altötting ARC_LVO1_Abbrucharbeiten
+
+Lot description [DEU]:
+- Schutzeinrichtungen wie 2.8. 1.500 m2 Folienabschottung, Unterdruckgeräte 5.000 und 10.000 m3/h‚ Personen- und Materialschleusen - Schadstoffentfernung: ca. 25 rn2 asbesthaltige Faserzementplatten, 200 rn2 KMF- Dämmung flächig, ca. 264 m2 als Deckenauflage und ca. 1.270 m an Leitungen, ca. 543 m2 asbesthaltige Wandbeschichtungen, ca. 868 m2 asbesthaltige Bodenaufbauten, ca. 1.587 m2 asbesthaltige Trockenbauwände, ca. 741 m2 mit POP behandelte Holzkonstruktionen, Ausbau und Zerlegen von ca. 85 Stück Heizkörper mit asbesthaltigen Dichtungen - Abbrucharbeiten: Elektro- und Sanitärinstallationen, ca. 1.417 m2 Flachdachaufbauten, ca. 214 m2 Vordachkonstruktion, ca. 1.644 m2 Leichtbau-Decken, ca. 2.054 m2 Schalung Rippendecke, ca. 17 m3 Stahlbeton- Treppen, ca. 14 m2 Stahlbeton-Decken, ca. 1.347 m2 Fußbodenaufbau, 1.320 m2 GK-Trockenputz, 120 m3 lnnenwände, 63 Stück Fensterelemente, ca. 93 m3 Außenwände, ca. 820 m2 WDVS und ca. 215 m2 Fassadenbekleidungen

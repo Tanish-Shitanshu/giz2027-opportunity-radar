@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 152926-2026
+Notice type: can-standard
+Publication date: 2026-03-05+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – LV 40 Außenanlagen 2. BA
+Notice title [ENG]: Germany – Excavating and earthmoving work – LV 40 Außenanlagen 2. BA
+Procedure title [DEU]: LV 40 Außenanlagen 2. BA
+Buyer [DEU]: VGem Mellrichstadt
+Winner [DEU]: Jobst Bau GmbH & Co. KG
+CPV: 45112000, 45112700
+Place of performance (NUTS): DE266
+Procedure type: open
+Contract nature: works
+Total value: 229131 EUR
+Result value: 229131 EUR
+Procedure identifier: 14f1ae75-9dec-41b3-8bb0-9ca3be800e27
+Official language: DEU
+
+Procedure description [DEU]:
+Beschreibung: Erstellung von Außenanlagen für Um- / Neubau des Franziska Streitel Altenheimes, Suhlestr. 17 in Mellrichstadt - 2. BA Grobmassen:400 m³ Erdaushub50 m³ Rohr-/Kabelgrabenaushub50 m Drainageleitung inkl. Grabenaushub440 m² Pflasterfläche inkl. Unterbau nach RStO12110 m² Asphaltfläche inkl. Unterbau nach RStO12300 m Randeinfassung/Bord- oder Einfassstein, Betonpallisaden250 m³ Oberboden liefern und auftragen450 St diverse Laubgehölze, Stauden und Gräser5 m³ Ortbeton Winkelstützmauer25 St Betonblockstufen
+Lot title [DEU]: Außenanlagen 2. BA
+
+Lot description [DEU]:
+Beschreibung: Erstellung von Außenanlagen für Um- / Neubau des Franziska Streitel Altenheimes, Suhlestr. 17 in Mellrichstadt - 2. BA Grobmassen:400 m³ Erdaushub50 m³ Rohr-/Kabelgrabenaushub50 m Drainageleitung inkl. Grabenaushub440 m² Pflasterfläche inkl. Unterbau nach RStO12110 m² Asphaltfläche inkl. Unterbau nach RStO12300 m Randeinfassung/Bord- oder Einfassstein, Betonpallisaden250 m³ Oberboden liefern und auftragen450 St diverse Laubgehölze, Stauden und Gräser5 m³ Ortbeton Winkelstützmauer25 St BetonblockstufenInterne Kennung: LV40

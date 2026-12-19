@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 377118-2026
+Notice type: cn-standard
+Publication date: 2026-06-02+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Erweiterte Rohbauarbeiten
+Procedure title [DEU]: Erweiterte Rohbauarbeiten
+Buyer [DEU]: Landeshauptstadt Hannover - Fachbereich Gebäudemanagement
+CPV: 45223220
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-01+02:00
+Procedure identifier: 9a34f964-bdf7-4e35-8673-823021500397
+Official language: DEU
+
+Procedure description [DEU]:
+Für die Brandschutzmaßnahmen an den Sporthallen der IGS Linden werden folgende Leistungen zum Gewerk Rohbauarbeiten ausgeschrieben: 1. Baustelleneinrichtung und Schutzmaßnahmen 2. Abbrucharbeiten MW 20,00 m² und vorh. Fußbodenaufbau 4,500 m ausführen 3. 115 m² Wandverstärkung zwischen den Stb.-Stützen & 16 m² neue MW Wände erstellen 4. 552,00 Kg Ortbeton Rundstahl BSt 500S liefern 5. 1225,00 m² Abdichtung der Sohle & 95,00 m Abdichtung der Sohle ausführen 6. 20,00 m² Putzarbeiten Putz in Kleinflächen ausführen
+Lot title [DEU]: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Für die Brandschutzmaßnahmen an den Sporthallen der IGS Linden werden folgende Leistungen zum Gewerk Rohbauarbeiten ausgeschrieben: 1. Baustelleneinrichtung und Schutzmaßnahmen 2. Abbrucharbeiten MW 20,00 m² und vorh. Fußbodenaufbau 4,500 m ausführen 3. 115 m² Wandverstärkung zwischen den Stb.-Stützen & 16 m² neue MW Wände erstellen 4. 552,00 Kg Ortbeton Rundstahl BSt 500S liefern 5. 1225,00 m² Abdichtung der Sohle & 95,00 m Abdichtung der Sohle ausführen 6. 20,00 m² Putzarbeiten Putz in Kleinflächen ausführen

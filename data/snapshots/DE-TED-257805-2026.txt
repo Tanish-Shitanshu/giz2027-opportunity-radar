@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 257805-2026
+Notice type: cn-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – Systemdach u. Fassade
+Notice title [ENG]: Germany – Roof-covering work – Systemdach u. Fassade
+Procedure title [DEU]: Systemdach u. Fassade
+Buyer [DEU]: Gemeinde Inning am Ammersee
+CPV: 45261210, 45443000
+Place of performance (NUTS): DE21L
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-21+02:00
+Procedure identifier: d9f2ca00-8a52-48e9-a4a4-798c5a28d328
+Official language: DEU
+
+Procedure description [DEU]:
+Alu-Systemdach gedämmt mit Stehfalzprofildeckung 1.130 m² | Schneefang 80 lfm | Dachrinnen 80 lfm | Fallrohre 49 lfm | Absturzsicherungssystem | Oberlichtkuppel 4 Stk. | Alu-Systemfassade hinterlüftet und gedämmt mit Wellprofil 439 m² | Holzfassade hinterlüftet und gedämmt mit Boden-Deckel-Schalung 416 m²
+Lot title [DEU]: Systemdach u. Fassade
+
+Lot description [DEU]:
+durch Objektplanung eintragen

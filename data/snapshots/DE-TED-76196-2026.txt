@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 76196-2026
+Notice type: cn-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Kinderhaus Oberlenningen - LV 316 Zimmerer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Kinderhaus Oberlenningen - LV 316 Zimmerer- und Holzbauarbeiten
+Procedure title [DEU]: Kinderhaus Oberlenningen - LV 316 Zimmerer- und Holzbauarbeiten
+Buyer [DEU]: Gemeinde Lenningen
+CPV: 45210000, 44220000, 44230000
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-04+01:00
+Procedure identifier: 7fe5fe41-a3ee-4200-9ad4-7d9c437ac415
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmerer- und Holzbauarbeiten
+Lot title [DEU]: Kinderhaus Oberlenningen - LV 316 Zimmerer- und Holzbauarbeiten
+
+Lot description [DEU]:
+Zimmerer- und Holzbauarbeiten für ein NB Kinderhaus in Lenningen. Zweigeschossiger Holzbau mit 18° Schrägdach auf einer Betonbodenplatte. Bestehend aus Holzrahmenaußenwände Traufseite 404m2, Giebelseite 211,6m2, Innenwände in Holzrahmenbauweise Typ IW01-04.2 1310,1m2 und 223Stk Stützen. BSH-Decken 24cm stark 667,4m2 und 30cm stark 74,2m2, 10cm stark 68,7m2. BSH-Unterzüge 4,2m3, 1x Fachwerkträger, 1x Unterzug als L-Winkel 2,43m. Die Dachkonstruktion aus Dachbindern mit 26,9m3, Aufschieblingen mit Höhenabstufung 6,2m3, Koppelpfetten 11m3. Dach- schalung aus 60mm BSH mit 877,2m2, OSB zwischen Bindern mit 875,7m2 als luftdichte Ebene. Dämmung Dach Zwischensparrendämmung Zellulose/Holzfaser als Einblasdämmung, Aufdachdämmung 880m2 und Unterdeckplatte Holzfaser 856,3m2. Das Dach wird mit Unterspannbahn 866m2 bis zu den Konterlatten mit 876,5m2 erstellt. Abbund für 1867,5m Holz, 2x Wechsel 1x1m, Oberlicht 5,75x3,75m bestehend aus 2 Lichtbändern teilw. mit RWA. Aussparungen Wände rund/rechteckig 108Stk., Aussparungen Innenwände 156Stk. Aussparungen Decke 48Stk., Aussparung Dach 19Stk. Brandschutzverkleidungen im Bereich Foyer 17,6m2, Mehraufwände im Bereich Treppenhausrotunde, Bauzeitenschutz für 1587m2, Holzbauverbindungen 31327Stk.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 26696-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Klärwerk Osnabrück-Erneuerung Biologie 1-2 Los B1
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Klärwerk Osnabrück-Erneuerung Biologie 1-2 Los B1
+Procedure title [DEU]: Klärwerk Osnabrück-Erneuerung Biologie 1-2 Los B1
+Buyer [DEU]: SWO Netz GmbH
+CPV: 45252100
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: 77b10eff-9cb4-483d-ba7c-8d8c18f4fc54
+Official language: DEU
+
+Procedure description [DEU]:
+Bautechnische Arbeiten im Rahmen der Erneuerung der Biologie 1+2 im Klärwerk Osnabrück,
+Lot title [DEU]: Klärwerk Osnabrück-Erneuerung Biologie 1-2 Los B1
+
+Lot description [DEU]:
+Herstellen einer Baustraße und Errichten der Baustelleneinrichtung - Neubau einer Verdichterstation in Massivbauweise mit begrüntem Flachdach mit rd. 105 m² Grundfläche und rd. 445 m³ umbautem Raum, zur Aufstellung von neuen Verdichtern - Erstellung von Zu- und Abluftkanälen inkl. Schalldämmkulissen, Jalousieklappen und Abluftventilatoren in der neuen Verdichterstation - Neubau von ca. 350 m² Wege als Schotterrasen nördlich der Belebungsbecken 1-2 und ca. 100 m² Pflasterflächen im Bereich der Verdichterstation - Herstellung von 2 Trennwänden aus Stb. im Unterverteiler abdichtend und kraftschlüssig und zum Bestand - Erneuerung der Dichtungsfugen der Belebungsbecken 1 und 2 - Rückbau der Betonbedienbrücken auf den Belebungsbecken 1 und 2 und Verschließen von 23 Wandöffnungen nach Rückbau der Betonbedienbrücken mit Stahlbeton, Verschließen von 6 Wandöffnungen in den Belebungsbecken mit Stahlbeton - Erhöhung der Mittelwand der Belebungsbecken 1 und 2 zur Auflagerung des Bediensteges - Einbau von Profilbeton auf den Eckwänden der Belebungsbecken 1-2 - Herstellung von 6 Stahlbeton-Trennwänden in den Belebungsbecken von denen 4 als Tauchtrennwand und 2 als Trennwand mit integrierter Ablaufrinne ausgeführt werden - Verlegung von Kabelleerrohren in überwiegend unbefestigter Fläche, jedoch mit Kreuzung einer asphaltierten Straße - Verlegung eines ca. 50 m langen PE-Schutzrohres für Fällmitteldosierschläuche überwiegend in unbefestigter Fläche mit Kreuzung einer Kabeltrasse und einer asphaltierten Straße

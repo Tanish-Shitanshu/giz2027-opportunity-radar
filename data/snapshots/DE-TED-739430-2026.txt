@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 739430-2026
+Notice type: cn-standard
+Publication date: 2026-10-26+01:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Modernisierung GS Dorschbergschule - Elektroinstallation
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Modernisierung GS Dorschbergschule - Elektroinstallation
+Procedure title [DEU]: Modernisierung GS Dorschbergschule - Elektroinstallation
+Buyer [DEU]: Stadtverwaltung Wörth am Rhein
+CPV: 45311000
+Place of performance (NUTS): DEB3E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: bb97a2ad-f85f-4e81-8d47-7b07f4505885
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Dorschberg in Wörth a. Rh. wurde 1966 baulich errichtet und liegt hinter dem Mittelbau der Carl–Benz–Gesamtschule in Wörth am Rhein. Die Grundschule besteht aus vier Gebäudeteilen, zu welchen ein ein- bzw. zweigeschossiger Gebäudeteil mit Verbindungsgängen gehört sowie eine Pausenhalle mit einem Verwaltungstrakt und einem eingeschossigen Pavillonbau mit vier Pavillongebäuden. Die Gebäude sind mit Pausengängen verbunden und verfügen über zwei Toilettengebäude. Die ein- bis zweigeschossigen Gebäude wurden in massiver Bauweise mit Beton-Fertigteilen errichtet und weisen Flachdächer in unterschiedlichen Höhenlagen mit umlaufender Attika auf und wurden bis heute mehrfach saniert und modernisiert. Mitte der 1990er Jahre fand eine Betonsanierung statt. In diesem Zuge wurde ein Wärmedämm-Verbundsystem und die Alucobond-Verkleidungen der Attiken und der Fertigteilstützen angebracht. Wesentliche bauliche Maßnahmen - Der bestehende eingeschossige Klassentrakt wird aufgestockt und der bisherige Innenhofbereich zwischen den beiden bestehenden Klassentrakten wird geschlossen und überdacht. Hierzu wird die nicht ausreichend tragfähige Spannbetondecke über dem nördlichen Klassentakt zurück gebaut und durch eine neue Stahlbeton-Massivdecke ersetzt. - Das neue Obergeschoss wird in vorgefertigter Holzbauweise mit tragenden Wänden als Massivholzkonstruktion bzw. Holzständerkonstruktion und oberster Geschossdecke als Brettsperrholzkonstruktion errichtet. - Die zentrale Aula wird mit einer Glasdachkonstruktion versehen. - Die Spannbetondecke im Flurbereich über dem bestehenden Kriechkeller des Nordtraktes muss durch Stahlträger ertüchtigt werden. - Kleinteilige Grundrissänderungen im Bestand - Die Pavillons werden entkernt und zur erweiterten überdachten Pausenhoffläche - Verbesserung des Wärmeschutzes sämtlicher Gebäudehüllflächen (Dachflächen, Fenster, hinterlüftete Holzfassaden, Kellerdeckendämmung) - Modernisierung der technischen Gebäudeausrüstung inkl. kontrollierten Lüftungseinrichtung mit Wärmerückgewinnung, energiesparender Beleuchtungssysteme, Gebäudeautomation, einschließlich der digitalen Anforderungen an Schulgebäude - Optimierung des Brandschutzes und Umsetzung des schulischen Schutzkonzepts
+Lot title [DEU]: Elektroinstallationen
+
+Lot description [DEU]:
+- NSHV komplett mit Ausbau; 1 Stk. - Standschrank (Leergehäuse); 7 Stk. -Kleingehäuse komplett ausgebaut für steuerbare Verbrauchseinrichtungen; 1 Stk. - Überspannungsschutz Typ 2; 7 Stk. - Leitungsschutzschalter unterschiedlicher Art und Auslösung; 400 Stk. - Sicherheitsleuchten; 160 Stk. - Gruppenversorgungsgeräte Sicherheitsbeleuchtung; 6 Stk. - Ein- und Ausgangsklemmen zur Gebäudeautomation (diverse WAGO Geräte); 90 Stk. - NYY-J 5x25mm²; 320 m - Diverse Mantelleitungen; 8000 m - Diverse Schwachstromleitungen; 14500 m - EDV Leitungen Cat.7 + LWL 6500 m - Steckdose Unterputz; 430 Stk. - DALI Präsenzmelder; 85 Stk. - Sammelhalter; 2000 Stk. - ;LED Einlegepanel 300 Stk.

@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00454349
+Notice type: Contract Award
+Notice date: 29-Jun-2026
+Country: India
+Project: P158522 - Tamil Nadu Irrigated Agriculture Modernization Project
+Bid reference: O8/TNIAMP/WRD/ELECTRICALWORKS/EIC/24-25
+Bid description: Provision of Air Conditioning facilities to T1 section of the DCE (general) WRD wing at First floor PWD campus, Chepauk, Chennai-5.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P158522-Tamil Nadu Irrigated Agriculture Modernization Project
+Loan/Credit/TF Info:IBRD-87970
+Bid/Contract Reference No:O8/TNIAMP/WRD/ELECTRICALWORKS/EIC/24-25
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:PROVISION OF AIR CONDITIONING FACILITIES TO T1 SECTION OF THE DCE (GENERAL) WRD WING AT FIRST FLOOR PWD CAMPUS, CHEPAUK, CHENNAI-5.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/03/20
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+KIRDEEP ENGINEERING ASSOCIATES (1099656)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 1097859.00
+Evaluated Bid Price
+INR 1097859.00
+Signed Contract price
+INR 1097859.00
+[REDACTED]

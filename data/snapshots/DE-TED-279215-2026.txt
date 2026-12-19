@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 279215-2026
+Notice type: cn-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Friedhof – 04A Dachabdichtungsarbeiten Lagerplatz
+Notice title [ENG]: Germany – Cemetery works – 04A Dachabdichtungsarbeiten Lagerplatz
+Procedure title [DEU]: 04A Dachabdichtungsarbeiten Lagerplatz
+Buyer [DEU]: Stadt Frankfurt am Main - Amt für Bau und Immobilien
+CPV: 45215400
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: 5b744f2b-c6e6-48e9-a1c2-efa89dad765b
+Official language: DEU
+
+Procedure description [DEU]:
+Dachabdichtungsarbeiten Elastomer- und Polymerbitumen, extensive Dachbegrünung mit Wasserrückhaltung, Solaraufständerung und Montageschienen
+Lot title [DEU]: 04A Dachabdichtungsarbeiten Lagerplatz
+
+Lot description [DEU]:
+Dachabdichtung und extensive Dachbegrünung mit Aufständerung für PV-Elemente auf einem eingeschossigen Flachdachbau, Gebäudeklasse 1, aus Ortbeton / Sichtbeton. Leistungsumfang: Sicherheitseinrichtungen, Baustelleneinrichtung, Dachabdichtung Elastomerbitumen ca. 220 m², Dachabdichtung Polymerbitumen ca. 220 m², Wartungswege Betonplatten ca. 85 m, extensive Dachbegrünung mit Wasserrückhaltung ca. 160 m², Solaraufständerung und Montageschienen ca. 30 Stück

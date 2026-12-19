@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 414679-2026
+Notice type: cn-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Fenster- und Türelementebauarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Fenster- und Türelementebauarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+Procedure title [DEU]: Fenster- und Türelementebauarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+Buyer [DEU]: Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Gemeinde Südlohn
+CPV: 45421100, 45214210, 45210000
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-16+02:00
+Procedure identifier: 7fb700d0-0eb0-4a73-b833-4e0b9284c16f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Südlohn realisiert den Neubau der von-Galen-Grundschule unter Einhaltung der DGNB-Qualitätsstufe 2 (QS2). Das Grundstück liegt im westlichen Bereich des Ortsteils Oeding, wo sich auch bereits die jetzige von-Galen-Grundschule befindet. Der Schulbetrieb der bisherigen zweizügigen Grundschule läuft während der Bauphase weiter. Der zweigeschossige Neubau wird in Massivbauweise im Bereich des Schulhofes errichtet. Die Außenwände werden aus Stahlbeton mit einer Holzfassade, die Innenwände werden teilweise massiv-, teilweise in Trockenbauweise hergestellt. Eine Unterkellerung ist nicht vorgesehen. Die Dachkonstruktion besteht teilweise aus einer Holzbalkenlage und aus einer Stahlbetondecke, jeweils mit Wärmedämmung und bituminöser Abdichtung, Auf der Dachoberfläche wird eine Photovoltaikanlage installiert.
+Lot title [DEU]: Fenster- und Türelementebauarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+
+Lot description [DEU]:
+Alu-Fenster und Türelemente mit folgenden Hauptmassen: Ca. 1040 m² Aluminiumfenster (84 Fensteranlagen) Ca. 95 m² Aluminiumrahmentüren (19 Türanlagen) Ca. 50 m² Pfosten-Riegel-Fassade Aluminium Ca. 130m² Raffstores (20 Raffstoreanlagen) und andere baustellenbedingte Arbeiten

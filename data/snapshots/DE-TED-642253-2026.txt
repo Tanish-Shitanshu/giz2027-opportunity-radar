@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 642253-2026
+Notice type: cn-standard
+Publication date: 2026-09-17+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Ida-Ehre-Schule Bad Oldesloe; Erweiterungsneubau - Allgemeine Metallbauarbeiten
+Notice title [ENG]: Germany – Metalworking – Ida-Ehre-Schule Bad Oldesloe; Erweiterungsneubau - Allgemeine Metallbauarbeiten
+Procedure title [DEU]: Ida-Ehre-Schule Bad Oldesloe; Erweiterungsneubau - Allgemeine Metallbauarbeiten
+Buyer [DEU]: Stadt Bad Oldesloe
+CPV: 45262670
+Place of performance (NUTS): DEF0F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-19+02:00
+Procedure identifier: e14c91ab-058a-4be1-86f0-85cfd1540b6a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ida-Ehre-Schule, eine Gemeinschaftsschule mit Oberstufe, soll an ihrem Standort in der Olivet-Allee 4-6 in D-23843 Bad Oldesloe erweitert werden. Bei dem Neubau handelt es sich um einen freistehenden Baukörper auf einer nicht befestigten Freifläche im Nordosten des Schulgeländes, angrenzend zu privaten Hinterhöfen.
+Lot title [DEU]: Ida-Ehre-Schule Bad Oldesloe; Erweiterungsneubau - Allgemeine Metallbauarbeiten
+
+Lot description [DEU]:
+Die Ida-Ehre-Schule, eine Gemeinschaftsschule mit Oberstufe, soll an ihrem Standort in der Olivet-Allee 4-6 in D-23843 Bad Oldesloe erweitert werden. Bei dem Neubau handelt es sich um einen freistehenden Baukörper auf einer nicht befestigten Freifläche im Nordosten des Schulgeländes, angrenzend zu privaten Hinterhöfen. Für die Schule wurde ein Mehrbedarf an Nutzfläche für Fach und Oberstufenklassen als auch an Aufenthalts- und Freizeitbereichen der Schüler festgestellt. Mit dem Neubau sollen außerdem Räume für Musikunterricht und Schulsozialarbeit entstehen. Geplant ist ein dreigeschossiger, gestaffelter Massivbau aus Kalksandstein und Stahlbeton mit einer Bruttogrundrissfläche von ca. 1.650 m² und einer Nutzfläche von ca. 1.100 m², zuzüglich ca. 200 m² Terrasse im 1.OG.

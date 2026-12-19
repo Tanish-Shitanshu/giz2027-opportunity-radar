@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 868113-2026
+Notice type: can-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – Ertüchtigung / Erweiterung Kläranlage, Bauliche Anlagen
+Notice title [ENG]: Germany – Canal construction – Ertüchtigung / Erweiterung Kläranlage, Bauliche Anlagen
+Procedure title [DEU]: Ertüchtigung / Erweiterung Kläranlage, Bauliche Anlagen
+Buyer [DEU]: Abwasserzweckverband Donnsberggruppe
+Winner [DEU]: Dobler GmbH & Co. KG
+CPV: 45247110, 45262310, 45252100, 45110000, 45111100, 45112000
+Place of performance (NUTS): DE276
+Procedure type: open
+Contract nature: works
+Total value: 3330468 EUR
+Result value: 3330468 EUR
+Procedure identifier: 5f45ac4b-db20-4b6e-b25d-b8b3bb59df87
+Official language: DEU
+
+Procedure description [DEU]:
+Der AZV Donnsberggruppe beabsichtigt am Standort der bestehenden Kläranlage (Ausbaugröße Bestand 7.500 EW) die bestehende mechanisch-biologische Kläranlage aufgrund höherer Anforderungen an die Einleitung, sowie aufgrund einer notwendigen Erweiterung der Ausbaugröße auf 9.500 EW zu ertüchtigen, bzw. die Anlage zu erweitern. Die Beschickung der Kläranlage erfolgt ausschließlich über das maschinentechnisch zu ertüchtigenden Zulaufschneckenhebewerk. Hier erfolgt der Abwasserzufluss der o. g. Verbandsgemeinden
+Lot title [DEU]: Ertüchtigung / Erweiterung Kläranlage, Bauliche Anlagen
+
+Lot description [DEU]:
+-Allgemeine Baustelleneinrichtung -Baufeldfreimachung -Massivbau (Stahlbeton- und Maurerarbeiten) für alle Bauwerke mit VA-Erdung -Baugrubenerstellung (Spundwände, Normal Verbau, geböschte Baugrube) für alle Bauwer-ke -Wasserhaltung (Offene, Brunnen- bzw. Vakuumwasserhaltung) für alle Bauwerke -Hinterfüllung aller Baugruben -Rohrleitungsbau (Freispiegelkanäle, Druckleitungen, Kabelschutzrohre), inkl. Erdarbeiten außerhalb der Bauwerke -Erstellung Schachtbauwerke (Fertigteile) -Erdarbeiten undGeländemodellierungen (Geländeabtrag, Auffüllungen, Entsorgung) -Herstellung der Oberflächenbefestigung (Asphalt-, Pflaster-, Schotterflächen) -Einfriedung (Toranlage und Einzäunung) -Retentionsraumausgleichabgrabung

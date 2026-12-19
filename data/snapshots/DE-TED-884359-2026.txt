@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884359-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Trockenbauarbeiten
+Procedure title [DEU]: Trockenbauarbeiten
+Buyer [DEU]: Regens-Wagner-Stiftung Michelfeldals Rechtsträger von Regens Wagner Michelfeldvertreten durch die Direktion der Regens-Wagner-Stiftungen
+CPV: 45324000
+Place of performance (NUTS): DE242
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-04+01:00
+Procedure identifier: 1e5ccbc2-27b1-4957-92e0-581d935606bb
+Official language: DEU
+
+Procedure description [DEU]:
+Trockenbauarbeiten
+Lot title [DEU]: Trockenbauarbeiten
+
+Lot description [DEU]:
+Trockenbauarbeiten

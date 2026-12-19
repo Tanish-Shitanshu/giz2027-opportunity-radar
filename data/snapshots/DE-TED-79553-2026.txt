@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 79553-2026
+Notice type: can-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – EMG-2025 - Dachabdichtung - ExPost 2.0
+Notice title [ENG]: Germany – Roof insulation work – EMG-2025 - Dachabdichtung - ExPost 2.0
+Procedure title [DEU]: EMG-2025 - Dachabdichtung - ExPost 2.0
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+Winner [DEU]: Willy A. Löw AG
+CPV: 45261410
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 310275.87 EUR
+Result value: 310275.87 EUR
+Procedure identifier: 4b6eb2ee-c01c-43fa-b970-a23643874b24
+Official language: DEU
+
+Procedure description [DEU]:
+Der Main-Taunus-Kreis beabsichtigt einen Neubau als Mensa- und Betreuungseinrichtung der Marxheimer Grundschule zu errichten. Der gesamte Neubau orientiert sich an den vormaligen Bestandshöhen und Kubaturen und fügt sich in den Dorf-Charakter, der umliegenden historischen Umgebung der Marxheimer Altstadt ein. Die vier neuen Satteldachgebäude werden mit einem eingeschossigen Flachdachgebäude als Erdgeschoss und mit einem Untergeschoss und Tiefhöfen miteinander verbunden. Der Neubau wird in Hybridbauweise aus Massiv- und Holzbauteilen erstellt. Gebäudeklasse: 3 (Sonderbau). Geschosse: 1,5 Vollgeschosse, unterkellert. Bauweise: Stahlbeton, KS-Mauerwerk und Holzrahmenbau. Abmessung B x L x H: 25,36 m x 35,74 m x 9,12 m (Firsthöhe).
+Lot title [DEU]: EMG-2025 - Dachabdichtung - ExPost 2.0
+
+Lot description [DEU]:
+Die geplanten Baumaßnahmen für das Gewerk Dachdecker- und Spenglerarbeiten werden in einem Zug ausgeführt. Im Einzelnen sind beispielhaft, folgende Arbeiten zu verrichten: - Dacheindeckung Falzziegel ca. 725 m² - Dacheindeckung Bieberschwanzziegel ca. 95 m² - Flachdach ca.145 m², Kiesschüttung ca.110 m², Gründach ca.35 m² - Spenglerarbeiten Zinkblech mit Rinne, Abdeck-, Trauf- und Ortgangblechen

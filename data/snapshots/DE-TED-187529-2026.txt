@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 187529-2026
+Notice type: cn-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung, SG Bau
+CPV: 45223220, 45261420, 45112000, 45262310, 45453100, 45232000
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Total value: 14341435.8 EUR
+Estimated value: 14341435.8 EUR
+Tender deadline: 2026-05-05+02:00
+Procedure identifier: b1e1d0c5-599e-40e5-993d-ff555c0d83a8
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 400 m³ Abbruch; ca. 1.500m³ Erdarbeiten, ca. 18.000 m² Stahlbeton- Wände und Decken, ca. 6.500 m² Abdichtung, ca. 5000 m² Perimeterdämmung, Sanierung von ca. 1.200 m² Fundamentmauerwerk; Neuordnung der Grundstücksentwässerungsanlage: Errichtung einer Füllkörperrigole V rd. 55 m³ mit 2 FT-Zulauf-/-Revisionsbauwerken, einer Regenwasserzisterne 30 m³, einer Sedimentationsanlage, einem Reinigungsschacht, Entwässerungskanälen PP DN 110 DN 315 und Revisions-/Kontrollschächten DN 600 DN 1000 auszuführen. Errichtung Trinkwasserleitungen bis DN 50 und Kabelzugsystem bis DN 160 mit Schächten. Einschl. Erdarbeiten ohne Oberflächenabbruch/-wiederherstellung.ca. 2.000 lfm erdverlegte Ver- und Entsorgungsleitungen. Die Ausführung erfolgt abschnitts-/baufeldweise Die Arbeiten sind unter Beachtung/unter Nachweis TRGS 521 und DGUV 101-004 auszuführen Kampfmittelräumung sind unter Beachtung/unter Nachweis Erlaubnis gemäß § 7 SprengG und Befähigungsschein nach § 20 SprengG auszuführen
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+ca. 400 m³ Abbruch; ca. 1.500m³ Erdarbeiten, ca. 18.000 m² Stahlbeton- Wände und Decken, ca. 6.500 m² Abdichtung, ca. 5000 m² Perimeterdämmung, Sanierung von ca. 1.200 m² Fundamentmauerwerk; Neuordnung der Grundstücksentwässerungsanlage: Errichtung einer Füllkörperrigole V rd. 55 m³ mit 2 FT-Zulauf-/-Revisionsbauwerken, einer Regenwasserzisterne 30 m³, einer Sedimentationsanlage, einem Reinigungsschacht, Entwässerungskanälen PP DN 110 DN 315 und Revisions-/Kontrollschächten DN 600 DN 1000 auszuführen. Errichtung Trinkwasserleitungen bis DN 50 und Kabelzugsystem bis DN 160 mit Schächten. Einschl. Erdarbeiten ohne Oberflächenabbruch/-wiederherstellung.ca. 2.000 lfm erdverlegte Ver- und Entsorgungsleitungen. Die Ausführung erfolgt abschnitts-/baufeldweise Die Arbeiten sind unter Beachtung/unter Nachweis TRGS 521 und DGUV 101-004 auszuführen Kampfmittelräumung sind unter Beachtung/unter Nachweis Erlaubnis gemäß § 7 SprengG und Befähigungsschein nach § 20 SprengG auszuführen

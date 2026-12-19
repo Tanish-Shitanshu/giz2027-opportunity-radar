@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 670517-2026
+Notice type: can-standard
+Publication date: 2026-09-29+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – A 49, ENB UF L 3221 - Los 1 Strecken- und Ingenieurbau, Fahrbahnausstattung
+Notice title [ENG]: Germany – Motorway construction works – A 49, ENB UF L 3221 - Los 1 Strecken- und Ingenieurbau, Fahrbahnausstattung
+Procedure title [DEU]: A 49, ENB UF L 3221 - Los 1 Strecken- und Ingenieurbau, Fahrbahnausstattung
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Nordwest
+Winner [DEU]: STRABAG GmbH
+CPV: 45233110
+Place of performance (NUTS): DE735
+Procedure type: open
+Contract nature: works
+Procedure identifier: b8eb4ef2-922b-459c-add1-e53c61fb7e73
+Official language: DEU
+
+Procedure description [DEU]:
+A 49, ENB UF L 3221 - Los 1 Strecken- und Ingenieurbau, Fahrbahnausstattung
+Lot title [DEU]: A 49, ENB UF L 3221 - Los 1 Strecken- und Ingenieurbau, Fahrbahnausstattung
+
+Lot description [DEU]:
+ca. 7.180 m2 Oberbodenarbeiten ca. 960 m3 Boden aufnehmen; ca.3.200 m2 Verfestigung herstellen ca. 2.000 m3 Asphaltaufbruch; ca. 2.100 m3 Schichten ohne Bindemittel aufnehmen; ca. 2.200 m3 Frostschutzschicht herstellen; ca. 4.700 m2 Asphalttrag-, binder- und deckschicht herstellen; ca. 460 m Entwässerungsleitungen abbrechen ca. 985 m Entwässerungsleitungen herstellen ca. 1.340 m2 Asphalt fräsen, ca. 1.340 m2 Asphaltdeckschicht herstellen ca. 3.400 m3 Erdarbeiten Baugrube; ca.3.100 m3 verdichtungsfähigen Boden liefern und einbauen; ca. 310 m Bohrpfahlgründung (d = 1,50 m); ca. 30 m Bohrpfahlgründung (d = 0,70 m); ca. 110 m2 Verbauarbeiten; ca. 75 m Anker herstellen; ca. 255 t Stahlbauteile abbrechen; ca. 1.950 m3 Betonabbruch; ca. 1.150 m3 Beton- und Stahlbetonarbeiten; ca. 230 m Stahlbeton-Fertigteile; ca. 340 t Betonstahl- und Spannstahlarbeiten; 1 Bauwerk Instand setzen ca. 240 m2 LSW-Elemente abbrechen; ca. 6 t LSW-Stahlpfosten abbrechen ca. 865 m Fahrzeugrückhaltesysteme aus Beton abbrechen ca. 6.900 m endgültige Markierung

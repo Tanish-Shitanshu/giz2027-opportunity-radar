@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 114049-2026
+Notice type: cn-standard
+Publication date: 2026-02-18+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Faltwand
+Notice title [ENG]: Germany – Building construction work – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Faltwand
+Procedure title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Faltwand
+Buyer [DEU]: Landkreis Regen
+CPV: 45210000, 45421141
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-20+01:00
+Procedure identifier: 651f2cf1-111d-469a-b0f9-cdd8f9b9cd5f
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudeabmessungen: Hauptgebäude Schule: bestehend aus UG, EG, 1.OG und 2.OG L/B ca. 103 m x 87,5 m, Höhe bis ca. 17 m Nebengebäude Metall: bestehend aus UG L/B ca. 18,5 m x 7,8 m, Höhe bis ca. 5 m Nebengebäude Müll- u. Fahrradunterstelle: bestehend aus EG L/B ca. 17,1 m x 5,2 m, Höhe bis ca. 3,5 m Heizgebäude: bestehend aus 1. UG und 2. UG L/B ca. 16,75 m x 7,0 m, Höhe bis ca. 8,5 m Nebengebäude Holz/Bau: bestehend aus EG L/B ca. 23,15 m x 7,35 m, Höhe bis ca. 5,5 m Baubeschreibung: Rohbau: Untergeschoss, Treppenhauskerne und Zentralbereich/Aula aus Stahlbeton, teilweise Sichtbeton, restliche Außen- und Innenwände in Holzbauweise, Innenwände teilweise aus GKB, Decken in Holz-Beton-Verbunddecken Fassaden: Holzverschalung mit dahinterliegender Wärmedämmung Dachkonstruktion: Flachdach, teilweise begrünt Fenster- und Außentüren: - Metallkonstruktion - Holz-Alu-Konstruktion Sonnenschutz: Raffstore Abgehängte Decken: aus GK-Bauplatten, teilweise als GK-Lochdecken bzw. Holz-Akustikdecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: Zementestrich und Beläge aus Kautschuk, Parkett und Fliesen mit Fußbodenheizung Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Faltwand
+
+Lot description [DEU]:
+Faltwand: 1 Stk. Faltwand Abmessung: 8092/3000 mm

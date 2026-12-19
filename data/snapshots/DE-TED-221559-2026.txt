@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 221559-2026
+Notice type: can-standard
+Publication date: 2026-03-31+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Erweiterter Rohbau
+Procedure title [DEU]: Erweiterter Rohbau
+Buyer [DEU]: Stiftung Bürgerhaus Wilhelmsburg
+CPV: 45223220, 45223200, 45223000, 45262300, 45262520, 45262522, 45262500, 45261400
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Procedure identifier: 6c80cc44-06b2-42bf-beb6-40c115635244
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bürgerhaus Wilhelmsburg, ein zentraler kultureller Treffpunkt im Stadtteil Wilhelmsburg, soll einer umfassenden Teilmodernisierung unterzogen werden. Ziel der Maßnahmen ist die Erneuerung und Anpassung wesentlicher Gebäudekomponenten an den aktuellen Stand der Technik und Sicherheit. Im Rahmen der Modernisierung sind unter anderem folgende Komponenten des erweiterten Rohbaus umzusetzen: 01 Baustelleneinrichtung 01.01 Baustelleneinrichtung erweiterter Rohbau 01.02 Provisorische Trennwände 02 Mauerarbeiten 02.01 Vorbereitende Maßnahmen (ua.: Erstellung eines Abbruchkonzeptes inkl. Terminplan) 02.02 M1 Lüftungszentrale (u.a.: erweitern bestehender Wanddurchbrüche, Trennschnitt zum genauen Wandabbruch, Innenwandmauerwerk abbrechen, Leibungen beimauern) 02.03 M2 Sanierung NSHV Trafo (u.a.: Schließen Türöffnung Trafo mit Sichtmauerwerk, Herstellen Türdurchbruch, Herstellen T30 RS Tür) 02.04 M9 Windfang - Wasserseite (u.a.: Innendämmung für Außenwand, Deckendämmung Unterseite Aussentreppe) 02.05 M10A+B Flächentausch (u.a.: Herstellen Türdurchbruch, Trennschnitt zum genauen Wandabbruch, Leibungen beimauern, Schließen Türöffnungen, Sturzauflager herstellen) 03 Beton- und Stahlbetonarbeiten 03.01 M1 Lüftungsanlage (u.a.: Sicherungsmaßnahmen, Abfangungen für Statik, Herstellen Durchbruch in tragender STB - Außenwand, Herstellen Dachdurchdringungen für Lüftungshauben) 03.02 M10 Flächenumstrukturierung (u.a.: Estrichschnitte, Kernbohrung) 03.03 M9 Windfang - Wasserseite (u.a.: Stahlbetondecke über neuen Windfang aus bewehrtem Beton, Schalung der Deckenplatte, Leichtbau Attika aus System Overtec, Kleineisenteile) 04 Putz- und Stuckarbeiten 04.01 Vorbereitende Arbeiten (u.a.: Prüfung Untergrund, Festlegung des Umfangs der Putzarbeiten, Vorbereitung: Reinigen des Untergrundes) 04.02 Putzarbeiten (u.a.: Kalkzementputz, 2-lagig, auf Innenwänden, inkl. Untergrundvorbereitung, Putzausbesserung, Trennschnitt in Kalkzementputzflächen) 05 Abdichtungsarbeiten 05.01 M9 Abdichtung Windfang - Wasserseite (u.a.: Untergrund reinigen, Voranstrich STB-Sohlplatte und STB-Decke) 06 Sonstiges 06.01 Sonstiges 06.02 Stundenlohnarbeiten
+Lot title [DEU]: Erweiterter Rohbau
+
+Lot description [DEU]:
+Weitere Informationen entnehmen Sie bitte den Vergabeunterlagen.

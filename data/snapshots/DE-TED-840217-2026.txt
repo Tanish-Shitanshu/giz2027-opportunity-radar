@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 840217-2026
+Notice type: cn-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Tunnel – Tunnel Wiener Platz_Los 1 Techn. Ausrüstung
+Notice title [ENG]: Germany – Construction work for tunnels – Tunnel Wiener Platz_Los 1 Techn. Ausrüstung
+Procedure title [DEU]: Tunnel Wiener Platz_Los 1 Techn. Ausrüstung
+Buyer [DEU]: Landeshauptstadt Dresden, Straßen- und Tiefbauamt
+CPV: 45221240, 45311000, 45312100, 45316210, 45331210, 45315100, 45314000, 45316000, 45233223
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 15980636.2 EUR
+Estimated value: 15980636.2 EUR
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 3aece83a-f4a4-4b0f-8e38-b745b7bfc4db
+Official language: DEU
+
+Procedure description [DEU]:
+2026-66-00044 B0228 Tunnel Wiener Platz in Dresden - Haupttunnel und Nordumfahrung Los 1 Erneuerung der Technischen Ausrüstung
+Lot title [DEU]: Tunnel Wiener Platz_Los 1 Techn. Ausrüstung
+
+Lot description [DEU]:
+Rückbau: 24 m³ Stahlbetonwände, 43m³ Füllbeton 15 m Wandflächen 24 m³ Notgehweg bewehrt 8.000 m² Asphaltschichten ausbauen 3 Lagen 1.560 m² Fahrbahnabdichtung aufnehmen Neubau: 75 m³ bewehrter Beton 108 m³ Füllbeton 35 St Erneuerung Kabelzugschächte 308 m³ Bettungsmaterial 2.000 m Kabelschutzrohre 185 m² Notgehweg in Ortbeton 4.600 m² Chloridbereiche 4.600 m² Oberflächenschutz; 2.730 m Betonstahl freilegen und beschichten 4.600 m² Kratzspachtelung und Beschichtung OS-DII 8000 m² Asphaltschichten neu einbauen, 3 Lagen 1.560 m² Fahrbahnabdichtung herstellen Ausrüstung: 129 St Adaptationsbeleuchtung 82 St Durchfahrtsbeleuchtung 64 St Fluchtweghinweisleuchten 124 St aktive Leiteinrichtungen 12 St Notrufhinweisleuchten 1 St 20-kV-Mittelspannungsanlage 1 St USV-Anlage, 120 kVA 10.765 m Kabelrinne Edelstahl im Tunnel 235.000 m Kabel und Leitungen 27 St Standverteiler 19 Zoll 36 St Lautsprecher 1 St Brandmeldezentrale 1.400 m Sensorkabel 46 St Kameras 20 St IP-Notrufsprechstellen 3 St Notrufsäulen 1 St Tetra BOS Anlage, DAB und UKW 49 St LED-WVZ 20 St Lichtsignalanlagen, 2-feldig 3 St LED-Textzeilen Portal 6 St WVZ-Prismenwender 63 St Dauerlichtzeichen 4 St Sperrschranken 13 St Erneuerung Bestand Strahlventilatoren 8 St Strahlventilatoren 1.100 m Löschwasserleitung 38 St Interfacemodule 1 St Raumlufttechnisches Zentralgerät 1 St Kälteanlage

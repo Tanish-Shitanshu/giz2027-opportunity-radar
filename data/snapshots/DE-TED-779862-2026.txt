@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 779862-2026
+Notice type: can-standard
+Publication date: 2026-11-10+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten
+Procedure title [DEU]: Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten
+Buyer [DEU]: Stadt Lüdinghausen
+Winner [DEU]: Altenbockum Bau Gesellschaft mbH
+CPV: 45000000, 45214210, 45223220, 45112000, 45231300, 45262500, 45261420, 45262521, 45262310, 45262100
+Place of performance (NUTS): DEA35
+Procedure type: open
+Contract nature: works
+Total value: 1305729 EUR
+Result value: 1305729 EUR
+Procedure identifier: cadb4727-5f1d-4275-b8c0-99f498cf5c03
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten bestehend aus Erdarbeiten, Grundleitungsverlegung, Mauerwerkarbeiten, Stahlbeton- und Verblendarbeiten.
+Lot title [DEU]: Erweiterung OGS Mensa der Ostwallschule in Lüdinghausen - Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten bestehend aus Erdarbeiten, Grundleitungsverlegungen, Mauerwerksarbeiten, Stahlbeton und Verblendarbeiten - Baustelleneinrichtung - ME: Psch. - Masse: ~ 1,00 - Planum erstellen - ME: qm. - Masse: ~ 1100,00 - Aufnahme & Entsorgung Bodenaushub, Z2 - ME: cbm - Masse: ~ 103,00 - Verlegung Grundleitungen, DN110-200 - ME: lfdm - Masse: ~ 250,00 - Verarbeitung Ortbeton - ME: cbm - Masse: ~ 485,00 - Verarbeitung Betonstahl - ME: to - Masse: ~ 70,00 - Erstellung Mauerwerk, diverse Wandstärken - ME:qm - Masse: ~ 1450,00 - Erstellung Verblendmauerwerk - ME:qm - Masse: ~ 1000,00

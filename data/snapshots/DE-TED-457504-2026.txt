@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 457504-2026
+Notice type: cn-standard
+Publication date: 2026-07-03+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Mehrfamilienhäuser Wieslocher Straße, Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Mehrfamilienhäuser Wieslocher Straße, Rohbauarbeiten
+Procedure title [DEU]: Neubau Mehrfamilienhäuser Wieslocher Straße, Rohbauarbeiten
+Buyer [DEU]: Stadt Walldorf
+CPV: 45223220
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-07+02:00
+Procedure identifier: a6092f62-782f-44ae-894c-8c58e9e987bf
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau Mehrfamilienhäuser Wieslocher Straße, Rohbauarbeiten
+
+Lot description [DEU]:
+- ca. 350 m³ Ortbeton Bodenplatte, - ca. 30 m³ Ortbeton Tiefgaragenwände - ca. 200 m³ Ortbeton der Treppenhauskerne, vier Treppenhäuser mit Aufzugschacht und Fertigteiltreppenläufen für fünf Geschosse - ca. 809 m³ Ortbeton Deckenplatten über Keller, Tiefgarage und Zufahrtsrampen - Entwässerungskanalarbeiten für Regenwasser (ca. 215 m), Schmutzwasser (ca. 100 m) und Drainage (ca. 365 m) - Fundamenterder ca. 750 m

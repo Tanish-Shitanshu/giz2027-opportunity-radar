@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 643346-2026
+Notice type: pin-only
+Publication date: 2026-09-18+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ertüchtigung Kläranlage 2026 - Elektro- und MSR-Technik
+Notice title [ENG]: Germany – Construction work – Ertüchtigung Kläranlage 2026 - Elektro- und MSR-Technik
+Procedure title [DEU]: Ertüchtigung Kläranlage 2026 - Elektro- und MSR-Technik
+Buyer [DEU]: Stadt Gunzenhausen
+CPV: 45000000
+Place of performance (NUTS): DE25C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Elektro- und MSR-Technik

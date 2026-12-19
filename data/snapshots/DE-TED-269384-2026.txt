@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 269384-2026
+Notice type: cn-standard
+Publication date: 2026-04-20+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – BL3.3 Abbruch Bestandsbauwerk BW603
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – BL3.3 Abbruch Bestandsbauwerk BW603
+Procedure title [DEU]: BL3.3 Abbruch Bestandsbauwerk BW603
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45111000, 45233124
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-12+02:00
+Procedure identifier: 3e220b47-5fd0-4cf6-9ab9-682491b6957c
+Official language: DEU
+
+Procedure description [DEU]:
+BL3.3 Abbruch Bestandsbauwerk BW603
+Lot title [DEU]: BL3.3 Abbruch Bestandsbauwerk BW603
+
+Lot description [DEU]:
+Rückbau des Bestandsbauwerks der Rader Hochbrücke (BW603) sowie der Widerlager und Pfeiler (Land und Wasser) und deren Fundamente. • Technische Bearbeitung (u.a. Entsorgungs- und Logistikkonzept, Standsicherungsnachweise, Ausführungszeichnungen, Sprengkonzept) • Beweissicherung • Verkehrssicherung Wasserstraßen • ca. 6.000m SE aus Stahl abbauen • ca. 35.000m2 Abdichtung aufnehmen • ca. 35.000m2 Asphaltdecke aufnehmen • ca. 8.500m3 Beton abbrechen

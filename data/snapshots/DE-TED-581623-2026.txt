@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 581623-2026
+Notice type: cn-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulgebäude – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Verkehrswegebauarbeiten Bereiche 1 und 2
+Notice title [ENG]: Germany – Construction work for school buildings – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Verkehrswegebauarbeiten Bereiche 1 und 2
+Procedure title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Verkehrswegebauarbeiten Bereiche 1 und 2
+Buyer [DEU]: Landkreis Regen
+CPV: 45214200, 45210000, 45236000, 45000000
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-23+02:00
+Procedure identifier: aad5ac88-e5a5-45eb-85e5-b20455424edd
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudeabmessungen: Hauptgebäude Schule: bestehend aus UG, EG, 1.OG und 2.OG L/B ca. 103 m x 87,5 m, Höhe bis ca. 17 m Nebengebäude Metall: bestehend aus UG L/B ca. 18,5 m x 7,8 m, Höhe bis ca. 5 m Nebengebäude Müll- u. Fahrradunterstelle: bestehend aus EG L/B ca. 17,1 m x 5,2 m, Höhe bis ca. 3,5 m Heizgebäude: bestehend aus 1. UG und 2. UG L/B ca. 16,75 m x 7,0 m, Höhe bis ca. 8,5 m Nebengebäude Holz/Bau: bestehend aus EG L/B ca. 23,15 m x 7,35 m, Höhe bis ca. 5,5 m Baubeschreibung: Rohbau: Untergeschoss, Treppenhauskerne und Zentralbereich/Aula aus Stahlbeton, teilweise Sichtbeton, restliche Außen- und Innenwände in Holzbauweise, Innenwände teilweise aus GKB, Decken in Holz-Beton-Verbunddecken Fassaden: Holzverschalung mit dahinterliegender Wärmedämmung Dachkonstruktion: Flachdach, teilweise begrünt Fenster- und Außentüren: - Metallkonstruktion - Holz-Alu-Konstruktion Sonnenschutz: Raffstore Abgehängte Decken: aus GK-Bauplatten, teilweise als GK-Lochdecken bzw. Holz-Akustikdecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: Zementestrich und Beläge aus Kautschuk, Parkett und Fliesen mit Fußbodenheizung Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Verkehrswegebauarbeiten Bereiche 1 und 2
+
+Lot description [DEU]:
+Verkehrswegebauarbeiten Bereiche 1 und 2: - 605 m³ Oberboden liefern und andecken - 1.200 m³ Boden lösen und entsorgen - 7.275 m³ Erdplanum - 605 m³ Leitungsgraben - 500 m Sickerleitung - 170 m Entwässerungsleitung DN 100-200 - 22 Stück Straßenablauf - 136 m Entwässerungsrinne - 193 m Leibungsrinne - 24 Stück Schotabdeckungen D 400 - 4.000 m³ Frostschutzschicht - 2.224 m³ Asphalttragschicht - 280 m³ Dränbetontragschicht - 2.224 m³ Asphaltdeckschicht - 627 m³ PU-Asphalt - 889 m³ Beton-Rasenfugenpflaster - 2.800 m³ Granit-Kleinsteinpflaster - 300 m Granitstufen in Außentreppe - 1.357 m Einfassung aus Beton und Granit - 306 m³ Stb-Bodenplatte D = 25 cm - 18 m³ Stb-Fundamente - 130 Stück Sitzbeton-Sitzblöcke

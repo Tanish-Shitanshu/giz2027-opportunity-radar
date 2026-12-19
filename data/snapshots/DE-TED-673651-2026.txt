@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 673651-2026
+Notice type: cn-standard
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Rohbauarbeiten - Umbau Kläranlage BA 1
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Rohbauarbeiten - Umbau Kläranlage BA 1
+Procedure title [DEU]: Rohbauarbeiten - Umbau Kläranlage BA 1
+Buyer [DEU]: Stadtwerke Schramberg Eigenbetrieb Abwasserbehandlung e.K.
+CPV: 45200000, 45110000, 45232420, 45210000, 45262300, 45262330, 45112000, 45252000
+Place of performance (NUTS): DE135
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-18+01:00
+Procedure identifier: 09327e1f-74a1-40fa-ad99-72780e614116
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadtwerke Schramberg Eigenbetrieb e.K erweitert die Kläranlage Schramberg. Die Erweiterung der Anlage erfolgt auf dem bestehenden Kläranlagengelände.
+Lot title [DEU]: Rohbauarbeiten - Umbau Kläranlage BA 1
+
+Lot description [DEU]:
+Ungefähre Hauptmassen: - ca. 700 m³ Bodenaushub Baugrube - ca. 500 m³ Bodenaushub Rohr- und Kabelgräben - 1 Stück Geröllfang - ca. 80 m Rohrleitungen HDPE da 900 SDR 17 - ca. 30 m Rohrleitung Stahlbeton DN 800 - ca. 200 m³ Stahlbetonarbeiten - ca. 30 t Betonstahl. Bewehrung liefern, einbauen - ca. 230 m² Asphaltarbeiten, Straßen- und Wegebau - Kleinleitungen - stellenweise Betonsanierung (Hochdruckwasserstrahlen) - Abbruch- & Demontagearbeiten (bestehendes Rechengebäude, 4 GFK-Behälter, etc.)

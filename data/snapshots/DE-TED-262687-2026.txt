@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 262687-2026
+Notice type: cn-standard
+Publication date: 2026-04-17+02:00
+Notice title [DEU]: Deutschland – Bau von Fernstraßen – Ersatzneubau UF Lahn und DB und Strassenstützwand Gräveneck
+Notice title [ENG]: Germany – Trunk road construction work – Ersatzneubau UF Lahn und DB und Strassenstützwand Gräveneck
+Procedure title [DEU]: Ersatzneubau UF Lahn und DB und Strassenstützwand Gräveneck
+Buyer [DEU]: Hessen Mobil, Straßen- und Verkehrsmanagement, Dillenburg
+CPV: 45233124
+Place of performance (NUTS): DE722, DE714
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-29+02:00
+Procedure identifier: 3afa6034-1317-429c-8c98-193e73dd4ae1
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau der UF Lahn und DB und Neubau einer Strassenstützwand
+Lot title [DEU]: Bauwerk Brücke + SSW
+Lot title [DEU]: Verkehrssicherung
+
+Lot description [DEU]:
+Brücke : ca. 6500 m³ Erdabeiten ca. 1200 m³ Stahlbeton, ca. 500 t Stahl für Hohlkästen incl. Beschichtung Stützwand : ca. 450 m³ Stahlbeton 450m Mikrofähle, 560m Bohrpfähle
+
+Lot description [DEU]:
+Strassensperrung und Umleitungsstrecke für die Bauzeit beschildern und unterhalten

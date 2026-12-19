@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 486650-2026
+Notice type: can-standard
+Publication date: 2026-07-14+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Rohbauarbeiten (26-0058_B)
+Notice title [ENG]: Germany – Structural shell work – DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Rohbauarbeiten (26-0058_B)
+Procedure title [DEU]: DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Rohbauarbeiten (26-0058_B)
+Buyer [DEU]: Deutsches Zentrum für Luft- und Raumfahrt e. V.
+Winner [DEU]: NYLA NEU & REKO BAU Gesellschaft mbH
+CPV: 45223220
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Total value: 111460.85 EUR
+Result value: 111460.85 EUR
+Estimated value: 101784.52 EUR
+Procedure identifier: fea0c0aa-8a76-48d9-9e0e-04b6780b8c00
+Official language: DEU
+
+Procedure description [DEU]:
+Das Deutsche Zentrum für Luft- und Raumfahrt (DLR) beabsichtigt am Standort Zittau mit dem Neubau des Instituts DI für CO2-arme Industrieprozesse seine Kompetenzen in der Energieforschung zu erweitern. Der Neubau der ZiRa Pilotanlage dient der Entwicklung von emissionsreduzierten Industrie- und Kraftwerksprozessen.
+Lot title [DEU]: DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Rohbauarbeiten (26-0058_B)
+
+Lot description [DEU]:
+Errichtung eines Transporter- und Fahrradunterstandes: 13 m³ Ortbeton für Frostschützen; 209 m² Ortbeton Sauberkeitssicht; 209 m² Ortbeton Bodenplatte; 160 m² Sichtbetonwände SB2; 360 m² Trägerschalung; 22,5 t Betonstabstahl B500A, Lieferung und Montage der Blitzschutzeinrichtung Ausführungszeitraum: voraussichtlich Juni 2026 – August 2026

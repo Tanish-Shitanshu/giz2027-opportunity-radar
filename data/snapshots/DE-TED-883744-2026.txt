@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883744-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Fernmeldeanlagen – Stark-/Niederspannungsanlagen
+Notice title [ENG]: Germany – Installation of telecommunications equipment – Stark-/Niederspannungsanlagen
+Procedure title [DEU]: Stark-/Niederspannungsanlagen
+Buyer [DEU]: Stark-/Niederspannungsanlagen
+CPV: 45314000, 31321210, 31625200, 31520000, 31524120, 32424000, 31213000, 31216000, 31300000, 45312100, 45311200
+Place of performance (NUTS): DE922
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: 95974ec4-96a0-4516-904e-82cfc5256f79
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadtwerke EVB Huntetal Freizeit GmbH beabsichtigen auf dem Gelände des aktuellen Freibades den Neubau eines Allwetterbades. Der Standort des Bauprojektes befindet sich an folgender Adresse: Postdamm 9 in 49356 Diepholz (Direkt am Müntepark).
+Lot title [DEU]: Stark-/Niederspannungsanlagen
+
+Lot description [DEU]:
+Installation von Starkstrom- und fernmeldetechnischen Anlagen 1 St Niederspannungshauptverteilung 7 St Unterverteilungen als Standschränke 1 St. Sicherheitsbeleuchtungsanlage mit ca. 60 Rettungszeichen und 90 Bereitschaftsleuchten 1 St. Brandmeldeanlage mit ca. 180 Meldern 1 St. Sprachalarmierungsanlage mit ca. 100 Lautsprechern Ca. 60.000m Kabel und Leitungen Starkstrom Ca. 35.000m Kabel und Leitungen Fernmeldetechnik ...

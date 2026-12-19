@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 230910-2026
+Notice type: cn-standard
+Publication date: 2026-04-03+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Kläranlage Treis - Los II-3.VE - Baukonstruktion Faulung, Leitungsbau, Außenanlagen
+Notice title [ENG]: Germany – Construction work – Kläranlage Treis - Los II-3.VE - Baukonstruktion Faulung, Leitungsbau, Außenanlagen
+Procedure title [DEU]: Kläranlage Treis - Los II-3.VE - Baukonstruktion Faulung, Leitungsbau, Außenanlagen
+Buyer [DEU]: Verbandsgemeinde Cochem - Abwasserwerk
+CPV: 45000000, 45231300, 45232400, 45233120
+Place of performance (NUTS): DEB1C
+Procedure type: open
+Contract nature: works
+Total value: 2255573.75 EUR
+Estimated value: 2255573.75 EUR
+Tender deadline: 2026-05-12+02:00
+Procedure identifier: e8321563-72dd-450c-bea9-0acde8e15cf2
+Official language: DEU
+
+Procedure description [DEU]:
+Das Abwasserwerk der Verbandsgemeinde Cochem plant den Umbau und die Erweiterung der Kläranlage Treis. Bei den ausgeschriebenen Leistungen handelt es sich um die Errichtung der Faulbehälter inkl. Gasspeicher, des Vorklärbeckens sowie dem Leitungsbau und dem Herstellen der Außenanlagen.
+Lot title [DEU]: Kläranlage Treis - Los II-3.VE - Baukonstruktion Faulung, Leitungsbau, Außenanlagen
+
+Lot description [DEU]:
+Sanierung und Optimierung der Kläranlage Treis Los II-3.VE - Baukonstruktion Faulung, Leitungsbau, Außenanlagen Leitungsbau - rd. 750 m³ Erdaushub und Abfuhr bis BM-0* - rd. 500 m³ Rohrummantelung - rd. 125 m PE 100-RC-Druckrohre DA 560-630 - rd. 675 m PE 100-RC-Druckrohre DA 32 -160 - rd. 800 m Leerrohr DN 110 - rd. 5 St SB-Fertigschächte L.W. 1,00 m Bauwerke - rd. 2.265 m³ Erdaushub und Abfuhr bis BM-0* - rd. 2.420 m³ Stahlbeton Außenanlagen - rd. 850 m³ Erdaushub und Abfuhr bis BM-0* - rd. 450 m³ Bodenverbesserung 0/60 bis 0/120 - rd. 600 m³ Frostschutzmaterial - rd. 875 m² bit. Tragschicht AC 32 DN14 cm stark - rd. 1.025 m² bit. Decke AC11 DN 4 cm stark - rd. 450 m² VB-Pflaster 10 cm stark

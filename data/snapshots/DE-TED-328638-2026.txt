@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 328638-2026
+Notice type: cn-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Neubau Historisches Rathaus Gronau - Schlosserarbeiten
+Notice title [ENG]: Germany – Painting work of buildings – Neubau Historisches Rathaus Gronau - Schlosserarbeiten
+Procedure title [DEU]: Neubau Historisches Rathaus Gronau - Schlosserarbeiten
+Buyer [DEU]: Stadt Gronau (Westf.)
+CPV: 45442110, 45262670, 45421100, 44212200, 45246400
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Estimated value: 0.01 EUR
+Tender deadline: 2026-06-16+02:00
+Procedure identifier: 5d32b888-3a29-498b-b613-1f78c175c6aa
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäude Außenwände Die Tragkonstruktion der Gebäudeteile wird als Stahlbetonskelettbau mit Klinkervorsatzschale erstellt. Der Außenwandaufbau erfolgt mehrschichtig in Abfolge Stahlbeton, Dicke gemäß statischer Erforder- nis, Dämmmaterial gemäß Anforderungen der EnEV und Vormauerschale in Ziegelmauerwerk. Profi- lierungen erfolgen durch Vor- oder Rücksprünge im Ziegelverband und als vorgefertigte eingefärbte Sichtbetonelemente in Sandsteinoptik oder ggf. aus Naturstein. Die Innenseiten der Außenwände er- halten einen Gipsputz. Die Fenster des Gebäudes werden teilweise als Elementfenster mit Fest- und Flügelelementen und als Alu-Pfostenriegelkonstruktion mit Wärmeschutzverglasung ausgeführt. Der Sonnenschutz auf der Ost-, West- und Südseite des Gebäudes erfolgt in Teilbereichen mit mittels außenliegender, verdeckt ange- ordneter Aluminiumraffstores, bzw. mit Folierungen. Die nach Norden orientierten Räume erhalten einen innenliegenden Blendschutz. Innenwände Tragende Innenwände werden gemäß statischer Erfordernis in Stahlbeton erstellt mit einem Gipsputz belegt und gestrichen. Nichttragende Trennwände zwischen den Büroräumen werden als doppelt beplanktes Gipskartonständerwerk ausgeführt. Die Innentüren sollen als raumhohe Holztürelemente mit den jeweils erforderlichen Brandschutz- und Schallschutzanforderungen ausgeführt werden. Die Gebäude A - D werden jeweils durch Wände in Bauart Brandwand voneinander getrennt. Die Geländer der Treppenhäuser werden in Stahlkonstruktionen erstellt, die Handläufe in Holz unter Berücksichtigung der Anforderungen der Unfallkasse. Decken Die Geschossdecken sind als Flachdecken mit einer inneren Stützenreihe, unterzugsfrei aus Flexibilitätsgründen vorgesehen, Dicke gemäß statischer Erfordernis. Die Decken in den Büroräumen werden als schallabsorbierende Heizdecken mit Deckenrandfries ausgeführt. Sonstige Abhangdecken sind entweder mit einer glatten oder gelochten GK-Oberfläche je nach raumakustischen Anforderun- gen vorgesehen. Der Fußbodenaufbau besteht aus einer Ausgleichsschicht gemäß Anforderung der DIN 18353, Tritt- schalldämmung, Estrich und dem Belag, Teilbereiche erhalten ein Fußboden-Heizungssystem. Im Erdgeschoss ist größtenteils ein Belag aus Natursteinplatten vorgesehen, der Sozialraum soll ggf. mit einem Holzparkett ausgelegt werden. In den Büroräumen soll ein noch zu bemusternder Teppich- boden oder ein PVC- Belag verlegt werden. Alle übrigen Räume erhalten Böden gemäß der jeweiligen spezifischen Anforderung, z. B. Fliesen. Dächer Die Tragkonstruktion der unterschiedlich geneigten Satteldächer besteht aus einer Stahlträger- Konstruktion gemäß Tragwerksplanung mit dem wärmedämmtechnisch erforderlichen Schichtaufbau und einer Eindeckung mit Tonflachziegeln. Alle geneigten Dachflächen sollen großflächig mit PV- Paneelen zum Eigenstromverbrauch belegt werden. Die Entwässerung erfolgt über außenliegende Dachrinnen und Regenfallrohre. Flachdächer werden bituminös abgedichtet und mit extensiver Begrünung ausgestattet.
+Lot title [DEU]: Neubau Historisches Rathaus Gronau - Schlosserarbeiten
+
+Lot description [DEU]:
+Die Arbeiten umfassen: Lieferung und Einbau von - ca. 105 m Treppengeländer aus Flachstah - ca. 140 m Edelstahlhandlauf - 3 Stk. Stahltüren - 2 Stk. Stahlträger - 2 Stk. Mobiles Aluminium-Hochwasserschutzsystem, außen inkl. 4 Stk. Mittelsäule - 12 Stk. Mobiles Flutschott, innen

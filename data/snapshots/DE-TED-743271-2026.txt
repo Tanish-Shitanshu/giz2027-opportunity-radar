@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 743271-2026
+Notice type: cn-standard
+Publication date: 2026-10-27+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Heizungsarbeiten
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Heizungsarbeiten
+Procedure title [DEU]: Heizungsarbeiten
+Buyer [DEU]: Kreis Schleswig-Flensburg - Der Landrat
+CPV: 45331000
+Place of performance (NUTS): DEF0C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-26+01:00
+Procedure identifier: b1000000-c0de-4000-a000-00d463274634
+Official language: DEU
+
+Procedure description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Heizungsarbeiten: 1. Wärmeerzeuger und Zubehör; 2. Rohrleitungsbau; 3. Wärmedämmung; 4. Heizkörper; 5. Fußbodenheizung; 6. Installation; 7. Estrich- und Bauheizung; 8. Baustelleneinrichtung und Sonstiges; 9. Revisionsunterlagen; 10. Stundenlohnarbeiten; 11. Wartungsvertrag
+Lot title [DEU]: Heizungsarbeiten
+
+Lot description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Heizungsarbeiten: 1. Wärmeerzeuger und Zubehör; 2. Rohrleitungsbau; 3. Wärmedämmung; 4. Heizkörper; 5. Fußbodenheizung; 6. Installation; 7. Estrich- und Bauheizung; 8. Baustelleneinrichtung und Sonstiges; 9. Revisionsunterlagen; 10. Stundenlohnarbeiten; 11. Wartungsvertrag

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00456847
+Notice type: Contract Award
+Notice date: 15-Jul-2026
+Country: India
+Project: P179337 - Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Bid reference: IN-AHIDMS-526519-CW-RFB
+Bid description: Design & Construction of Center of Excellence (CoE) in Nursing, Guwahati, Assam.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179337-Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Loan/Credit/TF Info:IBRD-95700
+Bid/Contract Reference No:IN-AHIDMS-526519-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Design and Construction of Centre of Excellence (CoE) in Nursing, Guwahati, Assam
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/15
+Duration of Contract
+4 Year(s)
+Awarded Bidder(s):
+SHREE GAUTAM CONSTRUCTION CO. (585581)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1376590820.00
+Signed Contract price
+INR 1376590820.00
+[REDACTED]

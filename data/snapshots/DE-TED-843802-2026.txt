@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 843802-2026
+Notice type: can-standard
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – NEW 21 OU Mantel Haidenaabbruecke BW 0 3
+Notice title [ENG]: Germany – Road bridge construction work – NEW 21 OU Mantel Haidenaabbruecke BW 0 3
+Procedure title [DEU]: NEW 21 OU Mantel Haidenaabbruecke BW 0 3
+Buyer [DEU]: Staatliches Bauamt Amberg-Sulzbach
+Winner [DEU]: ARGE New 21 OU Mantel
+CPV: 45221111
+Place of performance (NUTS): DE237
+Procedure type: open
+Contract nature: works
+Total value: 12588476.87 EUR
+Result value: 12588476.87 EUR
+Procedure identifier: 49dd76d6-8210-422d-91c9-a4cdc6347532
+Official language: DEU
+
+Procedure description [DEU]:
+BW 0-3 Brückenneubau. Bau einer Großbrücke in Stahlverbundbauweise. Brückenneubauarbeiten: 3.392,40m² Brückenfläche -Brückenquerschnitt: Zweistegiger Plattenbalken aus geschweißten Stahlholkästen mit Kopfbolzendübel. Die Stahlholkästen werden mit Betonfertigteilplatten als verlorene Schalung belegt und mit 22cm Ortbeton ergänzt. -Breite zwischen der Irritationsschutzwand: 11,00m -Stützweiten: 26,40m + 32,00m + 25,00m + 10 x 22,50m -Gesamtlänge zw. Endauflagern: 308,40m ca. 500 m Bohrpfahlgründung: ø 1,20m, Bohrpfähle zwischen 7,00m-13,00m ca. 4.300,00m² Spundwandverbau verbleibt ca. 800t Konstruktionsstahl der Stahlhohlkästen 12 St Pfeiler 2 St Widerlager Straßenbauarbeiten: ca. 140 m² Asphaltierung
+Lot title [DEU]: NEW 21 OU Mantel Haidenaabbruecke BW 0 3
+
+Lot description [DEU]:
+BW 0-3 Brückenneubau. Bau einer Großbrücke in Stahlverbundbauweise. Brückenneubauarbeiten: 3.392,40m² Brückenfläche -Brückenquerschnitt: Zweistegiger Plattenbalken aus geschweißten Stahlholkästen mit Kopfbolzendübel. Die Stahlholkästen werden mit Betonfertigteilplatten als verlorene Schalung belegt und mit 22cm Ortbeton ergänzt. -Breite zwischen der Irritationsschutzwand: 11,00m -Stützweiten: 26,40m + 32,00m + 25,00m + 10 x 22,50m -Gesamtlänge zw. Endauflagern: 308,40m ca. 500 m Bohrpfahlgründung: ø 1,20m, Bohrpfähle zwischen 7,00m-13,00m ca. 4.300,00m² Spundwandverbau verbleibt ca. 800t Konstruktionsstahl der Stahlhohlkästen 12 St Pfeiler 2 St Widerlager Straßenbauarbeiten: ca. 140 m² Asphaltierung

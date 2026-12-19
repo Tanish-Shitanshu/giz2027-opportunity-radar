@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 785290-2026
+Notice type: cn-standard
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Malerarbeiten
+Notice title [ENG]: Germany – Construction work – Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Malerarbeiten
+Procedure title [DEU]: Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Malerarbeiten
+Buyer [DEU]: Stadt Osnabrück - FD Öffentliche Aufträge
+CPV: 45000000, 45210000, 45214000, 45442100
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-11+01:00
+Procedure identifier: f4d9d753-61ed-417b-b062-82e4acfa9978
+Official language: DEU
+
+Procedure description [DEU]:
+Malerarbeiten
+Lot title [DEU]: Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Malerarbeiten
+
+Lot description [DEU]:
+Gipsspachtelarbeiten Q3 auf Betonfertigteilwänden und Ortbetonwänden, inkl. Vorbereitung ca. 500m2; Flächenarmierung mit Vlieseinlage auf gespachtelten Flächen aus Ortbeton, Betonfertigteilen und Trockenbauwänden, 2.300m2; Beschichtung aus Dispersionsfarbe, Wände 2.300m2, Decken 150m2

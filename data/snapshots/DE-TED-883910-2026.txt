@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883910-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Rohr- und Tiefbauarbeiten Stadterschließung 1.4
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – Rohr- und Tiefbauarbeiten Stadterschließung 1.4
+Procedure title [DEU]: Rohr- und Tiefbauarbeiten Stadterschließung 1.4
+Buyer [DEU]: Westholstein Wärme GmbH
+CPV: 45221250, 44115100
+Place of performance (NUTS): DEF05
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: b1000000-c0de-4000-a000-00d463785132
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Maßnahme ist die Herstellung einer Fernwärmeleitungstrasse einschließlich sämtlicher erforderlicher Tief- und Rohrbauarbeiten zur Anbindung an das bestehende Fernwärmenetz sowie zur Versorgung der angrenzenden Mehrfamilienhäuser. Die Maßnahme umfasst insbesondere: Anbindung an die bestehende Fernwärmeleitung DN 150 im Bereich der Gorch-Fock-Straße, Herstellung der Hausanschlüsse für die im Trassenplan dargestellten Mehrfamilienhäuser. Die Trasse verläuft überwiegend im öffentlichen Straßenbereich der Gorch-Fock-Straße, über die Wurtleutetweute bis in den Bereich der Gerhart-Hauptmann-Straße. Die genaue Trassenführung und die Anschlussbereiche sind dem beigefügten Trassenplan zu entnehmen.
+Lot title [DEU]: Rohr- und Tiefbauarbeiten Stadterschließung 1.4
+
+Lot description [DEU]:
+Die Leitungsverlegung erfolgt ausschließlich in offener Bauweise. Die Leistungen umfassen: Herstellung der Rohrgräben in befestigten und unbefestigten Bereichen, Anschluss an die bestehende Fernwärmeleitung in offener Bauweise, Verlegung der Fernwärmeleitungen gemäß Trassenplanung, Herstellung der erforderlichen Hausanschlüsse. Es kommt ein werkseitig vorgedämmtes Stahlmantelrohrsystem (KMR) zum Einsatz: Rohrdimensionen: DN 25 bis DN 150 gemäß Trassenplan, Dämmstandard: höchste Dämmstufe, Leckwarnsystem: System BRANDES; Lieferung und Einbau des Leckwarnsystems einschließlich der erforderlichen Komponenten und Anschlussarbeiten. Die Ausführung des Leckwarnsystems erfolgt gemäß den Herstellervorgaben und dem zugehörigen Arbeitsschleifenplan. Der entsprechende Arbeitsschleifenplan wird dem Auftragnehmer zur Verfügung gestellt. Ausführung gemäß AGFW-Regelwerk sowie den allgemein anerkannten Regeln der Technik. Die Tiefbauarbeiten umfassen insbesondere: Herstellung der Rohrgräben im offenen Verfahren, Aushub, Zwischenlagerung und Wiedereinbau geeigneter Bodenmaterialien, Verfüllung der Leitungszone mit geeignetem Material, Wiederherstellung sämtlicher Oberflächen (Straßen, Wege, Zufahrten und Grünflächen), Schutz und Sicherung vorhandener Ver- und Entsorgungsleitungen, Abstimmung und Koordination mit den zuständigen Leitungsträgern, Durchführung erforderlicher Bodenuntersuchungen und Bodenanalysen, Fachgerechte Entsorgung nicht wiederverwendbarer Bodenmaterialien gemäß den geltenden Vorschriften

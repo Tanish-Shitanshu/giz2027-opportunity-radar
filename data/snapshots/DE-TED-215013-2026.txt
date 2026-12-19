@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 215013-2026
+Notice type: cn-standard
+Publication date: 2026-03-30+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – 33100356_300-021_Dachabdichtungsarbeiten Neubau Verwaltungsgebäude e.wa riss Netze GmbH
+Notice title [ENG]: Germany – Roof works and other special trade construction works – 33100356_300-021_Dachabdichtungsarbeiten Neubau Verwaltungsgebäude e.wa riss Netze GmbH
+Procedure title [DEU]: 33100356_300-021_Dachabdichtungsarbeiten Neubau Verwaltungsgebäude e.wa riss Netze GmbH
+Buyer [DEU]: e.wa riss Netze GmbH
+CPV: 45260000, 45261410
+Place of performance (NUTS): DE146
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-30+02:00
+Procedure identifier: 030ee05f-9f5f-4ad6-a644-72187c24f6bd
+Official language: DEU
+
+Procedure description [DEU]:
+Dachabdichtungsarbeiten
+Lot title [DEU]: 33100356_300-021_Dachabdichtungsarbeiten Neubau Verwaltungsgebäude e.wa riss Netze GmbH
+
+Lot description [DEU]:
+Die e.wa riss Netze GmbH plant den Bau eines Verwaltungsgebäudes (L/B/H=54m/21m/20m). Hierzu sollen die Dachabdichtungsarbeiten für das Gebäude ausgeschrieben werden. Wesentliche Massen hierzu sind: 1.050 m2 Abdichtung Bodenplatte Stahlbeton, 1.050 m2 Dachabdichtung Stahlbetonflachdach, 150 m2 Dachabdichtung Trapezblech, 1.200 m2 EPS Gefälledämmung, 1.200 m2 extensive Dachbegrünung. .

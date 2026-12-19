@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 791492-2026
+Notice type: cn-standard
+Publication date: 2026-11-13+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Forschungsgebäude – 26A Landschaftsbauarbeiten UR CITO
+Notice title [ENG]: Germany – Construction work for research buildings – 26A Landschaftsbauarbeiten UR CITO
+Procedure title [DEU]: 26A Landschaftsbauarbeiten UR CITO
+Buyer [DEU]: Staatliches Bauamt Regensburg
+CPV: 45214600, 45112000, 45112700
+Place of performance (NUTS): DE232
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-16+01:00
+Procedure identifier: 4bdfd777-ae69-4f25-af3e-f45a1d864359
+Official language: DEU
+
+Procedure description [DEU]:
+Rückbau, Abbruchmaßnahmen sowie Bodenauf- / Abtrag: ca. 300 lfm Rückbau Baumschutzzäune ca. 1.350 cbm Abtragen von Boden und Transport auf anderes Baufeld der Universität Regensburg ca. 8.400 qm Baugrundplanum fur Vegetationsflächen und Verkehrsflächen herstellen, Baugrundverbesserung durch Einfräsen von Kalk und Zement Herstellen von Belagsflächen ca. 2.300 qm Pflasterflächen, Rasenpflasterflächen, Großformatplattenflächen, Asphaltflächen, jeweils einschließlich Randeinfassungen und Entwässerung Herstellen eines Gaselagers ca. 55 qm Bodenplatte aus Ortbeton, bewehrt ca. 20 lfm Winkelstutzmauern ca. 30 lfm Stabgitterzaun Ansaat- und Pflanzarbeiten ca. 5.000 qm Ansaat von Rasen- und Wiesenflächen ca. 25 Stck. Baumpflanzungen ca. 256 Stck. Strauchpflanzungen ca. 100 Stck. Kletterpflanzen
+Lot title [DEU]: Universität Regensburg - Neubau eines Forschungsgebäudes CITO
+
+Lot description [DEU]:
+26A Landschaftsbauarbeiten UR CITO Rückbau, Abbruchmaßnahmen sowie Bodenauf- / Abtrag: ca. 300 lfm Rückbau Baumschutzzäune ca. 1.350 cbm Abtragen von Boden und Transport auf anderes Baufeld der Universität Regensburg ca. 8.400 qm Baugrundplanum fur Vegetationsflächen und Verkehrsflächen herstellen, Baugrundverbesserung durch Einfräsen von Kalk und Zement Herstellen von Belagsflächen ca. 2.300 qm Pflasterflächen, Rasenpflasterflächen, Großformatplattenflächen, Asphaltflächen, jeweils einschließlich Randeinfassungen und Entwässerung Herstellen eines Gaselagers ca. 55 qm Bodenplatte aus Ortbeton, bewehrt ca. 20 lfm Winkelstutzmauern ca. 30 lfm Stabgitterzaun Ansaat- und Pflanzarbeiten ca. 5.000 qm Ansaat von Rasen- und Wiesenflächen ca. 25 Stck. Baumpflanzungen ca. 256 Stck. Strauchpflanzungen ca. 100 Stck. Kletterpflanzen

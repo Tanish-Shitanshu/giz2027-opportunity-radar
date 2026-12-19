@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 356328-2026
+Notice type: cn-standard
+Publication date: 2026-05-26+02:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Neubau Neumarkt; Straßen- und Tiefbau
+Notice title [ENG]: Germany – Concrete work – Neubau Neumarkt; Straßen- und Tiefbau
+Procedure title [DEU]: Neubau Neumarkt; Straßen- und Tiefbau
+Buyer [DEU]: Stadt Osnabrück - FD Öffentliche Aufträge
+CPV: 45262300, 44113810, 45233222
+Place of performance (NUTS): DE944
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: ee03502f-d6d8-4c82-8fc7-4d7b0bd93f3a
+Official language: DEU
+
+Procedure description [DEU]:
+Straßen- und Tiefbauarbeiten
+Lot title [DEU]: Neubau Neumarkt; Straßen- und Tiefbau
+
+Lot description [DEU]:
+Asphalttragschicht ca. 3.700 m2; Betonfläche (Ortbeton) ca. 8.300 m2; Betonfertigteil (Pflasterplatten) ca. 5.600 m2; Oberflächenbearbeitung (Betonflächen) ca. 13.900 m2

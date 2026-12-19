@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 249758-2026
+Notice type: cn-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Ernst-Bergeest-Weg 54 - Gebäudeautomation
+Notice title [ENG]: Germany – Electrical fitting work – Ernst-Bergeest-Weg 54 - Gebäudeautomation
+Procedure title [DEU]: Ernst-Bergeest-Weg 54 - Gebäudeautomation
+Buyer [DEU]: GMH | Gebäudemanagement Hamburg GmbH
+CPV: 45311200, 48921000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 5795000 EUR
+Estimated value: 5795000 EUR
+Tender deadline: 2026-05-12+02:00
+Procedure identifier: 443c5f02-0e91-46cc-853e-16af85dd4034
+Official language: DEU
+
+Procedure description [DEU]:
+Die GMH | Gebäudemanagement Hamburg GmbH ist ein städtisches Unternehmen, welches u.a. für über 50 allgemeinbildende Schulen im Süden Hamburgs (Wilhelmsburg und Harburg) sowie für Gebäude des Hochschul- und Kommunalbaus die Dienstleistungen des Baus, des Betriebes und der Bewirtschaftung wahrnimmt. --------------- Durch den zweigeschossigen Neubau mit einer Größe von ca. 1950 qm BGF am Grundschulstandort Ernst-Bergeest-Weg wird eine Mensa, eine Einfeld-Sporthalle und ein Bewegungsraum mit entsprechenden Nebenräumen hergestellt. Die Mensa ist ausgelegt für 672 Verzehrteilnehmer in drei Schichten je 224 Personen als Vitalküche - Multifunktion. Hieraus ergibt sich auf Grund der erforderlichen Größe die Einordnung der Mensa als Versammlungsstätte. Die Anlieferung erfolgt von Norden über die bestehende Zufahrt in das Untergeschoss, und mit dem Aufzug direkt in den Küchenbereich. Das Untergeschoss wird massiv aus Stahlbeton und Mauerwerk ausgebildet, darüber ein leichteres Obergeschoss mit einer Mischkonstruktion aus massiven Bauelementen und Holzrahmenbau. Die Konstruktion lässt sich auch in den Fassaden ablesen. Auf einem Sockel aus Ziegel wird das Obergeschoss mit einer hinterlüfteten Holzfassade ausgeführt. Das Dach der Mensa und Einfeldsporthalle wird als Holzbinderdach mit Warmdachaufbau ausgeführt. Auf der Dachfläche befindet sich ein Gründach und eine Photovoltaikanlage. Das Dach des Bewegungsraumes wird als Stahlbetonkonstruktion mit Warmdachaufbau ausgeführt. In beiden Dachflächen werden Oberlichter zur Belichtung und Belüftung ausgeführt. --------------- Hier: Gebäudeautomation --------------- Siehe oben
+Lot title [DEU]: Ernst-Bergeest-Weg 54 - Gebäudeautomation
+
+Lot description [DEU]:
+Die GMH | Gebäudemanagement Hamburg GmbH ist ein städtisches Unternehmen, welches u.a. für über 50 allgemeinbildende Schulen im Süden Hamburgs (Wilhelmsburg und Harburg) sowie für Gebäude des Hochschul- und Kommunalbaus die Dienstleistungen des Baus, des Betriebes und der Bewirtschaftung wahrnimmt. --------------- Durch den zweigeschossigen Neubau mit einer Größe von ca. 1950 qm BGF am Grundschulstandort Ernst-Bergeest-Weg wird eine Mensa, eine Einfeld-Sporthalle und ein Bewegungsraum mit entsprechenden Nebenräumen hergestellt. Die Mensa ist ausgelegt für 672 Verzehrteilnehmer in drei Schichten je 224 Personen als Vitalküche - Multifunktion. Hieraus ergibt sich auf Grund der erforderlichen Größe die Einordnung der Mensa als Versammlungsstätte. Die Anlieferung erfolgt von Norden über die bestehende Zufahrt in das Untergeschoss, und mit dem Aufzug direkt in den Küchenbereich. Das Untergeschoss wird massiv aus Stahlbeton und Mauerwerk ausgebildet, darüber ein leichteres Obergeschoss mit einer Mischkonstruktion aus massiven Bauelementen und Holzrahmenbau. Die Konstruktion lässt sich auch in den Fassaden ablesen. Auf einem Sockel aus Ziegel wird das Obergeschoss mit einer hinterlüfteten Holzfassade ausgeführt. Das Dach der Mensa und Einfeldsporthalle wird als Holzbinderdach mit Warmdachaufbau ausgeführt. Auf der Dachfläche befindet sich ein Gründach und eine Photovoltaikanlage. Das Dach des Bewegungsraumes wird als Stahlbetonkonstruktion mit Warmdachaufbau ausgeführt. In beiden Dachflächen werden Oberlichter zur Belichtung und Belüftung ausgeführt. --------------- Hier: Gebäudeautomation --------------- Siehe oben

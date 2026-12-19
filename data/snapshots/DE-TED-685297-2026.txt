@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 685297-2026
+Notice type: cn-standard
+Publication date: 2026-10-05+02:00
+Notice title [DEU]: Deutschland – Elektrotechnikinstallation – Elektrotechnische Anlagen
+Notice title [ENG]: Germany – Electrical engineering installation works – Elektrotechnische Anlagen
+Procedure title [DEU]: Elektrotechnische Anlagen
+Buyer [DEU]: Kreis Schleswig-Flensburg - Der Landrat
+CPV: 45315100
+Place of performance (NUTS): DEF0C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-04+01:00
+Procedure identifier: b1000000-c0de-4000-a000-00d463034374
+Official language: DEU
+
+Procedure description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Elektrotechnische Anlagen: 1. Sicherheitsbeleuchtung, 2. NSHV-01, 3. Unterverteilungen, 4. Kabel und Leitungen, 5. Verlegesysteme, 6. Installationsgeräte, 7. Anschlüsse Fremdgewerke und technische Anlagen, 8. Brandschutzabschottungen, 9. Beleuchtungsanlagen / Innen / Schienensysteme, 10. Beleuchtungsanlagen / Tiefgarage, Technik und Nebenräume, 11. Beleuchtungsanlagen / Außenanlagen, 12. Erdung /Potentialausgleich / Überspannungsschutz, 13. Bauprovisorien / Baustromschnittstellen, 14. RWA Treppenraum / Dachausstieg, 15. Behindertenrufanlagen / WC-Notruf, 16. Notfall- und Gefahren-Reaktionssystem (NGRS), 17. Sicherheitstechnik / elektronische Schließanlage, 18. Türkommunikation / Gegensprechanlage / Klingelanlage, 19. Datenübertragungsnetze / EDV / CAT, 20. Prüfungen / Dokumentation / Abnahmen / Stundenlohnarbeiten
+Lot title [DEU]: Elektrotechnische Anlagen
+
+Lot description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Elektrotechnische Anlagen: 1. Sicherheitsbeleuchtung, 2. NSHV-01, 3. Unterverteilungen, 4. Kabel und Leitungen, 5. Verlegesysteme, 6. Installationsgeräte, 7. Anschlüsse Fremdgewerke und technische Anlagen, 8. Brandschutzabschottungen, 9. Beleuchtungsanlagen / Innen / Schienensysteme, 10. Beleuchtungsanlagen / Tiefgarage, Technik und Nebenräume, 11. Beleuchtungsanlagen / Außenanlagen, 12. Erdung /Potentialausgleich / Überspannungsschutz, 13. Bauprovisorien / Baustromschnittstellen, 14. RWA Treppenraum / Dachausstieg, 15. Behindertenrufanlagen / WC-Notruf, 16. Notfall- und Gefahren-Reaktionssystem (NGRS), 17. Sicherheitstechnik / elektronische Schließanlage, 18. Türkommunikation / Gegensprechanlage / Klingelanlage, 19. Datenübertragungsnetze / EDV / CAT, 20. Prüfungen / Dokumentation / Abnahmen / Stundenlohnarbeiten

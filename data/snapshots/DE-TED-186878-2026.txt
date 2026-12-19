@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 186878-2026
+Notice type: cn-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 93 - Gebäudeleitsystem
+Notice title [ENG]: Germany – Building construction work – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 93 - Gebäudeleitsystem
+Procedure title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 93 - Gebäudeleitsystem
+Buyer [DEU]: Wohnungsbaugesellschaft der Stadt Wittenberge mbH
+CPV: 45210000, 44423400
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 32000 EUR
+Estimated value: 32000 EUR
+Tender deadline: 2026-04-17+02:00
+Procedure identifier: d3d413ed-41db-4fb5-b26b-9c2cb969a5ec
+Official language: DEU
+
+Procedure description [DEU]:
+Im Auftrag der Wohnungsbaugesellschaft der Stadt Wittenberge mbH erfolgt die vollständige Sanierung des Bahnhofsempfangsgebäudes in Wittenberge. Das denkmalgeschützte Bahnhofsgebäude (Einzeldenkmal) befindet sich auf dem Bahnhofsvorplatz (Salomon-Herz-Platz) der Stadt Wittenberge. Östlich des Gebäudes schließen der Hausbahnsteig und der Gleiskörper der Bahn an. Die Brutto - Grundfläche (BGF) des Gebäudes beträgt 7.564 m² Das Gebäude gliedert sich nach Errichtungszeit und Nutzung in vier Bauteile: - BT A: dreigeschossiger Mauerwerksbau von 1846, Keller mit Außenwänden aus Feldstein- und Zwischenwänden aus Ziegelmauerwerk, Geschossdecke über KG tlw. als Ziegelkappendecken, tlw. später massiv, obere Geschossdecken Holzbalken mit Fehlboden, flaches Drempelgeschoss mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT A leerstehend - BT B1 und B2: zweigeschossiger Mauerwerksbau als Erweiterung 1873, Keller mit Ziegelmauerwerk, Geschossdecke über KG als Ziegelkappendecken, tlw. später massiv, obere Geschossdecke Holzbalken mit Fehlboden, Kriechdach mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT B1 mit zweigeschossigem Saal, BT B2 in Nutzung (Büro- und Funktionsräume Deutsche Bahn) - BT C: eingeschossiger Mauerwerksbau als Erweiterung 1924, Teilunterkellerung, Außenwände in Ortbeton, Decken über KG: Stahlsteindecken zwischen Trägern Gebäudeabmessungen insgesamt (größte Ausdehnung) Gebäudebreite: ca. 112 m Gebäudetiefe: ca. 25 m Gebäudehöhe: ca. 17m
+Lot title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 93 - Gebäudeleitsystem
+
+Lot description [DEU]:
+Die in diesem Leistungsverzeichnis beschriebenen Arbeiten umfassen die Lieferung und Montage von: - 160 Türschilder DIN A6 als Wechselrahmen einschl. Zubehör - 7 Auslegerschilder 15x15 cm - 30 Buchstaben als 3D-Kontur Einzelbuchstaben - 45 Wechselrahmen als Wandschilder in Formaten 12x12 cm und DIN A3 - 4 Wegweiser wandmontiert, als Kombination aus geschlossenen Kassetten und Wechselrahmen - 5 freistehende Informationsstelen, ca. 220x42 cm - 80 Bilderrahmen, von vorn bestückbar, verschiedene Größen Gesonderte Anfahrten entsprechend des Bauablaufs zur zeitlich gestaffelten Ausführung der Arbeiten sind in die Kalkulation einzurechnen.

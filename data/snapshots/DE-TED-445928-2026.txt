@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 445928-2026
+Notice type: can-standard
+Publication date: 2026-06-30+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – LK Aurich - Bauhauptarbeiten - Conerus-Schule (BBS) Norden
+Notice title [ENG]: Germany – Construction work – LK Aurich - Bauhauptarbeiten - Conerus-Schule (BBS) Norden
+Procedure title [DEU]: LK Aurich - Bauhauptarbeiten - Conerus-Schule (BBS) Norden
+Buyer [DEU]: Landkreis Aurich - Technisches Gebäudemanagement
+Winner [DEU]: Hermann Rolfes Bau GmbH & Co. KG
+CPV: 45000000, 45214000, 45223220
+Place of performance (NUTS): DE947
+Procedure type: open
+Contract nature: works
+Total value: 1473798.89 EUR
+Result value: 1473798.89 EUR
+Procedure identifier: 7a53c601-ed45-4b5c-8c0a-0239bac61d3b
+Official language: DEU
+
+Procedure description [DEU]:
+An der Conerus-Schule (BBS) Norden ist nach erfolgten Abbrucharbeiten ein Neubau des Werkstattgebäudes geplant.
+Lot title [DEU]: LK Aurich - Bauhauptarbeiten - Conerus-Schule (BBS) Norden
+
+Lot description [DEU]:
+Bauhauptarbeiten - Rohbauarbeiten zum Neubau des Werkstattgebäudes der Conerus-Schule. Hauptmassen: - Ca. 200 m Bauzaun - Ca. 300 m³ Erdaushub - Ca. 250 m³ Betonfundamente C 35/45 - Ca. 1250 m² Fundamentplatte WU, C35/45 d=30cm - Ca 1000 m² Perimeterdämmung XPS - Auszugsschacht aus Stahlbeton - Ca. 1700 m² Spannbetondecke d=32 cm - Ca 800 m² Ortbetondecke - Ca. 90 t Bewehrungsstahl - Ca. 2150 m² 24er-KS Wand im EG und OG - Ca. 70 m² 17,5 er-KS Wand im EG und OG - Ca. 50 m² 11,5 er-KS Wand im EG und OG - Ca. 1300 m² Verblender im EG und OG - Gerüst Bauseits

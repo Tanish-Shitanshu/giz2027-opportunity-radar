@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 228155-2026
+Notice type: cn-standard
+Publication date: 2026-04-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fernstraßen und Straßen – OU Kirchberg Bruecke ueber St2134
+Notice title [ENG]: Germany – Construction work for highways, roads – OU Kirchberg Bruecke ueber St2134
+Procedure title [DEU]: OU Kirchberg Bruecke ueber St2134
+Buyer [DEU]: Staatliches Bauamt Passau
+CPV: 45233100, 45221110
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-05+02:00
+Procedure identifier: 2c16a81c-8d42-4bb4-af16-6c4f8a97c501
+Official language: DEU
+
+Procedure description [DEU]:
+Beabsichtigung der Vergabe von Leistungen: Staatliches Bauamt Passau REG 12 OU Kirchberg Teil II Hauptgewerke Bauwerk 2-1 Brücke über St2134 Ort der Ausführung: Kirchberg im Wald Betonarbeiten: 750 m³ Ortbeton Bewehrung: 115 to Erdarbeiten: 2500 m³ Abtrag Asphalt: 300 m²
+Lot title [DEU]: OU Kirchberg Bruecke ueber St2134
+
+Lot description [DEU]:
+Beabsichtigung der Vergabe von Leistungen: Staatliches Bauamt Passau REG 12 OU Kirchberg Teil II Hauptgewerke Bauwerk 2-1 Brücke über St2134 Ort der Ausführung: Kirchberg im Wald Betonarbeiten: 750 m³ Ortbeton Bewehrung: 115 to Erdarbeiten: 2500 m³ Abtrag Asphalt: 300 m²

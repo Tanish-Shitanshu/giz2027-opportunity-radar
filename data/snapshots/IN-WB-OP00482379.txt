@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00482379
+Notice type: Invitation for Bids
+Notice date: 19-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569626-CW-RFB
+Bid description: Removal of debris constituting of grits/pebbles/wooden pieces/silt etc from desilting tank to aqueduct No.2 of 2x11.25MW Ganvi Power House Stage-1  deposited due to heavy flood in Ganvi khad on dated 13/08/2025
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-20T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+Not for Publishing
+Removal of devris Aquduct No2

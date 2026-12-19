@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 810910-2026
+Notice type: cn-standard
+Publication date: 2026-11-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau "Zentrum für seelische Gesundheit (ZfsG)" am Klinikum Nürnberg, Campus Nord
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau "Zentrum für seelische Gesundheit (ZfsG)" am Klinikum Nürnberg, Campus Nord
+Procedure title [DEU]: Neubau "Zentrum für seelische Gesundheit (ZfsG)" am Klinikum Nürnberg, Campus Nord
+Buyer [DEU]: Klinikum Nürnberg
+CPV: 45215100, 45223821, 45332400
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-21+01:00
+Procedure identifier: 6295f248-0824-4803-8ebf-ce177c076027
+Official language: DEU
+
+Procedure description [DEU]:
+Fertignasszellen: funktionale Ausschreibung nach § 7c VOB/A-EU (Leistungsbeschreibung mit Leistungsprogramm). Planung, Herstellung, Lieferung, Einbringung, Montage und betriebsfertiger Anschluss von 109 Fertignasszellen (je ca. 5–6 m²) einschließlich Bemusterung und Herstellung einer Musternasszelle.
+Lot title [DEU]: Neubau "Zentrum für seelische Gesundheit (ZfsG)" am Klinikum Nürnberg, Campus Nord
+
+Lot description [DEU]:
+Das Projekt ZfsG wird gemäß Artikel 11 des Bayerischen Krankenhausgesetzes (BayKrG) gefördert. Kennzahlen des Gebäudes: NUF 23.134 m², davon 13.496 m² NF, BGF 26.875 m², BRI 107.100 m³; UG bis OG4 (6 Geschosse) Hauptmengen: 109 St. Fertignasszellen, Grundfläche je ca. 5–6 m², mit unterschiedlichen Typen und Ausstattungen. Leistungsumfang: Planung, Fertigung, Lieferung, Einbringung, Montage, Feinreinigung und Inbetriebnahme. Einschließlich Wand- und Bodenbeläge, Decken, Türzargen, Sanitärobjekte und Armaturen, Elektro- und Lüftungstechnik, elektrische Wandheizung, Ausstattung nach Typ sowie Musternasszelle vor Serienfertigung. Besondere Anforderungen des Krankenhaus- und Psychiatriebaus: Sicherheitsanforderungen, Suizidprävention, vandalismusresistente Ausführung und Hygieneanforderungen. Die Ausschreibung erfolgt als Leistungsprogramm nach § 7c EU VOB/A, ergänzt um konstruktive Vorgaben nach § 7b EU VOB/A, soweit der Auftraggeber diese für den Betrieb der Einrichtung und die vorgesehene Baustellenabwicklung benötigt. Die Wahl der konkreten Lösung innerhalb der Vorgaben bleibt dem Bieter überlassen. Bauweisen und Ausführungen sind so anzubieten, dass die Nasszelle als werkseitiges Gesamtsystem wirkt. Die nachfolgend genannten Bauweisen und Materialien sind aus technischen Gründen ausgeschlossen. Die Fertignasszellen sind ausschließlich in selbsttragender Leichtbauweise (Skelett- bzw. Schalenbauweise) anzubieten. Konstruktionen aus Beton, Stahlbeton oder Leichtbeton (Massivbauweise) sind aus folgenden technischen Gründen ausgeschlossen: Das hohe Eigengewicht mineralischer Konstruktionen ist mit der zulässigen Flächenlast der Tragkonstruktion nicht vereinbar. Zudem ist die zerstörungsfreie Revisionierbarkeit der wand-, boden- und deckenseitigen Installationsebenen bei mineralischen, kraftschlüssig vergossenen Bauweisen konstruktionsbedingt stark eingeschränkt oder nicht gegeben. Alle Bauteile der Fertignasszelle werden nach einem einheitlichen werkseitigen Vorfertigungs- und Prüfprinzip hergestellt. Ausführungen vor Ort sind auf das Minimum zu reduzieren und konsistent mit der übrigen werkseitigen Qualitätssicherung herzustellen. Fügestellen vor Ort, deren Langzeit-Dichtheit über die gesamte Nutzungsdauer der Nasszelle nicht mit vergleichbarer Zuverlässigkeit wie bei werkseitiger Ausführung sichergestellt und nicht objektiv und gleichwertig geprüft werden kann, sind ausgeschlossen. Hierzu zählen z. B. verschweißte Vinylböden (Bahnenware), deren Schweißnaht eine technologisch andersartige Fügestelle darstellt. Die funktionale Ausschreibung eröffnet dem AN die Option, die Nasszellen wahlweise als Stück oder elementiert auf der Baustelle zu liefern. Die Einbringung als Stück erfolgt erst nach Fertigstellung des Rohbaus.

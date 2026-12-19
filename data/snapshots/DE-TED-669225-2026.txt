@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 669225-2026
+Notice type: cn-standard
+Publication date: 2026-09-29+02:00
+Notice title [DEU]: Deutschland – Asbestbeseitigungsarbeiten – BLB NRW Köln / Justizvollzugsanstalt Köln, Schadstoffsanierung / Abbruch- und Erdarbeiten
+Notice title [ENG]: Germany – Asbestos-removal work – BLB NRW Köln / Justizvollzugsanstalt Köln, Schadstoffsanierung / Abbruch- und Erdarbeiten
+Procedure title [DEU]: BLB NRW Köln / Justizvollzugsanstalt Köln, Schadstoffsanierung / Abbruch- und Erdarbeiten
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Köln
+CPV: 45262660
+Place of performance (NUTS): DEA23
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-06+01:00
+Procedure identifier: 7ab6127b-37d5-4ec6-8bfa-c78227aba5c6
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch- und Erdarbeiten
+Lot title [DEU]: BLB NRW Köln / Justizvollzugsanstalt Köln, Schadstoffsanierung / Abbruch- und Erdarbeiten
+
+Lot description [DEU]:
+Schadstoffsanierung, Abbruch und Entsorgung von 10 Einfamilien- Wohnhäusern Schadstoffsanierung: 4050 m2 Innenwandputz abbrechen schadstoffbelastet 1813 m2 Deckenputz innen abbrechen schadstoffbelastet 995 m2 Beschichtung-Estrich abbrechen schadstoffbelastet 993 m2 Fussbodendämmung abbrechen schadstoffbelastet 333 Stck Kondensatoren ausbauen PCB 185 m2 Holzbodenbelag abbrechen schadstoffbelastet 1860 m2 Zementestrich abbrechen 20000 m kabelausbauen 1820 m2 Deckenabdichtung abbrechen 450 m3 Aussenwandbeton abbrechen schadstoffbelastet 660 m3 Aussenwand Stahlbeton abbrechen 335 m3 Bodenplatte Stahlbeton abbrechen Erdarbeiten: 12980 m2 Oberboden abtragen, fördern 4680 m3 Boden lösen, verfüllen, verdichten 5460 m3 Boden lösen, fördern 13000 m3 Boden lösen, fördern, lagern 13000 m3 Boden sieben 7100 m3 Naturschotter liefern und einbauen 18550 m2 Vegetation roden Entsorgung: 5300 to RC 1 entsorgen 900 to RC 2 entsorgen 2860 to DK 0 entsorgen 4650 to Boden BM 0* entsorgen

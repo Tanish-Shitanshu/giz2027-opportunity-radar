@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 753741-2026
+Notice type: can-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – 084 Abbruch-, Rückbau- und Schadstoffsanierungsarbeiten - SZ Gundelfingen, 8. BA, Kandelstraße 47, 79194 Gundelfingen
+Notice title [ENG]: Germany – Demolition work – 084 Abbruch-, Rückbau- und Schadstoffsanierungsarbeiten - SZ Gundelfingen, 8. BA, Kandelstraße 47, 79194 Gundelfingen
+Procedure title [DEU]: 084 Abbruch-, Rückbau- und Schadstoffsanierungsarbeiten - SZ Gundelfingen, 8. BA, Kandelstraße 47, 79194 Gundelfingen
+Buyer [DEU]: Landkreis Breisgau-Hochschwarzwald
+Winner [DEU]: R.E.U.S.S. Sanierung GmbH
+CPV: 45111100
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Total value: 237047 EUR
+Result value: 237047 EUR
+Procedure identifier: e89a7dd9-128c-46a1-972a-b6c0b161848f
+Official language: DEU
+
+Procedure description [DEU]:
+Folienwände ca., 90m², Folientüren 6 Stk., Errichtung temporäre Außenwand ca. 250 lfm, Personendekontaminationseinheit 1 Stk., Schließfachschränke 9 Stk., Tafelanlagen 14 Stk., Vorhänge 200 lfm, Beschilderungen 35 Stk., Uhren 20 Stk., Holztüren 25 Stk., Glasoberlichter / Metallständerwand, beplankt, teilw. Raumhoch mit KMF Kerndämmung ca. 380 lfm, Glaswände 20 lfm, Rasterdecke ca. 1.000 m², Metalllamellendecke 1.000 m², KMF Dämmauflagen, Schadstoffe, 2.000 m², Bodenbeläge Nadelfilz ca. 1.200m², Bodenbeläge Kautschuk ca. 500 m², Fliesenbeläge ca. 150 m², Abwasser-Trinkwasserleitungen ca. 280 lfm, Waschtische 25 Stk., Div. lose Möblierung: Tische, Stühle, Schränke, Regale, WC-Trennwände 65 lfm, Heizleitungen ca. 250 Stk., Röhren-Heizkörper ca. 100 Stk., Lüftungskanäle-/Rohre ca. 400 m, Elektroleitungen/Kabeltrassen psch, Laubengangstahlstützen 70 Stk., Laubengang Geländer/Sonnenschutz ca. 260 lfm, Stahlbeton-Fertigteile ca. 700 lfm, Mauerwerkswände ca. 125 m², Metallsandwich-Glasfassade, KMF Kerndämmung ca. 900 m², div. Dämmungen ca. 200 m²,
+Lot title [DEU]: 084 Abbruch-, Rückbau- und Schadstoffsanierungsarbeiten - SZ Gundelfingen, 8. BA, Kandelstraße 47, 79194 Gundelfingen
+
+Lot description [DEU]:
+Folienwände ca., 90m², Folientüren 6 Stk., Errichtung temporäre Außenwand ca. 250 lfm, Personendekontaminationseinheit 1 Stk., Schließfachschränke 9 Stk., Tafelanlagen 14 Stk., Vorhänge 200 lfm, Beschilderungen 35 Stk., Uhren 20 Stk., Holztüren 25 Stk., Glasoberlichter / Metallständerwand, beplankt, teilw. Raumhoch mit KMF Kerndämmung ca. 380 lfm, Glaswände 20 lfm, Rasterdecke ca. 1.000 m², Metalllamellendecke 1.000 m², KMF Dämmauflagen, Schadstoffe, 2.000 m², Bodenbeläge Nadelfilz ca. 1.200m², Bodenbeläge Kautschuk ca. 500 m², Fliesenbeläge ca. 150 m², Abwasser-Trinkwasserleitungen ca. 280 lfm, Waschtische 25 Stk., Div. lose Möblierung: Tische, Stühle, Schränke, Regale, WC-Trennwände 65 lfm, Heizleitungen ca. 250 Stk., Röhren-Heizkörper ca. 100 Stk., Lüftungskanäle-/Rohre ca. 400 m, Elektroleitungen/Kabeltrassen psch, Laubengangstahlstützen 70 Stk., Laubengang Geländer/Sonnenschutz ca. 260 lfm, Stahlbeton-Fertigteile ca. 700 lfm, Mauerwerkswände ca. 125 m², Metallsandwich-Glasfassade, KMF Kerndämmung ca. 900 m², div. Dämmungen ca. 200 m²,

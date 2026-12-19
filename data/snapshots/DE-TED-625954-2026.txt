@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 625954-2026
+Notice type: cn-standard
+Publication date: 2026-09-10+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen – Amplonius-Gymnasium Erweiterung um einen naturwissenschaftlichen Trakt - Tischlerarbeiten (Innentüren)
+Notice title [ENG]: Germany – Installation of doors – Amplonius-Gymnasium Erweiterung um einen naturwissenschaftlichen Trakt - Tischlerarbeiten (Innentüren)
+Procedure title [DEU]: Amplonius-Gymnasium Erweiterung um einen naturwissenschaftlichen Trakt - Tischlerarbeiten (Innentüren)
+Buyer [DEU]: Stadt Rheinberg - Zentrale Vergabestelle
+CPV: 45421131, 44221200
+Place of performance (NUTS): DEA1F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-15+02:00
+Procedure identifier: 3906da75-eb62-4ded-bf6d-fc91f46334a0
+Official language: DEU
+
+Procedure description [DEU]:
+Tischlerarbeiten
+Lot title [DEU]: Amplonius-Gymnasium Erweiterung um einen naturwissenschaftlichen Trakt - Tischlerarbeiten (Innentüren)
+
+Lot description [DEU]:
+Erweiterung Ampl.-Gymnasium um einen naturwissenschaftlichen Trakt: Innentüren in KS-Mauerwerk-, Stahlbeton- und Trockenbauwänden Türblätter mit HPL-Oberfläche, Stahlumfassungszargen: - 3 Stück Innentüren 1,01 x 2,85 m mit Oberlicht - 7 Stück Innentüren 1,01 x 2,94 m mit Oberlicht - 14 Stück Innentüren 1,01 x 3,01 m mit Oberlicht - 20 Stück Innentüren 1,01 x 2,135 m, Rw, R 32, 37 und 42 dB - 10 Stück Feuchtraumtüren 0.885 x 2,135 m und 1,01 x 2,135 m - 2 Stück Innentüren 1,01 x 2,94 m mit Oberlicht, T30 EI2 30 C5 S200 - 1 Stück Innentür 1,01 x 2,135 m T30, EI2 30 C5 Sa Brandschutztüren, Stahltüren - 10 Stück 1,01 x 2,135 m T30 EI2 30 C5 S200 Zubehör

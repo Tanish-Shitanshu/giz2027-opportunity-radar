@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854185-2025
+Notice type: can-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdarbeiten und Tiefgründung
+Notice title [ENG]: Germany – Excavating and earthmoving work – Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdarbeiten und Tiefgründung
+Procedure title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdarbeiten und Tiefgründung
+Buyer [DEU]: Stadt Garbsen Zentrale Vergabestelle 22.10
+Winner [DEU]: PORRSpezialtiefbau GmbH
+CPV: 45112000, 45262426
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 1009987.17 EUR
+Result value: 1009987.17 EUR
+Procedure identifier: baf61c6e-479a-4562-855e-4c1289b31b7c
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Garbsen plant die Erweiterung des Geschwister-Scholl-Gymnasiums mittels Anbau auf der ehemaligen Sportplatzfläche des TSV Berenbostel, welche sich nördlich des Bestandsgebäudes des Geschwister-Scholl-Gymnasiums befindet. Das Gebäude wird in der Bauweise eines Holzhybrid-Skelettbaus ausgebildet. Das bedeutet, dass vornehmlich Stahlverbundstützen an den Fassaden und Holzstützen im Innenraum den Lastabtrag übernehmen, wodurch eine größere Grundrissflexibilität erreicht wird. In Teilbereichen übernehmen Stahlbetonkerne die Aussteifung des Gebäudes. Auf der Gebäudelänge ist eine Brandwand nach 60 m über alle Geschosse mit einzuziehen. Die Bodensohle ist aus Stahlbeton, Decken und Dachkonstruktionen werden aus Stahlbetondecken in den Kernen und an den Innenhöfen sowie Holzhybridelementen erstellt, die über holzverkleidete Stahlverbundträgern abgetragen werden. Im Zuge dieser Maßnahme werden Erdarbeiten und Tiefgründung ausgeschrieben.
+Lot title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdarbeiten und Tiefgründung
+
+Lot description [DEU]:
+Erdarbeiten und Tiefgründung gemäß beigefügtem Leistungsverzeichnis.

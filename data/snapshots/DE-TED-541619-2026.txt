@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 541619-2026
+Notice type: can-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – GS Rosa Luxemburg, Trakehnerstr. 1, 06124 Halle (Saale), Gussasphaltarbeiten
+Notice title [ENG]: Germany – Construction work – GS Rosa Luxemburg, Trakehnerstr. 1, 06124 Halle (Saale), Gussasphaltarbeiten
+Procedure title [DEU]: GS Rosa Luxemburg, Trakehnerstr. 1, 06124 Halle (Saale), Gussasphaltarbeiten
+Buyer [DEU]: Stadt Halle (Saale), Fachbereich Recht, Team Vergabe Bauleistungen/Bauplanungen
+Winner [DEU]: GWR Bau GmbH
+CPV: 45000000, 45210000, 45214200, 45432100, 45262800, 45262320
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Total value: 167086.82 EUR
+Result value: 167086.82 EUR
+Procedure identifier: c06dc648-1c98-4ccd-9605-777e26c94686
+Official language: DEU
+
+Procedure description [DEU]:
+Los 13 Gussasphaltarbeiten
+Lot title [DEU]: GS Rosa Luxemburg, Trakehnerstr. 1, 06124 Halle (Saale), Gussasphaltarbeiten
+
+Lot description [DEU]:
+Grobmengen: - 3 m² Schalung/ Abstellung aus Holz - 2.160 m² Vorreinigung Rohdecke aus Stahlbeton - 2.080 m² Gebundene Ausgleichsschüttung, d = 29,5 mm - 40 m² Gebundene Ausgleichsschüttung, d = 34,5 mm - 40 m² Gebundene Ausgleichsschüttung, d = 19,5 mm - 2.160 m² Trittschalldämmbahn aus PUR-gebundenen Gummifasern, U. profiliert - 1.760 m² Randdämmstreifen Schweißbahn G200 - 2.160 m² stabile Rippenpappe, d = 2,5 mm - 2.160 m² Gusasphaltestrich, AS-IC10-T35 - 110 m² Mehrstärke Gussasphalt 5 mm sonstiges: - 200 lfm Bewegungsfugen herstellen - 10 lfm Edelstahlwinkel 50x50x5 - 14 lfm Bewegungsfugenprofil Vollaluminium - 10 St Zulage Untergrundreinigung Beton & Mörtelreste 1,5 - 2,5 m - 10 St Zulage Untergrundreinigung Beton & Mörtelreste 1 - 1,5 m² - 4,5 m³ Zulage Höhenausgleich - Abtrag - 46,5 m³ Zulage Mehrausgleich - gebundene Ausgleichsschüttung

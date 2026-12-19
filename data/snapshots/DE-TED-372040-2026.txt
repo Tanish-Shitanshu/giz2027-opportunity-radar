@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 372040-2026
+Notice type: cn-standard
+Publication date: 2026-06-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45331000, 42511110
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: f75eb7f2-5d9e-419b-b118-2bb5b99186c5
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil-(Wände/ Decken) und Mauerwerkskonstruktion konzipiert. Eine sep. Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang und somit zur Baumaßnahme. Die Werkhalle ist ebenfalls als Ortbeton- und Halbfertigteilkonstruktion (Wände) konzipiert. Zur Wärmeerzeugung kommt eine bidirektionale Wärmepumpe zum Einsatz, die in der Ebene -3 aufgestellt wird und von der bereits vorhandenen Geothermiebohrungen gespeist wird. Die Wärmeübergabe in den Geschossen erfolgt über Fb.-Heizung, über die das Gebäude auch gekühlt werden soll. In den Technikräumen kommen Umluftkühlgeräte zum Einsatz. Beheizung der Sporthalle und der Werkhalle über Deckenstrahlplatte, Installation der Heizungsleitungen in Schwarzrohr
+Lot title [DEU]: Heizungs- und Kältetechnik
+
+Lot description [DEU]:
+VWR43-400-10 Heizungs- und Kältetechnik - Wärmepumpe mit der Funktion Heizen (125 kW) und Kühlen )136 kW) inkl. Rückkühler - Fernwärmeübergabestation zum Anschluss an die HAT der Bestands-Infrastruktur - 2x 3.000 Liter Pufferspeicher Heizen - 2x 2.000 Liter Pufferspeicher Kälte - Heizungsverteiler mit 6 Abgangsgruppen - Kälteverteiler mit 5 Abgangsgruppen - FBH-Verteiler mit 4 Abgangsgruppen - FBH: Fläche ca. 1.350 m²; Rohrleitung: ca. 1.400 m - Deckenstrahlplatten: Sporttherapiehalle: ca. 65 m²;Werkhalle: ca. 84 m² - Rohrleitungen: Heizen: ca. 1.500 m DN 15-80; Kühlen: ca. 1.250 m DN 15-100

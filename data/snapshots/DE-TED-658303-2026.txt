@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 658303-2026
+Notice type: can-standard
+Publication date: 2026-09-24+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Rohbauarbeiten, Auftragsänderung Nr. 08
+Notice title [ENG]: Germany – Construction work – Rohbauarbeiten, Auftragsänderung Nr. 08
+Procedure title [DEU]: Rohbauarbeiten, Auftragsänderung Nr. 08
+Buyer [DEU]: MRG Münchner Raumentwicklungsgesellschaft mbH
+Winner [DEU]: Grauberger Projektbau GmbH
+CPV: 45000000, 45223220
+Place of performance (NUTS): DE212
+Procedure type: neg-wo-call
+Contract nature: works
+Total value: 6362.5 EUR
+Result value: 6362.5 EUR
+Procedure identifier: e09f2745-1d20-42e1-ac87-0ffc35e5a41b
+Official language: DEU
+
+Procedure description [DEU]:
+Zusätzliche Leistungen im Zusammenhang mit Nachtragsangeboten Nr. 17+18 im Rahmen des bestehenden Auftrags.Nachtrag 17: Im Sockelbereich des Eingangsgebäudes muss die Sockeldämmung verputzt werden. Diese Leistung ist nichtim LV enthalten und soll, als Nachtragsleistung beauftragt werden. Summe: 2.986,15€Nachtrag 18: Im Sockelbereich des Sanitärgebäudes 4 und 5 muss die Sockeldämmung verputzt werden. Diese Leistung istnicht im LV enthalten und soll, als Nachtragsleistung beauftragt werden. Summe: 3.375,68€Sowohl Nachtrag 17 als auch Nachtrag 18 waren aufgrund bauphysikalischer Nachberechnungen und der darausresultierenden Notwendigkeit einer zusätzlichen Dämmung erforderlich. Das Verputzen dieser Dämmung wird hiermitnachgezogen.Korrektur zur letzten SFG aufgrund eines falsch angegebenen Dezimalbetrags: Summe: 0,67€Nähere Angaben siehe Ziffer 5.1.
+Lot title [DEU]: Rohbauarbeiten, Auftragsänderung Nr. 08
+
+Lot description [DEU]:
+Ergänzung zu Ziffer 2.1: Gemäß EU-Bekanntmachung Nr. 680216-2024 vom 07.11.2024 wurde folgender Auftrag am 05.11.2024 an die Firma Grauberger Projektbau GmbH, Ilmstr. 1 in 85579 Neubiberg erteilt: Der Campingplatz Thalkirchen wird modernisiert. Dazu werden Bestandgebäude (u.a. Eingangsbau, diverse Sanitärgebäude) z.T. abgebrochen und neu errichtet, z.T. auch erhalten und saniert. Auf dem Gelände wird die Infrastruktur vollständig erneuert. Die Außenanlagen werden so umgeplant, dass künftig ca. 283 Fahrzeug-Standplätze, 163 Zelt-Standplätze sowie 29 Hütten für den Betrieb zur Verfügung stehen. Gegenstand des Auftrags sind Rohbauarbeiten, bestehend aus: Rohbauarbeiten für den Neubau des Eingangsgebäudes mit 500 m² BGF und zweier Sanitärgebäude mit 240 / 90 m² BGF sowie für die Sanierung eines Sanitärgebäudes mit 280 m² BGF.Herstellung der Fundamente, Bodenplatten und Sockel ins Stahlbeton mit teilweiser WU-Qualität sowie mit den dazugehörigen Erd-, Abdichtungs- und Wärmedämmarbeiten. Die Aufgabe umfasst u.a. 2.600 m³ Aushub mit 2.000 t Entsorgung und 450 m³ Stahlbeton mit 70 t Bewehrungsstahl.Der bestehende Auftrag wird nunmehr um folgende Leistungen erweitert/geändert (Auftragsänderung Nr. 08): Zusätzliche Leistungen gemäß Nachtragsangeboten Nr. 17+18: Nachtrag 17: Im Sockelbereich des Eingangsgebäudes muss die Sockeldämmung verputzt werden. Diese Leistung ist nichtim LV enthalten und soll, als Nachtragsleistung beauftragt werden. Summe: 2.986,15€Nachtrag 18: Im Sockelbereich des Sanitärgebäudes 4 und 5 muss die Sockeldämmung verputzt werden. Diese Leistung istnicht im LV enthalten und soll, als Nachtragsleistung beauftragt werden. Summe: 3.375,68€Sowohl Nachtrag 17 als auch Nachtrag 18 waren aufgrund bauphysikalischer Nachberechnungen und der darausresultierenden Notwendigkeit einer zusätzlichen Dämmung erforderlich. Das Verputzen dieser Dämmung wird hiermitnachgezogen.Korrektur zur letzten SFG aufgrund eines falsch angegebenen Dezimalbetrags: Summe: 0,67€Wert der aktuellen Änderung: 6362.50 EUR.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 29695-2026
+Notice type: can-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Kehrwiederspitze - Bau Sanierung Kaimauer
+Notice title [ENG]: Germany – Construction work – Kehrwiederspitze - Bau Sanierung Kaimauer
+Procedure title [DEU]: Kehrwiederspitze - Bau Sanierung Kaimauer
+Buyer [DEU]: Freie und Hansestadt Hamburg, Landesbetrieb Immobilienmanagement und Grundvermögen c/o ReGe Projekt-Realisierungsgesellschaft mbH
+Winner [DEU]: Bietergemeinschaft Kaimauersanierung Kehrwiederspitze c/o Fr. Holst (GmbH&Co. KG)
+CPV: 45000000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 10351663.54 EUR
+Result value: 10351663.54 EUR
+Procedure identifier: 6ebb6b22-b258-409f-aab8-26d5df156ea3
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand dieser Ausschreibung ist die Sanierung der Kaimauern an der Kehrwiederspitze. In einer vorauslaufenden Gesamtbetrachtung der Ufersicherungen des Zollkanals wurde aus statisch - konstruktiver Sicht ein Sanierungsbedarf abgeleitet. Vor dem Hintergrund der erkannten statischen Defizite des Bestandes ist eine Sanierung der Kaimauern erforderlich, die durch landseitige Ersatzneubauten oder Entlastungs- bzw. Verstärkungsmaßnahmen durchgeführt wird. An der heutigen Ansicht der Kaimauern werden nach Erfordernis Instandhaltungsarbeiten durchgeführt.
+Lot title [DEU]: Kehrwiederspitze - Bau Sanierung Kaimauer
+
+Lot description [DEU]:
+- Baustelleneinrichtung und Verkehrsführung / -sicherung (u.a. bauzeitliche Sperrung der Niederbaumbrücke West) - Herrichtung des Baufeldes inkl. Oberflächenbefestigung und Baumfällung (6 Stück) - Abbrucharbeiten (Stahlbeton, Mauerwerk) und Rückbauarbeiten (Geländer, Granitsteine, Pflaster) - Bodenaushub und Entsorgung: ca. 9.000 to - Wiederverfüllung von Baugruben mit Bodenmaterial: ca. 6.000 to - Nassbaggerarbeiten (Schlickbaggerung, Kolkverfüllung, Einbau Kolkschutz) - Herstellen einer bauzeitlichen, wasserseitigen Stützkonstruktion (Rohrpfähle, Schrägpfähle, Stahlbau) - Herstellen von Bohrpfahlwänden und Einzelbohrpfählen: ca. 1.100 lfm - Herstellen von Mikroverpresspfählen: ca. 3.000 lfm - Herstellen von Platten, Balken und Wänden aus Stahlbeton: ca. 450 m³ - Montage der Kaimauerausrüstung (Steigeleitern, Reibepfähle, Geländer, Schutenhalter) - Mauerwerkssanierung und Herrichtung von hölzernen Bauteilen - Sielbauarbeiten - Baubegleitende Kampfmittelsondierung - Wiederherstellung der Oberflächen und Umsetzen der Freiraumgestaltung

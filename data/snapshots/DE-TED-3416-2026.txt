@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 3416-2026
+Notice type: cn-standard
+Publication date: 2026-01-06+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen – Neubau 2-Feldsporthalle Grüna / Los 2 Roh-und Erdbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to leisure, sports, culture, lodging and restaurants – Neubau 2-Feldsporthalle Grüna / Los 2 Roh-und Erdbauarbeiten
+Procedure title [DEU]: Neubau 2-Feldsporthalle Grüna / Los 2 Roh-und Erdbauarbeiten
+Buyer [DEU]: Stadt Chemnitz
+CPV: 45212000
+Place of performance (NUTS): DED41
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-09+01:00
+Procedure identifier: ba8cdd95-f2c4-4964-a370-49840b27bbfd
+Official language: DEU
+
+Procedure description [DEU]:
+Los 2 Roh-und Erdbauarbeiten
+Lot title [DEU]: Neubau 2-Feldsporthalle Grüna / Los 2 Roh-und Erdbauarbeiten
+
+Lot description [DEU]:
+- 1200 m2 Baufeldfreimachung - 30 m2 Bauzaun - 10 St Baumschutz - 80 m2 Stahlplatten - 7000 m3 Erdaushub - 200 m3 Rohrgrabenaushub einschl. Verfüllung - 1300 m3 Frostschutz Außenanlagen - 140 m Trinkwasserleitung - 20 m Bauabwasserleitung - 110 m Abwasserkanal Gebäude - 430 m Regenwasserkanal Freiflächen - 135 m Abwasserkanal Freiflächen - 22 St Schächte Beton / PP - 230 St Rigolenfüllkörper + Systemschacht - 1 St Drosselschacht - 150 m Ringdränage einschl. Kontrollschächte - 200 m Flächendränage - 2160 m2 Stabilisierungslage - 2000 m3 Gründungspolster - 330 m3 Beton-Fundamente - 2160 m2 Bodenplatte - 120 m Stahlbetonstützen Fertigteile - 1710 m2 Stahlbetonwände einschl. Balken und wandartige Träger - 920 m2 Stahlbetondecken - 190 m2 Beton-Attika - 1 St Treppenlauf Stahlbeton - 1300 m2 KS-Mauerwerk - 140 m2 Wärmedämmziegel - 40 m2 Ziegelblenden - 320 m2 Außenwandabdichtung

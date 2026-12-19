@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 398039-2026
+Notice type: cn-standard
+Publication date: 2026-06-10+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Schulzentrum Geretsried: (1) Generalsanierung - Wiederherstellung Zugänge und Außenanlagen BA 6 + BA 8
+Notice title [ENG]: Germany – Landscaping work – Schulzentrum Geretsried: (1) Generalsanierung - Wiederherstellung Zugänge und Außenanlagen BA 6 + BA 8
+Procedure title [DEU]: Schulzentrum Geretsried: (1) Generalsanierung - Wiederherstellung Zugänge und Außenanlagen BA 6 + BA 8
+Buyer [DEU]: Landratsamt Bad Tölz - Wolfratshausen
+CPV: 45112700, 45233222, 45214200
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-02+02:00
+Procedure identifier: d5ccadf9-e5f1-46a3-a8dd-2437c5976522
+Official language: DEU
+
+Procedure description [DEU]:
+Im Wesentlichen sind folgende Leistungen zu erbringen: - 320 m² Betonverbundstein / Betonflächen entfernen - 40 m Hochbord aus Beton entfernen - 60 m Betonscheiben, 10 und 15 cm dick entfernen bzw. an der Mauerkrone abschneiden - 20 m vorhandene Betonscheiben aufmauern - 300 m² Betonpflaster 20/10 cm - 40 m Hochbord aus Beton - 1 St. Sitzblock aus Beton 508 x 95 x 50 cm, zweiteilig - 70 m³ Bodenaushub für Fundamente - 13 m Treppenwangen aus Ortbeton - 140 m Betonblockstufen herstellen;
+Lot title [DEU]: Schulzentrum Geretsried: (1) Generalsanierung - Wiederherstellung Zugänge und Außenanlagen BA 6 + BA 8
+
+Lot description [DEU]:
+Im Wesentlichen sind folgende Leistungen zu erbringen: - 320 m² Betonverbundstein / Betonflächen entfernen - 40 m Hochbord aus Beton entfernen - 60 m Betonscheiben, 10 und 15 cm dick entfernen bzw. an der Mauerkrone abschneiden - 20 m vorhandene Betonscheiben aufmauern - 300 m² Betonpflaster 20/10 cm - 40 m Hochbord aus Beton - 1 St. Sitzblock aus Beton 508 x 95 x 50 cm, zweiteilig - 70 m³ Bodenaushub für Fundamente - 13 m Treppenwangen aus Ortbeton - 140 m Betonblockstufen herstellen;

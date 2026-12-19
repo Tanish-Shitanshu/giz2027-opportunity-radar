@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 485182-2026
+Notice type: cn-standard
+Publication date: 2026-07-14+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Sanierung Sockelbauwerk, 3+4. BA
+Notice title [ENG]: Germany – Construction work – Sanierung Sockelbauwerk, 3+4. BA
+Procedure title [DEU]: Sanierung Sockelbauwerk, 3+4. BA
+Buyer [DEU]: Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft
+CPV: 45000000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-18+02:00
+Procedure identifier: fa003ca7-2311-44fb-b2ef-d48fce7f9d06
+Official language: DEU
+
+Procedure description [DEU]:
+3. und 4. Bauabschnitt
+Lot title [DEU]: Sanierung Sockelbauwerk, 3+4. BA
+
+Lot description [DEU]:
+Es soll der 3. und 4. Bauabschnitt des Sockelbauwerks am Gleisdreieick in ca. 130 Wochen gebaut werden.

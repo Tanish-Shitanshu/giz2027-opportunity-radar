@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 511079-2026
+Notice type: cn-standard
+Publication date: 2026-07-23+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bruchsal, Polizeipräsidium Einsatz, Umsetzung Gesamtkonzept 2. Teil 5510_Verkehrsanlagen_Neubau Carport
+Notice title [ENG]: Germany – Construction work – Bruchsal, Polizeipräsidium Einsatz, Umsetzung Gesamtkonzept 2. Teil 5510_Verkehrsanlagen_Neubau Carport
+Procedure title [DEU]: Bruchsal, Polizeipräsidium Einsatz, Umsetzung Gesamtkonzept 2. Teil 5510_Verkehrsanlagen_Neubau Carport
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Karlsruhe
+CPV: 45000000
+Place of performance (NUTS): DE122
+Procedure type: open
+Contract nature: works
+Total value: 1380684 EUR
+Estimated value: 1380684 EUR
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: 0f742f4b-2be6-4c1f-94a7-30435345599e
+Official language: DEU
+
+Procedure description [DEU]:
+5510_Verkehrsanlagen_Neubau Carport
+Lot title [DEU]: 5510_Verkehrsanlagen_Neubau Carport
+
+Lot description [DEU]:
+Verkehrsanlagen, Herrichten befestigter Flächen, RW-Kanalisations-, Kabeltiefbauarbeiten, 22 Stück Stahlbeton-Köcherfundamente für Aufnahme Stahlstützen, Einzelfundamente für Beleuchtung und E-Mobilität. Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

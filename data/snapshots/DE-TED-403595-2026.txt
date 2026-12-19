@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 403595-2026
+Notice type: can-standard
+Publication date: 2026-06-12+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VE21_Malerarbeiten_Generalsanierung Grundschule Rain
+Notice title [ENG]: Germany – Construction work – VE21_Malerarbeiten_Generalsanierung Grundschule Rain
+Procedure title [DEU]: VE21_Malerarbeiten_Generalsanierung Grundschule Rain
+Buyer [DEU]: Stadt Rain für Schulverband Rain (Grundschule)
+Winner [DEU]: Heinrich Schmid GmbH & Co. KG
+CPV: 45000000, 45442110
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Total value: 48031.75 EUR
+Result value: 48031.75 EUR
+Procedure identifier: 1e2e620b-ba89-46ae-a862-4ed81356c456
+Official language: DEU
+
+Procedure description [DEU]:
+VE21 Malerarbeiten
+Lot title [DEU]: VE21_Malerarbeiten_Generalsanierung Grundschule Rain
+
+Lot description [DEU]:
+Spachtelarbeiten auf Stahlbetonwänden und -decken, Qualitätsstufe Q2, bis 7,50 m Höhe im Treppenhaus, ca. 1.500 m² Anstrich mit Dispersionssilikatfarbe auf Stahlbeton- und Gipskartonwänden sowie Decken, ca. 6.100 m² Anstrich mit wasserabweisender Farbe auf Gipskartonwänden, ca. 450 m² Beschichtungsarbeiten auf Estrichflächen, ca. 230 m²

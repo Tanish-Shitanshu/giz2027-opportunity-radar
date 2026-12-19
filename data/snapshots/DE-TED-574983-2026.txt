@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 574983-2026
+Notice type: cn-standard
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Feuerwehrhaus Bad Marienberg - Rohbau
+Notice title [ENG]: Germany – Construction work – Neubau Feuerwehrhaus Bad Marienberg - Rohbau
+Procedure title [DEU]: Neubau Feuerwehrhaus Bad Marienberg - Rohbau
+Buyer [DEU]: Verbandsgemeinde Bad Marienberg
+CPV: 45000000, 45210000, 45223500, 45262300, 45262500, 45262520
+Place of performance (NUTS): DEB1B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-26+02:00
+Procedure identifier: 5c0e3929-93be-4113-8955-e32ae471c4a2
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Feuerwehrhaus Bad Marienberg - Rohbau
+Lot title [DEU]: Neubau Feuerwehrhaus Bad Marienberg - Rohbau
+
+Lot description [DEU]:
+Bausstelleneinrichtung Erstellung der allgemeinen Baustelleneinrichtung ca. 15 Monate - Containeranlage stellen, reinigen und räumen ca.15 Monate - Herstellen und vorhalten Bauwasser und Baustrom inkl. Verteiler Erd und Kanalarbeiten ca. 100m3 Boden lösen, lagern ca. 40m3 Schotterschicht lösen, lagern ca. 50m3 Sandeinbettung einbauen und verdichten ca. 300m Dränage inkl. Dränageplanung und Einbau ca. 370m KG 2000 DN 100/125/150 ca. 360St KG 2000 DN 100/125/150 Bögen, Abzweige, Muffen ca. 820m Blitzschutzarbeiten 1 St. Leichtflüssigkeitsabscheider 4 St. Kontrollschacht DN400/200 ca. 50m Drinkwasserleitung PE-Rohr Rohbauarbeiten ca. 50m3 Streifenfundamente verschieden Dimmensionen ca 1.650m2 Sauberkeitsschicht ca. 960m2 Dämmung unter Bodenplatte ca. 1.675m2 Ortbeton, Bodennplatte ca. 2200m2 Ortbeton, Wände/Stützen teilweise Sichtbetonqualität ca. 1.700 m2 Stahlbetondecke (Filigrandecke) ca. 70m Ortbeton Unterzüge, Stahlbeton Fertigteile 1xTreppenlauf, ca.99m Betonträger (7St.) ca. 60 m2 KS-Sichtmauerwerk Einlegearbeiten ca. 300m, ca 200St. Einbaudosen

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 131952-2026
+Notice type: cn-standard
+Publication date: 2026-02-25+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Carl-Orff Schule & Medienzentrum - Rohbau etc.
+Notice title [ENG]: Germany – Structural shell work – Neubau Carl-Orff Schule & Medienzentrum - Rohbau etc.
+Procedure title [DEU]: Neubau Carl-Orff Schule & Medienzentrum - Rohbau etc.
+Buyer [DEU]: Landkreis Emsland
+CPV: 45223220, 45210000, 45214200
+Place of performance (NUTS): DE949
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-26+01:00
+Procedure identifier: 0cde4e41-0c04-4a13-8bf3-1c0d3fc20704
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten bestehend aus Erdarbeiten, Entwässerung, Betonarbeiten, Abdichtungsarbeiten, Putzarbeiten, Gerüstbauarbeiten
+Lot title [DEU]: Neubau Carl-Orff Schule & Medienzentrum - Rohbau etc.
+
+Lot description [DEU]:
+Der Neubau der Carl-Orff-Schule und Medienzentrums soll als ein möglichst kompaktes Gebäude über zwei Geschosse als Holz-Hybridbau erstellt werden. Die Gründung erfolgt als Flachgründung auf einer Stahlbeton-Bodenplatte. Die beiden Treppenhauskerne sowie der Aufzugsschacht werden ebenfalls in Stahlbeton ausgeführt. Die sonstigen Wände werden weitestgehend in Holzrahmen- bzw. Holzmassivbauweise erstellt. Dabei ermöglicht die Konstruktionsweise einen höchst flexiblen und umnutzungsfähigen Innenausbau mit leichten Trennwänden. Die Decke über EG wird aus schalltechnischen Gründen als Holz-Beton-Verbunddecke ausgeführt, über dem OG bleibt die Balkenlage der Holzbinderdecke in weiten Teilen sichtbar. Die Lagerung der Decken erfolgt punktuell durch Stützen sowie stellenweise tragende Massivholzwände aus Brettsperrholz. Rohbauarbeiten Gebäudeeckdaten: Brutto-Grundfläche nach DIN 277: 2.993 m2 Netto-Raumflächen nach DIN 277: 2.653 m2 Umbauter Raum gem. DIN 277: 13.252 m3 Erdarbeiten für Flachgründung 1.800 m2 Abdichtung gegen austeigende Feuchtigkeit 1.800 m2 Gerüst 2.186 m2, ca. 16 Wochen Standzeit

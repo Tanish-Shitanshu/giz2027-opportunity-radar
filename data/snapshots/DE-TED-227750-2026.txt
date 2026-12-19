@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 227750-2026
+Notice type: can-standard
+Publication date: 2026-04-02+02:00
+Notice title [DEU]: Deutschland – Ingenieur- und Hochbauarbeiten – Ahlbachgruppe - Neubau der Kläranlage - Stahl- und Metallbauarbeiten
+Notice title [ENG]: Germany – Engineering works and construction works – Ahlbachgruppe - Neubau der Kläranlage - Stahl- und Metallbauarbeiten
+Procedure title [DEU]: Ahlbachgruppe - Neubau der Kläranlage - Stahl- und Metallbauarbeiten
+Buyer [DEU]: BayernGrund Grundstücksbeschaffungs- und -erschließungs-GmbH
+Winner [DEU]: Roleff GmbH & Co. KG
+CPV: 45220000
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: bbc2d787-962e-44df-bdf0-e90eeb63885f
+Official language: DEU
+
+Procedure description [DEU]:
+Ahlbachgruppe - Neubau der Kläranlage: Kurzbeschreibung Massen: Errichtung von 5 Bauwerken aus Stahl, bestehend aus diversen Stahlträgern HEA, HEB, Wandverkleidung aus ISO-Paneelen, Dacheindeckung aus ISO-Paneelen, Türen, Tore, Fenster, mit Statik, betriebs- und funktionsfertig montiert, bestehend aus Rechengebäude - 40.000 kg Stahlkonstruktionen - 430 m2 Wandverkleidung - 450 m2 Dacheindeckung - 7 Fenster - 3 Tore - 3 Türen - 1 Flächenkrananlage Maschinenhaus Abwasser - 50 m2 Wandverkleidung - 4 Fenster - 1 Tür Maschinenhaus Schlamm - 85.000 kg Stahlkonstruktionen - 600 m2 Wandverkleidung - 1.000 m2 Dacheindeckung - 21 Fenster - 3 Türen - 7 Tore - 1 Flächenkrananlage Gasmessraum - 4.000 kg Stahlkonstruktionen - 60 m2 Wandverkleidung - 70 m2 Dacheindeckung - 3 Türen Treppenturm - 10.000 kg Stahlkonstruktionen - 1 Treppenanlage - 260 m2 Wandverkleidung - 50 m2 Dacheindeckung - 3 Türen - 2 Fenster
+Lot title [DEU]: Ahlbachgruppe - Neubau der Kläranlage - Stahl- und Metallbauarbeiten
+
+Lot description [DEU]:
+Baubeschreibung 1. Allgemeine Beschreibung der Bauleistung: Der ZV Ahlbachgruppe Hoch 5 beabsichtigt den Neubau einer Kläranlage. Die Maßnahme umfasst den Neubau der kompletten Abwasserreinigung (mechanisch, biologisch, chemisch) und der Schlammbehandlung (Schlammfaulung und -entwässerung). Der Leistungsumfang des AN umfasst für das vorliegende Fachgewerk VE 3035 "Stahl- und Metallbauarbeiten" im einzelnen folgende Leistungen: - Lieferung einer prüffähigen Gebäudestatik für alle Bauwerke - Lieferung von Montagezeichnungen für alle Bauwerke - Lieferung und Montage von Stahlhallen mit Fassadenverkleidung, Dacheindeckung, Türen, Tore, Fenster - Lieferung und Montage eines Treppenturm mit Fassade, Dacheindeckung und Treppenanlage - Lieferung und Montage von Fassadenelementen, Dacheindeckung für bauseits errichtete Gebäude aus Stahlbeton / Mauerwerk Die Elektroinstallation wird bauseits ausgeführt. Parallel zu den Arbeiten des AN werden die Rohrleitungsarbeiten im Außenbereich, der Straßen und Wegebau und die notwendigen Ausbauarbeiten ausgeführt. Es muss mit gegenseitigen Beeinflussungen des Montageablaufs gerechnet werden. Kleinere Wartezeiten werden nicht vergütet. Vorleistungen des Auftragnehmers für die Leistungen anderer Auftragnehmer sind in Absprache mit diesen und der Bauleitung nach Aufforderung in angemessener Frist zu erbringen. Dies trifft auch für Teile einer Leistung (Position) zu. Nicht besonders vergütet werden Verzögerungen und Unterbrechungen des Arbeitsablaufes, mit denen bei Angebotsabgabe zu rechnen war, d.h. die aus dem Bauzeitenplan, der Leistungsbeschreibung und dem vorgesehenen Bauablauf zu erkennen waren. Der Betrieb der Kläranlage darf durch die Arbeiten nicht wesentlich gestört werden. Die Funktion der Anlage muss in jedem Fall und zu jeder Zeit aufrechterhalten bleiben. 2. Lage der Baustelle: Am Augraben in 97297 Waldbüttelbrunn neben bestehender Kläranlage des ZV 3. Zufahrt zur Baustelle: Von der BAB 03 Würzburg - Frankfurt am Main - Bundesstraße 8 - Zufahrt über Straße mit geringer Durchfahrtsbreite max. 3,0 m. Die Zufahrt zur Baustelle erfolgt über eine zentralgeführte, geschotterte Baustraße. An und um die Gebäude ist bis ca. - 0,40 m OK Bodenplatte angefüllt (Erdplanum).

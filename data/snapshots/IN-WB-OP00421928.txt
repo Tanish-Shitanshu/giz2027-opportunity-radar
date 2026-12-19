@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00421928
+Notice type: Contract Award
+Notice date: 21-Jan-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - DARJEELING-498025-CW-RFB
+Bid description: Mandarin Orange Plantation Allied Activity works through e-Tender Process at  Balasun Dara Gaon  Water Users Association ,Block-Sukhiapokhri  Under DPMU Darjeeling,WBADMIP Ph-II
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - DARJEELING-498025-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Mandarin Orange Plantation (1.33 ha) Allied works at Block-Sukhiapokhri in Balasun dara Gaonn WUA in the district of Darjeeling under WBADMIP PH-II
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/23
+Duration of Contract
+90 Day(s)
+Awarded Bidder(s):
+COOCHBEHAR UN CO OP LABO CONT AND CONS SOCI LTD (1054160)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 25301.00
+Signed Contract price
+INR 25301.00
+[REDACTED]

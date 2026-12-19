@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 328118-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – GNUE Erweiterung JVA Halle, 3.TM, Herbert-Post-Straße 8, 06118 Halle (Saale) - Installation Elektro- und Datentechnik (SHL 508-24)
+Notice title [ENG]: Germany – Electrical wiring and fitting work – GNUE Erweiterung JVA Halle, 3.TM, Herbert-Post-Straße 8, 06118 Halle (Saale) - Installation Elektro- und Datentechnik (SHL 508-24)
+Procedure title [DEU]: GNUE Erweiterung JVA Halle, 3.TM, Herbert-Post-Straße 8, 06118 Halle (Saale) - Installation Elektro- und Datentechnik (SHL 508-24)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: Elektro Bohndorf GmbH
+CPV: 45311000
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Total value: 2057065.36 EUR
+Result value: 2057065.36 EUR
+Procedure identifier: 0815a91b-86b1-44e6-985e-e4cb4c4eeea0
+Official language: DEU
+
+Procedure description [DEU]:
+Installation Elektro- und Datentechnik
+Lot title [DEU]: GNUE Erweiterung JVA Halle, 3.TM, Herbert-Post-Straße 8, 06118 Halle (Saale) - Installation Elektro- und Datentechnik (SHL 508-24)
+
+Lot description [DEU]:
+Installation Elektro- und Datentechnik: 1 St. Stationsgebäude Stahlbeton Elementbauweise Abmessung LxBxH 13x6x3,5 m 1 St. Mittelspannungsschaltanlage 20 kV, luftisoliert 1 St. Gießharztransformator 630 kVA 0,4 / 15/20 kV umschaltbar 1 St Netzersatzanlage 250 kVA 4 St. Dezentrale Notlichtgeräte Sicherheitsbeleuchtung 2 St. Niederspannungshauptverteilung Abmessungen HxBxT bis 2000x5000x600 mm 3 St. Gebäudehauptverteilung Abmessungen HxBxT bis 2000x2000x350 mm 7 St. Standverteiler Abmessungen HxBxT bis 2000x1050x275 mm , 5 St. Wandverteiler Abmessungen 1.200 m Kabelrinne, Kabelleitern Abmessungen BxH bis 500 x 60 mm, 60 m Brüstungskanal Stahlblech Abmessungen BxH bis 170 x 70 mm, 1.500 m Elektroinstallationsrohr PVC / Aluminium bis EN 32, Aufputz, 70 m Unterflur-Installationskanal , 100 St. Kabelabschottungen S90 900 m Kabel und Leitungen NYY / NYCWY - J bis 4 x 150 mm2 diverse Verlegearten, 250 m Kabel und Leitungen NYY / NYCWY - J bis 4 x 95 mm2 diverse Verlegearten, 1.500 m Kabel und Leitungen NYY / NYCWY - J bis 4 x 50 mm2 diverse Verlegearten, 2.000 m Kabel und Leitungen NYY / NYCWY - J bis 4 x 25 mm2 diverse Verlegearten, 2.500 m Kabel und Leitungen NYM - J bis 5 x 25 mm2 diverse Verlegearten 50.000 m Kabel und Leitungen NYY / NYM - J bis 3 x 2,5 mm2 diverse Verlegearten 1.000 St. Installationsgeräte Auf- und Unterputz 575 St. An- und Einbauleuchten , 120 St. Sicherheits- und Rettungszeichenleuchten (Systemleuchten) 45 St. Techn. Mastleuchten LPH 6 m 4 St. Netzwerkschränke HxBxT bis 2000x800x1200 mm 21.000 m Datenleitung Cat 7A diverse Verlegearten, 3.000 m Datenleitung LWL Multimode OM4 / Monomode OS 2 12 F diverse Verlegearten, 3.500 m Fernmeldeleitungen bis 50 DA, diverse Verlegearten 150 St. Datendosen modular bis 3xRJ45 Cat 6A, 1 St. Netzwerk aktiv (Switche, Firwall) 4 St. RWA-Anlagen

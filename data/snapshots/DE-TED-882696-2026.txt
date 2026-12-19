@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882696-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – DSTW NB Rostock Serie-01- Abschnitt Bentwisch - TK
+Notice title [ENG]: Germany – Electrical fitting work – DSTW NB Rostock Serie-01- Abschnitt Bentwisch - TK
+Procedure title [DEU]: DSTW NB Rostock Serie-01- Abschnitt Bentwisch - TK
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+Winner [DEU]: Axians GA Netztechnik GmbH
+CPV: 45311200, 45312100, 45312200, 45314310
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 09213941-50ba-4c35-bc9f-f0c4f806a284
+Official language: DEU
+
+Procedure description [DEU]:
+Die Bahnstrecke Stralsund - Rostock Hbf (Strecke 6322) stellt die Verbindung zwischen diesen beiden Hansestädten in Mecklenburg-Vorpommern dar. Sie wird im Wesentlichen von Stellwerken gesteuert, deren Anlagen nicht mehr dem aktuellen Stand der Technik entsprechen. Von der DB InfraGO AG wird aus diesen Gründen die Erneuerung der abgängigen LST-Anlagen erwogen. Hierfür wurde das Projekt „Ersatzneubau/Erneuerung DSTW-NB Rostock Serie 01 - G.016000295 – “ Bast erstellt. Anlass dieses Projektes ist die Erneuerung der Leit- und Sicherungstechnik im Bahnhof Bentwisch. Die Leistungen dieser Ausschreibung umfassen Gleisfeldverkabelung TK des DSTW zwischen dem Gleisfeldkonzentrator (Gfk) und den Feldelementanschlussschränken. Weiterhin die Ausrüstung des Gfk mit Anlagen wie Übertragungstechnik, EMA, BMA sowie Zusammenhangsleistungen an den Streckenfernmeldekabeln.
+Lot title [DEU]: DSTW NB Rostock Serie-01- Abschnitt Bentwisch - TK
+
+Lot description [DEU]:
+Die Bahnstrecke Stralsund - Rostock Hbf (Strecke 6322) stellt die Verbindung zwischen diesen beiden Hansestädten in Mecklenburg-Vorpommern dar. Sie wird im Wesentlichen von Stellwerken gesteuert, deren Anlagen nicht mehr dem aktuellen Stand der Technik entsprechen. Von der DB InfraGO AG wird aus diesen Gründen die Erneuerung der abgängigen LST-Anlagen erwogen. Hierfür wurde das Projekt „Ersatzneubau/Erneuerung DSTW-NB Rostock Serie 01 - G.016000295 – “ Bast erstellt. Anlass dieses Projektes ist die Erneuerung der Leit- und Sicherungstechnik im Bahnhof Bentwisch. Die Leistungen dieser Ausschreibung umfassen Gleisfeldverkabelung TK des DSTW zwischen dem Gleisfeldkonzentrator (Gfk) und den Feldelementanschlussschränken. Weiterhin die Ausrüstung des Gfk mit Anlagen wie Übertragungstechnik, EMA, BMA sowie Zusammenhangsleistungen an den Streckenfernmeldekabeln.

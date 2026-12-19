@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 333957-2026
+Notice type: cn-standard
+Publication date: 2026-05-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45262670, 45421130, 44221220, 44221100, 45421132, 45421100, 45421143, 45212190
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: 30ef249e-5083-4189-b174-bc307f60e4b9
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil- (Wände/ Decken) und Mauerwerkskonstruktion sowie einer WDVS-Fassade konzipiert. Eine sep. Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang und somit zur Baumaßnahme. Die Werkhalle ist ebenfalls als Ortbeton- und Halbfertigteilkonstruktion (Wände) konzipiert und wird mit einer WDVS-Fassade ausgeführt. Alle Fensterelemente werden innenbündig eingebaut und erhalten außen eine stark abgeschrägte Fensterbank sowie als Sonnenschutz einen Raffstore. Je nach Sicherheitsstufe des dahinter befindlichen Raums erhalten die Fensterelemente einen Öffnungsflügel inkl. einer Lochblechverkleidung als Durchreichschutz. Die Außen- bzw. Innentüren sind in der Widerstandsklassen RC2/3/4 und als Schleusenkombination geplant oder als Notausgangstür, welche mit einer Fluchttürsicherung ausgestaltet werden. Die Notausgänge münden ausnahmslos in gesicherte Bereiche.
+Lot title [DEU]: Metallbauarbeiten
+
+Lot description [DEU]:
+VWR43-400-03 Metallbauarbeiten 73 Alu-Fensterelemente RC 3 tlw. mit Sonnenschutz 4 Alu-Fensterelemnte RC 4 8 Alu-Türelemente RC 3 1 Alu-Türelement RC 4 4 Alu-Innentürelemente RC 3 4 Alu-Innentürelemente RC3 und T30-RS 4 Stahlblech-Brandschutz-Türelemente 1 Textiler Feuerschutzabschluss 24 Fluchttürsicherungen

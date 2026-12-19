@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 204113-2026
+Notice type: can-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Geb.4201 Energetische Sanierung + BS (A, D, E) - VE353 Mauer-, Stahlbeton- und Estricharbeiten (Teil A)
+Notice title [ENG]: Germany – Reinforced-concrete work – Geb.4201 Energetische Sanierung + BS (A, D, E) - VE353 Mauer-, Stahlbeton- und Estricharbeiten (Teil A)
+Procedure title [DEU]: Geb.4201 Energetische Sanierung + BS (A, D, E) - VE353 Mauer-, Stahlbeton- und Estricharbeiten (Teil A)
+Buyer [DEU]: Gottfried Wilhelm Leibniz Universität Hannover Stiftung Öffentlichen Rechts
+Winner [DEU]: ASS-Bau Liebenau GmbH & Co. KG
+CPV: 45262310, 45262321, 45262500, 45410000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 111521.35 EUR
+Result value: 111521.35 EUR
+Procedure identifier: b0c12962-c679-485e-ad30-cd2a9b4bdcf0
+Official language: DEU
+
+Procedure description [DEU]:
+Das Gebäude der Fakultät für Architektur & Landschaft in der Herrenhäuser Str. 8 wurde in den 1960-er Jahren als Werkkunstschule in massiver Bauweise (Stahlbeton-Skelettbau) errichtet; in den Jahren 2001/2002 fand ein umfangreicher Innenumbau statt. Das Gebäude besteht aus 5 Gebäudeteilen (A-E). Die Leibniz Universität Hannover plant im Rahmen einer gesonderten Maßnahme die Sanierung der Fassaden- und einiger Dachbereiche des Gebäudes. Um Synergien, z.B. bei der Räumung von Gebäudebereichen, zu nutzen und die Schnittstellen zwischen den beiden Maßnahmen direkt zu bearbeiten (z.B. Anschluss Brandschutzwände an Fensterfassade), wird parallel zur Brandschutzsanierung auch die Fassadensanierung ausgeführt. Im Zuge dieser Baumaßnahme werden Mauer-, Stahlbeton- und Estricharbeiten für Bauteil A ausgeschrieben.
+Lot title [DEU]: Geb.4201 Energetische Sanierung + BS (A, D, E) - VE353 Mauer-, Stahlbeton- und Estricharbeiten (Teil A)
+
+Lot description [DEU]:
+Mauer-, Stahlbeton- und Estricharbeiten gemäß beigefügtem Leistungsverzeichnis u.a. Vorbereitende, Erd- und Abbrucharbeiten, Mauerarbeiten, Beton- und Stahlbetonarbeiten, Putzarbeiten, Estricharbeiten, Stundenlohnarbeiten.

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 864986-2026
+Notice type: can-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Umbau von Gebäuden – Ex-post: Neubau als Erweiterung Lambertischule Coesfeld: Bauhauptgewerk
+Notice title [ENG]: Germany – Building alteration work – Ex-post: Neubau als Erweiterung Lambertischule Coesfeld: Bauhauptgewerk
+Procedure title [DEU]: Ex-post: Neubau als Erweiterung Lambertischule Coesfeld: Bauhauptgewerk
+Buyer [DEU]: Stadt Coesfeld
+CPV: 45262700, 45210000
+Place of performance (NUTS): DEA35
+Procedure type: open
+Contract nature: works
+Procedure identifier: 6b7ed4f7-8ade-44ce-9be5-757044dbcf6e
+Official language: DEU
+
+Procedure description [DEU]:
+Die Lambertischule in Coesfeld erhält einen zweigeschossigen Erweiterungsbau in Holz-Massivbauweise mit Flachdach. Das Hauptgebäude aus dem Jahr 1952 steht unter Denkmalschutz und umfasst einschließlich des Kellergeschosses vier Geschosse. Durch die gewählte Holzbauweise kann die Bauzeit reduziert und der laufende Schulbetrieb kann weitgehend aufrechterhalten werden. Der bestehende Pavillon bleibt bis zur Fertigstellung des Erweiterungsbaus in Nutzung und wird anschließend zurückgebaut. Im Zuge dessen erfolgt auch die Neugestaltung der Schulhofflächen.
+Lot title [DEU]: Ex-post: Neubau als Erweiterung Lambertischule Coesfeld: Bauhauptgewerk
+
+Lot description [DEU]:
+Die angefragten Leistungen enthalten die Erd- und Gründungsarbeiten, einschließlich Entwässerungskanalarbeiten unter dem Gebäude der Erweiterung, teilweise Verblendarbeiten sowie Umbauarbeiten im Bestand Erdungsanlage, Erd- und Entwässerungskanalarbeiten für ca. 450 m Schmutz- und Regenentwässerung Betonarbeiten für Fundamente, Sohle und Betonbauteile mit ca. 225 m3 Beton und ca. 13,5 to Betonstahl Gerüstarbeiten mit ca. 1.100 m2 Verblendarbeiten mit ca. 280 m2 Abbruch von Wand + Decken Bereichen und darauffolgende Erstellung eines Aufzugsschachtes aus KS-Mauerwerk vom Keller bis Dachgeschoss (3. OG) Mit den in diesem Leistungsverzeichnis beschriebenen Arbeiten ist umgehend nach der Beauftragung zu beginnen. Die Leistungen für die Erweiterung samt TGA einbauten unter der Sohle sind bis 02.2027 zu erbringen. Die Leistungen Umbau im Bestand sowie die Verblendung nach Montage des Holzbaus erfolgen in den Monaten 03.-06.2027. Die Montage der Holzkonstruktion ist für Ende Februar 2027 geplant und erfolgt auf der in diesem LV beinhaltenden Gründung aus Stahlbeton, samt Aufkantungen.

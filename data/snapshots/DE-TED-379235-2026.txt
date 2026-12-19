@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 379235-2026
+Notice type: cn-standard
+Publication date: 2026-06-03+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Sanierung und Umbau Schloss - Putzarbeiten
+Notice title [ENG]: Germany – Plastering work – Sanierung und Umbau Schloss - Putzarbeiten
+Procedure title [DEU]: Sanierung und Umbau Schloss - Putzarbeiten
+Buyer [DEU]: Schloss-Stadt Hückeswagen
+CPV: 45410000
+Place of performance (NUTS): DEA2A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-03+02:00
+Procedure identifier: 0f9a4734-0a20-49ec-9152-a899570e6858
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung von Putzarbeiten nach DIN 18350 im denkmalgeschützten Bestandsgebäude. Die Leistungen umfassen mineralische Putzsysteme auf historischen Untergründen, insbesondere Naturstein-, Mischmauerwerks-, Fachwerk- und Stahlbetonflächen, einschließlich Untergrundvorbereitung, Fehlstellenbearbeitung, Kalkputz- und Kalk-Wärmedämmputzsystemen, Armierungslagen sowie Detailausbildungen an Leibungen, Anschlüssen und Sonderbereichen.
+Lot title [DEU]: Sanierung und Umbau Schloss - Putzarbeiten
+
+Lot description [DEU]:
+Im Leistungsumfang enthalten sind insbesondere: - Innenputzarbeiten als Kalkputz, ca. 1.380 m2 - Kalk-Wärmedämmputz, ca. 1.460 m2 - Armierungslagen, ca. 1.760 m2 - Untergrundvorbereitung und Bearbeitung historischer Wandflächen, ca. 3.000 m2 - Untergrundausgleich und Fehlstellenbearbeitung, ca. 1.300 m2 - Kalkschlämmputzflächen, ca. 390 m2 - Putzarbeiten auf Fachwerkwänden, ca. 350 m2 - Leibungen und Detailausbildungen einschließlich Schleppstreifen und Anschlussdetails, ca. 400 lfm - Putzergänzungen in Gewölbe-, Turm- und Sonderbereichen - Teilbereiche Außenputz- und Ausbesserungsarbeiten Besonderheiten der Maßnahme: - Ausführung im denkmalgeschützten Bestand mit erhöhten Anforderungen an handwerkliche Qualität und historische Detailausbildung - Verarbeitung mineralischer Putzsysteme auf unterschiedlichen Untergründen wie Naturstein, Mischmauerwerk, Fachwerk und Stahlbeton - Teilweise Arbeiten in großen Raumhöhen und erschwert zugänglichen Bereichen - Abschnittsweise Ausführung unter enger Koordination mit Folgegewerken

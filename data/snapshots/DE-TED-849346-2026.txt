@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 849346-2026
+Notice type: can-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Bau von Bahnhöfen – FC: Bauleistung Eiserfeld (Sieg); Strecke: 2880; Kilometrierung: 110,4 - 110,7
+Notice title [ENG]: Germany – Railway station construction work – FC: Bauleistung Eiserfeld (Sieg); Strecke: 2880; Kilometrierung: 110,4 - 110,7
+Procedure title [DEU]: FC: Bauleistung Eiserfeld (Sieg); Strecke: 2880; Kilometrierung: 110,4 - 110,7
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+Winner [DEU]: KAF Falkenhahn Bau AG
+CPV: 45213321
+Place of performance (NUTS): DEA5A
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 53e00af6-bf3e-4b33-934c-4cc2af92c6b5
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung sind Bauleistungen für die barrierefreie Erneuerung und Modernisierung des Verkehrsbahnhofs Eiserfeld (Sieg). Die Maßnahme umfasst insbesondere den Ersatzneubau der Personenunterführung einschließlich Treppenanlagen, den Neubau einer barrierefreien Rampenanlage und einer Aufzugsanlage, die Erneuerung von Bahnsteiganlagen einschließlich Bahnsteigbelägen, Bahnsteigausstattung und Wetterschutzhäusern, die Herstellung von Entwässerungsanlagen sowie umfangreiche Kabeltiefbau- und Elektrotechnikarbeiten. Weiterhin sind mehrere Gleisquerungen im Rohrvortriebsverfahren, Oberbauarbeiten im Gleisbereich sowie Kampfmittelsondierungen Bestandteil des Auftrags. Die wesentlichen Mengen umfassen: • ca. 2.300 m³ Baugrubenaushub, • ca. 470 m³ Stahlbeton- und Ingenieurbauleistungen, • ca. 270 m² Spundwandverbau, • ca. 620 m² Neubau Bahnsteigpflasterflächen, • ca. 320 m Anpassung und Wiedereinbau vorhandener Bahnsteigkanten, • ca. 2.000 m Kabelschutzrohrtrassen, • Neubau von 2 Wetterschutzhäusern, • Herstellung von 3 Gleisquerungen mittels Rohrvortriebsverfahren, • Oberbauarbeiten einschließlich Weichenumbauten und Gleisanpassungen, • ca. 350 Kampfmittelsondierungen sowie zugehörige Räum- und Dokumentationsleistungen.
+Lot title [DEU]: FC: Bauleistung Eiserfeld (Sieg); Strecke: 2880; Kilometrierung: 110,4 - 110,7
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind Bauleistungen für die barrierefreie Erneuerung und Modernisierung des Verkehrsbahnhofs Eiserfeld (Sieg). Die Maßnahme umfasst insbesondere den Ersatzneubau der Personenunterführung einschließlich Treppenanlagen, den Neubau einer barrierefreien Rampenanlage und einer Aufzugsanlage, die Erneuerung von Bahnsteiganlagen einschließlich Bahnsteigbelägen, Bahnsteigausstattung und Wetterschutzhäusern, die Herstellung von Entwässerungsanlagen sowie umfangreiche Kabeltiefbau- und Elektrotechnikarbeiten. Weiterhin sind mehrere Gleisquerungen im Rohrvortriebsverfahren, Oberbauarbeiten im Gleisbereich sowie Kampfmittelsondierungen Bestandteil des Auftrags. Die wesentlichen Mengen umfassen: • ca. 2.300 m³ Baugrubenaushub, • ca. 470 m³ Stahlbeton- und Ingenieurbauleistungen, • ca. 270 m² Spundwandverbau, • ca. 620 m² Neubau Bahnsteigpflasterflächen, • ca. 320 m Anpassung und Wiedereinbau vorhandener Bahnsteigkanten, • ca. 2.000 m Kabelschutzrohrtrassen, • Neubau von 2 Wetterschutzhäusern, • Herstellung von 3 Gleisquerungen mittels Rohrvortriebsverfahren, • Oberbauarbeiten einschließlich Weichenumbauten und Gleisanpassungen, • ca. 350 Kampfmittelsondierungen sowie zugehörige Räum- und Dokumentationsleistungen.

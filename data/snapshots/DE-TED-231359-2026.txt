@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 231359-2026
+Notice type: can-standard
+Publication date: 2026-04-03+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Baustrom, Baubeleuchtung
+Notice title [ENG]: Germany – Electrical fitting work – Baustrom, Baubeleuchtung
+Procedure title [DEU]: Baustrom, Baubeleuchtung
+Buyer [DEU]: Gemeinde Inning a. Ammersee
+Winner [DEU]: Boels Rental Germany GmbH
+CPV: 45311200
+Place of performance (NUTS): DE21L
+Procedure type: open
+Contract nature: works
+Total value: 79328 EUR
+Result value: 79328 EUR
+Procedure identifier: 3754f08b-be78-4207-b705-7f8521d48eb5
+Official language: DEU
+
+Procedure description [DEU]:
+Beschreibung: Mengen ca. 1 St. Baustellen-Anschlussschrank 250A, 3 St. Baustellen-Gruppenverteiler, 3 St. Baustellen-Endverteiler, 190m Gummi-Schlauchleitung 5x95qmm, 300m Gummi-Schlauchleitung 5x16qmm, 300m Gummikabel 5x2,5qmm, 200m Gummikabel 3x2,5qmm, 18 St. Not-LED_Wannenleuchten IP65, 1000m Leerrohr in Schüttbeton FFKuS-EM-F HO25, 200 St Wandauslassdose Ortbeton, 220 St. Wand- und Deckenkrümmer 30° für Rohre Durchmesser 25mm in Ortbeton
+Lot title [DEU]: Baustrom, Baubeleuchtung
+
+Lot description [DEU]:
+Beschreibung: Mengen ca. 1 St. Baustellen-Anschlussschrank 250A, 3 St. Baustellen-Gruppenverteiler, 3 St. Baustellen-Endverteiler, 190m Gummi-Schlauchleitung 5x95qmm, 300m Gummi-Schlauchleitung 5x16qmm, 300m Gummikabel 5x2,5qmm, 200m Gummikabel 3x2,5qmm, 18 St. Not-LED_Wannenleuchten IP65, 1000m Leerrohr in Schüttbeton FFKuS-EM-F HO25, 200 St Wandauslassdose Ortbeton, 220 St. Wand- und Deckenkrümmer 30° für Rohre Durchmesser 25mm in Ortbeton

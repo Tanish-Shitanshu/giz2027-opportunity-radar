@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 809245-2026
+Notice type: can-standard
+Publication date: 2026-11-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Los 07 Erweiterter Rohbau 02 - Sicherheitstechnische Maßnahmen Landtag, Domplatz 6-9, 39104 Magdeburg (NML_218-25)
+Notice title [ENG]: Germany – Structural shell work – Los 07 Erweiterter Rohbau 02 - Sicherheitstechnische Maßnahmen Landtag, Domplatz 6-9, 39104 Magdeburg (NML_218-25)
+Procedure title [DEU]: Los 07 Erweiterter Rohbau 02 - Sicherheitstechnische Maßnahmen Landtag, Domplatz 6-9, 39104 Magdeburg (NML_218-25)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: Toepel Bauunternehmung GmbH
+CPV: 45223220
+Place of performance (NUTS): DEE03
+Procedure type: open
+Contract nature: works
+Total value: 178179.69 EUR
+Result value: 178179.69 EUR
+Procedure identifier: db15492e-fff8-4880-b9ab-7a90ec212be3
+Official language: DEU
+
+Procedure description [DEU]:
+Los 07 Erweiterter Rohbau 02
+Lot title [DEU]: Los 07 Erweiterter Rohbau 02 - Sicherheitstechnische Maßnahmen Landtag, Domplatz 6-9, 39104 Magdeburg (NML 218-25)
+
+Lot description [DEU]:
+Baustelleneinrichtung Baustellensicherung Abbrucharbeiten, Einbauten abbrechen, Innentüren, Holz und Aluminium abbrechen MW-Wände abbrechen - 90m² GK-Wände abbrechen - 56 m² GK - Vorwände abbrechen - 180m² Sanitärtrennwände abbrechen - 40m Plattenbeläge abbrechen - 350m² diverse Möbel und Einbauten abbrechen Heizestrich 60mm, CT-C40-F6 - 320m² inkl. Dämmung Herstellung Bodenabsenkungen Stahlbeton, 32m² Herstellung Fundamente für Ladesäulen Herstellen von Türöffnungen in Bestandswänden- 16 Stk. Putzarbeiten, Kalkzementputz, Gipsputz bis Q4 Stahlkonstruktion über Bestandsdecke als Aufstellkonstruktion für Serverschränke Abdichtungsarbeiten in Bodenabsenkungen Stundenlohnarbeiten

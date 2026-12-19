@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 62610-2026
+Notice type: can-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Hochschulen – HNEE Hochschule für Nachhaltige Entwicklung Eberswalde, Neubau Laborgebäude Waldcampus, Vergabe von Generalunternehmerleistungen mit Leistungen der Ausführungsplanung
+Notice title [ENG]: Germany – Construction work for college buildings – HNEE Hochschule für Nachhaltige Entwicklung Eberswalde, Neubau Laborgebäude Waldcampus, Vergabe von Generalunternehmerleistungen mit Leistungen der Ausführungsplanung
+Procedure title [DEU]: HNEE Hochschule für Nachhaltige Entwicklung Eberswalde, Neubau Laborgebäude Waldcampus, Vergabe von Generalunternehmerleistungen mit Leistungen der Ausführungsplanung
+Buyer [DEU]: Brandenburgischer Landesbetrieb für Liegenschaften und Bauen (BLB) - Zentrale Vergabestelle
+Winner [DEU]: Ed. Züblin AG, Direktion Nord-Ost, Bereich Brandenburg
+CPV: 45214300, 45200000, 45214610, 45262310, 45300000
+Place of performance (NUTS): DE405
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 30599102.59 EUR
+Result value: 30599102.59 EUR
+Procedure identifier: 771f5029-817c-40f1-9368-2209cae90b1c
+Official language: DEU
+
+Procedure description [DEU]:
+Vergabe von Generalunternehmerleistungen mit Leistungen der Ausführungsplanung
+Lot title [DEU]: HNEE Hochschule für Nachhaltige Entwicklung Eberswalde, Neubau Laborgebäude Waldcampus, Vergabe von Generalunternehmerleistungen mit Leistungen der Ausführungsplanung
+
+Lot description [DEU]:
+Planung (ab Leistungsphase 5) und Errichtung eines mit EFRE-Mitteln geförderten Laborneubaus im Waldcampus für die Hochschule für nachhaltige Entwicklung Eberswalde mit folgenden wesentlichen Merkmalen: - Gebäude mit Unterkellerung und drei Obergeschossen, mit Laboren, Werkstätten, technischen Versuchsflächen und Büro- und Besprechungsräumen - BGF 6.560 m2, BRI 37.485 m3, 2700 m2 Labor- und Büroflächen - anspruchsvolle Baugrundsituation mit Grundwasserabsenkung und Versickerung im Wald - Tragende Außenwände (UG) aus Stahlbeton d = 35 cm gem. Statik inkl. Schalung und Bewehrung. In den oberen Geschossen Holzskelettbau (Regelraster 3,60m x 6,00m) mit tragenden Holzstützen (BSH) und teilweise Stahlbetonstützen (je 35x35cm) im Außenwandbereich (EG). Die aussteifenden Treppenhauskerne und Schächte werden in Stahlbeton d=25cm errichtet, ebenso Teilbereiche der Hallenaußenwand - anspruchsvolle Technik, insbesondere Lüftungsanlagen, labortechnische Anlagen und Gebäudeautomation - Bauen nach BNB-Kriterien Zertifizierung Silberstandard - umfangreiche Außenanlagen u.a. mit Regenwasserversickerung, Nahewärmeleitungen, Abwasser- und Regenwasserleitungen, befahrba - mit befahrbarer Halle - Photovoltaik auf dem Dach - Kältemaschine und Wärmepumpen auf dem Dach

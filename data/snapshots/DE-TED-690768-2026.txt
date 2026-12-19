@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 690768-2026
+Notice type: cn-standard
+Publication date: 2026-10-07+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – Neubau Kita Schwalbennest - Dachdeckung
+Notice title [ENG]: Germany – Roof-covering work – Neubau Kita Schwalbennest - Dachdeckung
+Procedure title [DEU]: Neubau Kita Schwalbennest - Dachdeckung
+Buyer [DEU]: Gemeinde Schönefeld
+CPV: 45261210
+Place of performance (NUTS): DE406
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-25+01:00
+Procedure identifier: 57a85f0e-8e49-45d5-9db5-cb8a98c3d94e
+Official language: DEU
+
+Procedure description [DEU]:
+Das neue Kitagebäude ist ein 2-geschossiger, im EG L-förmiger, Bau mit zum Teil auskragendem Obergeschoss. Es sollen insgesamt 168 Kinder untergebracht werden. Im EG sind Gruppen- und Nebenräume für 60 Krippen- und im OG für 108 Kitakinder geplant. Für ca. 40 Mitarbeiter sind Sozial- und Nebenräume geplant. Im EG wird die Kitaleitung im nördlichen Gebäudeteil untergebracht, sowie ein Büro- und Kursraum für die Kiez-Arbeit. Der Haupteingang ist an dem Vorplatz zum Schwalbenweg hin angeordnet. Die interne Erschließung erfolgt über zwei innenliegende Treppenhäuser und einen zentralen Flur. Im Foyer sind sowohl im EG, als auch im OG die Mensen mit mobilen Trennwandsystemen geplant, welche auch für Aufführungen oder Versammlungen genutzt und in der Fläche erweitert werden können. Das Gebäude ist in massiver Bauweise als KS-Mauerwerksbau mit Stahlbetondecken und einer Holz-Satteldachkonstruktion im OG geplant. Über dem nördlichen eingeschossigen Gebäudeteil ist ein Stahlbeton-Flachdach geplant. Auf beiden Dachformen ist ein Gründachaufbau mit extensiver Begrünung als Warmdachkonstruktion vorgesehen. Die Fassade bekommt in Teilbereichen eine Vorhangfassade aus Holz und ansonsten eine Vorsatzklinkerschale mit entsprechenden Dämmungen. Weitere Informationen entnehmen Sie bitte den Vergabeunterlagen.
+Lot title [DEU]: Neubau Kita Schwalbennest - Dachdeckung
+
+Lot description [DEU]:
+Grobmengenangabe: Stehfalzdeckung Aluminium: 1350 m2 davon Gründach: 1200 m2 Flachdach als Bitumendach: 260 m2 davon als Gründach: 260 m2 Blitzschutz Klempner- und Dachentwässerung

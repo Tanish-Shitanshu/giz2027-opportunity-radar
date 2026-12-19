@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 786431-2026
+Notice type: cn-standard
+Publication date: 2026-11-12+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Dieckhausschule - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Dieckhausschule - Rohbauarbeiten
+Procedure title [DEU]: Neubau Dieckhausschule - Rohbauarbeiten
+Buyer [DEU]: Stadt Papenburg
+CPV: 45223220
+Place of performance (NUTS): DE949
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: ec75688e-855c-4a9f-ac45-61fe96c7a31a
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau Dieckhausschule - Rohbauarbeiten
+
+Lot description [DEU]:
+Turmdrehkran 1 St., Aushub verschiedener Fundamente 330m3, Feinplanum 1.350 m2, Rohrmontage Grundleitungen aus Polypropylen, Abdrücken der Schmutzwasseranlagen, Mehrsparten Hauseinführung 1 Stück., Einsparten Hauseinführung Strom 3 Stück., Verlorene Schalung der Streifenfundamente 700 m2, Sauberkeitsschicht Magerbeton 1.350 m2, Stb-Sohlplatte 1290m2, Stb-Fundamente verschiedene Größen, Vordach 1 St., Stb-Stützen rund 12 St. eckig 29 St., Aufzugsschacht, Treppenanlagen 3 St., Decken Spannbetonplatten als Fertigteile, Stahlverbundträger verschiedenen Höhen 220m, Bewehungsstabstahl 94,3t, Innenmauerwerk 990m2, Innenschale Außenmauerwerk 1230m2, Kernbohrungen 10 St., Abdichtungsarbeiten Sohlplatte, Sockel, Wärmedämmung 1450m2, Verblendmauerwerk 1250m2, Zugehörige Dokumentation

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 17103-2026
+Notice type: cn-standard
+Publication date: 2026-01-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – Winterbeker Weg; Ersatzneubau der Brücke mit unterführter Veloroute
+Notice title [ENG]: Germany – Construction work for bridges – Winterbeker Weg; Ersatzneubau der Brücke mit unterführter Veloroute
+Procedure title [DEU]: Winterbeker Weg; Ersatzneubau der Brücke mit unterführter Veloroute
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+CPV: 45221100, 45221110
+Place of performance (NUTS): DEF03
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-19+01:00
+Procedure identifier: 75c2b018-af34-4a7f-b0ed-fa066f74f48d
+Official language: DEU
+
+Procedure description [DEU]:
+Winterbeker Weg; Ersatzneubau der Brücke mit unterführter Veloroute
+Lot title [DEU]: Winterbeker Weg; Ersatzneubau der Brücke mit unterführter Veloroute
+
+Lot description [DEU]:
+ca. 3.700 m³ Boden ausheben ca. 1.850 m³ Boden liefern ca. 740 m³ Beton- u. Stahlbeton abbrechen ca. 700 m³ Beton- u. Stahlbeton liefern ca. 1050 m² überschnittene Bohrpfahlwand DU 120 ca. 180 to Bewehrungsstahl liefern u. einbauen ca. 550 m³ Stahlbeton als Ortbeton ca. 20St VFT-Träger liefern u. einbauen ca. 180 m³ Stahlbeton als Winkelstützwände herstellen ca. 490 m² Gussasphalt Schutz u. Deckschicht ca. 40 m Berührungsschutzwand herstellen ca. 130 m Füllstabgeländer herstellen

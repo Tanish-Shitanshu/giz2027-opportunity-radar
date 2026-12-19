@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 815709-2026
+Notice type: pin-only
+Publication date: 2026-11-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Sportanlagen Menden und Hangelar, Kunstrasensanierung
+Notice title [ENG]: Germany – Construction work – Sportanlagen Menden und Hangelar, Kunstrasensanierung
+Procedure title [DEU]: Sportanlagen Menden und Hangelar, Kunstrasensanierung
+Buyer [DEU]: Stadt Sankt Augustin
+CPV: 45000000, 45212221
+Place of performance (NUTS): DEA2C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die Kunstrasensanierung der Sportanlagen Menden und Hangelar umfasst den Austausch von ca. 7.630 m² Kunstrasenbelag einschl. Sandinfill, die Reparatur der vorhandenen Elastiktragschicht und den Austausch von zwei Großspielfeldtoren. Die Ausschreibung erfolgt in zwei Losen, die separat vergeben werden können. Der Gegenwärtige Terminplan sieht die Zeit vom 05. Juli bis 13.8.2027 zur Leistungserbringung vor, dabei ist zu beachten, dass die Arbeiten phasenweise parallel auf beiden Sportanlagen erfolgen müssen, um den Auftrag innerhalb von 6 Wochen abschließen zu können.

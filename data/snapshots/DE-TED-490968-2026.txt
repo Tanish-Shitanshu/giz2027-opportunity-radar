@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 490968-2026
+Notice type: cn-standard
+Publication date: 2026-07-16+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Instandsetzung / Modernisierung / Umbau (Sanierung) mit Gebäudeneubau des Objektes Gemeinschaftsschule "Erich Mäder", Erich-Mäder-Str. 41, 04600 Altenburg
+Notice title [ENG]: Germany – Building construction work – Instandsetzung / Modernisierung / Umbau (Sanierung) mit Gebäudeneubau des Objektes Gemeinschaftsschule "Erich Mäder", Erich-Mäder-Str. 41, 04600 Altenburg
+Procedure title [DEU]: Instandsetzung / Modernisierung / Umbau (Sanierung) mit Gebäudeneubau des Objektes Gemeinschaftsschule "Erich Mäder", Erich-Mäder-Str. 41, 04600 Altenburg
+Buyer [DEU]: Stadt Altenburg - Stadtverwaltung Altenburg
+CPV: 45210000
+Place of performance (NUTS): DEG0M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-18+02:00
+Procedure identifier: 6b6e275c-0cdb-4709-8caf-8c1d73accdae
+Official language: DEU
+
+Procedure description [DEU]:
+Los 26-02 H - Baumeisterarbeiten
+Lot title [DEU]: Los 26-02 H - Baumeisterarbeiten
+
+Lot description [DEU]:
+Abbrucharbeiten, Mauerwerksarbeiten Gründung und Stahlbetonarbeiten für den Umbau Hort und Aufzugsanbau an das Bestandsgebäude ca. 94 m3 Aushub Rohrgräben für Grundleitungen ca. 54 m KG-Leitung in unterschiedlichen Durchmessern incl. aller Form- und Passstücke für Schmutz- und Regenwasserleitungen ca. 4 St Revisionsschächte DN 400 ca. 5 St Herstellen von Türöffnungen unterschiedl. Größe ca. 300 m2 Parkettabbruch incl. Unterkonstruktion ca. 93 m3 Abbruch Bodenplatte mit Estrich und Abdichtung ca. je 1 St Innen- und Außentreppe abbrechen (ca. 9,6 m3) ca. 55 m2 Abdichtungsarbeiten incl. Erdaushub und Vorbetonage ca. 125 m2 Baugrubenaushub im Gebäude für neue Bodenplatte ca. 93 m3 Beton für Stb-Fundamente und Bodenplatte incl. Schalung und Bewehrung ca. 1 St Beton, Schalung und Bewehrung für Aufzugsanbau an Schulgebäude incl. Erdaushub und Unterfangung der Bestandfundamente

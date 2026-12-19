@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 794926-2026
+Notice type: cn-standard
+Publication date: 2026-11-16+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Umbau, Sanierung und Erweiterung HPW Sangerhausen - Los 7 - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Umbau, Sanierung und Erweiterung HPW Sangerhausen - Los 7 - Rohbauarbeiten
+Procedure title [DEU]: Umbau, Sanierung und Erweiterung HPW Sangerhausen - Los 7 - Rohbauarbeiten
+Buyer [DEU]: Christliches Jugenddorfwerk Deutschlands gemeinnütziger e.V. (CJD) Sachsen-Anhalt
+CPV: 45223220
+Place of performance (NUTS): DEE0A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: 01a1d496-2793-4712-a2ff-041faac490a2
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau, Sanierung und Erweiterung HPW Sangerhausen - Los 7 - Rohbauarbeiten
+Lot title [DEU]: Los 7 - Rohbauarbeiten
+
+Lot description [DEU]:
+01 Baustelleneinrichtung 1 St. Baukran (100 tm) 02 Rohbauarbeiten – im Bestand: ca. 50 St. Innen- und Außenwandöffnungen herstellen und schließen, ca. 100 m Horizontalsperre, Injektion, ca. 10 St. Türöffnungen herstellen, ca. 10 St. Türöffnungen schließen, ca. 10 m³ Mauerwerk abbrechen und entsorgen, ca. 50 St. Deckenöffnungen Bestand schließen, ca. 150 St. Deckenöffnungen herstellen / schließen, ca. 28 St. Fensteröffnungen herstellen / vergrößern, ca. 28 St. Brandschutzputzsystem an Stahlträgern, ca. 4 St. Deckenfelder Bestand austauschen / Leichtbeton, ca. 60 St. Betonsanierungen an Stahlbetonrippen 03 Rohbauarbeiten – Neubau: 1 St. Fundament- und Ringerder, 1 St. Fertigteilaufzugsschacht, 5 St. Fertigteilläufe / Stahlbeton, Treppenhaus, 2 St. Fertigteilzwischenpodeste / Stahlbeton, ca. 50 m² Treppenpodeste / Stahlbeton, ca. 70 m² Bodenplatte KG, ca. 50 m² WU-Kelleraußenwände, 30 cm, ca. 70 m² Stahlbetondecke über KG, 20 cm, ca. 245 m² Bodenplatte EG, ca. 7 St. Sichtbetonstützen EG, ca. 80 m² Stahlbetonwand EG, ca. 95 m² Stahlbetondecke über EG, 20 cm, ca. 235 m² Stahlbetondecke über EG, 50 cm, ca. 70 m² Stahlbetonwand 1. OG, ca. 325 m² Stahlbetondecke über 1. OG, 20 cm, ca. 325 m² Stahlbetondecke über 2. OG, 20 cm, ca. 85 m Stahlbetonattika, ca. 38 t Bewehrungsstahl, ca. 65 m² KS-Mauerwerk KG, ca. 230 m² KS-Mauerwerk EG, ca. 550 m² KS-Mauerwerk 1. OG, ca. 550 m² KS-Mauerwerk 2. OG, ca. 240 m² Bauwerksabdichtung / innen, ca. 60 m Rohrgraben / KG-Rohre, ca. 4 St. Beton-Kontrollschächte DN1000

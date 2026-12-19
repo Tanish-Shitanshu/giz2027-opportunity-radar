@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 614939-2026
+Notice type: cn-standard
+Publication date: 2026-09-07+02:00
+Notice title [DEU]: Deutschland – Abdichtungs- und Dämmarbeiten – KKE 3-016 Hygieneausbau Weißbereich - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau "Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) (OLB-2026-0367)
+Notice title [ENG]: Germany – Insulation work – KKE 3-016 Hygieneausbau Weißbereich - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau "Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) (OLB-2026-0367)
+Procedure title [DEU]: KKE 3-016 Hygieneausbau Weißbereich - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau "Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) (OLB-2026-0367)
+Buyer [DEU]: Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe
+CPV: 45320000, 45450000, 45430000, 45421146, 45421131, 45421148
+Place of performance (NUTS): DEE05
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-05+02:00
+Procedure identifier: 58af487b-2b0f-418a-bfda-16cb40babf30
+Official language: DEU
+
+Procedure description [DEU]:
+KKE 3-016 Hygieneausbau Weißbereich
+Lot title [DEU]: KKE 3-016 Hygieneausbau Weißbereich - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau "Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) (OLB-2026-0367)
+
+Lot description [DEU]:
+1 St – Baustelleinrichtung 1 St – Werk und Verlegeplanung Abdichtungsarbeiten 422,4 m² – Vorbereiten und Grundieren von zementgebundener Trockenbauwänden 771,2 m² – Vorbereiten und Grundieren von Stahlbeton.-fertigteilwänden 1.190 m² – Abdichtung von Wandflächen W3-I Hygieneausbau Wände und Decke 123 m – U-Schiene Bodenanschluss Wandelemente 1.190 m² – Wandelemente aus Sandwichpaneelelementen mit GFK Deckschicht 225 m² – Unterzugverkleidung aus Sandwichpaneelementen mit GFK Deckschicht 462 m² – Deckenelemte aus Sandwichdeckenelementen mit GFK Deckschicht 60 m – Laibungsbegkleidung aus Sandwichpaneelelementen 584 m – Eckprofile für Innen und Außenecken 16 m – Edelstahl Eckschutzprofile 730 m² – hygienische Wandverkleidung aus GFK, strukturiert 50 m² – hygienische Wandverkleidung aus GFK, glatt 158 m² – Hygienische Rasterdecke mit GFK-Einlegeplatten 97 m² – Hygienische Abhangdecke aus GFK-Verbundelementen 635 m – Eckprofile für Innen und Außenecken 20 m – Wandrammschutz aus HDPE Türen und Tore 11 Stk. – Edelstahltür Betriebsraumtüren 9 Stk. – Edeltahltür Betriebsraumtüren mit Brand-/Rauchschutzanforderungen 3 Stk. – Edelstahl Kühlraumtüren 2 Stk. – Isoliertes Schnelllauftor 1 Stk. – Streifenvorhang Start Montage Hygieneausbau Weißbereich – 11.01.2027 Ende Montage – 10.02.2027 Restleistungen und Ausführungsende – 10.03.2027

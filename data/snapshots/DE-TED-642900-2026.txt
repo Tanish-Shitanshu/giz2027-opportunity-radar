@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 642900-2026
+Notice type: cn-standard
+Publication date: 2026-09-18+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Erweiterter Rohbau
+Procedure title [DEU]: Erweiterter Rohbau
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Rostock, die Bundesrepublik Deutschland vertretend
+CPV: 45223220
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-19+02:00
+Procedure identifier: 32a9af2b-96b8-4835-a021-a5a2199eac03
+Official language: DEU
+
+Procedure description [DEU]:
+Der Erweiterter Rohbau umfasst die Erd-, Beton-, Mauer- und Trockenbauarbeiten für die Errichtung der Werk- und Instandsetzungshalle HIL. Im Leistungsumfang sind: ca. 6000 m³ Bodenaushub, Gründungspolster ca. 2200 m³, 885 m² Mauerwerk KS davon ca. 380 m² als Sichtnauerwerk, Bodenplatte ca. 1.800 m² Dicke 80 cm Wände, Decken, Dach aus Stahlbeton ca. 1.200 m³, Betonstahl ca. 525 t.
+Lot title [DEU]: Erweiterter Rohbau
+
+Lot description [DEU]:
+Der Erweiterter Rohbau umfasst die Erd-, Beton-, Mauer- und Trockenbauarbeiten für die Errichtung der Werk- und Instandsetzungshalle HIL. Im Leistungsumfang sind: ca. 6000 m³ Bodenaushub, Gründungspolster ca. 2200 m³, 885 m² Mauerwerk KS davon ca. 380 m² als Sichtnauerwerk, Bodenplatte ca. 1.800 m² Dicke 80 cm Wände, Decken, Dach aus Stahlbeton ca. 1.200 m³, Betonstahl ca. 525 t.

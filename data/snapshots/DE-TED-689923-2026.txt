@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 689923-2026
+Notice type: pin-only
+Publication date: 2026-10-07+02:00
+Notice title [DEU]: Deutschland – Bauinstallationsarbeiten – Sporthallentüren und Sporthallengeräteabschlusstore
+Notice title [ENG]: Germany – Building installation work – Sporthallentüren und Sporthallengeräteabschlusstore
+Procedure title [DEU]: Sporthallentüren und Sporthallengeräteabschlusstore
+Buyer [DEU]: Stadt Rüthen
+CPV: 45300000
+Place of performance (NUTS): DEA5B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+3 Stück Sporthallentüren für innen 1 Stück Sporthallentür für Außen als Fluchttür 2 Stück Sporthallengeräteabschlusstore als Hintersturzbeschlag

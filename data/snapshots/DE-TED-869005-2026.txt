@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 869005-2026
+Notice type: cn-standard
+Publication date: 2026-12-15+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – WK BS BA 3 - Generalsanierung mit Teilersatzneubau der staatl. Berufsschule Waldkirchen: Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – WK BS BA 3 - Generalsanierung mit Teilersatzneubau der staatl. Berufsschule Waldkirchen: Baumeisterarbeiten
+Procedure title [DEU]: WK BS BA 3 - Generalsanierung mit Teilersatzneubau der staatl. Berufsschule Waldkirchen: Baumeisterarbeiten
+Buyer [DEU]: Landratsamt Freyung-Grafenau
+CPV: 45223220
+Place of performance (NUTS): DE225
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-04+01:00
+Procedure identifier: 0a0f686e-30d9-4a43-8834-2134bcb6d812
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeisterarbeiten
+Lot title [DEU]: WK BS BA 3 - Generalsanierung mit Teilersatzneubau der staatl. Berufsschule Waldkirchen: Baumeisterarbeiten
+
+Lot description [DEU]:
+5000 m³ Erdarbeiten 415 m³ Stb-Fundamente 730 m³ Stb-Bodenplatten 1950 m³ Stb-Wände in Ortbeton bzw. als Doppelwände 1590 m³ Stb-Decken 1340 m² Gebäudeabdichtung mit Drainage 450 m Entwässerungsleitungen 1240 m Erdungsleitungen

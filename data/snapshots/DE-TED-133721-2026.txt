@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 133721-2026
+Notice type: can-standard
+Publication date: 2026-02-25+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Grundschule und Kindertagesstätte Estenfeld - Rohbauarbeiten BA 2
+Notice title [ENG]: Germany – Structural shell work – Neubau Grundschule und Kindertagesstätte Estenfeld - Rohbauarbeiten BA 2
+Procedure title [DEU]: Neubau Grundschule und Kindertagesstätte Estenfeld - Rohbauarbeiten BA 2
+Buyer [DEU]: Gemeinde Estenfeld
+Winner [DEU]: Riedel Bau AG
+CPV: 45223220, 45000000, 45210000
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Total value: 2058246.9 EUR
+Result value: 2058246.9 EUR
+Procedure identifier: 1f851e67-a056-40d6-af7d-5fad478374f6
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Tiefbauarbeiten: Aushub inkl. Entsorgung: ca. 2.500 m³ Verfüllungen: ca. 6.500 m³ Verbauarbeiten: ca. 25 m / 50 m² Betonarbeiten: Perimeterdämmung: ca. 1.100 m² Einzelfundamente: ca. 35 m³ Bodenplatte D 35 cm: ca. 1.100 m² Außenwände D 25 cm: ca. 365 m² Innenwände D 25 cm: ca. 1.600 m² Deckenplatte D 32 cm: ca. 2.200 m² Stahlbeton-Fertigteile: Podesttreppe, zweiläufig: 1 Stück Decken-Vollplatte für Loggien, Auskragung ca. 3.40 m: ca. 330 m Stahlbauarbeiten: Stütze Hohlprofil, L bis 4 m: ca. 17.700 kg Stückverzinkung, Brandschutzbeschichtung
+Lot title [DEU]: Neubau Grundschule und Kindertagesstätte Estenfeld - Rohbauarbeiten BA 2
+
+Lot description [DEU]:
+Erd- und Tiefbauarbeiten: Aushub inkl. Entsorgung: ca. 2.500 m³ Verfüllungen: ca. 6.500 m³ Verbauarbeiten: ca. 25 m / 50 m² Betonarbeiten: Perimeterdämmung: ca. 1.100 m² Einzelfundamente: ca. 35 m³ Bodenplatte D 35 cm: ca. 1.100 m² Außenwände D 25 cm: ca. 365 m² Innenwände D 25 cm: ca. 1.600 m² Deckenplatte D 32 cm: ca. 2.200 m² Stahlbeton-Fertigteile: Podesttreppe, zweiläufig: 1 Stück Decken-Vollplatte für Loggien, Auskragung ca. 3.40 m: ca. 330 m Stahlbauarbeiten: Stütze Hohlprofil, L bis 4 m: ca. 17.700 kg Stückverzinkung, Brandschutzbeschichtung

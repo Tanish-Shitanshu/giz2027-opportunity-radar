@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 374889-2026
+Notice type: cn-standard
+Publication date: 2026-06-02+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Abbruch- und Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Abbruch- und Baumeisterarbeiten
+Procedure title [DEU]: Abbruch- und Baumeisterarbeiten
+Buyer [DEU]: Markt Bechhofen
+CPV: 45223220
+Place of performance (NUTS): DE256
+Procedure type: open
+Contract nature: works
+Total value: 2230000 EUR
+Estimated value: 2230000 EUR
+Tender deadline: 2026-06-22+02:00
+Procedure identifier: 003bd798-7261-476e-8a62-aea49fbc3189
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch- und Baumeisterarbeiten
+Lot title [DEU]: Abbruch- und Baumeisterarbeiten
+
+Lot description [DEU]:
+Leistungen:Abbrucharbeiten in Außenanlagen:Müllhäuschen aus Beton mit Stützmauer und sonstige Betonteile: ca. 90 m²Abbruch von Spielgeräten (4 St.Abbau einer BrunnenanlageAbbruch von Stahlgeländer mit Edelstahlhandlauf: 25 mFallschutzbelag 250 m²Pflasterfläche mit Unterbau: ca. 600 m²Erdarbeiten:Baugrubenaushub/Aushub für Fundamente, Aushub für Leitungsgräben: ca. 1000 m³Beton- und Stahlbetonarbeiten:Fundamente: 150 m³Bodenplatten: 220 m³Stahlbetonwände- und Stützen: 250 m³, Sichtbeton, mit LeerrohrinstallationStb-Unterzüge: 20 m³Stahlbetondecken Ortbeton: 835 m³, anteilig RecyclingbetonStahlbetontreppen: 3 St. Mit ZwischenpodestSchöck Isokörbe zur Montage der auskragenden 2-seitig umlaufenden Fluchtbalkone (Laubengänge, ca. 300 St.)Stahlbetonfertigteile-Balkone und Attika 290 mMauerarbeitenInnenwände – KS, unterschiedliche WS: 275 m²Ringanker U-Schale: 54 mWärmedämmaßnahmen und AbdichtungXPS- Dämmplatten: 297 m²Foamglasdämmung: 490 m²Abdichtung Sockel: 100 m²Abdichtung Bodenplatte: 710 m²RingerderFundament- und Ringerder: je 290 m

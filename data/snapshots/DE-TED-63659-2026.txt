@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 63659-2026
+Notice type: cn-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung Waldstadt-GS (27), Los 8.2 - PR-Fassade, Außentüren - Neubau
+Notice title [ENG]: Germany – Construction work – Erweiterung Waldstadt-GS (27), Los 8.2 - PR-Fassade, Außentüren - Neubau
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 8.2 - PR-Fassade, Außentüren - Neubau
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45000000, 44221000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-05+01:00
+Procedure identifier: a4c26f9f-c3a9-456a-a5cf-c38af2ad9a2a
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 8.2 - PR-Fassade, Außentüren - Neubau
+
+Lot description [DEU]:
+Lieferung und Montage von: - ca. 400 m² Pfosten-Riegel-Fassade Aluminium/ Holz; - ca. 280 m² Pfosten-Riegel-Fassade Aluminium inkl. Fenster, Fenstertüren, 5 Außentüren (2 Automatiktüren). - Senkklappfenster als RWA mit kompletter Steuerungstechnik.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854571-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Mit Instandsetzungsarbeiten verbundene Arbeiten – Stiftung Schloss Marienburg: Bauabschnitt 2.3 Vorgezogene Balkenkopfsanierung: Restauratorische Sicherung der Decken
+Notice title [ENG]: Germany – Restoration work – Stiftung Schloss Marienburg: Bauabschnitt 2.3 Vorgezogene Balkenkopfsanierung: Restauratorische Sicherung der Decken
+Procedure title [DEU]: Stiftung Schloss Marienburg: Bauabschnitt 2.3 Vorgezogene Balkenkopfsanierung: Restauratorische Sicherung der Decken
+Buyer [DEU]: Stiftung Schloss Marienburg
+CPV: 45454100, 45453100, 45212350
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-15+01:00
+Procedure identifier: 9128b4c2-66ab-461d-b931-6aa03e102275
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Schloss Marienburg, Bauabschnitt 2.3 - vorgezogene Balkenkopfsanierung. Gegenstand der Ausschreibung sind restauratorische Sicherungsarbeiten an den historischen Decken und deren Ausstattung im West-, Südwest- und Ostflügel des denkmalgeschützten Schlosses Marienburg. Die Leistungen umfassen insbesondere Schutzmaßnahmen für historische Deckenflächen, Stuckprofile und Einbaumöbel, die Herstellung und Umsetzung temporärer Schalungs- und Stützkonstruktionen sowie deren Rückbau nach Abschluss der jeweiligen Sanierungsabschnitte. Hinzu kommen vorbereitende Arbeiten, die Sicherung angrenzender Bauteile und die Dokumentation der ausgeführten Maßnahmen. Die Arbeiten erfolgen abschnittsweise in enger Abstimmung mit der Bauleitung und der restauratorischen Baubegleitung unter besonderer Berücksichtigung der historischen Bausubstanz.
+Lot title [DEU]: Stiftung Schloss Marienburg: Bauabschnitt 2.3 Vorgezogene Balkenkopfsanierung: Restauratorische Sicherung der Decken
+
+Lot description [DEU]:
+Im Rahmen der Sanierung des denkmalgeschützten Schlosses Marienburg, Bauabschnitt 2.3 - vorgezogene Balkenkopfsanierung, sind restauratorische Sicherungsmaßnahmen an historischen Decken und angrenzenden Bauteilen im West-, Südwest- und Ostflügel auszuführen. Die Leistungen umfassen insbesondere: - Herstellung einer Musterfläche zur Erprobung der vorgesehenen Deckensicherung einschließlich Schalung und Stützkonstruktion, - Schutz historischer Deckenflächen, Stuckprofile, Einbaumöbel, Öfen und angrenzender Bauteile, - vorsichtigen Ausbau, Verpackung und Zwischenlagerung eines historischen Fensterelements, - Herstellung temporärer Schutzschalungen aus Holzwerkstoffplatten, Schutzfolien und PU-Schaum zur Sicherung historischer Deckenflächen, Gewölbe und Stuckprofile, - Lieferung und Einbau von höhenverstellbaren Stützkonstruktionen zur Sicherung der Deckenschalungen, - temporäre Durchsteifung von Einbaumöbeln und Türüberbauten, - abschnittsweisen Abbau, Transport und erneuten Aufbau der Stützkonstruktionen entsprechend dem Baufortschritt, - Rückbau und Entsorgung der temporären Sicherungsmaterialien nach Freigabe durch die Bauleitung, - vollständige Dokumentation der Sicherungsarbeiten einschließlich fotografischer Zustandsaufnahmen und täglicher Bautageberichte, - ergänzende Stundenlohnarbeiten nach gesonderter Anordnung. Die Arbeiten werden in mehreren zeitlich versetzten Bauabschnitten ausgeführt. Im Westflügel sind drei, im Südwestflügel ein und im Ostflügel zwei Bauabschnitte vorgesehen. Die Sicherungsmaßnahmen müssen jeweils vor Beginn der darüberliegenden Balkenkopfsanierung fertiggestellt sein. Die Ausführung erfolgt unter besonderer Berücksichtigung des Denkmalschutzes, der historischen Bausubstanz, der eingeschränkten Zugänglichkeit sowie der naturschutzrechtlichen Auflagen.

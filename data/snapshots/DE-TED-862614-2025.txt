@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862614-2025
+Notice type: can-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Waldfreibad Bad Wildbad - Sanitäranlagen
+Notice title [ENG]: Germany – Construction work – Waldfreibad Bad Wildbad - Sanitäranlagen
+Procedure title [DEU]: Waldfreibad Bad Wildbad - Sanitäranlagen
+Buyer [DEU]: Stadtverwaltung Bad Wildbad
+Winner [DEU]: Sanitärtechnik Schray
+CPV: 45000000
+Place of performance (NUTS): DE12A
+Procedure type: open
+Contract nature: works
+Total value: 37810.4 EUR
+Result value: 37810.4 EUR
+Procedure identifier: b759c5b7-d4fe-4bb8-a146-25cb3fd0dbb2
+Official language: DEU
+
+Procedure description [DEU]:
+Waldfreibad Bad Wildbad - Sanitäranlagen
+Lot title [DEU]: Waldfreibad Bad Wildbad - Sanitäranlagen
+
+Lot description [DEU]:
+Ausgussbecken aus Stahlblech inkl. Zubehör 2 St Durchlauferhitzer mit Armatur 2 St Automatik Rückspülfilter 1 St Edelstahl Systemrohr DN 15-50 85 m Druckerhöhungsanlage Außenduschen 1 St Kernbohrung Stahlbeton Durchmesser 80mm-125mm 6 St Funktionsprüfung 1 psch

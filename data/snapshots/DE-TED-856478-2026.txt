@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856478-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 15 Fliesenarbeiten
+Notice title [ENG]: Germany – Tiling work – Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 15 Fliesenarbeiten
+Procedure title [DEU]: Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 15 Fliesenarbeiten
+Buyer [DEU]: Gemeinde Ostseebad Boltenhagen über Amt Klützer Winkel
+CPV: 45431000, 45431100, 45431200
+Place of performance (NUTS): DE80M
+Procedure type: open
+Contract nature: works
+Total value: 84119 EUR
+Estimated value: 84119 EUR
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 01a250a8-6de1-4705-b411-96e303730dc8
+Official language: DEU
+
+Procedure description [DEU]:
+Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 15 Fliesenarbeiten
+Lot title [DEU]: Los 15 Fliesenarbeiten – Neubau Feuerwehrhaus Ostseebad Boltenhagen
+
+Lot description [DEU]:
+Die Gemeinde Ostseebad Boltenhagen beabsichtigt den Neubau des Feuerwehrhauses in Boltenhagen. Hierfür sind Bauleistungen erforderlich, welche sich in diesem Leistungsverzeichniss in nachfolgende Titel gliedern. LV Fliesenarbeiten: Titel 01 Allgemeine Arbeiten Titel 02 Wandfliesen Titel 03 Bodenfliesen Titel 04 Wandspiegel Titel 05 Reinstreifmatten Titel 06 Innenfensterbänke Titel 07 Stundenlöhne Das Bauwerk beinhaltet zwei Gebäudeteile (Sozialgebäude und Fahrzeughalle) und besteht aus: 1. Sozialgebäude OKFFB EG ± 0,00m = +13,37m ü.NHN Konstruktion: Gründung: Streifen- und Randstreifenfundamente Bodenplatte: Stahlbeton Außenwände: Ziegel-Mauerwerk mit Wärmedämmung und Klinkervorsatzschale Innenwände tragend: Ziegel-Mauerwerk Nichttragend: Trockenbau Geschossdecke: Spannbeton-Hohldielen und Stb.-Decke Dachdecke: Flachdach Stahlbeton mit Gefälledämmung und extensiver Dachbegrünung Dachform: Flachdach Gebäudehöhe: Rohdach ca.+7,46m = +20,81m ü.NHN Oberkante Attika ca. +8,21m = +21,58m ü.NHN Gebäudeform: Rechteck Anzahl Geschosse: 2 Gebäudeabmessungen (max.): ca. 27,52m x 14,27m 2. Fahrzeughalle OKFFB EG ± 0,00m = +13,37m ü.NHN Konstruktion: Gründung: Stahlbeton Einzel- und Streifenfundamente Bodenplatte: Stahlbeton mit Industriefußbodenheizung Außenwände: gedämmter Stahlbetonfrostbalken, Metall-Sandwichelemente, gedämmt Innenwände Tragend: Plan-Hohlblock-Mauerwerk Zwischendecke Empore: Stahlbetondecke Dachtragwerk: Holz-Dachbinder Dachdecke: Trapezblech-Unterkonstruktion mit aufliegender Wärmedämmung und Metalldacheindeckung Dachform: Pultdach, ca. 3° Gebäudehöhe: First ca. +7,67m = +21,04 m ü. NHN Traufe ca. +6,42 m = +19,79 m ü. NHN Gebäudeabmessungen (max.): ca. 26,86m x 20,92m Die Einzelheiten entnehmen Sie dem Leistungsverzeichnis

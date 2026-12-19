@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882195-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Neustrukturierung Rathaus Borken, Geb.- C LV 44 Elektroinstallation
+Notice title [ENG]: Germany – Electrical fitting work – Neustrukturierung Rathaus Borken, Geb.- C LV 44 Elektroinstallation
+Procedure title [DEU]: Neustrukturierung Rathaus Borken, Geb.- C LV 44 Elektroinstallation
+Buyer [DEU]: Stadt Borken
+Winner [DEU]: KHM Haustechnik GmbH
+CPV: 45311200
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 535448.36 EUR
+Result value: 535448.36 EUR
+Procedure identifier: eda31982-d0d5-4410-97da-1490d7ff4ef3
+Official language: DEU
+
+Procedure description [DEU]:
+Neustrukturierung Rathaus Borken, Geb.- C LV 44 Elektroinstallation
+Lot title [DEU]: Neustrukturierung Rathaus Borken, Geb.- C LV 44 Elektroinstallation
+
+Lot description [DEU]:
+Umstrukturierung Rathaus Borken Geb C Bei der Baumaßnahme ist die vorhandene Elektroinstallation im Bereich der Beleuchtung zu sanieren. Weitere Teile der Elektroinstallation im Bereich der Büroarbeitsplätze bleiben erhalten. Installation einer Brandmeldeanlage In diesem Leistungsverzeichnis sind folgende Teile abgefragt: 6 Stück Elektrounterverteilung Ca. 170 m Hauptleitungen Ca. 10.000 m Installationskabel Ca. 500 Stück LED Leuchten Ca. 250 Stück Schalt- und Steckgeräte Ca. 20 Stück Präsenzmelder Ca. 40 Stück Sicherheitsleuchten 1 Stück Brandmeldeanlage mit 10 Ringen Ca. 365 Rauchmelder Ca. 5000m Brandmeldeleitung

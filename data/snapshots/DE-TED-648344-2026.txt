@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 648344-2026
+Notice type: cn-standard
+Publication date: 2026-09-21+02:00
+Notice title [DEU]: Deutschland – Installateurarbeiten und Verlegung von Abwasserleitungen – Sanitärarbeiten
+Notice title [ENG]: Germany – Plumbing and drain-laying work – Sanitärarbeiten
+Procedure title [DEU]: Sanitärarbeiten
+Buyer [DEU]: Kreis Schleswig-Flensburg - Der Landrat
+CPV: 45332000, 45332400, 45332300, 45332200
+Place of performance (NUTS): DEF0C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-19+02:00
+Procedure identifier: b1000000-c0de-4000-a000-00d462874174
+Official language: DEU
+
+Procedure description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Saitärinstallation: 1. Baustelleneinrichtung, 2. Schmutzwasserleitungen, 3. SW-Hebeanlage, 4. Mess-, Absperr- und Regelvorrichtungen, 5. Trinkwasserleitungen, 6. Wärmedämmung, 7. Sanitärobjekte, 8. Hygieneausstattung und Armaturen, 9. Stundelohnarbeiten, 10. Revisionsunterlagen, 11. Wartungsvertrag.
+Lot title [DEU]: Sanitärarbeiten
+
+Lot description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Saitärinstallation: 1. Baustelleneinrichtung, 2. Schmutzwasserleitungen, 3. SW-Hebeanlage, 4. Mess-, Absperr- und Regelvorrichtungen, 5. Trinkwasserleitungen, 6. Wärmedämmung, 7. Sanitärobjekte, 8. Hygieneausstattung und Armaturen, 9. Stundelohnarbeiten, 10. Revisionsunterlagen, 11. Wartungsvertrag.

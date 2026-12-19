@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 505297-2026
+Notice type: cn-standard
+Publication date: 2026-07-22+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Feuerwehrhaus Löschzug Berg
+Notice title [ENG]: Germany – Structural shell work – Neubau Feuerwehrhaus Löschzug Berg
+Procedure title [DEU]: Neubau Feuerwehrhaus Löschzug Berg
+Buyer [DEU]: Stadt Ettlingen - Justitiariat - Zentrale Vergabestelle
+CPV: 45223220
+Place of performance (NUTS): DE123
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: b6c6880b-ee6b-4343-b013-406e4087f7df
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben „Neubau Feuerwehrhaus Löschzug Berg“ in Ettlingen-Schöllbronn handelt es sich um einen zweigeschossigen Gebäudeteil mit Teilunterkellerung und angrenzender eingeschossiger Fahrzeughalle. Das Gebäude wird als Holzhybridbau errichtet. Die Fahrzeughallenwände, die Fluchttreppe, das Untergeschoss und die Gründungsbauteile werden in Stahlbeton ausgeführt. Weitere tragenden Wände werden als Holzständerwände mit Brettsperrholz- und/oder Rippendecken erstellt. Nicht tragende Wände werden als Trockenbauwände oder im Untergeschoss aus Kalksandstein-Mauerwerk erstellt. Das Gebäude hat eine Abmessung von ca. 30x33 m und eine Höhe von 6,90 m und 8,15 m.
+Lot title [DEU]: Erdbau-/ Rohbauarbeiten
+
+Lot description [DEU]:
+Leistungsumfang: - Aushub - Grundleitungen - Drainagerohre - Bodenplatte + Wände Stahlbeton, teilweise Halbfertigteile und Sichtqualität - Betonsockel für Holzbau - Fertigteil-Treppenläufe - Perimeterdämmung Boden und Wand - Untergeschoss- und Sockel-Abdichtung - Kalksandstein-Mauerwerkswände - Nebengebäude NEA/Fahrradraum und Außenlager

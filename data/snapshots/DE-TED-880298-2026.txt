@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880298-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 11 - Gründdacharbeiten
+Notice title [ENG]: Germany – Construction work – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 11 - Gründdacharbeiten
+Procedure title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 11 - Gründdacharbeiten
+Buyer [DEU]: Stadt Schwedt/Oder
+CPV: 45000000, 45261410, 45261420, 45261210, 45261000, 45112700, 45112713, 45112710
+Place of performance (NUTS): DE40I
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: 6490f2f0-3e42-4f58-9a53-e9c8d3a342f9
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a Leistung: Los 11 - Gründacharbeiten
+Lot title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 11 - Gründdacharbeiten
+
+Lot description [DEU]:
+Die Stadt Schwedt/Oder plant den Neubau eines Service- und Transformationsgebäudes im Westbereich des bisherigen Omnibusbahnhofes in Schwedt (ZOB). Der Neubau soll als viergeschossiger Strukturbau aus Stahl mit den Außenabmessungen von ca. 39 Metern mal 31,5 Metern realisiert werden. Die Bruttogrundfläche des Neubaus wird über alle Geschosse ca. 4200 Quadratmeter betragen. Baukonstruktiv ist der Neubau in einem Tragwerksraster von 3,75 x 7,00 - 8,00 m geplant. Das flexible Stahlskelett aus Stützen und Trägern wird durch elementierte Brettsperrholzdecken ergänzt. Die vertikale Aussteifung des Gebäudes erfolgt durch diagonal angeordnete Träger. Ortbeton kommt für die Gründung zum Einsatz. Die hochelementierte Pfosten-Riegel Fassade erhält Fensterelemente mit einer Dreifachverglasung. Alle geschlossenen Flächen bestehen aus demontablen, hochgedämmten Holzständerwänden mit Fassadenblechen. Die Innenwände werden hauptsächlich in Trockenbauweise ausgeführt. Eine Geothermieanlage mit Wärmepumpe versorgt das Gebäude im Winter mit Wärme und sorgt im Sommer für moderate Kühlung. Die Geothermieanlage wird durch eine grundlastoptimierte PV-Anlage auf dem Dach ergänzt. Eine mechanische Lüftungsanlage belüftet sowohl die großen Veranstaltungs- und Seminarräume im Erdgeschoss als auch die innenliegenden Räume in der Kernzone. LOS 11 - Gründacharbeiten 1. Kiesdach über EG und 1.OG: -Grobreinigung und Prüfung der Dachfläche, ca. 287 m² -Herstellen einer Schutzlage aus Vlies sowie Aufbringen einer Kiesschüttung ca. 287 m² 2. Gründach/Dachterrasse: -Grobreinigung und Prüfung der Dachfläche, ca. 436 m² -Herstellen einer Schutzlage aus Vlies sowie Aufbringen einer Kiesschüttung ca. 148 m² -Herstellen einer Schutzlage aus Vlies sowie Aufbringen eines Gründach-Aufbaus für eine anspruchsvolle Extensivbegrünung, ca. 271 m² 3. PV Gründach mit Extensivbegrünung: -Grobreinigung und Prüfung der Dachfläche, ca. 393 m² -Herstellen eines PV-Gründach-Aufbaus einschließlich Schutzlage, Drainage -und Wasserspeicherelement, ca. 393 m³, sowie einer auflastgehaltenen Solaraufständerung zur Befestigung von PV-Modulen (PV-Module kommen vom Gewerk Elektro) Geplante Realisierungszeit ohne Werkplanung: Die Ausführung der Arbeiten erfolgt in 2 Phasen geschossweise aufgegliedert. 1. Phase 19.07. - 30.07.2027 2. Phase 13.09. - 24.09.2027 Die Werkplanung ist 8 Wochen nach Auftragsvergabe zu übergeben.

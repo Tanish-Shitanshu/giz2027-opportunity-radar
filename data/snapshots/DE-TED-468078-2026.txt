@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 468078-2026
+Notice type: cn-standard
+Publication date: 2026-07-07+02:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Erneuerung Krbw. Walle in Bremen, Strecke 1740 km 125,736
+Notice title [ENG]: Germany – Railway bridge construction work – Erneuerung Krbw. Walle in Bremen, Strecke 1740 km 125,736
+Procedure title [DEU]: Erneuerung Krbw. Walle in Bremen, Strecke 1740 km 125,736
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221112
+Place of performance (NUTS): DE501
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-26+02:00
+Procedure identifier: 0e824753-68a1-49bf-96a6-3130b11847f1
+Official language: DEU
+
+Procedure description [DEU]:
+Ern. Krbw. durch neues Brückenbauwerk als Stahlbeton-Vollrahmen mit beidseitig anschließenden Trogelementen zur Böschungssicherung geplant. Anhebung der Gradiente der überführten Strecken auf einer Länge von ca. 600m.
+Lot title [DEU]: Erneuerung Krbw. Walle in Bremen, Strecke 1740 km 125,736
+
+Lot description [DEU]:
+Ern. Krbw. durch neues Brückenbauwerk als Stahlbeton-Vollrahmen mit beidseitig anschließenden Trogelementen zur Böschungssicherung geplant. Anhebung der Gradiente der überführten Strecken auf einer Länge von ca. 600m.

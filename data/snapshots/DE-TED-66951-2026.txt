@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 66951-2026
+Notice type: can-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – Ostwache, Neubau einer Rettungswache; Fliesen- und Plattenarbeiten als Rüttelboden
+Notice title [ENG]: Germany – Tiling work – Ostwache, Neubau einer Rettungswache; Fliesen- und Plattenarbeiten als Rüttelboden
+Procedure title [DEU]: Ostwache, Neubau einer Rettungswache; Fliesen- und Plattenarbeiten als Rüttelboden
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+Winner [DEU]: L & D Rüttelboden
+CPV: 45431000, 45262321
+Place of performance (NUTS): DEF02
+Procedure type: open
+Contract nature: works
+Total value: 129011.66 EUR
+Result value: 129011.66 EUR
+Procedure identifier: 723b9488-d60a-4694-93d5-8014b1d56511
+Official language: DEU
+
+Procedure description [DEU]:
+Ostwache, Neubau einer Rettungswache; Fliesen- und Plattenarbeiten als Rüttelboden
+Lot title [DEU]: Ostwache, Neubau einer Rettungswache; Fliesen- und Plattenarbeiten als Rüttelboden
+
+Lot description [DEU]:
+Die Stadt Kiel beabsichtigt einen Neubau für die Rettungswache Ost mit einem Büroteil für den vorbeugenden Brandschutz. Die Gebäudeabmessungen betragen ca. 49,50 / 20,5 m. Eine Unterkellerung des Gebäudes ist nicht vorgesehen. Die Bruttogrundfläche beträgt ca. 936 m2. Die Traufhöhe liegt bei 9,83m. Die Gründung er-folgt auf baugrundverbessernde Schottersäulen mit einer Lastverteilungsschicht. Das Gebäude ist in Massiv-Bauweise vorgesehen. Das Dach erhält eine Stahlbaukonstruktion mit Trapezblech, teilweise auch in Stahlbeton. Die Fassaden sind aus Klinkermauerwerk und vorgehängten Metallpaneelen vorgesehen. Hauptmassen: 420 m² Zementestrich Estrich Rüttelverfahren C50 F6 D 70 mm im Gefälle 70 m² Zementestrich Estrich Rüttelverfahren C50 F6 D 70 mm waagerecht 80 m Zementestrich Estrich Dünnbettverfahren C50 F6 D 70 mm im Gefälle 80 m² Abdichtung der Bodenflächen W3-I Abdichtung der Wandflächen W3-I, 80 m² Bodenfliesen 20/20 - R11 V 4 Dünnbett 63 m² Bodenfliesen 20/20 - R11 Rüttelboden 420 m² Bodenfliesen 20/20 - R12 Rüttelboden Fahrzeughalle 390 St Bodenfliesen 20/20 - R12 Rüttelboden Markierungsfliesen Stellfläche Sockelfliesen 198 / 110 mm liegend eingebaut 140 m Sockelfliesen 198 / 110 mm stehend 21 m² Stahlankerplatten, Streifenbreite 90 cm 5 m Stahlankerplatten, Streifenbreite 30 cm 150 m² Wandfliesen 20/40 cm, weiß CPV Codes Estrich 45262321-7 Fliesen- und Plattenarbeiten 45431000-7

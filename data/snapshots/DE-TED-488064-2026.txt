@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 488064-2026
+Notice type: can-standard
+Publication date: 2026-07-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Sanierung Sporthalle Robert-Bosch-Gesamtschule; Rohbau (Stadt Hildesheim)
+Notice title [ENG]: Germany – Construction work – Sanierung Sporthalle Robert-Bosch-Gesamtschule; Rohbau (Stadt Hildesheim)
+Procedure title [DEU]: Sanierung Sporthalle Robert-Bosch-Gesamtschule; Rohbau (Stadt Hildesheim)
+Buyer [DEU]: Stadt Hildesheim
+Winner [DEU]: Thiemt GmbH
+CPV: 45000000, 45223220, 45410000, 45262320
+Place of performance (NUTS): DE925
+Procedure type: open
+Contract nature: works
+Total value: 343443.55 EUR
+Result value: 343443.55 EUR
+Procedure identifier: 8fcecf8c-f6d6-41b4-97e2-c2de0498743c
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Sporthalle Robert-Bosch-Gesamtschule; Rohbau
+Lot title [DEU]: Sanierung Sporthalle Robert-Bosch-Gesamtschule; Rohbau (Stadt Hildesheim)
+
+Lot description [DEU]:
+Rohbauarbeiten -Außenwände KS abbrechen, ca. 10 m³ -Innenwände KS abbrechen, ca. 23 m³ -Öffnungen erweitern von 31 Einzelöffnungen, ca. 16 m² -Aussparungen erstellen, 66 Stk. -Durchbrüche herstellen, 26 Stk. -Innenwände KS, ca. 390 m² -Türöffnungen ausmauern, ca. 85 m² -Träger kraftschlüssig einbinden, 67 Stk. -Schalung für Betonarbeiten, ca. 590 m² -Betonstabmatten, ca. 18 t -Betonstabstahl, ca. 9 t -Ortbeton, ca. 110 m³ -HEA Träger Wand, 84 Stk. -Innenputz einlagig, 1071,8 m² -Putzen von Teilflächen bis 2,5 m² , 72 Stk. -Zementestrich, ca. 245 m² -Trittschalldämmung, ca. 245 m²

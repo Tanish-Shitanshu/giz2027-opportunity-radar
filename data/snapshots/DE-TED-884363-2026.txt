@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884363-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 129 Schlosserarbeiten
+Notice title [ENG]: Germany – Metalworking – Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 129 Schlosserarbeiten
+Procedure title [DEU]: Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 129 Schlosserarbeiten
+Buyer [DEU]: Landkreis Mittweida Krankenhaus gGmbH
+Winner [DEU]: Tobias Weber Metallbau - Heizung - Sanitär
+CPV: 45262670
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Total value: 64762.78 EUR
+Result value: 64762.78 EUR
+Procedure identifier: 019fc778-057d-456c-bf7f-a936216e163b
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 129 Schlosserarbeiten
+Lot title [DEU]: Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 129 Schlosserarbeiten
+
+Lot description [DEU]:
+Die Landkreis Mittweida Krankenhaus gGmbH plant den Ersatzneubau für die Pflege P3 auf dem Gelände des Krankenhauses. Dabei sollen für den vorzunehmenden Umbau folgende Leistungen erbracht werden: Zur Ausführung kommen dabei folgende Hauptleistungen: 15 m Schutzgeländer für Dachausstiege 20 m Treppengeländer innen und außen mit Vertikalstäben und Ober- und Untergurt 2 m Treppengeländer innen mit Obergurt und Knieleiste 50 m Handläufe aus Edelstahl, Dm 42mm, Befestigung am Geländer /Wand 2 St Steigleitern mit Seitenholm, Höhe 3/5,7 m 3 St Gitterroste, ca. 2-4 m², incl. Auflagerprofilen 1 St Stahltreppe fvz., B 1850 mm, 3 Gitterroststufen, mit Rohrgeländer

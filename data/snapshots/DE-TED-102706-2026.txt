@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 102706-2026
+Notice type: can-standard
+Publication date: 2026-02-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterungsbau "Projekt - und Innovationscenters" inkl. Umbau des Bildungszentrums der AOK Hessen | Homberg (Ohm) - Küchentechnik
+Notice title [ENG]: Germany – Construction work – Erweiterungsbau "Projekt - und Innovationscenters" inkl. Umbau des Bildungszentrums der AOK Hessen | Homberg (Ohm) - Küchentechnik
+Procedure title [DEU]: Erweiterungsbau "Projekt - und Innovationscenters" inkl. Umbau des Bildungszentrums der AOK Hessen | Homberg (Ohm) - Küchentechnik
+Buyer [DEU]: AOK - Die Gesundheitskasse in Hessen
+Winner [DEU]: Lungwitz
+CPV: 45000000, 45212422, 45212500, 45421151
+Place of performance (NUTS): DE725
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 0.01 EUR
+Result value: 0.01 EUR
+Procedure identifier: 11a459d7-8227-48be-b781-dae1f38bda3e
+Official language: DEU
+
+Procedure description [DEU]:
+Die AOK plant am Standort Homberg/Ohm die bauliche Erweiterung ihres Bildungszentrums Homberg/Ohm um ein neues Projekt- und Innovationscenter (P-I-C). Die Bestandsanlage aus den 1990er Jahren befindet sich am Stadtrand von Homberg/ Ohm (Hessen / Kreis Vogelsberg) im Lärchenweg 20. Das Projekt- und Innovationcenter PIC- und der Restaurantbereich sind in konventioneller Bauweise als Stahlbeton Skelettkonstruktion mit Flachdecken geplant. Der viergeschossige Baukörper wird durch einen in massiver Bauweise geplanten Verbindungsbau mit Satteldach an den Bestand angeschlossen. Die Dachflächen der neu errichteten Baukörper sind als Umkehrdächer mit Retention und intensiver Dachbegrünung geplant. Die Fassade ist mit einer Primärfassade (Holzrahmenbau) als Raumabschluss und Sekundärfassade als vorgelagertes Fassadenelement (Stahlbau) mit Austritten geplant.
+Lot title [DEU]: Erweiterungsbau "Projekt - und Innovationscenters" inkl. Umbau des Bildungszentrums der AOK Hessen | Homberg (Ohm) - Küchentechnik
+
+Lot description [DEU]:
+Leistungskennwerte Küchentechnik: Das im UG des Neubaus verortete Restaurant dient zur Verpflegung der Übernachtungsgäste, der Tagungsteilnehmer sowie für interne Veranstaltungen der AOK. Das Speisenangebot beinhaltet sowohl zwei Stammessen (Fleisch oder Fisch, Sättigungsbeilage, Gemüsebeilage), ein vegetarisches Essen sowie eine Aktionstheke mit wechselnden Speisen im Front-Cooking z.B. Wok oder frische Pasta Gerichte. Abgerundet wird das Angebot mit einer Salattheke zur Selbstbedienung, einer Suppenstation zur Selbstbedienung sowie vorportionierten Dessertvariationen. Die Speisenausgabe wird im Free-Flow System erfolgen, sodass sich der Gast sich frei im Ausgabebereich bewegen und selbstbestimmt die Stationen/Counter ansteuern kann, die er bevorzugt.

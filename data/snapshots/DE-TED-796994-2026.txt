@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 796994-2026
+Notice type: cn-standard
+Publication date: 2026-11-17+01:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – Neubau Feuerwache und Verwaltungsgebäude, Ladestraße 3a u. b in Wismar, Los 1-05: Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Siteworks – Neubau Feuerwache und Verwaltungsgebäude, Ladestraße 3a u. b in Wismar, Los 1-05: Erd- und Rohbauarbeiten
+Procedure title [DEU]: Neubau Feuerwache und Verwaltungsgebäude, Ladestraße 3a u. b in Wismar, Los 1-05: Erd- und Rohbauarbeiten
+Buyer [DEU]: Hansestadt Wismar, Rechtsamt
+CPV: 45113000, 45262210, 45112500, 45223220, 45262310, 45262311, 44233000, 45262522, 45410000
+Place of performance (NUTS): DE80M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 8f534045-68bb-4717-b7c7-beebaef48374
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten.
+Lot title [DEU]: Neubau Feuerwache und Verwaltungsgebäude, Ladestraße 3a u. b in Wismar, Los 1-05: Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung, Erdarbeiten, TGA-Anteil Rohbau, Stahlbetonarbeiten: - Sohlplatten - Fundamente - Treppenanlagen - Wände - Decken - Schalung - Bewehrung, Mauerwerks- und Putzarbeiten, Abdichtung.

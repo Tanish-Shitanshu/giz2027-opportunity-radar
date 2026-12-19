@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 464586-2026
+Notice type: cn-standard
+Publication date: 2026-07-06+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Zimmer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Zimmer- und Holzbauarbeiten
+Procedure title [DEU]: Zimmer- und Holzbauarbeiten
+Buyer [DEU]: Stadt Ulm - Zentrale Vergabestelle VOB (ZVOB)
+CPV: 45200000, 45214000
+Place of performance (NUTS): DE144
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-11+02:00
+Procedure identifier: b5d63c97-637a-485d-af04-4bcc2d0f5dbd
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau einer zweizügigen Grundschule mit Mensa und Gymnastikhalle als dreigeschossiger Holzskelettbau. Die Arbeiten umfassen u.A.: Holzrahmenbauwände innen und außen: ca. 1.550 m2 Stützen und Träger aus Brettschichtholz: ca. 1.250 lfm Decken aus Brettsperrholz: ca. 2.200 m2 Stützen und Träger aus Furnierschichtholz Buche: ca. 110 lfm Stahlbeton als (Halb-)Fertigteile bzw. Ortbeton: ca. 50 m3 Stahl: ca. 16.650 kg Außentüren: ca. 8 Stück Fenster: ca. 70 Stück
+Lot title [DEU]: Zimmer- und Holzbauarbeiten
+
+Lot description [DEU]:
+Ersatzneubau einer zweizügigen Grundschule mit Mensa und Gymnastikhalle als dreigeschossiger Holzskelettbau. Die Arbeiten umfassen u.A.: Holzrahmenbauwände innen und außen: ca. 1.550 m2 Stützen und Träger aus Brettschichtholz: ca. 1.250 lfm Decken aus Brettsperrholz: ca. 2.200 m2 Stützen und Träger aus Furnierschichtholz Buche: ca. 110 lfm Stahlbeton als (Halb-)Fertigteile bzw. Ortbeton: ca. 50 m3 Stahl: ca. 16.650 kg Außentüren: ca. 8 Stück Fenster: ca. 70 Stück

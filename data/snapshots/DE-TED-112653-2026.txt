@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 112653-2026
+Notice type: can-standard
+Publication date: 2026-02-17+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Botanischer Garten: Gesamtsanierung Rohbauarbeiten BA 1
+Notice title [ENG]: Germany – Structural shell work – Botanischer Garten: Gesamtsanierung Rohbauarbeiten BA 1
+Procedure title [DEU]: Botanischer Garten: Gesamtsanierung Rohbauarbeiten BA 1
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Heidelberg
+Winner [DEU]: Bauunternehmung Streib GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 2135333.68 EUR
+Result value: 2135333.68 EUR
+Estimated value: 3742210.39 EUR
+Procedure identifier: 291b0bf6-39a0-4643-9e79-64b3510697ce
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten BA 1
+Lot title [DEU]: Rohbauarbeiten BA 1
+
+Lot description [DEU]:
+Erdarbeiten: ‐ Boden lösen + entsorgen ca. 5800 m³ ‐ Boden lösen, lagern, verfüllen ca. 1270 m³ ‐ Boden liefern + einbauen ca. 325 m³ ‐ Verbau rückverankert ca. 635 m² ‐ Abbruch Stahlbeton ca. 900 m² Beton- und Mauerarbeiten: ‐ Sauberkeitsschicht ca. 2890 m² ‐ Streifenfundamente ca. 120 m³ ‐ Bodenplatten WU ca. 2830 m² ‐ Dämmung Bodenplatte und Fundamente ca. 1520 m² ‐ Kelleraußenwände WU ca. 712 m² ‐ Kellerinnenwände WU ca. 390 m² ‐ Dämmung Kellerwände ca. 400 m² ‐ Deckenplatte WU ca. 1166 m² ‐ Deckendämmung Unterseite ca. 1070 m² ‐ Glätten Beton ca. 2830 m² ‐ Traggerüst ca. 375m² ‐ Außenwände ca. 315 m² ‐ Fertigteiltreppenläufe ca. 2 Stk. ‐ Befestigungssystem Betonfassade ca. 315m² ‐ Fertigteil Wandplatten ca. 195 Stk. ‐ Aussparungen Fenster ca. 38 Stk. ‐ Durchbrüche und Kernbohrungen ca. 155 Stk. ‐ Mauerwerksinnenwände ca. 307m² ‐ Betonstahl ca. 208 t ‐ Doppelkopfelemente ca. 315 Stk ‐ Rückbiegeelemente ca. 210 m Abdichtungsarbeiten: ‐ Fugenbleche ca. 363 m ‐ Mineral. Dichtungsschlämme ca. 850 m² ‐ Hohlkehlen ca. 290 m Einbauteile: ‐ Entwässerungsrinnen ca. 200m ‐ Kühlräume 2 Stk. Technische Anlagen: ‐ Erdung ca. 3350 m ‐ Anschlussfahne ca. 130 Stk. ‐ Verbinder Stahl ca. 1050 Stk. ‐ Abwasserkanäle ca. 655 m ‐ Betonschächte ca. 12 Stk. ‐ Verbundmantelrohr ca. 35 m ‐ Rohrleitungen abbrechen ca. 300 m

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 665725-2026
+Notice type: cn-standard
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – Ersatzneubau EÜ Lenensruher Weg Str. 6441 km 96,664
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – Ersatzneubau EÜ Lenensruher Weg Str. 6441 km 96,664
+Procedure title [DEU]: Ersatzneubau EÜ Lenensruher Weg Str. 6441 km 96,664
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221000, 45111100, 45210000, 45220000, 45221100, 45221110, 45221112, 45221114, 45221115, 45221119, 45223500, 45234100, 45234115, 45234116, 45234160, 45453100
+Place of performance (NUTS): DE80M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-26+01:00
+Procedure identifier: 1965d213-16fc-45f9-a30e-f3a808eaee20
+Official language: DEU
+
+Procedure description [DEU]:
+Die DB InfraGO AG beabsichtigt den Ersatzneubau der Eisenbahnüberführung (EÜ) km 96,664 auf der Strecke 6441 (Dömitz – Wismar) im Bereich der Hansestadt Wismar. Im Zuge der Maßnahme wird das vorhandene Bauwerk vollständig zurückgebaut und durch einen Neubau in Form einer Stahltrogbrücke (Dickblechbrücke) mit neu hergestellten Stahlbeton-Kastenwiderlagern ersetzt. Die Strecke ist im Bereich der Maßnahme eingleisig und elektrifiziert. Die Eisenbahnüberführung überführt die öffentliche Straße „Lenensruher Weg“ / „Lenensruhe“, welche die einzige straßenseitige Erschließung des angrenzenden Wohngebietes darstellt. Während der Bauzeit ist daher eine durchgängige Aufrechterhaltung der Erreichbarkeit durch geeignete bauzeitliche Maßnahmen sicherzustellen. Die Bauausführung erfolgt unter Berücksichtigung betrieblicher Einschränkungen des Eisenbahnbetriebs und unter Einhaltung vorgegebener Sperrpausen.
+Lot title [DEU]: Ersatzneubau EÜ Lenensruher Weg Str. 6441 km 96,664
+
+Lot description [DEU]:
+Die DB InfraGO AG beabsichtigt den Ersatzneubau der Eisenbahnüberführung (EÜ) km 96,664 auf der Strecke 6441 (Dömitz – Wismar) im Bereich der Hansestadt Wismar. Im Zuge der Maßnahme wird das vorhandene Bauwerk vollständig zurückgebaut und durch einen Neubau in Form einer Stahltrogbrücke (Dickblechbrücke) mit neu hergestellten Stahlbeton-Kastenwiderlagern ersetzt. Die Strecke ist im Bereich der Maßnahme eingleisig und elektrifiziert. Die Eisenbahnüberführung überführt die öffentliche Straße „Lenensruher Weg“ / „Lenensruhe“, welche die einzige straßenseitige Erschließung des angrenzenden Wohngebietes darstellt. Während der Bauzeit ist daher eine durchgängige Aufrechterhaltung der Erreichbarkeit durch geeignete bauzeitliche Maßnahmen sicherzustellen. Die Bauausführung erfolgt unter Berücksichtigung betrieblicher Einschränkungen des Eisenbahnbetriebs und unter Einhaltung vorgegebener Sperrpausen.

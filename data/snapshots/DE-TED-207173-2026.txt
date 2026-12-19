@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 207173-2026
+Notice type: can-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – LUD - Neubau Rettungswache inkl. SZ - erw. Rohbauarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – LUD - Neubau Rettungswache inkl. SZ - erw. Rohbauarbeiten
+Procedure title [DEU]: LUD - Neubau Rettungswache inkl. SZ - erw. Rohbauarbeiten
+Buyer [DEU]: BG Kliniken Ludwigshafen und Tübingen gGmbH
+CPV: 45200000, 45210000, 45214000, 45216127
+Place of performance (NUTS): DEB34
+Procedure type: open
+Contract nature: works
+Procedure identifier: 35a6f3df-2081-4936-8676-70ca7eadc3b5
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bauvorhaben umfasst den Neubau eines Gebäudes auf dem Gelände der BG Klinik Ludwigshafen. Der Neubau umfasst eine Physiotherapie-Akademie, den Hörsaal, die Erweiterung des Skills- und Simulationszentrums sowie des Ausbildungszentrums und eine Rettungswache.
+Lot title [DEU]: LUD - Neubau Rettungswache inkl. SZ - erw. Rohbauarbeiten
+
+Lot description [DEU]:
+Der Neubau wird als Konstruktion mit tragenden Stahlbetonelementen (Wände, Stützen, Unterzüge, Stahlbeton- und Spannbetondecken) mit einer WU-Teilunterkellerung, sowie mit Außenfassadenelementen aus Aluminiumtafeln ausgeführt. Die Tiefgründung erfolgt mittels Greifer oder ähnl. ab Geländeoberfläche. Die Aushübe sind rechteckig geplant und erreichen eine maximale Tiefe von ca. 3,60 m. Die Querschnitte varriieren von ca. 500 bis 5000 cm2. Nach Abschluss des Aushubs erfolgt die Verfüllung der Aushübe als Konstruktionsbeton mit Steckeisen, um eine stabile Basis zu schaffen und die Belastungen gleichmäßig zu verteilen. Die Herstellung der Baugrube erfolgt mit einer umlaufenden Böschung um die Unterkellerung, Trägerbohlwänden und Spundwänden im Bereich der Aufzugsunterfahrt. Durch den Verbau als Spundwand soll eine wasserdichte Baugrubenumschließung im Bereich der Aufzugsunterfahrt erstellt werden. Es sind Wasserhaltungsarbeiten durchzuführen. Alle Bauteile, bis auf die Treppenläufe, Spannbetonhohlplatten und vorgespannte Elementdeckenplatten, werden generell als Ortbetonbauteile geplant. Das UG wird als WU-Konstruktion ausgeführt. Die Betone werden der Überwachungsklasse 2 zugeordnet. Es kommen Fertigteile, Teilfertigteile sowie Spannbetonfertigteilplatten zum Einsatz. Im Bereich der Fahrzeughalle ist eine Bodenbeschichtung aufzubringen. In unmittelbarer Nähe zur Baustelle befindet sich ein Hubschrauberlandeplatz, wodurch spezifische Auflagen einzuhalten sind, um den sicheren Flugbetrieb nicht zu beeinträchtigen. Weitere Einzelheiten ergeben sich aus den Texten der beigefügten Leistungsbeschreibung.

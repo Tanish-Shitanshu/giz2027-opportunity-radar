@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 574112-2026
+Notice type: cn-standard
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – LOS 31 - Erweiterter Rohbau im Altbau, Sanierung und Erweiterung der Wilhelm-Tempel-Grundschule Niedercunnersdorf
+Notice title [ENG]: Germany – Construction work – LOS 31 - Erweiterter Rohbau im Altbau, Sanierung und Erweiterung der Wilhelm-Tempel-Grundschule Niedercunnersdorf
+Procedure title [DEU]: LOS 31 - Erweiterter Rohbau im Altbau, Sanierung und Erweiterung der Wilhelm-Tempel-Grundschule Niedercunnersdorf
+Buyer [DEU]: Gemeinde Kottmar
+CPV: 45000000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-21+02:00
+Procedure identifier: 01a01044-6346-43b8-9797-f295ef29ebc1
+Official language: DEU
+
+Procedure description [DEU]:
+LOS 31 - Erweiterter Rohbau im Altbau, Sanierung und Erweiterung der Wilhelm-Tempel-Grundschule Niedercunnersdorf
+Lot title [DEU]: LOS 31 - Erweiterter Rohbau im Altbau, Sanierung und Erweiterung der Wilhelm-Tempel-Grundschule Niedercunnersdorf
+
+Lot description [DEU]:
+Aufstellen, Vorhalten und Abbauen von 2 St. Gerüstlasttürmen, jeweils mit Treppenaufgang und Wetterschutzdach, von ca. 925 m² Fassadengerüst mit 3 St. Treppenauffgängen und Dachfanggerüst, von ca. 35 m³ Raumgerüst im Aufzugsschacht; Liefern und Einbauen von ca. 217 m² KS-Mauerwerk 17,5/24 cm, von ca. 55 m² HLZ-Mauerwerk 24 cm als Ausmauerung der Fensternischen; Herstellen und Schließen von Öffnungen in Bestandswänden von d= 30 cm bis d= 75 cm; Ausbauen von ca.620 m² Holzbalkendecken und Ersatz durch Stahlbetondecken in allen Etagen; Einbau eines Aufzugsschacht aus Stahlbeton im Gebäude, ca. 2,0 x 2,2 m, ca. 13,6 m hoch; ca. 1.335 m² Abbruch und Neuverputz auf Bestandswänden innen; ca. 425 m² Neuputzputz auf neue Wände; Liefern und Einbauen von ca. 374m² FB-Aufbau im EG mit Füll- bzw. Unterbeton, Abdichtung, (Trittschall)-Dämmung und Zementheizestrich, von ca. 763m² FB-Aufbau im OG/DG mit (Trittschall)-Dämmung und Zementheizestrich; begleitende Sicherungs-, Aus- und Rückbau-, Abbruch-, Abdichtungs-, Zimmermanns-, Naturstein sowie Nebenarbeiten; Baustelleneinrichtung;

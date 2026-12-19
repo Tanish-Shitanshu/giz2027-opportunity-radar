@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854472-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – L3089 - Ersatzneubau UF DB Marburg-Nord
+Notice title [ENG]: Germany – Road bridge construction work – L3089 - Ersatzneubau UF DB Marburg-Nord
+Procedure title [DEU]: L3089 - Ersatzneubau UF DB Marburg-Nord
+Buyer [DEU]: Hessen Mobil, Straßen- und Verkehrsmanagement, Marburg
+CPV: 45221111
+Place of performance (NUTS): DE724
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-26+01:00
+Procedure identifier: e11e6144-ea59-47ee-839b-7d98fbf71ea6
+Official language: DEU
+
+Procedure description [DEU]:
+L 3089 / UF DB Marburg Nord - Ersatzneubau
+Lot title [DEU]: L3089 - Ersatzneubau UF DB Marburg-Nord
+
+Lot description [DEU]:
+ca. 1000 m³ Abbruch Widerlager (Stahlbeton), Neubau einfeldrige schiefwinklige Brücke über 3 elektrifizierte Bahngleise (Brückenfläche = 549 m², Stützweite 37,60 m)

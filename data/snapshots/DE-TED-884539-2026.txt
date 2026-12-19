@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884539-2026
+Notice type: pin-only
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BLB NRW AC/ Aachen/ RWTH Sanierung Audimax (IPA)_VVA-0005-26-04462
+Notice title [ENG]: Germany – Construction work – BLB NRW AC/ Aachen/ RWTH Sanierung Audimax (IPA)_VVA-0005-26-04462
+Procedure title [DEU]: BLB NRW AC/ Aachen/ RWTH Sanierung Audimax (IPA)_VVA-0005-26-04462
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Aachen
+CPV: 45000000
+Place of performance (NUTS): DEA2D
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Der Bau- und Liegenschaftsbetrieb NRW (BLB NRW) und die RWTH Aachen wollen das denkmalgeschützte Audimax erhalten und für neue Nutzungen öffnen. Das Gebäude soll seine prägende Architektur bewahren und zugleich mehr Raum für zeitgemäßes Lernen und Lehren schaffen. Geplant ist ein flexibel nutzbarer Ort für Lehre, selbstständiges Lernen, Prüfungen und kulturelle Veranstaltungen. Dazu sollen die historische Bausubstanz denkmalgerecht saniert, die Barrierefreiheit verbessert und die Gebäude- und Medientechnik modernisiert werden.

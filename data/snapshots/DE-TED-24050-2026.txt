@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 24050-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Rohbauarbeiten - VE 201
+Notice title [ENG]: Germany – Building construction work – Rohbauarbeiten - VE 201
+Procedure title [DEU]: Rohbauarbeiten - VE 201
+Buyer [DEU]: Stadt Fürth
+CPV: 45210000
+Place of performance (NUTS): DE253
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-22+01:00
+Procedure identifier: 845600d4-5f97-4f26-8109-02d7c4411757
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Fürth plant den Neubau einer Dreifachturnhalle in Fürth-Stadeln. Gegenstand der Ausschreibung sind die Rohbauarbeiten, mit u.a. folgenden Leistungen: - Erdarbeiten Freimachen und Baugrube - Gründungspolster Schaumglasschotter - WU-Bodenplatte mit FBVS - Wände, Decken und Unterzüge Ortbeton - Decken aus Spannbetonhohldielen - Stb.-Vollfertigteile Tribüne und Treppe - Innenwände KS-Mauerwerk - Ringerder, Fundamenterder und Einlegearbeiten Elektro - Grundleitungen - Abwasserleitungen und -schächte im Außenbereich
+Lot title [DEU]: Rohbauarbeiten - VE 201
+
+Lot description [DEU]:
+Die Stadt Fürth plant den Neubau einer Dreifachturnhalle in Fürth-Stadeln. Gegenstand der Ausschreibung sind die Rohbauarbeiten, mit u.a. folgenden Leistungen: - Erdarbeiten Freimachen und Baugrube - Gründungspolster Schaumglasschotter - WU-Bodenplatte mit FBVS - Wände, Decken und Unterzüge Ortbeton - Decken aus Spannbetonhohldielen - Stb.-Vollfertigteile Tribüne und Treppe - Innenwände KS-Mauerwerk - Ringerder, Fundamenterder und Einlegearbeiten Elektro - Grundleitungen - Abwasserleitungen und -schächte im Außenbereich

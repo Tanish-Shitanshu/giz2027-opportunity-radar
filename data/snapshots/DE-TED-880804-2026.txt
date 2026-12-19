@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880804-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauinstallationsarbeiten – Erschließung GI Sonneberg Süd LSA
+Notice title [ENG]: Germany – Building installation work – Erschließung GI Sonneberg Süd LSA
+Procedure title [DEU]: Erschließung GI Sonneberg Süd LSA
+Buyer [DEU]: Stadtverwaltung Sonneberg
+Winner [DEU]: SWARCO TRAFFIC SYSTEMS GmbH
+CPV: 45300000
+Place of performance (NUTS): DEG0V
+Procedure type: open
+Contract nature: works
+Procedure identifier: 8c47eabf-6f26-41c5-8d21-76d6b59eb9a9
+Official language: DEU
+
+Procedure description [DEU]:
+technische Anlagen
+Lot title [DEU]: Erschließung GI Sonneberg Süd LSA
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung ist die schlüsselfertige Errichtung und Inbetriebnahme einer modernen, verkehrsabhängig gesteuerten Lichtsignalanlage (LSA) am Knotenpunkt B4/L2662 Die Maßnahme umfasst alle erforderlichen Tiefbau-, Kabelverlege- und Montagearbeiten sowie die verkehrstechnische Ausstattung.

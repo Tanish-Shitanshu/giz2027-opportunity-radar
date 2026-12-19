@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 873990-2026
+Notice type: can-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau TWWP (Trilaterales Weltnaturerbe Wattenmeer Partnerschaftszentrum), Jadeallee 59, 26382 Wilhelmshaven
+Notice title [ENG]: Germany – Structural shell work – Neubau TWWP (Trilaterales Weltnaturerbe Wattenmeer Partnerschaftszentrum), Jadeallee 59, 26382 Wilhelmshaven
+Procedure title [DEU]: Neubau TWWP (Trilaterales Weltnaturerbe Wattenmeer Partnerschaftszentrum), Jadeallee 59, 26382 Wilhelmshaven
+Buyer [DEU]: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle
+Winner [DEU]: Kuhlmann Bauunternehmen GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE945
+Procedure type: open
+Contract nature: works
+Total value: 4111037.75 EUR
+Result value: 4111037.75 EUR
+Procedure identifier: 91eaad80-a821-4e66-b26c-bf92fe491fc8
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Grundstück Jadeallee 59 soll das Trilaterale Weltnaturerbe Wattenmeer Partnerschaftszentrum errichtet werden. Auf dem Grundstück befindet sich ein Hochbunker aus dem zweiten Weltkrieg. Der Bunker bildet den Kern der neuen baulichen Anlage. Auf den Bunker wird ein 4-geschossiger Baukörper gesetzt. Eine kubische Glashülle umschließt den Bunker sowie die Aufstockung und bildet die Außenhülle des gesamten Gebäudes.
+Lot title [DEU]: Rohbauarbeiten - Erdarbeiten, Mauerarbeiten, Betonarbeiten, Stahlbauarbeiten, Abdichtungsarbeiten, Abbruch- und Rückbauarbeiten (nach ATV DIN 18300, 18330, 18331, 18335, 18336, 18459 VOB Teil C)
+
+Lot description [DEU]:
+Umfang der Leistung (ca.): 07.01 – Baustelleneinrichtung / Sonstiges 07.01.01 – Baustelleneinrichtung / Vorhalten und Betreiben – 1 psch 07.01.15 – Stundenlohn Vorarbeiter – 10 h 07.01.16 – Stundenlohn Facharbeiter – 50 h 07.01.17 – Stundenlohn Bauhelfer – 50 h 07.02 – Bunker (Bestand) 07.02.01.01 – Mauerwerk / Schneidearbeiten / bis 15 cm – 9,25 m 07.02.01.02 – Mauerwerk / Schneidearbeiten / bis 26 cm – 33,24 m 07.02.01.03 – Bauzwischenzustände / Absteifung – 18 St. 07.02.01.04 – Innenwand abbrechen / Ziegel / verschiedene Wandstärken 07.02.01.05 – Türen / Zargen / Feuerschutzelemente – 9 St. 07.02.02.01 – Oberflächenbeschaffenheit / Untersuchung – 512 m² 07.02.02.02 – Strahlen / Stahlbeton / Decke – 515 m² 07.02.02.03 – Bewehrung freilegen und entrosten – 51,2 m² 07.02.02.04 – Spritzbeton C25/30 / D 3 cm – 515 m² 07.02.04 – Stahlbauarbeiten / Abfangungen – verschiedene Konstruktionen 07.02.05.01 – Kalksandstein-Mauerwerk d 24 cm – 15,26 m² 07.02.05.02 – Kalksandstein-Mauerwerk d 17,5 cm – 45,79 m² 07.02.05.03 – Kalksandstein-Mauerwerk d 11,5 cm – 17,99 m² 07.02.06 – Kernbohrungen / Bunkerdecke / Bunkerwände – mehrere St. 07.03 – Neubau (TWWP) 07.03.01.01 – StB-Sohle / -Fundamente – z. B. Bodenplatte 513,22 m³ 07.03.01.02 – StB-Wände – verschiedene Wandstärken / Höhen 07.03.01.03 – StB-Stützen / Schleuderbetonstützen – verschiedene Positionen 07.03.01.04 – StB-Decken / Filigrandecken – verschiedene Positionen 07.03.01.05 – StB-Treppen / -Podeste – 1 St. je Treppenlauf 07.03.01.06 – StB-Balken / -Unterzüge / -Brüstungen / -Attiken 07.03.01.07 – Bewehrung / Einbauteile / Sonstiges 07.03.01.08 – Traggerüste – Rohbau 07.03.02 – Stahlbauarbeiten / Anschluss- und Tragkonstruktionen – 85 St. 07.03.03 – Abdichtungs- und Wärmedämmarbeiten – 95,8 m² 07.03.04.01 – Technische Bearbeitung / Dokumentation – 1 psch 07.03.04.02 – Boden- / Deklarationsanalyse 07.03.04.03 – Wasserhaltung 07.03.04.04 – Erdarbeiten – 500 m³ / 160 m³ / 350 m³ 07.03.04.05 – Drainagesystem – Drainagerohr DN 150 – 130 m 07.03.04.06 – Revisionsschächte DN 1200 – 4 St. 07.03.04.07 – GW-Messstellen herstellen – 2 St. 07.04 – TGA / Einbauten + Installationen 07.04.01.01 – Schmutzwasser / Rohr DN 110 – 50 m 07.04.01.02 – Regenentwässerung / Rohr DN 110 / DN 125 / DN 160 – jeweils 12 m 07.04.01.03 – Schwitzwasserdämmung Regenwasser / DN 110–160 – jeweils 12 m 07.04.01.04 – Trinkwasserleitung 07.04.01.05 – Trinkwasser / Schlauchdämmung DN 50 – 15 m 07.04.01.06 – Leerrohre DN 125–300 – 5 / 10 / 15 / 10 / 5 m 07.04.02.01 – Wärmeverteilnetze / Fernwärmeleitung 180×63×5,8 mm – 40 m 07.04.03.01 – Zuluft Spüllüftung / RDA / Dichtheitsprüfung – 4 St. 07.04.03.01 – Gussrohr DN 100 – 4 m 07.04.04.01 – Kälteanlagen 07.04.04.02 – Leerrohre DN 125 – 15 m 07.04.05 – Gebäudeautomation 07.04.07 – Leerrohre / Medieneinführung / ELT

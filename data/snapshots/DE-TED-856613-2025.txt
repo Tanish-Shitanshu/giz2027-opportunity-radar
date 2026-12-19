@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856613-2025
+Notice type: cn-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Bautischlerarbeiten – Erweiterung Waldstadt-GS (27) - Los 08.1 - Außenfenster Neubau
+Notice title [ENG]: Germany – Joinery work – Erweiterung Waldstadt-GS (27) - Los 08.1 - Außenfenster Neubau
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27) - Los 08.1 - Außenfenster Neubau
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45421000, 45421100, 44221000, 44115900
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-13+01:00
+Procedure identifier: 7c3fcb3f-634c-4506-8f57-feac67813f82
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule wird ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet. Der Neubau erfolgt mit geschossweiser Anbindung an ein, in Schulnutzung befindliches, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27) - Los 08.1 - Außenfenster Neubau
+
+Lot description [DEU]:
+Lieferung und Montage von: - 117 St. Fensterelemente Holz-Aluminium; - 2 St. Fensterelemente Aluminium; - 87 St. motorisch betriebene Vorsatzraffstoreanlagen; - ca. 1.000 m Dämmzargen; - Außenfensterbänke- Aluminium; - Innenfensterbänke- Holzwerkstoffe.

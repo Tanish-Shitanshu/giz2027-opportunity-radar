@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880109-2026
+Notice type: pin-only
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bauinstallationsarbeiten – Energetische Sanierung Sporthalle Friedrich-Spee Gymnasium Rüthen - MSR-Technik
+Notice title [ENG]: Germany – Building installation work – Energetische Sanierung Sporthalle Friedrich-Spee Gymnasium Rüthen - MSR-Technik
+Procedure title [DEU]: Energetische Sanierung Sporthalle Friedrich-Spee Gymnasium Rüthen - MSR-Technik
+Buyer [DEU]: Stadt Rüthen
+CPV: 45300000
+Place of performance (NUTS): DEA5B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Energetische Sanierung Sporthalle Friedrich-Spee Gymnasium Rüthen hier: MSR-Technik • Die Sporthalle erhält eine neue MSR-Technik mit nachfolgenden Funktionen. Sie übernimmt die Regelung der Wärmeversorgung der einzelnen Heizkreise welche witterungsgeführt geregelt werden. • Regelung der Raumtemperatur des Sporthallenbereiches. • Überwachung der Feuchte in den Dusch und Waschräumen. • Ansteuerung des Bedarfes der Lüftungsanlage über CO2 Sensoren.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 403675-2026
+Notice type: cn-standard
+Publication date: 2026-06-12+02:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – 474 - Caritas Krankenhaus St. Josef Regensburg - BA1, Gewerk 1011-01 Baumeister
+Notice title [ENG]: Germany – Siteworks – 474 - Caritas Krankenhaus St. Josef Regensburg - BA1, Gewerk 1011-01 Baumeister
+Procedure title [DEU]: 474 - Caritas Krankenhaus St. Josef Regensburg - BA1, Gewerk 1011-01 Baumeister
+Buyer [DEU]: Caritas Krankenhaus St. Josef Regensburg
+CPV: 45113000, 45111100, 45112000, 45112420, 45112400, 45262212, 45332300, 45262310, 45262300, 45223220, 45223500, 45320000, 45262522
+Place of performance (NUTS): DE232
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: 901cdd52-e65e-41b8-b924-f3f66b7de57d
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeisterarbeiten BA1 des Caritas Krankenhauses St. Josef in Regensburg, aufgeteilt in die Sektionen‚ Anbau, Bestand und Aufstockung‘. Leistungen und Hauptmengen u.a.: Abbrucharbeiten - Außenbereich inkl. Teilabbruch LKV - TG Bestand inkl. Umbau Treppenkern und Teilabbruch Rampe - Dachbelag und Teilabbruch Attika/ Stb.-Decke Erd- und Verbauarbeiten inkl. Dränarbeiten - Aushub Baugrube Anbau: ca. 4850m³ - Aushub Baugrube Bestand: ca. 1300m³ - Verfüllarbeiten: ca. 655m³ - Trägerbohlverbau - HDI-Unterfangen des Bestands (teilweise) - Dränage inkl. Sickerchacht und Hebeanlage Beton Stahlbetonarbeiten und Gründung - Sauberkeitsschicht: ca. 155m³ - Ortbeton: ca. 1390m³ (z.T. WU) als Wände, Decken, Stützen - Belag LKV als Ortbeton: ca. 120m³ - Auf-/ Füllbeton für Halbfertigteile: ca. 690m³ - Halbfertigteile als Wände und Decken: ca. 2210m² - Fertigteiltreppenläufe: ca. 12 Stk. - Fertigteilstützen: ca. 22 Stk. Mauerwerksarbeiten - KS-MW Stärke 17,5-24cm, Innen- und Außenwände: ca. 1540m² Abdichtung- und Dämmarbeiten des Untergeschosses - Perimeterdämmung an Außenwänden und unter Bodenplatten - Schaumglas als Dachdämmung LKV - Bauteiltrennplatten
+Lot title [DEU]: Baumeister
+
+Lot description [DEU]:
+Baumeisterarbeiten BA1 des Caritas Krankenhauses St. Josef in Regens- burg, aufgeteilt in die Sektionen ‚Anbau, Bestand und Aufstockung‘. Leistungen und Hauptmengen u.a.: Abbrucharbeiten - Außenbereich inkl. Teilabbruch LKV - TG Bestand inkl. Umbau Treppenkern und Teilabbruch Rampe - Dachbelag und Teilabbruch Attika/ Stb.-Decke Erd- und Verbauarbeiten inkl. Dränarbeiten - Aushub Baugrube Anbau: ca. 4850m³ - Aushub Baugrube Bestand: ca. 1300m³ - Verfüllarbeiten: ca. 655m³ - Trägerbohlverbau - HDI-Unterfangen des Bestands (teilweise) - Dränage inkl. Sickerchacht und Hebeanlage Beton Stahlbetonarbeiten und Gründung - Sauberkeitsschicht: ca. 155m³ - Ortbeton: ca. 1390m³ (z.T. WU) als Wände, Decken, Stützen - Belag LKV als Ortbeton: ca. 120m³ - Auf-/ Füllbeton für Halbfertigteile: ca. 690m³ - Halbfertigteile als Wände und Decken: ca. 2210m² - Fertigteiltreppenläufe: ca. 12 Stk. - Fertigteilstützen: ca. 22 Stk. Mauerwerksarbeiten - KS-MW Stärke 17,5-24cm, Innen- und Außenwände: ca. 1540m² Abdichtung- und Dämmarbeiten des Untergeschosses - Perimeterdämmung an Außenwänden und unter Bodenplatten - Schaumglas als Dachdämmung LKV - Bauteiltrennplatten

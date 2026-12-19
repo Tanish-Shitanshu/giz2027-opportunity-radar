@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00470840
+Notice type: Contract Award
+Notice date: 24-Sep-2026
+Country: India
+Project: P501071 - Rajasthan Highway Modernization Project (RHMP)
+Bid reference: IN-RSHA-542701-CW-RFB
+Bid description: Development, Operation and Maintenance of Rajgarh-Bhadra Road
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P501071-Rajasthan Highway Modernization Project (RHMP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-RSHA-542701-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Development and Maintenance of Rajgarh (Sadulpur)- Bhadra section of SH-106 from km 0.000 to 59.481 (Design length 59.481Km) to 2-lane Standards in the Churu and Hanumangarh Districts
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2023/05/19
+Duration of Contract
+455 Day(s)
+Awarded Bidder(s):
+RAJINDER SINGH BHAMBOO INFRA PVT LTD (1129236)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1376800000.00
+Signed Contract price
+INR 1376800000.00

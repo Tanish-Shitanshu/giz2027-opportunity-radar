@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00452350
+Notice type: Contract Award
+Notice date: 19-Jun-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - DARJEELING-446534-CW-RFB
+Bid description: All inone bid forDrilling,Installatio andMaintenance of 3 Nos. Solar power Operated 150mm dia. PVC Rig bored Tube Well including supply of all materials in differentpin points at Mouza-Paschim Ramdhan in the district of Darjeeling under DPMU, Darjeeling
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - DARJEELING-446534-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Drilling, Installationand Maintenance of 3 nosSolar power Operated 150 mm dia.PVC Rigbored TubeWellincludingsupplyofallmaterialsatMouza-Vulka Block-Kharibari in different pin points Under WBADMIP-PII
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/12/05
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+DUTTA ENTERPRISE (1011323)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 2815376.00
+Signed Contract price
+INR 2815376.00
+[REDACTED]

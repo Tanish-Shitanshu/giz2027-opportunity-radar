@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 706980-2026
+Notice type: cn-standard
+Publication date: 2026-10-13+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – GREEN HUB - Los 004 Gerüstbauarbeiten
+Notice title [ENG]: Germany – Construction work – GREEN HUB - Los 004 Gerüstbauarbeiten
+Procedure title [DEU]: GREEN HUB - Los 004 Gerüstbauarbeiten
+Buyer [DEU]: Bekotec GmbH
+CPV: 45000000
+Place of performance (NUTS): DE40B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-12+01:00
+Procedure identifier: f5f21751-d2cc-4fd0-b3f3-1ce71551c3a0
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstbauarbeiten für einen Neubau bestehend aus Anlieferung, Auf- und Abbau inkl. Vorhaltung über den benötigten Zeitraum.
+Lot title [DEU]: GREEN HUB - Los 004 Gerüstbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind die Gerüstarbeiten im Rahmen des Neubaus eine Coworking-Space in Lübbenau/Spreewald. Der Neubau besteht aus vier Etagen (drei Voll- und ein Staffelgeschoss). Das Gebäude ist rund 20 m breit, 50 m breit und rund 17 m hoch. An den Giebeln befindet sich je ein Treppenhaus mit Aufzugsschacht. Diese sowie die Geschossdecken bestehen aus Stahlbeton. Die restlichen Wände bestehen zum einen Teil aus einer Holzständerkonstruktion mit vorgesteller Holzfassade sowie einer Pfosten-Riegel-Konstruktion. Im Zentrum des Gebäudes befindet sich ein Atrium welches sich von der 1. bis zur 4. Etage erstreckt und mit einer Glaskonstruktion abschließt um Tageslicht in das Gebäudeinnere zu bringen. Die Arbeiten sind abschnitts-/ geschossweise mit fortschreitendem Rohbau auszuführen. Die dabei zu montierende Innenkonsole wird in Vorbereitung der Fassadenarbeiten abgebaut, durch ein Innengeländer ersetzt und später wieder ergänzt. Es ist folglich von mehreren Bauabschnitte auszugehen.

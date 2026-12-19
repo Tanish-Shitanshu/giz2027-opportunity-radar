@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 849998-2026
+Notice type: cn-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Dachdeckungsarbeiten
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Dachdeckungsarbeiten
+Procedure title [DEU]: Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Dachdeckungsarbeiten
+Buyer [DEU]: Stadt Oelde
+CPV: 45260000, 45261210, 45261300, 45261900, 45261410
+Place of performance (NUTS): DEA38
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: 6e15b696-fe6b-43f5-ae39-faf24cf1f0ea
+Official language: DEU
+
+Procedure description [DEU]:
+Es ist beabsichtigt, die Albert-Schweitzer-Schule in Oelde durch einen barrierefreien Neubau zu erweitern, das neue Schulgebäude als ganztägigen Lebens- und Lernort auszurichten und die Klassenräume multifunktional für den Ganztag einzurichten. Die Bieter sind aufgefordert, ein Angebot für die Dachdecker- und Dachklempnerarbeiten des Bauvorhabens Umbau und Erweiterung der Albert-Schweitzer-Grundschule in Oelde abzugeben. Die in diesem Leistungsverzeichnis beschriebenen Leistungen umfassen im Wesentlichen: ca. 850 m² Abrissarbeiten ca. 1700 m² Stehfalzdeckungsarbeiten ca. 240 m² Dachabdichtungsarbeiten mit EPS-Dämmung ca. 33 m² Abdichtungsanschlüsse an Außentürschwellen ca. 26 m² Oberlichter Die Leistungen umfassen sowohl die Arbeiten am bestehenden Schulgebäude als auch am Erweiterungsneubau einschließlich der erforderlichen Anschluss- und Anpassungsarbeiten.
+Lot title [DEU]: Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Dachdeckungsarbeiten
+
+Lot description [DEU]:
+Das Gebäude ist als Holzbau konzipiert. Die vorgesehene leichte Bauweise des Gebäudes mit vorgefertigten innovativen Holzbauelementen erlaubt eine gleichzeitig sehr nachhaltige Bauweise. Gegründet wird mit einer Stahlbetonflächengründung. Die Albert-Schweitzer-Grundschule wurde 1958 in Massivbauweise errichtet und erhält im Zuge der Maßnahme eine Gebäudeerweiterung auf der Nordseite in Holzbauweise. Der Aufzug wird im Bereich der Erweiterung errichtet. Gründung: Flachgründung mit Stahlbetonsohle als WU-Konstruktion Außenwände: Holzrahmenbau Decken: Holzbalkendecken Dach: Pultdach in Holzbauweise mit Aluminiumdeckung Aufzugsschacht: Wände in Stahlbeton d=20 cm Unterfahrt als WU-Konstruktion mit Stb-Sohle d= 25 cm

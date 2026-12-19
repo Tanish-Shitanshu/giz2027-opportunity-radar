@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 466993-2026
+Notice type: cn-standard
+Publication date: 2026-07-07+02:00
+Notice title [DEU]: Deutschland – U-Bahnhof – U8, Heinrich-Heine-Straße, barr. Ausbau, Einbau Aufzug
+Notice title [ENG]: Germany – Underground railway station – U8, Heinrich-Heine-Straße, barr. Ausbau, Einbau Aufzug
+Procedure title [DEU]: U8, Heinrich-Heine-Straße, barr. Ausbau, Einbau Aufzug
+Buyer [DEU]: Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft
+CPV: 45234125
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-07+02:00
+Procedure identifier: 3a300bce-49ce-4891-98d8-a0424c7ca898
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistungen für den Einbau eines Aufzuges
+Lot title [DEU]: U8, Heinrich-Heine-Straße, barr. Ausbau, Einbau Aufzug
+
+Lot description [DEU]:
+Das LV beinhaltet im Rahmen des barrierefreien Ausbaus des Bahnhofs den Einbau des Aufzuges zwischen der Bahnsteig- und Straßenebene Baustelleneinrichtung -BE einrichten inkl. aller Maßnahmen Gerüstbauarbeiten -Staubschutzwände 170 m3 -Raumgerüste 410 m3 -Arbeits-/Schutzgerüste 150 m2 Erdarbeiten -Bodenaushub 55 m3 -Baugrubeverfüllung 48 m3 Verbauarbeiten -Baugrubeverbau 22 m2 Mauerarbeiten -Mauerwerk KSV 4 m3 -Mauerwerk PP 45 m2 -T30-Stahltüren 9 St Betonarbeiten -Stahlbeton/Ortbeton 46 m3 -Stahlbeton-Fertigteile, SB 4 9 m3 -Bewehrung 13 t Natursteinarbeiten -Treppenbeläge (Stufen, Sockel usw.) 40 m2 -Sockel Aufzugschacht 8 m2 Stahlbauarbeiten -Bauzeitliche Abfangungen 11.700 kg Abdichtungsarbeiten -Bituminöse Abdichtungen 60 m2 Dachabdichtungsarbeiten -Dacheindichtung 10 m2 Klempnerarbeiten -Attikaabdeckung 5 m2 Putz- und Stuckarbeiten -Lehrenputz/Wände 80 m2 -Kalk-Zementputz/Decke und Wände 270 m2 Fliesen- und Plattenarbeiten -Historische Wandfliesen nachbrennen/einbauen 80 m2 -BLS/Fliesenmaterial 3 m2 -Wand-/Bodenfliesen in Betriebsräumen 90m2 Estricharbeiten -Zementestrich 55 m2 Gussasphaltarbeiten -Gussasphaltestrich 20 m2 Tischlerarbeiten -WC-Trennwände 10 m2 Metallbauarbeiten - Stahl-Glas-Fassaden 60 m2 Verglasungsarbeiten -Anti-Scratching-Folie 25 m2 Baureinigungsarbeiten - Bau- und Feinreinigung 750 m2 Maler- und Lackierarbeiten -Wand- und Deckenbeschichtungen 560 m2 Korrosionsschutzarbeiten - Erneuerung Korr.-schutz auf Stahltragwerk 40 m2 Bodenbelagarbeiten -Linoleumbelag 9 m2 Trockenbauarbeiten -F90-GK-Wände und -Vorsatzschalen 49 m2 Straßen, Wege, Plätze -Asphaltdecke/Binderschicht abfräsen 1.040 m2 -Gehwege herstellen 662 m2 -Verkehrsschutzgitter 32 m Betonerhaltungsarbeiten -Sanierung mit Spritzbeton 32 m2 Abbrucharbeiten -Abbruch massive Bauteile (Stahlbeton) 54 m3 -Abbruch Mauerwerk 8 m3 Entsorgungsleistungen -Entsorgung Erd- und Abruchmaterialien, ungefährlicher Abfall 411 t -Entsorgung Erd- und Abruchmaterialien, gefährlicher Abfall 37 t Winterbau-, Schutzmaßnahmen -Wetterschutzzelte 220 2 -Bodenflächen schützen 166 m3

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 121569-2026
+Notice type: can-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bekanntmachung Nachträge, Maurer- und Betonarbeiten, Bauhauptleistungen Brandenburgisches Textilmuseum, Forst (Lausitz)
+Notice title [ENG]: Germany – Construction work – Bekanntmachung Nachträge, Maurer- und Betonarbeiten, Bauhauptleistungen Brandenburgisches Textilmuseum, Forst (Lausitz)
+Procedure title [DEU]: Bekanntmachung Nachträge, Maurer- und Betonarbeiten, Bauhauptleistungen Brandenburgisches Textilmuseum, Forst (Lausitz)
+Buyer [DEU]: Stadt Forst (Lausitz), Die Bürgermeisterin, Fachbereich Bauverwaltung
+Winner [DEU]: Sternbau GmbH
+CPV: 45000000, 45262300, 45262520
+Place of performance (NUTS): DE40G
+Procedure type: open
+Contract nature: works
+Total value: 2004402.13 EUR
+Result value: 2004402.13 EUR
+Estimated value: 1524445.05 EUR
+Procedure identifier: 8e6ef624-51bb-478e-b5f3-25aaf53e8041
+Official language: DEU
+
+Procedure description [DEU]:
+Die Veröffentlichung der Bekanntmachung erfolgt gemäß § 132 Abs. 5 GWB. Maßnahme: Brandenburgisches Textilmuseum - Sanierung und Ausbau der Bestandgebäude - Aufstockung, Sanierung und Ausbau der Nebengebäude - Errichtung eines Neubaus (Empfangsraum, Schauwerkstatt, WC-Einheiten) - Umbau Innenhof
+Lot title [DEU]: Bekanntmachung Nachträge, Maurer- und Betonarbeiten, Bauhauptleistungen Brandenburgisches Textilmuseum, Forst (Lausitz)
+
+Lot description [DEU]:
+Angebotsänderung NT 1: 2.526,36 EUR Notsicherung Wasserhaltung NT 2: 2.160,56 EUR Verbindungsmittel für Stahlträger NT 3: 5.002,56 EUR Anhebung Deckenfelder NT 4: 18.466,95 EUR Verrohrung Traforaum NT 5: 3.452,25 EUR Abbruch Putz Fensterlaibung NT 6: 3.195,00 EUR Gebäudesicherung VB NT 7: 42.387,80 EUR Baugrund HG NT 8: 5.180,87 EUR Vorhaltung Schalung NT 9: 1.149,38 EUR Erschwernisse NT 10: 1.899,05 EUR Leerrohre NB NT 11: 0,00 EUR NT 12: 2.340,00 EUR Witterungsschutz NT 13:10.809,31 EUR Rückverankerung Kappendecke NT 14: 5.599,44 EUR Anpassung NT3 Deckenerhöhung NT 15: 7.485,00 EUR Innenputz HG NT 16: 6.451,20 EUR Ziegel Brandwand NT 17: 1.264,00 EUR Aus- und Einbauu Witterungsschutz NT 18: 35.053,25 EUR Stützen, Einbauteile Aufstockung NG NT 19: 5.853,46 EUR Änderung Ausführung Decke TH2 und LA NT 20: 1.105,00 EUR Halfenschienen NT 21: 1.826,26 EUR Sturz Hoftür NT 22: 2.439,50 EUR Farbiger Mörtel NT 23: 42.666,00 EUR Winterbauheizung NT 24: 8.588,11 EUR Abdichtung Bodenplatte NB NT 25: 670,10 EUR Anschluß Winterbauheizung NT 26: 9.590,53 EUR Verguss Deckendurchbrüche NT 27: 6.177,39 EUR Windpost- und Winkelkonsolanker NT 28: 5.735,74 EUR Halfenschienen NT 29: 19.355,70 EUR Bauzeitverlängerung NT 30: 6.487,39 EUR Mobilkraneinsatz NT 31: 7.882,59 EUR Preisanpassung Stahl NT 32: 2.086,42 EUR Nistkästen NT 33: 3.922,08 EUR zus. Kernbohrung NT 34: 2.575,04 EUR Edelstahl Queraustteifungen Ziegelverband NB NT 35: 176.291,91 EUR Mehrmengen Türschwellen Fensterschutz 6.618,51 EUR Preisanpassung Beton 15.662,37 EUR Preisanpassung Ziegel

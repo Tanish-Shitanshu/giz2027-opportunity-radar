@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 48152-2026
+Notice type: cn-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – RES- Rathaus Erlensee - Rohbauarbeiten - VE04
+Notice title [ENG]: Germany – Structural shell work – RES- Rathaus Erlensee - Rohbauarbeiten - VE04
+Procedure title [DEU]: RES- Rathaus Erlensee - Rohbauarbeiten - VE04
+Buyer [DEU]: Magistrat der Stadt Erlensee (vertr. d. Hr. Wolfgang Rittershauß)
+CPV: 45223220, 45262311, 44163110
+Place of performance (NUTS): DE719
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-23+01:00
+Procedure identifier: a54adcb8-cebc-4c89-8771-317530e607c0
+Official language: DEU
+
+Procedure description [DEU]:
+1.000 m³ Bodenaushub Baugrube; 1.950 m³ Gründungspolster 0/45mm; 1.100 m³ Rohrgrabenaushub; 1.500 m² Bodenplatte WU-Beton; 3.500 m² Stahlbetonwände; 2.000 m² Stahlbetondecken; 60 m³ Unterfangung Beton unbewehrt; 350 t Bewehrungsstahl; 1.000 m² Frischbetonverbuntfolie; 300 m² Mauerwerkswände; 1.000 m³ Hohlraumverfüllung, ehem. Kriechkeller; 900 m Kabellerrohre; 950 m PE-Kabelschutzrohre; 700 m Erdleitungen; 300 m Hochlast-Vollwand-Kanalrohr für Schmutzwasser; 200 m Hochlast-Vollwand-Kanalrohr für Regenwasserleitungen; 13 St Betonschächte; Zisterne als System gedichtete Rigole. 5 reihig, 2,5 lagig. Bruttospeichervolumen: ca. 68m³; 700 m³ Abbruch Bestandskeller und Fundamente; Rückbauarbeiten im Bestand, Stahlbeton, Mauerwerk, Kaiser-Rippendecken
+Lot title [DEU]: RES- Rathaus Erlensee - Rohbauarbeiten - VE04
+
+Lot description [DEU]:
+1.000 m³ Bodenaushub Baugrube; 1.950 m³ Gründungspolster 0/45mm; 1.100 m³ Rohrgrabenaushub; 1.500 m² Bodenplatte WU-Beton; 3.500 m² Stahlbetonwände; 2.000 m² Stahlbetondecken; 60 m³ Unterfangung Beton unbewehrt; 350 t Bewehrungsstahl; 1.000 m² Frischbetonverbuntfolie; 300 m² Mauerwerkswände; 1.000 m³ Hohlraumverfüllung, ehem. Kriechkeller; 900 m Kabellerrohre; 950 m PE-Kabelschutzrohre; 700 m Erdleitungen; 300 m Hochlast-Vollwand-Kanalrohr für Schmutzwasser; 200 m Hochlast-Vollwand-Kanalrohr für Regenwasserleitungen; 13 St Betonschächte; Zisterne als System gedichtete Rigole. 5 reihig, 2,5 lagig. Bruttospeichervolumen: ca. 68m³; 700 m³ Abbruch Bestandskeller und Fundamente; Rückbauarbeiten im Bestand, Stahlbeton, Mauerwerk, Kaiser-Rippendecken

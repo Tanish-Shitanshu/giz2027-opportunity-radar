@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 364803-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – AES-SH - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – AES-SH - Rohbauarbeiten
+Procedure title [DEU]: AES-SH - Rohbauarbeiten
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+CPV: 45223220
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: 37afbd3e-96cc-4cd1-bd39-6e83a1631720
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung der Sporthalle der Albert-Einstein-Schule, 65824 Schwalbach am Taunus; Hauptgewerk: Rohbauarbeiten
+Lot title [DEU]: AES-SH - Rohbauarbeiten
+
+Lot description [DEU]:
+Der Main-Taunus-Kreis beabsichtigt die Sanierung der Sporthalle der Albert-Einstein-Schule, Ober der Röth 1-5 in 665824 Schwalbach am Taunus. Im Einzelnen sind folgende Arbeiten zu verrichten: Rohbauarbeiten: 1 St. Türöffnung in STB-Wandplatte herstellen, ca. 2,50 x 2,35 m - 1 St. Türöffnung in STB-Wandplatte vergrößern, incl. Einbau HEB 100 - 1 St. Türöffnung in Sichtmauerwerk verbreitern, incl. Einbau MSH 90/90/5 - 1 St. Türöffnung in STB-Wandplatte vergrößern, Öffnungsbreite von 2,00 m auf 2,45 m vergrößern - 1 St. Türöffnung in Sichtmauerwerk verbreitern, ca. 2,425 x 2,35 m, incl. Einbau MSH 90/90/5 - 1 St. Türöffnung in Sichtmauerwerk verbreitern, Verbreiterung um ca. 12,5 cm, incl. Einbau MSH 70/70/5 - 3 St. Türöffnung in Wandplatte vergrößern - ca. 16 St. Wanddurchbrüche in Mauerwerk und Stahlbeton-Ringbalken herstellen, Größe 15/15 cm bis 115/30 cm - vorh. Wanddurchbrüche in unterschiedlichen Größen schließen - 1 St. Deckendurchbruch 42,5/72,5 cm herstellen, incl. Stahlkonstruktion zur Ableitung der Deckenlasten - 1 St. Deckendurchbruch 62,5/62,5 cm herstellen, incl. Stahlkonstruktion zur Ableitung der Deckenlasten - ca. 29 St. Öffnungen in STB-Bodenplatte, d = 15 cm herstellen und nach Sanierung der Grundleitungsanschlüsse schließen, Größe ca. 0,60 x 0,60 cm bis 0,60 x 2,725 m sowie T-, H- und F-förmige Öffnungen. - 1 St. Fertigteilgarage 6,00 x 3,00 x 2,50 m liefern und aufstellen - Betonsanierung, Ausbesserung lokaler Schäden (freiliegende Bewehrung, Betonabplatzungen)

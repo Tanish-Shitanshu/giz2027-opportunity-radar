@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 171883-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Ostwache, Neubau einer Rettungswache; Maler- und Lackierarbeiten, Beschichtungen
+Notice title [ENG]: Germany – Painting work – Ostwache, Neubau einer Rettungswache; Maler- und Lackierarbeiten, Beschichtungen
+Procedure title [DEU]: Ostwache, Neubau einer Rettungswache; Maler- und Lackierarbeiten, Beschichtungen
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+CPV: 45442100, 45432200, 45442200
+Place of performance (NUTS): DEF02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-22+02:00
+Procedure identifier: b9ff495c-9a7b-44b8-b0b5-e7acd4b2ccca
+Official language: DEU
+
+Procedure description [DEU]:
+Ostwache, Neubau einer Rettungswache; Maler- und Lackierarbeiten, Beschichtungen
+Lot title [DEU]: Ostwache, Neubau einer Rettungswache; Maler- und Lackierarbeiten, Beschichtungen
+
+Lot description [DEU]:
+Die Stadt Kiel beabsichtigt einen Neubau für die Rettungswache Ost mit einem Büroteil für den vorbeugenden Brandschutz. Die Gebäudeabmessungen betragen ca. 49,50 / 20,5 m. Eine Unterkellerung des Gebäudes ist nicht vorgesehen. Die Bruttogrundfläche beträgt ca. 936 m2. Die Traufhöhe liegt bei 9,83m. Die Gründung erfolgt auf baugrundverbessernde Schottersäulen mit einer Lastverteilungsschicht. Das Gebäude ist in Massiv-Bauweise vorgesehen. Das Dach erhält eine Stahlbaukonstruktion mit Trapezblech, teilweise auch in Stahlbeton. Die Fassaden sind aus Klinkermauerwerk und vorgehängten Metallpaneelen vorgesehen. Hauptmassen Maler- und Lackierarbeiten: ca. 4.000 m2 Q3 Spachtelung an Wände und Decken aus geputztem Mauerwerk, Sichtbeton und Gipskarton ca. 2.200 m2 strukturloser Zellstoff- und Textilfaservlies als Rapidvlies an Wände und Decken ca. 300 m2 Glasfaser-Spachtelvlies an Wänden und Decke in Feuchträume ca. 2.500 m2 Scheuerbeständiger Wandanstrich mit Innen-Dispersion, R-Klasse 2 ca. 2.300 m2 Waschbeständiger Anstrich mit Innen-Dispersion, R-Klasse 3, an Wände und Decken 22 Stück lackieren von Stahlumfassungszargen verschiedener Abmessungen 21 Stück lackieren von Stahlblechtüren mit Zargen ca. 30 lfdm Stabgeländer aus Flachstahl, Geländerhöhe ca. 1,00 m, mit Alkydharzlack SG ca. 5 m2 Treppenharfe aus Flachstahlstäbe, Alkydharzlack SG beschichten, Harfenhöhe bis ca. 2,10 m

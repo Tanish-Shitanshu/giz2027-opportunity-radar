@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 206068-2026
+Notice type: can-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wasser- und Abwasserrohrleitungen – Los18-Tiefbauarbeiten Mittelweg A4.3
+Notice title [ENG]: Germany – Construction work for water and sewage pipelines – Los18-Tiefbauarbeiten Mittelweg A4.3
+Procedure title [DEU]: Los18-Tiefbauarbeiten Mittelweg A4.3
+Buyer [DEU]: Ökumenisches Hainich Klinikum gGmbH Mühlhausen
+Winner [DEU]: Tiefbau- und Umweltservice GmbH "Unstrut-Lossa" Kölleda
+CPV: 45231300
+Place of performance (NUTS): DEG09
+Procedure type: open
+Contract nature: works
+Procedure identifier: 08fcfcaa-5416-4054-a735-dc116525cdf4
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbauarbeiten inkl. Leitungsbau und Verkehrsanlagen für den Infrastrukturabschnitt A4 in der Ökumenisches Hainich Klinikum gGmbH
+Lot title [DEU]: Los18-Tiefbauarbeiten Mittelweg A4.3
+
+Lot description [DEU]:
+Ca. 1.100 m3 Aushub (Entwässerung, Elektro-Anlagen, sowie Verkehrsanlagen) Ca. 200 m Sickerleitung inkl. Erdarbeiten (Straßendrainagen Ca. 245 m Kanalrohrleitungen verlegen (DN 150 bis DN 250) Ca. 6 St. Schachtbauwerke aus Stahlbeton errichten Ca. 9 Straßeneinläufe inkl. Herstellung Anschlussleitungen Ca. 450 m Bordsteine liefern und setzen (HB, RB und TB) Ca. 1.040 m2 Pflasterbefestigung d = 8 bzw. 10 cm inkl. Erdarbeiten und Tragschichten ohne Bindemittel

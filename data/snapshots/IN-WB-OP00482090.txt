@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00482090
+Notice type: Contract Award
+Notice date: 17-Nov-2026
+Country: India
+Project: P168310 - State of Maharashtra's Agribusiness and Rural Transformation Project
+Bid reference: IN-PIU AGRI-521475-CW-RFQ
+Bid description: Construction of a primary seed processing facility of 180 Square meter at the ICAR-IIMR, Regional Station, Solapur
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P168310-State of Maharashtra's Agribusiness and Rural Transformation Project
+Loan/Credit/TF Info:IBRD-90310
+Bid/Contract Reference No:IN-PIU AGRI-521475-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Construction of work of processing shed facility (180 Sq M) at IIMR Solapur
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/03/16
+Duration of Contract
+6 Month(s)
+Awarded Bidder(s):
+AARYA CONSTRUCTION (1145828)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 4903761.71
+Evaluated Bid Price
+INR 4903761.71
+Signed Contract price
+INR 4903761.71
+[REDACTED]

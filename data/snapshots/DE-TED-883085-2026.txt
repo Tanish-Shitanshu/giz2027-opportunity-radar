@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883085-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – GV ST 26020 Trockenbauarbeiten, Erweiterung und Umbau 3. Gesamtschule, Heyerweg 12, 41515 Grevenbroich
+Notice title [ENG]: Germany – Construction work – GV ST 26020 Trockenbauarbeiten, Erweiterung und Umbau 3. Gesamtschule, Heyerweg 12, 41515 Grevenbroich
+Procedure title [DEU]: GV ST 26020 Trockenbauarbeiten, Erweiterung und Umbau 3. Gesamtschule, Heyerweg 12, 41515 Grevenbroich
+Buyer [DEU]: Stadt Grevenbroich
+Winner [DEU]: Trockenbau Rhein-Ruhr GmbH
+CPV: 45000000, 45324000, 39715300, 45421146
+Place of performance (NUTS): DEA1D
+Procedure type: open
+Contract nature: works
+Total value: 998091.53 EUR
+Result value: 998091.53 EUR
+Procedure identifier: 1219d83b-50f4-40df-8f0e-79bd121feb94
+Official language: DEU
+
+Procedure description [DEU]:
+Abhangdecken ca. 10.000 qm, Trockenbauwände ca. 1.700 qm, Abkofferungen ca. 700 m, Ausschnitte ca. 2.000 Stück
+Lot title [DEU]: GV ST 26020 Trockenbauarbeiten, Erweiterung und Umbau 3. Gesamtschule, Heyerweg 12, 41515 Grevenbroich
+
+Lot description [DEU]:
+Abhangdecken ca. 10.000 qm, Trockenbauwände ca. 1.700 qm, Abkofferungen ca. 700 m, Ausschnitte ca. 2.000 Stück

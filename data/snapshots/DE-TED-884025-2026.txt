@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884025-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Grundschulen – 261130_02239_718_3208_340_Trockenbauarbeiten
+Notice title [ENG]: Germany – Primary school construction work – 261130_02239_718_3208_340_Trockenbauarbeiten
+Procedure title [DEU]: 261130_02239_718_3208_340_Trockenbauarbeiten
+Buyer [DEU]: Immobilienmanagement der Wissenschaftsstadt Darmstadt
+CPV: 45214210
+Place of performance (NUTS): DE711
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-17+01:00
+Procedure identifier: 7c047143-d2ae-4fa4-a8b9-a6727a19d05e
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer Grundschule in Darmstadt: Trockenbauarbeiten Herstellen von Metallständerwänden, Abhangdecken
+Lot title [DEU]: 261130_02239_718_3208_340_Trockenbauarbeiten
+
+Lot description [DEU]:
+Neubau Grundschule Darmstadt

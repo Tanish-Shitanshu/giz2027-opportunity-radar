@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 487587-2026
+Notice type: can-standard
+Publication date: 2026-07-15+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Los Baumeisterarbeiten Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule
+Notice title [ENG]: Germany – Structural shell work – Los Baumeisterarbeiten Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule
+Procedure title [DEU]: Los Baumeisterarbeiten Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule
+Buyer [DEU]: Montessori Verein Annaberg e.V. , Zinnhof 5, 09456 Annaberg-Buchholz
+Winner [DEU]: Baugesellschaft Am Scheibenberg mbH
+CPV: 45223220
+Place of performance (NUTS): DED42
+Procedure type: open
+Contract nature: works
+Total value: 1617156.24 EUR
+Result value: 1617156.24 EUR
+Procedure identifier: 0196c8f1-c717-46ec-bf03-d1ff143ccaaf
+Official language: DEU
+
+Procedure description [DEU]:
+Los Baumeisterarbeiten Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule
+Lot title [DEU]: Baumeisterarbeiten Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule
+
+Lot description [DEU]:
+Baumeisterarbeiten Ersatzneubau Haus Alpha der Christlichen Maria Montessori Grundschule Rohrgrabenaushub ca. 344 m3 Rohrverlegung, PP-MD, DN 160 - DN 315 ca. 175 m Schacht, rund, 1000 ca. 7 Stk. Baustraße ca. 140m3 Erdaushub Baugrube/Bodenplatte ca. 180 m3 Streifenfundamente ca. 250m3 Bodenplatte aus Stahlbeton ca. 930m3 Fertigteildecken Dach ca. 620m2 Fertigteildecken ca. 580m2 Spannbetondecken ca. 580m2 Fertigteiltreppenläufe: ca.12 Stk. Wandbalken: ca. 350m KS-Mauerwerk ca. 2700 m2

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 868905-2026
+Notice type: cn-standard
+Publication date: 2026-12-15+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Bau 468 Neubau DIPAK- Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Bau 468 Neubau DIPAK- Rohbauarbeiten
+Procedure title [DEU]: Bau 468 Neubau DIPAK- Rohbauarbeiten
+Buyer [DEU]: Karlsruher Institut für Technologie
+CPV: 45223220
+Place of performance (NUTS): DE123
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-22+01:00
+Procedure identifier: d29ff5e3-b355-432c-b9c3-e64a2178f728
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Labor- und Bürogebäudes DIPAK, hier: Teilleistung Rohbauarbeiten (Erschließung, Baugrube, Rohbau)
+Lot title [DEU]: Bau 468 Neubau DIPAK- Rohbauarbeiten
+
+Lot description [DEU]:
+Leistungsumfang gemäß Leistungsbeschreibung/LV und wie folgt: - Tiefbauarbeiten Erschließung - Beprobung und Entsorgung Aushubmaterial - Wasserhatlung - Erdarbeiten - Abdichtung erdberührte Bauteile - Dämmung ca. 1260 m2 - Beton- und Stahlbetonarbeiten (ca. 390 m3 Fundamente und Bodenplatte, ca. 600 m3 Wände, ca. 27 m3 Stützen, ca. 260 m3 Decken) - Einbauteile Stahlbeton - Betonfertigteile (6 St. FT-Treppenläufe) - Mauerwerksarbeiten

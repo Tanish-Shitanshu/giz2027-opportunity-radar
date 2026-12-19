@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 547987-2026
+Notice type: cn-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – Kanalerneuerung Vestische Straße 3. und 4. BA
+Notice title [ENG]: Germany – Canal construction – Kanalerneuerung Vestische Straße 3. und 4. BA
+Procedure title [DEU]: Kanalerneuerung Vestische Straße 3. und 4. BA
+Buyer [DEU]: WBO Wirtschaftsbetriebe Oberhausen GmbH
+CPV: 45247110, 45233120
+Place of performance (NUTS): DEA17
+Procedure type: open
+Contract nature: works
+Total value: 5202016.69 EUR
+Estimated value: 5202016.69 EUR
+Tender deadline: 2026-09-11+02:00
+Procedure identifier: 939fc15e-a96c-400f-912b-efd39d09e7e6
+Official language: DEU
+
+Procedure description [DEU]:
+Kanalblau und Straßenbau
+Lot title [DEU]: Kanalerneuerung Vestische Straße 3. und 4. BA
+
+Lot description [DEU]:
+Ca. 4.200 m2 Fahrbahnaufbruch Ca. 17.890 m3 Bodenaushub Kanalbau Ca. 1.280 m Kanalbau Davon Ca. 270 m DN 1100 Stahlbeton Ca. 18 m DN 700 Stahlbeton Ca. 213 m DN 600 Stahlbeton Ca. 150 m DN 500 Stahlbeton Ca. 310 m DN 500 Steinzeug Ca. 17 m DN 400 Steinzeug Ca. 302 m DN 300 PP Ca. 160 Stck. Haus- und Senkenanschlüsse Ca. 34 Stck. Schachtbauwerke

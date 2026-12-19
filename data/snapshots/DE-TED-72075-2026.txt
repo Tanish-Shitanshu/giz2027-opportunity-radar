@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 72075-2026
+Notice type: can-standard
+Publication date: 2026-02-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Stadt Cottbus - OV 227-2025 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 14: Trockenbauarbeiten
+Notice title [ENG]: Germany – Construction work – Stadt Cottbus - OV 227-2025 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 14: Trockenbauarbeiten
+Procedure title [DEU]: Stadt Cottbus - OV 227-2025 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 14: Trockenbauarbeiten
+Buyer [DEU]: Stadtverwaltung Cottbus
+Winner [DEU]: Hoch & Ausbau Senftenberg GmbH
+CPV: 45000000, 45324000
+Place of performance (NUTS): DE402
+Procedure type: open
+Contract nature: works
+Total value: 169921.05 EUR
+Result value: 169921.05 EUR
+Procedure identifier: 282bccc2-19b5-4869-8c8c-f14968c7f07e
+Official language: DEU
+
+Procedure description [DEU]:
+Los 14 Trockenbauarbeiten
+Lot title [DEU]: Stadt Cottbus - OV 227-2025 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 14: Trockenbauarbeiten
+
+Lot description [DEU]:
+insgesamt ca. 750 m2 Trennwände, z.T. mit Brandschutz- und Schallschutzanforderungen, Höhe bis 4,30m, Untergrund Stahlbeton - insgesamt ca. 250m2 Unterdecke, GBK/GKBI - insgesamt ca. 300m2 Unterdecke, Akustik, Lochplatte, revisionierbar - insgesamt ca. 60m2 Unterdecke Akustik, Lochplatte geneigt, über Zuschauertribüne - insgesamt ca. 700m Randfries GKB In Bauberatungen festgelegte und / oder in fortlaufend geführtem Bauablaufplan festgeschriebene Termine sind bindend.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 734911-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Errichtung von Dachstühlen sowie Dachdeckarbeiten und zugehörige Arbeiten – Los 1-003 B Dach- und Zimmerarbeiten Altbau und Verbinder - GNUE Amtsgericht Bitterfeld-Wolfen, Sanierung und Erweiterungsbau
+Notice title [ENG]: Germany – Erection and related works of roof frames and coverings – Los 1-003 B Dach- und Zimmerarbeiten Altbau und Verbinder - GNUE Amtsgericht Bitterfeld-Wolfen, Sanierung und Erweiterungsbau
+Procedure title [DEU]: Los 1-003 B Dach- und Zimmerarbeiten Altbau und Verbinder - GNUE Amtsgericht Bitterfeld-Wolfen, Sanierung und Erweiterungsbau
+Buyer [DEU]: Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe
+CPV: 45261000, 45261213, 45261300, 45443000
+Place of performance (NUTS): DEE05
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-25+01:00
+Procedure identifier: c47c329b-add8-43e7-a5b2-d85e9bd27ab1
+Official language: DEU
+
+Procedure description [DEU]:
+Altbau Haus A und Neubau Verbinderbau: 11 m3 Lieferung Bauholz KVH, Kantholz, BSH für Dachstuhl, Sl0, Fl/KI, bis 12/32, bis 12m 455 m Abbund Bauholz KVH, Kantholz, BSH für Dachstuhl, bis 12/32, bis 12m 650 m2 Dachschalung, Bretter gehobelt, 24mm 720 m2 Dampfsperre 720 m2 Dämmung 650 m2 Dacheindeckung Aluminium-Profiltafeln, beschichtet, grau 135 m2 Dachabdichtung 85 m Dachrinne, kastenfönnig, TiZi, beschichtet 83 m Regenfallrohr 70 m Holz-UK+OSB-Schalung+EPS 50mm, auf Gesims, B=95cm 70 m Doppelstehfalz, TiZi auf Gesims, B= l,00m 225 m2 UK für Vorhangfassade aus Aluminium-Kassetten 225 m2 Fassadendämmung, Mineralwolle, 160mm 225 m2 Vorhangfassade aus Aluminium-Kassetten, beschichtet, grau 70 m2 Kiesschüttung, D=50mm 25 m Dämmung +Abdichtung+Verblechung Attika Stahlbeton 21 m Absturzsicherung Attika, Seitenschutzgeländer, Alu
+Lot title [DEU]: Los 1-003 B Dach- und Zimmerarbeiten Altbau und Verbinder - GNUE Amtsgericht Bitterfeld-Wolfen, Sanierung und Erweiterungsbau
+
+Lot description [DEU]:
+Altbau Haus A und Neubau Verbinderbau: 11 m3 Lieferung Bauholz KVH, Kantholz, BSH für Dachstuhl, Sl0, Fl/KI, bis 12/32, bis 12m 455 m Abbund Bauholz KVH, Kantholz, BSH für Dachstuhl, bis 12/32, bis 12m 650 m2 Dachschalung, Bretter gehobelt, 24mm 720 m2 Dampfsperre 720 m2 Dämmung 650 m2 Dacheindeckung Aluminium-Profiltafeln, beschichtet, grau 135 m2 Dachabdichtung 85 m Dachrinne, kastenfönnig, TiZi, beschichtet 83 m Regenfallrohr 70 m Holz-UK+OSB-Schalung+EPS 50mm, auf Gesims, B=95cm 70 m Doppelstehfalz, TiZi auf Gesims, B= l,00m 225 m2 UK für Vorhangfassade aus Aluminium-Kassetten 225 m2 Fassadendämmung, Mineralwolle, 160mm 225 m2 Vorhangfassade aus Aluminium-Kassetten, beschichtet, grau 70 m2 Kiesschüttung, D=50mm 25 m Dämmung +Abdichtung+Verblechung Attika Stahlbeton 21 m Absturzsicherung Attika, Seitenschutzgeländer, Alu

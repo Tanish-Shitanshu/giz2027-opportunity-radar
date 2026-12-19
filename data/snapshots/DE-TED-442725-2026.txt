@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 442725-2026
+Notice type: cn-standard
+Publication date: 2026-06-29+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Elektroarbeiten
+Notice title [ENG]: Germany – Electrical fitting work – Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Elektroarbeiten
+Procedure title [DEU]: Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Elektroarbeiten
+Buyer [DEU]: Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -
+CPV: 45311200, 45310000
+Place of performance (NUTS): DE718
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-30+02:00
+Procedure identifier: cc8bcaed-d217-4724-8f86-17a1224aa6f7
+Official language: DEU
+
+Procedure description [DEU]:
+Elektroarbeiten
+Lot title [DEU]: Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Elektroarbeiten
+
+Lot description [DEU]:
+Die Stadt Bad Homburg v. d. Höhe plant den Neubau eines Feuerwehrhauses in Bad Homburg - Ober-Erlenbach, Vilbeler Straße 38, 61352 Bad Homburg vor der Höhe. ALLGEMEINE KONSTRUKTIONSBESCHREIBUNG Das geplante Gebäude gliedert sich in drei zusammenhängende Gebäudeteile. - einem zweigeschossigen Riegel, - einem eingeschossigen Verbindungsbau, - Fahrzeughalle mit zweigeschossigem Technikbereich. Das Gebäude ist in Massivbauweise geplant. Tragende und aussteifende Bauteile werden in Stahlbeton und Mauerwerk ausgeführt. Nichttragende Innenwände sind als Leichtbauwände geplant. Die Geschossdecken und die Decken über dem Obergeschoss (Dach) des Riegels, des Verbindungsbaus und der Technikspange in der Fahrzeughalle sind Stahlbetondecken. Das Dach der Fahrzeughalle wird als Holzkonstruktion ausgeführt. Gegründet wird das Gebäude über eine elastisch gebettete Stahlbetonfundamentplatte auf einem entsprechend vorbereiteten tragfähigen Baugrund. Bei den Dachkonstruktionen handelt es sich um Flachdächer, die als Warmdächer mit einer oberseitigen extensiven Begrünung ausgeführt werden. VERTIKALE ERSCHLIEßUNG, AUFZÜGE und HEBEZEUGE Die vertikale Erschließung vom Erdgeschoss bis in das 1. Obergeschoss erfolgt über einen Erschließungstreppenraum im Bereich der Gebäudeachse E12-H13 im südlichen Bereich des Riegelgebäudes. In der zweigeschossigen Technikspange im hinteren Teil der Fahrzeughalle steht eine weitere Erschließungstreppe zur Verfügung. Elektroinstallationsanlage zur vollständigen elektrischen Erschließung des Gebäudes und der zugehörigen Außenanlagen, bestehend aus Starkstromanlagen für allgemeine Stromversorgung (AV), Sicherheitsstromversorgung (SV) sowie teilweise unterbrechungsfreier Stromversorgung (USV), einschließlich Niederspannungshaupt- und Unterverteilungen, Leitungsanlagen, Installationssysteme und Endstromkreise, Schwachstromanlagen für Daten- und Kommunikationstechnik sowie sicherheitstechnische Systeme, KNX basierter Gebäudeautomation zur Steuerung und Regelung der gebäudetechnischen Funktionen, Auswertung und Optimierung der Energieverbräuche, Einbruchmeldeanlage, Außenanlagen mit Mastleuchten, Fassadenbeleuchtung, Außenversorgungsstationen und zugehöriger Infrastruktur einschließlich Erdverkabelung, einschließlich aller erforderlichen Komponenten, Verkabelung, Zubehör sowie vollständiger Lieferung, Montage, Einbringung, Inbetriebnahme, Prüfung und Abnahme der Gesamtanlage. Wesentlicher Leistungsumfang: - ca. 1x Niederspannungshauptverteilung AV, - ca. 1x Niederspannungshauptverteilung SV, - ca. 5x Unterverteilungen, - ca. 1x automat. Umschalteinrichtung AV/ NEA/ Fremdeinspeisung, - ca. 1x Einspeisepunkt Fremdeinspeisung (125 A), - ca. 10.000 m Starkstromkabel gesamt, - ca. 4.200 m Schwachstrom-/Datenkabel, - ca. 1.800 m Außen-/Erdkabel, - ca. 185 Stk. Innenleuchten, - ca. 28 Stk. Außenleuchten, - ca. 3x Netzwerk-Standverteiler - ca. 1Stk. PV-Anlage 30 kWp, - ca. 78 Stk. Module, - ca. 1 Stk. Wechselrichter, - ca. 1 Stk. Batteriespeicher.

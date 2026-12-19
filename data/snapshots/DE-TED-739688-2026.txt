@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 739688-2026
+Notice type: pin-only
+Publication date: 2026-10-26+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erneuerung Hannover Hbf
+Notice title [ENG]: Germany – Construction work – Erneuerung Hannover Hbf
+Procedure title [DEU]: Erneuerung Hannover Hbf
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+CPV: 45000000, 45213321
+Place of performance (NUTS): DE929
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Grunderneuerung 6 Bahnsteige einschließlich Austausch der Dächer, Austausch 12 Brückenbauwerke und 1 Gewölbe, Sanierung 46 Brückenbauwerke, Austausch 6 Aufzüge und 12 Fahrtreppen, Austausch Beleuchtung in den vorh. Treppeneinhausungen, Umverlegung der Sprinklerzentrale.

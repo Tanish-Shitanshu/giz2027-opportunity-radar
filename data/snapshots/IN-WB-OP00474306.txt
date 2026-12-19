@@ -1,0 +1,61 @@
+Source: World Bank procurement notices
+Notice: OP00474306
+Notice type: Invitation for Bids
+Notice date: 09-Oct-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 01/IN-DRINKING WATER-554227-CW-RFQ
+Bid description: Repaing and Cleaning of Damaged & Chocked Sewer Line in Rispana River from Balbeer Road Bridge to Chuna Bhatta Bridge, Dehradun (M.H. No 44 to 60) (Phase-2)
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-10-09T00:00:00Z
+Contact organization: CERC-Uttarakhand Payjal Sanshadhan Vikas Evam Nirman Nigam
+
+Notice text:
+REQUEST FOR QUOTATIONS
+Procurement of Works under RFQ/( E-Procurement Notice)
+(Two-Envelope with e-Procurement Bidding Process)
+Project: Uttarakhand Disaster Preparedness & Resilience Project (U-PREPARE
+Contract title: Repairing and Cleaning of Damaged & Chocked Sewer Line in Rispana River FromBalbeer Road Bridge To Chuna Bhatta Bridge, Dehradun (M.H. No 44 To  60) (Phase-2) due to  Natural Calamity (Deviya Apda Year 2025-26) in Dehradun City, Distt- Dehradun
+RFQ No: IN- DRINKING WATER-554227-CW-RFQ / UJN
+Date: 27/08/2026
+Applicable Procurement Guidelines/Regulations Date: Sep 2025
+Government of India has received financing from the World Bank towards the cost of the Uttarakhand Disaster Preparedness & Resilience Project (U-PREPARE) and intends to apply part of the proceeds of this credit to eligible payments under the contract for which this request for quotations is issued on behalf of Program Manager, PIU, DDWS (Department of Drinking Water and Sanitation), The implementing agency, Uttarakhand Peyjal Nigam (UJN) through its SUPERINTENDING ENGINEER, Construction Circle, Dehradun invites quotations electronically from eligible bidders for construction of the following works.
+S.No.
+Brief Description
+of the Works
+Period of Completion
+Quotation Security (Rs. In Lakh)
+Cost of document
+(Rs.)
+1.
+Repairing and Cleaning of Damaged & Chocked Sewer Line in Rispana River From Balbeer Road Bridge To Chuna Bhatta Bridge, Dehradun (M.H. No 44 To  60) (Phase-2) due to  Natural Calamity (Deviya Apda Year 2025-26) in Dehradun City, Distt- Dehradun
+06 Months
+1.65
+4000.00 + 18% GST
+2.    This e-Procurement notice includes the following documents[1] to facilitate preparation and submission of quotations, criteria for qualification, evaluation, and for award of contract; and relevant forms to be filled by the bidders. Implementing Agency has not issued a separate RFQ document for this purchase. The e-Procurement notice including the various documents and forms to be filled etc. can be downloaded free of cost by logging on to the websitewww.uktenders.gov.inThe bidders would be required to register in the website which is free of cost.
+i.          Indicative Layout Drawings of the works;
+ii.         Available Structural Details;
+iii.       Detailed Bill of Quantities,
+iv.        Technical Specifications;
+v.         Instructions to Bidders;
+vi.        Qualification Information;
+vii.       Format for Submission of Quotation;
+viii.     Criteria for Evaluation and Award of Contract;
+ix.        Relevant Forms; and
+x.         Draft Contract Agreement format, which will be used for finalizing the agreement for this Contract.
+3.        For submission of Quotation, the Bidder is required to have Digital Signature Certificate (DSC) from one of the Certifying Authorities authorized by Government of India for issuing DSC. Bidders can see the list of licensed CAA’s from the link (www.cca.gov.in). Bidders who have not obtained the user ID and password for participating in e-procurement in this Project, may obtain the same from the website: www.uktenders.gov.in
+4.        The Quotation shall be accompanied by the following documents, the originals of which must be submitted to the Office of the Executive Engineer, Dehradun Division, UKPJN, Dehradun, on or before the quotation submission deadline:
+A.    Quotation Security of the amount as indicated in above table, drawn in favour of Executive Engineer, Dehradun Division, UKPJN, Dehradun.The Quotation Security must be in form of FDR or Bank Guarantee only and to be valid for 45 days beyond the validity of the Quotation.
+B.    Cost of Documents indicated in above table drawn in favour of Executive Engineer, Dehradun Division, UKPJN, Dehradun in form of DD only.
+C. An original Affidavit on the 100 Rs. non-judicial stamp paper duly signed by the authorized signatory, certifying that all information and documents submitted as part of the Quotation are true, correct, complete, and authentic, and that no material information has been concealed or misrepresented.
+Non submission of the above documents will lead to disqualification of the bidder
+5.        Quotations, both Technical Part and Financial Part shall be submitted on www.uktenders.gov.in on or before1500 hours on 17/09/2026. Any quotation or modifications to quotation received outside e-procurement system will not be considered. The electronic bidding system would not allow late submission of quotations. The ‘Technical Part’ of the Quotations will be opened online on 17/09/2026 at. 1600 hours this can also be viewed by the bidders online. The electronic summary of quotation opening of technical part will be generated and uploaded online.
+6.        If the implementing agency’s office happens to be closed on the date of opening of the Quotations as specified, the ‘Technical Part’ of the Quotations will be opened on the next working day at the same time. The Financial Parts of the Quotations shall remain unopened in the e-procurement system, until the subsequent online opening, following the evaluation of the Technical Parts of the Quotations.
+7.        Other details can be seen in the RFQ document. The implementing agency shall not be held liable for any delays due to system failure beyond its control. A Bidder requiring any clarification of the RFQ document may notify the Implementing agency online or may visit the office of the implementing agency at the address given below.
+8.        Clarifications, Amendments& Pre-bid meeting: A Pre-Bid meeting will be held on 03/09/2026 at 11:00 AM in the Office and via video conferencing at The Superintending Engineer, Construction Circle, Uttarakhand Peyjal Nigam, Street No-11, Rajendra Nagar Kaulagarh Road, Dehradun. Clarifications may be requested by 02/09/2026, 1500 hrs. Response of the Employer including a description of the inquiry, but without identifying its source, shall be uploaded on the e-procurement portal for information of all Bidders. It is the bidder’s responsibility to check on the e- procurement portal, for any clarifications or amendments to the bidding documents.
+Note: The intended Bidders wishing to participate in Pre-Bid meeting virtually are requested to send their request by dated 02/09/2026, 1700 hrs on e-mail - [REDACTED] for sending virtual meeting link.
+(R.K JAIN)
+SUPERINTENDING ENGINEER
+CONSTRUCTION CIRCLE, UTTARAKHAND PEYJAL NIGAM,
+DEHRADUN

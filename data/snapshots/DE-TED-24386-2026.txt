@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 24386-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Neubau eines Busbetriebshofes
+Notice title [ENG]: Germany – Building construction work – Neubau eines Busbetriebshofes
+Procedure title [DEU]: Neubau eines Busbetriebshofes
+Buyer [DEU]: Freisinger Stadtwerke Versorgungs-GmbH
+CPV: 45210000
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-30+01:00
+Procedure identifier: 5667ba98-e44a-4e0b-9a33-70518113ec4f
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmer- und Holzbauarbeiten - Gebäude
+Lot title [DEU]: Neubau eines Busbetriebshofes
+
+Lot description [DEU]:
+Die Maßnahme umfasst den Neubau eines modernen Busbetriebshofes mit Elektro-Ladeinfrastruktur in Freising. Bestandteil des Projekts sind ein Sozialgebäude mit Leitstelle, Büro- und Seminarräumen sowie einem Sanitärbereich, eine Werkstatt für Wartungsarbeiten sowie eine Waschhalle für die Reinigung der Fahrzeuge. Alle Gebäude werden in einer Kombination aus Holzbauweise und Stahlbeton errichtet und erhalten Flachdächer mit Dachbegrünung. Die Baustelle ist vollständig erschlossen, verfügt über ebenerdige Zugänge und Zufahrten bis an die Gebäude sowie über einen großen Baukran zur Mitnutzung. Das Sozialgebäude erstreckt sich über drei Geschosse, einschließlich einer Teilunterkellerung im Bereich Treppenhaus und erreicht eine Firsthöhe von rund 8,22 Metern. Die Konstruktion erfolgt in Holzrahmenbauweise mit Brettschichtholzstützen sowie Holz-Beton-Verbunddecken und Brettstapeldecken. Die Außenwände umfassen eine Fläche von etwa 489 qm, ergänzt durch eine Attikaaufkantung von rund 44 qm Fläche. Die Fassadenfläche beträgt 558 qm und die Sockeldämmung etwa 75 qm. Die Fassadenbekleidung aus Profilbrettern in Lärche erstreckt sich über rund 535 Quadratmeter und verleiht dem Gebäude eine hochwertige, natürliche Optik. Die Werkstatt ist eingeschossig ausgeführt und erreicht eine Gebäudehöhe von etwa 7,15m. Das Tragwerk besteht aus Hallenbindern und Doppelstützen aus Brettschichtholz, die eine Spannweite von bis zu 7,56 m aufweisen. Das Flachdach wird mit einer Trapezblechkonstruktion und einer OSB-Unterlage ausgeführt und umfasst eine Fläche von rund 275 qm. Die Attika-Verkleidung erstreckt sich über etwa 390 qm, während die Fassadenbekleidung ausProfilbrettern in Lärche eine Fläche von rund 498 qm einnimmt. Die Konstruktion ist auf eine hohe Tragfähigkeit und Langlebigkeit ausgelegt und bietet ausreichend Raum für die Werkstattnutzung. Die Waschhalle wird ebenfalls eingeschossig errichtet und erreicht eine Gebäudehöhe von rund 7,15 m. Das Tragwerk besteht aus Hallenbindern und Doppelstützen aus Brettschichtholz, die für die großen Toröffnungen und die Dachkonstruktion erforderlich sind. Das Flachdach umfasst eine Fläche von etwa 161 qm und wird wie bei der Werkstatt mit Trapezblech und OSB-Platten ausgeführt. Die Attika-Verkleidung erstreckt sich über rund 302 qm, während die Fassadenbekleidung aus Profilbrettern in Lärche eine Fläche von etwa 360 qm einnimmt. Die Waschhalle ist für die Reinigung von Elektrobussen konzipiert.

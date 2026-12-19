@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 118509-2026
+Notice type: can-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Neubau Kinderhaus Hohenlinden - Raumlufttechnik
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Neubau Kinderhaus Hohenlinden - Raumlufttechnik
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Raumlufttechnik
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: Schenk & Plomer GmbH
+CPV: 45331000, 45331211
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 355189 EUR
+Result value: 355189 EUR
+Procedure identifier: b7530dc4-8b29-4e40-b45b-28569f70eb31
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton Bodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche: ca. 1100 m² Geschossfläche: ca. 1830 m² Gebäudehöhe: bis ca. 8,6 m Gegenstand der Vergabeeinheit Gewerk Raumlufttechnik sind folgende Arbeiten: - Montage zentrales Lüftungsgerät als Außengerät auf dem Flachdach - Einbau von 12 runden Brandschutzklappen mit Zubehör bis DN 315 - Einbau von ca. 270m Wickelfalzrohr bis DN630 - Montage von 7 Textilluftauslässen inkl. Befestigungsmaterial und Zubehör - Montage von 6 Abluftschalldämpfern inkl. Befestigungsmaterial und Zubehör
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Raumlufttechnik
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf StahlbetonBodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche: ca. 1100 m² Geschossfläche: ca. 1830 m² Gebäudehöhe: bis ca. 8,6 m Gegenstand der Vergabeeinheit Gewerk Raumlufttechnik sind folgende Arbeiten: - Montage zentrales Lüftungsgerät als Außengerät auf dem Flachdach - Einbau von 12 runden Brandschutzklappen mit Zubehör bis DN 315 - Einbau von ca. 270m Wickelfalzrohr bis DN630 - Montage von 7 Textilluftauslässen inkl. Befestigungsmaterial und Zubehör - Montage von 6 Abluftschalldämpfern inkl. Befestigungsmaterial und Zubehör

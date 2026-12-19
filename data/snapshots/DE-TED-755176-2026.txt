@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 755176-2026
+Notice type: can-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterung Stadtbad Plauen
+Notice title [ENG]: Germany – Structural shell work – Erweiterung Stadtbad Plauen
+Procedure title [DEU]: Erweiterung Stadtbad Plauen
+Buyer [DEU]: Stadt Plauen, Vergabestelle
+Winner [DEU]: Werner Stowasser Bau GmbH
+CPV: 45223220, 45112400
+Place of performance (NUTS): DED44
+Procedure type: open
+Contract nature: works
+Total value: 2761054.25 EUR
+Result value: 2761054.25 EUR
+Procedure identifier: 3ba6234f-bf9d-4ce0-b861-9462447328e3
+Official language: DEU
+
+Procedure description [DEU]:
+Los 003 - Erd- und Rohbauarbeiten
+Lot title [DEU]: Erweiterung Stadtbad Plauen
+
+Lot description [DEU]:
+BAUSTELLENEINRICHTUNG, SONSTIGES psch - Baustelleneinrichtung des AN und -räumung 1400 m² - Gerüst/Arbeitsbühne, Fläche über h=3,5m, Decken ABBRUCH WEGEBEFESTIGUNG UND ERDWÄRMESONDEN 565 m² - Betonplattenbelag reinigen und auf Paletten einlagern 530 m² - Betonplattenbelag ausbauen und seitlich lagern 672 m - Verpressen (Rückbau Erdwärmesonden) ERDARBEITEN 2.200 m³ - Baugrubenaushub, Bodenklasse 3-5, lösen, laden, abfahren 1650 m³ - Baugrubensohle und Arbeitsraum verfüllen und verdichten 1150 m² - Planum für Baugrubensohle herstellen und verdichten 450 m³ - Rohrgraben für Grundleitungen ausheben, verfüllen und verdichten 180 m³ - Sandbettung für Grundleitungen liefern und einbauen WASSERHALTUNGSARBEITEN psch - Vorhalten und Betreiben der offenen Wasserhaltung 120 d - Vorhalten von elektrischen Tauchpumpen inkl. Zubehör ENTWÄSSERUNGSKANALISATION / GRUNDLEITUNGEN 120 m - Grundleitung PP-HM, DN 150 85 m - Grundleitung PP-HM, DN 200 4 Stk - Übergabeschacht aus Beton DN 1000, einbaufertig BETON- UND STAHLBETONARBEITEN 3.410 m² - PE-Folie / Trennlagen 1985 m² - Sauberkeitsschichten 55 m³ - Ausgleichs- und Füllbeton 1400 m² - Perimeterdämmung Bodenplatten 750 m² - Perimeterdämmung Außenwände/Fundamente 1802 m² - Stahlbeton-Bodenplatten gesamt 100 m² - Behälterbodenplatten (TWB) 110 m² - Stahlbetonwände Behälter 90 m² - Behälterdecken 1995 m - WU-Fugen/Fugenbleche/Sollrissfugen 70 St - Aussparungen und Einbauteile 895 m² - Wände UG gesamt 157 m² - Innenwände UG 14 m² - Außenwände UG Sichtbeton 74 m - Stützen UG 2 St - Lichtschächte 158 m - Unterzüge UG 617 m² - Stahlbetondecken UG 617 m² - Deckenschalung 306 m - Deckenrandschalung 4 St - Fertigteiltreppen psch - Treppenlager / Schallschutz / Zubehör 1321 m² - Wände EG/OG gesamt 76 m² Attiken 2963 m² - Wandschalungen EG/OG 540 m² - Betonoberflächen glätten 450 m³ - Winterbeton / Betonieren <5 °C 120 m - Leerrohre / Einbauteile 2150 m² - Perimeterdämmung gesamt 85 t - Betonstahl B500B, Stabstahl liefert, biegen und verlegen 62 t - Betonstahlmatten B500A/B verlegen 10500 t - Verbundträger 320 m² - Filigrandecken MAUERARBEITEN 520 m² - Kalksandstein-Plansteinmauerwerk d=24,0 cm 280 m² - Kalksandstein-Mauerwerk d=17,5 cm ABDICHTUNGS- UND DÄMMARBEITEN 360 m² - Abdichtung gegen Bodenfeuchte (W2.1-E) mit PMBC 100 m² - Perimeterdämmung XPS, 120 mm auf Winkelstützwandfuß 50 m² - Perimeterdämmung XPS, 180 mm an Winkelstützwand SONSTIGES 2 Stk - GFK-Lichtschächte inkl. Gitterrost, druckwasserdicht montieren Höhenmarken, Rohbauvermessung

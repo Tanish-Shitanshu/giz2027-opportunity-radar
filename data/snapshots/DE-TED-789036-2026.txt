@@ -1,0 +1,14 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 789036-2026
+Notice type: pin-only
+Publication date: 2026-11-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Vorinformation: 76779 Elektrotechnische Gewerke, Gesamtkomplex Ruhrstr., 1. BA (GBT E + F)
+Notice title [ENG]: Germany – Construction work – Vorinformation: 76779 Elektrotechnische Gewerke, Gesamtkomplex Ruhrstr., 1. BA (GBT E + F)
+Procedure title [DEU]: Vorinformation: 76779 Elektrotechnische Gewerke, Gesamtkomplex Ruhrstr., 1. BA (GBT E + F)
+Buyer [DEU]: DRV Bund Einkaufsmanagement Bauleistungen
+CPV: 45000000, 45311000, 45314000, 45316000, 45312000, 45315000, 45317300
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Dienstgebäude der Deutschen Rentenversicherung Bund Gesamtkomplex Ruhrstraße in Berlin-Wilmersdorf (Modernisierung Gebäudeteile A, B, C, E, F und Infrastrukturmaßnahme) hier: 1. Bauabschnitt (Gebäudeteile E und F) 76779 Elektrotechnische Gewerke

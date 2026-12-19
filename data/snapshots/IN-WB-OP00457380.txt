@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00457380
+Notice type: Contract Award
+Notice date: 17-Jul-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNPCB-522215-CW-RFB
+Bid description: Supply, Installation, Commencement & Maintenance of Floating Trash Booms Barrier with conveyor in Adyar River in Chennai District, Tamil Nadu
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600
+Bid/Contract Reference No:IN-TNPCB-522215-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Supply, Installation, Commencement and Maintenance of Floating Trash Boom Barrier on the Adyar River, Chennai, Tamil Nadu
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/02
+Duration of Contract
+1 Year(s)
+Awarded Bidder(s):
+ALPHAMERS LTD (1106853)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 9855980.00
+Signed Contract price
+INR 8858600.00

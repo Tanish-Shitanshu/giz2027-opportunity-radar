@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 276440-2026
+Notice type: cn-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Elektrotechnik (Starkstrom- und Schwachstromanlagen)
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Elektrotechnik (Starkstrom- und Schwachstromanlagen)
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Elektrotechnik (Starkstrom- und Schwachstromanlagen)
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45311000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-22+02:00
+Procedure identifier: 8f470db3-f7e5-47b3-8e41-bb6da1b71b87
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Elektrotechnik (Starkstrom- und Schwachstromanlagen)
+
+Lot description [DEU]:
+Kurzbeschreibung/Grobmengen der ausgeschriebenen Leistungen dieses Loses: Leistungsgegenstand Elektrotechnik: KG 440 Starkstromanlagen, KG 450 Fernmelde- und informationstechnische Anlagen -Bauwerk - Technische Anlagen, Starkstromanlagen, Eigenstromversorgungsanlagen: Sicherheitsbeleuchtung: - 1 Stück Unterzentrale - ca. 90 Leuchten und Hinweispiktogramme - ca. 500 Meter Kabel und Leitungen Niederspannungsschaltanlagen: - 1 Stück Hauptverteilung - 4 Stück Unterverteilungen Niederspannungsinstallationsanlagen: Kabel- und Leitungen: - ca. 170 Meter Kabeltrasse - ca. 30 Meter Edelstahltrasse - ca. 140 Meter Kabelschutzrohr im Boden - ca. 5560 Meter Zuleitungskabel - ca. 5000 Meter Leitungen für Endstromkreise - ca. 1500 Meter Schwachstromleitungen Leitungsverlegungsmaterial: - ca. 50 Meter Geräteeinbaukanal - ca. 230 Meter Aluminiumrohr - ca. 160 Meter Stahlpanzerrohr Schalt- und Steckgeräte: - ca. 300 Steckgeräte - ca. 20 Jalousieaktoren KNX - ca. 20 KNX-Taster und Displays - ca. 85 KNX-Präsenzmelder - ca. 10 Steckdosenwürfel RWA-Anlage: - Anschluss, Montage und Kabelverlegung, einer Treppenhausanlage Beleuchtungsanlagen: - ca. 160 Einbauklassenraumleuchten mit DALI- Dimmung - ca. 30 Anbauleuchten mit DALI- Dimmung - ca. 40 Leuchten in Fluren und WCs Blitzschutz- und Erdungsanlagen: Äußerer Blitzschutz: - ca. 38 Fangstangen - ca 20 Meter Fangleitung 8 mm Rund - ca. 38 Trennstellen Potentialausgleich: - 10 Potentialausgleichsschienen - ca. 30 Anschlüsse - ca. 240 Meter Kabel und Leitungen - 2 Stück Blitzstrom- Überspannungsableiter 150 mm² mit Gehäuse - 4 Stück Blitzstrom- Überspannungsableiter 16 mm² mit Gehäuse - 6 Stück Blitzstrom- Überspannungsableiter 2,5 mm² mit Gehäuse - 2 Stück Blitzstrom- Überspannungsableiter 6 mm² mit Gehäuse Starkstromanlagen Sonstiges: Brandschutz: - ca. 30 Brandschottungen - ca. 12 Meter Brandschutzkanal Fernmelde- und informationstechnische Anlagen: Such- und Signalanlagen: Video- Gegensprechanlage (Klingelanlage): - 1 Stück Video- Gegensprechanlage IP basiert Elektroakustische Anlagen: ELA-Anlage: - 1 Stück Medienrack mit Verstärkeranlage - ca. 80 Lautsprecher Gefahrenmelde- und Alarmanlagen: Brandmeldeanlage: - 1 Stück modulare Brandmeldezentrale im Brandschutzschrank - ca. 40 automatische Melder - ca. 16 Stück akustische Signalgeber - ca. 8 Stück Druckknopfmelder EMA-Erweiterung der Bestandsanlage: - 1 Stück Einbruchmeldezentrale - ca. 63 Magnetkontakte - ca. 900 Meter Schwachstromleitungen Übertragungsnetze: Datennetz: - 2 Stück Datenschränke - ca. 65 Doppeldatendosen - ca. 4000 Meter Datenleitung Duplex - ca. 300 Meter Glasfaserleitung - ca. 200 Meter Kommunikationsleitungen (Kupfer) Wireless Lan: - ca. 35 Accespoints montieren BOS- Funkanlage: - 1 Stück Messung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 391481-2026
+Notice type: cn-standard
+Publication date: 2026-06-08+02:00
+Notice title [DEU]: Deutschland – Aushubarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Excavating work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45112400, 45223220, 45262311, 45262520, 45261420, 45321000, 45311000, 45262300, 45262310
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-16+02:00
+Procedure identifier: 66d170b2-7414-43af-88ad-6c39417a5c46
+Official language: DEU
+
+Procedure description [DEU]:
+Grundschule An der Schäferwiese, Umbau und Erweiterung; VE: Baumeisterarbeiten
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+- Restaushub Baugrube - 580 m3 - Hinterfüllen Lieferkies F1 - 1.290 m3 - RC-Beton (Auffüllungen und Wände - 1.440 m3 - WU-Beton (Bodenplatte/ Außenwand) - 360 m3 - Beton - 1.275 m3 - Schalung - 8420 m2 - Beton-Stabstahl/ -Stahlmatten 290 t - nachträgliche Querkraftverstärkung Bodenplatte - 1300 St - Fertigteil-Treppenläufe - 10 St - Fertigteil-Unterflurkanal/-Schacht - 1 St. - Kammerbetonträger Länge ca. 15 m - 6 St - Frischbetonverbundfolie Bodenplatte/Wandsockel - 690 m2 - 1-lagige Abdichtung Bodenplatte/Kellerwand, Elastomerbitumen-Schweißbahn - 550 m2 - Dampfsperre als Notabdichtung Decken - 505 m2 - 1-lagige Abdichtung Bodenplatte oberseitig, Elastomerbitumen-Schweißbahn - 1.070 m2 - Perimeterdämmung Bodenplatte Schaumglas, 180 mm - 1.025 m2 - Perimeterdämmung Außenwand/ Fundamente Schaumglas, 220 mm - 570 m2 - Schnellzement-Estrich-Kleinflächen Technikzentralen - 55 m2 - Vormaler/ Wand- und Deckenanstrich Technik-/ Installationsbereiche - 1.230 m2 - Bodenbeschichtungen Technik-/ Installationsbereiche - 610 m² - Einbau beigestellter Ankerschienen, Lastösen, Gerüsthalterungen Aufzugstechnik - 136 St. - Erstellung von Gerüstbühnen im Aufzugsschacht nach Angabe Aufzugstechnik - 9 St. - Doppeldichtpackungen ELT mit Fest-/Losflansch in Kombinationen 2,3,4,2x3 - 30 St.

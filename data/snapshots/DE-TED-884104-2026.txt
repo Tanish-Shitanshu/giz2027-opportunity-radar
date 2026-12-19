@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884104-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Zentralheizungen – Fernwaermeheizungsanlagen
+Notice title [ENG]: Germany – Central-heating installation work – Fernwaermeheizungsanlagen
+Procedure title [DEU]: Fernwaermeheizungsanlagen
+Buyer [DEU]: Staatl. Bauamt München 1
+CPV: 45331100
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: 668da0de-a3cd-43cb-8d63-c28224a5e6d2
+Official language: DEU
+
+Procedure description [DEU]:
+Fernwärme-Hauptübergabestation 2.800 kW mit Systemtrennung im Übergaberaum des U-Gebäudes, in Modulen eingebracht und am Aufstellort montiert, einschließlich Anbindeleitung DN 150 bis zur Leistungsgrenze Umschluss der bestehenden Heizzentrale: Einbindung der Verbindungsleitung DN 150 in den Hauptverteiler DN 250 mit Umschaltarmaturen für Fernwärme- und Kesselbetrieb, Austausch von sechs Verteilerpumpen gegen elektronisch geregelte Doppelpumpen zehn Kompakt-Übergabestationen mit Systemtrennung (ca. 40 bis 680 kW) in den Gebäuden der Liegenschaft als an den Bestand angepasste Sonderanfertigungen, jeweils mit Druckhaltung, Wärmemengenzähler und Anbindung an die bestehenden Heizkreise und Warmwasserbereitungen Rückbau der bestehenden Verteiler, Pumpen und Rohrleitungen einschließlich Entsorgung Rohrleitungs- und Armaturenarbeiten, Außer- und Wiederinbetriebnahme der Netzstränge, Spülen, Druckprüfung, Inbetriebnahme, Einregulierung und Probebetrieb im Kessel- und Fernwärmebetrieb Baustelleneinrichtung, Logistik und Transport innerhalb der Liegenschaft, Schutzmaßnahmen in den genutzten Gebäuden
+Lot title [DEU]: Fernwaermeheizungsanlagen
+
+Lot description [DEU]:
+Fernwärme-Hauptübergabestation 2.800 kW mit Systemtrennung im Übergaberaum des U-Gebäudes, in Modulen eingebracht und am Aufstellort montiert, einschließlich Anbindeleitung DN 150 bis zur Leistungsgrenze Umschluss der bestehenden Heizzentrale: Einbindung der Verbindungsleitung DN 150 in den Hauptverteiler DN 250 mit Umschaltarmaturen für Fernwärme- und Kesselbetrieb, Austausch von sechs Verteilerpumpen gegen elektronisch geregelte Doppelpumpen zehn Kompakt-Übergabestationen mit Systemtrennung (ca. 40 bis 680 kW) in den Gebäuden der Liegenschaft als an den Bestand angepasste Sonderanfertigungen, jeweils mit Druckhaltung, Wärmemengenzähler und Anbindung an die bestehenden Heizkreise und Warmwasserbereitungen Rückbau der bestehenden Verteiler, Pumpen und Rohrleitungen einschließlich Entsorgung Rohrleitungs- und Armaturenarbeiten, Außer- und Wiederinbetriebnahme der Netzstränge, Spülen, Druckprüfung, Inbetriebnahme, Einregulierung und Probebetrieb im Kessel- und Fernwärmebetrieb Baustelleneinrichtung, Logistik und Transport innerhalb der Liegenschaft, Schutzmaßnahmen in den genutzten Gebäuden

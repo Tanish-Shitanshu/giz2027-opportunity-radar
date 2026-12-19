@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 24608-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Erneuerung von zwei Aufzugsanlagen am U-Bahnhof Bamlerstraße in Essen
+Notice title [ENG]: Germany – Lift installation work – Erneuerung von zwei Aufzugsanlagen am U-Bahnhof Bamlerstraße in Essen
+Procedure title [DEU]: Erneuerung von zwei Aufzugsanlagen am U-Bahnhof Bamlerstraße in Essen
+Buyer [DEU]: Ruhrbahn GmbH
+CPV: 45313100, 45313000
+Place of performance (NUTS): DEA13
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-19+01:00
+Procedure identifier: d79047c6-db36-4d09-9bfa-62864ca046d6
+Official language: DEU
+
+Procedure description [DEU]:
+Es sind die beiden Seilaufzüge in dem vorhandenen Schacht zu erneuern. Die Einhausungen und Traggerüste sind weitestgehend zu erhalten. Die komplette Türfront an den Zugängen ist zu erneuern. Bauseits sind keine Änderungen an den Schachtgerüsten vorgesehen, insbesondere keine Vergrößerung der Schachtgruben /-köpfe. Es ist die komplette Technik zu ersetzen, inkl. Kabine, Beleuchtungen, Türen etc. Die Demontage und Entsorgung der Altanlagen gehört zur Leistung des Auftragnehmers. Die Aufzüge sind ab Mitte 2026 nacheinander zu erneuern, d. h. es muss immer ein Aufzug in Betrieb bleiben. Vor den Sommerferien 2027 müssen beide Aufzüge erneuert und in Betrieb sein. Detaillierte Informationen sind dem Leistungsverzeichnis bzw. den Vergabeunterlagen zu entnehmen.
+Lot title [DEU]: Erneuerung von zwei Aufzugsanlagen am U-Bahnhof Bamlerstr. in Essen
+
+Lot description [DEU]:
+Es sind die beiden Seilaufzüge in dem vorhandenen Schacht zu erneuern. Die Einhausungen und Traggerüste sind weitestgehend zu erhalten. Die komplette Türfront an den Zugängen ist zu erneuern. Bauseits sind keine Änderungen an den Schachtgerüsten vorgesehen, insbesondere keine Vergrößerung der Schachtgruben /-köpfe. Es ist die komplette Technik zu ersetzen, inkl. Kabine, Beleuchtungen, Türen etc. Die Demontage und Entsorgung der Altanlagen gehört zur Leistung des Auftragnehmers. Die Aufzüge sind ab Mitte 2026 nacheinander zu erneuern, d. h. es muss immer ein Aufzug in Betrieb bleiben. Vor den Sommerferien 2027 müssen beide Aufzüge erneuert und in Betrieb sein. Detaillierte Informationen sind dem Leistungsverzeichnis bzw. den Vergabeunterlagen zu entnehmen.

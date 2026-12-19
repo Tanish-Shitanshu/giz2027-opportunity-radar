@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 282419-2026
+Notice type: cn-standard
+Publication date: 2026-04-24+02:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Erneuerung EÜ Strecke 4880 km 49,954 Schenkenzell
+Notice title [ENG]: Germany – Railway bridge construction work – Erneuerung EÜ Strecke 4880 km 49,954 Schenkenzell
+Procedure title [DEU]: Erneuerung EÜ Strecke 4880 km 49,954 Schenkenzell
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221112, 45234100
+Place of performance (NUTS): DE135
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-28+02:00
+Procedure identifier: 1abbdf79-ef3b-4d0e-a481-bafe2493ba54
+Official language: DEU
+
+Procedure description [DEU]:
+Die Eisenbahnüberführung (EÜ) über die Kinzig und die B 294 wird erneuert. Das Bauwerk befindet sich bei Streckenkilometer 49,954 der eingleisigen, nicht elektrifizierten Strecke 4880 Eutingen–Schiltach, im Streckenabschnitt Alpirsbach–Schiltach, in der Gemeinde bzw. Gemarkung Schenkenzell. Die bestehende Überführung ist als Stahldeckbrücke mit Parallelfachwerk ausgebildet und ist ungefähr 60 m lang. Der Gleisoberbau besteht aus einem K‑Oberbau mit 49 E5‑Schienen auf Hartholzschwellen und beidseitig innenliegenden Führungsschienen. Im Bereich vor und hinter der EÜ sind Schienen der Fangvorrichtung auf Betonschwellen (B93) verlegt. Im Zuge des Neubaus ist die Errichtung einer Spannbetonbrücke vorgesehen. Diese wird auf Stahlbeton-Widerlagern sowie einem Mittelpfeiler gegründet und mit Fugenkonstruktionen und Kalottenlagern ausgestattet. Die Herstellung des Bauwerks erfolgt seitlich in Verbaukästen sowie in offener Baugrube. Während der Streckensperrung wird der Überbau aus der seitlichen Herstellungsposition in die endgültige Lage verschoben. Hauptmengen: Rückbau/Abbruch der Stahlkonstruktion des Überbaus: ca. 160 t Rückbau/Abbruch der massiven Widerlager und des Pfeilers: ca. 1.240 m³ Erdarbeiten: ca. 8.200 m³ Baugrubenverbau: ca. 1.420 m², inkl. Anker mit ca. 1.300 m Stahlbeton-Unterbauten (Widerlager und Pfeiler): ca. 1.090 m³ Spannbetonüberbau: ca. 525 m³ Gleisoberbau: ca. 160 m
+Lot title [DEU]: Erneuerung EÜ Strecke 4880 km 49,954 Schenkenzell
+
+Lot description [DEU]:
+Die Eisenbahnüberführung (EÜ) über die Kinzig und die B 294 wird erneuert. Das Bauwerk befindet sich bei Streckenkilometer 49,954 der eingleisigen, nicht elektrifizierten Strecke 4880 Eutingen–Schiltach, im Streckenabschnitt Alpirsbach–Schiltach, in der Gemeinde bzw. Gemarkung Schenkenzell. Die bestehende Überführung ist als Stahldeckbrücke mit Parallelfachwerk ausgebildet und ist ungefähr 60 m lang. Der Gleisoberbau besteht aus einem K‑Oberbau mit 49 E5‑Schienen auf Hartholzschwellen und beidseitig innenliegenden Führungsschienen. Im Bereich vor und hinter der EÜ sind Schienen der Fangvorrichtung auf Betonschwellen (B93) verlegt. Im Zuge des Neubaus ist die Errichtung einer Spannbetonbrücke vorgesehen. Diese wird auf Stahlbeton-Widerlagern sowie einem Mittelpfeiler gegründet und mit Fugenkonstruktionen und Kalottenlagern ausgestattet. Die Herstellung des Bauwerks erfolgt seitlich in Verbaukästen sowie in offener Baugrube. Während der Streckensperrung wird der Überbau aus der seitlichen Herstellungsposition in die endgültige Lage verschoben. Hauptmengen: Rückbau/Abbruch der Stahlkonstruktion des Überbaus: ca. 160 t Rückbau/Abbruch der massiven Widerlager und des Pfeilers: ca. 1.240 m³ Erdarbeiten: ca. 8.200 m³ Baugrubenverbau: ca. 1.420 m², inkl. Anker mit ca. 1.300 m Stahlbeton-Unterbauten (Widerlager und Pfeiler): ca. 1.090 m³ Spannbetonüberbau: ca. 525 m³ Gleisoberbau: ca. 160 m

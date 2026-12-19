@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882522-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Abdichtungsarbeiten gegen Wasser – Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Waterproofing work – Dachabdichtungsarbeiten
+Procedure title [DEU]: Dachabdichtungsarbeiten
+Buyer [DEU]: Dachabdichtungsarbeiten
+CPV: 45261420, 45261210, 45260000
+Place of performance (NUTS): DE922
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: 42854cd0-38e3-4789-86c3-b08ffbac68cb
+Official language: DEU
+
+Procedure description [DEU]:
+Der BH, die Stadtwerke EVB Huntetal Freizeit GmbH, beabsichtig auf dem Gelände des aktuellen Freibades ein neues Kombibad zu errichten. Das neue Bad erhält zu einem Großen Teil ein Dach aus einer Brettstapeldecke. Als Abdichtungsbahn gilt es hier eine FPO-Bahn auszuführen.
+Lot title [DEU]: Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Ca. 2.900 qm Dachfläche aufgeteilt in 6 verschiedene Dachflächen. Inkl. Wärmedämmung aus Mineralwolle geeignet für lose aufgeständerte PV-Anlage und auch EPS-Dämmung dh (Aufteilung ca. 50/50). Ca. 36 Dachabläufe aufgeteilt in Hauptabläufe und Notabläufe 17 St RWA-Dachflächenfenster inkl. 1 RWA-Zentrale und Bauvorhabenbezogener Kabelplan inkl. Inbetriebnahme der RWA. Ca. 440 lfdm Attikablech

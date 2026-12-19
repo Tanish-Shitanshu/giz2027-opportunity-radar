@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 537585-2026
+Notice type: cn-standard
+Publication date: 2026-08-04+02:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Neubau einer Aufzugsanlage
+Notice title [ENG]: Germany – Lift installation work – Neubau einer Aufzugsanlage
+Procedure title [DEU]: Neubau einer Aufzugsanlage
+Buyer [DEU]: Landeshauptstadt Hannover - Fachbereich Gebäudemanagement
+CPV: 45313100
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-15+02:00
+Procedure identifier: a9a89d70-b96b-4ec8-9d89-aca7d1fc83bb
+Official language: DEU
+
+Procedure description [DEU]:
+Es ist beabsichtigt den Neubau der Oberschule Pestalozzi auf dem Gelände des Schulzentrums Anderten zu errichten. Der nicht unterkellerte, zweigeschossige Neubau mit Innenhof wird als Holztafelbau mit aussteifenden Stahlbeton-Kernen errichtet. Gegenstand der Ausschreibung ist der Neubau einer Aufzugsanlage im massiven Schacht: Neubau eines Personenseilaufzuges gem. EN 81-20, ohne Maschinenraum, 1,0 m/s, 2-flügelige Teleskopschiebetüren, Ausstattung barrierefrei, 1000 kg, 2 Haltestellen, Wartung.
+Lot title [DEU]: Neubau einer Aufzugsanlage
+
+Lot description [DEU]:
+Es ist beabsichtigt den Neubau der Oberschule Pestalozzi auf dem Gelände des Schulzentrums Anderten zu errichten. Der nicht unterkellerte, zweigeschossige Neubau mit Innenhof wird als Holztafelbau mit aussteifenden Stahlbeton-Kernen errichtet. Gegenstand der Ausschreibung ist der Neubau einer Aufzugsanlage im massiven Schacht: Neubau eines Personenseilaufzuges gem. EN 81-20, ohne Maschinenraum, 1,0 m/s, 2-flügelige Teleskopschiebetüren, Ausstattung barrierefrei, 1000 kg, 2 Haltestellen, Wartung.

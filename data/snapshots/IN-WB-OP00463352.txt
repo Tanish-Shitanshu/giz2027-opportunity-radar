@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00463352
+Notice type: Contract Award
+Notice date: 19-Aug-2026
+Country: India
+Project: P507865 - Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Bid reference: IN-ASSAM PWD-510414-CW-RFB
+Bid description: Package 51- Construction of additional 5 Nos. of classrooms in 1 No of secondary school and 7 Nos. of classrooms in 2 Nos. of elementary schools each with labs and additional facilities under Hojai, District Territorial Building Division, Hojai
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P507865-Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-ASSAM PWD-510414-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Package 51- Construction of additional 5 Nos. of classrooms in 1 No of secondary school and 7 Nos. of classrooms in 2 Nos. of elementary schools each with labs and additional facilities under Hojai
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/01/19
+Duration of Contract
+1.5 Year(s)
+Awarded Bidder(s):
+A J ENTERPRISE (1116927)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 122200000.00
+Signed Contract price
+INR 122200000.00
+[REDACTED]

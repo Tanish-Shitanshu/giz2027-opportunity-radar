@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 298372-2026
+Notice type: can-standard
+Publication date: 2026-04-30+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Los 12 Putzarbeiten WDVS
+Notice title [ENG]: Germany – Plastering work – Los 12 Putzarbeiten WDVS
+Procedure title [DEU]: Los 12 Putzarbeiten WDVS
+Buyer [DEU]: Landratsamt Kyffhäuserkreis
+Winner [DEU]: Probuild GmbH
+CPV: 45410000, 45321000
+Place of performance (NUTS): DEG0A
+Procedure type: open
+Contract nature: works
+Procedure identifier: 942b254a-f729-43ce-af50-85d43721f3b0
+Official language: DEU
+
+Procedure description [DEU]:
+Putzarbeiten und Wärmedämmverbundsystem Sporthalle
+Lot title [DEU]: Los 12 Putzarbeiten WDVS
+
+Lot description [DEU]:
+ca. 710 m² Fassadendämmung auf Stahlbeton, MW-Lamelle 041, 260 mm, incl. Schlussbeschichtung ca. 15 m² Dämmung Decke von unten, 180 mm ca. 10 m² Sockelausbildung, EPS 035, Sockeldämmplatte, 260 mm ca. 48 m Außenfensterbänke, Ausladung 370, Alu, elox. ca. 18 m Außenfensterbänke, Ausladung 250, Alu, elox. ca. 2 St. Steigleiter, ortsfest, Alu, m. Rückenschutz

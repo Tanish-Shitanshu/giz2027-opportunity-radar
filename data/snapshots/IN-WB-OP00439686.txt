@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00439686
+Notice type: Contract Award
+Notice date: 20-Apr-2026
+Country: India
+Project: P168633 - Kerala Solid Waste Management Project
+Bid reference: IN-SUCM -516345-CW-RFB
+Bid description: Design & Build Work of Bio mining and Bio Remediation at Njeliayanparambu, Kozhikode.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P168633-Kerala Solid Waste Management Project
+Loan/Credit/TF Info:IBRD-P4960
+Bid/Contract Reference No:IN-SUCM -516345-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Evaluation of Technical bids
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/01/12
+Duration of Contract
+10 Month(s)
+Awarded Bidder(s):
+ZIGMA GLOBAL ENVIRON SOLUTIONS PRIVATE LIMITED (1053495)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 312047257.00
+Signed Contract price
+INR 312047257.00

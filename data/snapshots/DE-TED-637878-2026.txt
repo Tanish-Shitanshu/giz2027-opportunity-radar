@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 637878-2026
+Notice type: cn-standard
+Publication date: 2026-09-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baureinigung Haus 3
+Notice title [ENG]: Germany – Construction work – Baureinigung Haus 3
+Procedure title [DEU]: Baureinigung Haus 3
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45000000, 90911000, 90911200, 90910000
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-21+02:00
+Procedure identifier: c30362e3-979b-48dd-92d8-0381ce9a724d
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung beinhaltet die Baureinigungsarbeiten im Haus 3.
+Lot title [DEU]: Baureinigung Haus 3
+
+Lot description [DEU]:
+Grobreinigung (3 getrennte Arbeitseinsätze; Feinreinigung und Nachreinigung von: ca. 5.565 m2 Außenflächen ca. 1.100 m2 Flachdächern ca. 5.500 m2 Bodenbeläge (Fliesen, Kautschuk, etc) ca. 600 m2 Glasreinigung ca. 450 m2 Wandfliesen

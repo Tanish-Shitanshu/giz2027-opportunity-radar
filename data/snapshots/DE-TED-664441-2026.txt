@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 664441-2026
+Notice type: cn-standard
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BCW - Bildungscampus Weißenfels - Kloster St. Claren, Am Kloster 2, 06667 Weißenfels Fachlos 006: Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – BCW - Bildungscampus Weißenfels - Kloster St. Claren, Am Kloster 2, 06667 Weißenfels Fachlos 006: Rohbauarbeiten
+Procedure title [DEU]: BCW - Bildungscampus Weißenfels - Kloster St. Claren, Am Kloster 2, 06667 Weißenfels Fachlos 006: Rohbauarbeiten
+Buyer [DEU]: Burgenlandkreis
+CPV: 45223220, 45000000
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-29+01:00
+Procedure identifier: f2c0d76a-fc2a-42db-9cb1-bdfe863edcec
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis b eabsichtigt den Umbau des Klosters Sankt Claren zu einem Bildungscampus . Der Bildungscampus umfasst zwei Gebäude, d ie jeweils aus einem Alt- sowie einem Neu -/E rweiterungsbau bestehen. Z um einen das ehemalige Kloster sowie die Saalstraße 4. Z wischen diesen Gebäudeteilen wird ein gläserner Verbindungsbau errichtet.
+Lot title [DEU]: BCW - Bildungscampus Weißenfels - Kloster St. Claren, Am Kloster 2, 06667 Weißenfels Fachlos 006: Rohbauarbeiten
+
+Lot description [DEU]:
+Grobmengen für FL006 Rohbau -ca. 434 m Absturzsicherung, Seitenschutz - ca. 473 m3 Baugrubenaushub - ca. 767 m3 Baugruben- und Arbeitsraumverfüllung - ca. 443 m3 Leitungsgraben herstellen und wieder verfüllen - ca. 180 m2 Spritzbeton d = 5 cm und d = 10 cm - ca. 110 m3 Sauberkeitsschicht C12/15 - ca. 267 m3 Ortbeton Fundamentbalken, Balkenroste C25/30 - ca. 438 m3 Ortbeton Bodenplatten C25/30 WU - ca. 715 m2 Schalung Fundamentbalken, Balkenroste - ca. 63 m2 Schalung Bodenplatte - ca. 1 St Pumpensumpfschacht, Fertigteil - ca. 225 m3 Ortbeton Außenwände C25/30, teilweise WU - ca. 945 m2 Schalung Außenwände - ca. 489 m2 Elementwandplatten/Doppelwände - ca. 470 m3 Ortbeton Innenwand, wandartige Träger C25/30 - ca. 3.124 m2 Schalung Innenwände - ca. 727 m Außenstützen, Ortbeton C25/30 - ca. 820,5 m2 Schalung Außenstützen - ca. 122 m Innenstützen, Ortbeton C25/30 - ca. 55 m Innenstützen, Ortbeton C35/45 - ca. 250 m2 Schalung Innenstütze - ca. 14 St Verbundstützen R60 (Stahlmantel, Füllbeton, Stahlkern) - ca. 37 m3 Ortbeton Unterzüge C25/30 - ca. 388 m2 Schalung Unterzüge - ca. 20 m3 Ortbeton Attika C25/30 - ca. 210 m2 Schalung Attika - ca. 196 m Verbunddeckenträger - ca. 852 m3 Ortbeton Deckenplatten C25/30 - ca. 2.904 m2 Schalung Deckenplatten - ca. 13 St Fertigteil-Treppenläufe - ca. 3 St WU-Fertigteil-Kellerlichtschächte - ca. 128 m Fugenbandprofil - ca. 511 m beschichtetes Fugenblech - ca. 188,1 t Bewehrungsstahl, Betonstabstahl - ca. 35 m Rissbehandlung - ca. 2,20 t Stahlträger als Unterzug - ca. 10,5 m2 KS-Mauerwerk, nichttragend - ca. 7 m3 Sanierung Bestandsmauerwerk - ca. 322 m2 Frischbetonverbundsystem - ca. 1.285 m2 Perimeterdämmung - ca. 56 m2 Dickbeschichtung FPD - ca. 105 m2 nachträgliche Abdichtung PMBC - ca. 95 m nachträgliche Horizontalabdichtung Injektionsverfahren - ca. 158 m Abwasserrohr DN 110 - ca. 290 m Nahwärmeleitungen 90x8,2/175 - ca. 475 m Kabelschutzrohr Elektro DN 120, DN 160 - ca. 480 m Leerrohre Elektro M20, M25 - ca. 800 m Fundamenterder - ca. 1.600 m Ringerder

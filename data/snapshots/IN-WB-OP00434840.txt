@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00434840
+Notice type: Contract Award
+Notice date: 26-Mar-2026
+Country: India
+Project: P158522 - Tamil Nadu Irrigated Agriculture Modernization Project
+Bid reference: 01/TNIAMP/PWD/MDPU/CIVIL WORKS/ 2021- 22
+Bid description: Modernisation of Project Director chamber, Ante room and Rest room in the MDPU office in the  PWD Campus. Chepauk, Chennai -5. (CIVIL WORKS)
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P158522-Tamil Nadu Irrigated Agriculture Modernization Project
+Loan/Credit/TF Info:IBRD-87970
+Bid/Contract Reference No:01/TNIAMP/PWD/MDPU/CIVIL WORKS/ 2021- 22
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Modernisation of Project Director chamber, Ante room and Rest room in the MDPU office in the PWD Campus. Chepauk, Chennai -5. (CIVIL WORKS)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2021/12/27
+Duration of Contract
+1.5 Month(s)
+Awarded Bidder(s):
+SKB CONSTRUCTION (497745)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 2967495.00
+Evaluated Bid Price
+INR 2967495.00
+Signed Contract price
+INR 2967495.00
+[REDACTED]

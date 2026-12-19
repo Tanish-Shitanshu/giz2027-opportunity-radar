@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00468665
+Notice type: Contract Award
+Notice date: 14-Sep-2026
+Country: India
+Project: P507865 - Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Bid reference: IN-ASSAM PWD-510319-CW-RFB
+Bid description: Package 8 - Construction of additional 5 classrooms in 2 secondary schools each and 7 classrooms in 2 elementary schools each with labs and additional facilities under Dhemaji (ST) District Territorial Building Division, Dhemaji
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P507865-Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-ASSAM PWD-510319-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Package 8 - Construction of additional 5 classrooms in 2 secondary schools each and 7 classrooms in 2 elementary schools each with labs and additional facilities under Dhemaji (ST) District Territoria
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/03
+Duration of Contract
+1.5 Year(s)
+Awarded Bidder(s):
+NIMA ENTERPRISES (1073394)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1152700800.00
+Signed Contract price
+INR 152700800.00
+[REDACTED]

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00452802
+Notice type: Contract Award
+Notice date: 22-Jun-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - MURSHIDABAD-501993-CW-RFB
+Bid description: Earthwork and Miscellaneous field activities for implementation  of banana(G-9) orchard at Janardanpur Midi RLI WUA in 2.37 Ha in WBADMIP,Murshidabad District FY-2025-26.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - MURSHIDABAD-501993-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Implementation Plantation works (like pit cutting, Pit filling after Plantation, Input supply from stack yard, Planting to pit, Supply, fitting and fixing Sign Board , Fencing etc.) for Kharif Plantat
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/29
+Duration of Contract
+6 Month(s)
+Awarded Bidder(s):
+CHOWDHURY CONSTRUCTION (1100531)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 209031.00
+Signed Contract price
+INR 209031.00
+[REDACTED]

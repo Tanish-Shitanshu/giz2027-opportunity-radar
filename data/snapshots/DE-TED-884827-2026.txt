@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884827-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Schmutz- und Regenwassergrundleitungen
+Notice title [ENG]: Germany – Construction work – Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Schmutz- und Regenwassergrundleitungen
+Procedure title [DEU]: Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Schmutz- und Regenwassergrundleitungen
+Buyer [DEU]: Stadt Osnabrück - FD Öffentliche Aufträge
+CPV: 45000000, 45214000, 45232130, 45232450
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-22+01:00
+Procedure identifier: 060b4dfe-2566-4503-81d5-7ae2f7afa3d4
+Official language: DEU
+
+Procedure description [DEU]:
+Schmutz- und Regenwassergrundleitungen
+Lot title [DEU]: Erich-Maria-Remarque-Schule, Erweiterung zur Oberschule; Schmutz- und Regenwassergrundleitungen
+
+Lot description [DEU]:
+div. Rohrgräben bis 2,80m Tiefe, ca. 860m; div. Kanalrohr-/ Entwässerungsleitungen, DN110-500, ca. 680m; div. Schachtsysteme 18 St.; temp. Schulhof herstellen ca. 1.900m2

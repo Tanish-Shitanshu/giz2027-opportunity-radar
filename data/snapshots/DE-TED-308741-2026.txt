@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 308741-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Tischlerarbeiten 4 - Einbauschränke und Garderoben
+Notice title [ENG]: Germany – Building construction work – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Tischlerarbeiten 4 - Einbauschränke und Garderoben
+Procedure title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Tischlerarbeiten 4 - Einbauschränke und Garderoben
+Buyer [DEU]: Landkreis Regen
+CPV: 45210000, 45420000
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-10+02:00
+Procedure identifier: b3bbf691-5a1e-4e09-a654-9dfd916ef6ca
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudeabmessungen: Hauptgebäude Schule: bestehend aus UG, EG, 1.OG und 2.OG L/B ca. 103 m x 87,5 m, Höhe bis ca. 17 m Nebengebäude Metall: bestehend aus UG L/B ca. 18,5 m x 7,8 m, Höhe bis ca. 5 m Nebengebäude Müll- u. Fahrradunterstelle: bestehend aus EG L/B ca. 17,1 m x 5,2 m, Höhe bis ca. 3,5 m Heizgebäude: bestehend aus 1. UG und 2. UG L/B ca. 16,75 m x 7,0 m, Höhe bis ca. 8,5 m Nebengebäude Holz/Bau: bestehend aus EG L/B ca. 23,15 m x 7,35 m, Höhe bis ca. 5,5 m Baubeschreibung: Rohbau: Untergeschoss, Treppenhauskerne und Zentralbereich/Aula aus Stahlbeton, teilweise Sichtbeton, restliche Außen- und Innenwände in Holzbauweise, Innenwände teilweise aus GKB, Decken in Holz-Beton-Verbunddecken Fassaden: Holzverschalung mit dahinterliegender Wärmedämmung Dachkonstruktion: Flachdach, teilweise begrünt Fenster- und Außentüren: - Metallkonstruktion - Holz-Alu-Konstruktion Sonnenschutz: Raffstore Abgehängte Decken: aus GK-Bauplatten, teilweise als GK-Lochdecken bzw. Holz-Akustikdecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: Zementestrich und Beläge aus Kautschuk, Parkett und Fliesen mit Fußbodenheizung Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Tischlerarbeiten 4 - Einbauschränke und Garderoben
+
+Lot description [DEU]:
+Tischlerarbeiten 4 - Einbauschränke und Garderoben: 42 Stück Einbauschränke, teilweise mit Garderobenteil und Sitzbänke raumhoch (3,00-3,25 m) in Unterrichtsräumen 29 Stück Wandschutz aus Vollkernplatten mit HPL-Oberfläche Höhe ca. 980 mm, Länge bis 8450 mm in Unterrichtsräumen

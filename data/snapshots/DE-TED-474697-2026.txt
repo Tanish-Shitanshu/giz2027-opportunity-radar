@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 474697-2026
+Notice type: cn-standard
+Publication date: 2026-07-09+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Erweiterte Rohbauarbeiten
+Procedure title [DEU]: Erweiterte Rohbauarbeiten
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Rostock, die Bundesrepublik Deutschland vertretend
+CPV: 45210000
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-10+02:00
+Procedure identifier: 21e29600-0c74-4214-944d-f8f7fe33e2ca
+Official language: DEU
+
+Procedure description [DEU]:
+Robauarbeiten für einen Neubau z.B 85 m² Einzel- und Streifenfundamente, 235 m² Fundamentplatte WU-Stahlbeton, 700m² Ortbeton Außenwand, 450m² Ortbeton Innenwand, 1950m² Ortbetondeckenplatte, 80m Stützen und 425 m Unterzüge, Fertigteiltreppen, Erdarbeiten z.B. 2.300m² Oberboden abtragen und entsorgen, Baugrube herstellen, Abdichtungsarbeiten und Gerüstarbeiten.
+Lot title [DEU]: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten für einen Neubau z.B 85 m² Einzel- und Streifenfundamente, 235 m² Fundamentplatte WU-Stahlbeton, 700m² Ortbeton Außenwand, 450m² Ortbeton Innenwand, 1950m² Ortbetondeckenplatte, 80m Stützen und 425 m Unterzüge, Fertigteiltreppen, Erdarbeiten z.B. 2.300m² Oberboden abtragen und entsorgen, Baugrube herstellen, Abdichtungsarbeiten und Gerüstarbeiten.

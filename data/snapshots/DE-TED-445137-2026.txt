@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 445137-2026
+Notice type: cn-standard
+Publication date: 2026-06-29+02:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Landkreis Ludwigslust-Parchim - Erweiterungsbau für das Gymnasiales Schulzentrum in 19243 Wittenburg - Los 46 - Aufzugsanlage
+Notice title [ENG]: Germany – Lift installation work – Landkreis Ludwigslust-Parchim - Erweiterungsbau für das Gymnasiales Schulzentrum in 19243 Wittenburg - Los 46 - Aufzugsanlage
+Procedure title [DEU]: Landkreis Ludwigslust-Parchim - Erweiterungsbau für das Gymnasiales Schulzentrum in 19243 Wittenburg - Los 46 - Aufzugsanlage
+Buyer [DEU]: Landkreis Ludwigslust-Parchim - Der Landrat
+CPV: 45313100, 42416000, 45313000
+Place of performance (NUTS): DE80O
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 8472e836-8ed0-4eaf-acb5-6a29c10d2127
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterungsbau für das Gymnasiales Schulzentrum in 19243 Wittenburg - Los 46 - Aufzugsanlage
+Lot title [DEU]: Landkreis Ludwigslust-Parchim - Erweiterungsbau für das Gymnasiales Schulzentrum in 19243 Wittenburg - Los 46 - Aufzugsanlage
+
+Lot description [DEU]:
+Personen-Rollstuhl-Aufzug als maschinenraumloser Seilaufzug als Breitkabine Lage des Antriebs in dem Schachtkopf Aufzugsvorschriften Aufzugsrichtlinie 95/16/EG EN 81-1 Technische Daten: Anzahl der Aufzüge: 1 Nennlast: 630 kg / 8 Personen Nenngeschwindigkeit: ca. 1 m/s Förderhöhe: ca. 10 m Anzahl der Haltestellen: 5 Anzahl der Zugänge: 5 (zweiseitig angeordnet) Lage der Triebwerkraumes: Maschinenraumlos Steuerung: Einknopfsammelsteuerung Innenvorzugsteuerung mit Schlüsselschalter im Kabinentableau Schlüsselschalter zum Umschalten der Anlage zwischen den Betriebsarten Schlüsselbetrieb / Tasterbetrieb / Transponderbetrieb (Option für spätere Nachrüstung) Schlüsselschalter Außen auf 2 Etagentableaus Fahrkorb: Eigenstabile Kabine in Abkantbauweise ohne Fahrkorbrahmen - lichte Breite: 1100 mm - lichte Tiefe: 1460 mm - lichte Höhe: 2200 mm Schachtausführung: Stahlbeton / Mauerwerk - lichte Tiefe: 2000 mm - lichte Breite: 1875 mm - Schachtkopf: 2900 mm (OK Fußboden obere Haltestelle bis Unterkante Schachtdecke) - Schachtgrube: 1010 mm (OK Fußboden untere Haltestelle bis Schachtgrubensohle)

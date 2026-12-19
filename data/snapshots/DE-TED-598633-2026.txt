@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 598633-2026
+Notice type: can-standard
+Publication date: 2026-08-31+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KRH Psychiatrie Wunstorf GmbH - Neubau einer Erwachsenenpsychiatrie in Wunstorf
+Notice title [ENG]: Germany – Construction work – KRH Psychiatrie Wunstorf GmbH - Neubau einer Erwachsenenpsychiatrie in Wunstorf
+Procedure title [DEU]: KRH Psychiatrie Wunstorf GmbH - Neubau einer Erwachsenenpsychiatrie in Wunstorf
+Buyer [DEU]: KRH Psychiatrie GmbH
+Winner [DEU]: Ed. Züblin AG
+CPV: 45000000, 45223220
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 20956184 EUR
+Result value: 20956184 EUR
+Procedure identifier: 553939ed-12a9-44c7-ac94-6d9e8a850cab
+Official language: DEU
+
+Procedure description [DEU]:
+Die KRH Psychiatrie Wunstorf, bestehend aus Erwachsenenpsychiatrie, Kinder- und Jugendpsychiatrie sowie Maßregelvollzug, hat auf der gesamten Liegenschaft Bedarf an baulichen Erneuerungs- und Erweiterungsmaßnahmen festgestellt. Für die Erwachsenenpsychiatrie hat eine Zielplanung 2019 ergeben, dass der Bedarf eines Stationsneubaus mit 6 Stationen besteht. Als Baufeld wurde ein Bereich im Norden der Liegenschaft gewählt, in dem aktuell ein Mitarbeiterparkplatz sowie das Sozialzentrum bestehen. Diese Nutzungen werden verlagert. Für das Projekt wurde ein Antrag auf Förderung nach § 9.1 KHG eingereicht und genehmigt. Der Neubau besteht aus: - dem Neubau eines Stationsgebäudes der Erwachsenenpsychiatrie (H2) mit sechs Stationen à 19 Betten zuzüglich 2 Aufstellreserven und 4 Plätzen der Tagesklinik, - dem Ersatzneubau Sozialzentrum (H1) mit Cafeteria und Mehrzwecksaal, - der dezentralen Kompensation des entfallenden Mitarbeiterparkplatzes mit aktuell 47 Stellplätzen in drei verschiedenen Parkplatzen auf der Liegenschaft, - sowie der Umstrukturierung der angrenzenden Freianlagen und Verkehrsflächen.
+Lot title [DEU]: KRH Psychiatrie Wunstorf GmbH - Neubau einer Erwachsenenpsychiatrie in Wunstorf
+
+Lot description [DEU]:
+Auftragsgegenstand sind Bauleistungen für die Herstellung des Erweiterten Holzbaus "Tragwerk und Hülle" des Neubaus der KRH-Erwachsenenpsychiatrie in Wunstorf, bestehend aus Betonrohbauarbeiten, Zimmer- und Holzbauarbeiten, Fensterarbeiten und Dachabdichtung. Zugehörig sind anteilige Planungsleistungen und innovative Konzeptionen die Ausführung des Holzbaus betreffend, die zu einer Straffung der Bauabläufe - auch hinsichtlich der Reduzierung der Belastungen des laufenden Betriebs auf der Liegenschaft - sowie zu einer wirtschaftlicheren und funktionsgerechteren Herstellung führen. Mit Beginn der Leistungserbringung erhält der AN Erweiterter Holzbau das vorbereitete Baufeld mit eingebrachten Bohrpfählen und dem Grobplanum / der Arbeitsebene für die Herstellung der Bodenplatte. Die Größe des Neubaus beträgt: - Bis zu 4 Obergeschosse - 14.360 m² Bruttogrundfläche (BGF) - 55.770 m³ Bruttorauminhalt (BRI) - 6.300 m² Nutzungsfläche (NUF) Die ausgeschriebenen Bauleistungen umfassen u.a. folgende Hauptmerkmale: - Gründung: Fundamentbalkenrost auf Bohrpfählen, darauf thermisch getrennt die Bodenplatte in WU-Beton mit Frischbetonverbundfolie - Sockelausbildung außen: umlaufend 50 cm hoher Betonsockel mit Abdichtung nach DIN 18533-1 und DIN 18533-2, Wassereinwirkungsklasse W2.1-E und Perimeterdämmung - 5 Treppenhäuser mit FT-Treppenläufen, 3 Aufzugsschächte und 9 Technikschächte in Ortbetonbauweise - Innen- und Außenwände weitestgehend in Holztafelbauweise - alle Geschossdecken weitestgehend als Brettsperrholzdecken, geringer Anteil in Ortbeton (Treppenhäuser) - wenige Stahlstützen und -träger - Pfettendächer - Dacheindeckung mit Trapezblech, geeignet für PV-Anlagen - Dachabdichtung für begrünte Dachflächen - Flachdachbereiche in Baukörperfugen und für Rückkühleraufstellung - Loggien in Baukörperfugen - Holz-Alu-Außenfenster inkl. Sonnenschutzanlagen - Holz-Alu-Außentüren - Holz-Alu-Pfosten-Riegel-Konstruktionen inkl. Sonnenschutzanlagen - NRA-Fenster in Dächern und Fensterelementen - Erdungsanlagen - Leerrohrverlegung - Grundleitungsverlegung Sanitär Folgende Grobmengen werden zur Einschätzung des Leistungsumfangs benannt: - Ortbeton ca. 2667 m³ - Bewehrungsstahl ca. 315 t - Holzständerwände innen ca. 4960 m² - Holzständerwände außen ca. 4712 m² - BSP-Decken ca. 9400 m² - Dachflächen mit Trapezblech ca. 2200 m² - Dachflächen mit extensiver Begrünung ca. 1100 m² - Flachdächer ca. 270 m² - Holz-Alu-Fenster ca. 1652 m² - Holz-Alu-PR-Elemente ca. 313 m² - Stahl-Glas-Außentüren ca. 75 m² - Sonnenschutzanlagen ca. 354 Stück

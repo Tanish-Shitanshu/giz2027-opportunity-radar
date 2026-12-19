@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862228-2025
+Notice type: cn-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – A14, VKE 1.5, Neubau BW58.1A über den Graben B004002
+Notice title [ENG]: Germany – Road bridge construction work – A14, VKE 1.5, Neubau BW58.1A über den Graben B004002
+Procedure title [DEU]: A14, VKE 1.5, Neubau BW58.1A über den Graben B004002
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Ost
+CPV: 45221111, 45233124
+Place of performance (NUTS): DEE0D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-29+01:00
+Procedure identifier: 773c463c-d960-4d98-ba06-d5b7fd10e74a
+Official language: DEU
+
+Procedure description [DEU]:
+Bestandteil dieser Ausschreibung ist die Errichtung des Bauwerkes 58.1 A auf der A14 über den Graben B 004002.
+Lot title [DEU]: A14, VKE 1.5, Neubau BW58.1A über den Graben B004002
+
+Lot description [DEU]:
+A14, VKE 1.5, Neubau BW58.1A über den Graben B004002 - Ortbetonrammpfähle 1.200,00 m - Beton 1.400,00 m3 - Betonstahl 260,00 t - Boden lösen 23.000,00 m3 - Baugrube herstellen 1.600,00 - Baustoff liefern u. in Baugrube einbauen 5.000,00 m3

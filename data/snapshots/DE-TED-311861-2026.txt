@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 311861-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Estricharbeiten - Neubauerweiterung Grundschule Deichhorst / Waldorfkindergarten
+Notice title [ENG]: Germany – Construction work – Estricharbeiten - Neubauerweiterung Grundschule Deichhorst / Waldorfkindergarten
+Procedure title [DEU]: Estricharbeiten - Neubauerweiterung Grundschule Deichhorst / Waldorfkindergarten
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45000000, 45262320
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-11+02:00
+Procedure identifier: 8cfb97fb-940f-4c4f-a150-3a918ba766a3
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Deichhorst entsteht als kompakter, dreigeschossiger Neubau im KfW-40-Standard mit Bauteilen im Passivhausstandard. Die tragende Konstruktion besteht überwiegend aus Stahlbeton, das extensiv begrünte Flachdach ist großflächig mit Photovoltaikmodulen belegt. Das zurückspringende Technikgeschoss als Stahlleichtbau auf dem Dach, ist mit Sandwichelementen verkleidet und nimmt die Lüftungstechnik auf. Die Fassade wird als Klinkerfassade mit Pfosten-Riegel-Fenstern aus Holz-Aluminium und farbigen Glaselementen ausgeführt. Im Inneren sind zwei Hauptnutzungsbereiche vorgesehen: ein Kitabereich im Erdgeschoss für 2 Gruppen, mit dazugehörigen Nebenräumen, sowie Mensa, eine Ausgabeküche, Musikraum und ein multifunktional nutzbarer Raum. Im 1. OG sind der Schulbereich mit einem Jahrgangsclustern, sowie Lehrerbüros, Therapieraum und Bibliothek.
+Lot title [DEU]: Estricharbeiten - Neubauerweiterung Grundschule Deichhorst / Waldorfkindergarten
+
+Lot description [DEU]:
+Dämmung unter FB HZ Dämmung und Estrich Einbau Estrichtrocknung Verlegung der Dämmung unter der Fußbodenheizung im EG, Herstellen des Estrichs und Heizestrichs. Ausbildung von Sockel im Bereich der Technische Anlagen im 1. + 2. Obergeschoss. Überwachung der Estrichtrocknung.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862694-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – A 88-26 HHB Stollen Schnaizteich
+Notice title [ENG]: Germany – Reinforced-concrete work – A 88-26 HHB Stollen Schnaizteich
+Procedure title [DEU]: A 88-26 HHB Stollen Schnaizteich
+Buyer [DEU]: Zweckverband Herman-Hesse-Bahn c/o Landkreis Calw
+CPV: 45262310
+Place of performance (NUTS): DE12B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: a78e53e6-65e8-4c83-ac44-144f1e6bf9ce
+Official language: DEU
+
+Procedure description [DEU]:
+Baumaßnahme Stollen Schnaizteich (Felssicherung, Stahlbetonarbeiten)
+Lot title [DEU]: A 88-26 HHB Stollen Schnaizteich
+
+Lot description [DEU]:
+Erdarbeiten: 240 m³ Baugruben Aushub u. seitl. Zwischenlagern für Wiedereinbau 60 m³ Verfüllmaterial liefern 300 m³ Verfüllen Baugrube 25 m³ Liefern und Einbauen Tragschicht 50 m² Planum Bauzeitl. Baugrubensicherung (150 m²): 75 St / 300 lfdm Mikropfahl d= 90 mm, 4 m, Gewi 28 300 lfdm Zulage f. verrohrtes Bohren 300 lfdm Zulage f. Gewebestrumpf 30 m³ Spritzbeton (d=20 cm) 15 m³ Ausgleichsspritzbeton 1,0 to Mattenbewehrung (erd- u. luftseitig B500 Q335 A) 40 St Drainagebohrungen d= 30 mm durch Spritzbeton Ortbeton, bewehrt ca. 8 m³ Stahlbeton-Fertigteile C30/37, Bew.-grad 100 kg /m³ 144 St / 10,7 m³ / 25,7 to Stahlbau, S235, feuerverzinkt: 24 St biegesteife Rahmen HEB100 + Längsaussteifung: ca. 3,0 to

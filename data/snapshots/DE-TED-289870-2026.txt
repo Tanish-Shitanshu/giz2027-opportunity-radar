@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 289870-2026
+Notice type: can-standard
+Publication date: 2026-04-28+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Blechnerarbeiten-Flachdachabdichtung GS Buggingen
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Blechnerarbeiten-Flachdachabdichtung GS Buggingen
+Procedure title [DEU]: Blechnerarbeiten-Flachdachabdichtung GS Buggingen
+Buyer [DEU]: Gemeinde Buggingen
+Winner [DEU]: Gebrüder Rückert GmbH & Co.KG
+CPV: 45260000, 45261000
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Procedure identifier: 41abf7ed-5f07-4ea2-8ff2-b0b94cfcd345
+Official language: DEU
+
+Procedure description [DEU]:
+Blechnerarbeiten und Flachdachabdichtung
+Lot title [DEU]: Blechnerarbeiten-Flachdachabdichtung GS Buggingen
+
+Lot description [DEU]:
+Bei dem Bauvorhaben handelt es sich um die Sanierung und Erweiterung der Grundschule in der Gemeinde Buggingen. Der Bestand ist ein Massivbau mit einem Satteldach und hat 3 Geschosse, Untergeschoss, Erdgeschoss und Obergeschoss. Der Neubau wird direkt am Bestand angeschlossen sodass sich ein U-förmiger Baukörper ergibt. Der Neubau wird als zweigeschossiger Bau errichtet ohne Untergeschoss und das Dach wird als begrüntes Flachdach ausgeführt. Als erster Bauabschnitt wird der Neubau errichtet, der zweite Bauabschnitt ist die Sanierung des Bestandsbaus, wobei dieser sich in zwei weitere Bauabschnitte unterteilt. Der Erweiterungsbau ist als Massivbau mit Wärmedämm-Verbundsystem geplant. Das Gebäude wird mit einem Flachdach 0° (Stahlbeton 22 cm) und PS-Dachdämmung (i.M. 20 cm) versehen. Die Blechnerarbeiten sollen in Titanzink ausgeführt werden. Das Haus erhält eine Photovoltaikanlage und eine Lüftungsanlage mit Wärmerückgewinnung.

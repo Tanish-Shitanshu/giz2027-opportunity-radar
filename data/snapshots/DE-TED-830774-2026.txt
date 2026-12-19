@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 830774-2026
+Notice type: cn-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fernstraßen und Straßen – Ersatzneubau_Ohebrücke_BW154_BMP
+Notice title [ENG]: Germany – Construction work for highways, roads – Ersatzneubau_Ohebrücke_BW154_BMP
+Procedure title [DEU]: Ersatzneubau_Ohebrücke_BW154_BMP
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südbayern
+CPV: 45233100, 45233110, 45221119, 45221111, 45221110
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: f92dc7e1-2454-47da-8ec8-59ef63652bc7
+Official language: DEU
+
+Procedure description [DEU]:
+Bestehende 4-Feldbrücke abbrechen ca. 6.500 m3 Lagerflächen herstellen und zurückbauen ca. 30.000 m2 Erdarbeiten und Baugruben ca. 26.500 m3 Verbau herstellen und z. T. zurückbauen ca. 4.050 m2 Ortbetonpfähle herstellen ca. 1.370 m Stahlbeton ca. 3.950 m3 Spannbeton ca. 5.890 m3
+Lot title [DEU]: Ersatzneubau_Ohebrücke_BW154_BMP
+
+Lot description [DEU]:
+Ersatzneubau_Ohebrücke_BW154_BMP

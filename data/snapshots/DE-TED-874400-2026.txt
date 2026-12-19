@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 874400-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Brunnengründung Neubau Sport- und Festhalle Tennenbronn
+Notice title [ENG]: Germany – Construction work – Brunnengründung Neubau Sport- und Festhalle Tennenbronn
+Procedure title [DEU]: Brunnengründung Neubau Sport- und Festhalle Tennenbronn
+Buyer [DEU]: Große Kreisstadt Schramberg, Fachbereich Umwelt und Technik
+CPV: 45000000, 45200000, 45223220, 45262210
+Place of performance (NUTS): DE135
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: bfe79d71-782b-40ec-8f35-6cd64a638729
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Schramberg plant am Ortsrand von Tennenbronn eine neue Sport- und Festhalle, welche den Vereinen für diverse Veranstaltungen dienen soll. Hangseitig ist aufgrund der Geländehöhen ein Verbau sowie eine Drainage erforderlich. Die Gründung der Halle erfolgt über Streifenfundamente mit einzelnen Brunnengründungen. Hallengröße ca. 53 m x 30 m
+Lot title [DEU]: Brunnengründung Neubau Sport- und Festhalle Tennenbronn
+
+Lot description [DEU]:
+Bodenaushub für Brunnengründung. Brunnengründungen mit einem Durchmessern von 1,0 m ca. 450 lfm und einem Durchmesser von 1,2 m ca.110 lfm. Diese werden anschließend mit Ortbeton vergossen. Abbruch und Bodenaushub ist zu lagern und teilweise zu entsorgen.

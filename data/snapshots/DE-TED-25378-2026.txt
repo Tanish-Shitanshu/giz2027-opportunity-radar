@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 25378-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Notice title [ENG]: Germany – Building construction work – Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Procedure title [DEU]: Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Buyer [DEU]: Große Kreisstadt Deggendorf
+CPV: 45210000, 45000000, 45110000, 45262660
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: b52d1722-d61c-4bf1-9f20-e7759d751c40
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudebeschreibung:Rechteckiger Baukörper mit Vor- u. RücksprüngenLage sh. beiliegenden Lageplan bzw. BaustelleneinrichtungsplanGebäudeabmessung:Zwei Baukörper, durch den Abbruch des Turnhallenbereichs räumlich getrennt.Baukörper Ost:L/B ca. 21 m x 24,5 mHöhe ca. 15,20 mAnbau eingeschossig:L/B ca. 12,5 m x 13 mHöhe ca. 4,00 mBaukörper Nord:L/B ca. 21 m x 14 mHöhe ca. 15,20 mAnbau:L/B ca. 10,5m x 8 mHöhe ca. 15,20 mBaujahr 1970BauartMassivbau aus Stahlbeton,Wände, Treppen und Stützen in Beton,Aussen- und Innenwände in Mauerwerk teilweise mit GlasbausteinenAußenwände teilweise doppelschaligInnenwände teilweise aus GKB oder mit TrockenputzDachkonstruktion:- Flachdach , Bitumendach mit darunterliegender Bitumenabdichtung und Wärmedämmung, GasbetonplattenFenster- und Aussentüren:-Holz- und Metallfenster und -türenAbgehängte Decken:- Aus GK-Bauplatten teilweise als GK-Lochdecken und Metalldecken mit darüberliegenden InstallationenInnentüren:- Stahlzargen mit Holztürblatt- Alu-Glas-KonstruktionBodenbeläge:- Zement- und Gussasphaltestrich und Beläge aus PVC, Teppich und FliesenBefestigte Freiflächen:Asphaltbelag und Betonpflaster
+Lot title [DEU]: Schadstoffentsorgung Schulgebäude
+
+Lot description [DEU]:
+Entkernung und Schadstoffsanierung eines bestehenden Schulgebäudes-3050 m² Estrich mit Bodenbelag entfernen-2605 m² abgehängte Decken entfernen-Abbruch Flachdachkonstruktion mit 1200 m²-Ausbau von 140 St. Fenster-Abbruch von 200 m² leichten Trennwände-Demontage asbesthaltige Fassadenplatten 250 m²Vorhandenes Schadstoffspektrum: Asbest, KMF und PAK

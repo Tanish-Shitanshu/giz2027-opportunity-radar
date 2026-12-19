@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 863018-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Stahlkonstruktionen – Stahlbauarbeiten Aufkantungen BA2
+Notice title [ENG]: Germany – Structural steelworks – Stahlbauarbeiten Aufkantungen BA2
+Procedure title [DEU]: Stahlbauarbeiten Aufkantungen BA2
+Buyer [DEU]: Stadt Augsburg
+CPV: 45223210, 45262400, 45262670
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: 6d454347-a189-4dd7-8d25-72fac74dbdd6
+Official language: DEU
+
+Procedure description [DEU]:
+Tragende C-Profile aus stückverzinkten miteinander verschweißten Stahlblechen S235; als Aufkantung im Sockelbereich und als Befestigungsuntergrund im für bauseitige Pfosten-Riegel-Fassade; mit Maßen 180x415 und 180x520 mm (BxH); mit vertikalen Steifen im Regelraster 1.250 mm; auf bauseitiger Rohdecke aus Stahlbeton mit Bolzenankern verdübelt; mit Untergrundausgleich bis 20 mm; inkl. Werk- und Montageplanung nach eigenem Aufmaß vor Ort im Bestandsgebäude; auf Grundlage von Planung des Architekten und Vordimensionierung des Tragwerksplaners.
+Lot title [DEU]: Stahlbauarbeiten Aufkantungen BA2
+
+Lot description [DEU]:
+Tragende C-Profile aus stückverzinkten miteinander verschweißten Stahlblechen S235; als Aufkantung im Sockelbereich und als Befestigungsuntergrund im für bauseitige Pfosten-Riegel-Fassade; mit Maßen 180x415 und 180x520 mm (BxH); mit vertikalen Steifen im Regelraster 1.250 mm; auf bauseitiger Rohdecke aus Stahlbeton mit Bolzenankern verdübelt; mit Untergrundausgleich bis 20 mm; inkl. Werk- und Montageplanung nach eigenem Aufmaß vor Ort im Bestandsgebäude; auf Grundlage von Planung des Architekten und Vordimensionierung des Tragwerksplaners.

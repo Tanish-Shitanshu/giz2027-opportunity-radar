@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884721-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Estricharbeiten
+Notice title [ENG]: Germany – Screed works – Estricharbeiten
+Procedure title [DEU]: Estricharbeiten
+Buyer [DEU]: LA-Regio Kliniken gKU AdöR des Landkreises und der Stadt Landshut Standort Klinik Landshut-Mitte
+CPV: 45262320
+Place of performance (NUTS): DE221
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-15+01:00
+Procedure identifier: 8f17ad6f-e873-4b5c-b2fd-bb0fbe7a98b2
+Official language: DEU
+
+Procedure description [DEU]:
+Estricharbeiten
+Lot title [DEU]: Estricharbeiten
+
+Lot description [DEU]:
+Estricharbeiten

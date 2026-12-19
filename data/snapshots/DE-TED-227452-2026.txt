@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 227452-2026
+Notice type: cn-standard
+Publication date: 2026-04-02+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten - GBS Grundschule Getrud-Steinl-Straße 12
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten - GBS Grundschule Getrud-Steinl-Straße 12
+Procedure title [DEU]: Rohbauarbeiten - GBS Grundschule Getrud-Steinl-Straße 12
+Buyer [DEU]: Stadt Nürnberg vertreten durch WBG KOMMUNAL GmbH
+CPV: 45223220, 45262670
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-07+02:00
+Procedure identifier: c2177eaa-c943-4233-afed-73a5a7acf9e4
+Official language: DEU
+
+Procedure description [DEU]:
+1.330 m³ Einbau Bettungsschichten 2.275 m³ Lieferung Kies-Sand und Baugrubenhinterfüllung 1.250 to Betonstabstahl Bewehrung Stahlbeton 15 to Spanstahl Spannbetondecken 6.500 St Bewehrungs-Schraubanschlüsse 17.835 m² Schalung Stb-Wände/Stützen/brüstungen/Wandbauteile 13.895 m² Schalung StB- und Spannbetondecken 2.390 m³ Ortbeton Bodenplatte/Gründungsbauteile 2.375 m³ Ortbeton StB-Wände/Stützen/Brüstungen 2.950 m³ Ortbeton StB-Decken/Deckenbauteile 560 m³ Ortbeton Spannbetondecken 360 to Stahlverbund-Hauptträger 55 to Stahlverbund-Nebenträger 44 St Stahlverbrund-Rundstützen 60 St Stahlrundstützen 645 m² Halbferfertigteil-Element-Deckenplatte 11 St StB-Fertigteile Laubengang 23 St StB-Fertigteile Treppenläufe mit Einbauteile / therm. Trennung 2.295 m² Perimeterdämmung Bodenplatte 975 m² Abdichtung + Perimeterdämmung Kelleraussenwand 325 m² Abdichtung + Dämmung Deckenflächen unter Erdreich 125,0 m² KS-LR Mauerwerk UG 1.195 m² Dünnputz-/Spachtelarbeiten UG 1.725 m² Staubbindende Beschichtungen Technikräume
+Lot title [DEU]: Rohbauarbeiten - GBS Grundschule Getrud-Steinl-Straße 12
+
+Lot description [DEU]:
+1.330 m³ Einbau Bettungsschichten 2.275 m³ Lieferung Kies-Sand und Baugrubenhinterfüllung 1.250 to Betonstabstahl Bewehrung Stahlbeton 15 to Spanstahl Spannbetondecken 6.500 St Bewehrungs-Schraubanschlüsse 17.835 m² Schalung Stb-Wände/Stützen/brüstungen/Wandbauteile 13.895 m² Schalung StB- und Spannbetondecken 2.390 m³ Ortbeton Bodenplatte/Gründungsbauteile 2.375 m³ Ortbeton StB-Wände/Stützen/Brüstungen 2.950 m³ Ortbeton StB-Decken/Deckenbauteile 560 m³ Ortbeton Spannbetondecken 360 to Stahlverbund-Hauptträger 55 to Stahlverbund-Nebenträger 44 St Stahlverbrund-Rundstützen 60 St Stahlrundstützen 645 m² Halbferfertigteil-Element-Deckenplatte 11 St StB-Fertigteile Laubengang 23 St StB-Fertigteile Treppenläufe mit Einbauteile / therm. Trennung 2.295 m² Perimeterdämmung Bodenplatte 975 m² Abdichtung + Perimeterdämmung Kelleraussenwand 325 m² Abdichtung + Dämmung Deckenflächen unter Erdreich 125,0 m² KS-LR Mauerwerk UG 1.195 m² Dünnputz-/Spachtelarbeiten UG 1.725 m² Staubbindende Beschichtungen Technikräume

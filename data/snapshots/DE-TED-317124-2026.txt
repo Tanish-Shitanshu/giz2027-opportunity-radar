@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 317124-2026
+Notice type: cn-standard
+Publication date: 2026-05-08+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Dachabdichtungs- und Spenglerarbeiten
+Notice title [ENG]: Germany – Roof insulation work – Dachabdichtungs- und Spenglerarbeiten
+Procedure title [DEU]: Dachabdichtungs- und Spenglerarbeiten
+Buyer [DEU]: Chiemgau Invest
+CPV: 45261410
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-08+02:00
+Procedure identifier: e9733b6f-7c10-4c36-b455-a3412d33916d
+Official language: DEU
+
+Procedure description [DEU]:
+7.000m² Dachabdichtungarbeiten auf Flachdach als Warmdach, auf Stahlbeton oder geneigtem Trapezblech mit bituminöser Dampfsperre, EPS-Dämmung und FPO-Folienabdichtung. 1000m eloxierte Attikableche 8 Stck. Oberlichter 3 Stck. Flachdachausstiege 500m Fallrohr 250m ABS-Seilsicherungssystem
+Lot title [DEU]: Dachabdichtungs- und Spenglerarbeiten
+
+Lot description [DEU]:
+7.000m² Dachabdichtungarbeiten auf Flachdach als Warmdach, auf Stahlbeton oder geneigtem Trapezblech mit bituminöser Dampfsperre, EPS-Dämmung und FPO-Folienabdichtung. 1000m eloxierte Attikableche 8 Stck. Oberlichter 3 Stck. Flachdachausstiege 500m Fallrohr 250m ABS-Seilsicherungssystem

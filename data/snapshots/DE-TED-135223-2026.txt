@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 135223-2026
+Notice type: can-standard
+Publication date: 2026-02-26+01:00
+Notice title [DEU]: Deutschland – Bodenbelags- und Wandverkleidungsarbeiten – GAZ - Los 25 (Doppel- und Hohlraumboden)
+Notice title [ENG]: Germany – Floor and wall covering work – GAZ - Los 25 (Doppel- und Hohlraumboden)
+Procedure title [DEU]: GAZ - Los 25 (Doppel- und Hohlraumboden)
+Buyer [DEU]: Landkreis Vorpommern-Greifswald - Der Landrat
+Winner [DEU]: Lindner SE
+CPV: 45430000, 45000000, 45432100, 45432120, 45432130
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 260674.09 EUR
+Result value: 260674.09 EUR
+Procedure identifier: b08f90ba-bb26-444c-aa8e-005be9fb297f
+Official language: DEU
+
+Procedure description [DEU]:
+Doppel- und Hohlraumbodenarbeiten im Rahmen der Errichtung des Neubaus des Gefahrenabwehrzentrums des Landkreis Vorpommern-Greifswald am Standort Greifswald. (Details s. Leistungsbeschreibung).
+Lot title [DEU]: GAZ - Los 25 (Doppel- und Hohlraumboden)
+
+Lot description [DEU]:
+Es wird ein 3-geschossiges, rechteckiges Gebäude aus Stahlbeton errichtet. Das EG und das 1.OG erhalten eine kerngedämmte Fassade mit Verblendmauerwerk, das 2.OG erhält eine hinterlüftete Metallfassade. Das 2.OG kragt auf der Nordseite um ca. 2,5m aus. Das Dach besteht aus einem Flachdach auf dem Haustechnikgeräte verortet sind und einem Satteldach mit geringer Neigung unter 5 Grad. Beide Dächer sind mit PV-Modulen belegt und erhalten eine extensive Dachbegrünung. - BGF: ca. 4.550 qm - Gebäudeabmessung: ca. 62,5 m x 24,0 m

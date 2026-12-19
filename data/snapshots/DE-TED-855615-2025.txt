@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 855615-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau-, Erd- und Mauerarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbau-, Erd- und Mauerarbeiten
+Procedure title [DEU]: Rohbau-, Erd- und Mauerarbeiten
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+Winner [DEU]: W. Schmidt-Diehler GmbH
+CPV: 45223220, 45112000, 45262500
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 2160029.28 EUR
+Result value: 2160029.28 EUR
+Procedure identifier: b95e23b6-9a06-46da-b1e3-69c3e46f555d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau-, Erd- und Mauerarbeiten für eine Neubau-Schulerweiterung der Paul-Maar-Schule in Flörsheim am Main. Ausführung als Anbau an den Bestand.
+Lot title [DEU]: Rohbau-, Erd- und Mauerarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung; Erdarbeiten für Neubau-Erweiterung; Infrastrukturarbeiten werden vorab bauseits erstellt, d.h. Kanalarbeiten sind nur unter dem Gebäude und im gebäudenahen Anschlussbereich enthalten. Erstellung von Bauteilen in Stahlbeton und Mauerwerk.

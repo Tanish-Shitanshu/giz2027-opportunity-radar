@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 49215-2026
+Notice type: can-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KiTA Beindersheim - Los 05 - Sanitärarbeiten
+Notice title [ENG]: Germany – Construction work – KiTA Beindersheim - Los 05 - Sanitärarbeiten
+Procedure title [DEU]: KiTA Beindersheim - Los 05 - Sanitärarbeiten
+Buyer [DEU]: Verbandsgemeindeverwaltung Lambsheim-Heßheim Verwaltungsstelle Heßheim
+Winner [DEU]: Ronald Christ GmbH
+CPV: 45000000, 45332400
+Place of performance (NUTS): DEB3I
+Procedure type: open
+Contract nature: works
+Total value: 190729.47 EUR
+Result value: 190729.47 EUR
+Estimated value: 265815 EUR
+Procedure identifier: 495c6fe2-0223-4daf-91f7-49d75c30e15c
+Official language: DEU
+
+Procedure description [DEU]:
+Am Pfalzweg 2 in Beindersheim soll eine 6 - gruppige Kindertagesstätte (ein- und zweigeschossig, nicht unterkellert) für insgesamt 150 Kinder entstehen. Das komplette Gebäude ist als Holzkonstruktion mit Gründach geplant.Tragende Innenwände werden in Holzständerbauweise ausgeführt, nicht tragende Wände in Trockenbauweise. Die Zwischendecke wird als Brettstapeldecke ausgebildet, ebenso die Dachdecke. Die Bodenplatte mit 30 cm- Sockelaufkantung ist aus Stahlbeton. Auf eine Frostschürze kann mittels ausreichend hoher und drainierter Schotterschicht verzichtet werden. Der Laubengang, eine verzinkte - Stahlkonstruktion, wird von der Dachdecke abgehängt und ist zudem an der Zwischendecke befestigt. Jedem Gruppenraum ist ein Intensivraum sowie ein eigener Sanitärbereich zugeordnet. Über ein zentrales Treppenhaus erfolgt der Zugang zum Obergeschoss. Ein Plattformlift gewährleistet hier den barrierefreien Zugang. Über vorgeschaltete Schmutzschleusen bzw. direkte Ausgänge kann jede OG -Gruppe via Laubengang und zwei Außentreppen in das Außengelände gelangen.
+Lot title [DEU]: KiTA Beindersheim - Los 05 - Sanitärarbeiten
+
+Lot description [DEU]:
+Neubau einer sechsgruppigen KITA in Beindersheim Los 05 - Sanitärarbeiten - PP Abwasserrohr DN100, ca. 85 m - Feuerverzinktes Stahlrohr DN70, ca. 47 m - Edelstahl-Rohr 18 x 1,0 mm, DN15, ca. 110 m - Edelstahl-Rohr 22 x 1,2 mm, DN20, ca. 360 m - Edelstahl Pressfitting, Bogen 45°-90°, 22 mm, 175 Stück - Doppelwandscheibe 22 mm x R1/2 x 22 mm, 79 Stück - dezentraler Durchlauferhitzer 27 kW, 6 Stück - Einhebel-Waschtischarmatur, 42 Stück - Spiel- und Waschlandschaft, mit vier Waschplätzen, 6 Stück - Montagegestell mit UP-Spülkasten für Wand-WC, 25 Stück - Wickelkommode mit Waschbecken, 7 Stück - Strömungsteiler DN32 / DN20, 4 Stück - Trinkwasser Druckerhöhungsanlage

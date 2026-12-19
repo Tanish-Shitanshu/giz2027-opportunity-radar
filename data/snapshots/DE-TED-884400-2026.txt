@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884400-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Wasserinstallationsarbeiten – HS MW, Neubau-Bibliothek
+Notice title [ENG]: Germany – Water plumbing work – HS MW, Neubau-Bibliothek
+Procedure title [DEU]: HS MW, Neubau-Bibliothek
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: Berthold SHK GmbH
+CPV: 45332200
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Total value: 256076.43 EUR
+Result value: 256076.43 EUR
+Procedure identifier: 78ac1d1f-bf8d-48f7-b682-012291615555
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitär- und Feuerlöschtechnik
+Lot title [DEU]: HS MW, Neubau-Bibliothek
+
+Lot description [DEU]:
+- ca. 55 m Abwasserrohrleitung (PP) inkl Formstücke DN50 - DN100 - ca. 260 m Abwasserrohrleitung (SML) inkl. Formstücke DN50 - DN100 - ca. 195 m Regenwasserrohrleitung (SML) inkl. Formstücke und Dämmung DN80-DN150 - ca. 60 m Regenwasserrohrleitung (Stahl verzinkt) inkl. Formstücke und Dämmung DN40 - DN100 - ca. 47 Stk. Sanitäre Einrichtungsgegenstände (WC, WT, Urinal) - ca. 85 Stk. Amaturen und Zubehör - ca. 144 Stk. Sanitäres Zubehör - ca. 20 Stk. Warmwasserbereitung Durchlauferhitzer/Kleinspeicher 3,5 - 13,5kW - ca. 540 m Rohrleitung (nichtrostender Stahl) inkl. Formstücke DN12 - DN50, Pressfittingsystem - ca. 540 m Wärmedämmung aus Mineralwolle an Trinkwasserleitung

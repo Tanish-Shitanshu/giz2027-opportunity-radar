@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 467896-2026
+Notice type: can-standard
+Publication date: 2026-07-07+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Ersatzneubau der Sporthalle in Warberg in Süpplingen in der Samtgemende Nord-Elm - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Ersatzneubau der Sporthalle in Warberg in Süpplingen in der Samtgemende Nord-Elm - Rohbauarbeiten
+Procedure title [DEU]: Ersatzneubau der Sporthalle in Warberg in Süpplingen in der Samtgemende Nord-Elm - Rohbauarbeiten
+Buyer [DEU]: Samtgemeinde Nord-Elm
+Winner [DEU]: HPM-Hochbau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE917
+Procedure type: open
+Contract nature: works
+Total value: 2143557.91 EUR
+Result value: 2143557.91 EUR
+Estimated value: 2502537.97 EUR
+Procedure identifier: af5a0d12-fc2c-4c1f-bb61-bce6fee00b8c
+Official language: DEU
+
+Procedure description [DEU]:
+Die Samtgemeinde Nord-Elm beabsichtigt den Ersatzneubau einer Sporthalle in der Gemeinde Warberg.
+Lot title [DEU]: Ersatzneubau der Sporthalle in Warberg in Süpplingen in der Samtgemende Nord-Elm - Rohbauarbeiten
+
+Lot description [DEU]:
+Die Samtgemeinde Nord-Elm beabsichtigt den Ersatzneubau einer Sporthalle in der Gemeinde Warberg.

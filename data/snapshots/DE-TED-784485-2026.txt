@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 784485-2026
+Notice type: can-standard
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Installation von Lüftungs- und Klimaanlagen – Neubau Carl-Orff-Schule und Medienzentrum - Lüftungsarbeiten
+Notice title [ENG]: Germany – Ventilation and air-conditioning installation work – Neubau Carl-Orff-Schule und Medienzentrum - Lüftungsarbeiten
+Procedure title [DEU]: Neubau Carl-Orff-Schule und Medienzentrum - Lüftungsarbeiten
+Buyer [DEU]: Landkreis Emsland
+Winner [DEU]: Nieters Haustechnik GmbH
+CPV: 45331200, 45331210
+Place of performance (NUTS): DE949
+Procedure type: open
+Contract nature: works
+Total value: 488768.02 EUR
+Result value: 488768.02 EUR
+Procedure identifier: 1db1a012-a2cb-4795-bc69-e53c7c895e65
+Official language: DEU
+
+Procedure description [DEU]:
+Lüftungsarbeiten
+Lot title [DEU]: Neubau Carl-Orff-Schule und Medienzentrum - Lüftungsarbeiten
+
+Lot description [DEU]:
+Der Neubau der Carl-Orff-Schule, inklusive des Medienzentrums auf dem Grundstück der ehemaligen Pestalozzischule, entwickelt sich als möglichst kompaktes Gebäude über zwei Geschosse. Als Beitrag zur Klimagerechtigkeit wird das Gebäude als Holz-Hybridbau erstellt. Die Abmessungen des Baukörpers lassen eine kompakte, tageslichtoptimierte Bauweise sowie für einen Holzskelettbau optimierte Tragwerksdimensionen erwarten. Die Gründung erfolgt als Flachgründung auf einer Stahlbeton-Bodenplatte. Die beiden Treppenhauskerne sowie der Aufzugsschacht werden ebenfalls in Stahlbeton ausgeführt. Die sonstigen Innenwände werden weitestgehend in Holzrahmen- bzw. Holzmassivbauweise erstellt. Dabei ermöglicht die Konstruktionsweise einen höchst flexiblen und umnutzungsfähigen Innenausbau mit leichten Trennwänden. Die Decke über EG wird aus schalltechnischen Gründen als Holz-Beton-Verbunddecke ausgeführt, über dem OG bleibt die Balkenlage der Holzbinderdecke in weiten Teilen sichtbar. Die Lagerung der Decken erfolgt punktuell durch Stützen sowie stellenweise tragende Massivholzwände aus Brettsperrholz. Die seriele Vorfertigung ganzer Wandelemente garantiert die bauliche Qualität und reduziert Montagezeiten vor Ort. Der Zugang zur Baustelle erfolgt über die Beckstraße, wobei die Verkehrssicherung zu beachten ist. Vor Beginn der Arbeiten sind ausführende Unternehmen und Zulieferer ausdrücklich vom Auftragnehmer einzuweisen. Gebäudeeckdaten: Brutto-Grundfläche nach DIN 277: 2.993 m2 Netto-Raumflächen nach DIN 277: 2.653 m2 Umbauter Raum gem. DIN 277: 13.252 m3 Gebäudeklasse: 3 Fundamente/Sohle/Decken: Stahlbeton Dachflächen: Flachdächer mit Dämmung und Abklebung. Begrünung und PV-Anlage ca. 400 m2 auf den Dachflächen Die in diesem Verfahren vorgesehenen Ver­pflichtungen dienen der Umsetzung eines Neubau­vorhabens, für das eine Förderung über das Programm "Klima­freundlicher Neubau - Kommunen" (498, 499) des Bundes­inisteriums für Wohnen, Stadt­entwicklung und Bau­wesen (BMWSB) bei der KfW bewilligt ist. Lüftungsarbeiten - 3 Lüftungsgeräte Klassenräume - Brandschutzklappen - Kulissenschalldämpfer - Deckendralldurchlässe - Teilklimaanlage - Kernbohrungen

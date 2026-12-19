@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 147327-2026
+Notice type: can-standard
+Publication date: 2026-03-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bauleistung Brückenbau Bw 42
+Notice title [ENG]: Germany – Construction work – Bauleistung Brückenbau Bw 42
+Procedure title [DEU]: Bauleistung Brückenbau Bw 42
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Nord
+Winner [DEU]: Fritz Spieker GmbH & Co. KG
+CPV: 45000000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Procedure identifier: c74a8e02-abe3-4117-b984-f3b04809c965
+Official language: DEU
+
+Procedure description [DEU]:
+A-07532-00 V1 A1, EB Pölitz, BW 22285120, beide FR, Bauleistung Brückenbau Bw 42
+Lot title [DEU]: Bauleistung Brückenbau Bw 42
+
+Lot description [DEU]:
+Bauleistung Brückenbau Bw 42

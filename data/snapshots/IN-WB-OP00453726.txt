@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00453726
+Notice type: Contract Award
+Notice date: 25-Jun-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNSHORE-514392-CW-RFB
+Bid description: Construction of Turtle Conservation and Rehabilitation Centre at Guindy, Chennai, Tamil Nadu.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600; IBRD-98610
+Bid/Contract Reference No:IN-TNSHORE-514392-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of Sea Turtle Conservation Centre at Guindy, Chennai, Tamil Nadu
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/01/06
+Duration of Contract
+15 Month(s)
+Awarded Bidder(s):
+M/S. P&C PROJECTS (P) LTD., (1062645)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 126384276.42
+Signed Contract price
+INR 107105319.00
+[REDACTED]

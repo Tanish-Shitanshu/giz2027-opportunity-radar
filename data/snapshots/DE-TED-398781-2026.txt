@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 398781-2026
+Notice type: can-standard
+Publication date: 2026-06-10+02:00
+Notice title [DEU]: Deutschland – Bautischlerarbeiten – Um- und Neubau Rathaus Grefrath - Holz-Aluminium-Fensterelemente
+Notice title [ENG]: Germany – Joinery work – Um- und Neubau Rathaus Grefrath - Holz-Aluminium-Fensterelemente
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Holz-Aluminium-Fensterelemente
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: Krebbers GmbH & Co. KG
+CPV: 45421000, 45421100, 45421110, 45421130
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Total value: 513963.9 EUR
+Result value: 513963.9 EUR
+Procedure identifier: bea41169-2d06-4ca2-9c5f-95914f12bef9
+Official language: DEU
+
+Procedure description [DEU]:
+Holz-Aluminium-Fensterelemente
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Holz-Aluminium-Fensterelemente
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Alt-bestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbin-dungsbaus an den bestehenden Altbau an. Der Neubau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Hauptleistungen: - Holz-Aluminium-Fenster (Nord-, Ost- + Westfassade) mit Metallgitter-Absturzischerung - Holz-Aluminium-Fensterwand-Anlagen (Südfassade) - Holz-Aluminium-Pfosten-Riegel-Fassade Haupteingang EG (Südfassade) - Sonnenschutz-Markisen (Südfassade) - insgesamt: 100 Elemente

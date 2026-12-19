@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 818614-2026
+Notice type: cn-standard
+Publication date: 2026-11-25+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen – Maurer- und Stahlbetonarbeiten, Erdarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to leisure, sports, culture, lodging and restaurants – Maurer- und Stahlbetonarbeiten, Erdarbeiten
+Procedure title [DEU]: Maurer- und Stahlbetonarbeiten, Erdarbeiten
+Buyer [DEU]: Land Berlin vertreten durch Bezirksamt Lichtenberg von Berlin
+CPV: 45212000, 45260000, 45262500, 45112420, 45320000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-27+01:00
+Procedure identifier: dafaf9a2-6a8e-4b67-b07c-67f48ed1b5a0
+Official language: DEU
+
+Procedure description [DEU]:
+Maurer- und Stahlbetonarbeiten, Erdarbeiten, Stahlbau, Konstruktive Abbrucharbeiten, Mauerwerkabdichtung mit Kellerdämmung ca. 140m³ Erstellen von Stahlbeton- und Fertigteildecken, sowie Fundamente und Ortbetontreppen mit ca. 8500 Kg Bewehrungsarbeiten, ca. 75 m³ Erstellen von Mauerwerkswänden mit Putzarbeiten, ca. 60 m³ konstruktive Abbrucharbeiten von Öffnungen in Decken und Wänden, ca. 2500 t Transport und Entsorgung von Bauschutt, ca. 1150 m³ Aushub und Verfüllarbeiten, ca. 450 m² Dämm- und Abdichtungsarbeiten von Kellerwänden, ca.55 St Montage von Stahlprofilen
+Lot title [DEU]: Maurer- und Stahlbetonarbeiten, Erdarbeiten
+
+Lot description [DEU]:
+Maurer- und Stahlbetonarbeiten, Erdarbeiten, Stahlbau, Konstruktive Abbrucharbeiten, Mauerwerkabdichtung mit Kellerdämmung

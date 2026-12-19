@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 57091-2026
+Notice type: cn-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Schulzentrum Geretsried: (1) Generalsanierung - Malerarbeiten BA 6 + BA 8
+Notice title [ENG]: Germany – Painting work – Schulzentrum Geretsried: (1) Generalsanierung - Malerarbeiten BA 6 + BA 8
+Procedure title [DEU]: Schulzentrum Geretsried: (1) Generalsanierung - Malerarbeiten BA 6 + BA 8
+Buyer [DEU]: Landratsamt Bad Tölz - Wolfratshausen
+CPV: 45442100, 45442110, 45214200
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: 9cc9de9b-090e-4ae0-81bf-15a9fa28af85
+Official language: DEU
+
+Procedure description [DEU]:
+Im Wesentlichen sind folgende Leistungen zu erbringen: BA 6: - Spachtelarbeiten auf Wand Beton, GK, Putz ca. 1.150 m² - Wandbeschichtungen auf Beton auch Bestand ca. 370 m² - Wandbeschichtungen auf GK auch Bestand ca. 800 m² - Wandbeschichtungen auf Putz auch Bestand ca. 320 m² - Deckenbeschichtungen auf GK auch Akustik ca. 1.950 m² - Whiteboard-Tapeten ca. 130 m² BA 8: - Spachtelarbeiten auf Beton, GK Putz ca. 550 m² - Wandbeschichtungen auf Beton auch Bestand ca. 670 m² - Wandbeschichtungen auf GK auch Bestand ca. 700 m² - Wandbeschichtungen auf Putz auch Bestand ca. 1.100 m² - Beschichtung Stahlbetonbinder Seiten- und Unterflächen ca. 350 m² - Deckenbeschichtungen auf GK auch Akustik und Feuchtraum ca. 800 m² - Deckenbeschichtungen auf Stahlbeton ca. 350 m² - Deckenbeschichtungen auf Rippendecken ca. 300 m²;
+Lot title [DEU]: Schulzentrum Geretsried: (1) Generalsanierung - Malerarbeiten BA 6 + BA 8
+
+Lot description [DEU]:
+Im Wesentlichen sind folgende Leistungen zu erbringen: BA 6: - Spachtelarbeiten auf Wand Beton, GK, Putz ca. 1.150 m² - Wandbeschichtungen auf Beton auch Bestand ca. 370 m² - Wandbeschichtungen auf GK auch Bestand ca. 800 m² - Wandbeschichtungen auf Putz auch Bestand ca. 320 m² - Deckenbeschichtungen auf GK auch Akustik ca. 1.950 m² - Whiteboard-Tapeten ca. 130 m² BA 8: - Spachtelarbeiten auf Beton, GK Putz ca. 550 m² - Wandbeschichtungen auf Beton auch Bestand ca. 670 m² - Wandbeschichtungen auf GK auch Bestand ca. 700 m² - Wandbeschichtungen auf Putz auch Bestand ca. 1.100 m² - Beschichtung Stahlbetonbinder Seiten- und Unterflächen ca. 350 m² - Deckenbeschichtungen auf GK auch Akustik und Feuchtraum ca. 800 m² - Deckenbeschichtungen auf Stahlbeton ca. 350 m² - Deckenbeschichtungen auf Rippendecken ca. 300 m²;

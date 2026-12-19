@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 273456-2026
+Notice type: can-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – Schüchtermann-Klinik, Neubau Kardiologie, Fliesenarbeiten
+Notice title [ENG]: Germany – Tiling work – Schüchtermann-Klinik, Neubau Kardiologie, Fliesenarbeiten
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Fliesenarbeiten
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: PAM GmbH & Co.KG
+CPV: 45431000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 261578.99 EUR
+Result value: 261578.99 EUR
+Procedure identifier: 0756a6c0-c4b2-4d62-ba40-2440d59b2646
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage verbaut. Zwischen den Fenstern sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Fliesenarbeiten
+
+Lot description [DEU]:
+Es handelt sich um Fliesenarbeiten. Dazu gehören im Wesentlichen folgende Leistungen: - 1.500 m2 Wandfliesen 30/60 cm - 430 m2 Bodenfliesen 10/10 cm - 670 m Hohlkehlsockelfliesen - 100 m2 Bodenfliesen TRH 60/60 cm - 250 m Tritt- und Setzstufen - 140 m Kontraststreifen

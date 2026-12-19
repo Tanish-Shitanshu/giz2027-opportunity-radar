@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 389413-2026
+Notice type: cn-standard
+Publication date: 2026-06-08+02:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+Notice title [ENG]: Germany – Excavating and earthmoving work – Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+Procedure title [DEU]: Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45112000, 45262300, 45262500, 45422000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-12+02:00
+Procedure identifier: adcb7a39-454a-4de2-8ffb-c7c6059b8ca0
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau
+Lot title [DEU]: Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+
+Lot description [DEU]:
+01 WASSERHALTUNGSARBEITEN 1 Pschl. Offene Wasserhaltung (ATV DIN 18305) Einrichten Vorhalten Betreiben Beräumen 7T 02 ERDARBEITEN 4.000 m² Oberboden abtragen laden fördern lagern BG1 OH Abtrag-H bis 10cm 9.600 m³ Boden Baugrube lösen lagern geböschte Wände T bis 2,5m SU OH SE_BM-0 650 m Bodenhindernis abbrechen Rohr Faserzement, PP, DN150-400 und Kabel 7.000 m² Bodenaustausch FSS Bk32 DPr1 0/45 D 20cm, inkl. Geotextil Vliesstoff 4.400 m³ Arbeitsraum verfüllen mit Gerät Einbau-H bis 2,5m Boden gelagert GU OH SE 1.700 m³ Boden Graben Ver-Entsorgungsltg lösen lagern verfüllen B 0,80-1,20m T bis 2,5m SE 550 m³ Flüssigboden Vor-Ort-Herstellung 7.400 t Boden AVV170504 nicht schadstoffbelastet EBV 2023 BM-0 Sand verwerten 800 t AVV170504 schadstoffbelastet EBV 2023 BM-F3 entsorgen in Verwertungsanlage 03 MAUERARBEITEN 320 m² Mauerwerk Innenwand KS-R P SFK20 RDK2,2 D 17,5cm Dünnbettm. 60 m² Mauerwerk Innenwand Porenbeton-Planstein SFK2 RDK0,35 D 36cm Dünnbettm. 04 BETONARBEITEN 6.500 m² Ortbeton Sauberkeitsschicht Bodenplatte unbewehrt C12/15 D 5-10cm 514 m³ Ortbeton Stahlbeton C30/37 XC2 4610 m² Ortbeton Bodenpl. Stahlbeton C30/37 XC2 3105 m² Ortbeton Innenwand Stahlbeton C25/30 XC1 in verschiedenen Dicken 102 m Ortbeton Unterzug Stahlbeton C30/37 XC1 B 25 cm H bis 105 cm 1.885 m² Ortbeton Deckenpl. Stahlbeton C30/37 XC3 74 St FT Kanal-Deckel Elementbauweise C30/37 XC2 D 20cm, L/B 1,74-2,02 x 1,20 m 46 St FT-Stützen mit Einzelfundament StB. C40/50 XC1-XC2 SB2, H 9,30-14,30 m 39 St FT-Streifenfundament T- L-förmig C25/30 XC2, L/D/H 2-6 m / 0,15 m / 0,8-1,3 m 530 t Betonstabstahl B500A alle Durchm. 05 ABDICHTUNGSARBEITEN 1.870 m² Perimeterdämmung PS-Hartschaum XPS 0,036W/(mK) D 140mm 2.110 m² Abdichtung W1.1-E einlagig Polymerbitumen-Schweißbahn PYE-PV200S5 BA 06 ZIMMER- UND HOLZBAUARBEITEN 13 St Hallenhauptbinder BSH Fichte/Tanne R30 GL28c B 28cm H 198cm L 23-25m 12 St Hallenhauptbinder BSH Fichte/Tanne R30 GL28c B 22cm H 106cm L 12m 07 BLITZSCHUTZ-, ÜBERSPANNUNGSSCHUTZ- UND ERDUNGSANLAGEN_[ELT] 2.100 m Erdung Ringerder Stahl niro Rd10 08 GAS-, WASSER- UND ENTWÄSSERUNGSANLAGEN INNERHALB VON GEBÄUDEN_[HLSK] 450 m Abwasserkanal PP-MD 1 St Stahlschornstein H bis 17m einzügig Stahl niro freistehend 09 ELEKTRO-, SICHERHEITS- UND INFORMATIONSTECHNISCHE ANLAGEN 22 St Doppel-Dichtpackung 1x4 mit Anspachtelflansch 250-300mm 140 m Kabelschutzrohrverbund und Manschette lief./verl.

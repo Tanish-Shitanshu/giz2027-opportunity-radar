@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 295166-2026
+Notice type: can-standard
+Publication date: 2026-04-29+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Putz- und Stuckarbeiten GS Buggingen
+Notice title [ENG]: Germany – Plastering work – Putz- und Stuckarbeiten GS Buggingen
+Procedure title [DEU]: Putz- und Stuckarbeiten GS Buggingen
+Buyer [DEU]: Gemeinde Buggingen
+Winner [DEU]: B. Sope GmbH
+CPV: 45410000, 45321000
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Procedure identifier: 8ed0c5b1-2fc0-43c9-9edc-e1350ffcab03
+Official language: DEU
+
+Procedure description [DEU]:
+Putz WDVS Innenputz
+Lot title [DEU]: Putz- und Stuckarbeiten GS Buggingen
+
+Lot description [DEU]:
+Bei diesem Bauvorhaben handelt es sich um die Sanierung und Erweiterung der Grundschule in 79246 Buggingen. Auf einem zum Teil aufgefüllten Hang-Grundstück neben der bestehenden Schule soll der nicht unterkellerte 2-geschossige Schulanbau mit den dazugehörenden Freiflächen und einem neuen Innenhof entstehen. Die Schule erhält in dem L-förmigen Erweiterungsbau im EG mehrere neue Betreuungsräume, eine Mensa mit Küche und Lager und zusätzliche Sanitärräume. Im OG sind vier neue Klassenräume sowie eine Technik- und Lüftungszentrale vorgesehen. Der Erweiterungsbau ist als Massivbau (Ortbetonwände 20 cm) mit Wärmedämm-Verbundsystem (MW 16 cm) geplant. Das Gebäude wird mit einem Flachdach 0° (Stahlbeton 22cm) und PS-Dachdämmung (i.M. 20 cm) versehen. Die Blechnerarbeiten sollen in Titanzink ausgeführt werden. Das Haus erhält eine Photovoltaikanlage und eine Lüftungsanlage mit Wärmerückgewinnung. Die Innen- und Außenwände werden zum großen Teil verputzt und mit Farbe beschichtet. Die Fenster und Jalousien sind in Aluminium vorgesehen. Im gesamten Gebäude werden, außer im Technikbereich, abgehängte Akustikdecken eingeplant.

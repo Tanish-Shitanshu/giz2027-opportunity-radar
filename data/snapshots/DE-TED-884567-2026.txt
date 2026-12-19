@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884567-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for swimming pool – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Rohbauarbeiten
+CPV: 45212212, 45210000, 45223500, 45223220
+Place of performance (NUTS): DE922
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: 0efe5c4c-4010-466f-987d-f3b9424303cf
+Official language: DEU
+
+Procedure description [DEU]:
+Der BH, die Stadtwerke EVB Huntetal Freizeit GmbH, beabsichtig auf dem Gelände des aktuellen Freibades ein neues Kombibad zu errichten. Der künftige Neubau besteht aus einem WU-Stb.-Keller sowie einer Massiven Bauweise aus Stb.- und Mauerwerkswänden. Als Äußere Vorsatzschale wird teilweise ein Verblendmauerwerk vorgesehen und teilweise eine vorgehängte Fassade. Des weiteren gibt es eine Freibadumkleide so wie Edelstahlaussenbecken die mit entsprechenden Stb.-Fundamenten zu fixieren sind. Die Verlegung von Grundleitungen unterhalb der Sohlplatten sowie im angrenzenden Baukörperbereich samt Schächten gilt es hier ebenfalls mit zu erstellen.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Ca. 1.200 cbm Erdreich bewegen in Form von Rohrgrabenaushub sowie Vorbereitungen für Baustraßenerstellungen. 7 Betonschächte für Regen und Schmutzwasser Ca. 350 lfdm Verrohrungen PVC in verschiedenen Dimensionen neben dem Gebäude Ca. 960 lfdm Verrohrungen PVC in unterschiedlichen Dimensionen unterhalb Sohlplatten Ca. 2.800qm Stb.-Sohlplatten in unterschiedlichen Stärken Ca. 1.700qm Stb.-Decken in unterschiedlichen Dimensionen Ca. 3.500qm Stb.-Wände in allen Ebenen und unterschiedlichen Wandstärken Ca. 1.600qm KS-Mauerwerk in allen Ebenen und unterschiedlichen Wandstärken Ca. 720qm Verblendmauerwerk samt zugehörigen Konsolabfangungen

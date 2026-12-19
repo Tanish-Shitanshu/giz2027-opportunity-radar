@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883396-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – STKR - Neubau Grundschule mit Zweifachturnhalle und Kinderhaus - Vorabmaßnahmen
+Notice title [ENG]: Germany – Excavating and earthmoving work – STKR - Neubau Grundschule mit Zweifachturnhalle und Kinderhaus - Vorabmaßnahmen
+Procedure title [DEU]: STKR - Neubau Grundschule mit Zweifachturnhalle und Kinderhaus - Vorabmaßnahmen
+Buyer [DEU]: Stadt Roding
+CPV: 45112000, 45112500
+Place of performance (NUTS): DE235
+Procedure type: open
+Contract nature: works
+Total value: 1222289 EUR
+Estimated value: 1222289 EUR
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: e8de5733-18f3-4d5f-9501-d7c75d7dd28e
+Official language: DEU
+
+Procedure description [DEU]:
+Vorabmaßnahmen - Erd- und Erschließungsarbeiten
+Lot title [DEU]: STKR - Neubau Grundschule mit Zweifachturnhalle und Kinderhaus - Vorabmaßnahmen
+
+Lot description [DEU]:
+Neubau einer 3-zügigen Grundschule, mit SFZ und SVE, einer 2-Fach Turnhalle und einem 3 gruppigen Kinderhaus Abmessung Schulgebäude gesamt: ca. 52,10 x 49,10 m Abmessung Zweifeld-Sporthalle: ca. 43,38 x 40,25 m Abmessung Kinderhaus: ca. 14,60 x 33,94 m Stahlbetonbauweise Oberboden abtragen/befördern: ca. 3100 m³ Homogenbereich abtragen/befördern: ca. 3.100 m³ Humose Deckschicht abtragen/befördern: ca. 4650 m³ Geländeabtrag: ca. 15500 m³ Baugrube ausheben/befördern: ca. 15500 m³ Herstellen Ausgleichsschicht: ca. 2600 m³ Herstellen Frostschutz: ca. 850 m³ Grundleitungen: Abwasser- und Regenwasserleitungen DN 100-DN 630, 1500 m Revisionsschacht aus Beton-/Stahlbetonfertigteilen DN 1000, 1,5 m bis 5,5 m, 41 St. Schachtaushub 1.878 m³ Stromanlagen: Kabelschutzrohr 345 m Kabelgräben 141 m

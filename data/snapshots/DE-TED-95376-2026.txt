@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 95376-2026
+Notice type: can-standard
+Publication date: 2026-02-10+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW D/Wuppertal(WE2477)/Justizzentrum Wuppertal/Rohbauarbeiten 065-25-00268
+Notice title [ENG]: Germany – Structural shell work – BLB NRW D/Wuppertal(WE2477)/Justizzentrum Wuppertal/Rohbauarbeiten 065-25-00268
+Procedure title [DEU]: BLB NRW D/Wuppertal(WE2477)/Justizzentrum Wuppertal/Rohbauarbeiten 065-25-00268
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Düsseldorf
+Winner [DEU]: A.Otto&Sohn GmbH. & CO KG
+CPV: 45223220
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Total value: 32494.29 EUR
+Result value: 32494.29 EUR
+Procedure identifier: 4fdcaf09-33c1-4750-acd5-cfa79668811a
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: BLB NRW D/Wuppertal(WE2477)/Justizzentrum Wuppertal/Rohbauarbeiten 065-25-00268
+
+Lot description [DEU]:
+Lieferung und Einbau von 3 Stk Stahlträgern IPE 330 und 1 Stk Stahlträger HEA 240A, 15m2 Porenbetonwand /Brandwand erstellen einschl. Maueranschluss, 1 m3 Stahlbetonrähm aus Ortbeton einschl. Schalung und Bewehrung, Erstellen von Mauerwerksöffnungen und Auflagertaschen, 0,1 m3 Stahlbetonsturz erstellen einschl. Schalung und Bewehrung, 76 Stk Mauerwerkstützen abbrechen, 76 Stk Mauerwerksstützen erstellen

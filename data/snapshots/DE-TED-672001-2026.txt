@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 672001-2026
+Notice type: cn-standard
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Bau von Sporthallen – Hans-Quick-Schule, Bickenbach -Neubau Sporthalle-
+Notice title [ENG]: Germany – Sports hall construction work – Hans-Quick-Schule, Bickenbach -Neubau Sporthalle-
+Procedure title [DEU]: Hans-Quick-Schule, Bickenbach -Neubau Sporthalle-
+Buyer [DEU]: Eigenbetrieb Da-Di-Werk, Gebäudemanagement
+CPV: 45212225, 45110000, 45100000, 45111100, 45262660
+Place of performance (NUTS): DE716
+Procedure type: open
+Contract nature: works
+Total value: 4201680 EUR
+Estimated value: 4201680 EUR
+Tender deadline: 2026-11-02+01:00
+Procedure identifier: 5cafd040-9e37-4b6b-b2aa-f2a1e9b1c686
+Official language: DEU
+
+Procedure description [DEU]:
+Schadstoffsanierung und Abriss Turnhalle
+Lot title [DEU]: Schadstoffsanierung und Abriss Turnhalle
+
+Lot description [DEU]:
+Schadstoffsanierung und Komplett-Abriss einer Turnhalle, Baujahr ca. 1981, Gebäudeabmessungen ca. 33 m x 28 m (maximale Abmessungen), Gebäudehöhe Hallendach ca. 7,00, Gebäudehöhe Nebenraumtrakt ca. 4 m, Gebäudeeinbindung ca. 1 m in den Untergrund, Stahlskelettbauweise mit Mauerausfachung, Stahlbetonbodenplatte, Streifenfundamente, Köcherfundamente, Flachdach Trapezblech mit innenliegender KMF-Dämmung und außenliegender XPS-Dämmung und EPDM-Dachabdichtungsbahnen, Innenwände Kalksandstein-Mauerwerk, Außenwände Stahlbeton und Kalksandstein-Mauerwerk. U. a. wurden folgende Schadstoffverwendungen (in allen Gebäudeteilen) angetroffen: - Asbesthaltige Flach-/ Flanschdichtungen an Rohrleitungen, Türausfachungen, Brandschutz- und rauchdichte Türen, Rippenheizkörper mit aufgrund des Alters als asbesthaltig einzustufenden Dichtungen in technischen Anlagen, Brandschutzklappen, Flach-/ Flanschdichtungen, Bauteilfugen, etc. - KMF-haltige Dämmung an Rohrisolierungen z.B. unter Blech-, Papp-, Hartmantel und Alukaschierungen, sowie als Abhangdecken Platten, als Dämmplatten in Holzschwingböden, Holzverkleidung, Fassadenverkleidung, Leichtbauwänden, Brandschutztüren, Gebäudetechnik, etc. - Kohlenteer- und teerhaltige Produkte potentiell als teerhaltiger Anstrich an Abwasserrohren, Abdichtungen/Beschichtungen an erdeingreifenden Bauteilen - PCB-enthaltende Transformatoren/ Kondensatoren in Langfeldleuchten, sonstige technischen Anlagen - Quecksilberhaltige Leuchtstoffröhren/ Leuchtmittel - Schwermetallhaltige Beschichtungen/Anstriche an Metallstützen - Behandelte Hölzer, Altholz AIV

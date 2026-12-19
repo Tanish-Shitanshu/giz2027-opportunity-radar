@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 863134-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Erweiterter Rohbau TK, CVK_Infra Süd - 3012.1
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Erweiterter Rohbau TK, CVK_Infra Süd - 3012.1
+Procedure title [DEU]: Erweiterter Rohbau TK, CVK_Infra Süd - 3012.1
+Buyer [DEU]: Charité - Universitätsmedizin Berlin
+CPV: 45200000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: 9cf1a185-19bd-4a6f-8f3a-68729eaa1468
+Official language: DEU
+
+Procedure description [DEU]:
+Die Charité – Universitätsmedizin Berlin, Campus Virchow-Klinikum (CVK), Augustenburger Platz 1, 13353 Berlin schreibt die LBM Erneuerung der Infrastruktur Süd | 51-0137 aus. Gegenstand der ausgeschriebenen Leistungen ist der Erweiterte Rohbau für den Neubau Infrastruktur Süd. Mit dem Projekt „Erneuerung der Infrastruktur Süd, CVK“ soll die Elektroversorgung (Notstrom) des südlichen Entwicklungsabschnitts des Campus Virchow-Klinikum erschlossen werden. Des Weiteren verbessert die Charité die Versorgung des Campus Virchow Klinikum mit den Medien Kälte und Wärme und baut die Daten- und Telekommunikationsinfrastruktur aus. Mit der Umsetzung der Landesbaumaßnahme „Erneuerung der Infrastruktur Süd, CVK“ wird der südwestliche Campusbereich erschlossen und gleichzeitig mit dem neu entstehenden Gebäude „Technischer Knotenpunkt“ ein wichtiger Baustein für die Campusversorgung errichtet. Im Rahmen der Landesbaumaßnahme werden im südwestlichen Bereich des Campus Virchow Klinikum folgende Medien in die vorhandene Campus Infrastruktur eingebunden und zukunftsfähig erweitert: - Abwasser- und Wasseranlagen, - Wärmeversorgungsanlagen, - Kälteversorgungsanlagen, - Starkstromanlagen, - Fernmelde- und informationstechnische Anlagen. Nach Umsetzung der Maßnahme wird neben der technischen Erschließung auch die logistische Erschließung des südlichen Campus den Bedürfnissen der modernen medizinischen Versorgung am Campus Virchow Klinikum entsprechen. Die Ausführung erfolgt unter Aufrechterhaltung des Krankenhausbetriebes. Es bestehen gesonderte Anforderungen nach dem Berliner Ausschreibungs- und Vergabegesetz (BerlAVG), siehe Vergabeunterlagen. Nähere Informationen können den auf der Vergabeplattform der Charité (https://vergabeplattform.charite.de) zur Verfügung gestellten Unterlagen entnommen werden.
+Lot title [DEU]: Erweiterter Rohbau TK, CVK_Infra Süd - 3012.1
+
+Lot description [DEU]:
+Die Charité – Universitätsmedizin Berlin, Campus Virchow-Klinikum (CVK), Augustenburger Platz 1, 13353 Berlin schreibt die LBM Erneuerung der Infrastruktur Süd | 51-0137 aus. Gegenstand der ausgeschriebenen Leistungen ist der Erweiterte Rohbau für den Neubau Infrastruktur Süd. Mit dem Projekt „Erneuerung der Infrastruktur Süd, CVK“ soll die Elektroversorgung (Notstrom) des südlichen Entwicklungsabschnitts des Campus Virchow-Klinikum erschlossen werden. Des Weiteren verbessert die Charité die Versorgung des Campus Virchow Klinikum mit den Medien Kälte und Wärme und baut die Daten- und Telekommunikationsinfrastruktur aus. Mit der Umsetzung der Landesbaumaßnahme „Erneuerung der Infrastruktur Süd, CVK“ wird der südwestliche Campusbereich erschlossen und gleichzeitig mit dem neu entstehenden Gebäude „Technischer Knotenpunkt“ ein wichtiger Baustein für die Campusversorgung errichtet. Im Rahmen der Landesbaumaßnahme werden im südwestlichen Bereich des Campus Virchow Klinikum folgende Medien in die vorhandene Campus Infrastruktur eingebunden und zukunftsfähig erweitert: - Abwasser- und Wasseranlagen, - Wärmeversorgungsanlagen, - Kälteversorgungsanlagen, - Starkstromanlagen, - Fernmelde- und informationstechnische Anlagen. Nach Umsetzung der Maßnahme wird neben der technischen Erschließung auch die logistische Erschließung des südlichen Campus den Bedürfnissen der modernen medizinischen Versorgung am Campus Virchow Klinikum entsprechen. Die Ausführung erfolgt unter Aufrechterhaltung des Krankenhausbetriebes. Es bestehen gesonderte Anforderungen nach dem Berliner Ausschreibungs- und Vergabegesetz (BerlAVG), siehe Vergabeunterlagen. Nähere Informationen können den auf der Vergabeplattform der Charité (https://vergabeplattform.charite.de) zur Verfügung gestellten Unterlagen entnommen werden.

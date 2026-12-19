@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 636556-2026
+Notice type: can-standard
+Publication date: 2026-09-16+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Erweiterte Rohbauarbeiten
+Procedure title [DEU]: Erweiterte Rohbauarbeiten
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Rostock, die Bundesrepublik Deutschland vertretend
+Winner [DEU]: HDFB Hoch-, Dach- und Fassadenbau GmbH
+CPV: 45200000
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Total value: 1254882.03 EUR
+Result value: 1254882.03 EUR
+Procedure identifier: 21e29600-0c74-4214-944d-f8f7fe33e2ca
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für einen Neubau z.B. 85 m² Einzel- und Streifenfundamente, 235 m² Fundamentplatte WU-Stahlbeton, 700m² Ortbeton Außenwand, 450m² Ortbeton Innenwand, 1950m² Ortbetondeckenplatte, 80m Stützen und 425 m Unterzüge, Fertigteiltreppen, Erdarbeiten z.B. 2.300m² Oberboden abtragen und entsorgen, Baugrube herstellen, Abdichtungsarbeiten und Gerüstarbeiten.
+Lot title [DEU]: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten für einen Neubau z.B. 85 m² Einzel- und Streifenfundamente, 235 m² Fundamentplatte WU-Stahlbeton, 700m² Ortbeton Außenwand, 450m² Ortbeton Innenwand, 1950m² Ortbetondeckenplatte, 80m Stützen und 425 m Unterzüge, Fertigteiltreppen, Erdarbeiten z.B. 2.300m² Oberboden abtragen und entsorgen, Baugrube herstellen, Abdichtungsarbeiten und Gerüstarbeiten.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881777-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Polizeidirektion Leipzig/Polizeirevier Leipzig Zentrum - Neuunterbringung
+Notice title [ENG]: Germany – Carpentry installation work – Polizeidirektion Leipzig/Polizeirevier Leipzig Zentrum - Neuunterbringung
+Procedure title [DEU]: Polizeidirektion Leipzig/Polizeirevier Leipzig Zentrum - Neuunterbringung
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45422000
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-22+01:00
+Procedure identifier: 33bda2cf-c664-479e-97d5-556a5ebe2754
+Official language: DEU
+
+Procedure description [DEU]:
+BAO Zimmerer
+Lot title [DEU]: Polizeidirektion Leipzig/Polizeirevier Leipzig Zentrum - Neuunterbringung
+
+Lot description [DEU]:
+235,00 m² Dachdeckung Bitumen abbrechen und entsorgen 85,50 m² Dachschalung entfernen, ohne Schadstoffbelastung 185,00 lfm Trennschnitte Dachschalung 38,50 lfm Blitzschutz abbrechen und entsorgen 16,50 m³ Brettschichtholz, B SH GL 24c liefern 22,00 m³ Konstruktionsvollholz, NSi, NH C24 liefern 55,00 m² Schalungsbretter, Bestandsdach, NF, d=25 mm, liefern 200,00 m² Ertüchtigung Bestandsschalung 40,00 m² Schalungsergänzung, Bestandsdach, OSB-3,25 mm, NF, liefern und einbauen 270,00 m² Fußbodenschalung, doppelt genutet, d =50mm, liefern und verlegen 50,00 lfm Distanzholz, Höhenausgleich, ca.18/3 cm, liefern und montieren 235,00 m² Dachdämmung, WLG 035, 240 mm, oberseitig kaschiert, liefern und montieren 235,00 m² Dampfsperre einschl. Voranstrich, liefern und verlegen 335,00 Schalung

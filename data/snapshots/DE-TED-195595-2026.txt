@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 195595-2026
+Notice type: can-standard
+Publication date: 2026-03-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Bau Kreativforum, Cleantech Innovation Park, Hallstadt
+Notice title [ENG]: Germany – Structural shell work – Bau Kreativforum, Cleantech Innovation Park, Hallstadt
+Procedure title [DEU]: Bau Kreativforum, Cleantech Innovation Park, Hallstadt
+Buyer [DEU]: Cleantech Innovation Park GmbH
+Winner [DEU]: Angermüller Bau GmbH
+CPV: 45223220, 45112000, 45262310
+Place of performance (NUTS): DE245
+Procedure type: open
+Contract nature: works
+Total value: 600752.45 EUR
+Result value: 600752.45 EUR
+Procedure identifier: 8d146768-fae1-4284-a04f-b7858f3ab26b
+Official language: DEU
+
+Procedure description [DEU]:
+VE 003 Erd- und Rohbauarbeiten
+Lot title [DEU]: VE 003 Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Der Neubau der Cleantech Innovation Park GmbH ist die zweite Baumaßnahme auf dem Campus, an der Michelinstraße in Hallstadt. Das Grundstück ist über die naheliegende A70 bzw. die A73 ab Autobahnkreuz Bamberg gut erreichbar. Das Gebäude ist als viergeschossiger Baukörper ohne Unterkellerung in einer Holz-Hybridbauweise inkl. vorgesetztem Stahlbau geplant. Maximale Gebäudeabmessungen: - max. Gebäudehöhe 16.30m ü. FFB EG (±0.00 = 247,80 ü. NHN) - Gebäudeausdehnung: 41,65m x 26,65m - Geschosshöhen von 3,74m bis 4,25m und 7,48m - BGF ca. 3.650m² Die Leistung des AN umfasst die kompletten Erd-, und Rohbauarbeiten einschl. technischer Anlagen: Erdarbeiten (Baugrube, Rohrgräben) Kanalarbeiten (Grundleitungen, Schächte) Betonarbeiten (Bodenplatte, Decke, Wände, Fundamente) Abdichtungs- und Dämmarbeiten Betonfertigteiltreppen ca. 1.200 m³ Bodenaushub Baugruben ca. 300 m³ Tragschotterschicht d=30-50 cm, Kies-Sand-Gemisch unter Bodenplatten ca. 810 m² Trennlage PE- Folie ca. 1.000 m² Sauberkeitsschicht Bodenplatte, unbewehrt C8/1 X0, d= 5 cm ca. 285 m² Bitumendickbeschichtung auf erdberührten Außenwänden ca. 770 m² Abdichtung auf Bodenplatten, W1.1-E Polymerbitumen- Schweißbahn ca. 900 m² Perimeterdämmung, XPS, 0,040 W/mK, d=16 cm ca. 40 m³ Frostriegel, Stahlbeton, C25/30 XC3 XF1 WF ca. 60 m³ Bodenplatte, Stahlbeton, C25/30 XF1 XC3 D 25-50cm ca. 13 m³ Bodenplatte, Stahlbeton C25/30 XF1 XC3 D 75-100cm ca. 160 m³ Bodenplatte, Stahlbeton C25/30 XF1 XC3 D 15-20cm ca. 105 m³ Bodenplatte, Magerbeton Verfüllungen 2 Stk. Schachtringe, Betonfertigteil, DN1000 – H = 100 cm 27 Stk. Schachtringe, Betonfertigteil, DN800 – H = 100 cm ca. 250 m³ Stahlbetonwände, C25/30 XC1 WO GK16, d=25-30 cm, SB3 ca. 60 m³ Stahlbetondecken, C25/30 XC1 WO, d = 20–30 cm, SB2 12 Stk. Fertigteile, Treppenlauf gerade C30/37 XC1 WO, 11-13 Steigungen 23 Stk. Fertigteilplatten Bodenkanal, C30/37 XC3 XF1 WF ca. 72 t Betonstahl Bst500

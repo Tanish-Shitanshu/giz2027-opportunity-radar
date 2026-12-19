@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882794-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Universitätsgebäude – 26E70310: TUC, verschiedene Institute Leibnizstraße, Brandschutz in versch. Geb. 3. BA - Rohrrahmenelemente (Türen und Fenster) mit und ohne Brandschutzfunktion Geb.1710
+Notice title [ENG]: Germany – Construction work for university buildings – 26E70310: TUC, verschiedene Institute Leibnizstraße, Brandschutz in versch. Geb. 3. BA - Rohrrahmenelemente (Türen und Fenster) mit und ohne Brandschutzfunktion Geb.1710
+Procedure title [DEU]: 26E70310: TUC, verschiedene Institute Leibnizstraße, Brandschutz in versch. Geb. 3. BA - Rohrrahmenelemente (Türen und Fenster) mit und ohne Brandschutzfunktion Geb.1710
+Buyer [DEU]: Land Niedersachsen vertreten durch das Staatliche Baumanagement Niedersachsen
+CPV: 45214400
+Place of performance (NUTS): DE916
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-02+01:00
+Procedure identifier: 6a52c4cb-f05c-4272-8a61-df5e0d7e674d
+Official language: DEU
+
+Procedure description [DEU]:
+TUC,verschiedene Institute Leibnizstraße Brandschutz in versch. Geb. 3. BA Rohrrahmenelemente (Türen und Fenster) mit und ohne Brandschutzfunktion Geb.1710
+Lot title [DEU]: 26E70310: TUC, verschiedene Institute Leibnizstraße, Brandschutz in versch. Geb. 3. BA - Rohrrahmenelemente (Türen und Fenster) mit und ohne Brandschutzfunktion Geb.1710
+
+Lot description [DEU]:
+TUC,verschiedene Institute Leibnizstraße Brandschutz in versch. Geb. 3. BA Rohrrahmenelemente (Türen und Fenster) mit und ohne Brandschutzfunktion Geb.1710 1-flg. Rohrrahmentüren mit Brandschutz (innen): 1 Stück 2-flg. Rohrrahmentüren mit Brandschutz (innen): 20 Stück

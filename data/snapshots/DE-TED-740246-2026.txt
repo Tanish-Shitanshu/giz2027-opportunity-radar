@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 740246-2026
+Notice type: cn-standard
+Publication date: 2026-10-26+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – Brueckenbau und Strassenbau
+Notice title [ENG]: Germany – Road bridge construction work – Brueckenbau und Strassenbau
+Procedure title [DEU]: Brueckenbau und Strassenbau
+Buyer [DEU]: Staatliches Bauamt Schweinfurt
+CPV: 45221111, 45233120
+Place of performance (NUTS): DE26B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-04+01:00
+Procedure identifier: b743e769-58d5-4b76-9c2f-45c67c04f441
+Official language: DEU
+
+Procedure description [DEU]:
+B62SABBD003500 B 286 ERN BW L2271 ü. B286 b. Schwebheim Brückenbau- und Straßenbauarbeiten Erdbau ca. 8.000 m3 Stahlbeton ca. 950 m3 Spannbeton ca. 1.000 m3 Asphaltbau ca. 3.500 m2
+Lot title [DEU]: Brueckenbau und Strassenbau
+
+Lot description [DEU]:
+B62SABBD003500 B 286 ERN BW L2271 ü. B286 b. Schwebheim Brückenbau- und Straßenbauarbeiten Erdbau ca. 8.000 m3 Stahlbeton ca. 950 m3 Spannbeton ca. 1.000 m3 Asphaltbau ca. 3.500 m2

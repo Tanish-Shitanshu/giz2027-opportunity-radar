@@ -1,0 +1,28 @@
+Source: World Bank procurement notices
+Notice: OP00482039
+Notice type: Invitation for Bids
+Notice date: 17-Nov-2026
+Country: India
+Project: P174593 - Assam Integrated River Basin Management Program
+Bid reference: IN-ASDMA-577965-CW-RFB
+Bid description: Civil Works for Material Bank at 09 (nine) locations (Barnagar, Dergaon, Golaghat, Khumtai, Ujoni Majuli, Dhakuakhana, Nowboicha, Nazira, Sivasagar, Katigorah & Maibang) in Assam under AIRBMP
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-11-25T00:00:00Z
+Contact organization: Assam Disaster Risk Management Agency
+
+Notice text:
+NOTICE INVITING REQUEST FOR BIDS (RFB)
+The Chief Executive Officer, Assam State Disaster Management Authority invites bids for the following assignment through e-procurement process (Single Stage Two Envelope Bidding Process):
+Sl. No.
+Assignment Name and Reference
+RFB Download Start Date and Time
+Bid Submission Deadline
+1
+Civil Works for Material Bank at nine locations (Barnagar, Golaghat, Ujoni Majuli, Dhakuakhana, Nowboicha, Nazira, Sivasagar, Katigorah & Maibang) in Assam under AIRBMP. RFB Ref. No.: IN-ASDMA-577965-CW-RFB
+26/10/2026 at 15:00 Hours
+25/11/2026 upto 15:00 Hours
+Bids must be submitted online on the website https://assamtenders.gov.in. A complete bidding documents including information regarding the bid security, etc., may be downloaded by interested eligible bidders from the website. The bidders are required to obtain Digital Signature Certificate (DSC) for submission of the bid document on the portal https://assamtenders.gov.in. Any amendment/corrigendum in future against the above tender/assignment shall be uploaded in https://assamtenders.gov.in only.
+Sd/-
+Chief Executive Officer
+Assam State Disaster Management Authority

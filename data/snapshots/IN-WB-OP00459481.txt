@@ -1,0 +1,26 @@
+Source: World Bank procurement notices
+Notice: OP00459481
+Notice type: Invitation for Bids
+Notice date: 29-Jul-2026
+Country: India
+Project: P174593 - Assam Integrated River Basin Management Program
+Bid reference: IN-ASDMA-508409-CW-RFB
+Bid description: Procurement of Civil Works for Retrofitting /Augmentation of 1 existing school in Biswanath District of Assam under Assam Integrated River Basin Management Project (AIRBMP)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-07-29T00:00:00Z
+Contact organization: Assam Disaster Risk Management Agency
+
+Notice text:
+Invitation to Submit Quotation- Procurement of Service Provider for Resource Mapping of CRV and Techno-Managerial support including supervision for the Implementation of Resilient Housing Technology Demonstration Unit (RH-TDU) newconstruction under Phase 1 of AIRBMP, Package 2 (Chilakala Chapori (Majuli)
+To: "[REDACTED]" <[REDACTED]>, [REDACTED], [REDACTED]
+Cc: "[REDACTED]" <[REDACTED]>, Meenakshi Das Nath <[REDACTED]>,Himanshu Borpatra Gohain <[REDACTED]>, Surya Kotnala <[REDACTED]>
+To,
+1) Ayang Trust;
+2) Ajon Trust &
+3) Lekope Women Farmers Producer Company Ltd.
+Dear Service Provider,
+I am directed to send the Request for Quotation (RFQ) which is attached to the mail. Kindly ensure that your quotation issubmitted in accordance with the instructions in the RFQ document on or before 3:00 P.M. on 28-05-2026.
+Regards,
+Procurement Team
+PIU- AIRBMP, ASDMA

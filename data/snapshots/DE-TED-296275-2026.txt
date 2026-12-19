@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 296275-2026
+Notice type: cn-standard
+Publication date: 2026-04-30+02:00
+Notice title [DEU]: Deutschland – Installation von elektrischen Leitungen – Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Elektrische Anlagen
+Notice title [ENG]: Germany – Electrical installation work – Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Elektrische Anlagen
+Procedure title [DEU]: Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Elektrische Anlagen
+Buyer [DEU]: Stadt Bad Oldesloe
+CPV: 45310000
+Place of performance (NUTS): DEF0F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-05+02:00
+Procedure identifier: f2835b29-da97-4496-ad9e-ea03450ab9aa
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ida-Ehre-Schule, eine Gemeinschaftsschule mit Oberstufe, soll an ihrem Standort in der Olivet-Allee 4-6 in D-23843 Bad Oldesloe erweitert werden. Bei dem Neubau handelt es sich um einen freistehenden Baukörper auf einer nicht befestigten Freifläche im Nordosten des Schulgeländes, angrenzend zu privaten Hinterhöfen. Für die Schule wurde ein Mehrbedarf an Nutzfläche für Fach- und Oberstufenklassen als auch an Aufenthalts- und Freizeitbereichen der Schüler festgestellt. Mit dem Neubau sollen außerdem Räume für Musikunterricht und Schulsozialarbeit entstehen. Geplant ist ein dreigeschossiger, gestaffelter Massivbau aus Kalksandstein und Stahlbeton mit einer Bruttogrundrissfläche von ca. 1.650 m² und einer Nutzfläche von ca. 1.100 m², zuzüglich ca. 200 m² Terrasse im 1.OG.
+Lot title [DEU]: Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Elektrische Anlagen
+
+Lot description [DEU]:
+Details können dem Leistungsverzeichnis entnommen werden.

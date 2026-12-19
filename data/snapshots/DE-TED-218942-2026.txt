@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 218942-2026
+Notice type: can-standard
+Publication date: 2026-03-31+02:00
+Notice title [DEU]: Deutschland – Bodenverlege- und Bodenbelagsarbeiten – Bodenbelagsarbeiten Kautschuk und Kokos
+Notice title [ENG]: Germany – Floor laying and covering work – Bodenbelagsarbeiten Kautschuk und Kokos
+Procedure title [DEU]: Bodenbelagsarbeiten Kautschuk und Kokos
+Buyer [DEU]: Kommunalunternehmen Buch a.Erlbach
+Winner [DEU]: Braha GmbH
+CPV: 45432100
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Total value: 89369.2 EUR
+Result value: 89369.2 EUR
+Procedure identifier: bb7d0b32-c3e6-4b8e-be3f-062380387b28
+Official language: DEU
+
+Procedure description [DEU]:
+Kinderhaus Buch am Erlbach Neubau einer Kindertagesstätte mit fünf Kindergartengruppen und vier Kinderkrippengruppen Die Gebäude-Hauptabmessungen betragen ca.: Länge: 53 m Breite: 21 m Höhe: 9 m (Flachdach) Konstruktion: Gründung: Stahlbetonplattengründung inkl. Frostschürze Außen- und Innenwände: Massivbau Ziegel und Beton Decken: Stahlbeton Dach: Stahlbeton mit Flachdachaufbau Fassade: Putz und Holzlamellen Treppenhäuser und Aufzug in Stahlbetonbauweise
+Lot title [DEU]: Bodenbelagsarbeiten Kautschuk und Kokos
+
+Lot description [DEU]:
+Bodenbelag Kautschuk: Kautschuk R9: 1.250m² Kautschuk R10: 5m² Sockelleisten Holz: 870m Kokos Sauberlaufmatten: 82m²

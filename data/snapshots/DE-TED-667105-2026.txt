@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 667105-2026
+Notice type: pin-only
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Markterkundung zur Vorbereitung der Beschaffung von Planungs- und Bauleistungen für den Neubau einer elektrotechnischen Schwerpunktstation inkl. Trassenanbindung - Total-Generalunternehmer
+Notice title [ENG]: Germany – Construction work – Markterkundung zur Vorbereitung der Beschaffung von Planungs- und Bauleistungen für den Neubau einer elektrotechnischen Schwerpunktstation inkl. Trassenanbindung - Total-Generalunternehmer
+Procedure title [DEU]: Markterkundung zur Vorbereitung der Beschaffung von Planungs- und Bauleistungen für den Neubau einer elektrotechnischen Schwerpunktstation inkl. Trassenanbindung - Total-Generalunternehmer
+Buyer [DEU]: FairNetz GmbH
+CPV: 45000000, 71000000
+Place of performance (NUTS): DE113
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Diese Bekanntmachung dient nicht der Einleitung eines Vergabeverfahrens, sondern der Bekanntgabe der Durchführung einer Markterkundung. Das Verfahren stellt noch kein förmliches Vergabeverfahren dar. Die Markterkundung wird im Auftrag der FairNetz GmbH durchgeführt. Die FairNetz GmbH beabsichtigt die Realisierung einer neuen elektrotechnischen Schwerpunktstation inklusive Trassenanbindung an das übergeordnete Umspannwerk sowie die Umbindung des örtlichen Mittelspannungsnetzes. Um ein Vergabeverfahren als Gesamtabwicklung über einen Total-Generalunternehmer (Total-GU) zielgerichtet, wirtschaftlich und für den Markt transparent vorzubereiten, führen wir diese unverbindliche Markterkundung durch. Unser Ziel ist es, die Funktionale Leistungsbeschreibung (FLB) so zu strukturieren und mit den notwendigen Planungsgrundlagen auszustatten, dass qualifizierte Total-GUs ein verbindliches Pauschalangebot ohne übermäßige Risikozuschläge abgeben können.

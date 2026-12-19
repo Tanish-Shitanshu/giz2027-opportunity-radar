@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 185569-2026
+Notice type: cn-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Neubau eines Multifunktionsgebäudes für Akademie für Sicherheit in Energiewende und Bevölkerungsschutz (WASEB), Inhauser Landstraße 20, 26388 Wilhelmshaven
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Neubau eines Multifunktionsgebäudes für Akademie für Sicherheit in Energiewende und Bevölkerungsschutz (WASEB), Inhauser Landstraße 20, 26388 Wilhelmshaven
+Procedure title [DEU]: Neubau eines Multifunktionsgebäudes für Akademie für Sicherheit in Energiewende und Bevölkerungsschutz (WASEB), Inhauser Landstraße 20, 26388 Wilhelmshaven
+Buyer [DEU]: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle
+CPV: 45200000
+Place of performance (NUTS): DE945
+Procedure type: open
+Contract nature: works
+Total value: 1089000 EUR
+Estimated value: 1089000 EUR
+Tender deadline: 2026-04-28+02:00
+Procedure identifier: cbd04eb2-8f30-4a4f-b5c6-95ef2322710a
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten nach ATV DIN 18300, 18306, 18330, 18331, 18336, 18350, 18353 VOB Teil C Umfang der Leistung (ca.): 1 p. Baustelleneinrichtung, 75 Wo. Vorhaltung, 150 m³ m Oberbodenabtrag, 150 m³ Füllsand einbauen, 170 m Abwasserkanäle, 390 m² Geovlies, 165 m³ Sohlplatte, 140 m³, Gründungsbalken, 605 m² Stahlbetondecken, 50 m Schalung Außenwandträger, 560 m² Spannbetondecken, 310 m² Schalung Treppenturm, 14,5 m³ Ortbeton Treppenläufe, 80 t Betonstabstahl, 35 t Betonstahlmatten, 1400 m² KS-Mauerwerk d=24 - 36,5 cm, 2300 m² Innenputz, 1200 m² Estrich Die im Jahr 2020 auf dem Grundstück Inhauser Landstraße 20 in Wilhelmshaven eröffnete kombinierte Einrichtung „Bunte Wache" vereint zentrale Dienste wie Feuerwehr, Katastrophenschutzstab, den Rettungsdienst der Feuerwehr, einen externen Rettungsdienst sowie die Polizei unter einem Dach. Heute stößt die Feuer- und Rettungswache an ihre Grenzen: Es fehlen zentrale Funktionseinheiten wie eine Atemschutzübungsanlage, moderne Schulungsräume oder erweiterte Trainingsflächen. Notwendige Ausbildungs- und Verwaltungsbereiche sind derzeit auf mehrere Standorte im Stadtgebiet verteilt. Mit dem Projekt Wilhelmshavener Akademie für Sicherheit in Energiewende und Bevölkerungsschutz (WASEB) soll diese Situation grundlegend verbessert werden. Ziel ist es, die Feuer- und Rettungswache funktional zu erweitern, zukunftsfähig aufzustellen und als leistungsstarkes Zentrum für Ausbildung, Einsatzvorbereitung und Krisenmanagement weiterzuentwickeln. Für die Umsetzung dieser Maßnahmen ist in einem ersten Bauabschnitt die Errichtung folgender Gebäude vorgesehen: · Ein Multifunktionsgebäude mit Schulungs-, Büro- und Besprechungsräumen, Atemschutzübungsanlage, Sanitäreinrichtungen · Ein Technikgebäude für Geräte und Netzersatzanlage zur Sicherstellung der Einsatzbereitschaft.
+Lot title [DEU]: Rohbauarbeiten nach ATV DIN 18300, 18306, 18330, 18331, 18336, 18350, 18353 VOB Teil C
+
+Lot description [DEU]:
+Umfang der Leistung (ca.): 1 p. Baustelleneinrichtung, 75 Wo. Vorhaltung, 150 m³ m Oberbodenabtrag, 150 m³ Füllsand einbauen, 170 m Abwasserkanäle, 390 m² Geovlies, 165 m³ Sohlplatte, 140 m³, Gründungsbalken, 605 m² Stahlbetondecken, 50 m Schalung Außenwandträger, 560 m² Spannbetondecken, 310 m² Schalung Treppenturm, 14,5 m³ Ortbeton Treppenläufe, 80 t Betonstabstahl, 35 t Betonstahlmatten, 1400 m² KS-Mauerwerk d=24 - 36,5 cm, 2300 m² Innenputz, 1200 m² Estrich

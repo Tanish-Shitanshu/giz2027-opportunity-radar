@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00485835
+Notice type: Invitation for Bids
+Notice date: 05-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569552-CW-RFB
+Bid description: Providing and laying of precast concrete socketed and spigotted pipe and collar of class NP-2  with reinforcement duly ISI marled as per IS -458-2003 percent concrete pipe with and without reinforcement for providing temporary approach to vehicular traffi
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-12-06T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+NOT FOR PUBLISHING
+Providing and laying Precast NP-2

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 166233-2026
+Notice type: cn-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Blitzschutzarbeiten – Neubau Wohngebäude und Kinderhaus; Gewerk: Blitzschutzarbeiten
+Notice title [ENG]: Germany – Lightning-protection works – Neubau Wohngebäude und Kinderhaus; Gewerk: Blitzschutzarbeiten
+Procedure title [DEU]: Neubau Wohngebäude und Kinderhaus; Gewerk: Blitzschutzarbeiten
+Buyer [DEU]: Wohnbau Pfullingen
+CPV: 45312310
+Place of performance (NUTS): DE141
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-09+02:00
+Procedure identifier: e806bb52-5e47-450f-a125-3f69a6ebdb38
+Official language: DEU
+
+Procedure description [DEU]:
+Blitzschutzarbeiten
+Lot title [DEU]: Neubau Wohngebäude und Kinderhaus; Gewerk: Blitzschutzarbeiten
+
+Lot description [DEU]:
+Der Neubau in der Großen Heerstraße in Pfullingen umfasst 40 Wohnungen sowie eine dreigruppige Kindertageseinrichtung. Auf einem massiven Erdge- schoss in Stahlbeton entstehen vier unterschiedlich hohe Wohngebäude in Massiv-Holzbauweise. Die Architektur setzt auf einfache, effiziente Grundrisse, übereinanderliegende Modulbäder und eine klare konstruktive Struktur. Die hinterlüfteten Holzfassaden erhalten eine Lasur, welche zur innenhofzuge- wandten Seite eine stärkere Farbgebung erhält. Ein aufgeständerter Lauben- gang erschließt alle Wohnungen und bietet durch Öffnungen und Begrünung Erschließungsfläche und Aufenthaltsfläche zugleich. Die Kindertageseinrich- tung im Erdgeschoss verfügt über einen geschützten Außenbereich zum 3/8 Kanal. Das Projekt verbindet funktionale, nachhaltige Holzbauweise mit einer klaren architektonischen Haltung und einem starken Fokus auf gemeinschaftli- che Räume und natürliche Materialien. Für das neu zu errichtende Gebäude Große Heerstraße 80 in Pfullingen ist ein Blitzschutzsystem zu errichten. Dieses besteht aus einem Ringerder und einem Fundamenterder. Die Erdungspunkte sind nach Angaben in den Plänen in die verschiedenen Wände einzubauen. Der Ringerder ist aus einem korrosionsbeständigem Material herzustellen, z.B. nichtrostender Edelstahlwerkstoff 1.4571 oder gleichwertig. Die Verbinder für den Ringerder sind ebenfalls aus dem gleichen Material herzustellen und es gilt darauf zu achten, dass alle Klemm- und Verbindungsteile mit 5cm Beton überdeckt sein müssen. Die Massen vom Ringerder belaufen sich auf circa 520m. Der Fundamenterder kann aus feuerverzinktem Runddraht mit 10mm Durchmesser oder aus feuerverzinktem Bandstahl 30x3,5mm hergestellt werden. Auch dort gilt für die Verbinder die gleiche Vorgabe wie beim Ringerder. Die Massen vom Fundamenterder belaufen sich auf circa. 410m. Der Fundamenterder wird über Trennstellen mit den Ableitungen verbunden. Diese werden auf der Holzfassade noch oben geführt. Auf den Dächern werden Auffangleitungen aus Alu Runddraht verlegt. Die Abfangleitungen mit verschiedenen Längen, die aus den Plänen entnommen werden können, werden mit Kreuzverbindern verbunden. Die Massen belaufen sich auf circa.350m.

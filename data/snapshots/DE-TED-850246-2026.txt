@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 850246-2026
+Notice type: cn-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Stadthäuser Oberkochen - Sanierung und Neubau Gasthaus Ochsen (Aalener Straße 1,3)
+Notice title [ENG]: Germany – Structural shell work – Stadthäuser Oberkochen - Sanierung und Neubau Gasthaus Ochsen (Aalener Straße 1,3)
+Procedure title [DEU]: Stadthäuser Oberkochen - Sanierung und Neubau Gasthaus Ochsen (Aalener Straße 1,3)
+Buyer [DEU]: Stadtverwaltung Oberkochen
+CPV: 45223220
+Place of performance (NUTS): DE122, DE11D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: c48a3fcb-fae0-45fb-8355-a869a8a1a0d7
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bauvorhaben umfasst die Rohbaumaßnahmen zur Sanierung des historischen Gasthauses Ochsen sowie die Errichtung eines mehrgeschossigen Neubaus auf der Nordostseite des Bestandsgebäudes in Oberkochen Stadtmitte. Im Bestandsgebäude sind umfangreiche Abbruch-, Umbau- und Anpassungsarbeiten erforderlich, einschließlich Betonabbruch, Deckendurchbrüchen, neuen Öffnungen, Unterfangungen sowie der Herstellung neuer Stahlbetonbauteile. Hierzu gehören unter anderem ca. 50 m³ neue Bodenplatte, ca. 45 m³ Stahlbetonwände sowie diverse Unterzüge, Stützen und Treppen. Der Verbau sowie der Aushub auf Gründungssohle wird durch ein anderes Fachlos erledigt. Der Neubau umfasst eine Stahlbetonkonstruktion mit ca. 110 m³ Bodenplatte in WU, ca. 70 m³ WU- und Stahlbetonaußenwänden sowie rund 240 m³ Stahlbetondecken und tragenden Innenwänden. Ergänzend sind umfangreiche Schalungs- und Bewehrungsarbeiten, Stahlbetontreppen sowie ca. 265 m² Kalksandsteinmauerwerk auszuführen. Die Arbeiten finden bei beengten innerstädtischen Platzverhältnissen und unter besonderer Berücksichtigung des bestehenden Gebäudes sowie der angrenzenden Nachbarbebauung statt.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten siehe Ausschreibungsunterlagen

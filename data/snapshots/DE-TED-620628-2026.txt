@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 620628-2026
+Notice type: cn-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 300.013.1 Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – 300.013.1 Baumeisterarbeiten
+Procedure title [DEU]: 300.013.1 Baumeisterarbeiten
+Buyer [DEU]: Schulverband und Gemeinde Asbach-Bäumenheim
+CPV: 45223220
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2026-10-15+02:00
+Procedure identifier: 59332a44-1a8d-4f6d-b996-35ba70c3b3c1
+Official language: DEU
+
+Procedure description [DEU]:
+SZAB - Neubau Schul- und Sportzentrum Asbach-Bäumenheim
+Lot title [DEU]: 300.013.1 Baumeisterarbeiten
+
+Lot description [DEU]:
+Das Bauvorhaben umgreift die Herstellung eines Hallenbads (BAD) und einer Grund- und Mittelschule (GMS). Der Altbestand auf dem Baufeld wurde bereits abgebrochen und abgeräumt. Wegen der Grundwassersituation sind die neuen Kellerbauteile im Schutz eines bauseitigen Spundwandverbaus herzustellen. Wegen der Bestandbodensituation werden bauseits Tiefgründungen eingebracht als SOB-Bohrpfähle und als Vollverdränger-Säulen. Die Keller-Bauteile als wasserundurchlässige Betonbauteile, die auf diesen Tiefgründungen punktgestützt aufliegen. Die Baukörper aus Stahlbeton; das Hallenbad mit bauseitiger Holzbaudecke. Einige Treppen und Vordächer als Betonfertigteile, Gebäudeabdichtung und Perimeterdämmung, Mauerarbeiten, erdverlegte Leitungen unter und in den Bodenplatten, Elektroeinlegearbeiten in den Betonbauteilen; Kabelzugrohre und -schächte in den Freianlagen; Fettabscheider. Für das Bauteil Hallenbad ist die isolierte Erfüllung der Anforderung 2 der QNG-PLUS-Nachhaltigkeitskriterien (ANF2-NW1 Nachhaltige Materialgewinnung) Vertragsziel. Für das Bauteil Grund- und Mittelschule ist die Erreichung der DGNB Zertifizierung "silber" sowie des QNG-Plus-Siegels Vertragsziel. 348 St. Pfahlköpfe Dm 40 cm und Dm 62 cm kappen; 1147 m3 Erdaushub; 3.064 m3 Kiesmaterial einbauen; 1951 t Zulage RC-Material Typ 1 0/45 statt Kies; 148 m3 Beton für Pfahlkopfbalken; 164 m3 Beton für Pfahlkopftische; 3726 m2 Perimeterdämmung unter der Bodenplatte; 1405 m3 WU-Beton für Bodenplatte; 1883 m2 glätten der Frischbetonoberfläche; 392 m3 WU-Beton für erdberührte Wände; 51 m3 Beton für Stützen; 1160 m3 Beton für Wände; 1538 m2 Gebäudeabdichtung W2.1-E; 696 m2 Gebäudeabdichtung W1.2-E; 2534 m2 Perimeterdämmung an Wänden; 152 m2 2-lagige Bitumendachabdichtung erdberührter Decken (Umkehrdach); 191 m3 Beton für Unterzüge; 3062 m3 Beton für Decken; 3.956 m3 Zulage für RC-Beton; 17 m3 Beton für Ortbetontreppe; 6 St. Stahlbetonfertigteile für Vordach; 12 St. Stahlbetonfertigteile für Treppenläufe; 14 m3 Beton für Gerätefundamente der Haustechnik; 61 m3 Beton für Winkelstützwand in den Freianlagen; 180 m2 Steinmetzarbeiten als stocken und scharrieren dieser Winkelstützwand; 1840 m2 Mauerwerk im Innenbereich aus Kalksandstein und Porenbeton; 1160 t Bewehrungsstahl; 1667 m Elektroinstallationsrohr in Beton; 1015 m Banderder; 930 m Runddraht V4A; 733 m PP-Abwasserrohrleitung; 34 m PE-HD Trinkwasserleitung; 1398 m Kabelschutzrohr; 4 St. Kabelzugschächte; 1 St. Fettabscheider NS7 CPV-Code Hauptteil: 45223200 CPV-Codes weitere Teile: 45214200, 45212210, 45223800, 45232000, 45231000, 45320000

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882750-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Tischlerarbeiten - Feuerwehrgerätehaus Usingen
+Notice title [ENG]: Germany – Construction work – Tischlerarbeiten - Feuerwehrgerätehaus Usingen
+Procedure title [DEU]: Tischlerarbeiten - Feuerwehrgerätehaus Usingen
+Buyer [DEU]: Magistrat der Stadt Usingen
+CPV: 45000000
+Place of performance (NUTS): DE718
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-23+01:00
+Procedure identifier: 5bd447a0-cdfa-4876-b8fe-5eff84ae5b96
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Usingen plant den Neubau eines Feuerwehrgerätehauses auf dem Grundstück Weilburger Straße 44 in 61250 Usingen.
+Lot title [DEU]: Tischlerarbeiten - Feuerwehrgerätehaus Usingen
+
+Lot description [DEU]:
+Tischlerarbeiten Für die Einzelheiten wird auf das Leistungsverzeichnis verwiesen.

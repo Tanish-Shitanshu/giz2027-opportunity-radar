@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883770-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Förderanlagen 2 nach Maschinenrichtlinie
+Notice title [ENG]: Germany – Construction work – Förderanlagen 2 nach Maschinenrichtlinie
+Procedure title [DEU]: Förderanlagen 2 nach Maschinenrichtlinie
+Buyer [DEU]: Stadt Augsburg
+Winner [DEU]: Brobeil Aufzüge GmbH & Co. KG
+CPV: 45000000, 42417000
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Total value: 658601 EUR
+Result value: 658601 EUR
+Procedure identifier: fc3c0b76-eef5-42e0-8e7f-e8ae000c58c9
+Official language: DEU
+
+Procedure description [DEU]:
+-­ 1 Stk. Güteraufzug mit Personentransport, nach Maschinenrichtlinie, mit Sondertüren ­- 1 Stk. Güteraufzug mit Personentransport, nach Maschinenrichtlinie, Q= 2 t
+Lot title [DEU]: Förderanlagen 2 nach Maschinenrichtlinie
+
+Lot description [DEU]:
+-­ 1 Stk. Güteraufzug mit Personentransport, nach Maschinenrichtlinie, mit Sondertüren ­- 1 Stk. Güteraufzug mit Personentransport, nach Maschinenrichtlinie, Q= 2 t

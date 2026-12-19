@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 491071-2026
+Notice type: can-standard
+Publication date: 2026-07-16+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los
+Notice title [ENG]: Germany – Structural shell work – Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los
+Procedure title [DEU]: Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los
+Buyer [DEU]: Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock
+Winner [DEU]: bsb Bau Malchin GmbH
+CPV: 45223220
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Total value: 1389841.81 EUR
+Result value: 1389841.81 EUR
+Estimated value: 5900000 EUR
+Procedure identifier: 7baa765b-2205-4d8d-b74a-637880b13d37
+Official language: DEU
+
+Procedure description [DEU]:
+Die Hanse- und Universitätsstadt Rostock plant den Neubau eines Hortgebäudes. Die künftige Bebauung besteht aus einem Baukörper mit einem 2-geschossigen Hortgebäude und einem 1-geschossigen Mensa-Anbau, die ohne Unterkellerung geplant werden. Das Hortgebäude nimmt in 7 Horträumen und 2 teilbaren Förderräumen insgesamt Platz für 176 Hortkinder und Horterzieher auf. Sanitärräume sind in beiden Geschossen verteilt. Die Mittelzonen werden im Erdgeschoß für Empfang und Garderobenschränke genutzt. Im Obergeschoß befindet sich hier eine zusätzliche Fläche für Aktivitäten. Alle Ebenen sind barrierefrei erreichbar. Das Hortgebäude verfügt zudem über einen separaten Hofausgang mit daneben liegender Außen-Toilette. Hort und Mensa werden über einen gemeinsamen Eingangsbereich erschlossen. In diesem Mittelbau sind WC-Räume inkl. einem barrierefreien WC erreichbar. Das barrierefreie WC ist zudem mit einer Duschecke ausgestattet. Die Mensa steht insbesondere den Grundschülern der Schmarler Grundschule zur Verfügung und wird über die zentrale Mittagsversorgung der Hansestadt Rostock betrieben. Die Ausgabeküche versorgt dann ca. 320 Nutzer. Eine Nutzung des Mensaraumes im Rahmen des Schulbetriebes und für Veranstaltungen des Hortes soll möglich sein. Auf den Dächern der Gebäudeteile befinden sich die zugeordneten Lüftungs- und Kälteanlagen. Die Dachfläche des Hortes wird über das Fluchttreppenhaus erschlossen. Das Dach erhält eine extensive Dachbegrünung als Retentionsdach. Das Mensadach erhält zudem eine PV-Anlage, ebenfalls mit Dachbegrünung. Die Außenanlagengestaltung beinhaltet die Grünflächen und Wege unter Berücksichtigung des Sporthallenzuganges und Flächen für die Feuerwehr. Parkplätze für PKW, teilweise mit ELT-Ladesäulen (nur Vorrüstung) werden vor dem Haupteingang angeordnet. Abstellplätze für Fahrräder werden auf dem Grundstück verteilt.
+Lot title [DEU]: Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 302 Erweiterter Rohbau incl. Erdbau
+
+Lot description [DEU]:
+Wesentliche Leistungen Los Rohbau (Grobmengen) : 220 m³ Oberboden abtragen / 4750 m³ Aufschüttung ausheben und entsorgen 4100 m³ Bodenaustausch mit Liefermaterial / 415 lfm Ringerder / 75 lfm KG Rohr als Abwasserleitung einschl. Erdarbeiten 1750 m² Mauerwerk aus Kalksandstein / 250 m³ Bodenplatte aus Stahlbeton 90 m³ Streifenfundamente / 65 m² Stahlbetonwände 4850 m² Spannbeton-Hohldecke / 6 Stück Treppenläufe als Stahlbeton-Fertigteil 8-15 Stg. 150 to Bewehrungsstahl / 150 m² Außenwandabdichtung

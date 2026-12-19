@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 829348-2026
+Notice type: cn-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Stadt Schlüsselfeld, vertreten durch den Ersten Bürgermeister Johannes Krapp
+CPV: 45214000, 45000000
+Place of performance (NUTS): DE245
+Procedure type: open
+Contract nature: works
+Total value: 1691051 EUR
+Estimated value: 1691051 EUR
+Tender deadline: 2027-01-11+01:00
+Procedure identifier: 809f2168-ca8b-4b4d-91ae-8a840f46b469
+Official language: DEU
+
+Procedure description [DEU]:
+Umbauter Raum: 7.170,00 m³Nutzfläche: 1.450,00 m²Rohbauarbeiten: UG - EG - 1. OG - 2. OGca. 900,00 m³ Erd- und Aushubarbeitenca. 400,00 m³ Fundamentaushubca. 550,00 m³ Schottertragschicht 0-32 mmca. 150,00 m³ Rohrgrabenaushubca. 400,00 m Erdung Ringerder Stahl niro Rd 10ca. 400,00 m Abwasserkanal PP-N0-DN110 - 150ca. 56,00 m³ Ortbeton Streifenfundamenteca. 300,00 m³ Ortbeton Bodenplatte 40 - 50 cmca. 400,00 m³ Ortbeton Decken 20 - 28 cmca. 280,00 m³ Ortbeton Wand / Unterzug / Attikaca. 130,00 To. Bewehrungsarbeiten - Baustahlca. 900,00 m² Mauerwerk HLZ 24 cmca. 630,00 m² Bitumenschweißbahn
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Umbauter Raum: 7.170,00 m³Nutzfläche: 1.450,00 m²Rohbauarbeiten: UG - EG - 1. OG - 2. OGca. 900,00 m³ Erd- und Aushubarbeitenca. 400,00 m³ Fundamentaushubca. 550,00 m³ Schottertragschicht 0-32 mmca. 150,00 m³ Rohrgrabenaushubca. 400,00 m Erdung Ringerder Stahl niro Rd 10ca. 400,00 m Abwasserkanal PP-N0-DN110 - 150ca. 56,00 m³ Ortbeton Streifenfundamenteca. 300,00 m³ Ortbeton Bodenplatte 40 - 50 cmca. 400,00 m³ Ortbeton Decken 20 - 28 cmca. 280,00 m³ Ortbeton Wand / Unterzug / Attikaca. 130,00 To. Bewehrungsarbeiten - Baustahlca. 900,00 m² Mauerwerk HLZ 24 cmca. 630,00 m² Bitumenschweißbahn

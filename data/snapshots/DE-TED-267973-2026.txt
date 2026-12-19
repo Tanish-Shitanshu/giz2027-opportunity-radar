@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 267973-2026
+Notice type: cn-standard
+Publication date: 2026-04-20+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E + P2, Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E + P2, Rohbauarbeiten
+Procedure title [DEU]: BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E + P2, Rohbauarbeiten
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Köln
+CPV: 45223220, 45112500, 45262300
+Place of performance (NUTS): DEA23
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-26+02:00
+Procedure identifier: 07f81055-6374-475c-ada2-d5c015b14340
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E + P2, Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten ca. 1.380 m3 Erdaushub ca. 7.640 m3 Verfüllen von Baugruben ca. 2.760 m Entwässerungskanalarbeiten ca. 3.470 m Blitzschutz und Erdungsanlagen ca. 1160 m2 Abbruch- und Rückbauarbeiten ca. 650 m3 Ortbeton-Fundamente ca. 6.460 m2 Ortbeton-Bodenplatten (inkl. Sauberkeitsschicht) ca. 12.190 m2 Ortbeton-Wände ca. 1.336 m Ortbeton-Stützen ca. 14.890 m2 Ortbeton-Deckenplatten ca. 1.000 m2 Ortbeton-Treppenpodestplatten ca. 8.364 m Ortbeton-Auf- und Abkantungen, Unter- und Überzüge ca. 94.40m2 Ortbeton-Wendeltreppe ca. 74 St. Betonfertigteil Treppenläufe ca. 2.150 t Betonstahl ca. 1.080m Bewehrungsanschlüsse (Rückbiegeanschlüsse) ca. 1.535m2 Mauerwerks-Wände ca. 9.360m2 Abdichtungsmaßnahmen ca. 8.860m2 Dämmarbeiten

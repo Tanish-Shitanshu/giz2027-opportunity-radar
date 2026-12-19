@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 517258-2026
+Notice type: cn-standard
+Publication date: 2026-07-27+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 020 Neubau Schulzentrum Deggendorf - BA5 - Berufsschule I - Teil 2; Gewerk 1010-012 Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 020 Neubau Schulzentrum Deggendorf - BA5 - Berufsschule I - Teil 2; Gewerk 1010-012 Rohbauarbeiten
+Procedure title [DEU]: 020 Neubau Schulzentrum Deggendorf - BA5 - Berufsschule I - Teil 2; Gewerk 1010-012 Rohbauarbeiten
+Buyer [DEU]: Landkreis Deggendorf
+CPV: 45223220, 45320000, 45112000, 45111100
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: 3a88cc2f-d69d-4ce8-8c7a-ce11d28fbff9
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten Neubau Schulzentrum Deggendorf BA 5.1 Neubau der gewerblich technischen Berufsschule I - Teil 2 BGF : ca. 5.000 m² Gründung mit Einzel- und Streifenfundamenten, sowie Frostschürzen und einer nicht tragenden Bodenplatte, teilweise entkoppelt und teilweise als WU Konstruktion auszuführen. Gruben und Zugschächte als WU-Konstruktion. Außenwände Erdgeschoss als Thermowände (Halbfertigteile) darüber Ortbe-tonsturz teilweise mit Sichtbetonanforderung (SB2), Außenwände 1.OG und 2.OG als Ortbetonwände. Innenwände als Doppelwände, Kleinbereiche mit wandartigen Trägern. Wände im EG teilweise mit Sichtbetonanforderung (SB2). Decken als Filigrandecken in den Stärken 20cm bis 28cm. Unterzüge teils als Halbfertigteile, teils aus Ortbeton. Unterzüge im EG teilweise mit Sicht-betonanforderung (SB2) Rückbau von Teilen der Bestandsfassade zum Anschluss an den Bestand. Rückbau der Fassadenbekleidung zum späteren bauseitigen Wiedereinbau.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten Neubau Schulzentrum Deggendorf BA 5.1 Neubau der gewerblich technischen Berufsschule I - Teil 2 BGF : ca. 5.000 m² Gründung mit Einzel- und Streifenfundamenten, sowie Frostschürzen und einer nicht tragenden Bodenplatte, teilweise entkoppelt und teilweise als WU Konstruktion auszuführen. Gruben und Zugschächte als WU-Konstruktion. Außenwände Erdgeschoss als Thermowände (Halbfertigteile) darüber Ortbe-tonsturz teilweise mit Sichtbetonanforderung (SB2), Außenwände 1.OG und 2.OG als Ortbetonwände. Innenwände als Doppelwände, Kleinbereiche mit wandartigen Trägern. Wände im EG teilweise mit Sichtbetonanforderung (SB2). Decken als Filigrandecken in den Stärken 20cm bis 28cm. Unterzüge teils als Halbfertigteile, teils aus Ortbeton. Unterzüge im EG teilweise mit Sicht-betonanforderung (SB2) Rückbau von Teilen der Bestandsfassade zum Anschluss an den Bestand. Rückbau der Fassadenbekleidung zum späteren bauseitigen Wiedereinbau.

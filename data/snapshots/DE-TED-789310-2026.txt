@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 789310-2026
+Notice type: cn-standard
+Publication date: 2026-11-12+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – L259 OU Rißtissen - BW1 Brücke über die Riß
+Notice title [ENG]: Germany – Road bridge construction work – L259 OU Rißtissen - BW1 Brücke über die Riß
+Procedure title [DEU]: L259 OU Rißtissen - BW1 Brücke über die Riß
+Buyer [DEU]: Regierungspräsidium Tübingen , Ref. 47.2-Baureferat Mitte , Dienstsitz Ehingen
+CPV: 45221111
+Place of performance (NUTS): DE145
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-14+01:00
+Procedure identifier: 7455afe2-1736-4b26-8026-7a8f6e38333a
+Official language: DEU
+
+Procedure description [DEU]:
+L259 Neubau der OU Rißtissen - BW1 Brücke über die Riß
+Lot title [DEU]: L259 OU Rißtissen - BW1 Brücke über die Riß
+
+Lot description [DEU]:
+Brückenbauarbeiten: Bohrpfähle ca. 335 m Beton und Stahlbeton ca. 700 m3 Betonstahl ca. 130 t Spannstahl ca. 17 t Abdichtungssystem ca. 435 m2

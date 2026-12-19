@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 370203-2026
+Notice type: cn-standard
+Publication date: 2026-05-29+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Anpassung Schießstände Stahlbetonbau - Schießanlage - Bollingen
+Notice title [ENG]: Germany – Reinforced-concrete work – Anpassung Schießstände Stahlbetonbau - Schießanlage - Bollingen
+Procedure title [DEU]: Anpassung Schießstände Stahlbetonbau - Schießanlage - Bollingen
+Buyer [DEU]: Staatl. Hochbauamt Ulm
+CPV: 45262310
+Place of performance (NUTS): DE144
+Procedure type: open
+Contract nature: works
+Total value: 2058823.53 EUR
+Estimated value: 2058823.53 EUR
+Tender deadline: 2026-07-09+02:00
+Procedure identifier: 8de593df-688e-4af7-aafa-4663965ab79f
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbetonbau - Schießanlage - Bollingen
+Lot title [DEU]: Stahlbetonbau - Schießanlage - Bollingen
+
+Lot description [DEU]:
+Stahlbetonbau: - 80 m3 Fundamente Stahlbeton herstellen - 500 m2 Wände in Stahlbeton, Höhe bis 8 m, Dicke variiert zwischen 20-60 cm herstellen - 200 m2 geneigte Deckenplatte, Dicke 30 cm herstellen - 800 m2 Abschlusswand erstellen, Höhe ca. 11 m herstellen - 10 Blenden aus Stahlbeton in Zielgeländefläche herstellen. Länge ca. 22 m, Höhe ca. 3,70 m, Oberkante bei ca. +7m über Gelände herstellen - 170 to Baustahl einbauen - 100 m2 Betonsanierung - 8000 m2 Gerüst für Betonsanierung und für Zimmererarbeiten erstellen, vorhalten und rückbauen

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 241944-2026
+Notice type: can-standard
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Erschließungsarbeiten – Erschließungsarbeiten Neubaugebiet Breite III
+Notice title [ENG]: Germany – Site-development work – Erschließungsarbeiten Neubaugebiet Breite III
+Procedure title [DEU]: Erschließungsarbeiten Neubaugebiet Breite III
+Buyer [DEU]: Gemeinde Riegel am Kaiserstuhl
+Winner [DEU]: Vogel-Bau GmbH
+CPV: 45111291
+Place of performance (NUTS): DE133
+Procedure type: open
+Contract nature: works
+Total value: 4274394 EUR
+Result value: 4274394 EUR
+Procedure identifier: 69890ac2-67bf-4afd-93f0-9fe3ad76027a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Riegel am Kaiserstuhl beabsichtigt die Erschließung des Baugebiets "Breite III".
+Lot title [DEU]: Erschließungsarbeiten Neubaugebiet Breite III
+
+Lot description [DEU]:
+Die Gemeinde Riegel am Kaiserstuhl beabsichtigt die Erschließung des Baugebiets "Breite III". Das Gesamtprojekt für die Erschließung umfasst folgende wesentlichen Straßen- und Tiefbauarbeiten: ▪ Regenwasserkanalisation mit Stahlbeton-Rechteckprofilen und PVC-U-Rohren ▪ Trinkwasser- und Pflegewasserleitungen mit PE-Rohren ▪ Schwarz- und Grauwasserentwässerung mit Vakuumleitungen aus PE-Rohren ▪ Druckentwässerung mit PE-Rohren ▪ Nahwärmeleitungen aus Stahlrohren mit Kunststoffmantel ▪ Straßenbauarbeiten in Asphaltbauweise und Pflasterbauweise ▪ Herstellen von Mulden und Versickerungsanlagen ▪ Herstellen aller bauseits erforderlichen Tiefbauarbeiten für die Erschließung mit Ver-und Entsorgungsleitungen ▪ Freianlagen und Teichbau

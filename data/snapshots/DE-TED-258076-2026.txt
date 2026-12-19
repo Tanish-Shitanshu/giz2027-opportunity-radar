@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 258076-2026
+Notice type: can-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Stadt Dinklage: Sanierung Freibad - Zimmererarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Stadt Dinklage: Sanierung Freibad - Zimmererarbeiten
+Procedure title [DEU]: Stadt Dinklage: Sanierung Freibad - Zimmererarbeiten
+Buyer [DEU]: Landkreis Vechta
+Winner [DEU]: Holzbau Brockhaus GmbH
+CPV: 45422000
+Place of performance (NUTS): DE94F
+Procedure type: open
+Contract nature: works
+Procedure identifier: b9cc62de-6745-4d2d-8138-39568ab8000a
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmererarbeiten
+Lot title [DEU]: Stadt Dinklage: Sanierung Freibad - Zimmererarbeiten
+
+Lot description [DEU]:
+162 m² Holzbalkenlage 162 m² Holzbalkenlage Dachtragwerk Notabdichtung 124 m Schwellhölzer 432 m² Holzbalkenlage Dachtragwerk 128 m² Holzbalkenlage Dachtragwerk 292 m² Holzbalkenlage Dachtragwerk Schalung OSB 268 m² Holzbalkenlage Schalung sichtbar 560 m² Holzbalkenlage Dachtragwerk Notabdichtung 222m² Unterkonstruktion Fassadenbekleidung 222 m² Wärmedämmung Fassade 222 m² Unterkonstruktion Traglattung 196 m² Wandflächen Fassadentafeln 54,54 m² Wandflächen Sockelausbildung 122 m² Wandflächen Rhombusprofil

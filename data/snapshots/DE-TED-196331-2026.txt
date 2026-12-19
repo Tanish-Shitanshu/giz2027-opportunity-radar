@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 196331-2026
+Notice type: cn-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Dach- und Klempnerarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+Notice title [ENG]: Germany – Construction work – Dach- und Klempnerarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+Procedure title [DEU]: Dach- und Klempnerarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+Buyer [DEU]: Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Gemeinde Südlohn
+CPV: 45000000, 45261410, 45261420, 45261300, 45214210, 45210000
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-24+02:00
+Procedure identifier: 916f2adc-2f84-47e3-b0c0-1b0d73c6434f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Südlohn realisiert den Neubau der von-Galen-Grundschule unter Einhaltung der DGNB-Qualitätsstufe 2 (QS2). Das Grundstück liegt im westlichen Bereich des Ortsteils Oeding, wo sich auch bereits die jetzige von-Galen-Grundschule befindet. Der Schulbetrieb der bisherigen zweizügigen Grundschule läuft während der Bauphase weiter. Der zweigeschossige Neubau wird in Massivbauweise im Bereich des Schulhofes errichtet. Die Außenwände werden aus Stahlbeton mit einer Holzfassade, die Innenwände werden teilweise massiv-, teilweise in Trockenbauweise hergestellt. Eine Unterkellerung ist nicht vorgesehen. Die Dachkonstruktion besteht teilweise aus einer Holzbalkenlage und aus einer Stahlbetondecke, jeweils mit Wärmedämmung und bituminöser Abdichtung, Auf der Dachoberfläche wird eine Photovoltaikanlage installiert.
+Lot title [DEU]: Dach- und Klempnerarbeiten für den Neubau der von-Galen Grundschule in der Gemeinde Südlohn
+
+Lot description [DEU]:
+Dach- und Klempnerarbeiten mit folgenden Hauptmassen: ca. 1833 m² Abdichtung der Bodenplatte bituminös ca. 1960 m² Warmdachabdichtung bituminös ca. 1960 m² Extensive Dachbegrünung mit PV-Aufständerung und andere baustellenbedingte Arbeiten

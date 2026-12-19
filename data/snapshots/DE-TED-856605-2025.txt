@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856605-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Revitalisierung der KJK Marburg
+Notice title [ENG]: Germany – Structural shell work – Revitalisierung der KJK Marburg
+Procedure title [DEU]: Revitalisierung der KJK Marburg
+Buyer [DEU]: Vitos gGmbH für Gießen Marburg gGmbH
+Winner [DEU]: Fritz Meyer GmbH
+CPV: 45223220, 45112000
+Place of performance (NUTS): DE724
+Procedure type: open
+Contract nature: works
+Total value: 2621185.76 EUR
+Result value: 2621185.76 EUR
+Procedure identifier: f32aecab-2259-45e0-ba5f-1bf1b0888b27
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten für die Revitalisierung der Kinder- und Jugendklinik für psychische Gesundheit Marburg
+Lot title [DEU]: Revitalisierung der KJK Marburg
+
+Lot description [DEU]:
+Erd- und Rohbauarbeiten: 1. Erdarbeiten und Kanalarbeiten im Außenbereich • Baugrubenaushub: ca. 3.500 m³ • Verfüllungen: ca. 2.000 m³ • Entsorgung Bodenklasse 0, F1, F2, F3: ca. 850 t • Entsorgung Recycling-Baustoff der Klassen 1-3: ca. 75 t • Abbruch von massiven Außenlichtschächten: ca. 170 m • Einbau von ca. 46 m³ (senkrecht, Fertigteil) und 29 m³ (waagerecht, Ortbeton) • Betonkanalarbeiten (Fort- und Zuluft) • Diverse Entwässerungskanalarbeiten inkl. Erdarbeiten im Außenbereich: Regenwasser ca. 125 m, Schmutzwasser ca. 60 m • Abdichtungs- und Dämmarbeiten 2. Erstellung Verbindungsbauwerk zwischen Haus A und B (Massivbauweise UG, EG, teilweise OG) • Bodenplatte UG: D 35cm ca. 261 m³ • Ortbetondecke über UG u. EG jeweils, D = 26 cm: ca. 200 m³ • Ortbetondecke über OG, Aufbeton Filigranplattendecke: ca. 26 m³ • Ortbeton Unterzüge, Stürze, Ringanker: ca. 128 m³ • Erweiterung vorhandene Treppenhäuser im Obergeschoss in Massivbauweise • Abdichtungs- und Dämmarbeiten 3. Rohbauarbeiten im Bestandsbereich • Streifenfundamente inkl. Bodenöffnungen: ca. 18 m³ • Rohrverlegung unter Bodenplatte im Innenbereich inkl. Öffnen von Bestandsbodenplatten und Schließen von Bodenplattenausschnitten: ca. 30 m³ • Einbau von Stahlträgerlage auf vorhandener Decke über EG (Haus A + B) als Lastverteilerebene: ca. 19 t • Stahlträger im Bestandsbereich: ca. 13,5 t • Sicherungs- und Sichtschutzelementen aus Stahl im Bereich Dachterrasse: Länge ca. 83 m, Höhe ca. 2,77 m • Einbau Stahltreppe Treppenhaus Ost (2 Etagen): ca. 8,6 t 4. Mauerwerksarbeiten • Außenwände: Kalksandstein 24 cm, ca. 615 m² • Innenwände tragend: Kalksandstein 24 cm, ca. 920 m² • Mauerwerksaufkantungen: KS-Stein, ca. 150 m

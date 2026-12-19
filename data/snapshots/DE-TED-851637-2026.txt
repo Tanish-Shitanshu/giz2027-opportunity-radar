@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851637-2026
+Notice type: cn-standard
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bautischlerei-Einbauarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 15 - Tischlerausbauarbeiten
+Notice title [ENG]: Germany – Joinery and carpentry installation work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 15 - Tischlerausbauarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 15 - Tischlerausbauarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45420000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-15+01:00
+Procedure identifier: 1e46defd-b451-40ee-af6b-e19a6d70ac3c
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 15 - Tischlerausbauarbeiten
+
+Lot description [DEU]:
+Der Leistungsumfang beinhaltet die Ausführung von Tischlerausbauarbeiten, inkl. Werk- und Montageplanung: - 6 Einbauschränke b=50cm, h=ca. 2,37m - 2,84m, - 51 Einbauschränke b=100cm, h=ca. 2,37m - 2,84m, - 108 Schranktüren, b=50cm, h=ca. 2,24m - 2,71m, - ca. 5,0m Demontage und Wiederaufbau Schrankwand, - 1 Sitzstufenkonstruktion, 3 Stehtische, 9 Tafelschränke, - ca. 65m Sockelleistenmontage im Treppenhaus, - Demontage und Entsorgung Bestandsküche, ca. 9lfm.

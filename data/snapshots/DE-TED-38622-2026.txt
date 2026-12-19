@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 38622-2026
+Notice type: cn-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Wandverkleidungsarbeiten – TGZ_IH_Malerarbeiten
+Notice title [ENG]: Germany – Wall-covering work – TGZ_IH_Malerarbeiten
+Procedure title [DEU]: TGZ_IH_Malerarbeiten
+Buyer [DEU]: TGZ Halle Technologie- und Gründerzentrum Halle GmbH
+CPV: 45432210, 45233270
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-17+01:00
+Procedure identifier: 30e9ce8e-8efd-4c3e-a50a-b65630482978
+Official language: DEU
+
+Procedure description [DEU]:
+Maler- und Spachtelarbeiten
+Lot title [DEU]: TGZ_IH_Malerarbeiten
+
+Lot description [DEU]:
+319.34.01 TIEFGARAGE 319.34.01.2 - Grundierung Gussasphalt für Beschichtung , Epoxidharz, 2-komp. - 422 m² 319.34.01.3 - Anti-Rutsch-Beschichtung Gussasphalt, Epoxidharz, 2-komp. - 422 m² 319.34.01.4 / 5 - Stellplatznummerierung, Schablonentechnik - 30 Stk. 319.34.01.6 / 7 - Piktogramm "Behinderte" und "Fahrrad", Schablonentechnik - 2 Stk. 319.34.01.8 - Beschichtung von Rinnen in Bodenplatte mit wasserdampfdurchlässiger 2-K-Epoxid-Emulsion - 30 m 319.34.01.9/10 - Beschichtung von Pumpensümpfen in Bodenplatte mit wasserdampfdurchl. 2-K-Epoxid-Emulsion - 2 Stk. 319.34.02 ERDGESCHOSS 319.34.02.1 - Standgerüst, innen fahrbar - 2 Stk. 319.34.02.2 - Bauteile schützen - 1340 m² 319.34.02.3 - Innenflächen vorbereiten - 1870 m² 319.34.02.4 / 5 - Flächen überspannen mit Malergewebe, Wände und Decken - 1870 m² 319.34.02.8 / 9 - Grundierung Wände und Decken - 1870 m² 319.34.02.11 /12 - Beschichtung Wände und Decken mit Silikatfarbe, scheuerbeständig - 1870 m² 319.34.02.15 - 17 - Fugendichtung innen (Wand- und Deckenixsel, Türen/Fenster, Wandanschlüsse), Acryl - 1400 m 319.34.02.18 / 19 - Versiegelung Sockelleisten (Holz und Aluminium) zu aufgehenden Bauteilen - 555 m 319.34.03 OBERGESCHOSS 1 [REDACTED] - Bauteile schützen - 2485 m² 319.34.03.2 - Innenflächen vorbereiten - 3775 m² 319.34.03.3 / 4 - Flächen überspannen mit Malergewebe, Wände und Decken - 3775 m² 319.34.03.6 - 8 - Grundierung Wände und Decken - 3775 m² 319.34.03.11 /12 - Beschichtung Wände und Decken mit Silikatfarbe, scheuerbeständig - 3775 m² 319.34.03.12 - 14 - Fugendichtung innen (Wand- und Deckenixsel, Türen/Fenster, Wandanschlüsse), Acryl - 3072 m 319.34.03.15 - Versiegelung Sockelleisten (Holz) zu aufgehenden Bauteilen - 1135 m 319.34.04 IMPRÄGNIERUNG TREPPEN 319.34.04.1 - Reinigung von Trittstufen, Sichtbetonreiniger - 58 m² 319.34.04.2 - Reinigung von Setzstufen, Sichtbetonreiniger - 34 m² 319.34.04.3 - Reinigung von Treppenpodeste, Sichtbetonreiniger - 98 m² 319.34.04.4 - Schleifen von Trittstufen, Winkelschleifer - 58 m² 319.34.04.5 - Schleifen von Treppenpodesten, Winkelschleifer - 98 m² 319.34.04.6 - Imprägnierung Trittstufen - 58 m² 319.34.04.7 - Imprägnierung Setzstufen - 34 m² 319.34.04.8 - Imprägnierung Treppenpodeste - 98 m² 319.34.04.9 - Musterfläche Treppenimprägnierung - 1 Stk.

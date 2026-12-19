@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 736915-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Betriebsgebäude KA Leverkusen: Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Betriebsgebäude KA Leverkusen: Rohbauarbeiten
+Procedure title [DEU]: Neubau Betriebsgebäude KA Leverkusen: Rohbauarbeiten
+Buyer [DEU]: Wupperverband
+CPV: 45223220, 45223200, 45220000
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Total value: 1096974 EUR
+Estimated value: 1096974 EUR
+Tender deadline: 2026-11-13+01:00
+Procedure identifier: e1d0a52b-8c42-484e-83fa-167198886f51
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten zur Errichtung des neuen Betriebsgebäudes auf der Kläranlage Leverkusen
+Lot title [DEU]: Neubau Betriebsgebäude KA Leverkusen: Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten zur Errichtung des neuen Betriebsgebäudes auf der Kläranlage Leverkusen

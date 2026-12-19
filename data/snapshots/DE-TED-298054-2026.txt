@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 298054-2026
+Notice type: can-standard
+Publication date: 2026-04-30+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Neubau Hilgenbergschule - Schlosserarbeiten
+Notice title [ENG]: Germany – Metalworking – Neubau Hilgenbergschule - Schlosserarbeiten
+Procedure title [DEU]: Neubau Hilgenbergschule - Schlosserarbeiten
+Buyer [DEU]: Stadt Stadtlohn, Der Bürgermeister
+CPV: 45262670
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Procedure identifier: 849d280c-c67b-4cf2-87a2-196bd7590d39
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau der Hilgenbergschule (Grundschule) - Schlosserarbeiten im Außen- und Innenbereich.
+Lot title [DEU]: Neubau Hilgenbergschule - Schlosserarbeiten
+
+Lot description [DEU]:
+Die Stadt Stadtlohn beabsichtigt auf dem Grundstück Hindenburgallee 10 den Neubau einer Grundschule. Vorgesehen ist eine dreizügige Grundschule für ca. 324 Schulkinder und ca. 40 Mitarbeiter/innen als schulisches Personal. Des Weiteren ist eine Mensa mit einer Aufwärmküche für die mittägliche Versorgung der Schulkinder vorgesehen. Das Gebäude ist zweigeschossig und nicht unterkellert. Im Erdgeschoss befinden sich übergeordnete schulische Räume, eine Mensa mit Küche, die Verwaltung und Technikzentrale. Im Obergeschoss werden in 4 "Clustern" jeweils Klassenräume um einen "offenen Lernbereich" gruppiert angeordnet. In das Obergeschoss des Baukörpers sind große Terrassen eingeschnitten, die als Freiklassen genutzt werden können. Die tragenden Konstruktionen werden als Massivbau, in Stahlbeton und Mauerwerk erstellt. Die Decken sind aus Stahlbeton als massive Stahlbetondecken mit Unterzügen geplant.

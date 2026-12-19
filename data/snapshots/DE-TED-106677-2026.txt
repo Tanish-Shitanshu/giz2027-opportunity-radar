@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 106677-2026
+Notice type: cn-standard
+Publication date: 2026-02-13+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Zimmerarbeiten und Dachdichtungsarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Zimmerarbeiten und Dachdichtungsarbeiten
+Procedure title [DEU]: Zimmerarbeiten und Dachdichtungsarbeiten
+Buyer [DEU]: Staatliches Bauamt Passau
+CPV: 45422000
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-24+01:00
+Procedure identifier: 60b9af17-2952-4bb1-93e7-205e179c2efd
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Abstellflächen SPz Puma TUK Regen Zimmerarbeiten und Dachdichtungsarbeiten Ca. 205 m3 KVH, C24 - Ca. 100 m3 BSH - Ca. 15.000 m verlegen/ aufstellen - Ca. 2400 m2 Wärmedämmung - Ca. 2400 m2 Unterdeckung - Ca. 4800 m2 OSB-Schalung - Ca. 2400 m2 Metalldachdeckung - Doppelstehfalz - Ca. 600 m Dachrandan-/ abschlüsse - Ca. 220 m Schneefangdoppelrohr - Ca. 230 m Dachentwässerung
+Lot title [DEU]: Zimmerarbeiten und Dachdichtungsarbeiten
+
+Lot description [DEU]:
+Neubau Abstellflächen SPz Puma TUK Regen Zimmerarbeiten und Dachdichtungsarbeiten Ca. 205 m3 KVH, C24 - Ca. 100 m3 BSH - Ca. 15.000 m verlegen/ aufstellen - Ca. 2400 m2 Wärmedämmung - Ca. 2400 m2 Unterdeckung - Ca. 4800 m2 OSB-Schalung - Ca. 2400 m2 Metalldachdeckung - Doppelstehfalz - Ca. 600 m Dachrandan-/ abschlüsse - Ca. 220 m Schneefangdoppelrohr - Ca. 230 m Dachentwässerung

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 539554-2026
+Notice type: cn-standard
+Publication date: 2026-08-04+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Junge Bühne, Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Neubau Junge Bühne, Rohbauarbeiten
+Procedure title [DEU]: Neubau Junge Bühne, Rohbauarbeiten
+Buyer [DEU]: Vergabe und Beschaffungszentrum Dortmund
+CPV: 45000000, 45223220
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-15+02:00
+Procedure identifier: 127069ad-1df3-4241-913b-20fd0b20eaba
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau Junge Bühne, Rohbauarbeiten
+
+Lot description [DEU]:
+Erdarbeiten: 180 m3 Fels für Gräben für Entwässerungsleitungen lösen / laden / entsorgen, 350 m3 Arbeitsräume verfüllen / verdichten, Schalung: 6.000 m2 Schalung Außenwände, teilw. einhäuptig, teilweise mit Sichtbetonanforderung bis SB 3 14.800 m2 Schalung Innenwände, teilweise mit Sichtbetonanforderung bis SB 3, 5.000 m2 Schalung Decken, 1060 m2 Schalung Dachdecken, 1.100 m2 Schalung Unterzüge, Überzüge / Attiken Bewehrung: 1.040 t Bewehrung für Ortbetonbauteile und (Halb-) Fertigteile, Ortbeton: 490 m3 Ortbeton Bodenplatte C30/37, WU, D = 25 bis 65 cm, 1.100 m3 Ortbeton Außenwände C30/37, teilweise mit Sichtbetonanfoderung bis zu SB3, D = 15 bis 35 cm, 2.0700 m3 Ortbeton Innenwände C30/37, teilweise mit Sichtbetonanforderung bis zu SB3, D = 15 bis 50 cm, 1550 m3 Ortbeton Decken und Dachdecke, C30/37, D 20 bis 70 cm, 70 m3 Ortbeton Treppenpodeste/-läufe, 140 m3 Ortbeton Unterzüge und Balken, C30/37, B 25 bis 50 cm 50 m3 Ortbeton Attika, C30/37, Abdichtung / Dämmung: 3300 m² WU-Konstruktionen aus Frischbetonverbundsysteme, 825 m Fugenbleche B 170 m 1500 m2 Perimeterdämmung XPS, D = 8 bis 16 cm Fertigteile: 64 St gerade Treppenläufe, als Fertigteile, C30/37, unterschiedliche Abmessungen einschl. Trittschalldämmelemente 560 m2 Halbfertigteil-Wände, als Elementwandplatte C30/37, H= 2 bis 12,5m, einschl. Füllbeton 280 m2 Halbfertigteil-Decken, als T-Binder C50/60, einschl. Aufbeton C30/37 Mauerwerk: 680 m2 KS-Mauerwerk, D=11,5 bis 17,5 cm Grundleitungen, Sprinklerleitungen: 520m Kanalrohre PE, DN50 bis DN200 einschl. Anschlüsse, als Grundleitungen 170m Kunststoffrohre DN25 bis DN65, als Sprinklerleitungen verlegt in Ortbetonbauteilen 3600m Kunststoff-Panzerrohre, flexibel, als Betonleerrohre Stahlbauarbeiten: 33t Vierendeelträger aus Stahl S355 (Nachweis EXC3 erforderlich) 960 St Kopfbolzendübel auf Obergurt der Vierendeelträger 700 m2 Korrosionsschutzbeschichtung C2 VH auf Vierendeelträger

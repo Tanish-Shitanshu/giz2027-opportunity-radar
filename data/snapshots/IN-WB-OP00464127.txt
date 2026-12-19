@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00464127
+Notice type: Contract Award
+Notice date: 22-Aug-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 01A/EPC/SDRF/RWD/UPREPARE/2025
+Bid description: Rebid for selection of firm for Designing & Construction of outdoor training components at SDRF Head Quarter, Jolly grant, Dehradun under EPC .
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179749-Uttarakhand Disaster Preparedness and Resilience Project
+Loan/Credit/TF Info:IBRD-96540
+Bid/Contract Reference No:01A/EPC/SDRF/RWD/UPREPARE/2025
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Design and Construction of outdoor Training component of SDRF under the package no:1A/EPC/SDRF/RWD/UPREPARE/2025
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/05/25
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+SINGHAL ENGINEERING (1118171)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 212700000.00
+Signed Contract price
+INR 212700000.00
+[REDACTED]

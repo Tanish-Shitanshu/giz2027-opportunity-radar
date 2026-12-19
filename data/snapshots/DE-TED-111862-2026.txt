@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 111862-2026
+Notice type: can-standard
+Publication date: 2026-02-17+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – GAZ - Los 22 (Trockenbauarbeiten)
+Notice title [ENG]: Germany – Plasterboard works – GAZ - Los 22 (Trockenbauarbeiten)
+Procedure title [DEU]: GAZ - Los 22 (Trockenbauarbeiten)
+Buyer [DEU]: Landkreis Vorpommern-Greifswald - Der Landrat
+Winner [DEU]: KAEFER Deutschland Pro Services GmbH
+CPV: 45324000, 45000000, 45422000
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 984818.31 EUR
+Result value: 984818.31 EUR
+Procedure identifier: 239a7302-acd7-4850-8f43-a6e3256b33ab
+Official language: DEU
+
+Procedure description [DEU]:
+Trockenbauarbeiten inkl. mobiler Trennwände, Glassystemwände und Stahlblechtüren im Rahmen der Errichtung des Neubaus des Gefahrenabwehrzentrums des Landkreis Vorpommern-Greifswald am Standort Greifswald. (Details s. Leistungsbeschreibung).
+Lot title [DEU]: GAZ - Los 22 (Trockenbauarbeiten)
+
+Lot description [DEU]:
+Es wird ein 3-geschossiges, rechteckiges Gebäude aus Stahlbeton errichtet. Das EG und das 1.OG erhalten eine kerngedämmte Fassade mit Verblendmauerwerk, das 2.OG erhält eine hinterlüftete Metallfassade. Das 2.OG kragt auf der Nordseite um ca. 2,5m aus. Das Dach besteht aus einem Flachdach auf dem Haustechnikgeräte verortet sind und einem Satteldach mit geringer Neigung unter 5 Grad. Beide Dächer sind mit PV-Modulen belegt und erhalten eine extensive Dachbegrünung. - BGF: ca. 4.550 qm - Gebäudeabmessung: ca. 62,5 m x 24,0 m

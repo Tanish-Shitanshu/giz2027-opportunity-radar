@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00427612
+Notice type: Contract Award
+Notice date: 18-Feb-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KULLU-500941-CW-RFQ
+Bid description: Const. of Dry Stone Check Barriers under APO IDP units Shamshi, Banjar & Naggar for the FY 2025-26
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P165129-Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal Pradesh
+Loan/Credit/TF Info:IBRD-90410
+Bid/Contract Reference No:IN-DPO, KULLU-500941-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Job No. 130/SMS Construction of dry stone check barriers over Shantiven Nallah ,W-04 in GP Jia under APO Shamshi for the year 2025-26
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/08/29
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+JAI BIR NATH, CONST. PVT. LTD. (951809)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 265610.46
+Evaluated Bid Price
+INR 265610.46
+Signed Contract price
+INR 265610.46
+[REDACTED]

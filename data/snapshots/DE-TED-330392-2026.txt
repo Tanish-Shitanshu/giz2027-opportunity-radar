@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 330392-2026
+Notice type: cn-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Verglasungsarbeiten – Neubau Kriminalpolizeidirektion und Polizeirevier Calw Fenster, Außentüren - Glasfassade, Holz, Sonnenschutz; DIN 18361
+Notice title [ENG]: Germany – Glazing work – Neubau Kriminalpolizeidirektion und Polizeirevier Calw Fenster, Außentüren - Glasfassade, Holz, Sonnenschutz; DIN 18361
+Procedure title [DEU]: Neubau Kriminalpolizeidirektion und Polizeirevier Calw Fenster, Außentüren - Glasfassade, Holz, Sonnenschutz; DIN 18361
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Pforzheim
+CPV: 45441000, 45421100, 45443000
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Total value: 2250000 EUR
+Estimated value: 2250000 EUR
+Tender deadline: 2026-06-08+02:00
+Procedure identifier: 0e5b2136-a20a-43b6-a650-acb4883aa653
+Official language: DEU
+
+Procedure description [DEU]:
+Fenster, Außentüren - Glasfassade, Holz, Sonnenschutz; DIN 18361
+Lot title [DEU]: Fenster, Außentüren - Glasfassade, Holz, Sonnenschutz; DIN 18361
+
+Lot description [DEU]:
+Bei der Neubaumaßnahme "Kriminalpolizeidirektion und Polizeirevier" in Calw handelt es um einen 4-geschossigen Neubau in Hybridbauweise aus Stahlbeton und Holz. Die Leistung umfasst sämtliche Holzfensterelemente (inkl. Fensterbänken, innen- und außenliegenden Fensterleibungen, Fenstersimsen), den zugehörigen außenliegenden Sonnenschutz sowie die, zwischen den Geschossen verordneten, horizontalen Brandsperren. Leistung Holzfenster inkl. Alu-Leibungsbekleidung, Fenstersims, größtenteils Sonnenschutz und innenseitiger Holzfensterbänke und Holzleibungen. Brandsperren aus Stahlblech, pulverbeschichtet, Elementlängen ca. 2 bis 3m, mehrfach gekantet. Inklusive UK (Winkel Schweißprofile zur Befestigung an Fassade, Stoßbleche und Übergangsbleche etc.) und Befestigungsmittel. Maßnahmen / Massen: Holzfenster vor StB.-Wand (Maße größtenteils ca. 0,86m x 2,05m, RC2/RC3): ca. 100 St. Holzfenster vor StB.-Wand (Maße größtenteils ca. 0,86m x 2,16m, kein RC): ca. 80 St. Holzfenster in Holzrahmenbau (Maße größtenteils ca. 0,77m x 2,05m, kein RC): ca. 265 St. Brandsperren vor StB.-Wand (zweiteilig, Abwicklung Teil 1 ca. 68cm, Teil 2 ca. 35cm): ca. 265m Brandsperren vor Holzrahmenbau (zweiteilig, Abwicklung Teil 1 ca. 68cm, Teil 2 ca. 24cm): ca. 190m Brandsperren vor StB.-Wand Innenhof 1 (zweiteilig, Abwicklung Teil 1 ca. 86cm, Teil 2 ca. 24cm): ca. 80m Weitere zweiteilige Brandsperren mit unterschiedlichen Abwicklungslängen: ca. 20m Vorbaumarkisen: ca. 384 Stk. Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

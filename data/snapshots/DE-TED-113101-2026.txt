@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 113101-2026
+Notice type: cn-standard
+Publication date: 2026-02-17+01:00
+Notice title [DEU]: Deutschland – Bau von Bahnhöfen – Umbau und Erweiterung Komponentenaustauschhalle Plochingen - Tief- und Massivbau
+Notice title [ENG]: Germany – Railway station construction work – Umbau und Erweiterung Komponentenaustauschhalle Plochingen - Tief- und Massivbau
+Procedure title [DEU]: Umbau und Erweiterung Komponentenaustauschhalle Plochingen - Tief- und Massivbau
+Buyer [DEU]: DB Regio AG (Bukr 12)
+CPV: 45213321, 45223220
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-27+01:00
+Procedure identifier: e1e7443a-d6cb-4cb6-8f77-5d96d702babb
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau und Erweiterung Komponentenaustauschhalle Plochingen - Tief- und Massivbau Umbau einer bestehenden Halle mit Erstellung von 5 Stahlbeton-Gruben (4,0 x 4,6 x 5,5m) zur Aufnahme einer Unterflurhebeanlage (separater Vergabeprozess). 1000 to Aushub - Rückbau und Entsorgung. In geringem Umfang auch Gleisbauarbeiten erforderlich.
+Lot title [DEU]: Umbau und Erweiterung Komponentenaustauschhalle Plochingen - Tief- und Massivbau
+
+Lot description [DEU]:
+Umbau und Erweiterung Komponentenaustauschhalle Plochingen - Tief- und Massivbau Umbau einer bestehenden Halle mit Erstellung von 5 Stahlbeton-Gruben (4,0 x 4,6 x 5,5m) zur Aufnahme einer Unterflurhebeanlage (separater Vergabeprozess). 1000 to Aushub - Rückbau und Entsorgung. In geringem Umfang auch Gleisbauarbeiten erforderlich.

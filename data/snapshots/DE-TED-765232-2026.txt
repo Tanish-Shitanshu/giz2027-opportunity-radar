@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 765232-2026
+Notice type: cn-standard
+Publication date: 2026-11-04+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – JPHS_2101_Erweiterung Schulgebäude-3.016
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – JPHS_2101_Erweiterung Schulgebäude-3.016
+Procedure title [DEU]: JPHS_2101_Erweiterung Schulgebäude-3.016
+Buyer [DEU]: Landkreis Tuttlingen
+CPV: 45111000
+Place of performance (NUTS): DE137
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-09+01:00
+Procedure identifier: cef7ab71-fb0a-4ed3-84a0-7791d9f6b2e3
+Official language: DEU
+
+Procedure description [DEU]:
+Kurze Beschreibung HOLZBAUARBEITEN Decken Rippendecke mit Rippen 2.315,00 m2 Dachvorsprung 805,00 m2 Dachelement 717,00 m2 Außenwand-Elemente Außenwände Holzrahmenbauweise 190,00 m2 Außenwand EG + OG, Holzrahmen 586,00 m2 Holzattika-Aufkantung, aus bestehenden BSH-Trägern 250,00 m Innenwand-Elemente Wände CLT 5-lagig 297,00 m2 Vorhangfassade Holzvorhangfassade, Nut-Feder-Schalung Fensterbereich 140,00 m2 Holzvorhangfassade, Nut-Feder-Schalung Brüstungsbereich 400,00 m2 Lisenen 146,00 St SONNENSCHUTZARBEITEN Fensterelemente Fensterelemente, verschiedene Formate 118,00 St SONNENSCHUTZSARBEITEN Sonnenschutzelemente Markisen-Anlage, verschiedene Formate 100,00 St
+Lot title [DEU]: JPHS_2101_Erweiterung Schulgebäude-3.016
+
+Lot description [DEU]:
+siehe Kurzbeschreibung

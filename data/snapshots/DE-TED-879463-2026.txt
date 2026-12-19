@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 879463-2026
+Notice type: cn-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – 1H0007, Neubau Feuerwehr Ahrweiler - Los 080 Straßen, Wege, Plätze
+Notice title [ENG]: Germany – Road construction works – 1H0007, Neubau Feuerwehr Ahrweiler - Los 080 Straßen, Wege, Plätze
+Procedure title [DEU]: 1H0007, Neubau Feuerwehr Ahrweiler - Los 080 Straßen, Wege, Plätze
+Buyer [DEU]: Aufbau- und Entwicklungsgesellschaft Bad Neuenahr-Ahrweiler mbH
+CPV: 45233120, 45233222, 45111200
+Place of performance (NUTS): DEB12
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: c51e7c38-fb80-4ed2-8abc-bee37a3ebc18
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau Feuerwehr Ahrweiler: Neubau eines Feuerwehrgerätehauses als Ersatz für den Feuerwehrstandort Ahrweiler. Das Gebäude umfasst eine Fahrzeughalle mit 12 Stellplätzen sowie Funktions-, Schulungs- und Verwaltungsbereiche. Der dreigeschossige Baukörper mit Unter-, Erd- und Obergeschoss hat eine Nettogrundfläche von ca. 2.350 m². Das Untergeschoss wird in Stahlbeton-, die Obergeschosse in Holzbauweise errichtet. Die Dachflächen erhalten eine Photovoltaikanlage und eine extensive Begrünung. Los 080 – Straßen, Wege, Plätze Im Rahmen des Loses sind insbesondere folgende Leistungen auszuführen: - Rückbau provisorischer Gehwege und Baustellenzufahrten - Erdarbeiten, Leitungsgräben und Geländeaufbau - Herstellung von Frostschutz- und Schottertragschichten - Anschlussleitungen und Entwässerungseinrichtungen - Borde, Pflasterrinnen, Kastenrinnen und Abläufe - Betonsteinpflasterflächen und Pflasterarbeiten im Untergeschoss - Betonflächen für Übungsfläche, Waschplatz und Einfahrt zur Fahrzeughalle - Asphaltarbeiten an Rampe und Gehweg - Ausstattung mit Pollern, Beleuchtung, Fahnenmasten, Lärmschutzwand, Schrankenanlage, Stufenbelägen, Sichtschutzmauer und Fahrradbügeln - Vegetationstechnische Arbeiten, Pflanzungen und Fertigstellungspflege Grobmassen - ca. 1.845 m² Betonsteinpflaster für Außenanlagen - ca. 655 m² Betonsteinpflaster im Untergeschoss - ca. 250 m² Asphaltfläche an der Rampe - ca. 190 m² provisorische Asphaltfläche im Gehwegbereich - ca. 65 m³ Beton für die Übungsfläche - ca. 20 m³ Beton für den Waschplatz - ca. 45 m³ Beton für die Einfahrt zur Fahrzeughalle - ca. 61 m Kastenrinnen NW 220, NW 320 und NW 150 - ca. 65 m Flachrinne NW 200 - ca. 22,5 m Fassadenrinne - ca. 450 m² Wieseneinsaat - 8 Hochstämme und weitere Sträucher, Stauden und Bodendecker
+Lot title [DEU]: 1H0007, Neubau Feuerwehr Ahrweiler - Los 080 Straßen, Wege, Plätze
+
+Lot description [DEU]:
+Ersatzneubau Feuerwehr Ahrweiler Neubau eines Feuerwehrgerätehauses als Ersatz für den Feuerwehrstandort Ahrweiler. Das Gebäude umfasst eine Fahrzeughalle mit 12 Stellplätzen sowie Funktions-, Schulungs- und Verwaltungsbereiche. Der dreigeschossige Baukörper mit Unter-, Erd- und Obergeschoss hat eine Nettogrundfläche von ca. 2.350 m². Das Untergeschoss wird in Stahlbeton-, die Obergeschosse in Holzbauweise errichtet. Die Dachflächen erhalten eine Photovoltaikanlage und eine extensive Begrünung. Los 080 – Straßen, Wege, Plätze Im Rahmen des Loses sind insbesondere folgende Leistungen auszuführen: - Rückbau provisorischer Gehwege und Baustellenzufahrten - Erdarbeiten, Leitungsgräben und Geländeaufbau - Herstellung von Frostschutz- und Schottertragschichten - Anschlussleitungen und Entwässerungseinrichtungen - Borde, Pflasterrinnen, Kastenrinnen und Abläufe - Betonsteinpflasterflächen und Pflasterarbeiten im Untergeschoss - Betonflächen für Übungsfläche, Waschplatz und Einfahrt zur Fahrzeughalle - Asphaltarbeiten an Rampe und Gehweg - Ausstattung mit Pollern, Beleuchtung, Fahnenmasten, Lärmschutzwand, Schrankenanlage, Stufenbelägen, Sichtschutzmauer und Fahrradbügeln - Vegetationstechnische Arbeiten, Pflanzungen und Fertigstellungspflege Grobmassen - ca. 1.845 m² Betonsteinpflaster für Außenanlagen - ca. 655 m² Betonsteinpflaster im Untergeschoss - ca. 250 m² Asphaltfläche an der Rampe - ca. 190 m² provisorische Asphaltfläche im Gehwegbereich - ca. 65 m³ Beton für die Übungsfläche - ca. 20 m³ Beton für den Waschplatz - ca. 45 m³ Beton für die Einfahrt zur Fahrzeughalle - ca. 61 m Kastenrinnen NW 220, NW 320 und NW 150 - ca. 65 m Flachrinne NW 200 - ca. 22,5 m Fassadenrinne - ca. 450 m² Wieseneinsaat - 8 Hochstämme und weitere Sträucher, Stauden und Bodendecker

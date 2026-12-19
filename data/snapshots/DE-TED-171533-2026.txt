@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 171533-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Bau von Grundschulen – 2025-0395, Gerüstarbeiten, Sanierung und Erweiterung GGS-Opladen, Hans-Schlehahn-Str.6, 51379 Leverkusen
+Notice title [ENG]: Germany – Primary school construction work – 2025-0395, Gerüstarbeiten, Sanierung und Erweiterung GGS-Opladen, Hans-Schlehahn-Str.6, 51379 Leverkusen
+Procedure title [DEU]: 2025-0395, Gerüstarbeiten, Sanierung und Erweiterung GGS-Opladen, Hans-Schlehahn-Str.6, 51379 Leverkusen
+Buyer [DEU]: Stadt Leverkusen - Fachbereich Recht und Vergabestelle
+CPV: 45214210, 44212310
+Place of performance (NUTS): DEA24
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-16+02:00
+Procedure identifier: 1963ffed-b3e8-45dd-a357-c06a8313cc87
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstarbeiten, Sanierung und Erweiterung GGS-Opladen, Hans- Schlehahn- Str.6, 51379 Leverkusen
+Lot title [DEU]: 2025-0395, Gerüstarbeiten, Sanierung und Erweiterung GGS-Opladen, Hans-Schlehahn-Str.6, 51379 Leverkusen
+
+Lot description [DEU]:
+Die Stadt Leverkusen beabsichtigt eine Sanierung und Erweiterung der Grundschule Hans-Schlehahn-Straße. Dies erfolgt über einen neuen 2-geschossigen Anbau, der den Bestand (Sanierung) erweitert, sowie den Anbau eines neuen 2-geschossigen Clustergebäudes Richtung Sporthalle. Die neuen Gebäude werden in Massivbauweise (Stahlbeton, Mauerwerk etc.) erstellt und sind nicht unterkellert. Die neuen großen Dachflächen erhalten ein Gründach inkl. PV-Anlage. Der Bestand ist teilunterkellert. Bezugshöhe des Bestandes/Anbaues: 62.92 ü.N.N = OKFFB EG Bezugshöhe des Clusterneubaus Richtung Sporthalle: 62.45 ü.N.N = OKFFB EG BGF: 4226,60 m2 NGF: 3.555,52 m2 BRI: 15.742,36 m3 Die angrenzende Sporthalle und Kita, die parallel in Nutzung bleiben, werden aktuell über das Bestandsgebäude versorgt (Gas, Strom, Wasser) HAUPTMASSEN GERÜSTARBEITEN Die Gerüstarbeiten umlaufen das Bestandsgebäude sowie die Neubauten. Besonderes Augenmerk ist auf die angrenzende Situation zur Sporthalle hin zu beachten (S. Fußgängertunnel etc.). Neubauten Standfläche Neubauten 160m Längsorientiertes Standgerüst Neubauten 680qm Ballastgewicht 17 Stk. Treppenaufgänge 4 Stk. Bestand Standfläche Neubauten 1602m Längsorientiertes Standgerüst Neubauten 1.900qm Ballastgewicht 25 Stk. Innengeländer 790m 2-läufige Treppe 130qm Treppenaufgänge 4 Stk.

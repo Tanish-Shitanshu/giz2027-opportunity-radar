@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 604745-2026
+Notice type: cn-standard
+Publication date: 2026-09-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45000000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-06+02:00
+Procedure identifier: 19680e15-262c-4e58-9a2a-9bbe61d3bbd2
+Official language: DEU
+
+Procedure description [DEU]:
+Generalinstandsetzung des Westfriedhofs, Baldustr. 28, 80637 München, 10. Stadtbezirk, FlNr. 1209/0, Gemarkung Moosach, Teil 2 - Betriebshof Gewerk: Baumeisterarbeiten
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Kernmengen Baumeisterarbeiten: Grundriss Gebäude: U-förmig mit Innenhof Wandlängen außen: 2 x 65,70 m, 40,52 m, 25,38 m und 8,80 m Wandlängen Innenhofseiten: 2 x 56,60 m, 23,02 m, 16,78 m, 2 x 8,80 m Gebäudehöhen: 3,65 m und 5,15 m Baustelleneinrichtung: - Bauzaun 57 m - Bautor 1 St - Baufeldbeleuchtung 1 psch - Baucontaineranlage: 2 Büro AG, 2 Sanitärcontainer mit Anschlussarbeiten 60 m² Erdarbeiten: - Planie Baufeld und verdichten 5.100 m² - Erdaushub 2.600 m³ - Erdmaterial liefern + verfüllen 795 m³ - Seitl. Gelagertes material verfüllen 445 m³ Beton- und Stahlbetonarbeiten: - Sauberkeitsschicht Fundamente 370 m² - Sauberkeitsschicht Bodenplatte 1.015 m² - Ortbeton Streifen- u. Einzelfundamente 141 m³ - Fundamentschalung 551 m² - Wände Ortbeton Sichtbeton SB3 131 m³ - Wände Schalung 1.080 m² - Stützen Ortbeton Sichtbeton SB3 15 m³ - Stützenschalung 169 m² - Unterzüge Ortbeton Sichtbeton SB3 16 m³ - Unterzüge Schalung 149 m² - Bodenplatten Ortbeton 213 m³ - Davon flügelgeglättet 1.062 m² - Stab- und Mattenstahl B500A DIN 488 28 t - Rückbiegeanschlüsse 43 St - Fertigteilschächte Hohlkastenelemente 2 St - Fertigteil-Wände 24 m² Abdichtungsarbeiten: - Oberflächenschutzsystem OS 5b (DI) 640 m² (Polymer-Zementgemisch) - Sockelbeschichtung Acryldispersion 180 m² ELT-Anlagen Außenbereich: - Boden für Gräben + Schächte 120 m³ - Sand für Gräben 36 m³ - Kabelschutzrohr 500 m - Kabelschacht 1 St - Rohranbindungen 6 St Arbeiten gegen Nachweis

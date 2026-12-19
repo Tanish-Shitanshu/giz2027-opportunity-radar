@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 841452-2026
+Notice type: cn-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 408 Elektroinstallation
+Notice title [ENG]: Germany – Electrical fitting work – Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 408 Elektroinstallation
+Procedure title [DEU]: Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 408 Elektroinstallation
+Buyer [DEU]: Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock
+CPV: 45311200
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Total value: 166770000 EUR
+Estimated value: 166770000 EUR
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: d4ed69c7-8c41-4d1f-ae8b-a4c02c84edf0
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Baufeld zwischen "Lange Straße", "Am Kanonsberg" und dem Parkplatz "Am Bussebart" in Rostock lässt der Auftraggeber den Neubau des Volkstheaters Rostock errichten. Der Standort des geplanten Theaters befindet sich innerhalb des historischen Stadtkerns nahe der ehemaligen Stadtmauer / Kröpeliner Tor. Benachbart liegt das städtebaulich markante „Haus der Schifffahrt“, das im Jahr 1962 fertiggestellt worden ist. Der Theater-Neubau ist als Stahlbetonbau geplant; teilweise kommen aber auch Stahl- und Verbundträger/-stützen zur Ausführung. Der Lastabtrag erfolgt teilweise über wandartige Träger und Flachdecken in Ortbeton. Der Theater-Neubau ist als 4-Sparten-Theater mit einem Großen Saal (ca. 650 Sitzplätze), einer Raumbühne (ca. 200 Sitzplätze) sowie zwei großen und zwei kleinen Probebühnen konzipiert. Darüber hinaus werden im Theater-Neubau noch Räumlichkeiten für öffentliche Gastronomie in den Ebenen E3 und E7 angeboten. Das Theater verfügt über drei Untergeschosse; in der untersten Ebene (E-3) wird eine öffentliche Tiefgarage mit ca. 100 Kfz-Stellplätzen vorgesehen. Die Zu- und Ausfahrtsrampe ist auf der Nordseite zum Parkplatz "Am Bussebart" angeordnet. Auch die Ver- und Entsorgungsanfahrt liegt auf der Nordseite des Theater-Neubaus.
+Lot title [DEU]: Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 408 Elektroinstallation
+
+Lot description [DEU]:
+Die Leistung beinhaltet im Einzelnen u.a. - 1 St. Mittelspannungsschaltanlage 20 KV - 3 St. Transformatoren 20 kV/ 1.000 kVA - 1 St. Netzersatzanlage 800 kV - 1 St. Sicherheitsbeleuchtungsanlage ca. 100 Ah - 1 St. PV – Anlage ca. 200 Module - 2 St. NSHV 4.000 A - ca. 65 St. NS - Unterverteilungen - ca. 6.500 St. Leuchten - ca. 250.000 m Installationskabel 3 x 1,5/ 3 x 2,5 - ca. 30.000 m NYY 1 x 300 - ca. 20.000 m KNX – Kabel - ca. 1.000 m Bodenkanal - ca. 10.000 m Kabeltrassen - ca. 5.000 St. Schuko – Steckdosen - psch KNX – Secure - Anlage mit Visualisierung - ca. 500 St. Brandschottungen verschiedenen Größen - Gerüste und Hebebühnen

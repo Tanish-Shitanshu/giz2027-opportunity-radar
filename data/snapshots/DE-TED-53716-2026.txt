@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 53716-2026
+Notice type: can-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Stromversorgungsanlagen – E_03 Photovoltaikanlage
+Notice title [ENG]: Germany – Electricity supply installations – E_03 Photovoltaikanlage
+Procedure title [DEU]: E_03 Photovoltaikanlage
+Buyer [DEU]: Landratsamt Landshut Kreiseigener Hochbau
+Winner [DEU]: Brandhuber Elektro GmbH
+CPV: 45315300, 45261215, 45311000, 45311100, 45311200
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Total value: 428907 EUR
+Result value: 428907 EUR
+Procedure identifier: 8d1ba78f-59a6-4ec2-bd5d-96f677f75615
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Neubau handelt es sich um einen Massivbau mit Flachdecken, mit tragenden Trennwänden innen und Stahlbetonstützen/ bzw. -wänden mit einer vorgehängten, hinterlüfteten Holz-Element-Fassade. Die Außenwände und die Bodenplatte in den unterirdischen Geschossen werden aus Stahlbeton errichtet. In dieser Anlage werden für den Schulbetrieb und der Energiereduzierung eine Photovoltaikanlage mit den zugehörigen Niederspannungsinstallationen, wie auch Starkstrom- und Fernmeldeinformationstechnische Anlagen auf der bauseitigen Unterkonstruktion errichtet. - Photovoltaikfläche, Module BT-A 112St. - Photovoltaikfläche, Module BT-B 178St. - Photovoltaikfläche, Module BT-C 258St. - Wechselrichter 40-125kW 4St - Niederspannungsschaltanlagen PV 2St - Verlegesysteme Trassen 1.000m - Kabel und Leitungen Starkstrom 5000m - Kabel und Leitungen Gleichstrom 2500m - Kable und Leitungen Schwachstrom 1.000m
+Lot title [DEU]: E_03 Photovoltaikanlage
+
+Lot description [DEU]:
+Bei dem Neubau handelt es sich um einen Massivbau mit Flachdecken, mit tragenden Trennwänden innen und Stahlbetonstützen/ bzw. -wänden mit einer vorgehängten, hinterlüfteten Holz-Element-Fassade. Die Außenwände und die Bodenplatte in den unterirdischen Geschossen werden aus Stahlbeton errichtet. In dieser Anlage werden für den Schulbetrieb und der Energiereduzierung eine Photovoltaikanlage mit den zugehörigen Niederspannungsinstallationen, wie auch Starkstrom- und Fernmeldeinformationstechnische Anlagen auf der bauseitigen Unterkonstruktion errichtet. - Photovoltaikfläche, Module BT-A 112St. - Photovoltaikfläche, Module BT-B 178St. - Photovoltaikfläche, Module BT-C 258St. - Wechselrichter 40-125kW 4St - Niederspannungsschaltanlagen PV 2St - Verlegesysteme Trassen 1.000m - Kabel und Leitungen Starkstrom 5000m - Kabel und Leitungen Gleichstrom 2500m - Kable und Leitungen Schwachstrom 1.000m

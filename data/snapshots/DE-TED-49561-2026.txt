@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 49561-2026
+Notice type: can-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bundesrat - Anbau mit Besucherzentrum - Estricharbeiten - Vergabe 1951/2025
+Notice title [ENG]: Germany – Construction work – Bundesrat - Anbau mit Besucherzentrum - Estricharbeiten - Vergabe 1951/2025
+Procedure title [DEU]: Bundesrat - Anbau mit Besucherzentrum - Estricharbeiten - Vergabe 1951/2025
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben
+Winner [DEU]: Andic GmbH
+CPV: 45000000, 45262320
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 79561.93 EUR
+Result value: 79561.93 EUR
+Procedure identifier: ef2c1cb6-c53c-4e45-9c51-8a07eaf69b6b
+Official language: DEU
+
+Procedure description [DEU]:
+Bundesrat - Anbau mit Besucherzentrum - Leipziger Str. 3-4, D-10117 Berlin Estricharbeiten - DIN 18353 - VE 3-12.1
+Lot title [DEU]: Bundesrat - Anbau mit Besucherzentrum - Estricharbeiten - Vergabe 1951/2025
+
+Lot description [DEU]:
+VE 3-12.1 Estricharbeiten Auf dem Grundstück Leipziger Straße 2 in Berlin-Mitte wird ein Anbau des Bundesrates mit Besucherzentrum errichtet. Das Gebäude ist gegliedert in einen 5-geschossigen Kopfbau und einen L-förmigen, 6-geschossigen Verwaltungstrakt. 1. Art und Umfang der Leistung: ca. 1.310 m2 Untergrund reinigen Stahlbeton lose Verunreinigung absaugen ca. 762 m2 Wärmedämmschicht als Ausgleichsschicht Fußboden MW DEO WLG 035 ca. 856 m2 Wärmedämmschicht Fußboden MW DEO WLG 035 ca. 6 m2 Gefälledämmung Fußboden bis 2% MW DEO WLG 035 ca. 788 m2 Trittschalldämmschicht MW DES ca. 338 m2 Ausgleichsschicht Schüttung EPS-Leichtzuschlag zementgebunden ca. 113 m2 Gefälle herstellen bis 3% aus Ausgleichsschicht Schüttung EPS-Leichtzuschlag zementgebunden ca. 1.325 m2 Trennschicht/Abdeckung PE-Folie ca. 221 m2 Abdichtung einlagig Elastomerbahn EPDM ca. 140 m2 Schutzlage Abdichtung Polyestervlies ca. 714 m2 Zementestrich auf Dämmschicht ca. 109 m2 Zementestrich auf Trennschicht ca. 385 m2 Zement-Heizestrich Bauart A ca. 1.513 m Randdämmstreifen PE-Schaum ca. 120 m Bewegungsfuge Estrich ca. 175 m Estrichprofile ca. 3,4 m3 Ortbeton Sockel H 270mm unbewehrt C20/25 2. Ausführungsfristen: Beginn der Ausführung: 02/2026 Fertigstellung/Dauer: 03/2027 Verbindliche Einzelfristen 3. Hinweis auf BNB-Zertifizierung Für das Projekt wird eine BNB-Zertifizierung in Silber angestrebt. Der Auftragnehmer hat an der erfolgreichen Zertifizierung mitzuwirken. Der Auftragnehmer hat dazu entsprechende Anforderungen hinsichtlich Abfallarmut, Lärmarmut, Staubarmut sowie die Anforderungen gemäß Bundes-Bodenschutz- und Altlastenverordnung bei der Bauausführung zu beachten. Die Einhaltung der Anforderungen ist dem Auftraggeber in Form von mindestens monatlichen Baustellenbegehungsprotokollen nachzuweisen. Ein Muster zum Baustellenbegehungsprotokoll liegt den Vergabeunterlagen als Anlage bei. Für verwendete Holzprodukte sind FSC- bzw. PEFC-CoC-Handelszertifikate (Chain of Custody) nachzuweisen.

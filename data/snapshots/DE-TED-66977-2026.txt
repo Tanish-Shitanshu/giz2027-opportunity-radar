@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 66977-2026
+Notice type: can-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Malerarbeiten - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Painting work of buildings – Malerarbeiten - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Malerarbeiten - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+Winner [DEU]: Petra + Lukas Lohmann GmbH
+CPV: 45442110
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Total value: 73723 EUR
+Result value: 73723 EUR
+Procedure identifier: da436d41-fd0f-4316-b452-fea1079d30b7
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Malerarbeiten - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer sind alle in den Innenräumen anstehende Malerarbeiten hauptsächlich an Wänden und Decken durchzuführen. Es sollen auf neuen Trockenbauwänden glatte, gestrichene Flächen mit Oberflächenqualität Q3 entstehen. Des Weiteren sind Arbeiten an der Untersicht der Überdachungen im Außenbereich auszuführen. Weiterhin sind Lackierarbeiten an sichtbaren Stahlträgern und -Stützen, Türzargen aus Stahlblech, Stahlblechtüren, Heizkörperanschlüssen und sowie Fußbodenbeschichtungen in Technikräumen auszuführen. Die Stahl-Innentreppe und deren Geländer im Foyer sind durch den Auftragnehmer ebenfalls zu streichen.

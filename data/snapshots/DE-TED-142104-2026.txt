@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 142104-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Auzugsanlagen - GBS Grundschule Getrud-Steinl-Straße 12
+Notice title [ENG]: Germany – Lift installation work – Auzugsanlagen - GBS Grundschule Getrud-Steinl-Straße 12
+Procedure title [DEU]: Auzugsanlagen - GBS Grundschule Getrud-Steinl-Straße 12
+Buyer [DEU]: Stadt Nürnberg vertreten durch WBG KOMMUNAL GmbH
+CPV: 45313100
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-07+02:00
+Procedure identifier: c88a49de-3bd2-4b21-a725-84d048146d4a
+Official language: DEU
+
+Procedure description [DEU]:
+1 Personenaufzug (barrierefrei) mit ca. 1250 kg Tragkraft für 21 Personen, Einfachlader, 4 Haltestellen, Schacht Stahlbeton 1 Personenaufzug (barrierefrei) mit ca. 1000 kg Tragkraft für 13 Personen, Einfachlader, 2 Haltestellen, Schacht Stahlbeton
+Lot title [DEU]: Auzugsanlagen - GBS Grundschule Getrud-Steinl-Straße 12
+
+Lot description [DEU]:
+1 Personenaufzug (barrierefrei) mit ca. 1250 kg Tragkraft für 21 Personen, Einfachlader, 4 Haltestellen, Schacht Stahlbeton 1 Personenaufzug (barrierefrei) mit ca. 1000 kg Tragkraft für 13 Personen, Einfachlader, 2 Haltestellen, Schacht Stahlbeton

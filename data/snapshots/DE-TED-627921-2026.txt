@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 627921-2026
+Notice type: can-standard
+Publication date: 2026-09-11+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Weeze, Neubau Feuerwehrgerätehaus; BE, Gerüst-, Erdbau-, Rohbau-, Blitzschutz- und Klinkerarbeiten
+Notice title [ENG]: Germany – Structural shell work – Weeze, Neubau Feuerwehrgerätehaus; BE, Gerüst-, Erdbau-, Rohbau-, Blitzschutz- und Klinkerarbeiten
+Procedure title [DEU]: Weeze, Neubau Feuerwehrgerätehaus; BE, Gerüst-, Erdbau-, Rohbau-, Blitzschutz- und Klinkerarbeiten
+Buyer [DEU]: NRW.URBAN Kommunale Entwicklung GmbH
+Winner [DEU]: Franz van Stephoudt GmbH & Co.KG
+CPV: 45223220, 45112000, 45113000, 45262100, 45262521, 45312310
+Place of performance (NUTS): DEA1B
+Procedure type: open
+Contract nature: works
+Total value: 2650676.81 EUR
+Result value: 2650676.81 EUR
+Procedure identifier: 63e4dc32-f839-435b-bb23-ef5004d95588
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer Feuerwache für die Freiwillige Feuerwehr Weeze am Standort Straße Fährsteg in 47652 Weeze.
+Lot title [DEU]: Weeze, Neubau Feuerwehrgerätehaus; BE, Gerüst-, Erdbau-, Rohbau-, Blitzschutz- und Klinkerarbeiten
+
+Lot description [DEU]:
+Ausgeschrieben werden die Bauleistungen für Baustelleneinrichtung, Gerüst-, Rückbau-, Erd-, Rohbau-, Stahlbeton- und Mauerarbeiten sowie Klinker- und Riemchenarbeiten einschließlich der zugehörigen Nebenleistungen.

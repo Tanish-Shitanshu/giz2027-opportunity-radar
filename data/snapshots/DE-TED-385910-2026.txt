@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 385910-2026
+Notice type: cn-standard
+Publication date: 2026-06-05+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Neubau Grundschule Grebben/ Sonnenschutz, Fenster-, Verglasungs-, Rolladenarbeiten
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Neubau Grundschule Grebben/ Sonnenschutz, Fenster-, Verglasungs-, Rolladenarbeiten
+Procedure title [DEU]: Neubau Grundschule Grebben/ Sonnenschutz, Fenster-, Verglasungs-, Rolladenarbeiten
+Buyer [DEU]: Stadt Heinsberg
+CPV: 45421100, 45421143, 45421144, 45421145, 45441000
+Place of performance (NUTS): DEA29
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-06+02:00
+Procedure identifier: 1243ef01-a49e-4fc9-8202-34ea15a7244f
+Official language: DEU
+
+Procedure description [DEU]:
+01 Pfosten-Riegel Fassaden und Fenster 01.01 Pfosten-Riegel Fassaden 21 01.02 An-, Abschlüsse und zus. Profile PR-Fassaden 01.03 Aluminium Türen 01.04 Leibungen, Stürze, Fensterbänke 01.05 Sonnenschutz Senkrechtmarkise 01.06 Sonnenschutz Lochblech Kassetten 01.07 Sonstiges 01.08 Stundenlohnarbeiten/ Planung
+Lot title [DEU]: Neubau Grundschule Grebben/ Sonnenschutz, Fenster-, Verglasungs-, Rolladenarbeiten
+
+Lot description [DEU]:
+Baubeschreibung: Das Schulgrundstück befindet sich in heterogener städtebaulicher Lage. Ein markanter Gehölzbestand, vor allem an der südlichen Peripherie des Grundstückes, erweckt den Eindruck einer Schule im Park. Das Baufeld ist eingeschränkt durch die vorhandene und erhaltenswerte Busvorfahrt, sowie durch die Lage des bestehenden Schulgebäudes. Das Bestandsgebäude kann erst nach dem Umzug in das neue Schulgebäude abgerissen werden. Das zweiflügelige neue Schulgebäude platziert sich zwischen dem Bestandsgebäude, der Busvorfahrt und der Sporthalle. Durch die zwei versetzen Gebäudeflügel entstehen gefasste und räumlich definierte Bereiche für den Eingangsvorplatz und gartenseitig für den grünen Schulhof. Die Anordnung des Baukörpers sorgt für eine effektive Schallabschirmung des Schulbinnenbereiches zur Karl-Arnold-Straße und den nordöstlichen Gewerbegebieten. Der bemerkenswerte vorhandene Baumbestand wird durch die Neubaumaßnahme geschont und in die Ensemblegestaltung mit einbezogen. Eingangsbereich und der Ausgang zum Schulhof sind im Erdgeschoss eingerückt und somit überdacht. Materialwahl und Konstruktionsweise, Tragwerkskonzept Das 2-geschossige Gebäudetragwerk wird in Stahlbeton geplant. Die innenliegenden Flurwände werden in Sichtbeton hergestellt. Die vertikalen Lasten werden im Wesentlichen ohne Abfangkonstruktionen in die Gründungsbauteile eingeleitet. Sämtliche Treppenhäuser und Erschließungsschächte werden als gebäudeaussteifende Kerne in Massivbauweise geplant. Über die Deckenscheiben werden die Horizontallasten geschossweise in die Wandscheiben weitergeleitet. Der große Mensabereich kann ohne Unterzüge realisiert werden, die Geschossdecke wird über Rundstützen im EG und dem wandartigen Träger im OG abgefangen. Fassade Die Fassadenfläche besteht aus Ziegelverblendmauerwerk. Türen und Fenster sind überwiegend als Pfosten-Riegel-Konstruktionen geplant. Vor den Öffnungsflügeln sind Lochblechkassetten auf Abstand als Absturzsicherung vorgesehen. Die horizontalen Sichtbetonelemente kragen aus und betonen die Geschossigkeit der Baukörper. Der Sonnenschutz erfolgt über außenliegende Senkrechtmarkise aus textilem Polyestergewebe mit seitlicher, windfester Führung in Schienen. Bauabschnitte Die Umsetzung erfolgt in 2 Bauabschnitten. Der Neubau wird auf dem nördlichen Grundstücksteil erstellt. Während der Bauphase wird das südliche Grundstücksteil mit dem Bestandgebäude durch einen Bauzaun abgetrennt. Die Zugänge zur Bestandsschule und der Sporthalle sind frei zugänglich. Nach Fertigstellung des Neubaus erfolgt der Abriss des Bestandsgebäudes und die Ergänzung der südlichen Freiflächen. Kennzahlen BGF Bruttogeschossfläche: ca. 3.541m2 BRI Bruttorauminhalt: ca. 15.639m3

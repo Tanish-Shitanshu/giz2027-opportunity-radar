@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 754452-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Vorbereitende Bauhauptarbeiten
+Notice title [ENG]: Germany – Demolition work – Vorbereitende Bauhauptarbeiten
+Procedure title [DEU]: Vorbereitende Bauhauptarbeiten
+Buyer [DEU]: Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH
+CPV: 45111100, 45262520
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-01+01:00
+Procedure identifier: 538e924d-7821-46b8-b656-1f9921393a46
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch-, Rückbau- und Beräumungsarbeiten im Bestandsgebäude. Vorbereitende Rohbau-, Mauerwerks-, Beton- und Instandsetzungsarbeiten einschließlich baulicher Anpassungen. Geringfügige schadstoffbezogene Rückbauarbeiten einschließlich Beprobung und Deklaration. Sortierung, Transport und Entsorgung der anfallenden Bau- und Abbruchabfälle. Sicherungs-, Schutz- und Nebenarbeiten sowie Kellerdeckendämmung.
+Lot title [DEU]: Vorbereitende Bauhauptarbeiten
+
+Lot description [DEU]:
+Gegenstand der Beschaffung sind vorbereitende Bauhauptarbeiten im Rahmen der Sanierung und Umnutzung eines denkmalgeschützten Bestandsgebäudes. Die Leistungen werden in mehreren Geschossen einschließlich Kellergeschoss ausgeführt und umfassen insbesondere: - umfangreiche Abbruch-, Rückbau- und Beräumungsarbeiten an Bodenaufbauten, Estrichen, Putzen und Beschichtungen, Mauerwerkswänden, Decken- und sonstigen Bestandsbauteilen sowie in Teilbereichen an technischen Anlagen; - Herstellung und Änderung von Wand-, Tür- und sonstigen Öffnungen im Bestand, einschließlich Säge-, Schneid- und Abbrucharbeiten; - Mauerwerksarbeiten zur Herstellung, Ergänzung und Schließung von Wänden und Öffnungen sowie Anschlussarbeiten an den Bestand; - Stahlbeton- und Betonarbeiten, einschließlich erforderlicher Schalungs- und Bewehrungsarbeiten sowie konstruktiver Ergänzungen und Instandsetzungen; - Estrich- und Bodenarbeiten sowie vorbereitende Arbeiten an vorhandenen Bodenflächen; - in geringem Umfang Rückbau schadstoffbelasteter bzw. schadstoffverdächtiger Baustoffe einschließlich erforderlicher Schutzmaßnahmen sowie Probenahmen und Deklarationsanalysen; - Sortierung, getrennte Erfassung, Bereitstellung, Transport und fachgerechte Entsorgung der bei den Rückbauarbeiten anfallenden Bau- und Abbruchabfälle; - Kellerdeckendämmung einschließlich Untergrundvorbereitung sowie ergänzender Putzausbesserungsarbeiten; - erforderliche Gerüst-, Sicherungs-, Schutz- und Nebenarbeiten für die Durchführung der vorgenannten Leistungen. Die Leistungen erfolgen abschnittsweise im Bestand und teilweise parallel zu weiteren Gewerken der Gesamtbaumaßnahme.

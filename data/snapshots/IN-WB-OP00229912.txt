@@ -1,0 +1,34 @@
+Source: World Bank procurement notices
+Notice: OP00229912
+Notice type: Contract Award
+Notice date: 26-Nov-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KANGRA-310096-CW-RFQ
+Bid description: construction of 3 to 5 foot bridges in different Gram Panchayat in the Project area of Kangra District to improve connectivity of the farmers from poor accessibility areas with the market for supply of inputs and sale of produce .
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P145545-Enhanced Road Access Project
+Loan/Credit/TF Info:TF-17563
+Bid/Contract Reference No:WS-LTA-316115-GO-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Purchase of Electronic Devices
+Notice Version No:1
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/09/28
+Duration of Contract
+33 Day(s)
+Awarded Bidder(s):
+BUSINESS SYSTEM LTD (756919)
+[REDACTED]
+Country: Samoa
+Bid Price at Opening
+WST 14494.00
+Evaluated Bid Price
+WST 14494.00
+Signed Contract price
+WST 14494.00

@@ -1,0 +1,16 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 722626-2026
+Notice type: pin-only
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Markterkundung zu Sonderbauwerk für unterirdische Leitungsverbindung (A070) Juraleitung und (A160/A180) MainNetzausbau Süd
+Notice title [ENG]: Germany – Construction work – Markterkundung zu Sonderbauwerk für unterirdische Leitungsverbindung (A070) Juraleitung und (A160/A180) MainNetzausbau Süd
+Procedure title [DEU]: Markterkundung zu Sonderbauwerk für unterirdische Leitungsverbindung (A070) Juraleitung und (A160/A180) MainNetzausbau Süd
+Buyer [DEU]: TenneT TSO GmbH
+CPV: 45000000, 45221000, 45221240, 45221247, 45231000
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Die TenneT TSO GmbH plant im Rahmen des Netzausbauprogramms die Projekte A070 Juraleitung A160 & A180  MainNetzausbau Süd In diesen Projekten erfordert die komplexe Raumsituation bzw. die Unterquerung von Fluss und DB-Strecke die Realisierung der Hochspannungsleitungen abschnittsweise als unterirdische Kabeltunnel. Zweck dieser Markterkundung ist es, systematisch Marktinformationen zu erfassen und zu analysieren, um fundierte Entscheidungsgrundlagen für die Strategieentwicklung zu schaffen. Die Markterkundung dient ausschließlich der Vorbereitung eines möglichen späteren Beschaffungsvorhabens und ist kein Vergabeverfahren, sondern eine unverbindliche Marktanalyse zur Orientierung und strategischen Planung. Alle weiteren Informationen finden Sie im Fragebogen. Geheimhaltungsvereinbarung / NDA   Zum Schutz der Vertraulichkeit von Informationen des Auftraggebers in den Unterlagen zur Markterkundung soll eine Geheimhaltungsvereinbarung geschlossen werden.  Dazu verwenden Sie das zum Download bereitgestellte Dokument "NDA" und senden Sie das von Ihnen unterzeichnete Exemplar an folgende E-Mail Adresse: [REDACTED].  Nach Genehmigung des NDA wird der Bewerber in die Markterkundung in Mercell aufgenommen.

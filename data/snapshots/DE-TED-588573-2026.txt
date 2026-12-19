@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 588573-2026
+Notice type: cn-standard
+Publication date: 2026-08-26+02:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Abbrucharbeiten BA 2
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Abbrucharbeiten BA 2
+Procedure title [DEU]: Abbrucharbeiten BA 2
+Buyer [DEU]: Markt Kösching
+CPV: 45110000, 45111100, 45111000
+Place of performance (NUTS): DE219
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-08+02:00
+Procedure identifier: 509a79b6-5333-4a27-9d43-7fdca48004c1
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäude A:Geschosse: EG mit DachGrundfläche: ca. 600 m²Höhe oberirdisch: ca. 4 mBRI ca. 2.400 m³ Gymnastikhalle mit Fahrradkeller:Geschosse: 1/2 KG + EGGrundfläche: ca. 310 m²Höhe oberirdisch: ca. 5 mBRI ca. 2.000 m³ Verbindungsgang:Geschosse: EGGrundfläche: ca. 220 m²Höhe oberirdisch: ca. 3,5 mBRI ca. 900 m³ Gebäude C:Geschosse: KG bis 1.OGGrundfläche: ca. 520 m²Höhe oberirdisch: ca. 9,5 mBRI ca. 5.700 m³ Bauweise:Außenwände aus Stahlbeton, Stahlbetondecken, teilw. RippendeckeInnenwände aus verputztem MauerwerkLeichtmetallfensterEternit-Welldachplatten, asbesthaltigFußbodenaufbau aus TSD, Zementestrich, Bodenbeläge Lino, PVC, Fliesen, Natursteinabgehängte Decken aus Metall, KMF-Platten, GK-Platten
+Lot title [DEU]: Abbrucharbeiten BA 2
+
+Lot description [DEU]:
+Gebäude A:Geschosse: EG mit DachGrundfläche: ca. 600 m²Höhe oberirdisch: ca. 4 mBRI ca. 2.400 m³ Gymnastikhalle mit Fahrradkeller:Geschosse: 1/2 KG + EGGrundfläche: ca. 310 m²Höhe oberirdisch: ca. 5 mBRI ca. 2.000 m³ Verbindungsgang:Geschosse: EGGrundfläche: ca. 220 m²Höhe oberirdisch: ca. 3,5 mBRI ca. 900 m³ Gebäude C:Geschosse: KG bis 1.OGGrundfläche: ca. 520 m²Höhe oberirdisch: ca. 9,5 mBRI ca. 5.700 m³ Bauweise:Außenwände aus Stahlbeton, Stahlbetondecken, teilw. RippendeckeInnenwände aus verputztem MauerwerkLeichtmetallfensterEternit-Welldachplatten, asbesthaltigFußbodenaufbau aus TSD, Zementestrich, Bodenbeläge Lino, PVC, Fliesen, Natursteinabgehängte Decken aus Metall, KMF-Platten, GK-Platten

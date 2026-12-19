@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880740-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Wärmedämmarbeiten – Klinkerriemchen / WDVS - Neubau Feuerwehr und Bauhof
+Notice title [ENG]: Germany – Thermal insulation work – Klinkerriemchen / WDVS - Neubau Feuerwehr und Bauhof
+Procedure title [DEU]: Klinkerriemchen / WDVS - Neubau Feuerwehr und Bauhof
+Buyer [DEU]: Gemeinde Gemmingen
+Winner [DEU]: ND STUCKATEUR
+CPV: 45321000, 45443000
+Place of performance (NUTS): DE118
+Procedure type: open
+Contract nature: works
+Total value: 324061.97 EUR
+Result value: 324061.97 EUR
+Estimated value: 490000 EUR
+Procedure identifier: c6549114-b49f-4abf-a44b-9a357025b093
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Gemmingen mit dem Ortsteil Stebbach liegt etwa 16 km westlich von Heilbronn im nordöstlichen Kraichgau und ist Teil des Landkreises Heilbronn. Im Zuge der Kreis- und Gebietsreform wurde die Gemeinde Stebbach 1974 nach Gemmingen eingemeindet. Die seither jeweils noch bestehenden "Freiwilligen Feuerwehren" haben sich zusammengeschlossen und beschlossen ihre Einsatzkräfte und Ausstattung an einem gemeinsamen Feuerwehrstandort zu bündeln. Hierfür bedarf es eines neuen Feuerwehrgebäudes in einer zu beiden Ortsteilen günstig gelegenen Lage. Da dies auf den bestehenden aber ebenfalls zu erneuernden Bauhof an der Industriestraße zutrifft, wurde beschlossen, beide Neubauten mit der Möglichkeit Synergien zu nutzen an dieser Stelle zu errichten. Dabei erhält der Neubau der freiwilligen Feuerwehr 5 Fahrzeugboxen für 6 Fahrzeuge, der MTW (Mannschaftstransportwagen) und der RW (Rüstwagen) werden hintereinander abgestellt. Hinzu kommt ein separater Garagenstellplatz für ein Katastrophenschutzfahrzeug des DRK Ortsvereins. Der Bauhof benötigt neben Fahrzeugstellplätzen im Hofbereich auch Stellplätze für Winterdienstfahrzeuge in einer beheizbaren Fahrzeughalle sowie eine Werkstatt für die Fahrzeuge.
+Lot title [DEU]: Klinkerriemchen / WDVS - Neubau Feuerwehr und Bauhof
+
+Lot description [DEU]:
+Im Rahmen dieses Vergabeverfahrens wurde die Lieferung und Montage von - einer Klinkerriemchen-Fassade (ca. 1030 qm); sowie - eines Wärmedämmverbundsystems (ca. 420 qm) für den Neubau der Feuerwehr und des Bauhofs in der Gemeinde Gemmingen beschafft. Für weitergehende Ausführungen wird auf das Leistungsverzeichnis verwiesen.

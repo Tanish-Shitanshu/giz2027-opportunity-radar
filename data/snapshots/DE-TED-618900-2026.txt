@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 618900-2026
+Notice type: cn-standard
+Publication date: 2026-09-08+02:00
+Notice title [DEU]: Deutschland – Betonrohbauarbeiten – DLR Standort Neustrelitz - Betonrohbauarbeiten
+Notice title [ENG]: Germany – Concrete carcassing work – DLR Standort Neustrelitz - Betonrohbauarbeiten
+Procedure title [DEU]: DLR Standort Neustrelitz - Betonrohbauarbeiten
+Buyer [DEU]: Deutsches Zentrum für Luft- und Raumfahrt e.V.
+CPV: 45262311
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-10-15+02:00
+Procedure identifier: 6b80bdf6-b924-4141-ae6e-1d94b2bc49dc
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Gelände des DLR ist am Standort Neustrelitz ein Neubau geplant. Der Neubau wird als dreigeschossiger Holz-Hybridbau errichtet. Das Gebäude wird als freistehendes Bürogebäude errichtet und hat eine Grundabmessung von rd. 81 x 20 m. Herstellung von Stahlbeton-Einzel- (82 m³) und Streifenfundamenten (74 m³) und -bodenplatte (ca. 1200 m²), inkl. Sauberkeitsschicht, Dämmung und erforderliche Erd- und Entwässerungsarbeiten, Herstellung des Aufzugsschachtes Ausführungszeitraum: voraussichtlich Februar 2027 – voraussichtlich Dezember 2027
+Lot title [DEU]: DLR Standort Neustrelitz - Betonrohbauarbeiten (26-0270_B)
+
+Lot description [DEU]:
+Auf dem Gelände des DLR ist am Standort Neustrelitz ein Neubau geplant. Der Neubau wird als dreigeschossiger Holz-Hybridbau errichtet. Das Gebäude wird als freistehendes Bürogebäude errichtet und hat eine Grundabmessung von rd. 81 x 20 m. Herstellung von Stahlbeton-Einzel- (82 m³) und Streifenfundamenten (74 m³) und -bodenplatte (ca. 1200 m²), inkl. Sauberkeitsschicht, Dämmung und erforderliche Erd- und Entwässerungsarbeiten, Herstellung des Aufzugsschachtes Ausführungszeitraum: voraussichtlich Februar 2027 – voraussichtlich Dezember 2027

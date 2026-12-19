@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 401347-2026
+Notice type: cn-standard
+Publication date: 2026-06-11+02:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – AES-SH -Heiztechnik
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – AES-SH -Heiztechnik
+Procedure title [DEU]: AES-SH -Heiztechnik
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+CPV: 45331000, 45331100, 42511110
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-13+02:00
+Procedure identifier: e1c5cd35-ad5c-4b83-9a57-7d983b5a804d
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung der Sporthalle der Albert-Einstein-Schule, 65824 Schwalbach am Taunus; Hauptgewerk: Heiztechnik
+Lot title [DEU]: AES-SH -Heiztechnik
+
+Lot description [DEU]:
+Der Main-Taunus-Kreis beabsichtigt die Sanierung der Sporthalle der Albert-Einstein-Schule, Ober der Röth 1-5 in 665824 Schwalbach am Taunus. Im Einzelnen sind folgende Arbeiten zu verrichten: Heiztechnik: - Demontage von 2 Kompaktheizkörpern 600/600/100 - Demontage von 2 Röhrenradiatoren 1000/1600/136 - Demontage von 1 Warmwasserbereiter 1.500 Liter - Demontage von 5 Heizkreisverteilern der Fußbodenheizung - Demontage von ca. 630 m schw. Stahlrohr (DN 12 - DN 100 - Demontage von ca. 8 Umwälzpumpen bis DN 80 - Demontage von ca. 100 Heizungsarmaturen als Zulage (DN 15 - DN 100) - L+M von 1 St. Luft/Wasser-Wärmepumpe (19 kW - A7/W35) inkl. Zubehör und Autokranbeistellung für Montage auf Flachdach über EG - L+M von 1 St. Pufferspeicher 500 Liter inkl. 2 St. Heizeinsatz je 6 kW - Erstellung von 2 Anschlüssen an bauseitige Nahwärmeleitung DN 65 - L+M von 1 St. Frischwasserstation als 2er-Kaskade inkl. Zubehör - L+M von 1 St. Pufferspeicher 2.000 Liter für FriWa inkl. Zubehör und Dämmung - L+M von ca. 485 m² Fußbodenheizung (Noppenplattensystem) mit ca. 3.050 m Polybuten-Rohr 17x2,0 inkl. Zubehör - L+M von 8 St. Heizkreisverteilern für die FBH bis 6 Abgänge inkl. Zubehör - L+M von 2 St. Hydraulische Weichen DN 65 - L+M von 6 St. Umwälzpumpen bis DN 32 - L+M von 2 St. Wärmemengenzählern bis DN 25 - L+M von 6 St. Regelventile DN 25 mit Motorantrieb - L+M von ca. 830 m Heizungsleitungen aus schw. Stahlrohr (DN 15 - DN 65) inkl. Form- und Verbindungsstücken, Befestigungsmaterial und Wärmedämmung - L+M von ca. 70 St. Armaturen in Heizungsleitungen (DN 15 - DN 65) wie Flanschen-Absperrventile, Disco-Rückschlagventile, Kugel-Absperrhähne, etc. inkl. Dämmschalen - L+M von ca. 28 St. Lufttöpfen bis DN 65 inkl. Dämmung - L+M von 4 St. Dachdurchführungen für Heizungsleitungen bis DN 40 - L+M von ca. 30 m elektr. Heizband für Heizungsleitungen im Außenbereich - Erstellung von ca. 56 Kernbohrungen in Wänden aus Mauerwerk oder Stahlbeton bis d130 mm

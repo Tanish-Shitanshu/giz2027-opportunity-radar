@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884842-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Dachabdichtungsarbeiten, Auftragsänderung Nr. 05
+Notice title [ENG]: Germany – Construction work – Dachabdichtungsarbeiten, Auftragsänderung Nr. 05
+Procedure title [DEU]: Dachabdichtungsarbeiten, Auftragsänderung Nr. 05
+Buyer [DEU]: MRG Münchner Raumentwicklungsgesellschaft mbH
+Winner [DEU]: Fuss+Gartenschläger Flachdachbau GmbH
+CPV: 45000000, 45212140, 45212000, 45261410
+Place of performance (NUTS): DE212
+Procedure type: neg-wo-call
+Contract nature: works
+Total value: 24107.7 EUR
+Result value: 24107.7 EUR
+Procedure identifier: 1679445d-a5ce-4351-bb21-d151262a6a7a
+Official language: DEU
+
+Procedure description [DEU]:
+Zusätzliche Leistungen im Zusammenhang mit Nachtragsangeboten Nr. 11+12. Gemäß EU-Bekanntmachung Nr. 315913-2025 vom 16.05.2025 besteht ein Auftrag über die Dachabdichtungsarbeiten in folgender Maßnahme: Der Campingplatz Thalkirchen wird modernisiert. Dazu werden Bestandgebäude (u.a. Eingangsbau, diverse Sanitärgebäude) z.T. abgebrochen und neu errichtet, z.T. auch erhalten und saniert. Auf dem Gelände wird die Infrastruktur vollständig erneuert. Die Außenanlagen werden so umgeplant, dass künftig ca. 283 Fahrzeug-Standplätze, 163 Zelt-Standplätze sowie 29 Hütten für den Betrieb zur Verfügung stehen.Nachtrag 11: Die Aluminiumverkleidung der Attika Eingangsgebäude und Trafopilz bedarf einer größeren Abwicklung alsbeauftragt. Aufgrund der größeren Abwicklung ist aus statischen Gründen 1mm Mehrstärke des Materials erforderlich.Aufgrund des größeren Formates und des Mehrgewichtes einer Attikablecheinheit, entsteht ein zeitlicher Mehraufwandbei der Montage. Die entsprechend höheren Materialkosten und der zeitliche Mehraufwandbei der Montage, soll imRahmen dieses Nachtrages beauftragt werden. Summe: 17.470,50 €Nachtrag 12: Da die Holzunterkonstruktion der vorgefertigten Attikaverblechung Eingangsgebäude nicht lot- bzw.waagerecht ist, muss sowohl die Metallunterkonstruktion sowie das seitliche Attikablech vor Ort an die vorhandeneHolzunterkonstruktion angepasst werden. Dieser Mehraufwand soll im Rahmen dieses Nachtrages beauftragt werden.Summe: 6.637,20 €.Nähere Angaben zu diesem Gewerk siehe Ziffer 5.1.
+Lot title [DEU]: Dachabdichtungsarbeiten, Auftragsänderung Nr. 05
+
+Lot description [DEU]:
+Ergänzung zu Ziffer 2.1: Gemäß EU-Bekanntmachung Nr. 315913-2025 vom 16.05.2025 wurde folgender Auftrag am 06.05.2025 an die Firma Fuss+Gartenschläger Flachdachbau GmbH, Industriestr. 13 in 95336 Mainleus erteilt über die Ausführung von Dachabdichtungsarbeiten, bestehend aus: Dachabdichtungs-/Spenglerarbeiten für ein Eingangsgebäude und drei Sanitärgebäude in Holzbauweise mit Dampfsperre, Dämmung und Dachabdichtung auf 1.670 m² (Anteil Gründach 1330 m², Anteil Kiesdach 340 m²) sowie 2 Oberlichter und einen Dachausstieg.Dieser bestehende Auftrag wird nunmehr um folgende Leistungen erweitert/geändert (Auftragsänderung Nr. 05): Zusätzliche Leistungen gemäß Nachtragsangeboten Nr. 11+12: Nachtrag 11: Die Aluminiumverkleidung der Attika Eingangsgebäude und Trafopilz bedarf einer größeren Abwicklung alsbeauftragt. Aufgrund der größeren Abwicklung ist aus statischen Gründen 1mm Mehrstärke des Materials erforderlich.Aufgrund des größeren Formates und des Mehrgewichtes einer Attikablecheinheit, entsteht ein zeitlicher Mehraufwandbei der Montage. Die entsprechend höheren Materialkosten und der zeitliche Mehraufwandbei der Montage, soll imRahmen dieses Nachtrages beauftragt werden. Summe: 17.470,50 €.Nachtrag 12: Da die Holzunterkonstruktion der vorgefertigten Attikaverblechung Eingangsgebäude nicht lot- bzw.waagerecht ist, muss sowohl die Metallunterkonstruktion sowie das seitliche Attikablech vor Ort an die vorhandeneHolzunterkonstruktion angepasst werden. Dieser Mehraufwand soll im Rahmen dieses Nachtrages beauftragt werden.Summe: 6.637,20 €. Wert der aktuellen Änderung: 24.107,70 EUR.

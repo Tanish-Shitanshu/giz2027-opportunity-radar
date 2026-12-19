@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 743759-2026
+Notice type: can-standard
+Publication date: 2026-10-27+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Müllheim, Vogesenstr-Wehrgasse-Belchenstr-Zielbergstraße, Sanierung im Altbestand, ELM Rohbau Instandsetzung nach Abbruch, B-Häuser
+Notice title [ENG]: Germany – Structural shell work – Müllheim, Vogesenstr-Wehrgasse-Belchenstr-Zielbergstraße, Sanierung im Altbestand, ELM Rohbau Instandsetzung nach Abbruch, B-Häuser
+Procedure title [DEU]: Müllheim, Vogesenstr-Wehrgasse-Belchenstr-Zielbergstraße, Sanierung im Altbestand, ELM Rohbau Instandsetzung nach Abbruch, B-Häuser
+Buyer [DEU]: Staatl. Hochbauamt Freiburg
+Winner [DEU]: Grafried Bauunternehmung GmbH
+CPV: 45223220
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Total value: 409652.05 EUR
+Result value: 409652.05 EUR
+Estimated value: 422257.36 EUR
+Procedure identifier: 15ac39a6-a79b-43ef-855f-64f31f4ca17c
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau Instandsetzung nach Abbruch, B-Häuser
+Lot title [DEU]: Rohbau Instandsetzung nach Abbruch, B-Häuser
+
+Lot description [DEU]:
+Rohbau Instandsetzung nach Abbruch für zwei Bestandsgebäude mit insgesamt vier Treppenhäusern und 40 Wohnungen (sechs Geschosse inkl. UG und DG) Mauerarbeiten, u. a. ca. 512 St. Durchbrüche im Mauerwerk schließen (unterschiedl. Abmessungen) ca. 960 St. Mauerwerksaussparungen mit Mauerwerk ergänzen (unterschiedl. Abmessungen) ca. 176 St. loses Mauerwerk ertüchtigen (unterschiedl. Abmessungen) ca. 360 m Schlitze mit Mauerwerk schließen (unterschiedl. Abmessungen) ca. 50 m2 Mauerwerk Schachtwand ca. 326 m Fensterbrüstung mit Mauerwerk erhöhen ca. 144 m Öffnung erweitern ca. 33 St. Flachsturz herstellen (unterschiedl. Abmessungen) ca. 180 m2 Trockenputz ca. 324 m Sturzdämmung Innenseite Außenwand Stahlbetonarbeiten, u. a. ca. 1280 St. Bewehrungsanschluss herstellen ca. 170 Deckendurchbrüche schließen, einschl. Schalung, Bewehrung und Verguss (unterschiedl. Abmessungen) Betonerhaltungsarbeiten Deckenplatten Bestandsbalkone, u. a. ca. 220 m2 geschädigten Beton entfernen ca. 370 m korrodierte Bewehrung freilegen, entrosten und Korrosionsschutz aufbringen ca. 220 m2 Spachtelung und Beschichtung (OS 4) Abbrucharbeiten, u. a. ca. 30 m2 Parkett in Teilflächen entfernen ca. 260 m Leibungsputz entfernen ca. 95 St. Mauerwerkdurchbruch herstellen (unterschiedl. Abmessungen) ca. 80 St. Kernbohrungen herstellen (unterschiedl. Abmessungen) ca. 65 m Erweiterung Deckendurchbrüche

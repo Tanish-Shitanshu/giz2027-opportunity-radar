@@ -1,0 +1,57 @@
+Source: World Bank procurement notices
+Notice: OP00416971
+Notice type: Invitation for Bids
+Notice date: 19-Dec-2025
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: EOC/BUILDING/BALANCEWORK
+Bid description: Completion of the Balance work ( Civil & Electro Mechanical) at the emergency Operation Centre (EOC) Ompura Budgam.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-01-10T00:00:00Z
+Contact organization: Relief & Rehabilitation Department (Jammu and Kashmir) PMU
+
+Notice text:
+Government of Jammu & Kashmir
+Jhelum & Tawi Flood Recovery Project (World Bank Funded)
+INVITATIONS FOR BIDS (IFB)
+E-Procurement Notice
+(Two Envelope Bidding Process with e-Procurement)
+NATIONAL COMPETITIVE BIDDING
+BID[TENDER] EOC/BUILDING/BALANCE WORK
+DATED: 13-12-2025
+The Government of India has received financing from the World Bank towards the cost of Jhelum &Tawi Flood Recovery Project (JTFRP) and it is intended that part of the proceeds will be applied to eligible payments under the contracts for which this Invitation for Bids is issued.
+The [REDACTED], PMU Jhelum &Tawi Flood Recovery Project invites bids under e-procurement system (Two cover) from eligible bidders for the work detailed below.
+Bidders from India should, however, be registered with the Government of J&K or other State Governments/Government of India, or State/Central Government Undertakings.  Bidders are advised to note the clauses on eligibility (Section I Clause 4) and minimum qualification criteria (Section III – Evaluation and Qualification Criteria), to qualify for the award of the contract. In addition, please refer to paragraphs 1.6 and 1.7 of the World Bank’s Guidelines setting forth the World Bank’s policy on conflict of interest.
+Bidding documents are available online on www.jktenders.gov.in from 13-12-2025 to 10-01-2026. Bidders will be required to register in the website, which is free of cost. The bidder would be responsible for ensuring that any addenda available on the website is also downloaded and incorporated.
+For submission of the bids, the bidder is required to have Digital Signature Certificate (DSC) from one of the authorized Certifying Authorities. Aspiring bidders who have not obtained the user ID and password for participating in e-tendering in this Project, may obtain the same from the website: www.jktenders.gov.in
+Bids security of the amount INR 15.00 Lacs shall be pledged in favour of Chief Accounts Officer, PMU JTFRP needs to be submitted as per the procedure described in paragraph 7. Bid security will have to be in any one of the forms as specified in the bidding document and shall have to be valid for 45 days beyond the validity of the bid. Bids addressed to the [REDACTED], PMU JTFRP must be submitted on www.jktenders.gov.in  upto 10-01-2026, 1500 hours and will be opened online on the 10-01-2026, 1530 hours. Any bid or modifications to bid (including discount) received outside e-procurement system will not be considered.
+The lowest evaluated bidder shall be required to submit the following Original documents before the award of contract:-
+(a) Original bid security in approved form, as uploaded online.
+(b) Original Affidavit regarding correctness of information furnished with the Bid.
+[REDACTED]
+PMU Jhelum &Tawi Flood Recovery Project.
+Srinagar Office: 2nd Floor, ERA Commercial Complex, Rambagh, Srinagar – 190001.
+0194-2437320, [REDACTED], [REDACTED]
+Jammu Office :2nd Floor JKPCC Complex Railhead  Jammu
+0191-2475521, 2473189
+TABLE
+Package No
+Name of Work
+Bid Security (Rs.)
+Cost of Document (Rs.)
+Period of Completion
+1
+2
+3
+4
+5
+EOC/BUILDING/ BALANCE WORK
+Completion of the Balance work (Civil & Electro Mechanical) at the emergency Operation Centre (EOC) Ompora Budgam.
+15 Lakh
+Nil
+120 Days
+(Calendar Days)
+Sd/-
+[REDACTED],
+PMU, JTFRP

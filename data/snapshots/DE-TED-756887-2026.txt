@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 756887-2026
+Notice type: cn-standard
+Publication date: 2026-11-02+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – Leimbach Maßnahme 4 - Bau Retentionsfläche
+Notice title [ENG]: Germany – Construction work for water projects – Leimbach Maßnahme 4 - Bau Retentionsfläche
+Procedure title [DEU]: Leimbach Maßnahme 4 - Bau Retentionsfläche
+Buyer [DEU]: Land Baden-Württemberg, vertreten durch das Regierungspräsidium Karlsruhe - Referat 53.1
+CPV: 45240000, 45112000, 45223500, 45246000, 45247200
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-04+01:00
+Procedure identifier: d22513ec-374e-4536-bb47-86da14c25206
+Official language: DEU
+
+Procedure description [DEU]:
+Das Land Baden-Württemberg vertreten durch das Regierungspräsidium Karlsruhe, Referat 53.1 beabsichtigt die Herstellung einer Retentionsfläche am Leimbach-Unterlauf auf Gemarkung Nussloch. Die Retentionsfläche dient zur Abflachung der Hochwasserwelle und zur Optimierung des Hochwasserschutzes für zukünftige Bau-maßnahmen zur Herstellung eines 100-jährlichen Hochwasserschutzes am Leimbach. Das Einströmen der Hochwasserwelle in die Retentionsfläche wird über zwei herzustellende Breschen im be-stehenden Leimbach gewährleistet. Zur Regulierung der Einströmmenge dienen mobile Dammbalkenelemente als überströmbare Schwellen, welche auf Spundwandkonstruktionen montiert werden. Die Entleerung der tie-ferliegenden Retentionsfläche erfolgt über einen Ablaufgraben und mittels Pumpen, wofür ein Pumpenschacht mit entsprechender Verrohrung und Pumpenanschlüssen herzustellen ist. Die Erreichbarkeit des Pumpenschachtes bei eingestauter Retentionsfläche wird über eine herzustellende Ber-menschüttung mit Unterhaltungsweg entlang der Straßenböschung zur B3 sichergestellt. Zusätzlich wird ein Unterhaltungsweg am luftseitigen Leimbachdamm zur Unterhaltung der Breschen hergestellt.
+Lot title [DEU]: Leimbach Maßnahme 4 - Bau Retentionsfläche
+
+Lot description [DEU]:
+In der vorliegenden Ausschreibung sind die folgenden Leistungen enthalten: - Oberbodenarbeiten ca. 7.500 m3 - Bodenaushub ca. 1.700 m3 - Boden liefern (bindiger Boden) ca. 14.300 m3 - Bodenverbesserung ca. 3.700 m2 - Spundwandarbeiten ca. 450 m2 - Steinschüttungen Wasserbausteine ca. 650 to - Stahlbeton Pumpenschacht ca. 30 m3 - Dammbalken Höhe 45 cm, ca. 2 x 25 m - Wegebau ca. 3.700 m2 Die Bäume und Gehölzflächen am Straßendamm der Bundesstraße B3 werden im Vorgriff der Maßnahme gefällt. Die Rodung der Wurzelstöcke inkl. Verfüllung der Wurzellöcher ist Teil der vorliegenden Ausschreibung.

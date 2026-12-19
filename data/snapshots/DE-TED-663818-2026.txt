@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 663818-2026
+Notice type: can-standard
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Elektrotechnik - Erweiterungsneubau GS Deichhorst/ Waldorfkindergarten
+Notice title [ENG]: Germany – Construction work – Elektrotechnik - Erweiterungsneubau GS Deichhorst/ Waldorfkindergarten
+Procedure title [DEU]: Elektrotechnik - Erweiterungsneubau GS Deichhorst/ Waldorfkindergarten
+Buyer [DEU]: Stadt Delmenhorst
+Winner [DEU]: Elektro Reiners GmbH
+CPV: 45000000, 45311000, 45311200, 45315100
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Result value: 0.01 EUR
+Estimated value: 0.01 EUR
+Procedure identifier: 87d6497c-9006-481d-af89-243ab0ee9869
+Official language: DEU
+
+Procedure description [DEU]:
+Umfang Elektrische Anlagen Schule und Kita Kommunikations-, sicherheits- und informationstechnische Anlagen Schule und Kita Die zu vergebenden Leistungen umfassen: Elektroinstallationsarbeiten, einschließlich Lieferung und Montage - der Zähleranlage und Niederspannungshauptverteilung - der Unterverteilungen - der Verlegesysteme - der Brandschutzmaßnahmen - der Leuchten - der Erdungsanlagen - der Sonnenschutzsteuerung - der Baustromversorgung für den Ausbau - der Notrufanlagen Beh.-WC - der Sprachalarmanlage - der Brandmeldeanlage - der EDV-Verkabelung - der Medientechnik
+Lot title [DEU]: Elektrotechnik - Erweiterungsneubau GS Deichhorst/ Waldorfkindergarten
+
+Lot description [DEU]:
+Die Grundschule Deichhorst entsteht als kompakter, dreigeschossiger Neubau im KfW-40-Standard mit Bauteilen im Passivhausstandard. Die tragende Konstruktion besteht überwiegend aus Stahlbeton, das extensiv begrünte Flachdach ist großflächig mit Photovoltaikmodulen belegt. Das zurückspringende Technikgeschoss als Stahlleichtbau auf dem Dach,ist mit Sandwichelementen verkleidet und nimmt die Lüftungstechnik auf. Die Fassade wird als Klinkerfassade mit Pfosten-Riegel-Fenstern aus Holz-Aluminium und farbigen Glaselementen ausgeführt. Im Inneren sind zwei Hauptnutzungsbereiche vorgesehen: ein Kitabereich im Erdgeschoss für 2 Gruppen, mit dazugehörigen Nebenräumen, sowie Mensa, eine Ausgabeküche, Musikraum und ein multifunktional nutzbarer Raum. Im 1. OG sind der Schulbereich mit einem Jahrgangsclustern, sowie Lehrerbüros, Therapieraum und Bibliothek.

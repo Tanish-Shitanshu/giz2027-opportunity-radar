@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 812859-2026
+Notice type: cn-standard
+Publication date: 2026-11-23+01:00
+Notice title [DEU]: Deutschland – Bodenverlege- und Bodenbelagsarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 13 - Bodenbelagsarbeiten
+Notice title [ENG]: Germany – Floor laying and covering work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 13 - Bodenbelagsarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 13 - Bodenbelagsarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45432100
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-29+01:00
+Procedure identifier: e1f8ff88-c918-4b74-985e-9c36ab3c44c1
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 13 - Bodenbelagsarbeiten
+
+Lot description [DEU]:
+Der Leistungsumfang beinhaltet die Ausführung von Bodenbelagsarbeiten im Innenbereich, inkl. Untergrundvorbereitung: - Bodenbelagsarbeiten, Linoleumboden R9/R10: ca. 1150m2, - Hohlkehlsockel-Ausführung: ca. 45m, - Holzsockelleisten: ca. 650m

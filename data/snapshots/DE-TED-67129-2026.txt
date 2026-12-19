@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 67129-2026
+Notice type: cn-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Bau von Grundschulen – Pfingstweideschule Abbruch- und Rohbau
+Notice title [ENG]: Germany – Primary school construction work – Pfingstweideschule Abbruch- und Rohbau
+Procedure title [DEU]: Pfingstweideschule Abbruch- und Rohbau
+Buyer [DEU]: Stadt Ostfildern, Fachbereich 4, Gebäudemanagement
+CPV: 45214210
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-05+01:00
+Procedure identifier: 5ae80160-ab2e-4c4b-b5ba-16d019d3fd71
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch- und Rohbauarbeiten Hauptgebäude
+Lot title [DEU]: Pfingstweideschule Abbruch- und Rohbau
+
+Lot description [DEU]:
+Abbruch- und Rohbauarbeiten im Erdgeschoss des Hauptgebäudes einschließlich des selektiven Rückbaus bestehender Bauteile, Abbruchs von Innen- und Außenwänden sowie vorhandener Öffnungen. Herstellung, Anpassung und Schließung von Wand- und Deckendurchbrüchen gemäß statischen und planerischen Vorgaben. Ausführung sämtlicher erforderlicher Beton-, Stahlbeton- und Mauerwerksarbeiten inklusive Abtransport und fachgerechter Entsorgung der Abbruchmaterialien.

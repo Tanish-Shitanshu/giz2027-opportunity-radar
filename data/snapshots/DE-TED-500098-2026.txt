@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 500098-2026
+Notice type: cn-standard
+Publication date: 2026-07-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baureinigung - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Construction work – Baureinigung - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Baureinigung - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+CPV: 45000000, 90911200
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-19+02:00
+Procedure identifier: 026728e0-a337-4475-856e-7f5d2bb8a6b7
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Baureinigung - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer sind in Schule und Sportgebäude jeweils im gesamten Gebäudebereich Bauschlussreinigungen durchzuführen. Leistungsgrenze ist die Außenfassade, die Außenanlagen werden durch ein gesondertes Gewerk gereinigt. Die Reinigung umfasst neben Räumen mit Schul-, Büro- und Sportnutzung sowie mehreren sanitären Anlagen in kleineren und größeren Ausführungen, mehreren Technik- und Lagerflächen auch größere Foyers, eine Aula, eine Sporthalle und ein Schwimmbad. Insbesondere die letztgenannten Bereiche weisen große Raumhöhen und großflächige Glasfassaden auf.

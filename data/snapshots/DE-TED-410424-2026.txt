@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 410424-2026
+Notice type: can-standard
+Publication date: 2026-06-16+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW Duisburg / Uedem / LV-Anlage Uedem/ Rohbau / 020-25-00504
+Notice title [ENG]: Germany – Structural shell work – BLB NRW Duisburg / Uedem / LV-Anlage Uedem/ Rohbau / 020-25-00504
+Procedure title [DEU]: BLB NRW Duisburg / Uedem / LV-Anlage Uedem/ Rohbau / 020-25-00504
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Duisburg
+Winner [DEU]: Erich Tönnissen GmbH
+CPV: 45223220
+Place of performance (NUTS): DEA1B
+Procedure type: restricted
+Contract nature: works
+Total value: 1017787.92 EUR
+Result value: 1017787.92 EUR
+Procedure identifier: 1602ba0f-a352-4a9a-b5ed-a2d6a7383373
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung eines Bürogebäudes in der Liegenschaft Uedem-Paulsberg: Rohbauarbeiten
+Lot title [DEU]: BLB NRW Duisburg / Uedem / LV-Anlage Uedem/ Rohbau / 020-25-00504
+
+Lot description [DEU]:
+Größe ca.: Länge: ca. 35,00 m Breite: ca. 13,40 m Höhe: ca. 11,20 m BGF: ca. 1.400 m2 NGF: ca. 1.200 m2 BRI: ca. 16.000 m3 - geringfügige Erdarbeiten - Gerüstarbeiten - Betonarbeiten (ca. 550 m3 Stahlbeton C30/37 + Fertigteiltreppen) - Mauerarbeiten - Verblendarbeiten (ca. 600 m2 Klinkerarbeiten) - Abdichtungsarbeiten

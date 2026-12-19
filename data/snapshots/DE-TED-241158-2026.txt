@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 241158-2026
+Notice type: can-standard
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Neubau Bauhof Benk, Baumeisterarbeiten
+Notice title [ENG]: Germany – Concrete work – Neubau Bauhof Benk, Baumeisterarbeiten
+Procedure title [DEU]: Neubau Bauhof Benk, Baumeisterarbeiten
+Buyer [DEU]: Landkreis Rottal-Inn
+Winner [DEU]: dechant hoch- u. ingenieurbau gmbh
+CPV: 45262300, 45112000, 45261420
+Place of performance (NUTS): DE22A
+Procedure type: open
+Contract nature: works
+Total value: 1767880.47 EUR
+Result value: 1767880.47 EUR
+Procedure identifier: 9cee4ea4-01c1-4dd5-8e23-9156aa242659
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Bauhof Benk, Baumeisterarbeiten
+Lot title [DEU]: Neubau Bauhof Benk, Baumeisterarbeiten
+
+Lot description [DEU]:
+ca. 300 m³ Stahlbeton für Fundamente ca. 1800 m² Stahlbetonbodenplatte ca. 6500 m² Wandschalung ca. 13 Fertigteilstützen mit angeformten Fundament ca. 1300 m² Filigrandecken ca. 1200 m² Perimeterdämmung

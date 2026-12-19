@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 680002-2026
+Notice type: cn-standard
+Publication date: 2026-10-02+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Zimmerer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Zimmerer- und Holzbauarbeiten
+Procedure title [DEU]: Zimmerer- und Holzbauarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45422000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-04+01:00
+Procedure identifier: 5417d941-c637-4b53-9fd4-2562ea7106f2
+Official language: DEU
+
+Procedure description [DEU]:
+Generalinstandsetzung des Westfriedhofs, Baldustr. 28, 80637 München, 10. Stadtbezirk, FlNr. 1209/0, Gemarkung Moosach, Teil 2 - Betriebshof Gewerk: Zimmererarbeiten
+Lot title [DEU]: Zimmerer- und Holzbauarbeiten
+
+Lot description [DEU]:
+Grundriss Gebäude: U-förmig mit Innenhof Wandlängen außen: 2 x 65,70 m, 40,52 m, 25,38 m und 8,80 m Wandlängen Innenhofseiten: 2 x 56,60 m, 23,02 m, 16,78 m, 2 x 8,80 m Gebäudehöhen: 3,65 m und 5,15 m Ständerwände: Materialen: Ständer: Nadelholz Fichte/Tanne C24 Bekleidungen: Massivholzplatten SWP/2 S DIN EN 13353 Dreischichtplatten; OSB Gebrauchskl. 0, OSB/3 - Holzrahmenbaukonstruktion REI30 tragend, AW 508 m² - Holzrahmenbaukonstruktion REI30 tragend mit Installationsebene, AW 35 m² - Holzrahmenbaukonstruktion EI30 tragend mit Installationsebene, IW 66 m² - Holzrahmenbaukonstruktion EI30 tragend, IW 51 m² - Holzrahmenbaukonstruktion nicht tragend, AW 64 m² - Holzrahmenbaukonstruktion nicht tragend, IW 48 m² - davon Holzrahmenbaukonstruktion gedämmt 35 m² - Leibungsbekleidung 35 m - Anteilige Dampfsperre unter Ständerwänden, IW 49 m² Holzdächer /-decken: Materialien: Hauptdächer: Brettsperrholz DIN EN 16351, mit allgemeiner bauaufsichtlicher Zulassung, Feuerwiderstandsklasse REI 30 DIN EN 13501-2, Nadelholz Fichte/Tanne C24, vorvergraut Vordach: Pfetten, Riegel, etc. Bauschnittholz, NH Fichte / Tanne C24 Decke Werkstatt: Balken, Riegel, etc. Bauschnittholz, NH Fichte / Tanne C24 Schalungen: OSB/3, Nadelholz 3-Schichtplatten - Brettsperrholzdecken 1.435 m² - Vordach, Pfetten, Riegel, (Stahlsparren) 0,7 m³ - Vordach Dachschalung OSB/3 36 m² - Vordach Deckenschalung, sichtbar, Nut- u. Federbretter Nadelholz vorvergraut 36 m² - Decke Werkstatt, NH-Balken, Schalung oben- und untenseitig, gedämmt 39 m² Stahlbauarbeiten: Material: S235J2, feuerverzinkt, werkseitiger Korrosionsschutz - Profilstahlträger HEB240 2.097 kg - Profilstahlträger HEB200 996 kg - Profilstahlträger HEB160 385 kg - T-Stahl geschweißt 607 kg - Rundstützen DN 139,7 132 kg - Stahlteile (Kopf-/Fußplatten, Aussteifungen, etc.) 88,5 kg Holzfassaden hinterlüftet: Material: Weißtanne, sägerau, vorvergraut Unterkonstruktion: Lattung / Konterlattung Nadelholz Fichte / Tanne C24 - Holzlattung 30/50 und 40/60, senkrecht verlegt, Anordnung unregelmäßig Profile wechselnd, liegend und stehend 956 m² - Holzlattung 20/65, 20/90 und 20/140, senkrecht verlegt, Anordnung wechselnd- 265 m² - Kleintierschutz 561 m - Überhangstreifen, Stahl verzinkt, pulverbeschichtet 27 m Übergeordnetes: - Baustelleneinrichtung - W+M-Planung - Statik Arbeiten gegen Nachweis

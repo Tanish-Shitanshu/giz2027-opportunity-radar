@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00457570
+Notice type: Invitation for Bids
+Notice date: 18-Jul-2026
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: IN-R&B, J&K, PIU-1-465698-CW-RFB
+Bid description: Construction of 1x25.0m Plate Girder Steel Bridge with Approaches at Wahidina (Balance portion).
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-07-18T00:00:00Z
+Contact organization: Roads and Building Department (R&B), Jammu and Kashmir
+
+Notice text:
+BID SUBMISSION DATE IS 16-12-2024

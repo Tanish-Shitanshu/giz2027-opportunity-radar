@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 842731-2026
+Notice type: can-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Sammelbecken – Deponie Weinstetten Bau des Sickerwasserbecken
+Notice title [ENG]: Germany – Reservoir construction works – Deponie Weinstetten Bau des Sickerwasserbecken
+Procedure title [DEU]: Deponie Weinstetten Bau des Sickerwasserbecken
+Buyer [DEU]: Abfallwirtschaft Landkreis Breisgau-Hochschwarzwald
+Winner [DEU]: WACKERBAU GmbH & Co. KG
+CPV: 45247270, 45222110
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Total value: 1289353.86 EUR
+Result value: 1289353.86 EUR
+Procedure identifier: f46600b6-80f7-4115-a834-de155272f9ea
+Official language: DEU
+
+Procedure description [DEU]:
+2-Kammeriges Sickerwasserbecken aus Stahlbeton mit innenliegender PE-Auskleidung: Baugrubenaushub: ca. 4.000 m³, Bauwerkshinterfüllung: ca. 2.000 m³, Trägerbohlverbau, verrohrte Bohrungen: ca. 420m, Holzausfachung Trägerbohlverbau: ca. 720 m², Bohlträger, Gurtungen und Steifen: ca. 75 to, Ortbeton Boden/Wände: ca. 250 m³ PEHD-Betonschutzplatten: 950 m², Druckleitung DA90 inkl. Aushub bis 1,5m: ca. 200m,
+Lot title [DEU]: Deponie Weinstetten Bau des Sickerwasserbecken
+
+Lot description [DEU]:
+2-Kammeriges Sickerwasserbecken aus Stahlbeton mit innenliegender PE-Auskleidung: Baugrubenaushub: ca. 4.000 m³, Bauwerkshinterfüllung: ca. 2.000 m³, Trägerbohlverbau, verrohrte Bohrungen: ca. 420m, Holzausfachung Trägerbohlverbau: ca. 720 m², Bohlträger, Gurtungen und Steifen: ca. 75 to, Ortbeton Boden/Wände: ca. 250 m³ PEHD-Betonschutzplatten: 950 m², Druckleitung DA90 inkl. Aushub bis 1,5m: ca. 200m,

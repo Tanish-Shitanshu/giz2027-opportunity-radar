@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883612-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Stadt Burgdorf - Sanierung Rathaus I - Sockelsanierung
+Notice title [ENG]: Germany – Construction work – Stadt Burgdorf - Sanierung Rathaus I - Sockelsanierung
+Procedure title [DEU]: Stadt Burgdorf - Sanierung Rathaus I - Sockelsanierung
+Buyer [DEU]: Stadt Burgdorf
+CPV: 45000000, 45454100, 45262510, 45453000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-01+01:00
+Procedure identifier: 170fd853-7691-4e77-a55a-27a17ee50241
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand dieses Vergabeverfahrens sind Sockelsanierungen. Beginn der Ausführung: 02.08.2027 Ende der Ausführung: 17.09.2027
+Lot title [DEU]: Stadt Burgdorf - Sanierung Rathaus I - Sockelsanierung
+
+Lot description [DEU]:
+Das Rathaus der Stadt Burgdorf soll unter Berücksichtigung der Barrierefreiheit und des Brandschutzes saniert sowie räumlich, technisch und energetisch umgebaut werden. Das Rathaus ist ein denkmalgeschütztes Fachwerkgebäude, das im Zentrum der Stadt Burgdorf steht. Das auf altem Standort neu errichtete denkmalgeschützte Rathaus wurde ursprünglich 1802 errichtet und ist einem Großbrand 1809 zum Opfer gefallen. Der Neubau des Rathauses erfolgte 1817 / 1818, wobei man die in befindliche Fundamente des Vorgängerbaus mitsamt dem Kellergewölbe mit einbezog. Das neue Rathaus war über anderthalb Jahrhunderte ein zweigeschossiger, Fachwerkbau mit geputzten Gefachen unter Walmdach, dessen Mittelachse risalitartig vortrat und in einem Dreiecksgiebel endete. Im Innern wurde es nur zum Teil als kommunales Gebäude genutzt; ein Teil nahm die Gastronomie "Ratskeller" ein, die sich 1868 um Hotelräume erweiterten. Erst 1950 / 1955 wurde das klassizistische Rathaus aufgestockt, vom Verputz befreit und mit einem Satteldach versehen - aus dem Traufenbau entstand ein giebelständiges Gebäude. Die neue Schmuckfassade zum Markt führte man 1955 aus, die mit einem inhaltsreichen Prachterker zur Marktstraße gestaltet wurde. Das Gebäude verfügt über zwei Vollgeschosse, zwei Dachgeschosse, einen Spitzboden und ein Untergeschoss (Teilunterkellerung). Im Rahmen der umfangreichen Sanierung und Modernisierung des Rathausgebäudes werden Sockelsanierungen ausgeführt, die Auftragsgegenstand dieses Vergabeverfahrens sind.

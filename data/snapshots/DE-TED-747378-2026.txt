@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 747378-2026
+Notice type: cn-standard
+Publication date: 2026-10-28+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for swimming pool – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Filderstadtwerke
+CPV: 45212212, 45223220, 45262311
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-27+01:00
+Procedure identifier: 14083c96-ecd5-42c6-aa68-aa6772c809e8
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+- Baugrubenaushub gesamt (unterschiedliche Böden): 530 m³ - Boden entsorgen Z 1.1 neu BM-F0*: 130 m³ - Boden entsorgen Z 1.2 neu BM F1/BM-F2: 260 m³ - Bodenaushub Leitungsgraben innerhalb vom Gebäude: 100 m³ - Spezialtiefbau, Baustelleneinrichtung 1 Kolonne inkl. Gerät - Tiefgründung mit Magerbetonplomben herstellen: 25 m³ - Dickbeschichtung/Wandabdichtung: 380 m² - Perimeterdämmung XPS 036: 620 m² - Beton Boden / Decke inklusive Schalung: 165 m³ - Betonstahlmassen/Bewehrung: 50 t - Bewehrungsanschluss Injektionsmörtel dm bis 20 mm: 100 Stück - Bewehrungsanschluss Injektionsmörtel dm bis 12 mm: 300 Stück - Mauerwerk KS SFK 12 MD 24 cm: 98 m² - Mauerwerk KS SFK 12 MD 17,5 cm: 60 m² - Mauerwerk KS SFK 12 MD 11,5 cm: 375 m² - Leichtbetonsockel Umkleide: 37 m

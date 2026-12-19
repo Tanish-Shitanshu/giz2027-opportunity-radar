@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 435541-2026
+Notice type: can-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Bauhauptgewerk-Neubau eines eingeschossigen Hortgebäudes am Schulstandort Truppener Straße, 01902 Ralbitz-Rosenthal
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Bauhauptgewerk-Neubau eines eingeschossigen Hortgebäudes am Schulstandort Truppener Straße, 01902 Ralbitz-Rosenthal
+Procedure title [DEU]: Bauhauptgewerk-Neubau eines eingeschossigen Hortgebäudes am Schulstandort Truppener Straße, 01902 Ralbitz-Rosenthal
+Buyer [DEU]: Gemeinde Ralbitz-Rosenthal
+Winner [DEU]: LMB Lausitzer Massiv Bau GmbH
+CPV: 45200000, 45214100, 45262311, 45262310, 45320000
+Place of performance (NUTS): DED2C
+Procedure type: open
+Contract nature: works
+Total value: 94807.22 EUR
+Result value: 94807.22 EUR
+Procedure identifier: 019d2010-d7dc-4d26-a844-d76d28fb1be6
+Official language: DEU
+
+Procedure description [DEU]:
+Bauhauptgewerk-Neubau eines eingeschossigen Hortgebäudes am Schulstandort Truppener Straße, 01902 Ralbitz-Rosenthal
+Lot title [DEU]: Los 02-Bauhauptgewerk
+
+Lot description [DEU]:
+Los 02-Bauhauptgewerk: 97 m² Sauberkeitsschicht C12/15, d=10 cm 69 m³ Streifenfundamente C25/30 10 m³ StB- Wand, Außenwand EG Sockel 456 m² Füllbeton C12/15 16 t Betonstahl, BSt 500 A, d= 8 - 25 mm 189 m² Schalung Außenwand glatt 261 m² Schalung rau Fundamente 515 m² Feuchtigkeitsabdichtung, PYE PV 200 S4, 1-lagig 158 m² Dämmung, Perimeterdämmung 54 m² Sockelputz

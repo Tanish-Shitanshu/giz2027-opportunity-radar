@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 412250-2026
+Notice type: cn-standard
+Publication date: 2026-06-16+02:00
+Notice title [DEU]: Deutschland – Bau von Trinkwasseraufbereitungsanlagen – Anlagentechnik
+Notice title [ENG]: Germany – Drinking-water treatment plant construction work – Anlagentechnik
+Procedure title [DEU]: Anlagentechnik
+Buyer [DEU]: Trinkwasserverband Stader Land
+CPV: 45252126, 31730000, 48921000
+Place of performance (NUTS): DE939
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: b1000000-c0de-4000-a000-00d461913056
+Official language: DEU
+
+Procedure description [DEU]:
+Wasserwerk Dollern – Erneuerung Wasseraufbereitung - Anlagentechnik
+Lot title [DEU]: Anlagentechnik
+
+Lot description [DEU]:
+Für den Wasserverband Dollern soll neben den bestehenden Anlagen am Wasserwerk Dollern die Trinkwasseraufbereitung neu errichtet werden. Die Aufbereitung besteht u.a. aus 12 Stück offenen Betonfilterbecken. In das Bauwerk wird im Kellerbereich ein neuer Trinkwasserbehälter zur Vergrößerung des Speichervolumens (rd. 2.200 m³) integriert. Für die Reinwasserbehälter und die Filterbecken sind aufgrund der Nutzung für die Trinkwasseraufbereitung erhöhte Anforderungen an die Hygiene und Materialbeschaffenheiten zu berücksichtigen. Im Kellerbereich wird zudem eine neue Pumpenanlage für die Netzversorgung aufgestellt. Des Weiteren sind einige Betriebsräume u.a. Büros, Schaltanlagenräume, Werkstatt, Lager, Umkleiden und Sanitäranlagen vorgesehen. Bauseitiger Neubau in Massivbauweise (im Wesentlichen Stahlbeton und Mauerwerk) einer Trinkwasseraufbereitungsanlage mit wasserundurchlässigen Stahlbetonkonstruktionen für einen Trinkwasserbehälter (rd. 2.200 m³ Speichervolumen) sowie 12 Stück offene Beton-Filterbecken (6 Stück Vorfilter, 6 Stück Nachfilter) für die Trinkwasseraufbereitung (je rd. 24 m² Filterfläche) mit Rohrkellern und Nebenräumen. Leistungsumfang Anlagentechnik im Wesentlichen bestehend aus: 900 m³/h Aufbereitungsleistung (max. Spitzenlast) 6 Stück Rohwasserbelüftungen (Flachbettbelüfter) einschl. Lüftungsanlagen 12 Stück Ausrüstung offene Betonfilterbecken Vor- / Nachfilter (Rohrleitungen, Filtermaterial, Filterböden) 6 Stück Flachbettbelüfter (Zwischenbelüftung) einschl. Lüftungsanlagen Ausrüstung Trinkwasserbehälter Spülwasserpumpwerk und Spülluftgebläse Reinwasserpumpenanlage (rd. 1.400 m³/h – 70 mWS) 2 Stück Hydrophorkessel rd. 500 m Rohrleitungen Nennweiten u.a. DN 100 bis DN 700 (Edelstahl) rd. 160 Stück Absperrarmaturen Nennweiten u.a. DN 100 bis DN 700 (größtenteils mit E-Antrieb) sowie diverse unterschiedliche Armaturen, Messtechnik, Nebenarbeiten und Inbetriebnahmen

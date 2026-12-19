@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 872708-2026
+Notice type: can-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bau von Sporthallen – 26E Baumeisterarbeiten
+Notice title [ENG]: Germany – Sports hall construction work – 26E Baumeisterarbeiten
+Procedure title [DEU]: 26E Baumeisterarbeiten
+Buyer [DEU]: Staatliches Bauamt Bayreuth
+Winner [DEU]: Angermüller Bau GmbH
+CPV: 45212225, 45223220
+Place of performance (NUTS): DE242
+Procedure type: open
+Contract nature: works
+Total value: 1609783.51 EUR
+Result value: 1609783.51 EUR
+Procedure identifier: 0b4faf54-8900-4427-b058-1d541c725e0c
+Official language: DEU
+
+Procedure description [DEU]:
+- vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn. - ca.1660 m3 Baugruben für Magerbetonstreifen herstellen, - ca. 2165 m2 bauseitige Schotterschicht überarb., verdichten, - ca. 545 m Magerbetonstreifen aus C12/15; - ca. 545 m Streifenfundamente aus Stahlbeton; - ca. 2.450 m2 Bodenplatte aus WU Beton C 30/ 37auf Filterschicht, Sauberkeitsschicht, Perimeterdämmung, Magerbeton-Schutzschicht herstellen, - 1 Stück HA-Grube aus WU-Beton;- ca. 2.500 m2 Frischbetonverbundsystem a. Bodenplatte u.Fundamentseiten, - ca. 1.900 m Arbeitsfugen in Betonbauteilen; - ca. 2.070 m2 Wände aus Elementwandtafeln, mit Füllbeton; - ca. 350 m2 Fertigteildecken mit Aufbeton; - Durchbrüche und Kernbohrungen in Betonbauteilen; - ca. 200 Tonnen Bewehrungsstahl Durchmesser 6 bis 32 mm; - ca. 450 m horizontale Abdichtung unter Wänden aus Elementwandtafeln, weiteres siehe LV
+Lot title [DEU]: 26E Baumeisterarbeiten
+
+Lot description [DEU]:
+- vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn. - ca.1660 m3 Baugruben für Magerbetonstreifen herstellen, - ca. 2165 m2 bauseitige Schotterschicht überarb., verdichten, - ca. 545 m Magerbetonstreifen aus C12/15; - ca. 545 m Streifenfundamente aus Stahlbeton; - ca. 2.450 m2 Bodenplatte aus WU Beton C 30/ 37auf Filterschicht, Sauberkeitsschicht, Perimeterdämmung, Magerbeton-Schutzschicht herstellen, - 1 Stück HA-Grube aus WU-Beton;- ca. 2.500 m2 Frischbetonverbundsystem a. Bodenplatte u.Fundamentseiten, - ca. 1.900 m Arbeitsfugen in Betonbauteilen; - ca. 2.070 m2 Wände aus Elementwandtafeln, mit Füllbeton; - ca. 350 m2 Fertigteildecken mit Aufbeton; - Durchbrüche und Kernbohrungen in Betonbauteilen; - ca. 200 Tonnen Bewehrungsstahl Durchmesser 6 bis 32 mm; - ca. 450 m horizontale Abdichtung unter Wänden aus Elementwandtafeln, weiteres siehe LV

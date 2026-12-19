@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 676433-2026
+Notice type: can-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Notice title [ENG]: Germany – Demolition work – Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Procedure title [DEU]: Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: DT Abbruch- und Tiefbau GmbH Dresden
+CPV: 45111100, 45110000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 577491.28 EUR
+Result value: 577491.28 EUR
+Procedure identifier: 52fac1df-2966-4561-a57c-840b22a53f79
+Official language: DEU
+
+Procedure description [DEU]:
+Rückbau von Bunker und Schutzwällen
+Lot title [DEU]: Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+
+Lot description [DEU]:
+Die Ausschreibung umfasst u.a. folgende Leistungen: Abbruch von 5 Stück Kleingebäuden (Bunker) zur Munitionsaufbewahrung mit Schadstoffbeseitigung, rechteckig, eingeschossig, nicht unterkellert, ebenerdig, mit bis 1 m Erdüberdeckung, Gebäudegrundflächen gesamt ca. 225 m², BRI gesamt ca. 830 m³, Gebäude in Stahlbeton-Massivbau- und Gemischtbauweise Ziegelmauerwerk/ Beton, Abbruchhöhe bis ca. 3,7 m ü. GOK, Abbruchtiefe bis ca. 1,8 m u. GOK; Rückbau mit Arbeitsschutz TRGS 551/519/521 zur Schadstoffbeseitigung, ca. 10 m² Wellasbestzement (Morinolfugenkitt, Mineralwolle KMF K2/K3 in geringem Umfang), teerhaltiger Sperr- u. Isolierlagen, Betonestrich und Vorsatzschale ZMW mit Schadstoffbelastung, Rückbau mit Arbeitsschutz TRGS 551/ 519/ 521 und besondere Baustelleneinrichtung Schadstoffbeseitigung; ca. 220 m² Ergänzung Baustellenzufahrt (Asphalt, Beton-RC); 330 m² Überfahrschutz Stahlplatten; 1450 m² Schutzauflage Beton-RC auf Fahrwegen; 200 m³ Abbruch und Entsorgung Stahlbetonstützwände (AVV 170101 Beton Z 1.1/RC 1 geeignet) von Erdschutzwällen; Bodenauffüllung von Erdschutzwällen, Höhe bis 5 m über GOK (ca. 4950 m³) Abtrag und Bauschuttseparierung sowie Verwertung/ Entsorgung von: Vegetationsnarbe (AVV 200201 biologisch abbaubare Abfälle), Oberboden/ Mutterboden (AVV 170504 Boden und Steine LAGA Z 2), Bodenauffüllung mit Fremdbestandteilen <10% (AVV 170504 Boden und Steine, LAGA Z 1.2 bis DK I DepV), Bodenauffüllung mit Fremdbestandteilen 10-50% (AVV 170107 Gemisch, LAGA Z 2 bis DK II DepV), Bodenauffüllung/ Bauschuttgemische mit Fremdbestandteilen >50% (AVV 170107 Gemische LAGA Z 1.2 bis DK II DepV); Tiefenenttrümmerung bis ca. 1,5 m unter GOK, Baugrubenaushub mit Bauschuttseparierung sowie Verwertung/Entsorgung von Bodenauffüllung wie zuvor; Abbruch ca. 300 m³ Hindernisse im Boden (Naturstein, ZMW, Beton), Separierung und Verwertung/Entsorgung von Natursteinmaterial/Sandstein (AVV 170504 Boden und Steine), Bauschuttgemische ZMW (AVV 171007 Gemische, LAGA >Z 2 DK I DepV); Beton (AVV 170101 Beton Z 1.1/RC 1 geeignet); Abbruch ca. 225 m² Altoberflächen in Gemischtbauweise, Separierung und Verwertung/ Entsorgung von: ca. 60 m³ Natursteinmaterial Pflaster, Packlager (AVV 170504 Boden und Steine); Einsatz Befähigungsscheininhaber § 20 SprengG (rückbaubegleitende Kampfmittelprüfung): ca. 100 h; Herrichtung Rückverfüllung: Kies/Sand 1900 m³; weitere Entsorgung - gefährliche Abfälle: AVV 170106* Gemische, die gefährliche Stoffe enthalten, AVV 170204* Bau- und Abbruchholz (A IV-Holz); AVV 170303* Kohlenteer und teerhaltige Produkte, Teerdachpappe; AVV 170605* Asbesthaltige Baustoffe; AVV 170903* gefährliche BMA (Dachpappe mit positivem Asbestbefund); AVV 200121* Leuchtstoffröhren

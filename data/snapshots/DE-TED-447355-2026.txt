@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 447355-2026
+Notice type: cn-standard
+Publication date: 2026-06-30+02:00
+Notice title [DEU]: Deutschland – Bau von Anlandevorrichtungen – Grundinstandsetzung Hellinganlage am Bauhof Würzburg
+Notice title [ENG]: Germany – Wharf construction work – Grundinstandsetzung Hellinganlage am Bauhof Würzburg
+Procedure title [DEU]: Grundinstandsetzung Hellinganlage am Bauhof Würzburg
+Buyer [DEU]: WSA Main Standort Schweinfurt
+CPV: 45241500, 44212410, 45262310, 45223210, 45110000
+Place of performance (NUTS): DE263
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-09+02:00
+Procedure identifier: 1af86e3c-411f-4c2e-aacc-ecac61717472
+Official language: DEU
+
+Procedure description [DEU]:
+Im Zuge der Grundinstandsetzung soll das Hafenbecken mittels vorgebohrter Spundwand zum Teil trockengelegt werden (LOS 1) sodass die Grundinstandsetzungsarbeiten im trockenen stattfinden können (LOS 2). LOS1: - Erstellen einer vorgebohrten, verpressten Spundwand (Ca. 60m) LOS 2: - Rückbau der vorhandenen Anlage und Entsorgung des Abraums - Gleisanlage mit 6 asymmetrisch angeordneten Gleisen (je ca. 75m) - Hellingswägen mit 120to Tragfähigkeit und FU-geregelten Einzelantrieben - Ebene Arbeitsfläche von ca. 12m Breite mit Entwässerungsgraben, Pumpensumpf und Sandfang - überfahrbare Gleise im OW-Bereich der Helling - geschlossene Betondecke, fugenlos ausgebildet (keine Wartungsfugen) - Streifenfundamente im UW-Bereich mit aufgestellten Gleisen mit vollverklammerten Wasserbausteinen zwischen den Fundamenten - Probebetrieb
+Lot title [DEU]: Grundinstandsetzung Hellinganlage am Bauhof Würzburg LOS 1 Trockenlegung des Baubereiches
+Lot title [DEU]: Grundinstandsetzung Hellinganlage am Bauhof Würzburg LOS 2 Grundinstandsetzung der Helling
+
+Lot description [DEU]:
+Herzustellen ist die Trockenlegung des Baubereiches als Vorabmaßnahme für die Grundinstandsetzung der Helling am Bauhof Würzburg (LOS 2). Die auszuführende Leistung gliedert sich in folgende Baubereiche: - Herstellen der Entlastungsbrunnen - Herstellen der Grundwassermessstellen - Herstellen der Spundwand mit zugehörigen Bodenaustauschbohrungen zur Trockenlegung - Begleitung des Leerpumpen des Baubereiches
+
+Lot description [DEU]:
+Die folgenden Beschreibungen geben einen kurzen Überblick der auszuführenden Leistungen. Herzustellen ist Los 2" Grundinstandsetzung der Helling am Bauhof Würzburg." Die auszuführende Leistung gliedert sich in folgende Baubereiche: - Demontage der vorhandenen Hellingwägen einschl. zugehörigem Maschinenbau und Elektrotechnik - Abbruch der Betonfläche der vorhandenen Helling - Neubau der Hellingfläche aus Stahlbeton - Montage der neuen Ausrüstung und Hellingwägen einschl. zugehörigen Maschinenbau und Elektrotechnik  Böschungssicherung aus teilvergossenen Wasserbausteinen

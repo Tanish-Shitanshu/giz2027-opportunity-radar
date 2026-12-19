@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00483092
+Notice type: Invitation for Bids
+Notice date: 23-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569565-CW-RFB
+Bid description: Removal of silt ,slush from fore bay tunnel, fore bay and sump of 22.50MW Ganvi Power House Stage-1 accumulated due to entry of muddy/silty water through regulation gate opening at EL 1568.35 during flash flood in Ganvi khad on dated 13.08.2025 under Ganv
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-23T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+Not For Publishing
+removal of silt of stage-1

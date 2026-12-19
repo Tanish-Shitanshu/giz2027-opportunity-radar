@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 202750-2026
+Notice type: can-standard
+Publication date: 2026-03-24+01:00
+Notice title [DEU]: Deutschland – Friedhof – 01A Rohbauarbeiten Lagerplatz
+Notice title [ENG]: Germany – Cemetery works – 01A Rohbauarbeiten Lagerplatz
+Procedure title [DEU]: 01A Rohbauarbeiten Lagerplatz
+Buyer [DEU]: Stadt Frankfurt am Main - Amt für Bau und Immobilien
+Winner [DEU]: W. Trautmann Baugesellschaft mbH & Co. KG
+CPV: 45215400
+Procedure type: open
+Contract nature: works
+Procedure identifier: 4765d3f2-270d-429f-8743-d67dac7b8286
+Official language: DEU
+
+Procedure description [DEU]:
+Sicherheitseinrichtungen, Baustelleneinrichtung; Erdarbeiten, Ortbetonarbeiten mit Schalung: Wände, Decken, Bodenplatte, Ortbeton Fundamente, Baustabstahl, Betoneinlegearbeiten Erder, Abdichtung gegen chloridhaltiges Oberflächenwasser
+Lot title [DEU]: 01A Rohbauarbeiten Lagerplatz
+
+Lot description [DEU]:
+Herstellung eines eingeschossigen Flachdachbaus mit Gründach ohne Unterkellerung, Gebäudeklasse 1, Streifenfundamente, vorwiegend in Ortbeton / Sichtbeton. Leistungsumfang: Sicherheitseinrichtungen, Baustelleneinrichtung; Erdarbeiten ca. 180 m³; Ortbetonarbeiten und Schalung Wände / Decken / Bodenplatte ca. 460 m²; Ortbeton Fundamente ca. 60 m³; Baustabstahl ca. 17 t; Betoneinlegearbeiten Erder ca. 180 m; Abdichtung gegen chloridhaltiges Oberflächenwasser ca. 90 m²

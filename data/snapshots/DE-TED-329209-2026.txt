@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 329209-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterung der Gaußschule - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Erweiterung der Gaußschule - Rohbauarbeiten
+Procedure title [DEU]: Erweiterung der Gaußschule - Rohbauarbeiten
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+Winner [DEU]: HTI Hoch-, Tief- und Industriebau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 301a0474-f3ae-4cb1-9153-3247a85c7c58
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Erweiterung der Gaußschule - Rohbauarbeiten
+
+Lot description [DEU]:
+Die Stadt Braunschweig plant die Erweiterung der Gaussschule in Braunschweig, Löwenwall 18. Es ist ein voll unterkellerter-3,5-geschossiger Bau von ca. 38,50 m x 17,50 m zu errichten. Der Bauherr schreibt die Rohbauarbeiten für o.g. Bauvorhaben aus. Als Unternehmerleistung sind im Wesentlichen Erdarbeiten, Verbauarbeiten, Kleinbohrverpresspfähle, Arbeiten im Stahlbetonbau (Ortbeton, Halbfertigteile), sowie Maurerarbeiten und Vormauerschalen zu erbringen. Die ausgeschriebene Leistung umfasst im Wesentlichen: Allgemeine Baustelleneinrichtung Containeranlagen ca. 600 m2 Schutzmaßnahmen für Straßen ca. 4.000 m3 Erdarbeiten ca. 410 m2 Trägerbohlwände, teilweise mit Rückverankerung 5 Kleinbohrverpresspfähle ca. 380 m3 Stahlbeton Bodenplatte ca. 845 m3 Ortbetonwände ca. 785 m3 Ortbetondecken ca. 335 m2 Mauerwerk aus KS ca. 475 m2 Abdichtungsarbeiten Außenwände ca. 255 t Bewehrungsstahl ca. 360 m2 Verblendmauerwerk aus KS ca. 400 m2 Außenputzarbeiten ca. 742 m2 Verblendmauerwerk aus Ziegeln Blitzschutz- und Erdungsanlagen Elektro-Leerverrohrung 3 St Rigolenanlagen Schmutzwasserhaltung Schachtanlagen

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00463212
+Notice type: Contract Award
+Notice date: 18-Aug-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-DOECC-525041-CW-RFB
+Bid description: Implementation of Blue Flag Beach Programme at Keezhputhupattu, Villupuram District
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600
+Bid/Contract Reference No:IN-DOECC-525041-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Implementation of Blue Flag Beach Certification Programme in Keezhputhupattu Beach, Villupuram District, Tamil Nadu
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/20
+Duration of Contract
+6 Month(s)
+Awarded Bidder(s):
+SAROJINI BUILDERS (1116630)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 31704890.00
+Signed Contract price
+INR 31704890.00
+[REDACTED]

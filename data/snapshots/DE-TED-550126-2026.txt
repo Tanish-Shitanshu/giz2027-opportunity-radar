@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 550126-2026
+Notice type: cn-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Kläranlage Aurich-Haxtum: Bau Faulung II - Rohbau
+Notice title [ENG]: Germany – Reinforced-concrete work – Kläranlage Aurich-Haxtum: Bau Faulung II - Rohbau
+Procedure title [DEU]: Kläranlage Aurich-Haxtum: Bau Faulung II - Rohbau
+Buyer [DEU]: Stadt Aurich
+CPV: 45262310, 45262100, 45262522, 45262521, 45261420, 45231300, 45312310
+Place of performance (NUTS): DE947
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-08+02:00
+Procedure identifier: 6783d5f8-70a2-4ec2-90e3-3ecda491fe08
+Official language: DEU
+
+Procedure description [DEU]:
+Baubeschreibung Inhalt der Ausschreibung ist der Neubau der Faulung auf der Kläranlage Aurich Haxtum. Die Kläranlage Aurich-Haxtum reinigt das Abwasser der Stadt Aurich und der umliegenden Ortschaften. Neben dem überwiegend kommunal geprägten Abwasser wird auf der Kläranlage Aurich ebenfalls Molkereiabwasser aus der ansässigen Molkerei Rücker behandelt. Die aktuelle Zulauffracht beträgt rd. 68.500 EWCSB. Zur Stabilisierung und Reduzierung der bei der Abwasserreinigung anfallenden Primärschlammes wird auf der Kläranlage bereits seit 1963 eine Schlammfaulungsanlage betrieben. Trotz laufender Optimierungen und Sanierungen hat die Schlammfaulung aufgrund gestiegener Zulauffrachten ihre Leistungsgrenze erreicht. Die vorhandene Faulraumkapazität reicht nur eingeschränkt für den Primärschlamm und den bei der Vorbehandlung der Molkereiabwässer anfallenden Flotatschlammes aus. Der Faulungsprozess ist zeitweise überlastet und führt zu schwierigen Betriebszuständen. Bei Revisionen und Instandhaltungsarbeiten an dem Faulturm (Alter ca. 60 Jahre) stehen zurzeit keine Reservekapazitäten zur Verfügung. Es ist derzeit nicht möglich, auch den anfallenden Überschussschlamm (ÜS) energetisch zu nutzen, da der Faulbehälter mit einer Faulzeit weit unter 20 Tagen schon überlastet ist. Der gesamte ÜS-Schlamm wird daher in einer Vererdungsanlage stabilisiert. Der Betrieb der Schlammvererdung erfordert viel Platz, führt zu hohen Schlammentsorgungskosten und ist insgesamt unwirtschaftlich. Langfristig soll der Betrieb der Vererdung eingestellt und der ÜS-Schlamm zur energetischen Nutzung und Schlammreduzierung ebenfalls einer Schlammfaulung zugeführt werden. Aus diesem Grund ist die Errichtung einer Schlammfaulung für den ÜS-Schlamm erforderlich. Dies umfasst folgende Maßnahmen: - Neubau eines Faulbehälters für ÜS-Schlamm inkl.Betriebsgebäude - Errichtung eines neuen Gasspeichers und einer Not-Fackel - Installation einer neuen BHKW-Anlage und Faulgasreinigung - (Installation einer Schlammdesintegration; später geplant) - (Installation einer Annahmestation für Fette und Co-Substrate; später geplant) - Integration der Neubaumaßnahme in die bestehende Anlagen- und Leittechnik Die Kläranlage Aurich befindet sich in Haxtum. Adresse: Kläranlage Aurich Haxtum Zum Antjebitt 1 26605 Aurich Leistungsumfang der Vergabeeinheit Nachfolgend wird der wesentliche Leistungsumfang der Vergabeeinheit je Fachlos aufgeführt. - Gewerk 1 Tiefbau (bereits beauftragt) - Gewerk 2 Erdbau - Gewerk 3 Rohbau - Gewerk 4 Stahlbau - Gewerk 5 Dachdeckungsarbeiten - Gewerk 6 Fassadenbau - Gewerk 7 Tür-/Fensterbau - Gewerk 8 Putzarbeiten - Gewerk 9 Estricharbeiten - Gewerk 10 Fliesenarbeiten - Gewerk 11 Malerarbeiten - Gewerk 12 Maschinentechnik - Gewerk 13 EMSR-Technik - Gewerk 14 BHKW-Technik - Gewerk 15 Demontage und Rückbau ehemalige Gasfackelanlage
+Lot title [DEU]: Kläranlage Aurich-Haxtum: Bau Faulung II - Rohbau
+
+Lot description [DEU]:
+Konkret werden hier die Rohbauarbeiten für den Bau der Faulung II der Kläranlage Aurich-Haxtum ausgeschrieben. Dies umfasst - Betonbau Faulbehälter II - Betonbau Betriebsgebäude - Betonbau Gasspeicher - Betonbau Gasfackel - Mauerwerksbau Faulbehälter II - Mauerwerksbau Betriebsgebäude - Abdichtungsarbeiten Betriebsgebäude - Rohrleitungsbau Faulbehälter II (im Beton) Massen für diese Ausschreibung: Gerüst 3250 m² Schalung 3808 m² Bewehrung 214 t Spannstahl 1080 m Ortbeton 960 m³ KS-Mauerwerk 280 m² Verblendmauerwerk 365 m² Abdichtung 30 m² Rohrleitungsbau 7 m Erdung 647 m Weitere Informationen entnehmen Sie bitte dem Leistungsverzeichnis.

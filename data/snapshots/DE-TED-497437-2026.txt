@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 497437-2026
+Notice type: can-standard
+Publication date: 2026-07-17+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Dachabdichtungsarbeiten / Neubau Kombibad Maintal
+Notice title [ENG]: Germany – Roof insulation work – Dachabdichtungsarbeiten / Neubau Kombibad Maintal
+Procedure title [DEU]: Dachabdichtungsarbeiten / Neubau Kombibad Maintal
+Buyer [DEU]: Magistrat der Stadt Maintal
+Winner [DEU]: Dakon
+CPV: 45261410, 45212212, 45261210, 44112400, 45261300
+Place of performance (NUTS): DE719
+Procedure type: open
+Contract nature: works
+Total value: 1224301.67 EUR
+Result value: 1224301.67 EUR
+Procedure identifier: 19f3531e-c603-4fb4-a5b8-27e740ce074d
+Official language: DEU
+
+Procedure description [DEU]:
+Dachabdichtungsarbeiten
+Lot title [DEU]: Dachabdichtungsarbeiten / Neubau Kombibad Maintal
+
+Lot description [DEU]:
+- ca. 3750 m² Elastobitumendampfsperrbahn auf Stahlbeton und Trapezblechlagen - ca. 3350 m² Wärmedämmung aus MW, d= 240-520 mm - ca. 500 lfm Holzunterkonstruktion für Attika aus Siebdruckplatte, d=30 mm - ca. 3750 m² Abdichtung aus FPO-Kunststoffbahnen, d=1,8 mm einschl. Anschlüsse - ca. 30 Stück RWA-Anlagen 1250 x 1250 x bis 1500 x 1500 mm einschl. Antrieben - 1 Stück Dachausstieg - Anschlageinrichtungen aus Sicherheitssystemen und Einzelanschlägen - ca. 500 lfm höhenverstellbares Ortgangprofil aus Leichtmetall auf 3-D-Haltern - ca. 1250 m² Extensivbegrünung d=8 cm auf Dachflächen - ca. 100 m² Abdichtung Schwallwasserbehälter mit Bitumen-Dachabdichtungsbahn in Heißbitumen verlegt.

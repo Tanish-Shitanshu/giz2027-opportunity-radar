@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 30414-2026
+Notice type: cn-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Sanierungsarbeiten – TG Augustiner Betonsanierung
+Notice title [ENG]: Germany – Refurbishment work – TG Augustiner Betonsanierung
+Procedure title [DEU]: TG Augustiner Betonsanierung
+Buyer [DEU]: Stadtwerke Konstanz GmbH
+CPV: 45453100
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-17+01:00
+Procedure identifier: a9c95dee-0a08-416c-bbe2-e2a27535487b
+Official language: DEU
+
+Procedure description [DEU]:
+Instandsetzungsarbeiten
+Lot title [DEU]: TG Augustiner Betonsanierung
+
+Lot description [DEU]:
+Die Stadtwerke Konstanz GmbH beabsichtigt die Tiefgarage Augustinerplatz in Konstanz instand zu setzen. Die Tiefgarage dient als öffentliche Garage. Zur Durchführung des Bauvorhabens sind umfangreiche Instandsetzungsarbeiten erforderlich. Bauwerksdaten: Anzahl Parkebenen: 4 Vollgeschosse (Ebene A - H) Anzahl Stellplätze: 288 Nutzfläche: ca. 8000 m² (inkl. Zufahrt) Baujahr: 1989-1992 Konstruktion: Stahlbeton Umfang/Art der Instandsetzungsarbeiten: - De- und Wiedermontagearbeiten - Schutzmaßnahmen - Prüfungen - Abstützmaßnahmen - Instandsetzungsarbeiten gemäß TR Instandhaltung des DIBt & Instandsetzungsrichtlinie des DAfStb - Kathodischer Korrosionsschutz Bodenplatte - Fugenarbeiten - Applikation Oberflächenschutzsysteme entsprechend TR Instandhaltung des DIBt & Instandsetzungsrichtlinie des DAfStb sowie Abdichtungen - Markierungsarbeiten - Malerarbeiten

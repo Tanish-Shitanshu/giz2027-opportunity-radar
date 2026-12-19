@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 841111-2026
+Notice type: cn-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 26E Roh Erd und Tiefbauarbeiten
+Notice title [ENG]: Germany – Construction work – 26E Roh Erd und Tiefbauarbeiten
+Procedure title [DEU]: 26E Roh Erd und Tiefbauarbeiten
+Buyer [DEU]: Staatliches Bauamt Bayreuth
+CPV: 45000000, 45220000
+Place of performance (NUTS): DE244
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 983d50c6-6ca6-4315-b7c8-a63e6742d9ce
+Official language: DEU
+
+Procedure description [DEU]:
+Baufeld freimachen, Wurzelwerk roden Rückbau befestigter Flächen und Einbauten Ertüchtigung Straßenzufahrt/Asphalt Verschluss Öffnungen in Bestandswänden Rückbau Hundezwinger Rückbau Altleitung Schutz- und Sicherungsmaßnahmen Wasserhaltung Vermessung, Prüfungen, Dokumentation Erdarbeiten, Bodenmanagement, Entsorgung Baugrubenaushub Boden und Fels Tiefbauarbeiten, Erdarbeiten Entwässerung Gründungssohle, Planum, Schichten Verfüllung, Hinterfüllung Externe Bodenlagerfläche Bundeswehr Unterfangung Bestandsfundamente Baugrubensicherung: Spritzbetonverbau mit Rückverankerung Beton- und Stahlbetonarbeiten Wände, Stützen, Unterzüge Decken, Treppen, Attiken Fertigteile Schalung Bewehrung Fugen, Einbauteile, WU-Qualitätssicherung Mauerarbeiten Abdichtung und Dämmung Perimeterdämmung, bauzeitlicher Schutz Grund- und Nahwärmeleitungen Elektroarbeiten: Erdungsanlage ELT-Installationen, Rohre/Betondosen in Ortbeton WD - Durchführungen/Kabelschutzrohre Maßnahmen zu Aufzugsanl ELT, Leerrohre Entsorgung
+Lot title [DEU]: 26E Roh Erd und Tiefbauarbeiten
+
+Lot description [DEU]:
+Baufeld freimachen, Wurzelwerk roden Rückbau befestigter Flächen und Einbauten Ertüchtigung Straßenzufahrt/Asphalt Verschluss Öffnungen in Bestandswänden Rückbau Hundezwinger Rückbau Altleitung Schutz- und Sicherungsmaßnahmen Wasserhaltung Vermessung, Prüfungen, Dokumentation Erdarbeiten, Bodenmanagement, Entsorgung Baugrubenaushub Boden und Fels Tiefbauarbeiten, Erdarbeiten Entwässerung Gründungssohle, Planum, Schichten Verfüllung, Hinterfüllung Externe Bodenlagerfläche Bundeswehr Unterfangung Bestandsfundamente Baugrubensicherung: Spritzbetonverbau mit Rückverankerung Beton- und Stahlbetonarbeiten Wände, Stützen, Unterzüge Decken, Treppen, Attiken Fertigteile Schalung Bewehrung Fugen, Einbauteile, WU-Qualitätssicherung Mauerarbeiten Abdichtung und Dämmung Perimeterdämmung, bauzeitlicher Schutz Grund- und Nahwärmeleitungen Elektroarbeiten: Erdungsanlage ELT-Installationen, Rohre/Betondosen in Ortbeton WD - Durchführungen/Kabelschutzrohre Maßnahmen zu Aufzugsanl ELT, Leerrohre Entsorgung

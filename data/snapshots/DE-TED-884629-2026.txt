@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884629-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Betonreparaturarbeiten – Realschule Balingen - Sanierung BA 5 Betoninstandsetzung
+Notice title [ENG]: Germany – Concrete repair work – Realschule Balingen - Sanierung BA 5 Betoninstandsetzung
+Procedure title [DEU]: Realschule Balingen - Sanierung BA 5 Betoninstandsetzung
+Buyer [DEU]: Stadtverwaltung Balingen
+CPV: 45262330
+Place of performance (NUTS): DE143
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: e1070b18-9825-492d-b307-09b069c06a3b
+Official language: DEU
+
+Procedure description [DEU]:
+Realschule Balingen - Sanierung BA 5 Betoninstandsetzung
+Lot title [DEU]: Realschule Balingen - Sanierung BA 5 Betoninstandsetzung
+
+Lot description [DEU]:
+ca. 3500m² Untergrundvorbereitung ca. 3500m² Spritzmörtelarbeiten ca. 3500m² Beschichtungsmaßnahmen ca. 1000m² Spachtelarbeiten Instandsetzung von Schadstellen Korrosionsschutzmaßnahmen

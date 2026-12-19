@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 600145-2026
+Notice type: cn-standard
+Publication date: 2026-09-01+02:00
+Notice title [DEU]: Deutschland – Errichtung von Gerüsten – Gerüstarbeiten
+Notice title [ENG]: Germany – Scaffolding erection work – Gerüstarbeiten
+Procedure title [DEU]: Gerüstarbeiten
+Buyer [DEU]: Wartburg-Stiftung Eisenach
+CPV: 45262120, 45262100
+Place of performance (NUTS): DEG0R
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-02+02:00
+Procedure identifier: 01a0576f-9643-478c-9ded-87f0bf9e8eb1
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstarbeiten
+Lot title [DEU]: Gerüstarbeiten
+
+Lot description [DEU]:
+Palas: Aufbau, Vorhaltung und Abbau · Arbeitsgerüst · Traggerüst · Stützgerüst, aussteifende Konstruktionen · Dachdeckerfang · Gerüstplane und Gerüstnetze · Schornsteingerüste · Bauaufzug und Treppentürme · Lastabsetzbühne · Überbrückungen · Passantenschutzdächer bzw. -tunnel · Herstellung Aufstandflächen · vollflächiges Wetterschutzdach · temporäre Montage-/ Demontageplattform · Anschluss Gerüst an Zuganker · ggf. Ballastierung Gerüst · Raumgerüst im Festsaal · Gerüststatik Neues Treppenhaus: Aufbau, Vorhaltung und Abbau · Arbeitsgerüst · Dachdeckerfang · Gerüstnetze · Hilfsgerüst Ostseite zur Montage Stahlträger und Arbeitsgerüst · Herstellung Aufstandflächen · Passantenschutzdach bzw. -tunnel · Raumgerüst im Innenraum · Gerüststatik

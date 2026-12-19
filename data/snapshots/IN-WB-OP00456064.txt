@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00456064
+Notice type: Contract Award
+Notice date: 10-Jul-2026
+Country: India
+Project: P178418 - Tripura Rural Economic Growth and Service Delivery Project
+Bid reference: IN-PWD(B)-377214-CW-RFB
+Bid description: Re-bidding: Infrastructure Development of Chalita Bankul Colony H.S. School at Rupaichari Block, South District, Tripura.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P178418-Tripura Rural Economic Growth and Service Delivery Project
+Loan/Credit/TF Info:IBRD-95680
+Bid/Contract Reference No:IN-PWD(B)-377214-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Re-bidding: Infrastructure Development of Chalita Bankul Colony H.S. School at Rupaichari Block, South District, Tripura.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2023/12/26
+Duration of Contract
+730 Day(s)
+Awarded Bidder(s):
+RADCON TS INDIA PRIVATE LIMITED (805419)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 108969917.48
+Signed Contract price
+INR 108969917.48

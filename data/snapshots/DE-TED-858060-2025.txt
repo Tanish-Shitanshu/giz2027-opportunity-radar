@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 858060-2025
+Notice type: cn-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – A14, Los 2.5 Krugbrücke
+Notice title [ENG]: Germany – Road bridge construction work – A14, Los 2.5 Krugbrücke
+Procedure title [DEU]: A14, Los 2.5 Krugbrücke
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45221111, 45233124
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-05+01:00
+Procedure identifier: fd2c8930-311b-4b41-8689-7c023a8c30e3
+Official language: DEU
+
+Procedure description [DEU]:
+A14, Los 2.5 Krugbrücke
+Lot title [DEU]: A14, Los 2.5 Krugbrücke
+
+Lot description [DEU]:
+Abbruch und Neubau der Krugbrücke über den Aland -Neubau: Stützweite: 44,80 m, Breite zwischen den Geländern: 8,50 m -2.000 m² Asphalt fräsen -1.750 t Abfall entsorgen -3.000 m3 Boden liefern und einbauen -2.000 m² Verkehrsfläche herstellen -4.600 m³ Baugrube herstellen -1.300 m² Stahlspundwand herstellen -330 m Ortbetonbohrpfahl herstellen -1.700 m³ Bewehrten Beton, einschließlich Schalung herstellen -300 t Betonstahl liefern und einbauen -155 t Stahlkonstruktion für VFT-Träger herstellen und montieren

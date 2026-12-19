@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 187540-2026
+Notice type: can-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Tübingen, UNI, Innovationscampus Cyber Valley 2. BA CyVy 2.BA 3.031.1 Metallbau Schlosserarbeiten 1
+Notice title [ENG]: Germany – Metalworking – Tübingen, UNI, Innovationscampus Cyber Valley 2. BA CyVy 2.BA 3.031.1 Metallbau Schlosserarbeiten 1
+Procedure title [DEU]: Tübingen, UNI, Innovationscampus Cyber Valley 2. BA CyVy 2.BA 3.031.1 Metallbau Schlosserarbeiten 1
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Tübingen
+Winner [DEU]: Akin Metallbau GmbH & Co. KG
+CPV: 45262670
+Place of performance (NUTS): DE142
+Procedure type: open
+Contract nature: works
+Total value: 574729.5 EUR
+Result value: 574729.5 EUR
+Procedure identifier: 9d70a843-e60d-4f25-9190-5f510b1ad733
+Official language: DEU
+
+Procedure description [DEU]:
+CyVy 2.BA 3.031.1 Metallbau Schlosserarbeiten 1
+Lot title [DEU]: CyVy 2.BA 3.031.1 Metallbau Schlosserarbeiten 1
+
+Lot description [DEU]:
+Neubau eines Institutsgebäudes mit Büros, elektrontechnischen und mechatronischen Laboren und Räumen für Unterricht und Lehre. Das Gebäude besitzt ein Untergeschoss und 5 Obergeschosse; NGF-Gesamt: ca. 13.525 m², BGF: ca. 15.312 m², BRI: ca. 70.862 m³ Konstruktion: Neubau als Stahlbeton-Skelettbau mit Flachdecken und aussteifenden Wandscheiben, vollständig unterkellert, Flachgründung. Zur Ausführung kommen: - Geländer und Handläufe in notwendigen Treppenhäusern - Austrittspodeste, Treppen und Wartungsflächen in UG - Austrittspodeste, Treppen und Wartungsflächen im Außenbereich - Wartungstreppe Stahl Nord, im Außenbereich, Dach - Gitterrostabdeckungen im Außenbereich - Gitterrostabdeckungen TGA-Schächte - Gitterrostabdeckungen Pumpensümpfe - Gitterrostbühnen mit Treppen - Geländer Dach über 3.OG und Dach über 4.OG als umlaufende, auflastgehaltene Geländerkonstruktion. Für das Gebäude wird eine Nachhaltigkeitszertifizierung nach BNB 'Silber' angestrebt - Die Verwendung insbesondere von recycelten Baustoffen ist gewünscht.

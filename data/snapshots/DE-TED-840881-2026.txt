@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 840881-2026
+Notice type: cn-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Zimmer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Zimmer- und Holzbauarbeiten
+Procedure title [DEU]: Zimmer- und Holzbauarbeiten
+Buyer [DEU]: Landkreis Kassel - Der Kreisausschuss -
+CPV: 45422000, 45422100, 45214210
+Place of performance (NUTS): DE734
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-17+01:00
+Procedure identifier: ec9a9968-eb03-401b-b2ad-ca649f649be8
+Official language: DEU
+
+Procedure description [DEU]:
+Holzrahmenbau mit abgeschrägter Attika und geneigten Dachflächen. - ca. 1.762m² Fassadengerüst - ca. 2.915m² Außenwand/Innenwand - ca. 1.099m² Brettsperrholzdecken - ca. 1.683m² Schalung Schrägdach - ca. 1530m² Fassade
+Lot title [DEU]: Zimmer- und Holzbauarbeiten
+
+Lot description [DEU]:
+Holzrahmenbau mit abgeschrägter Attika und geneigten Dachflächen. - ca. 1.762m² Fassadengerüst - ca. 2.915m² Außenwand/Innenwand - ca. 1.099m² Brettsperrholzdecken - ca. 1.683m² Schalung Schrägdach - ca. 1530m² Fassade

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 757510-2026
+Notice type: cn-standard
+Publication date: 2026-11-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 3200 erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 3200 erweiterte Rohbauarbeiten
+Procedure title [DEU]: 3200 erweiterte Rohbauarbeiten
+Buyer [DEU]: Land Berlin vertreten durch Bezirksamt Lichtenberg von Berlin
+CPV: 45223220, 45262310, 45214200, 45262500, 45262210
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-01+01:00
+Procedure identifier: 184190ca-d2d9-42f2-949f-e8d530fdba45
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung eines Verbindungsgebäude in Stahlbetonbauweise mit einer Kubatur von ca. 2.750 m³ und 750m² Sichtbetonflächen. Ca. 500 m³ Erdbauarbeiten für Baugruben und Sanierungsarbeiten Bestand. Unterfangung bestehender Gebäudeteile im Pilgerschrittverfahren und in HDI-Verfahren. Abdichtungsarbeiten an Alt- und Neubauwänden, Böden. Fassadenbekleidungen in ca. 100 m² Sichtmauerwerk und 180 m² Betonfertigteilen. Stahlbauelemente und Absturzgeländer. Ausbauarbeiten Altbau mit Denkmalschutz. Stahlbeton und Mauerarbeiten für Erneuerung der Dachkonstruktion im Altbau.
+Lot title [DEU]: 3200 erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Errichtung eines Verbindungsgebäude in Stahlbetonbauweise mit Sichtbetonelementen. Erdbauarbeiten für Baugruben und Sanierungsarbeiten Bestand. Unterfangung bestehender Gebäudeteile im Pilgerschrittverfahren und in HDI-Verfahren. Abdichtungsarbeiten an Alt- und Neubauwänden, Böden. Fassadenbekleidungen in Sichtmauerwerk und Betonfertigteilen. Stahlbauelemente und Absturzgeländer. Ausbauarbeiten Altbau mit Denkmalschutz. Stahlbeton und Mauerarbeiten für Erneuerung der Dachkonstruktion im Altbau.

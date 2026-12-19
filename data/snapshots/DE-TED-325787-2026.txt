@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 325787-2026
+Notice type: can-standard
+Publication date: 2026-05-12+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rote Kaserne West WA8 - Rohbauarbeiten, Stahlbeton, Baugrube
+Notice title [ENG]: Germany – Structural shell work – Rote Kaserne West WA8 - Rohbauarbeiten, Stahlbeton, Baugrube
+Procedure title [DEU]: Rote Kaserne West WA8 - Rohbauarbeiten, Stahlbeton, Baugrube
+Buyer [DEU]: ProPotsdam GmbH
+Winner [DEU]: ANES Bauausführungen Berlin GmbH
+CPV: 45223220, 45262300, 45262310, 45262311, 45262520, 45320000, 45410000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Result value: 0.01 EUR
+Procedure identifier: 6ade6f52-d6f9-4eeb-8064-619cceb68931
+Official language: DEU
+
+Procedure description [DEU]:
+Rote Kaserne West WA8 - Rohbauarbeiten, Stahlbeton, Baugrube
+Lot title [DEU]: Rote Kaserne West WA8 - Rohbauarbeiten, Stahlbeton, Baugrube
+
+Lot description [DEU]:
+1) Baustelleneinrichtung 2) Haus A: - Tiefbau, - Untergeschoss (Erdung und Potentialausgleich, Aufzugsunterfahrt, Fundamentplatte unter UG, Wände und Stützen, Decke über UG) - Erdgeschoss (Wände und Stützen, Decke über EG) - 1. Obergeschoss (Wände, Decke über 1. OG) - 2. Obergeschoss (Wände, Decke über 2. OG) - 3. Obergeschoss (Wände, Decke über 3. OG, Attika) 3) Haus B: - Tiefbau, - Untergeschoss (Erdung und Potentialausgleich, Aufzugsunterfahrt, Fundamentplatte unter UG, Wände und Stützen, Decke über UG) - Erdgeschoss (Wände und Stützen, Decke über EG) - 1. Obergeschoss (Wände, Decke über 1. OG) - 2. Obergeschoss (Wände, Decke über 2. OG) - 3. Obergeschoss (Wände, Decke über 3. OG, Attika) 4) Haus C: - Tiefbau, - Untergeschoss (Erdung und Potentialausgleich, Aufzugsunterfahrt, Fundamentplatte unter UG, Wände und Stützen, Decke über UG, Fundamentplatte unter EG) - Erdgeschoss (Wände und Stützen, Decke über EG) - 1. Obergeschoss (Wände und Stützen, Decke über 1. OG) - 2. Obergeschoss (Wände und Stützen, Decke über 2. OG) - 3. Obergeschoss (Wände und Stützen, Decke über 3. OG, Attika) 5) Haus D: - Tiefbau, - Untergeschoss (Erdung und Potentialausgleich, Aufzugsunterfahrt, Fundamentplatte unter UG, Gründung Außentreppe, Wände und Stützen, Decke über UG, Fundamentplatte unter EG) - Erdgeschoss (Wände und Stützen, Decke über EG) - 1. Obergeschoss (Wände, Decke über 1. OG) - 2. Obergeschoss (Wände, Decke über 2. OG) - 3. Obergeschoss (Wände, Decke über 3. OG, Attika)

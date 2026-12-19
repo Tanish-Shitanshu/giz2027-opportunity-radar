@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 865793-2026
+Notice type: cn-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Maurerarbeiten – Generalmodernisierung Hl. Geist Spital Landshut: Baumeisterarbeiten BA 2-3
+Notice title [ENG]: Germany – Masonry and bricklaying work – Generalmodernisierung Hl. Geist Spital Landshut: Baumeisterarbeiten BA 2-3
+Procedure title [DEU]: Generalmodernisierung Hl. Geist Spital Landshut: Baumeisterarbeiten BA 2-3
+Buyer [DEU]: Stadt Landshut - Referat 5
+CPV: 45262500, 45262300, 45262310
+Place of performance (NUTS): DE221
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 01fa5a78-2d8e-4c9d-a522-8f996fb8a03f
+Official language: DEU
+
+Procedure description [DEU]:
+verschiedene Baumeisterarbeiten für den zweiten und dritten Bauabschnitt der Generalsanierung des Hl. Geist Spitals in Landshut
+Lot title [DEU]: Generalmodernisierung Hl. Geist Spital Landshut: Baumeisterarbeiten BA 2-3
+
+Lot description [DEU]:
+BA 2: Baustelleneinrichtung, Absturzsicherungen, Schutzmaßnahmen von Böden; Abbruch und Erneuern Treppenanlage mit Podest im 1. OG: 4 Steigungen Abm. ca. 1,50 x 3,00m; Herstellen eine Rampe im Flur 2. OG, incl. Teilabbruch der Decke Abm ca. 1,50 x 6,00m; Mauerwerk erstellen 11,5cm: ca. 5,00m²; Mauerwerk erstellen 17,5cm: ca. 135,00 m²; Mauerwerk erstellen 24cm: ca. 15,00 m²; Mauerwerk erstellen 30cm: ca. 65,00 m²; Abbruch Mauerwerk bis 30cm stark: ca. 165,00m²; Einbau von Stahlträgern bei Türdurchbrüchen in unterschiedlichen Abmessungen; Abbruch und Erneuern Treppenhausanlage vom EG bis 3. OG; BA 3: Baustelleneinrichtung, Absturzsicherungen, Schutzmaßnahmen von Böden; Rückbau Plattenbelag mit Riesel, Dachterrasse: ca. 85,00m²; Außenmauerwerk erstellen 42,5cm: ca. 150,00m²; Traufabmauerungen 17,50cm: ca. 30,00lfm; Attikaausbildung, Breite 24cm, Höhe 1,00m: ca. 5,00 lfm; Decke über 1. OG, incl. Schalung, d=20cm: ca. 62,00m²; Decke über 2. OG, incl. Schalung, d=20cm: ca. 47,00m²; Herstellen Unterzüge in unterschiedlichen Abmessungen; Herstellen von Bewehrungsanschluss mit schnellhärtendem Injektionsmörtel: ca. 60 Stück; Einbau von Stahlträgern in unterschiedlichen Abmessungen; Rückbauarbeiten: Dachrinnen, Bestandsdachaufbau und -eindeckung; Rückbau und Entsorgung Bestandsfenster, Abm. 3,60x2,25m: 4 Stück; Rückbau und Entsorgung Betonsargdeckel: ca. 20,00 m²; Mauerwerk erstellen 17,5cm: ca. 150,00 m²; Mauerwerk erstellen 30cm: ca. 75,00 m²;

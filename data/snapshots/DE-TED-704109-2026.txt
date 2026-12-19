@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 704109-2026
+Notice type: cn-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen – Stahlrahmentüren Haus 7
+Notice title [ENG]: Germany – Installation of doors – Stahlrahmentüren Haus 7
+Procedure title [DEU]: Stahlrahmentüren Haus 7
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45421131, 44221220, 44221200
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-11+01:00
+Procedure identifier: fd77cfed-3a16-433f-81a3-265a0dda8998
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk.
+Lot title [DEU]: Stahlrahmentüren Haus 7
+
+Lot description [DEU]:
+Das Leistungsverzeichnis beinhaltet die Stahlrahmentüren Haus 7. Hauptmassen: 2 St. Stahlrahmentüren 1 St. Stahltür T30-RS, 2-flg.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 582514-2026
+Notice type: cn-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Grundschule Bültenweg, Anbau Außenaufzug - Rohbauarbeiten - LH
+Notice title [ENG]: Germany – Structural shell work – Grundschule Bültenweg, Anbau Außenaufzug - Rohbauarbeiten - LH
+Procedure title [DEU]: Grundschule Bültenweg, Anbau Außenaufzug - Rohbauarbeiten - LH
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+CPV: 45223220
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-23+02:00
+Procedure identifier: 7f291ffb-f6d4-4651-bf5f-a6bee9591974
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Grundschule Bültenweg, Anbau Außenaufzug - Rohbauarbeiten - LH
+
+Lot description [DEU]:
+Der Leistungsumfang umfasst neben diversen De- und Remontagearbeiten nachfolgende Hauptmassen: 45 m² Abbruch Flächenbefestigung aus Verbundsteinpflaster, d= ca. 8 cm. 5 Stk Findlinge Umsetzen 31 m² Grünanlagen inkl. Erdreich, Büsche/ Bäume/ Pflanzen abbrechen 82 m³ Bodenaushub ausbauen und abfahren, für Baugrube, Bereich Aufzugs- Unterfahrt und Anlage neue Kellertreppe 1 Stk Rückbau Kellertreppe mit Geländer und Handlauf 1 Stk Teilrückbau Winkelstützmauer Kellertreppe mit Trennschnitt Betonwand 1 Stk Demontage, Lagerung und Remontage Straßenleuchte 55 m³ Verfüllen Arbeitsräume 2 Stk. Plattendruckversuche 8 m³ Magerbetonauffüllungen, C 16/20 12 m³ Ortbeton der Bodenplatte und Aufzugswände 5 m³ Ortbeton Winkelstützwand mit Fundament 2 m³ Ortbeton der Treppenläufe und Podeste 65 m² Schalung der Aufzugswände, Bodenplatten, Winkelstützmauern und Treppenläufen 3,25 t Betonstahl B500A nach DIN 488 1 t Betonstahlmatten B500A nach DIN 488, Lagermatten 24 St Nachträgliches Herstellen von Anschlussbewehrung, Injektionsmörtel 4 St Ankerschienen für trag. Konstruktionen, Profil 38/17, L= 1,60m 8 m² Perimeterdämmung der Aufzugswände 4 St Demontage Fensterelement 3 St Abbruch Mauerwerksbrüstung 6 St Herstellung Leibungen im Verblendmauerwerk 1 Stk Betonriegel zur Rückverankerung in Außenwand herstellen, im 2. OG

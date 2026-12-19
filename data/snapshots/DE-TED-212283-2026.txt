@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 212283-2026
+Notice type: cn-standard
+Publication date: 2026-03-27+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Bodenbeschichtungsarbeiten
+Notice title [ENG]: Germany – Painting work – Bodenbeschichtungsarbeiten
+Procedure title [DEU]: Bodenbeschichtungsarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45442100, 45442300, 45261420
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-23+02:00
+Procedure identifier: 66e16826-4787-4ff9-80e1-e3357fb1b97d
+Official language: DEU
+
+Procedure description [DEU]:
+Schul- und Sportcampus Lerchenauer Straße, Neubau Gewerk: Bodenbeschichtungsarbeiten
+Lot title [DEU]: Bodenbeschichtungsarbeiten
+
+Lot description [DEU]:
+- 1 psch Werk- und Montageplanung - ca. 1.100 m2 Mineralische Bodenbeschichtung W2-I auf Zementestrich und Stahlbeton, zzgl. Hohlkehlen und Anarbeiten - ca. 200 m2 Mineralische Boden- und Wandflächenbeschichtung W1-B von Schwimmbad- und HKL-Technikbereichen, zzgl. Hohlkehlen und Anarbeiten - ca. 70 m2 Beschichtungssystem OS 8 von Garagen, zzgl. Hohlkehlen und Anarbeiten

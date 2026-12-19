@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 576580-2026
+Notice type: cn-standard
+Publication date: 2026-08-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbrücken – ABS Leipzig – Dresden, Ersatzneubau EÜ Neu-Medessen inkl. Ersatzeinspeisung Priestewitz
+Notice title [ENG]: Germany – Construction work for iron bridges – ABS Leipzig – Dresden, Ersatzneubau EÜ Neu-Medessen inkl. Ersatzeinspeisung Priestewitz
+Procedure title [DEU]: ABS Leipzig – Dresden, Ersatzneubau EÜ Neu-Medessen inkl. Ersatzeinspeisung Priestewitz
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221114
+Place of performance (NUTS): DED2E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-25+02:00
+Procedure identifier: 26116280-09e8-48b1-8e2c-d54cb629e924
+Official language: DEU
+
+Procedure description [DEU]:
+Wichtige Eckdaten (nicht abschließend): - Ersatzneubau eines zweigleisigen Stahlbeton-Halbrahmenbauwerks mit Parallelflügeln (Brückenfläche ca. 88 m², lichte Weite 5,45 m, lichte Höhe 3,35 m, Breite zwischen Geländern 11,88 m) - Beton- und Stahlbetonarbeiten mit ca. 370 m³ Stahlbeton, ca. 550 m² Betonflächen sowie ca. 100 t Betonstabstahl B500B - Erd-, Verbau- und Wasserhaltungsarbeiten mit ca. 1.000 m³ Bodenaushub, ca. 500 m² Verbau sowie Einrichtung und Betrieb einer Wasserhaltung zur Freihaltung der Baugrube - Gleisbauarbeiten mit Herstellung und Rückbau von ca. 110 m Gleisoberbau Bauzeitliche Sicherung eines Oberleitungsmastes - Herstellung von ca. 70 m² Lärmschutzwand - Einrichtung des Bauzustands der Weichenheizungsanlage EEP - Neubau eines Einspeisungsmastes - Verlegung von OSE-Kabeln im vorhandenen Kabeltrog zwischen Einspeisungsmast und Stellwerk - Ca. 14 m Bauzeitliche Verrohrung eines Entwässerungsgrabens - Ca. 20 m² Verbau
+Lot title [DEU]: ABS Leipzig – Dresden, Ersatzneubau EÜ Neu-Medessen inkl. Ersatzeinspeisung Priestewitz
+
+Lot description [DEU]:
+Wichtige Eckdaten (nicht abschließend): - Ersatzneubau eines zweigleisigen Stahlbeton-Halbrahmenbauwerks mit Parallelflügeln (Brückenfläche ca. 88 m², lichte Weite 5,45 m, lichte Höhe 3,35 m, Breite zwischen Geländern 11,88 m) - Beton- und Stahlbetonarbeiten mit ca. 370 m³ Stahlbeton, ca. 550 m² Betonflächen sowie ca. 100 t Betonstabstahl B500B - Erd-, Verbau- und Wasserhaltungsarbeiten mit ca. 1.000 m³ Bodenaushub, ca. 500 m² Verbau sowie Einrichtung und Betrieb einer Wasserhaltung zur Freihaltung der Baugrube - Gleisbauarbeiten mit Herstellung und Rückbau von ca. 110 m Gleisoberbau Bauzeitliche Sicherung eines Oberleitungsmastes - Herstellung von ca. 70 m² Lärmschutzwand - Einrichtung des Bauzustands der Weichenheizungsanlage EEP - Neubau eines Einspeisungsmastes - Verlegung von OSE-Kabeln im vorhandenen Kabeltrog zwischen Einspeisungsmast und Stellwerk - Ca. 14 m Bauzeitliche Verrohrung eines Entwässerungsgrabens - Ca. 20 m² Verbau

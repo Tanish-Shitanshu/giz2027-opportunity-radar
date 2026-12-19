@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 488856-2026
+Notice type: cn-standard
+Publication date: 2026-07-15+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau einer MZH an der Hauptwache; Rohbauarbeiten 2. BA
+Notice title [ENG]: Germany – Structural shell work – Neubau einer MZH an der Hauptwache; Rohbauarbeiten 2. BA
+Procedure title [DEU]: Neubau einer MZH an der Hauptwache; Rohbauarbeiten 2. BA
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+CPV: 45223220
+Place of performance (NUTS): DEF02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-08+02:00
+Procedure identifier: bfd36175-0424-45d4-a0c5-65416e094621
+Official language: DEU
+
+Procedure description [DEU]:
+HFW / Neubau einer Mehrzweckhalle an der Hauptwache Rohbauarbeiten 2. BA
+Lot title [DEU]: Neubau einer MZH an der Hauptwache; Rohbauarbeiten 2. BA
+
+Lot description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den 2. Bauabschnitt einer Mehrzweckhalle (MZH) mit Stellplätzen, Notstromversorgung und Verwaltungstrakt für die Feuerwehr. Die Baustelle liegt hinter einem vorhandenen Gebäude an der Gutenbergstraße. Der Neubau der Mehrzweckhalle erfolgt in zwei Bauabschnitten. Der 1. Bauabschnitt (2-geschossig) ist bereits fertiggestellt. Im jetzigen 2. Bauabschnitt wird die zweigeschossige Mehrzweckhalle um Stellplätze und Lagerräume nach Süden verlängert und eine eingeschossige Halle mit Stellplätzen für Sonderfahrzeuge an diese im Südwesten angebaut. Im Nordwesten wird an die MZH ein zweigeschossiger Verwaltungsbau angebaut. Der 2. Bauabschnitt schließt konstruktiv an den 1. Bauabschnitt in vielen Bereichen an. Für die Verlängerung der Mehrzweckhalle wurden u. A. Köcherfundamente erstellt. Die Sohle liegt auf zwei Seiten auf den Streifenfundamenten des 1. BA auf. Für den Verwaltungsbau wurden Konsolen als Deckenauflager, Rückbiegeanschlüsse und Zugänge zum Aufzugsschacht erstellt. Leistung: Erweiterte Rohbauarbeiten, bestehend aus Stahlbetonbauarbeiten (Ortbeton, Fertig- und/ oder Halbfertigteile, Spannbeton-Hohldecken), Verblendarbeiten einschl. Gerüstbauarbeiten und Herstellung der Industrieflächenheizung Baudaten: Die Gebäudeabmessungen des Gesamtkomplexes betragen etwa 62,32 x 54,25m, keine Unterkellerung. BGF ca 3.468qm. Attikahöhe Mehrzweckhalle: +10,50m ü.OKFF Gerüst ca. 1.300qm, Verblendmauerwerk ca. 915 qm, ca. 1.580m Systemrohr 20 mm in Betonsohle

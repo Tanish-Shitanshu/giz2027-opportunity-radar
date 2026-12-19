@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 505466-2026
+Notice type: cn-standard
+Publication date: 2026-07-22+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Grundschule Waldschule, Salzgitter-Bad - Abbrucharbeiten
+Notice title [ENG]: Germany – Demolition work – Grundschule Waldschule, Salzgitter-Bad - Abbrucharbeiten
+Procedure title [DEU]: Grundschule Waldschule, Salzgitter-Bad - Abbrucharbeiten
+Buyer [DEU]: Stadt Salzgitter
+CPV: 45111100, 45110000, 45111000
+Place of performance (NUTS): DE912
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-25+02:00
+Procedure identifier: 18f03555-bd5f-47e5-99f4-ea74122e08a1
+Official language: DEU
+
+Procedure description [DEU]:
+Abbrucharbeiten inkl. Erst- u. Tiefbauarbeiten
+Lot title [DEU]: Grundschule Waldschule, Salzgitter-Bad - Abbrucharbeiten
+
+Lot description [DEU]:
+Ausbau u. Entsorgung PCB-haltiger Fugenmassen ca. 200m, Trockenbauwände ca. 500m2 inkl. ca. 20x Türen, Unterdecken ca. 1100 m2, Bodenaufbau inkl. Estrich ca. 1000 m2, stillgelegte Versorgungsleitungen (HLS, Elt) ca. 600m. Abbruch offener Verbindungsgang im freien (Stahlkonstruktion, Holzflachdach, bituminöse Eindeckung) ca. 80m2 inkl. Stahlbeton Treppenanlage u. 8x Stahlbetonfundamente insges. ca. 27m3 inkl. Erd- u. Tiefbauarbeiten.

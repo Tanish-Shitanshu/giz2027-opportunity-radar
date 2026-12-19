@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 464229-2026
+Notice type: can-standard
+Publication date: 2026-07-06+02:00
+Notice title [DEU]: Deutschland – Erdbewegungsarbeiten – Komplettsanierung Grundschule Am Kirchteich und Förderschule Christian-Gotthilf-Salzmann, Telemannstr. 5 und Ernst-Hermann-Meyer-Str. 60, 06124 Halle (Saale), Erd- und Tiefbauarbeiten, Modul
+Notice title [ENG]: Germany – Earthmoving work – Komplettsanierung Grundschule Am Kirchteich und Förderschule Christian-Gotthilf-Salzmann, Telemannstr. 5 und Ernst-Hermann-Meyer-Str. 60, 06124 Halle (Saale), Erd- und Tiefbauarbeiten, Modul
+Procedure title [DEU]: Komplettsanierung Grundschule Am Kirchteich und Förderschule Christian-Gotthilf-Salzmann, Telemannstr. 5 und Ernst-Hermann-Meyer-Str. 60, 06124 Halle (Saale), Erd- und Tiefbauarbeiten, Modul
+Buyer [DEU]: Stadt Halle (Saale), Fachbereich Recht, Team Vergabe Bauleistungen/Bauplanungen
+Winner [DEU]: Süß Bau
+CPV: 45112500, 45221250
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Total value: 214112.42 EUR
+Result value: 214112.42 EUR
+Procedure identifier: c3b8726a-7114-48c2-84c7-53ea8450a1c1
+Official language: DEU
+
+Procedure description [DEU]:
+Los 904 Erd- und Tiefbauarbeiten, Modul
+Lot title [DEU]: Komplettsanierung Grundschule Am Kirchteich und Förderschule Christian-Gotthilf-Salzmann, Telemannstr. 5 und Ernst-Hermann-Meyer-Str. 60, 06124 Halle (Saale), Erd- und Tiefbauarbeiten, Modul
+
+Lot description [DEU]:
+Für den Zeitraum der geplanten Komplettsanierung der Grundschule am Kirchteich / Förderschule "C. G. Salzmann" ist ein Ausweichstandort für die Grundschule unter Verwendung der städtischen Modulanlage im Umfeld des aktuellen Schulstandortes vorgesehen. Es ist geplant, die Modulanlage in unmittelbarer Nähe, südöstlich des bestehenden Schulgebäudes, auf dem Gelände der Stadt Halle (Saale) zu errichten. Bei den zu erbringenden Leistungen handelt es sich um die Erd- und Tiefbauarbeiten welche für die Umsetzung der Modulanlage erforderlich sind. - ca. 3.520 m² Baugelände mähen - ca. 2.610 m² Vegetationsschicht abtragen - ca. 690 m³ Oberboden lösen und auf Miete setzen - ca. 417 m³ Bodenmaterial lösen und laden - ca. 154 m Regenwasser-Leitung DN 150 und DN 200 - ca. 65 m Schmutzwasser-Leitung DN 150 und DN 200 - ca. 100 m Trinkwasser-Leitung DN 32 - ca. 2.300 m² Geotextil verlegen - ca. 1.640 m³ Schotter einbauen - ca. 91 Stück Bodenplatten/Fundamente in Beton C 12/15, Höhe von 20 bzw. 25 cm, LxB bis 1,00 x 1,00 m mit Schalung herstellen - ca. 1.245 m² Wassergebundene Decke herstellen

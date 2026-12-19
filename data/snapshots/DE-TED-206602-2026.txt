@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 206602-2026
+Notice type: can-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Geschwister-Scholl-Gymnasium Erweiterungsbau - Rohbau
+Notice title [ENG]: Germany – Structural shell work – Geschwister-Scholl-Gymnasium Erweiterungsbau - Rohbau
+Procedure title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - Rohbau
+Buyer [DEU]: Stadt Garbsen Zentrale Vergabestelle 22.10
+Winner [DEU]: Kümper + Schwarze Baubetriebe GmbH
+CPV: 45223220, 45261210, 45422000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 6726148.93 EUR
+Result value: 6726148.93 EUR
+Procedure identifier: 57585821-f543-48a9-99aa-0dcadc612b78
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Garbsen plant die Erweiterung des Geschwister-Scholl-Gymnasiums mittels Anbau auf der ehemaligen Sportplatzfläche des TSV Berenbostel, welche sich nördlich des Bestandsgebäudes des Geschwister-Scholl-Gymnasiums befindet. Das Gebäude wird in der Bauweise eines Holzhybrid-Skelettbaus ausgebildet. Das bedeutet, dass vornehmlich Stahlverbundstützen an den Fassaden und Holzstützen im Innenraum den Lastabtrag übernehmen, wodurch eine größere Grundrissflexibilität erreicht wird. In Teilbereichen übernehmen Stahlbetonkerne die Aussteifung des Gebäudes. Auf der Gebäudelänge ist eine Brandwand nach 60 m über alle Geschosse mit einzuziehen. Die Bodensohle ist aus Stahlbeton, Decken und Dachkonstruktionen werden aus Stahlbetondecken in den Kernen und an den Innenhöfen sowie Holzhybridelementen erstellt, die über holzverkleidete Stahlverbundträgern abgetragen werden. Im Zuge dieser Maßnahme werden Rohbau-, Holzbau- und Dachdeckerarbeiten ausgeschrieben.
+Lot title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - Rohbau
+
+Lot description [DEU]:
+Gegenstand der Leistungsbeschreibung sind Rohbauarbeiten, Holzbauarbeiten und Dachabdichtungsarbeiten Dies umfasst u.a.: - Grundleitungen unter dem Gebäude- Stahlbetonarbeiten - Leerrohre - Mauerwerksarbeiten - Stahlbau / Stahlverbundbau - Holzhybridbau - Dämmarbeiten - Abdichtungsarbeiten

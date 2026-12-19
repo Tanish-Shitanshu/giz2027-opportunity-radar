@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 48741-2026
+Notice type: can-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Erweiterung Verwaltungsstandort Landratsamt Görlitz - Los 17-N Kellerdämmung Neubau
+Notice title [ENG]: Germany – Building construction work – Erweiterung Verwaltungsstandort Landratsamt Görlitz - Los 17-N Kellerdämmung Neubau
+Procedure title [DEU]: Erweiterung Verwaltungsstandort Landratsamt Görlitz - Los 17-N Kellerdämmung Neubau
+Buyer [DEU]: Landratsamt Görlitz
+Winner [DEU]: HFS Hoch-und Tiefbau GmbH
+CPV: 45210000, 45321000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Total value: 140384 EUR
+Result value: 140384 EUR
+Estimated value: 140384 EUR
+Procedure identifier: 019a4e14-dff7-4d7d-b6f8-7b5a292f9b8a
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung Verwaltungsstandort Landratsamt Görlitz - Los 17-N Kellerdämmung Neubau
+Lot title [DEU]: Los 17-N Kellerdämmung
+
+Lot description [DEU]:
+5.020 m² MW Dämmplatten 035 verklebt/verdübelt an Stahlbetondecke 240 m² MW Dämmplatten 035 verklebt/verdübelt an Wänden - Stahlbeton/ KS Mauerwerk 240 m² Flächenarmierung mineralischer Leichtmörtel 240 m² Oberputz in Protect Qualität 240 m² Zweimaliger Anstrich / Silicon-Fassadenfarbe in Protect Qualität

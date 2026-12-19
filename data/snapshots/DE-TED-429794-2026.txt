@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 429794-2026
+Notice type: cn-standard
+Publication date: 2026-06-24+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Lagerhäuser und Industriebauten – Neubau Bauhof Greifswald
+Notice title [ENG]: Germany – Construction work for warehouses and industrial buildings – Neubau Bauhof Greifswald
+Procedure title [DEU]: Neubau Bauhof Greifswald
+Buyer [DEU]: Universitäts- und Hansestadt Greifswald, Der Oberbürgermeister
+CPV: 45213200
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 44d4e262-82e5-48fc-aafa-6f7e9a36bd97
+Official language: DEU
+
+Procedure description [DEU]:
+Los 505 Modulbau Hackschnitzelhalle
+Lot title [DEU]: Neubau Bauhof Greifswald
+
+Lot description [DEU]:
+1 Stck Freitragende ungedämmte offene Lagerhalle mit Trapetzblechabdeckung B x H x T ca 23,5 x 7,24 x 12,5 m Schütthohe 4 m einschlißlich Fundamenten 290 qm Hallenboden aus Ortbeton 225 qm Mobile Betonblocksteine

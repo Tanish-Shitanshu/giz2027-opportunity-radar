@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 789509-2026
+Notice type: pin-only
+Publication date: 2026-11-13+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – B 172 Ersatzneubau BW 4 Bad Schandau, Los 1: Rückbau BW 4
+Notice title [ENG]: Germany – Demolition work – B 172 Ersatzneubau BW 4 Bad Schandau, Los 1: Rückbau BW 4
+Procedure title [DEU]: B 172 Ersatzneubau BW 4 Bad Schandau, Los 1: Rückbau BW 4
+Buyer [DEU]: LASuV Zentrale
+CPV: 45111100, 45111211
+Place of performance (NUTS): DED2F
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Rückbau BW 4 über Bahnanlagen, Anpassungsarbeiten OLA, Oberbau, LST Allgemeines, Baustelleneinrichtung etc. - Strauchbestand roden 100 m2 - Unterlage profilieren 3.250 m2 - Geotextil als Trennlage verlegen 3.250 m2 - Provisorische Befestigung BE-Fläche herst. u. abbauen 650 m3 - Geotextil als Trennlage aufnehmen 6.100 m2 - Oberboden andecken 150 m3 - Rasenansaat herstellen 500 m2 - Leitungssicherung 350 m - Abbruch-/ Sprengkonzept herstellen 1 psch Rückbau BW 4 über die DB AG - Schutzabdeckung Stützwand schwere Sprengschutzmatten 170 m2 - Ummantelung Pfeiler mit primärem Streuflugschutz 3 St - Aufhängen leichte Sprengschutzmatten von Brücke 3.650 m2 - Bohrloch herstellen für Sprengladung 150 St - Geotextil als Trennlage verlegen und aufnehmen 3.750 m2 - Baggermatratzen zwischen Gleisen verlegen und aufnehmen 335 St - Fallbett aus Kies-Sand herstellen und aufnehmen 1.960 m3 - Straßenbauplatten aufbringen und aufnehmen 870 St - Stützwälle aus Recyclingbeton herstellen 850 m3 - Geländer abbauen, h = 1,00 m 300 m - Berührungsschutz abbauen 150 m - Beleuchtungsmast abbauen 8 St - Übergangskonstruktion abbauen 26 m - Asphalt fräsen 1.300 m2 - Abdichtung aufnehmen 1.300 m2 - Stahlbeton abbrechen 3.000 m3 - Eingebautes Erdmaterial mit Saugbagger aufnehmen 1.000 m3 Anpassungsleistungen Bahnanlagen Oberbau Tiefbau -Gleisrichtarbeiten 1.700 m Oberleitungstechnik -Rückbau Kettenwerk mit Auslegern 2.000 m -Demontage Maste 9 St -Abbruch Mastfundamente 6 St -Ramm-/Bohrfundament für Mast 5 St -Tragwerk, Stahlmaste 9 St -Tragwerk, Mehrgleisausleger 2 St - Stützpunkte, Rohrpunktausleger 15 St - Lieferung Kettenwerk, Re160/200 2.000 m - Fahrdrahtaustausch mit Lieferung 3.000 m Elektrotechnik - 50 Hz - Demontage / Rückbau Leuchten 6 St - Rückbau Mastfundamente 6 St - Bahnleuchte Ridi NGGB 7Q 32 St - Beleuchtungsmast, Lph 4,00m mit Fundament 16 St - Anschlusskasten 16 St - Starkstromkabel NYY-O 4x10mm² liefern und verlegen 700 m - Installationsrohr starr Kunststoffrohr 300 m

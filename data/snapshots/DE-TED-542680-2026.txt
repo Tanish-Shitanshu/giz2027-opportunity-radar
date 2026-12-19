@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 542680-2026
+Notice type: cn-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Nürnberg, Regensburger Straße 104 - 106, 330-Rohbau
+Notice title [ENG]: Germany – Structural shell work – Nürnberg, Regensburger Straße 104 - 106, 330-Rohbau
+Procedure title [DEU]: Nürnberg, Regensburger Straße 104 - 106, 330-Rohbau
+Buyer [DEU]: Bundesagentur für Arbeit, SB 93 Recht/Vergabe
+CPV: 45223220
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-04+02:00
+Procedure identifier: d64fa234-7ca2-43c9-b585-fee7611f950c
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau Altbaurechenzentrum, Humanklimatisierung BT VII
+Lot title [DEU]: Nürnberg, Regensburger Straße 104 - 106, 330-Rohbau
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind vorgezogene Rohbauarbeiten im Rahmen des Umbaus eines ehemals als Rechenzentrum genutzten Gebäudeteils (Bauteil VII) des Verwaltungszentrums der Bundesagentur für Arbeit in Nürnberg zu modernen Büroflächen. Die Leistungen umfassen im Wesentlichen vorbereitende Maßnahmen einschließlich - Baustelleneinrichtung und Gerüstbauarbeiten, - Kernbohrungen in vertikalen und horizontalen Flächen, - Teilabbruch von Stahlbeton- und Mauerwerksbauteilen, - das Verschließen von Öffnungen und Durchbrüchen, - Beton- und Stahlbetonarbeiten für eine neue Geschossdecke und einen Aufzugsschacht einschließlich Beton-Ausbesserungsarbeiten, - Mauerarbeiten am Aufzugsschacht, - Bewehrungsarbeiten, - Stahlbauarbeiten (Trägerauswechslungen), - Entsorgungsleistungen, - Baugrundverfestigung mittels Injektionstechnik, sowie - Sicherungsmaßnahmen und Stundenlohnarbeiten. Die Arbeiten erfolgen im bestehenden Gebäudekomplex und sind unter Berücksichtigung des laufenden Dienstbetriebs und angrenzender Nutzungen auszuführen.

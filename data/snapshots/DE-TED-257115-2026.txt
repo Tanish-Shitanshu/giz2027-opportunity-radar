@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 257115-2026
+Notice type: can-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – A81, Baulos 4.3 Strecke West + AS 24
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – A81, Baulos 4.3 Strecke West + AS 24
+Procedure title [DEU]: A81, Baulos 4.3 Strecke West + AS 24
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+Winner [DEU]: BG Eurovia/ Storz
+Winner [DEU]: J. Friedrich Storz Verkehrswegebau GmbH & Co. KG
+CPV: 45221000, 45233128, 45233124
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Procedure identifier: fe78c9d6-36be-44da-9801-668cf1f27f78
+Official language: DEU
+
+Procedure description [DEU]:
+A 8/ 81/ 831, AS Sindelfingen Ost - AS Böblingen/Hulb , A81, Baulos 4.3 Strecke West + AS 24
+Lot title [DEU]: A81, Baulos 4.3 Strecke West + AS 24
+
+Lot description [DEU]:
+Ingenieurbau und Brückenbau: Ersatzneubau der Unterführung B464: Lichte Höhe ≥ 4,70 m Lichte Weite ≥ 45 m Breite zw. den Geländern 53,60 m mit folgenden Hauptmassen: ca. 15.000 m3 Erdarbeiten ca. 950 t Stahl B500B ca. 4.200 m3 Stahlbeton ca. 400 m2 Trägerbohlwand ca. 620 t Stahlkonstruktion Winkelstützwand aus Stahlbeton: Bauwerkslänge: 240 m Freie Wandhöhe: ~5,20 m (max.), ~4,00 m (im Mittel) mit folgenden Hauptmassen: ca. 7.700 m3 Erdarbeiten ca. 245 t Stahl B500B ca. 1.650 m3 Stahlbeton Streckenbau: mit folgenden Hauptmassen: ca. 104.500 m2 Asphaltfräsarbeiten ca. 12.200 m3 Schichten ohne Bindemittel ca. 35.200 m3 Erdarbeiten ca. 17.100 m2 Asphaltdeckschichtarbeiten ca. 21.650 m2 Gussasphaltdeckschichtarbeiten ca. 5.530 m Entwässerungskanal- und Sickerleitungsarbeiten ca. 2.650 m Schlitzrinnen

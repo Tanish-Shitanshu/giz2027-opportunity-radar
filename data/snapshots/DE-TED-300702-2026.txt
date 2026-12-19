@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 300702-2026
+Notice type: cn-standard
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Baumeisterarbeiten DIN 18300, 18331, 18306, 18384
+Notice title [ENG]: Germany – Reinforced-concrete work – Baumeisterarbeiten DIN 18300, 18331, 18306, 18384
+Procedure title [DEU]: Baumeisterarbeiten DIN 18300, 18331, 18306, 18384
+Buyer [DEU]: Stadt Rosenheim
+CPV: 45262310, 45232411, 45312310
+Place of performance (NUTS): DE213
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-02+02:00
+Procedure identifier: 10c1167d-f42c-4bd3-b60a-0e625c52ffbd
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung sind Baumeisterarbeiten für den Neubau eines 6-gruppigen Kinderhauses in Rosenheim. Der Leistungsumfang umfasst die komplette Erstellung des Rohbaus einschließlich Baustelleneinrichtung, Vermessungsarbeiten, Erdarbeiten sowie die Herstellung von Fundamenten und Bodenplatten aus Stahlbeton. Weiterhin beinhaltet die Leistung Beton- und Bewehrungsarbeiten, Abdichtungs- und Dämmarbeiten im Sockelbereich, Einbauteile sowie Oberflächenschutzmaßnahmen. Zusätzlich sind Grundleitungen unter der Bodenplatte (Schmutz- und Regenwasser), erdverlegte Leitungen sowie Fundament- und Ringerder Bestandteil der Leistung. Eingeschlossen sind alle Nebenleistungen wie Baustellenlogistik, Koordination mit anderen Gewerken, Entsorgung, Qualitätssicherung sowie Dokumentation.
+Lot title [DEU]: Baumeisterarbeiten DIN 18300, 18331, 18306, 18384
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind Baumeisterarbeiten für den Neubau eines 6-gruppigen Kinderhauses in Rosenheim. Der Leistungsumfang umfasst die komplette Erstellung des Rohbaus einschließlich Baustelleneinrichtung, Vermessungsarbeiten, Erdarbeiten sowie die Herstellung von Fundamenten und Bodenplatten aus Stahlbeton. Weiterhin beinhaltet die Leistung Beton- und Bewehrungsarbeiten, Abdichtungs- und Dämmarbeiten im Sockelbereich, Einbauteile sowie Oberflächenschutzmaßnahmen. Zusätzlich sind Grundleitungen unter der Bodenplatte (Schmutz- und Regenwasser), erdverlegte Leitungen sowie Fundament- und Ringerder Bestandteil der Leistung. Eingeschlossen sind alle Nebenleistungen wie Baustellenlogistik, Koordination mit anderen Gewerken, Entsorgung, Qualitätssicherung sowie Dokumentation.

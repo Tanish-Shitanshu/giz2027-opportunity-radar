@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00440006
+Notice type: Contract Award
+Notice date: 21-Apr-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-469546-CW-RFB
+Bid description: Ukai - Dismantling old existing Hydraulic Cylinder, Power Pack for Main Pen Stock gate and Dismantling Old Existing Hydraulic Cylinder, Power Pack for Canal Pen Stock gate with provide New Latest Technology Hydraulic Cylinder, Power Pack and its design wi
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-469546-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Technical bid opened on Dt.12.11.2024 and 2(two) agency has been qualified.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/02/21
+Duration of Contract
+120 Day(s)
+Awarded Bidder(s):
+HARDWARE TOOLS & MACHINERY PROJECTS PVT. LTD. (1081308)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 64305000.00
+Signed Contract price
+INR 64305000.00
+[REDACTED]

@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 699371-2026
+Notice type: pin-only
+Publication date: 2026-10-09+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neuunterbringung Polizeirevier Süd-West Leipzig
+Notice title [ENG]: Germany – Construction work – Neuunterbringung Polizeirevier Süd-West Leipzig
+Procedure title [DEU]: Neuunterbringung Polizeirevier Süd-West Leipzig
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45000000, 45216111
+Place of performance (NUTS): DED51
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Realisierung eines Neubaus für das Polizeirevier Süd-West (PR L-SW) im Südwesten von Leipzig (Fokus Plagwitz/Grünau).

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 870211-2025
+Notice type: cn-standard
+Publication date: 2025-12-31+01:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Holzbauarbeiten, Mensa und Sporthalle
+Notice title [ENG]: Germany – Woodwork – Holzbauarbeiten, Mensa und Sporthalle
+Procedure title [DEU]: Holzbauarbeiten, Mensa und Sporthalle
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45422100, 45443000, 45214220, 45452000, 45000000, 45421130, 45421131, 45421132, 45212190, 45262670, 45321000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-14+01:00
+Procedure identifier: 0cfb0618-62b4-464c-ab7b-226af5d1a87c
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Schulcampus Freiham Nord, 1.BA Gewerk: Holzbauarbeiten, Mensa und Sporthalle
+Lot title [DEU]: Holzbauarbeiten, Mensa und Sporthalle
+
+Lot description [DEU]:
+Neubau Schulcampus Freiham Nord, 1.BA: * Holzstützen, L ca. 4,00 – 6,50 m ca. 40 Stück * Holzbauträger, L ca. 29,70 m ca. 18 Stück * Brettsperrholzträger, Dicke 80/90 mm, H ca. 0,60/1,45 m ca. ca. 100 m2 * Brettsperrholz Decke, Dicke 80 mm ca. 2.730 m2 * Holzrahmenbau – Außenwände ca. 2.100 m2 * Fensterelemente, Türelemente in den Holzrahmenbau-Außenwänden * Vorsatzschale, Bekleidung Innenseite der Holzrahmenbau-Außenwände, ca. 530 m2 * Fassadenbekleidung, vertikale Schalung aus gespundeten Brettern, ca. 2.220 m2 * Sonnenschutz Markise als Senkrecht – Zip – Markise ca. 35 Stück * Vorgehängte Fassade aus Putzträgerplatten mit Putzaufbau ca. 60 m2 * Sockeldämmsystem mit Schaumglasplatten ca. 120 m2 -- Erbringung von Planungsleistungen: * Werkstattplanung und stat. Berechnungen * Glasbemessung * Montagekonzept * Nachweis Brandschutz F30 nichttragende Außenwände

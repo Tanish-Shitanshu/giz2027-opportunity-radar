@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 661753-2026
+Notice type: can-standard
+Publication date: 2026-09-25+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel
+Procedure title [DEU]: Neubau GESAMTKLINIKUM Heidekreis in Bad Fallingbostel
+Buyer [DEU]: Heidekreis-Klinikum gGmbH
+Winner [DEU]: Tepper Aufzüge GmbH
+CPV: 45215100, 45313100
+Place of performance (NUTS): DE938
+Procedure type: open
+Contract nature: works
+Total value: 1499000 EUR
+Result value: 1499000 EUR
+Procedure identifier: 40b9f70f-09b3-4373-b6ae-e33ceb613b69
+Official language: DEU
+
+Procedure description [DEU]:
+Die Heidekreis-Klinikum gGmbH beabsichtigt die Umsetzung eines ganzheitlichen Gesundheitskonzeptes, bestehend aus einem Klinikneubau an einem zentralen Standort im Landkreis Heidekreis und dem Umbau der bestehenden Krankenhausstandorte als sektorenübergreifenden Gesundheitseinrichtungen mit ortsnahen Pflegeangeboten und ambulanten Medizinischen Versorgungszentren (MVZ), zur Absicherung der zukünftigen ärztlichen und pflegerischen Versorgung der Bevölkerung im gesamten Heidekreis. Das Plangebiet liegt zwischen den beiden Mittelzentren Walsrode und Soltau am südwestlichen Rand der Kreisstadt Walsrode und hat eine Gesamtfläche von rund 12,7 ha. Der Entwurf gliedert sich in drei Baukörper der Somatik und umschließt zusammen mit dem Gebäude der Psychiatrie den gemeinsamen Vorplatz des neuen Gesundheitscampus. Das Klinikum soll zukünftig 345 Planbetten auf fünf Etagen (UG - 3.OG) vorweisen können. Der Neubaukomplex ist als flachgegründeter Massivbau geplant. Zur Erzielung maximaler Flexibilität in der Grundrissgestaltung, auch bei späteren Umbaumaßnahmen, wird innerhalb des Gebäudes weitestgehend auf tragende Wände verzichtet. Das Systemraster des Krankenhauses basiert auf einem maximal flexiblen und zukunftsorientierten 7,80 m Raster, welches eine optimale Anordnung von OP-Bereichen sowie Patientenzimmern bietet.
+Lot title [DEU]: Aufzugsanlagen - KG 461.01
+
+Lot description [DEU]:
+Bei den in dieser Leistungsbeschreibung ausgeschriebenen Leistungen handelt es sich im Wesentlichen um: - Lieferung und Montage von 3x Mehrzweckaufzug als Einzelaufzug als Personen/Lastenaufzug, Tragfähigkeit 2000kg, Kabinenabmessung 1,50m x 2,70m (BxT), Einbau der Aufzüge in eigene Ortbetonschacht 2,45 x 3,25 (BxT). - Lieferung und Montage von 1x Mehrzweckaufzug als Einzelaufzug als Personen/Lastenaufzug mit Sonderfunktion als Evakuierungsaufzug, Tragfähigkeit 2000kg, Kabinenabmessung 1,50m x 2,70m (BxT), Einbau der Aufzüge in eigene Ortbetonschacht 2,45x 3,25 (BxT). - Lieferung und Montage von 3x Mehrzweckaufzug als Personal/Lastenaufzug/Bettenaufzug, bestehend aus 2x Aufzug mit Tragfähigkeit 2000kg, Kabinenabmessung 1,50m x 2,70m (BxT) und 1x Aufzug mit Tragfähigkeit 2500kg, Kabinenabmessung 1,80m x 2,70m (BxT). Einbau der Aufzüge in eigene Ortbetonschächte, Schächte nebeneinanderliegend mit gemeinsam genutzter Schachttrennwand aus Ortbeton zwischen den Schächten, Schächte 2000kg: 2,45x 3,25 (BxT), Schacht 2500kg: 2,70x 3,25 (BxT), Aufzüge steuerungsseitig als 3er Gruppe zusammengefasst. - Lieferung und Montage von 4x Mehrzweckaufzug als Einzelaufzug als Personen/Lastenaufzug vorrangig für Logistiktransporte, Tragfähigkeit 1400kg, Kabinenabmessung 2,20m x 1,40m (BxT), Einbau der Aufzüge in eigene Ortbetonschacht 3,25x 1,80 (BxT). - Lieferung und Montage von 1x Mehrzweckaufzug als Einzelaufzug als Personen/Lastenaufzug als Sterilgutaufzug mit Ruf-Sende Steuerung, Tragfähigkeit 1400kg, Kabinenabmessung 2,20m x 1,40m (BxT), Einbau der Aufzüge in eigene Ortbetonschacht 3,525m x 2,225m (BxT). - Lieferung und Montage von Schachtentrauchungssystemen in gedämmter Bauweise, als Komplettsystem je Aufzugsschacht.

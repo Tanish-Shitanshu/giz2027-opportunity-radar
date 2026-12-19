@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 573569-2026
+Notice type: pin-only
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Rohbauarbeiten Umbau Kläranlage BA 1
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Rohbauarbeiten Umbau Kläranlage BA 1
+Procedure title [DEU]: Rohbauarbeiten Umbau Kläranlage BA 1
+Buyer [DEU]: Stadtwerke Schramberg Eigenbetrieb Abwasserbehandlung e.K.
+CPV: 45200000
+Place of performance (NUTS): DE135
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung und Erweiterung Kläranlage Schramberg: Neubau eines Rechengebäudes und Umbau Vorklärbecken

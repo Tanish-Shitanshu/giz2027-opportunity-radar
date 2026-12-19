@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 721491-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – GS EDS, Haus 6 - Ortbetonarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete work – GS EDS, Haus 6 - Ortbetonarbeiten
+Procedure title [DEU]: GS EDS, Haus 6 - Ortbetonarbeiten
+Buyer [DEU]: Gemeinde Veitshöchheim
+CPV: 45262310
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Total value: 99000 EUR
+Estimated value: 99000 EUR
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: ddadcc35-4b4a-468e-8987-ecb47c75ad3f
+Official language: DEU
+
+Procedure description [DEU]:
+Baubeschreibung Die Gemeinde Veitshöchheim realisiert derzeit den Neubau der Eichendorff-Grund-/ Mittelschule. In diesem Zuge werden entsprechende Außenanlagen mit Zufahrten, Wegen und Aufenthaltsflächen umgesetzt. Das Grundstück mit Gebäudezugang ist im Südwesten an der Günterslebener Straße gelegen. In näherer Umgebung befindet sich die Rupert-Egenberger-Schule, ein Schulsportzentrum, die Kindertagestätte Menschenskinder und auf der gegenüberliegenden Straßenseite ein Wohngebiet. Die Baumaßnahme ist in mehrere Bauabschnitte aufgeteilt. Allgemein muss von beengten Verkehrswegen bei der Baustellenandienung und innerhalb der Baumaßnahme ausgegangen werden.
+Lot title [DEU]: GS EDS, Haus 6 - Ortbetonarbeiten
+
+Lot description [DEU]:
+Hauptmassen: Stahlbeton C25/30: 30 m³ Stahlbeton C35/45: 35 m³ Schalung: 280 m² Bewehrung: 8.700 kg Abdichtung: 200 m²

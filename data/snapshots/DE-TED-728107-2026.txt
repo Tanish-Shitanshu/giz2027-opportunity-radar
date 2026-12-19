@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 728107-2026
+Notice type: cn-standard
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fortbildungseinrichtungen – Los 05 - Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings of further education – Los 05 - Rohbauarbeiten
+Procedure title [DEU]: Los 05 - Rohbauarbeiten
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+CPV: 45214500, 45223220
+Place of performance (NUTS): DEG0J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-26+01:00
+Procedure identifier: 3192c05a-13e5-4f4c-b1f8-00051970ef64
+Official language: DEU
+
+Procedure description [DEU]:
+Thüringer Landesfeuerwehr- und Katastrophenschutzschule Bad Köstritz, Errichtung einer Eisenbahntunnelübungsanlage in Crossen
+Lot title [DEU]: Los 05 - Rohbauarbeiten
+
+Lot description [DEU]:
+In der Thüringer Landesfeuerwehr- und Katastrophenschutzschule, Zweigstelle Crossen ist der Neubau einer Eisenbahntunnelübungsanlage geplant. Die ausgeschriebenen Leistungen umfassen sämtliche Rohbauarbeiten zur Erstellung der Tunnelanlage mit zugehörigem Funktionsgebäude einschließlich aller erforderlichen Schalungs-, Bewehrungs-, Beton-, Fertigteil- und Nebenleistungen. # Leistungsübersicht: 110 Stück Bohrpfahlköpfe (Ø 90 cm) abstemmen, 150 cm; 925 m³ Streifenfundamente, voutenförmig, C30/37; 2.160 m² Bodenplatte, Stahlbeton, 40 cm, C30/37; 1.800 m² Sauberkeitsschicht, C12/15, X0, d= 5 cm, unbewehrter Beton, Untergrund geneigt; 1.860 m² Außenwand aus Fertigteilelementen herstellen, d= 25 cm, Plattenlänge 5,00 bis 5,25 m; 285 m³ Rechtunterzug, 0,50/1,55-1,20/13,60 m, Konsole beidseitig, Fertigteil; 1.420 m² Fertigteil-Deckenplatte, Stb. LC 30/33, d= 20 cm, Spannweite bis 4,50 m; 1.485 m Ringerder als Flachbandstahl V4A 30 x 3,5 mm, hochkant als Horizontalerder; 115 m³ Regeltunnelaußenstütze 50x50 cm, Achse A-B/9-32, Fertigteil; 970 m² Filigrandecken, Stahlbeton C25/30, Dicke 6+19 cm; 840 m² Ortbetonwände Stahlbeton, C25/30, d= 25 cm, 4,60 m - 12,75 m

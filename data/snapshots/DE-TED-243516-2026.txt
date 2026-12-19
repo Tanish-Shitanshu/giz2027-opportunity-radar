@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 243516-2026
+Notice type: can-standard
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Neubau Kinderhaus Hohenlinden - Dachabdichtungs- und Spenglerarbeiten
+Notice title [ENG]: Germany – Roof insulation work – Neubau Kinderhaus Hohenlinden - Dachabdichtungs- und Spenglerarbeiten
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Dachabdichtungs- und Spenglerarbeiten
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: REFA Dachbau GmbH
+CPV: 45261410, 45261300
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 358958 EUR
+Result value: 358958 EUR
+Procedure identifier: 43e6a21f-692a-4865-bd3d-2c75a089d2af
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Dachabdichtungs-, Abdichtungs- und zugehörige Spenglerarbeiten, einschl. ergänzender Bauteile wie Flachdachfenster, Absturzsicherung und Steigleiter. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Bituminöse Dachabdichtung mit PUR/PIR-Dämmung ca. 1200m2 Bituminöse Abdichtung auf Balkon- und Terrassenflächen ca. 200m2 Flüssigkunststoff-Abdichtung auf Sockeln und an Anschlussdetails ca. 200m2 Bituminöse Abdichtung auf Bodenplatten im Gebäudeinneren ca. 900m2 Dachbelag Kiesschüttung ca. 800m2
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Dachabdichtungs- und Spenglerarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Dachabdichtungs-, Abdichtungs- und zugehörige Spenglerarbeiten, einschl. ergänzender Bauteile wie Flachdachfenster, Absturzsicherung und Steigleiter. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Bituminöse Dachabdichtung mit PUR/PIR-Dämmung ca. 1200m2 Bituminöse Abdichtung auf Balkon- und Terrassenflächen ca. 200m2 Flüssigkunststoff-Abdichtung auf Sockeln und an Anschlussdetails ca. 200m2 Bituminöse Abdichtung auf Bodenplatten im Gebäudeinneren ca. 900m2 Dachbelag Kiesschüttung ca. 800m2

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 519949-2026
+Notice type: can-standard
+Publication date: 2026-07-28+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – VE003 Freianlagen
+Notice title [ENG]: Germany – Landscaping work – VE003 Freianlagen
+Procedure title [DEU]: VE003 Freianlagen
+Buyer [DEU]: Deutsches Rotes Kreuz Kreisverband Ulm e.V.
+Winner [DEU]: KAROK Gartengestaltung und Landschaftsbau GmbH
+CPV: 45112700
+Place of performance (NUTS): DE145
+Procedure type: open
+Contract nature: works
+Total value: 375000 EUR
+Result value: 375000 EUR
+Procedure identifier: b1000000-c0de-4000-a000-00d461662677
+Official language: DEU
+
+Procedure description [DEU]:
+Erdaushub ca. 800 m³ Erdaushub Entsorgung ca. 850 t Entwässerungskanal und -leitungen Entwässerungsrinne C250 ca. 90m Winkelstützelemente aus Stahlbeton ca. 50 Stk. bis zu 70/130cm L=100cm, mit Ortbetonfundamenten Treppe aus Blockstufen Befestigte Flächen Asphalt mit Unterbau Frostschutzschicht ca. 490 m² Befestigte Flächen Pflaster mit Unterbau Frostschutzschicht ca. 250 m² Sichtschutzwand Holzelemente ca. 50 m² Kabelschutzrohre, versch. Dimensionen ca. 500 m Kabelaufbauschacht ca. 8 Stk. Mülleinhausung Quadratrohr-Stahlkonstruktion, 1 Stk Bekleidung Trapezblech, lxbxh = 9,00x1,50x,2,10m Stahlkonstruktion für eine PV-Anlage, aus HEA 160, HEA 140, IPE 140 - Stahlprofilen Stahlbeton-Fundamente bewehrt ca. 30 m³
+Lot title [DEU]: VE003 Freianlagen
+
+Lot description [DEU]:
+Erdaushub ca. 800 m³ Erdaushub Entsorgung ca. 850 t Entwässerungskanal und -leitungen Entwässerungsrinne C250 ca. 90m Winkelstützelemente aus Stahlbeton ca. 50 Stk. bis zu 70/130cm L=100cm, mit Ortbetonfundamenten Treppe aus Blockstufen Befestigte Flächen Asphalt mit Unterbau Frostschutzschicht ca. 490 m² Befestigte Flächen Pflaster mit Unterbau Frostschutzschicht ca. 250 m² Sichtschutzwand Holzelemente ca. 50 m² Kabelschutzrohre, versch. Dimensionen ca. 500 m Kabelaufbauschacht ca. 8 Stk. Mülleinhausung Quadratrohr-Stahlkonstruktion, 1 Stk Bekleidung Trapezblech, lxbxh = 9,00x1,50x,2,10m Stahlkonstruktion für eine PV-Anlage, aus HEA 160, HEA 140, IPE 140 - Stahlprofilen Stahlbeton-Fundamente bewehrt ca. 30 m³

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 586019-2026
+Notice type: cn-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Bau von Trinkwasseraufbereitungsanlagen – WW Ludwigsfelde - Neubau einer Trinkwasseraufbereitung
+Notice title [ENG]: Germany – Drinking-water treatment plant construction work – WW Ludwigsfelde - Neubau einer Trinkwasseraufbereitung
+Procedure title [DEU]: WW Ludwigsfelde - Neubau einer Trinkwasseraufbereitung
+Buyer [DEU]: Wasserver- und Abwasserentsorgungs- Zweckverband Region Ludwigsfelde (WARL)
+CPV: 45252126, 45000000
+Place of performance (NUTS): DE40H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: 019e932b-3117-4c3d-90bc-992dfe77358b
+Official language: DEU
+
+Procedure description [DEU]:
+WW Ludwigsfelde - Neubau einer Trinkwasseraufbereitung
+Lot title [DEU]: Los 1 - Bau
+
+Lot description [DEU]:
+Los 1 Bautechnik Wasserwerksgebäude mit Dach- und Wandverkleidung aus Sandwichelementen, inkl. Tragwerk, Toren, Türen, Fenstern und Zubehör Gebäudeaußenmaße Länge x Breite x Höhe: ca. 36 x 19 m x 14 m Weitere Leistungen: -Fassaden- und Innengerüste (Stahlrohr bis 14 m Höhe): ca. 1.735 m² -Baugrubenaushub (Boden lösen, laden, lagern): ca. 1.330 m³ -Frostschutzschicht (FSS 0/45 liefern und einbauen): ca. 615 m³ -WU-Bodenplatte (Beton C30/37 wu, Dicke: 40 cm): ca. 670 m² -Stahlbetonwände (Dicke: 35 cm, teilweise als Beckenwand): ca. 543 m² -Stahlbetondecken (Ortbeton, Dicke: 25 cm, bis 4,60 m Höhe): ca. 283 m² -Betonstabstahl (B 500 B liefern, biegen und einbauen): ca. 48,00 t -Wasserdichtheitsprüfung der Becken: 4 St -Dachrinne aus Aluminium: 77 m -Regenfallrohr DN 120 Aluminium: 48 m -Zement-Verbundestrich, 40-200 mm: 710 m² -Hohlraumbodensystem: ca. 42 m² -Perimeterdämmung (XPS, 15 cm, h bis 550 cm): ca. 430 m² -Buntsteinputz Außenwand (2 cm, h ca. 300 cm): ca. 190 m² -Beschichtung, Silikat, Wände: 420 m² -Feinsteinzeugfliesen (Rutschhemmung R12/V6): ca. 730 m² -Drucktür ca. 1,29 x 2,29 m: 4 St -Innentür, 2-flügig, ca. 2,20 x 2,50 m: 1 St -Außentür, 1-flügig, ca. 1,26 x 2,51 m: 1 St -Gitterrostabdeckung Rinne: 47 m

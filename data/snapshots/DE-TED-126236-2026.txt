@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 126236-2026
+Notice type: cn-standard
+Publication date: 2026-02-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Modernisierung und Erweiterung der Intensivstation im D-Trakt (ITS) - Los 08 - Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Modernisierung und Erweiterung der Intensivstation im D-Trakt (ITS) - Los 08 - Rohbauarbeiten
+Procedure title [DEU]: Modernisierung und Erweiterung der Intensivstation im D-Trakt (ITS) - Los 08 - Rohbauarbeiten
+Buyer [DEU]: Krankenhaus der Barmherzigen Brüder Trier
+CPV: 45215100, 45223220
+Place of performance (NUTS): DEB21
+Procedure type: open
+Contract nature: works
+Total value: 2659628.29 EUR
+Estimated value: 2659628.29 EUR
+Tender deadline: 2026-03-31+02:00
+Procedure identifier: 4c936710-dd9d-4f6f-960f-54e7cd010b58
+Official language: DEU
+
+Procedure description [DEU]:
+Modernisierung und Erweiterung der Intensivstation im D-Trakt (ITS)
+Lot title [DEU]: Modernisierung und Erweiterung der Intensivstation im D-Trakt (ITS) - Los 08 - Rohbauarbeiten
+
+Lot description [DEU]:
+- Spezialtiefbau Bohrpfähle ca. 650m D90 - Ortbeton Bodenplatten/Decken ca. 1.408m² - Ortbetonwände ca. 250m³

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 409707-2026
+Notice type: cn-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – CFvWG - 4. BA Rohbau - Maurerarbeiten
+Notice title [ENG]: Germany – Structural shell work – CFvWG - 4. BA Rohbau - Maurerarbeiten
+Procedure title [DEU]: CFvWG - 4. BA Rohbau - Maurerarbeiten
+Buyer [DEU]: Stadt Ratingen, Der Bürgermeister, Rechtsamt, Zentrale Vergabestelle
+CPV: 45223220, 45262520
+Place of performance (NUTS): DEA1C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-15+02:00
+Procedure identifier: c3362f56-75bc-423a-a6e0-10c9d8636a79
+Official language: DEU
+
+Procedure description [DEU]:
+Hauptmassen - - - - - - Mauerarbeiten KS ca. 10qm Herstellen Wand- und Deckendurchbrüche Stahlbeton, diverse Abmessungen, inkl. Entsorgung ca. 40 St. Herstellung Wanddurchbrüche Mauerwerk Diverse Abmessungen, inkl. Entsorgung ca. 15 St. Herstellen Kernbohrungen Stahlbetonwände und -Decken Durchmesser ca. 5-30cm, inkl. Entsorgung ca. 290 St Herstellen Kernbohrungen Mauerwerk Durchmesser ca. 5-30cm, inkl. Entsorgung ca. 22 St. Schließen Durchbrüche/Kernbohrungen in MW und Stb. ca. 110 St.
+Lot title [DEU]: CFvWG - 4. BA Rohbau - Maurerarbeiten
+
+Lot description [DEU]:
+Weitere Details können dem Leistungsverzeichnis entnommen werden.

@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00429401
+Notice type: Invitation for Bids
+Notice date: 27-Feb-2026
+Country: India
+Project: P168633 - Kerala Solid Waste Management Project
+Bid reference: IN-ULB PGT CHE-534726-CW-RFQ
+Bid description: RRF MCF renovation work. The proposal involves works for construction of cabin for dress changing, office room, toilet, recreation area and electrification work.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-03-02T00:00:00Z
+Contact organization: ULB PGT CHERPPULASSERY
+
+Notice text:
+KSWMP/CPY/1456/480/26 -PROJECT NO 423/23-24 RENOVATION OF MCF/RRF IN TRENCHING GROUND

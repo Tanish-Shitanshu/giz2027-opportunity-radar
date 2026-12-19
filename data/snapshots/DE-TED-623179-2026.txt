@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 623179-2026
+Notice type: cn-standard
+Publication date: 2026-09-10+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Tief-, Verkehrswege- und Ingenieurbau - Am Mittelhafen-Kai und Stichwege - B-Plan 541-3. BA - von CIBARIA bis Hafenspitze
+Notice title [ENG]: Germany – Construction work – Tief-, Verkehrswege- und Ingenieurbau - Am Mittelhafen-Kai und Stichwege - B-Plan 541-3. BA - von CIBARIA bis Hafenspitze
+Procedure title [DEU]: Tief-, Verkehrswege- und Ingenieurbau - Am Mittelhafen-Kai und Stichwege - B-Plan 541-3. BA - von CIBARIA bis Hafenspitze
+Buyer [DEU]: Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement
+CPV: 45000000, 34920000, 34928000, 34928300, 34928400, 44144000, 44212225, 45200000, 45222000, 45233222, 45233252, 45233253, 45233262
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-22+02:00
+Procedure identifier: 5e3350e5-9c5b-4e28-a76b-41f00f157b9b
+Official language: DEU
+
+Procedure description [DEU]:
+Gestaltung der Hafenpromenade auf einer Fläche von rd. 2.300 m2; von Höhe der Bäckerei CIBARIA bis Ende des Hafenbeckens.
+Lot title [DEU]: Tief-, Verkehrswege- und Ingenieurbau - Am Mittelhafen-Kai und Stichwege - B-Plan 541-3. BA - von CIBARIA bis Hafenspitze
+
+Lot description [DEU]:
+- 150 m2 Naturstein-Kleinpflasterdecke - 1.745 m2 Pflasterdecke aus Betonstein - 390 m2 großformatige Betonfertigteilplatten - 65 m2 Betondecke aus Ortbeton

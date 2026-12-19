@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 567471-2026
+Notice type: cn-standard
+Publication date: 2026-08-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 0168 - AWRM Waiblingen - Umbau und Generalsanierung Verwaltungs- und Schulgebäude - Rohbau/ Abbruch
+Notice title [ENG]: Germany – Structural shell work – 0168 - AWRM Waiblingen - Umbau und Generalsanierung Verwaltungs- und Schulgebäude - Rohbau/ Abbruch
+Procedure title [DEU]: 0168 - AWRM Waiblingen - Umbau und Generalsanierung Verwaltungs- und Schulgebäude - Rohbau/ Abbruch
+Buyer [DEU]: Abfallwirtschaft Rems-Murr AöR
+CPV: 45223220, 45100000, 45110000, 45262212, 45262426
+Place of performance (NUTS): DE116
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-27+02:00
+Procedure identifier: 6a101225-dede-4a50-bf54-b4a84a29f176
+Official language: DEU
+
+Procedure description [DEU]:
+0168 - AWRM Waiblingen - Umbau und Generalsanierung Verwaltungs- und Schulgebäude - Rohbau/ Abbruch
+Lot title [DEU]: 0168 - AWRM Waiblingen - Umbau und Generalsanierung Verwaltungs- und Schulgebäude - Rohbau/ Abbruch
+
+Lot description [DEU]:
+- Abbrucharbeiten an einem Bürogebäude von 2006 (BGF ca. 9200 m², BRI ca. 30000 m³) - kompletter Abbruch bis auf den Rohbau und die Estrichaufbauten - bereichsweiser Abbruch von Tragwerksteilen, inklusive Neubau Ersatzmaßnahmen - Einbringen von Mikropfählen - Erdarbeiten - Stahlbeton-Rohbau Garage, ca. 1000 m² als Anbau - Stahlbeton-Rohbau Foyer ca. 75 m² als Anbau - Stahlbeton-Rohbau Aufzugschacht im Bestand, 6 Geschosse - Aufmauern Brüstungen der Bestandsfassade - Stahlbau-Gitterrostpodeste für vier Geschossebenen

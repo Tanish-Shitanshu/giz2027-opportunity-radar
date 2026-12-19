@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 55658-2026
+Notice type: can-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 55_Neubau Kindertageseinrichtung Herzberger Straße 31 - Los 03 Erweiterter Rohbau
+Notice title [ENG]: Germany – Construction work – 55_Neubau Kindertageseinrichtung Herzberger Straße 31 - Los 03 Erweiterter Rohbau
+Procedure title [DEU]: 55_Neubau Kindertageseinrichtung Herzberger Straße 31 - Los 03 Erweiterter Rohbau
+Buyer [DEU]: Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Zentrales Vergabebüro
+Winner [DEU]: BAUHAUF GmbH
+CPV: 45000000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 3499961.8 EUR
+Result value: 3499961.8 EUR
+Procedure identifier: 3335c2fc-30b5-4cc3-9d18-b5b4c291cc7f
+Official language: DEU
+
+Procedure description [DEU]:
+Los 03 Erweiterter Rohbau
+Lot title [DEU]: 55_Neubau Kindertageseinrichtung Herzberger Straße 31 - Los 03 Erweiterter Rohbau
+
+Lot description [DEU]:
+Bau- und Objektbeschreibung Das Baufeld befindet sich in der Herzberger Straße 31/33 in 01239 Dresden - Flurstück 261 (Grundstücksfläche 3.837 m²). Der KITA-Neubau soll als dreigeschossiger Kindergarten für 178 Kinder im Innenhof einer Blockrandbebauung errichtete werden. In dem Los 03 Erweiterter Rohbau sind auch die Baustelleneinrichtung, sowie Tiefbauarbeiten für die Baugrube inbegriffen. Das Gebäude erhält zwei Stahlbeton-Treppenhäuser, die tragende Außen- und Innenwände sowie Decken werden als Brettsperrholzkonstruktion ausgeführt. Das Dach erhält eine Aufdachdämmung aus EPS sowie eine extensive Dachbegrünung. Die Fassaden sind als HPL- Vorhangfassade mit Mineralwolldämmung und als Wärmedämmverbundsystem aus Einblasdämmung, Holzweichfaserplatte und Putz herzustellen. Die Fenster, Innentüren und Brandschutztüren sind aus Holz geplant, wobei die südlichen Fenster und Terrassentüren sowie einzelne Giebelfenster Sonnenschutz-Markisen erhalten. Die Außentüren werden aus Aluminium ausgeführt. Die Innenausstattung besteht teilweise aus sichtbaren Brettsperrholzwandflächen, Trockenbau-Montagewände sowie Akustik-Unterhangdecken aus Gipskarton. Die Böden erhalten Enomerbelag und in den Bädern sowie Treppenhäusern einen Fliesenbelag. Alle Wand- und Deckenflächen erhalten Anstriche aus Dekorwachs oder Silikatanstrichen. Die haustechnischen Gewerke, die Herstellung der Freiraumgestaltung, sowie die Tiefbau- und Erschließungsarbeiten erfolgt bauseits und ist kein Gegenstand der Ausschreibung. +++Folgende Unterlagen sind auf gesondertes Verlangen der Vergabestelle vorzulegen: - Urkalkulation Inhalt der Urkalkulation: Diese ist mindestens gemäß dem Inhalt nach Formblatt 223 - Aufgliederung der Einheitspreise von ALLEN Positionen zu erstellen, d. h.: LV-Position; Kurzbezeichnung; Menge; Mengeneinheit; Zeitansatz; Teilkosten einschl. Zusätze in Euro je Mengeneinheit (Löhne, Stoffe, Geräte, Sonstiges); angebotener Einheitspreis (Summe Löhne, Stoffe, Geräte, Sonstiges).+++ +++ Die Wartung wird für eine Laufzeit von 4 Jahren ohne Anwendung eines Barwertfaktors bei der Angebotswertung berücksichtigt. Ein nicht abgegebener Wartungspreis führt zum Ausschluss des Angebotes. +++ +++ weitere Vertragsfristen siehe Vergabeunterlagen +++

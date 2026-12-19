@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 763717-2026
+Notice type: cn-standard
+Publication date: 2026-11-03+01:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp - Dacharbeiten
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp - Dacharbeiten
+Procedure title [DEU]: Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp - Dacharbeiten
+Buyer [DEU]: Gemeinde Kropp
+CPV: 45260000, 45261000
+Place of performance (NUTS): DEF0B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-02+01:00
+Procedure identifier: 5d359183-5249-4fe4-9f1a-3786eabb23e3
+Official language: DEU
+
+Procedure description [DEU]:
+Dacharbeiten
+Lot title [DEU]: Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp - Dacharbeiten
+
+Lot description [DEU]:
+Die Gemeinde Kropp beabsichtigt, die Geestlandschule um einen zweigeschossigen Neubau für den Offenen Ganztag (OGS) zu erweitern. Die Vergabeunterlagen umfassen die Dach- und Dachklempnerarbeiten am Flachdach (ca. 500 m²) mit Stahlbeton-Attika. Dazu gehören Dampfsperre, EPS-Gefälledämmung (im Mittel 24 cm) mit Kehlen und Schweinerücken, eine zweilagige Bitumenabdichtung sowie Dämmung und Abdichtung der Attika (ca. 75 m). Ferner gehören dazu eine Kiesschüttung mit Plattenwegen, eine RWA-Lichtkuppel mit Ausstiegsfunktion, eine Kabeldurchführung sowie die Schnittstellenleistungen für eine ballastierte PV-Anlage. Hinzu kommen die Attikaentwässerung mit Not-Speiern, quadratischen Fallrohren und Standrohren, Attika- und Fallrohrnischenverblechungen in Titanzink, ein klappbares Attikageländer als Absturzsicherung (ca. 75 m) sowie die Sockelabdichtungen nach DIN 18533. Die Ausführung erfolgt bei laufendem Schulbetrieb zwischen Bestandsschule und Turnhalle. Ausführungszeitraum: 29.03.27 - 18.06.27

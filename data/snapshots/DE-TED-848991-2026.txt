@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 848991-2026
+Notice type: can-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Errichtung von Dachstühlen – Straße der Republik 2B, Wiesbaden
+Notice title [ENG]: Germany – Roof-framing work – Straße der Republik 2B, Wiesbaden
+Procedure title [DEU]: Straße der Republik 2B, Wiesbaden
+Buyer [DEU]: SEG Stadtentwicklungsgesellschaft Wiesbaden mbH
+Winner [DEU]: Ruhland + Riegler GmbH
+CPV: 45261100, 45261300, 45261210
+Place of performance (NUTS): DE714
+Procedure type: open
+Contract nature: works
+Total value: 1005438.45 EUR
+Result value: 1005438.45 EUR
+Procedure identifier: b04148e4-8b94-4ffe-9e5d-c427e2e7391f
+Official language: DEU
+
+Procedure description [DEU]:
+Los 015 Dachdecker, Zimmer-, Spenglerarbeiten
+Lot title [DEU]: Straße der Republik 2B, Wiesbaden
+
+Lot description [DEU]:
+Wesentliche Leistungen dieser Ausschreibung: - Zimmererarbeiten - ca. 43 m3 KVH NSi für geneigte Dachkonstruktionen 4. und 5. OG - ca. 2400 lfm Abbund Sparren, Pfetten, Blockhölzer - ca. 1200 m2 Dachschalung, Lattung / Konterlattung / Schalung Dachinnenseiten - ca. 1200 m2 Dämmung (Zwischensparren- und Aufsparrendämmung - ca. 33 m2 Holzrahmenwände Dachdeckerarbeiten Zinkblech - ca. 1200 m2 Doppelstehfalzdeckung Dächer, Titanzink, vorpatiniert - ca. 300 lfm Schneefangsystem mit Klemmlaschen - 1 Stck. Dachfenster zur Entrauchung, inkl. Steuerung und Inbetriebnahme Dachentwässerungs- / Spenglerarbeiten - ca. 55 lfm vorgehängte Kastenrinnen - ca. 130 lfm verdeckt liegende Kastenrinne inkl. Notabdichtung und Rinnenheizung - ca. 350 lfm Fallrohre als Verbundrohre, verdeckt montiert inkl. Bögen, Standrohren und Grundleitungsanschluss - ca. 17 lfm Erneuerung Dachrinne Schlauchturm (Denkmal) - ca. 70 lfm. Fallrohre Schlauchturm, Titanzink Seilsicherungsanlage - 1 Stck. Seilsicherungsanlagen für geneigte Dachflächen 4./5. OG Wartungsarbeiten

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 407604-2026
+Notice type: cn-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Ingenieur- und Hochbauarbeiten – Errichtung Lärmschutzwand inkl. Rückbau Bestandsfundamente und Tiefbauarbeiten für Sicherung bzw. Umverlegung Infrastruktur
+Notice title [ENG]: Germany – Engineering works and construction works – Errichtung Lärmschutzwand inkl. Rückbau Bestandsfundamente und Tiefbauarbeiten für Sicherung bzw. Umverlegung Infrastruktur
+Procedure title [DEU]: Errichtung Lärmschutzwand inkl. Rückbau Bestandsfundamente und Tiefbauarbeiten für Sicherung bzw. Umverlegung Infrastruktur
+Buyer [DEU]: Fraport AG
+CPV: 45220000, 45110000, 45111291, 45112400, 45262210
+Place of performance (NUTS): DE712
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 9ebd8098-a7a7-405f-85f6-304cfa580f81
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung Lärmschutzwand inkl. Rückbau Bestandsfundamente und Tiefbauarbeiten für Sicherung bzw. Umverlegung Infrastruktur
+Lot title [DEU]: Errichtung Lärmschutzwand inkl. Rückbau Bestandsfundamente und Tiefbauarbeiten für Sicherung bzw. Umverlegung Infrastruktur
+
+Lot description [DEU]:
+Die Fundamente der parallel zum Airportring im Nordwesten des Frankfurter Flughafens verlaufenden Lärmschutzwand (LSW) sollen abschnittsweise zwischen den Toren 27 & 23 auf einer Länge von ca. 2,0 km abgebrochen werden, anschließend erfolgt der Neubau des Ersatzbauwerks. Die neue LSW hat eine Höhe von ca. 4,00 m bzw. 8,00m (ab GOK Betriebsbereich Fraport AG) und soll aus Stahlträgern mit dazwischenliegenden Lärmschutzwandelementen aus Aluminium hergestellt werden. Die Gründung erfolgt mit Bohrpfählen (Stb). Im Zuge des Abbruchs der Bestandsfundamente erfolgen Sicherungs- bzw. Umverlegungsarbeiten bzgl. der im Baufeld befindlichen Infrastruktur (Kabelleerrohre, Kabel, Druckleitungen, Freigefälleleitungen, Schachtbauwerke, etc.). Zur Sicherung des Airportrings muss ein Verbau eingebracht werden. Alle Arbeiten zur Sicherstellung der Kampfmittelfreiheit sind ebenfalls Leistungsbestandteil. Im Zuge einer vorlaufenden Maßnahme wurde der oberirdische Teil der LSW zwischen Tor 23 und 27 bereits größenteils rückgebaut. Mit dieser Vergabeeinheit sollen nun die verbleibenden Fundamente und Teile der LSW im Schutz eines Verbaus im Bereich des Airportrings freigelegt und rückgebaut werden. Im Rahmen der Tiefbauarbeiten müssen ebenfalls die Arbeiten zur Sicherstellung der Kampfmittelfreiheit erbracht werden. Parallel dazu und in Teilen vorlaufend werden in den Baufeldern befindliche Versorgungs- bzw. Entsorgungsleitungen gesichert bzw. umverlegt. Anschließend werden die Baugruben rückverfüllt und die Gründungselemente (Bohrpfähle aus Stahlbeton) eingebracht. Abschließend werden die Stahlträger auf die Bohrpfähle montiert und die Lärmschutzwandelemente (Aluminiumkassetten) eingebracht sowie die Oberflächen wieder hergestellt. Aufgrund der beengten Platzverhältnisse und der erforderlichen Eingriffe in den Airportring müssen die Arbeiten Abschnittsweise ausgeführt werden. Der neu zu errichtende Wandabschnitt des Hauptbauabschnitt 1 erstreckt sich auf einer Länge von ca. 2,0 Km. Es müssen ca. 2.900 m2 Verbau (Trägerbohlverbau Tiefe bis ca. 3,00 Meter) hergestellt werden. Es müssen ca. 9.000 m3 Erde ausgehoben werden und ca. 10.000 m3 Erde zum Rückverfüllen der Baugruben angeliefert werden. Es müssen ca. 1.500 m3 Beton abgebrochen werden. Es müssen ca. 1.300 m Bohrpfähle mit Einzellängen bis ca. 6 Meter hergestellt werden (D=75 cm, 90 cm, 120 cm). Es müssen ca. 230 t Stahlpfosten (HEB, verschiedene Querschnitte) geliefert und montiert werden. Es müssen ca. 3.100 m2 Wandelemente aus Leichtmetall (verschiedene RAL-Farben) geliefert und montiert werden.

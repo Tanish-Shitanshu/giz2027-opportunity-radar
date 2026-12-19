@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 736958-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+Notice title [ENG]: Germany – Roof insulation work – Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+Procedure title [DEU]: Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45261410
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-27+01:00
+Procedure identifier: e89b221c-6d79-4ae5-83f1-504ed1cf43f3
+Official language: DEU
+
+Procedure description [DEU]:
+Dachabdichtung
+Lot title [DEU]: Techn.Universität Chemnitz-InnoCarbEnergy CarbonLab Factory Lausitz Sachsen
+
+Lot description [DEU]:
+01 ARBEITSSICHERHEITSMASSNAHMEN DACH 1 Pschl. Rüstung Baustellensicherheit und Logistik für Dacharbeiten 02 DACHAUFBAU 2.715 m² auf HOLZ: Trennlage + Dampfsperre + 200mm MW DAA 0,040W/(mK) + 2lagig Abdichtung (PYE-KTG-KSP3,5 + PYE/PYP-KTPS5) 524 m² auf BETON: Dampfsperre + Gefälledämmschicht 300 mm MW DAA 0,037W/(mK) + 2lagig Abdichtung (PYE-KTG-KSP3,5 + PYE/PYP-KTPS5) 760 m² auf BETON: Dampfsperre + Gefälledämmschicht 200 mm EPS DAA ds 0,035W/(mK) + 2lagig Abdichtung (PYE-KTG-KSP2,8 + PYE/PYP-KTPS5) 235 m² auf BETON: 2lagig Abdichtung (PYE-PV200DD + PYE/PYP-KTPS5) 03 DACHBELÄGE 4.000 m² Auflast Kiesschüttung D 50mm 1600-1800 kg/m³ auf 6 mm Bautenschutzmatte 450 St Boden Betonwerkstein Platten 60/60cm D 5cm Rutschgr.ArbeitR10 04 GERÄTE-FUNDAMENTE 110 St FT Fundament für Gitterrost-Konstruktion FT L 1m B 0,60m H 0,30m C25/30 XC4 WF 05 VERBLECHUNGEN 114 m Attika UK Schalung zementgeb Faserpl. A2 NKL2 B 40-50cm D 22mm 15 m Abdeck. Stahl verz D 3mm Zuschnitt-B 850mm 4xgekantet 06 ENTWÄSSERUNG 35 m Hängedachrinne Alu D 1mm Gr.333 halbrund Rinnenhalter Alu 7 m Regenfallrohr Metall kreisförmig Gr.100 Alu D 0,8mm 07 ABSTURZSICHERUNGEN 385 m Geländer mit Auflast H 1,00 / 1,10 m 08 OBERLICHTER 4 St Dachlichtband tonnendachförmig L 10,22m B 4m H 1,46m PC16+PC10 +GFK - 1,5 W/m2K 24 dB mit 2x RWA L/B 2/1,50m mit Elektro-Antrieb und pneumatischen Auslöseeinrichtung 4 St Rauchabzug Alu besch L 2,50m B 1,25m H 0,60m PC+PMMA durchsturzsicher Elektro-Antrieb und pneumatischen Auslöseeinrichtung 09 KG 410 ABWASSER-, WASSER- UND GASANLAGEN 35 St Flachdachdurchführung Schwanenhals / Entlüftungen DN70-150mm 34 St Flachdachablauf/Notablauf DN100-125 10 KG 420 434 WÄRME- UND KÄLTEVERSORGUNGSANLAGEN 8 St Flachdach-Durchführung als Edelstahl-Futterrohr (ID=200-300mm) 11 KG 430 LUFTTECHNISCHE ANLAGEN 6 St Schalldämmsockel für 24h Abluft, DN100 - 250 16 St Dachdurchführung rund, Stahl vz, DN200 und bis 700/500mm

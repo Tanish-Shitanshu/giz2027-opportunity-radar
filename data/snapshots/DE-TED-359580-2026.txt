@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 359580-2026
+Notice type: can-standard
+Publication date: 2026-05-27+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Neubau Sporthalle Abbrucharbeiten - Gebäude 2 Sporthalle - Wilhelmsburgkaserne Ulm
+Notice title [ENG]: Germany – Demolition work – Neubau Sporthalle Abbrucharbeiten - Gebäude 2 Sporthalle - Wilhelmsburgkaserne Ulm
+Procedure title [DEU]: Neubau Sporthalle Abbrucharbeiten - Gebäude 2 Sporthalle - Wilhelmsburgkaserne Ulm
+Buyer [DEU]: Staatl. Hochbauamt Ulm
+Winner [DEU]: Max Wild GmbH
+CPV: 45111100
+Place of performance (NUTS): DE144
+Procedure type: open
+Contract nature: works
+Total value: 207086.87 EUR
+Result value: 207086.87 EUR
+Procedure identifier: 8c341949-2778-4a3f-8891-9ef5d51f1e8f
+Official language: DEU
+
+Procedure description [DEU]:
+Abbrucharbeiten - Gebäude 2 Sporthalle - Wilhelmsburgkaserne Ulm
+Lot title [DEU]: Abbrucharbeiten - Gebäude 2 Sporthalle - Wilhelmsburgkaserne Ulm
+
+Lot description [DEU]:
+Bei dem Abbruch handelt es sich um eine Sporthalle mit Anbau, 1-geschossig und nicht unterkellert. Im Auftrag sind vorbereitende Maßnahmen, Entkernung und Schadstoffsanierung vor Abbruch, Abbruch Gebäude und Entsorgung enthalten. Sporthalle: 45,4 x 20,7 m. Die Sporthalle wurde in den 1960er-Jahren in Massivbauweise errichtet. Die Außenwände sind überwiegend zweischalig aus Stahlbeton gefertigt mit einer Innenfüllung aus Styropor. Einzelne Wandstücke unter den Fenstern bestehen aus Porenbeton ohne Füllung. Die Bodenplatte sowie die Deckenplatte mit Unterzügen bestehen aus Stahlbeton. Die Stützen und Fundamente sind ebenfalls aus Stahlbeton gefertigt. Das Dach ist als Flachdach mit Bitumen-Dachabdichtung und extensiver Begrünung ausgeführt. Anbau: 45,4 x 606 m. Der an die Sporthalle angebaute, erdgeschossige Anbau stammt aus dem Anfang der 2000er Jahre. Dort befinden sich die Dusch- und Umkleideräume sowie ein Geräteraum, ein Fitnessbereich und Technikräume. Die Außenwände und die Bodenplatte sind aus Stahlbeton gefertigt. Die Innenwände bestehen aus verputztem Ziegelmauerwerk. Das Dach des Anbaus besteht aus einem Trapez-Profilblech auf einer Stahlträgerkonstruktion. Das Trapez-Profilblech ist mit Bitumenbahnen abgedichtet und extensiv begrünt. Die teilweise tiefreichenden Fundamente des Anbaus bestehen aus Stahlbeton.

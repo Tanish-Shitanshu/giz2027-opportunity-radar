@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 656653-2026
+Notice type: can-standard
+Publication date: 2026-09-23+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bau Versicherungsbecken AS Krefeld-Zentrum
+Notice title [ENG]: Germany – Construction work – Bau Versicherungsbecken AS Krefeld-Zentrum
+Procedure title [DEU]: Bau Versicherungsbecken AS Krefeld-Zentrum
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+Winner [DEU]: Vennes Erd- und Tiefbau Abbruch GmbH & Co.KG
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA14
+Procedure type: open
+Contract nature: works
+Total value: 2803911.76 EUR
+Result value: 2803911.76 EUR
+Procedure identifier: 80bc5476-568f-48ae-8650-c5d73eb0db3e
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Versickerungsbeckens an der AS Krefeld Zentrum im Zuge des 6-streifigen Ausbaus.
+Lot title [DEU]: Bau Versicherungsbecken AS Krefeld-Zentrum
+
+Lot description [DEU]:
+Hauptleistungen für Erdarbeiten: ca. 3.155 m3 Oberboden aufnehmen und verwerten ca. 345 m3 Oberboden aufnehmen, zwischenlagern und wieder einbauen ca. 723 m3 Qualifizierten Oberboden liefern und einbauen ca. 8.000 m3 Boden bis BM F3 aufnehmen und verwerten ca. 10.210 m3 Boden >BM-F3, DK II aufnehmen und entsorgen ca. 3.610 m3 grobkörnigen Boden nach ZTV E-StB liefern und einbauen ca. 200 m3 Mulde herstellen Hauptleistungen für Entwässerungsleitungen ca. 34 m Entwässerungsleitung DN 700B inkl. Verbau und Erdbau ca. 55 m Entwässerungsleitung DN 800B inkl. Verbau und Erdbau ca. 5 Stk Schachtbauwerke aus Stahlbeton-Fertigteilen inkl. Verbau und Erdbau ca. 3 Stk. Absperrschieber DN800 Hauptleistungen für den Straßenbau: ca. 840 m3 Frostschutzschicht ca. 1820 m2 Schottertragschicht ca. 120 m2 Asphalttragschicht ca. 120 m2 Asphaltdeckschicht ca.1.700 m2 Rasengittersteine ca. 600 m Bordanlagen ca. 700 m2 Bankette

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 863361-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Stadt Löhne, Generalsanierung Grundschule Löhne-Ort - Fördertechnik - Aufzugsanlage
+Notice title [ENG]: Germany – Construction work – Stadt Löhne, Generalsanierung Grundschule Löhne-Ort - Fördertechnik - Aufzugsanlage
+Procedure title [DEU]: Stadt Löhne, Generalsanierung Grundschule Löhne-Ort - Fördertechnik - Aufzugsanlage
+Buyer [DEU]: Kreis Herford im Auftrag der Stadt Löhne - Zentrale Vergabestelle
+CPV: 45000000, 45310000, 45313000, 45313100
+Place of performance (NUTS): DEA43
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: e689120d-d378-415f-90e6-b8b62fe89c13
+Official language: DEU
+
+Procedure description [DEU]:
+Generalsanierung Grundschule Löhne-Ort - Fördertechnik - Aufzugsanlage
+Lot title [DEU]: Stadt Löhne, Generalsanierung Grundschule Löhne-Ort - Fördertechnik - Aufzugsanlage
+
+Lot description [DEU]:
+Allgemeine Baubeschreibung: Die Stadt Löhne beabsichtigt am Neuer Kamp 14 in Löhne den Rückbau der vorhandenen Grundschule und die Errichtung einer neuen Grundschule sowie die Sanierung des OGS-Gebäudes. Die bestehende Sporthalle sowie das OGS-Gebäude bleiben erhalten. Das Schulgebäude am Neuer Kamp 14 wird im Rahmen der Baumaßnahmen vollständig abgebrochen und neu aufgebaut. Mit dem geplanten Gebäude wird eine 3-zügige Gundschule entstehen. Das größtenteils 1-geschossige Gebäude wird in konventioneller massiver Bauweise aus Stahlbeton und Kalksandstein errichtet. Die Decken sind größtenteils als Spannbeton-Hohldielendecken geplant. Überwiegend erhält das geplante Gebäude ein Flachdach mit bituminöser Abdichtung. Die weiteren Dachflächen werden mit einem Kalzip Dach ausgeführt. Ein Teil der Flachdachfläche erhalt eine PV-Anlage. Fast alle Innenwände werden aus Kalksandstein errichtet und anschließen verputzt. Die Fassade des Gebäudes wird mit einem WDVS-System inkl. aufgebrachten Fliesenelementen errichtet. Die Fenster sind als Holz-Aluminiumelemente mit intigrierter Jalousie geplant. Der Hauptzugang zum Gebäude befindet sich im westlichen Bereich des Grundstücks und ist vom Obernfeld aus zugänglich. Die Erschließeung der Klassen- und Verwaltungsräume im Erdgeschoss erfolgt über zwei Haupteingänge in der Ruhezone im Innenhof. Über eine zweiläufige gegenläufige Treppe mit Wendepodest und einer einläufigen geraden Treppe, sowie ein Aufzug, sind die Nebenräume im Sockelgeschoss zu erreichen. Zudem ist über einen barriererfreien Eingang im Sockelgeschoss die Schule zugänglich. Im östlichen Teil des Schulgebäudes befinden sich die Ausgänge zum Schulhof.

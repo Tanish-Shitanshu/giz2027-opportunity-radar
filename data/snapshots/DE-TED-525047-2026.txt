@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 525047-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Stadt Cottbus - OV 168-2026 - KPK Kita "Pfiffikus" - Energetische Sanierung und barrierefreie Nutzbarmachung mit Freianlagen - Los G13 Malerarbeiten
+Notice title [ENG]: Germany – Construction work – Stadt Cottbus - OV 168-2026 - KPK Kita "Pfiffikus" - Energetische Sanierung und barrierefreie Nutzbarmachung mit Freianlagen - Los G13 Malerarbeiten
+Procedure title [DEU]: Stadt Cottbus - OV 168-2026 - KPK Kita "Pfiffikus" - Energetische Sanierung und barrierefreie Nutzbarmachung mit Freianlagen - Los G13 Malerarbeiten
+Buyer [DEU]: Stadtverwaltung Cottbus
+CPV: 45000000, 45430000, 45432200
+Place of performance (NUTS): DE402
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-19+02:00
+Procedure identifier: 5d308c35-e5fd-4bfa-9390-e153e635c234
+Official language: DEU
+
+Procedure description [DEU]:
+G13 Malerarbeiten
+Lot title [DEU]: Stadt Cottbus - OV 168-2026 - KPK Kita "Pfiffikus" - Energetische Sanierung und barrierefreie Nutzbarmachung mit Freianlagen - Los G13 Malerarbeiten
+
+Lot description [DEU]:
+- ca. 1.700 m2 Spachtelarbeiten (Q3) an Wandflächen aus Stahlbeton im Bestand - ca. 1.500 m2 Spachtelarbeiten (Q3) an Gipskarton-Wandflächen - ca. 4.000 m2 Grundierungen von Wandflächen aus Stahlbeton und Gipskarton - ca. 3.900 m2 Beschichtungsarbeiten an Innenwandflächen (verschiedene Nutzungsbereiche) - ca. 700 m2 Beschichtungen von Deckenflächen - ca. 400 m2 Spachtelarbeiten an Deckenflächen aus Stahlbeton - ca. 140 m2 Beschichtung von Fußböden (2-K-Epoxidharz) In Bauberatungen festgelegte und / oder in fortlaufend geführtem Bauablaufplan festgeschriebene Termine sind bindend.

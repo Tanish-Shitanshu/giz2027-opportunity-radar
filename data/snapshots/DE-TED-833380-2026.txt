@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 833380-2026
+Notice type: can-standard
+Publication date: 2026-12-01+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 07 - Schlosserarbeiten
+Notice title [ENG]: Germany – Metalworking – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 07 - Schlosserarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 07 - Schlosserarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+Winner [DEU]: HORK-Metallbau GmbH
+CPV: 45262670
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Total value: 26828 EUR
+Result value: 26828 EUR
+Procedure identifier: 4fbde1d8-663b-4e55-a408-1cd4c8eca710
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 07 - Schlosserarbeiten
+
+Lot description [DEU]:
+Der Leistungsumfang beinhaltet die Erstellung der Werk- und Montageplanung sowie die Lieferung und betriebsfertige Montage folgender Kernpositionen: - Treppen- und Brüstungsgeländer: ca. 28 m inkl. Holzhandlauf - Wandhandlauf: ca. 24 m Holzhandlauf (wandseitig) - Gittertrennwandsystem (UG): 1 Stk. inkl. Tür (Maße: 3,20 m x 2,40 m) - Pumpensumpfabdeckung: 1 Stk. (Maße: 60 x 60 cm)

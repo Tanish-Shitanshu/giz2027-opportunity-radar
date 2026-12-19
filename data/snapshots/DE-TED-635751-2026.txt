@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 635751-2026
+Notice type: can-standard
+Publication date: 2026-09-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulgebäude – Oktaviostraße 143 - Fachraumtechnik
+Notice title [ENG]: Germany – Construction work for school buildings – Oktaviostraße 143 - Fachraumtechnik
+Procedure title [DEU]: Oktaviostraße 143 - Fachraumtechnik
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: Hohenloher Schuleinrichtungen GmbH & Co. KG
+CPV: 45214200, 39162200, 39181000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 147485 EUR
+Result value: 147485 EUR
+Estimated value: 9600000 EUR
+Procedure identifier: 70f41984-1bc2-47e4-94dc-0f8207eb74ac
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Oktaviostraße 143 ist ein Neubau eines Klassenhauses mit NaWi-Fachräumen in 3-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- und Mauerwerkswänden und Stahlbetondecken ausgeführt. Das Gebäude soll DGNB / QNG zertifiziert werden. --------------- Hier: Fachraumtechnik --------------- Werkplanung, Lieferung, Montage, Inbetriebnahme und betriebsfertige Übergabe der Fachraumausstattung für die naturwissenschaftlichen Unterrichtsräume Biologie und Physik einer weiterführenden Schule (Stadtteilschule mit Oberstufe).
+Lot title [DEU]: Oktaviostraße 143 - Fachraumtechnik
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Oktaviostraße 143 ist ein Neubau eines Klassenhauses mit NaWi-Fachräumen in 3-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- und Mauerwerkswänden und Stahlbetondecken ausgeführt. Das Gebäude soll DGNB / QNG zertifiziert werden. --------------- Hier: Fachraumtechnik --------------- Werkplanung, Lieferung, Montage, Inbetriebnahme und betriebsfertige Übergabe der Fachraumausstattung für die naturwissenschaftlichen Unterrichtsräume Biologie und Physik einer weiterführenden Schule (Stadtteilschule mit Oberstufe).

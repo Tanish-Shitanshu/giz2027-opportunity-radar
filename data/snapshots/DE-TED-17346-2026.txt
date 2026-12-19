@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 17346-2026
+Notice type: can-standard
+Publication date: 2026-01-12+01:00
+Notice title [DEU]: Deutschland – Einbau von Trennwänden – Anbau von Klassen- und Förderräumen sowie die Sanierung des Bestandsgebäudes der Regionalen Schule Waren West - Los 09: Trockenbau
+Notice title [ENG]: Germany – Installation of partitioning – Anbau von Klassen- und Förderräumen sowie die Sanierung des Bestandsgebäudes der Regionalen Schule Waren West - Los 09: Trockenbau
+Procedure title [DEU]: Anbau von Klassen- und Förderräumen sowie die Sanierung des Bestandsgebäudes der Regionalen Schule Waren West - Los 09: Trockenbau
+Buyer [DEU]: Stadt Waren (Müritz)
+Winner [DEU]: Dämmtechnik Schumann GmbH & Co.KG Axel Schumann
+CPV: 45421141, 45000000, 45421146
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Total value: 276962.73 EUR
+Result value: 276962.73 EUR
+Estimated value: 470000 EUR
+Procedure identifier: 03a821ee-89fc-4480-979e-8d5d70990b60
+Official language: DEU
+
+Procedure description [DEU]:
+Los 09: Trockenbau
+Lot title [DEU]: Anbau von Klassen- und Förderräumen sowie die Sanierung des Bestandsgebäudes der Regionalen Schule Waren West - Los 09: Trockenbau
+
+Lot description [DEU]:
+Die Stadt Waren (Müritz) beabsichtigt den Umbau, die Sanierung sowie die Erweiterung der Regionalen Schule Waren/West auf dem Grundstück Friedrich-Engels-Platz 10 in 17192 Waren (Müritz). Ziel ist die Erweiterung des Raumangebots vor dem Hintergrund einer gewachsenen Schülerzahl sowie die Schaffung von Räumlichkeiten, welche den heutigen Anforderungen für ein zeitgemäßes Lernen und Arbeiten gerecht werden und somit einen zukunftsfähigen Schulbetrieb sichern. Es ist geplant, das Bestandsgebäude durch Anbauten sowie durch eine Aufstockung der 3-geschossigen Gebäudeteile zu ergänzen. Die Anbauten werden in Massivbauweise (Mauerwerk in Kombination mit Stahlbeton), die Aufstockung in Holzbauweise errichtet. Die Baumaßnahme startet ab ca. Mitte Juli 2025 mit den Abbrucharbeiten. Die Errichtung der Aufstockung erfolgt ab Herbst 2025, die Errichtung des Erweiterungsbaus ab Sommer 2026. Die Sanierung und Anbindung des Bestands erfolgen sukzessive ab Sommer 2026. Die geplante Fertigstellung des Bauvorhabens ist April 2028. Die Arbeiten finden während des laufenden Schulbetriebs statt. Gegenstand der ausgeschriebenen Leistungen ist - die Errichtung der Innenwände in Trockenbauweise; - die Lieferung und der Einbau von elementierten Innenwänden; - der Einbau von Abhang- und Akustikdecken Grobmassen Innenwände in Trockenbauweise - ca. 420 m2 Einfachständerwerk - ca. 115 m2 Doppelständerwerk - ca. 115 m2 Doppelständerwerk mit Brandschutzanforderung - ca. 205 m2 Vorsatzschale für Vorwandinstallation Elementierte Innenwände - ca. 8,5 lfm Mobile Trennwand - 8 St Trennwandanlage Sanitär Decken - ca. 185 m2 Abhangdecke Mineralplatten - ca. 780 m2 Akustikdecke Holzwolle - ca. 1.700 m2 Akustikdecken im Bestand

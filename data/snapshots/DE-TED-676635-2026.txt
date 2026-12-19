@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 676635-2026
+Notice type: pin-only
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – TrÜbPl Bergen - Ausbau SB 3 mit modernen Zieldarstellungssystemen , Errichtung eines Mehrzweckgebäudes mit Außenanlagen
+Notice title [ENG]: Germany – Construction work – TrÜbPl Bergen - Ausbau SB 3 mit modernen Zieldarstellungssystemen , Errichtung eines Mehrzweckgebäudes mit Außenanlagen
+Procedure title [DEU]: TrÜbPl Bergen - Ausbau SB 3 mit modernen Zieldarstellungssystemen , Errichtung eines Mehrzweckgebäudes mit Außenanlagen
+Buyer [DEU]: Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen
+CPV: 45000000, 45221250, 45261410, 45231000, 45231300, 45100000, 45113000, 45112210, 45112000, 45262520, 45262310, 45261420, 45262100, 45340000, 45261300, 45410000, 45431000, 45262320, 45311000, 45315100, 45331100, 45332400, 45331200, 45262670
+Place of performance (NUTS): DE931
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung eines Mehrzweckgebäudes (MZG) mit Außenanlagen

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882737-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Baufertigstellung – RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Innenausbau (2B)
+Notice title [ENG]: Germany – Building completion work – RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Innenausbau (2B)
+Procedure title [DEU]: RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Innenausbau (2B)
+Buyer [DEU]: Deutsche Rentenversicherung Braunschweig-Hannover
+CPV: 45400000, 45324000, 45430000, 45422000, 45431000, 45442110, 45262670
+Place of performance (NUTS): DE928
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 8fd039f2-e8f4-45d1-a709-e62a0a0f636f
+Official language: DEU
+
+Procedure description [DEU]:
+Innenausbau
+Lot title [DEU]: RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Innenausbau (2B)
+
+Lot description [DEU]:
+RZ Bad Eilsen, Umbau Therapiezentrum -Innenausbau (2B)

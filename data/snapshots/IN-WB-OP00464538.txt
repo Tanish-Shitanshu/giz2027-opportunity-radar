@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00464538
+Notice type: Contract Award
+Notice date: 25-Aug-2026
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: JTFRP/TUTAN/BALANCE/REVISED
+Bid description: Upgradation of Tutan di Khui to Khada Madana Road ( Balance Work)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P154990-Jhelum and Tawi Flood Recovery Project
+Loan/Credit/TF Info:IDA-56950
+Bid/Contract Reference No:JTFRP/TUTAN/BALANCE/REVISED
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation of Tutan di Khui to Khada Madana Road (Balance Work)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/12/29
+Duration of Contract
+9 Month(s)
+Awarded Bidder(s):
+DMR BUILDERS PVT LTD (1042452)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 139525807.00
+Signed Contract price
+INR 139525807.00
+[REDACTED]

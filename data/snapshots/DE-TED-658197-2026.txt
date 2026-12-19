@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 658197-2026
+Notice type: cn-standard
+Publication date: 2026-09-24+02:00
+Notice title [DEU]: Deutschland – Bau von Fernstraßen – B050 zw. Bhf. Zolleiche & FH Hahn, 4-str.Ausbau; BW 6109 201, BW 6109 205, Umfahrung
+Notice title [ENG]: Germany – Trunk road construction work – B050 zw. Bhf. Zolleiche & FH Hahn, 4-str.Ausbau; BW 6109 201, BW 6109 205, Umfahrung
+Procedure title [DEU]: B050 zw. Bhf. Zolleiche & FH Hahn, 4-str.Ausbau; BW 6109 201, BW 6109 205, Umfahrung
+Buyer [DEU]: LBM Bad Kreuznach
+CPV: 45233124, 45000000, 45112500, 45221100, 45221111, 45223210, 45233222
+Place of performance (NUTS): DEB22
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-15+02:00
+Procedure identifier: 66000cf2-e0db-4785-90c4-93c0135ee799
+Official language: DEU
+
+Procedure description [DEU]:
+Bei der vorliegenden Baumaßnahme handelt es sich um den vorgezogenen Bau der Unterführung der Kreisstraße K 126, im Zuge des vierstreifigen Neubaus der Bundesstraße B 50neu zwischen Bahnhof Zolleiche und Dienststellengrenze, wodurch der Neubau des Brückenbauwerks 6109 201 (Teilbauwerk 1 und 2) erforderlich wird. Im Zuge der Baumaßnahme werden neben dem Brückenbau noch die Herstellung einer Umgehungs- bzw. Umfahrungsstraße, der Rückbau der alten B126 im Baubereich und die Errichtung einer Sedimentationsanlage (BW 6109 205) erforderlich.
+Lot title [DEU]: B050 zw. Bhf. Zolleiche & FH Hahn, 4-str.Ausbau; BW 6109 201, BW 6109 205, Umfahrung
+
+Lot description [DEU]:
+ca. 9.600 m3 Erdarbeiten / Baugrube herstellen ca. 3.200 m3 Bewehrten Beton einschließlich Schalung ca. 260 t Betonstahl einbauen ca. 22 t Spannstahl einbauen ca. 3.200 m2 Asphaltarbeiten

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 432980-2026
+Notice type: cn-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – 470 BSGM - Neubau Bgm. Schütte Grundschule Partenkirchen (BA1)-2024-BSGM-3250 Malerarbeiten
+Notice title [ENG]: Germany – Painting work – 470 BSGM - Neubau Bgm. Schütte Grundschule Partenkirchen (BA1)-2024-BSGM-3250 Malerarbeiten
+Procedure title [DEU]: 470 BSGM - Neubau Bgm. Schütte Grundschule Partenkirchen (BA1)-2024-BSGM-3250 Malerarbeiten
+Buyer [DEU]: Markt Garmisch-Partenkirchen
+CPV: 45442100, 45442110, 45442180
+Place of performance (NUTS): DE21D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: a0ad43da-c783-49f0-92c0-7d5a934b73c1
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Bgm. Schütte Grundschule Partenkirchen (BA1)
+Lot title [DEU]: 470 BSGM - Neubau Bgm. Schütte Grundschule Partenkirchen (BA1)-2024-BSGM-3250 Malerarbeiten
+
+Lot description [DEU]:
+1.835 m2 Innenwandanstrich 375 m2 Deckenanstrich 2.900 m2 Hydrophobierung Stahlbeton 880 m2 Bodenbeschichtung, R10 150 m2 Lackierung Stahlstabgeränder

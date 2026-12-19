@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 652249-2026
+Notice type: cn-standard
+Publication date: 2026-09-22+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Holzmodulbau als Generalunternehmerleistung
+Notice title [ENG]: Germany – Building construction work – Holzmodulbau als Generalunternehmerleistung
+Procedure title [DEU]: Holzmodulbau als Generalunternehmerleistung
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+CPV: 45210000, 45223000, 45223220, 44211100, 45200000, 45214200, 45422100, 44211000, 45214220
+Place of performance (NUTS): DE111
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: 9af2d310-1264-4251-9896-786f06c40806
+Official language: DEU
+
+Procedure description [DEU]:
+Anzubieten ist eine Komplettleistung als gebrauchsfertiges 3-geschossiges Schulgebäude (GK 3) in Holzmodulbauweise mit Lernclustern, einschl. Ausführungs- und W+M-Planung sowie Statik und Prüfstatik. Der Neubau ist für eine 3-zügige Schule der Sekundarstufe mit Unterrichts-, Ganztages- und Verwaltungsflächen sowie einer Mensa ausgelegt. Außenabmessungen ca. 105 x 31 m NRF rd. 6.200 m² BGF rd. 7.000 m² BRI rd. 31.000 m³ ca. 200 Raummodule Ortbeton-Flachgründung mit RC-Beton Bodenbeläge: Linoleum, Kautschuk, Fliesen, Bodenbeschichtung vorgehängte Metallfassade extensiv begrüntes Flachdach Holz-/Alu-Fenster mit Wärmeschutzverglasung, PR-Fassade außenliegende Raffstoreanlage Decken: Holzwolle-Akustikplatten bzw. abgehängte Streckmetall-Decken Luft-Wasser-Wärmepumpen mit Deckenstrahlplatten RLT-Anlagen mit Wärmerückgewinnung Fettabscheider zentrale Gebäudeautomation Versorgungsküche barrierefreier Aufzug PV-Anlage bauseits Freianlagen bauseits Trafostation bauseits
+Lot title [DEU]: Holzmodulbau als Generalunternehmerleistung
+
+Lot description [DEU]:
+Anzubieten ist eine Komplettleistung als gebrauchsfertiges 3-geschossiges Schulgebäude (GK 3) in Holzmodulbauweise mit Lernclustern, einschl. Ausführungs- und W+M-Planung sowie Statik und Prüfstatik. Der Neubau ist für eine 3-zügige Schule der Sekundarstufe mit Unterrichts-, Ganztages- und Verwaltungsflächen sowie einer Mensa ausgelegt. Außenabmessungen ca. 105 x 31 m NRF rd. 6.200 m² BGF rd. 7.000 m² BRI rd. 31.000 m³ ca. 200 Raummodule Ortbeton-Flachgründung mit RC-Beton Bodenbeläge: Linoleum, Kautschuk, Fliesen, Bodenbeschichtung vorgehängte Metallfassade extensiv begrüntes Flachdach Holz-/Alu-Fenster mit Wärmeschutzverglasung, PR-Fassade außenliegende Raffstoreanlage Decken: Holzwolle-Akustikplatten bzw. abgehängte Streckmetall-Decken Luft-Wasser-Wärmepumpen mit Deckenstrahlplatten RLT-Anlagen mit Wärmerückgewinnung Fettabscheider zentrale Gebäudeautomation Versorgungsküche barrierefreier Aufzug PV-Anlage bauseits Freianlagen bauseits Trafostation bauseits

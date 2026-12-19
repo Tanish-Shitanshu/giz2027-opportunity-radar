@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 345148-2026
+Notice type: can-standard
+Publication date: 2026-05-20+02:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – Fliesenarbeiten Schwimmbad - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Tiling work – Fliesenarbeiten Schwimmbad - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Fliesenarbeiten Schwimmbad - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+Winner [DEU]: Gebhardt und Weiterer GmbH
+CPV: 45431000
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Total value: 261534.5 EUR
+Result value: 261534.5 EUR
+Procedure identifier: ca4c3b24-b951-44f7-b79e-ba86dd2743d2
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Fliesenarbeiten Schwimmbad - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer sind Fliesenbeläge und Abdichtungsarbeiten (Verbundabdichtung) im Schwimmbecken und an Wänden und Böden der Nebenräume auszuführen. Die Bodenfliesen sind mehrheitlich ebenflächig teils mit (Duschen/ Beckenumgang) bzw. ohne Gefälle zu verlegen. In den Duschen sind bauseits gestellte Bodenabläufe einzubringen. Verlegeuntergrund sind schwimmende Estriche und Verbundestriche auf dem Boden sowie Trockenbau-/Massivwände.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 318494-2026
+Notice type: cn-standard
+Publication date: 2026-05-08+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Hochschulen – Betonarbeiten u. Verbau
+Notice title [ENG]: Germany – Construction work for college buildings – Betonarbeiten u. Verbau
+Procedure title [DEU]: Betonarbeiten u. Verbau
+Buyer [DEU]: Humboldt-Universität zu Berlin
+CPV: 45214300, 45112000, 45262210, 45320000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-11+02:00
+Procedure identifier: 0fef33a0-7c88-474c-b09c-89ba3cb118d4
+Official language: DEU
+
+Procedure description [DEU]:
+Die wesentlichen Leistungen dieses Loses sind: -Bodenaushub ca. 1.000 m³ (für Baugrube Technikzentrale -Sauberkeitsschichten und Bodenplatten ca. 200 m³ -Wände und Decken aus Ortbeton 100 m³ -Decken aus Betonfertigteilen ca. 75 m² -Bauwerksabdichtung ca. 175 m² -Oberflächenschutzsystem OS11 ca. 130 m² -Entsorgung von Aushubmaterial ca. 1.000 t
+Lot title [DEU]: Betonarbeiten u. Verbau
+
+Lot description [DEU]:
+Die wesentlichen Leistungen dieses Loses sind: -Bodenaushub ca. 1.000 m³ (für Baugrube Technikzentrale -Sauberkeitsschichten und Bodenplatten ca. 200 m³ -Wände und Decken aus Ortbeton 100 m³ -Decken aus Betonfertigteilen ca. 75 m² -Bauwerksabdichtung ca. 175 m² -Oberflächenschutzsystem OS11 ca. 130 m² -Entsorgung von Aushubmaterial ca. 1.000 t

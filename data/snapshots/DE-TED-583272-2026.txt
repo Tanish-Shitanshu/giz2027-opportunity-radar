@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 583272-2026
+Notice type: can-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Bahnhof Gotha - Mobilitätsknoten im Gunstraum Thüringen . Umbau, Modernisierung und Nutzungsänderung Bahnhofsgebäude Los 9 – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Bahnhof Gotha - Mobilitätsknoten im Gunstraum Thüringen . Umbau, Modernisierung und Nutzungsänderung Bahnhofsgebäude Los 9 – Rohbauarbeiten
+Procedure title [DEU]: Bahnhof Gotha - Mobilitätsknoten im Gunstraum Thüringen . Umbau, Modernisierung und Nutzungsänderung Bahnhofsgebäude Los 9 – Rohbauarbeiten
+Buyer [DEU]: Baugesellschaft Gotha mbH
+Winner [DEU]: Riedel Bauunternehmen GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DEG0C
+Procedure type: open
+Contract nature: works
+Total value: 2131182 EUR
+Result value: 2131182 EUR
+Procedure identifier: 447a2425-a7ef-4a72-b8fc-ccdc94e8cf2a
+Official language: DEU
+
+Procedure description [DEU]:
+- Bodenplatte, WU-Bauweise, Dicke 50 cm, ca 1000 m² - Stahlbeton-Element- und Ortbetonwände, WU, Dicke 30 cm, ca. 470 m² - Stahlbeton-Element- und Ortbetonwände, Dicke 25 cm, ca. 1350 m² - Stahlbeton Stürze/Unterzüge/Aufkantungen in Ortbetonbauweise, ca. 225 m³ - Mauerwerk KS, Dicke 11,5/ 24 cm, ca. 1400 m² - Mauerwerksergänzungen in Bestandswänden, Mauerziegel, ca. 150 m² - Betonstahl/Mattenstahl ca. 400 to - Betondecken aus Halbfertigteilen, ca. 1900 m² - Betontreppenläufe, gerade, als Fertigteile, ca. 9 Stg. Breite bis 145 cm, ca. 17 Stk.
+Lot title [DEU]: Los 9 - Rohbauarbeiten
+
+Lot description [DEU]:
+- Bodenplatte, WU-Bauweise, Dicke 50 cm, ca 1000 m² - Stahlbeton-Element- und Ortbetonwände, WU, Dicke 30 cm, ca. 470 m² - Stahlbeton-Element- und Ortbetonwände, Dicke 25 cm, ca. 1350 m² - Stahlbeton Stürze/Unterzüge/Aufkantungen in Ortbetonbauweise, ca. 225 m³ - Mauerwerk KS, Dicke 11,5/ 24 cm, ca. 1400 m² - Mauerwerksergänzungen in Bestandswänden, Mauerziegel, ca. 150 m² - Betonstahl/Mattenstahl ca. 400 to - Betondecken aus Halbfertigteilen, ca. 1900 m² - Betontreppenläufe, gerade, als Fertigteile, ca. 9 Stg. Breite bis 145 cm, ca. 17 Stk.

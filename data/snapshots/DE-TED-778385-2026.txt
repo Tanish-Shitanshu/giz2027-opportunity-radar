@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 778385-2026
+Notice type: pin-only
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – Ersatz / Instandsetzung der Durchlassanlage Sulm in Neckarsulm
+Notice title [ENG]: Germany – Construction work for water projects – Ersatz / Instandsetzung der Durchlassanlage Sulm in Neckarsulm
+Procedure title [DEU]: Ersatz / Instandsetzung der Durchlassanlage Sulm in Neckarsulm
+Buyer [DEU]: Wasserstraßen-Neubauamt Helmstedt
+CPV: 45240000, 45221200, 71000000, 45246000, 45247000
+Place of performance (NUTS): DE118
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Das Wasserstraßen-Neubauamt Helmstedt (WNA HE) plant, im ersten Quartal 2027 die Leistungen für das Projekt "Ersatz / Instandsetzung der Durchlassanlage Sulm in Neckarsulm" in einem Verhandlungsverfahren mit Teilnahmewettbewerb auszuschreiben. Das WNA HE führt vor der Einleitung eines Vergabeverfahrens eine erneute Markterkundung in Form eines gemeinsamen Informationsgesprächs mit interessierten Unternehmen durch, um diese über die Pläne zur Auftragsvergabe, insbesondere das Vergabeverfahren und die beabsichtigte Vertragsstruktur, zu informieren. Der Termin ist eine Neuauflage des Termins vom 21.07.2026 wegen neuer Projektrandbedingungen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 180787-2026
+Notice type: cn-standard
+Publication date: 2026-03-16+01:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – 300.026.1_4 / Fensterbauarbeiten BA 04
+Notice title [ENG]: Germany – Installation of windows – 300.026.1_4 / Fensterbauarbeiten BA 04
+Procedure title [DEU]: 300.026.1_4 / Fensterbauarbeiten BA 04
+Buyer [DEU]: Zweckverband Berufliche Schulen Kempten (Allgäu)
+CPV: 45421132, 44221100
+Place of performance (NUTS): DE273
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-16+02:00
+Procedure identifier: bed15b03-2dd8-4a5f-9e95-3b6f58a6ac9f
+Official language: DEU
+
+Procedure description [DEU]:
+Leitmassen: Ca. 1.000 m2 Fensterbänder auf 4 Ebenen mit 3-fach Isolierverglasung. Fenstersystem Holz-Aluminium oder Aluminium. Anschlussmaterialien in Stahlbeton und Mauerwerk.
+Lot title [DEU]: 300.026.2_4 / Fensterbauarbeiten Alu
+
+Lot description [DEU]:
+Leitmassen: Fensterbauarbeiten inkl. Verglasungsarbeiten: ca. 1.100 m2 Fensterbänder auf 4 Ebenen mit 3-fach Isolierverglasung. Fenstersystem Aluminium. Anschlussmaterialien in Stahlbeton und Mauerwerk.

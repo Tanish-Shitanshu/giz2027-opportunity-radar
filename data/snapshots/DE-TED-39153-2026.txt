@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 39153-2026
+Notice type: cn-standard
+Publication date: 2026-01-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Rathaus Herzebrock-Clarholz - 04 Gewerk Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Rathaus Herzebrock-Clarholz - 04 Gewerk Rohbauarbeiten
+Procedure title [DEU]: Neubau Rathaus Herzebrock-Clarholz - 04 Gewerk Rohbauarbeiten
+Buyer [DEU]: Herzebrock-Clarholz
+CPV: 45223220
+Place of performance (NUTS): DEA42
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-23+01:00
+Procedure identifier: 8c5bea60-e851-47d5-bb8a-abdbdcd5637f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Herzebrock-Clarholz beabsichtigt einen Rathaus-Neubau als Ersatz für das bisherige Rathaus zu errichten. Dieser Neubau soll auf dem aktuellen Rathaus-Grundstück mit rund 4.800 m² errichtet werden. Entsprechend des Klimaschutzkonzeptes der Gemeinde Herzebrock-Clarholz soll der Rathaus-Neubau mindestens dem Energiestandard KFW-40 entsprechen und klimaneutral im Betrieb sein. Die technische Ausstattung des Gebäudes soll diesen hohen ökologischen und wirtschaftlichen Anforderungen entsprechen. Der Fokus liegt auf einer betriebskosten-optimierten Planung.
+Lot title [DEU]: Neubau Rathaus Herzebrock-Clarholz - 04 Gewerk Rohbauarbeiten
+
+Lot description [DEU]:
+Tiefbauarbeiten inkl. Erdung- und Blitzschutz, Kanal- und Einlegearbeiten, Gerüstarbeiten, Stahlbetonarbeiten inkl. Fertigteile, Maurerarbeiten, Verblendarbeiten, BGF Hauptgeb. 3.544,70 m2, BRI 12.410,24 m3, BGF Nebengeb. 133,80 m2, BRI Nebengeb. 468,30 m3, Geschosse 4 + Kellergeschoss, Bauweise Massiv, Stahlbeton, Gründung Bodenplatte und Schottertragschicht

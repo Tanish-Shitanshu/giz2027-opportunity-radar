@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 704124-2026
+Notice type: cn-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Stahlbetonkonstruktionen – Baumeisterarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete structures – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Mittelschulverband Wartenberg
+CPV: 45223500
+Place of performance (NUTS): DE21A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-09+01:00
+Procedure identifier: 797bc421-346d-45d6-84d4-7a5eed565065
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung Mensa: Fundamente und Bodenplatte, sowie Stahlbeton Innen- und Außenwände für den Anbau einer Mensa. Erstellen von Pfeilern und Säulen, Wänden und Unterzügen in Ortbetonbauweise mit Sichtoberfläche SB3. Erdauffüllungen im direkten Gebäudeumgriff mit Grundleitungsverlegungen. Umbauarbeiten im Bestand in Form von Rückbauarbeiten an Oberflächen wie Fliesen, Putz, Estrich, Ausbau von Fenster- und Fassadenelementen, Angleich von Oberflächen, nachträgliche Erstellung von Durchbrüchen, Aussparungen und Kernbohrungen. Erweiterung Schule: Fundamente und Bodenplatte, sowie Erstellen einer Stahlbetonbrüstungswand als Unterkonstruktion für einen späteren Holzbau in Ortbetonbauweise mit Sichtoberfläche SB 3. Umbauarbeiten im Bestand, in Form von Wandabbrüchen, Bodenabbrüchen, Stürze liefern und einbauen, Türöffnungen verschließen, anpassen und erstellen. Rückbauarbeiten an Oberflächen wie Fliesen, Putz, Estrich, Ausbau von Fenster- und Fassadenelementen, Angleich von Oberflächen, nachträgliche Erstellung von Durchbrüchen, Aussparungen und Kernbohrungen.
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Erweiterung Mensa: Fundamente und Bodenplatte, sowie Stahlbeton Innen- und Außenwände für den Anbau einer Mensa. Erstellen von Pfeilern und Säulen, Wänden und Unterzügen in Ortbetonbauweise mit Sichtoberfläche SB3. Erdauffüllungen im direkten Gebäudeumgriff mit Grundleitungsverlegungen. Umbauarbeiten im Bestand in Form von Rückbauarbeiten an Oberflächen wie Fliesen, Putz, Estrich, Ausbau von Fenster- und Fassadenelementen, Angleich von Oberflächen, nachträgliche Erstellung von Durchbrüchen, Aussparungen und Kernbohrungen. Erweiterung Schule: Fundamente und Bodenplatte, sowie Erstellen einer Stahlbetonbrüstungswand als Unterkonstruktion für einen späteren Holzbau in Ortbetonbauweise mit Sichtoberfläche SB 3. Umbauarbeiten im Bestand, in Form von Wandabbrüchen, Bodenabbrüchen, Stürze liefern und einbauen, Türöffnungen verschließen, anpassen und erstellen. Rückbauarbeiten an Oberflächen wie Fliesen, Putz, Estrich, Ausbau von Fenster- und Fassadenelementen, Angleich von Oberflächen, nachträgliche Erstellung von Durchbrüchen, Aussparungen und Kernbohrungen.

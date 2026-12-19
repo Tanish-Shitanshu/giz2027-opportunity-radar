@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 321969-2026
+Notice type: cn-standard
+Publication date: 2026-05-11+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – GS EDS, Haus 6 - Estricharbeiten
+Notice title [ENG]: Germany – Construction work – GS EDS, Haus 6 - Estricharbeiten
+Procedure title [DEU]: GS EDS, Haus 6 - Estricharbeiten
+Buyer [DEU]: Gemeinde Veitshöchheim
+CPV: 45000000, 45262320, 45262321
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Total value: 243000 EUR
+Estimated value: 243000 EUR
+Tender deadline: 2026-06-11+02:00
+Procedure identifier: 5fe17930-4f68-49c9-83f4-4381cb83bd38
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Veitshöchheim ist Schulaufwandsträger und Bauherr der Eichendorff-Grund-/ Mittelschule und plant die Erweiterung um ein Hortgebäude zur Mittagsbetreuung und Angebot an einer Ganztagesbetreuung auf dem Schulcampus. Bei dem Neubau handelt es sich um ein teilunterkellertes 4-geschossiges Gebäude (Ebene -3 bis Ebene 0). Die unterste Ebene, in Stahlbeton errichtet, schiebt sich aufgrund der Geländesituation mit den Technikflächen in den Hang und stellt kein Vollgeschoss dar. Die unterste Ebene beherbergt die Mensa mit Küche, sowie Lager und Technikräume. Der Zugang erfolgt stufenlos über den Vorplatz. In den drei oberirdischen Geschossen, die in Holzbauweise errichtet werden, befinden sich alle notwendigen Räume wie Differenzierungs-/ Bewegungsräume, Gruppenräume des Ganztages/ der Mittagsbetreuung, aber auch sämtliche notwendigen Personalräume sowie Sanitäranlagen.
+Lot title [DEU]: GS EDS, Haus 6 - Estricharbeiten
+
+Lot description [DEU]:
+Zementestrich unbeheizt, schwimmend 275m² Zementestrich beheizt, schwimmend 2.000m²

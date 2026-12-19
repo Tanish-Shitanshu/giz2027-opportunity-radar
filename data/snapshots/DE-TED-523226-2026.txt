@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 523226-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 12 - Innenputzarbeiten
+Notice title [ENG]: Germany – Plastering work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 12 - Innenputzarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 12 - Innenputzarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45410000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-27+02:00
+Procedure identifier: e86ed545-ddcb-403b-bbbc-0876618727f9
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 12 - Innenputzarbeiten
+
+Lot description [DEU]:
+Die zu vergebenden Leistungen umfassen im Wesentlichen die fachgerechte Ausführung von ca. 690 m² Gips-Kalk-Innenputz in der Qualitätsstufe Q3 im Innenbereich inklusive aller erforderlichen Putzprofile, Anputzleisten sowie sämtlicher vertraglicher Nebenleistungen.

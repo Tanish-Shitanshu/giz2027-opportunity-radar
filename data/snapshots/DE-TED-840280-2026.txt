@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 840280-2026
+Notice type: can-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Installation von Einbauküchen – Neubau Kinderhaus Hohenlinden - Küchentechnik
+Notice title [ENG]: Germany – Installation of fitted kitchens – Neubau Kinderhaus Hohenlinden - Küchentechnik
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Küchentechnik
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: Handschuch Haus der Gastronomie GmbH
+CPV: 45421151, 39314000
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 171021 EUR
+Result value: 171021 EUR
+Procedure identifier: 59a542da-dd0d-4892-a6e1-f8fef9faaa98
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in vorgefertigter Holzbauweise auf Stahlbeton-Bodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Für den Neubau des Kinderhauses ist die Ausstattung und Einrichtung einer modernen Großküche für die kalte und warme Küche vorgesehen. Die Küche ist funktional, hygienisch und bedarfsgerecht zu planen und auszustatten. Sie umfasst die erforderlichen Arbeits-, Lager-, Kühl- und Spülbereiche sowie die notwendigen Koch- und Zubereitungsgeräte für eine effiziente, sichere und hygienische Speisenversorgung.
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Küchentechnik
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in vorgefertigter Holzbauweise auf Stahlbeton-Bodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Für den Neubau des Kinderhauses ist die Ausstattung und Einrichtung einer modernen Großküche für die kalte und warme Küche vorgesehen. Die Küche ist funktional, hygienisch und bedarfsgerecht zu planen und auszustatten. Sie umfasst die erforderlichen Arbeits-, Lager-, Kühl- und Spülbereiche sowie die notwendigen Koch- und Zubereitungsgeräte für eine effiziente, sichere und hygienische Speisenversorgung.

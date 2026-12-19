@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 106476-2026
+Notice type: cn-standard
+Publication date: 2026-02-13+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung Waldstadt-GS (27), Los 07 - Dacharbeiten - Neubau
+Notice title [ENG]: Germany – Construction work – Erweiterung Waldstadt-GS (27), Los 07 - Dacharbeiten - Neubau
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 07 - Dacharbeiten - Neubau
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45000000, 45260000, 45261410, 45261300
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-18+01:00
+Procedure identifier: 2d32a04a-b02d-46ac-81a5-66422ba78da9
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 07 - Dacharbeiten - Neubau
+
+Lot description [DEU]:
+Dachdeckungsarbeiten Flachdach (3 Teildächer) gesamt: - ca. 2400 m² Bitumenflachdach komplett; - ca. 170 m² Abdichtung Flüssigkunststoff; - motorgetriebene Dachlichtbänder / Lichtkuppeln RWA, Dunkelklappen; - Dachklempnerarbeiten für Dachentwässerung, Attikaabdeckungen Titanzink; - Seilsicherungssystem Flachdach. Bitumenabdichtung erdberührter Bauteile ca. 2.400 m².

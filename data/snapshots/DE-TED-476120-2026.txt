@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 476120-2026
+Notice type: cn-standard
+Publication date: 2026-07-10+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Straßenmeisterei Erndtebrück, Neubau Straßenmeisterei, Erd- u. Betonarbeiten
+Notice title [ENG]: Germany – Construction work – Straßenmeisterei Erndtebrück, Neubau Straßenmeisterei, Erd- u. Betonarbeiten
+Procedure title [DEU]: Straßenmeisterei Erndtebrück, Neubau Straßenmeisterei, Erd- u. Betonarbeiten
+Buyer [DEU]: Betriebssitz Gelsenkirchen
+CPV: 45000000
+Place of performance (NUTS): DEA5A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-10+02:00
+Procedure identifier: a0c5b86b-db35-4e22-89fa-a0e726e207f6
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Betonarbeiten
+Lot title [DEU]: Straßenmeisterei Erndtebrück, Neubau Straßenmeisterei, Erd- u. Betonarbeiten
+
+Lot description [DEU]:
+Das Land Nordrhein-Westfalen, vertreten durch den Landesbetrieb Straßenbau NRW, plant den Neubau der Straßenmeisterei Erndtebrück. Die im Leistungsverzeichnis ausgeschriebenen Arbeiten enthalten folgende Hauptleistungen: KG 300 Leistungen Kompakthalle: - Schottertragschicht, Geotextil, Ortbeton Sauberkeitsschicht 4420 m2 - Ortbeton Einzelfundamente ca. 125 m3 - Ortbeton Streifenfundamente ca. 170 m3 - Ortbeton aufgehende Bauteile ca. 270 m3 - Ortbeton Stützen 10 m3 - Ortbeton horizontale Bauteile ca. 1315 m3 - Entsprechende Schalung in m2 zu den Ortbetonmassen - Bewehrungsstahl ca. 194 t - Abdichtungsarbeiten ca. 930 m2 - Mauerwerk D20-24cm ca. 575 m2 Streuguthalle: - Ortbeton Sauberkeitsschichten ca. 865 m2 - Ortbeton Streifenfundamente ca. 240 m3 - Ortbeton horizontale Bauteile ca. 210 m3 - Davon 37 m3 im Gefälle - Ortbeton aufgehende Bauteile ca. 80 m3 - Ortbeton Stützen 55 m3 - Entsprechende Schalung in m2 zu den Ortbetonmassen - Bewehrungsstahl ca. 87 t KG 400 Leistungen - Erdungsanlagen - Grundleitungen

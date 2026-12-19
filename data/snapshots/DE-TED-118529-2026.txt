@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 118529-2026
+Notice type: can-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Landkreis Freising
+Winner [DEU]: Porr GmbH & Co. KGaA - Hochbau
+CPV: 45223220, 45262310, 45262311, 45262300, 45212225, 45214310, 45422000, 45262670
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Total value: 20271313.17 EUR
+Result value: 20271313.17 EUR
+Procedure identifier: 14c2d289-9a12-4140-bad1-0e17273d3d40
+Official language: DEU
+
+Procedure description [DEU]:
+BGF R + BGF S = 34.422,96 m2, BRI R + BRI S = 169.844,28 m3, Stahlbeton Gründung ca. 3.400m3, Stahlbeton Wände/Stützen ca. 5.030m3, Stahlbeton Decken/Unterzüge ca. 8.760m3, Stahlbeton Ortbeton-Treppen ca. 450m3, Betonfertigteil-Treppen 34 St., Stahlverbundträger Schule ca. 520 St., Holz-Beton-Verbunddecken ca. 11.900m2, Stahlfachwerkträger Sporthalle je ca. lxh=33x11,8m 5 St., Stahlverbundträger Sporthalle je ca. l=30,8m 5 St., Mauerarbeiten ca. 470m2, Dämmarbeiten ca. 5.300m2, Abdichtungsarbeiten ca. 3.000m2, Elektroeinlegearbeiten ca. 5.400m, Blitzschutz- und Erdungsarbeiten ca. 14.700m, Grundleitungen ca. 1.000m, Rigolen 3 St.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+BGF R + BGF S = 34.422,96 m2, BRI R + BRI S = 169.844,28 m3, Stahlbeton Gründung ca. 3.400m3, Stahlbeton Wände/Stützen ca. 5.030m3, Stahlbeton Decken/Unterzüge ca. 8.760m3, Stahlbeton Ortbeton-Treppen ca. 450m3, Betonfertigteil-Treppen 34 St., Stahlverbundträger Schule ca. 520 St., Holz-Beton-Verbunddecken ca. 11.900m2, Stahlfachwerkträger Sporthalle je ca. lxh=33x11,8m 5 St., Stahlverbundträger Sporthalle je ca. l=30,8m 5 St., Mauerarbeiten ca. 470m2, Dämmarbeiten ca. 5.300m2, Abdichtungsarbeiten ca. 3.000m2, Elektroeinlegearbeiten ca. 5.400m, Blitzschutz- und Erdungsarbeiten ca. 14.700m, Grundleitungen ca. 1.000m, Rigolen 3 St.

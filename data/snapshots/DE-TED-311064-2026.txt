@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 311064-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bau von Grundschulen – Rohbauarbeiten, Baustelleneinrichtung
+Notice title [ENG]: Germany – Primary school construction work – Rohbauarbeiten, Baustelleneinrichtung
+Procedure title [DEU]: Rohbauarbeiten, Baustelleneinrichtung
+Buyer [DEU]: Landkreis Kassel - Der Kreisausschuss -
+CPV: 45214210, 45223220, 45262300, 45262310, 45262311, 45112200, 45112420
+Place of performance (NUTS): DE734
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: 4794fb84-b0e3-48f8-ad94-6e356c0feddc
+Official language: DEU
+
+Procedure description [DEU]:
+- 5.600m³ Boden lösen und entsorgen - 1500m² Ortbeton Bodenplatte herstellen, WU-Beton, Versatz in der Bodenplatte - 260m³ Ortbeton Wände herstellen - 130 m² Fertigteildecken herstellen
+Lot title [DEU]: Rohbauarbeiten, Baustelleneinrichtung
+
+Lot description [DEU]:
+- 5.600m³ Boden lösen und entsorgen - 1500m² Ortbeton Bodenplatte herstellen, WU-Beton, Versatz in der Bodenplatte - 260m³ Ortbeton Wände herstellen - 130 m² Fertigteildecken herstellen

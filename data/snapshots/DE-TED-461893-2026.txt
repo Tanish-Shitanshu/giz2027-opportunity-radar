@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 461893-2026
+Notice type: can-standard
+Publication date: 2026-07-06+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Tischlerarbeiten - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Carpentry installation work – Tischlerarbeiten - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Tischlerarbeiten - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+Winner [DEU]: Kuhmann Innenausbau
+CPV: 45422000
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Total value: 292053.23 EUR
+Result value: 292053.23 EUR
+Procedure identifier: 3a86a344-5373-4fe9-b75b-be142b70d707
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Tischlerarbeiten - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer sind die Klassenräume und OGS-Räume mit Einbauschränken in verschiedenen Ausführungen zu liefern und einzubauen. Für das Sekretariat und die Mensa sind Tresen in verschiedenen Ausführungen zu liefern und einzubauen. Weiterhin sind die Clusterbereiche und Umkleiden des Sportgebäudes mit Garderobenbänken, bzw. Ablagebänken und Garderobenhaken in verschiedenen Ausstattungen auszustatten. Die genannten Bauteile kommen in größerer Stückzahl vor, jedoch sind planmäßige Abweichungen z.B. durch Maßabweichungen bauseitiger Ausführungen sowie auch die spiegelbildlichen Ausführungen zu beachten. Zusätzlich sind durch den Auftragnehmer Wand- und Deckenbekleidungen in verschiedenen Ausführungen sowie Parkettarbeiten in kleinerem Umfang auf Treppenpodesten und Treppenläufen auszuführen.

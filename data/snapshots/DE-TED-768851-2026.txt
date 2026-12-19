@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 768851-2026
+Notice type: can-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – LUD - Neubau Rettungswache inkl. SZ - Gerüstbauarbeiten
+Notice title [ENG]: Germany – Scaffolding work – LUD - Neubau Rettungswache inkl. SZ - Gerüstbauarbeiten
+Procedure title [DEU]: LUD - Neubau Rettungswache inkl. SZ - Gerüstbauarbeiten
+Buyer [DEU]: BG Kliniken Ludwigshafen und Tübingen gGmbH
+Winner [DEU]: GSB Gerüstbau GmbH
+CPV: 45262100, 45262120, 45262110
+Place of performance (NUTS): DEB34
+Procedure type: open
+Contract nature: works
+Total value: 110049.78 EUR
+Result value: 110049.78 EUR
+Procedure identifier: 9797ebf9-cdce-46ac-b0e5-e10474c46b1d
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bauvorhaben umfasst den Neubau eines Gebäudes auf dem Gelände der BG Klinik Ludwigshafen. Der Neubau umfasst eine Physiotherapie-Akademie, den Hörsaal, die Erweiterung des Skills- und Simulationszentrums sowie des Ausbildungszentrums und eine Rettungswache.
+Lot title [DEU]: LUD - Neubau Rettungswache inkl. SZ - Gerüstbauarbeiten
+
+Lot description [DEU]:
+Der Neubau wird als Konstruktion mit tragenden Stahlbetonelementen (Wände, Stützen, Unterzüge, Stahlbeton- und Spannbetondecken) mit einer WU-Teilunterkellerung, sowie mit Außenfassadenelementen aus Aluminiumtafeln ausgeführt. Die Gerüste sind für die Ausführung von Fenster- und WDVS- Arbeiten sowie zur Montage der vorgehängten hinterlüfteten Fassade vorgesehen.

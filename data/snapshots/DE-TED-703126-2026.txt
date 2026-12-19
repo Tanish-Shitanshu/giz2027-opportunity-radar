@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 703126-2026
+Notice type: can-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Wilhelma - Neubau Elefantenwelt Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Wilhelma - Neubau Elefantenwelt Rohbauarbeiten
+Procedure title [DEU]: Wilhelma - Neubau Elefantenwelt Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Stuttgart
+Winner [DEU]: Ed. Züblin AG
+CPV: 45223220
+Place of performance (NUTS): DE111
+Procedure type: restricted
+Contract nature: works
+Total value: 8879795.55 EUR
+Result value: 8879795.55 EUR
+Estimated value: 11900000 EUR
+Procedure identifier: 3ef9fb30-383e-4ebc-9546-57758385a760
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind die Rohbauarbeiten für die Neue Elefantenwelt der Wilhelma Stuttgart, bestehend aus Elefantenhaus mit Stallungen für bis zu 14 Elefanten, Restaurant mit Teilunterkellerung, Eingangsgebäude mit Kasse und Shop sowie einer Regenwasserzisterne. Den Schwerpunkt bilden die Beton- und Stahlbetonarbeiten mit rund 860 t Betonstabstahl B500A, davon etwa 301 t in den Bodenplatten, 250 t in den Decken und 305 t in den Wänden. Technisch besonders anspruchsvoll ist der oval geformte, doppelt gekrümmte Stahlbeton-Ringgurt (Längsachse ca. 68 m, Querachse ca. 49 m) aus 295 m³ Ortbeton in Sichtbetonqualität SB3, der das stützenfreie Holz-Hallendach aufnimmt. Den zweiten technischen Schwerpunkt bildet die rund 1.605 m² große Kratzbeton-Vorsatzfassade mit Höhen bis 8 m - ein durchgefärbter Sichtbeton mit Naturstein-Schalungseinlagen, der vor dem vollständigen Aushärten ausgeschalt und in Abschnitten von 20-30 m² mechanisch abgekratzt wird. Hinzu kommen umfangreiche Grundleitungen mit rund 590 m erdverlegten Regenwasser- und 1.260 m Schmutzwasserleitungen sowie Trink- und Mischwasserleitungen einschließlich Schächten, Pumpen und Kontrollbauwerken. Für den Blitzschutz sind insgesamt rund 1.890 m Ringerder aus nichtrostendem Stahl (1.4571) einzulegen. Die Außenanlagen umfassen zudem Pflanz- und Futterinseln aus Stahlbeton, Wasserbecken in WU-Bauweise sowie Elektroinstallationen mit etwa 1.860 m Trassenwarnband. Die Baustelle liegt im Heilquellenschutzgebiet Stuttgart-Bad Cannstatt/Berg unter Auflagen aus Denkmalschutz, FFH-Vorprüfung und Artenschutz (Mauereidechse).

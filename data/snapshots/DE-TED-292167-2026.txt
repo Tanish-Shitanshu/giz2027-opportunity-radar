@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 292167-2026
+Notice type: cn-standard
+Publication date: 2026-04-29+02:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Neubau Kommunikationsnetz All-IP, TrÜbPl Altengrabow, Möckern
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – Neubau Kommunikationsnetz All-IP, TrÜbPl Altengrabow, Möckern
+Procedure title [DEU]: Neubau Kommunikationsnetz All-IP, TrÜbPl Altengrabow, Möckern
+Buyer [DEU]: Amt für Immobilien- und Baumanagement Magdeburg (AIB Magdeburg)
+CPV: 45221250, 45233120, 45311000
+Place of performance (NUTS): DEE06
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: 06b5abdf-7647-46d9-b74e-0e9e773b5d08
+Official language: DEU
+
+Procedure description [DEU]:
+siehe Los 1 und Los 2
+Lot title [DEU]: Tief- und Straßenbau Stationen - Neubau Kommunikationsnetz All-IP, TrÜbPl Altengrabow, Möckern (MBB-2026-0177)
+Lot title [DEU]: Elektroanlagen Bestandsgebäude - Neubau Kommunikationsnetz All-IP, TrÜbPl Altengrabow, Möckern (MBB-2026-0178)
+
+Lot description [DEU]:
+ca. 2500 m3 Oberbodenabtrag, ausheben und seitlich lagern ca. 740 m Entwässerung/Muldenversickerung herstellen ca. 1035 m3 Temporäre Baustraße ca. 780 m3 Straße aus Schotter herstellen ca. 3350 m3 Herstellung/Aushub Baugruben ca. 1800 m2 Planum Baugrube/ Gründungssohle ca. 1225 m3 Herstellung Unterbau RStO 12 Bk0,3 ca. 970 m2 Betonpflastersteine 20x 10x8 cm, grau, inkl. Bettung ca. 450 m Tiefbord Beton l00x30x8 cm, inkl. Fundament C 12/15 ca. 1375 m Kabelschutzrohr DN 150 PVC, inkl. Verlegung ca. 5000 m2 Abbruch Flächen aus Stahlbeton einschl. Unterbau ca. 5200 to Materialentsorgung ca. 6950 m2 Rasen/Ansaat herstellen 10 Stück Mobile Videoüberwachungsanlage, inkl. Vorhaltung ca. 1240 m Mobile Absperrzäune
+
+Lot description [DEU]:
+3 Stück Einzelstandverteiler 4 Stück 19"-Netzwerk-Rack, 42 HE 7 StUck Split-Klimaanlage, Mono-Split, 3,5 kW ca. 140 m Kältemittelleitungen ca. 13500 m Installationsleitung NYM-J 3x2,5 mm2 ca. 1000 m Installationsleitung NYM-J 3 x4 mm2 ca. 540 m Kabel NYCWY 4x 16 mm2 ca. 1750 m Elektroinstallationskanal ca. 1000 m Kabelrinne Stahl bandverzinkt ca. 450 m Elektroinstallationsrohr 680 Stück Einbaudosen 240 Stück Wanddurchbrüche und Deckendurchbrüche, inkl. Brandverschluss 50 Stück Brandschutzabschottungen ca. 11500 m Datenkabel Kat. 7A, geschirmt, 4x2xA WG23, halogenfrei 120 Stück RJ45-Anschlussdose, AP, 2-fach, Kat. 6A 512 Stück Datenkabel auflegen inkl. Messung und Protokoll

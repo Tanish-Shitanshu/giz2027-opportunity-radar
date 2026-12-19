@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 141457-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VE19_Putzarbeiten_Generalsanierung Grundschule Rain
+Notice title [ENG]: Germany – Construction work – VE19_Putzarbeiten_Generalsanierung Grundschule Rain
+Procedure title [DEU]: VE19_Putzarbeiten_Generalsanierung Grundschule Rain
+Buyer [DEU]: Stadt Rain für Schulverband Rain (Grundschule)
+CPV: 45000000, 45410000
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-31+02:00
+Procedure identifier: 144c7496-b390-42d6-9cdf-691a0ffa45a4
+Official language: DEU
+
+Procedure description [DEU]:
+VE19 Putzarbeiten
+Lot title [DEU]: VE19_Putzarbeiten_Generalsanierung Grundschule Rain
+
+Lot description [DEU]:
+Innenputzarbeiten Kalk-Zementleichtputz auf Stahlbeton und Mauerwerkswänden mit Kalkglätte Q3 ca. 4100 m2 Kalk-Zementputz auf Stahlbetonwänden ca. 91 m2 Kalk-Zementputz auf Mauerwerk

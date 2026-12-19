@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 206860-2026
+Notice type: cn-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Holzbauarbeiten einschl. Fassade, Mittelpunktgrundschule Hungen
+Notice title [ENG]: Germany – Woodwork – Holzbauarbeiten einschl. Fassade, Mittelpunktgrundschule Hungen
+Procedure title [DEU]: Holzbauarbeiten einschl. Fassade, Mittelpunktgrundschule Hungen
+Buyer [DEU]: Landkreis Gießen - Der Kreisausschuss -
+CPV: 45422100, 45443000
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-24+02:00
+Procedure identifier: b4ddcd9c-b6bd-4c7b-9c7c-7b14a3e8a92f
+Official language: DEU
+
+Procedure description [DEU]:
+Holzbauarbeiten einschl. Fassade, Mittelpunktgrundschule Hungen
+Lot title [DEU]: Holzbauarbeiten einschl. Fassade, Mittelpunktgrundschule Hungen
+
+Lot description [DEU]:
+An der Mittelpunktgrundschule in Hungen soll der Raumbedarf durch eine Erweiterung gedeckt werden. Der zwei geschossige Neubau wird in Holzbauweise errichtet. Die Konstruktion besteht aus Holzständerwänden und Brettsperrholzdecken. Die innere Tragstruktur ist als Skelettbau mit wenigen Stahlstützen und darüberliegenden Holzträgern geplant. Die Außenverkleidung ist mit einer vorgehängten grau lasierten Holzverkleidung vorgesehen. Außerdem soll durch Umstrukturierungen im Bestand ein adäquater Küchen- und Mensabereich geschaffen werden (2.BA). Durch acht neue Klassenräume, eine Bibliothek, Büro- und Differenzierungsräume soll der Raumbedarf gedeckt werden. Im Rahmen der Holzbauarbeiten einschl. Fassade sollen u.a. folgende Leisungen inkl. Nebenleistungen angeboten werden: - 14 m3 - Kantholz, KVH - NSi - 5,5 m3 - Brettschichtholz-Träger 160 / 260 - 8,5 m3 - BauBuche-Träger 160/320 mm - 290 m2 - Beplankung OSB/1, 18 mm - 720 m3 - Holzrahmenkonstruktion, Dämmung - 450 m2 - Beplankung mit Holzfaserdämmplatten, 140 mm - 560 m - Stoß- und Anschlussverklebung, innen - 16 Stk - Stahlstützen - 990 m2 - CLT-Deckenelemente, - 70 m2 - Attikaausbildung 160 mm, Nichtsichtausführung - 1 Stk - Vordachkonstruktion - 90 m2 - Ergänzung Holzfaser Dämmelement D=140 mm - 450 m2 - Schalung, Brett strukturrau

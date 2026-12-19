@@ -1,0 +1,34 @@
+Source: World Bank procurement notices
+Notice: OP00485591
+Notice type: Contract Award
+Notice date: 04-Dec-2026
+Country: India
+Project: P168633 - Kerala Solid Waste Management Project
+Bid reference: IN-ULB PGT PAL-536455-CW-RFQ
+Bid description: Upgradation of MCF cum RRF of Palakkad municipality - Installation of weigh bridge
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P168633-Kerala Solid Waste Management Project
+Loan/Credit/TF Info:IBRD-P4960
+Bid/Contract Reference No:IN-ULB PGT PAL-536455-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Construction of Weigh bridge at ward 27 of trenching ground SITC of 40 MT Electronics weigh bridge in Palakkad Municipality.-General Electric Work
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/10/03
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+TRANSWORLD SCALES SERVICES (1130475)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 633778.00
+Evaluated Bid Price
+INR 633778.00
+Signed Contract price
+INR 633778.00

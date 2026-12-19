@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00423871
+Notice type: Contract Award
+Notice date: 31-Jan-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KANGRA-506522-CW-RFQ
+Bid description: construction of roof rain water harvesting structures in the project GP's of Kangra Distt.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P165129-Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal Pradesh
+Loan/Credit/TF Info:IBRD-90410
+Bid/Contract Reference No:IN-DPO, KANGRA-506522-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:C/o Rcc water storage tank(RRWHS) at Dadasiba near the landholder of Sh. Ranjeet Parmar S/O. Sh. Mehar Singh ward no.1 GP. Dadasiba in APO-Dehra under DPO IDP Division KaDR-15/ Sect. Str/ 2025-26
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/11/26
+Duration of Contract
+90 Day(s)
+Awarded Bidder(s):
+ASHNA VENTURES (OPC) PVT. LTD. (907906)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 294236.00
+Evaluated Bid Price
+INR 294236.00
+Signed Contract price
+INR 295860.00
+[REDACTED]

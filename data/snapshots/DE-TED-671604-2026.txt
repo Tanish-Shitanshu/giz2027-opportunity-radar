@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 671604-2026
+Notice type: can-standard
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Bauliche Anlagen – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural works – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Stadtwerke Verkehrsgesellschaft Frankfurt am Main mbH (VGF)
+Winner [DEU]: ZECH Bau SE NL Frankfurt
+CPV: 45223200, 45223220
+Place of performance (NUTS): DE712
+Procedure type: open
+Contract nature: works
+Total value: 2776123.21 EUR
+Result value: 2776123.21 EUR
+Procedure identifier: ff6aa63c-0751-4e73-835a-3fcc6bbf83ff
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadtwerke Verkehrsgesellschaft Frankfurt am Main (VGF) plant eine Hallenerweiterung der Straßenbahnzentralwerkstatt (STZW). Das bestehende Objekt ist eine 9m hohe Halle mit einer Grundfläche von ca. 120,00 x 220,00 m. Südwestlich der Bestandshalle neben Gleis 25 (Achse A') soll eine Erweiterung errichtet werden. Die Hallenerweiterung ist von OK Gelände bis OK Attika ebenfalls ca. 9,00 m hoch und erstreckt sich über eine Länge von ca. 118,50 m. Die Erweiterung ist ungefähr 25,00 m zum Bestand in Richtung Westen vorgelagert. In diesem Bereich schließt sich nördlich eine Verlängerung der Halle am Gleis 25 an. Im östlichen Bereich eingleisigen Bereich ist die Halle ca. 9,25 m breit. Im westlichen Bereich inklusive der Verlängerung im Gleis 25 ca. 18,00 m breit. Im Bereich des Gleis 26 wird über einen Großteil der Halle eine Grube vorgesehen. Ungefähr in Hallenmitte wird die Halle unterkellert als Zugang zur Wartungsgrube und als zusätzliche Lagerfläche. Diverse Abbrucharbeiten (Pflaster, Fensterbänder, Tor etc.) Kampfmittelsondierung für Bohrpfähle. Weiße Wanne Keller und Wartungsgruben Ca. 55 t Stahlträger Bohrträgerverbau Ca. 450 m2 Holz- und Spritzbetonausfachung Verbau Ca. 350 m Bohrpfähle DN 75 cm, aufgelöste Bohrpfahlwand Ca. 210 m2 Spritzbetonausfachung Bohrpfahlwand Ca. 420 m Mikropfähle Ca. 3350 m3 Erdaushub Ca. 1450 m3 Verfüllen Arbeitsräume Ca. 1500 m3 Sauberkeitsschicht Ca. 33 St. Köcherfundamente Ca. 1830 m3 Perimeterdämmung Boden und Wand Ca. 430 m3 Ortbeton Bodenplatten Ca. 120 m3 Ortbeton Keller und Wartungsgruben Ca. 30 m3 Ortbeton Kellerdecke Ca. 710 m2 Verbundestrich (Schnellestrich) Ca. 26 St. Frostschürze Stb-Fertigteile, L bis 5,00 m Ca. 51 St. Stützen StB-Fertigteile, Köcher/Pendel, L bis 10,50 m Ca. 30 St. Unterzüge Dach StB-Fertigteile, L bis 8,50 m Ca. 1250 m2 Spannbeton-Hohlplattendecken Ca. 270 m2 Doppelwandelemente Halbfertigteile Ca. 770 m2 Porenbetondielen Fassade, liegend
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Die Stadtwerke Verkehrsgesellschaft Frankfurt am Main (VGF) plant eine Hallenerweiterung der Straßenbahnzentralwerkstatt (STZW). Das bestehende Objekt ist eine 9m hohe Halle mit einer Grundfläche von ca. 120,00 x 220,00 m. Südwestlich der Bestandshalle neben Gleis 25 (Achse A') soll eine Erweiterung errichtet werden. Die Hallenerweiterung ist von OK Gelände bis OK Attika ebenfalls ca. 9,00 m hoch und erstreckt sich über eine Länge von ca. 118,50 m. Die Erweiterung ist ungefähr 25,00 m zum Bestand in Richtung Westen vorgelagert. In diesem Bereich schließt sich nördlich eine Verlängerung der Halle am Gleis 25 an. Im östlichen Bereich eingleisigen Bereich ist die Halle ca. 9,25 m breit. Im westlichen Bereich inklusive der Verlängerung im Gleis 25 ca. 18,00 m breit. Im Bereich des Gleis 26 wird über einen Großteil der Halle eine Grube vorgesehen. Ungefähr in Hallenmitte wird die Halle unterkellert als Zugang zur Wartungsgrube und als zusätzliche Lagerfläche. Diverse Abbrucharbeiten (Pflaster, Fensterbänder, Tor etc.) Kampfmittelsondierung für Bohrpfähle. Weiße Wanne Keller und Wartungsgruben Ca. 55 t Stahlträger Bohrträgerverbau Ca. 450 m2 Holz- und Spritzbetonausfachung Verbau Ca. 350 m Bohrpfähle DN 75 cm, aufgelöste Bohrpfahlwand Ca. 210 m2 Spritzbetonausfachung Bohrpfahlwand Ca. 420 m Mikropfähle Ca. 3350 m3 Erdaushub Ca. 1450 m3 Verfüllen Arbeitsräume Ca. 1500 m3 Sauberkeitsschicht Ca. 33 St. Köcherfundamente Ca. 1830 m3 Perimeterdämmung Boden und Wand Ca. 430 m3 Ortbeton Bodenplatten Ca. 120 m3 Ortbeton Keller und Wartungsgruben Ca. 30 m3 Ortbeton Kellerdecke Ca. 710 m2 Verbundestrich (Schnellestrich) Ca. 26 St. Frostschürze Stb-Fertigteile, L bis 5,00 m Ca. 51 St. Stützen StB-Fertigteile, Köcher/Pendel, L bis 10,50 m Ca. 30 St. Unterzüge Dach StB-Fertigteile, L bis 8,50 m Ca. 1250 m2 Spannbeton-Hohlplattendecken Ca. 270 m2 Doppelwandelemente Halbfertigteile Ca. 770 m2 Porenbetondielen Fassade, liegend

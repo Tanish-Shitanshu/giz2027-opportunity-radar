@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 157655-2026
+Notice type: cn-standard
+Publication date: 2026-03-06+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Ersatzneubau Laufhalle OSP Robert-Koch-Straße, Manfred-Stern-Straße 7, 06110 Halle (Saale) - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Ersatzneubau Laufhalle OSP Robert-Koch-Straße, Manfred-Stern-Straße 7, 06110 Halle (Saale) - Rohbauarbeiten
+Procedure title [DEU]: Ersatzneubau Laufhalle OSP Robert-Koch-Straße, Manfred-Stern-Straße 7, 06110 Halle (Saale) - Rohbauarbeiten
+Buyer [DEU]: Stadt Halle (Saale), Fachbereich Recht, Team Vergabe Bauleistungen/Bauplanungen
+CPV: 45223220
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-07+02:00
+Procedure identifier: 21b2164b-81dd-4f53-b9b4-94b930936806
+Official language: DEU
+
+Procedure description [DEU]:
+Los 06 - Rohbauarbeiten
+Lot title [DEU]: Ersatzneubau Laufhalle OSP Robert-Koch-Straße, Manfred-Stern-Straße 7, 06110 Halle (Saale) - Rohbauarbeiten
+
+Lot description [DEU]:
+- ca. 2.300 m³ Bodenaushub Baugrube, ohne Entsorgung - ca. 450 m³ Verfüllen von Arbeitsräumen - ca. 1.800 m³ Tragschicht unter Bodenplatten - ca. 550 m² Schalung von Block- und Streifenfundamente - ca. 600 m³ Stahlbeton für Block- und Streifenfundamente - ca. 450 m² Schalung und Stahlbeton für Wände D=25 cm - ca. 300 m² Schalung und Stahlbeton für Decken D=25 cm - ca. 2.050 m² Bodenplatte aus Stahlbeton D=20 cm - ca. 12 m Aufzugsschacht aus Stahlbeton - ca. 40 Stück Stahlbetonfertigteilstützen, Einzellängen bis 10 m - ca. 2.400 m² Stahlbetonfertigteilwandplatten aus Vollbeton D=20 cm - ca. 33 Stück Spannbetonbinder, Einzellänge bis ca. 14,50 m - ca. 2.800 m² Spannbeton-Fertigdecken, Stützweite ca. 7,50 m - ca. 6 Stück Stahlbetonfertigteiltreppen

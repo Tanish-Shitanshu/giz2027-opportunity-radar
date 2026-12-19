@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882845-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung Schloss Hardenberg Herrenhaus Brandschaden - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Sanierung Schloss Hardenberg Herrenhaus Brandschaden - Rohbauarbeiten
+Procedure title [DEU]: Sanierung Schloss Hardenberg Herrenhaus Brandschaden - Rohbauarbeiten
+Buyer [DEU]: Stadt Velbert, Der Bürgermeister - Fachbereich 7 Immobilienservice
+CPV: 45223220
+Place of performance (NUTS): DEA1C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: f8fa4098-c541-4b70-91f1-4f569f124d71
+Official language: DEU
+
+Procedure description [DEU]:
+Hauptsächlich umfasst die Ausschreibung die Wiederherstellung der Rückbauarbeiten nach einem Brandereignis. Zusätzlich kommt noch der Rückbau von Treppenpodesten, Decken und Stahlträgern hinzu. Im Anschluss sollen Profilstahl-Konstruktionen und StB-Deckenergänzungen eingebaut und beschädigtes Mauerwerk repariert werden. Hinzu kommen ca. 170m² Porenbetonwände und ca. 25 m³ Stahlbetonrähme. Ausführungsbeginn innerhalb von 12 Werktagen nach Zugang der Aufforderung durch den Auftraggeber (S 5 Absatz 2 Satz 2 VOB/B). Die Aufforderung wird Ihnen voraussichtlich bis zum 17.03.2027 zugehen; Ihr Auskunftsrecht gemäß S 5 Absatz 2 Satz 1 VOB/B bleibt hiervon unberührt. Ausführungsende innerhalb von 63 Werktagen nach vorstehender Frist für den Ausführungsbeginn.
+Lot title [DEU]: Sanierung Schloss Hardenberg Herrenhaus Brandschaden - Rohbauarbeiten
+
+Lot description [DEU]:
+Hauptsächlich umfasst die Ausschreibung die Wiederherstellung der Rückbauarbeiten nach einem Brandereignis. Zusätzlich kommt noch der Rückbau von Treppenpodesten, Decken und Stahlträgern hinzu. Im Anschluss sollen Profilstahl-Konstruktionen und StB-Deckenergänzungen eingebaut und beschädigtes Mauerwerk repariert werden. Hinzu kommen ca. 170m² Porenbetonwände und ca. 25 m³ Stahlbetonrähme. Ausführungsbeginn innerhalb von 12 Werktagen nach Zugang der Aufforderung durch den Auftraggeber (S 5 Absatz 2 Satz 2 VOB/B). Die Aufforderung wird Ihnen voraussichtlich bis zum 17.03.2027 zugehen; Ihr Auskunftsrecht gemäß S 5 Absatz 2 Satz 1 VOB/B bleibt hiervon unberührt. Ausführungsende innerhalb von 63 Werktagen nach vorstehender Frist für den Ausführungsbeginn.

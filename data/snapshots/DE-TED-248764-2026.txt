@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 248764-2026
+Notice type: can-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – 25E0319 (LBB NL KO) Schloß Koblenz - Gesamtsanierung der KFSKO
+Notice title [ENG]: Germany – Carpentry installation work – 25E0319 (LBB NL KO) Schloß Koblenz - Gesamtsanierung der KFSKO
+Procedure title [DEU]: 25E0319 (LBB NL KO) Schloß Koblenz - Gesamtsanierung der KFSKO
+Buyer [DEU]: LBB Niederlassung Koblenz
+Winner [DEU]: Lambrecht GmbH
+CPV: 45422000, 45422100, 45111100
+Place of performance (NUTS): DEB11
+Procedure type: open
+Contract nature: works
+Total value: 1000535.4 EUR
+Result value: 1000535.4 EUR
+Procedure identifier: 100dc4bd-be25-4eb8-80f4-ea38416a66dd
+Official language: DEU
+
+Procedure description [DEU]:
+25E0319 (LBB NL KO) Schloß Koblenz - Gesamtsanierung der KFSKO
+Lot title [DEU]: 25E0319 (LBB NL KO) Schloß Koblenz - Gesamtsanierung der KFSKO
+
+Lot description [DEU]:
+Es handelt sich um Zimmermannsarbeiten am Dachstuhl des Südzirkels des Schloss Koblenz. Dabei soll auch der vorhandene Naturschiefer, sowie die Dachabdichtung zurückgebaut werden. Die Schalung wird komplett erneuert und die Knotenpunkte der Binderkonstruktion werden nach statischen Vorgaben ertüchtigt. Die Zimmermannarbeiten teilen sich auf in 2 Bauabschnitte: Im ersten Abschnitt ist die Herstellung von Einbringöffnungen in Form von Gauben in allen 3 Gebäudeteilen (Nord-, Südzirkel und Hauptgebäude) gefordert. Im zweiten Bauabschnitt folgen die eigentlichen Zimmermannarbeiten: Statische Ertüchtigung, Rückbau und Schalungsarbeiten.

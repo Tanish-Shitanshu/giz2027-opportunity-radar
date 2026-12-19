@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 724871-2026
+Notice type: cn-standard
+Publication date: 2026-10-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Rohrleitungen – Lieferung und Montage von GFK-Rohrleitungen (DN 2000 / 2200) - Projekt Flusswärmepumpe 3 Mannheim
+Notice title [ENG]: Germany – General construction work for pipelines – Lieferung und Montage von GFK-Rohrleitungen (DN 2000 / 2200) - Projekt Flusswärmepumpe 3 Mannheim
+Procedure title [DEU]: Lieferung und Montage von GFK-Rohrleitungen (DN 2000 / 2200) - Projekt Flusswärmepumpe 3 Mannheim
+Buyer [DEU]: MVV Flusswärme GmbH
+CPV: 45231100, 45231300
+Place of performance (NUTS): DE126
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: d9fe41b6-fe96-4ee7-b2d1-1665e185eeb4
+Official language: DEU
+
+Procedure description [DEU]:
+Die MVV Flusswärme GmbH (Tochterunternehmen der MVV Energie AG) (MVV) plant am Standort der Großkraftwerk Mannheim AG (GKM) in Mannheim-Neckarau die Errichtung und den Betrieb einer Flusswasser-Wärmepumpenanlage (WPA3) mit einer Heizleistung von bis zu 120 MWth. Dabei wird der Rhein als Wärmequelle über die bestehende Kühlwasserinfrastruktur des GKM und neu zu verlegende GFK-Rohrleitungen (DN 2000 / 2200) an die Wärmepumpenanlage angebunden. Die Ausschreibung umfasst die Planung, Lieferung und betriebsfertige Montage von GFK-Rohrleitungen sowie die dazugehörigen Tiefbauarbeiten. Zu den Planungsaufgaben zählen unter anderem Rohrleitungsberechnungen, Isometrien, Rohrstatiken, Kollisionsprüfungen sowie die Erstellung von Abnahmeprotokollen und Fertigungsunterlagen. Der Leistungsumfang beinhaltet die Installation von DN 2000- und DN 2200-GFK-Rohrleitungen, die Errichtung eines Kraftschlussbeckens im Rohrleitungsverlauf, den temporären Rückbau und Neubau bestehender Entwässerungsleitungen DN 400 bis DN 800 aus Beton / Stahlbeton sowie Aushub-, Verfüll- und Wiederherstellungsarbeiten. Die durchzuführenden Arbeiten sind unter Berücksichtigung der betrieblichen Abläufe der GKM abschnittsweise auszuführen.
+Lot title [DEU]: Lieferung und Montage von GFK-Rohrleitungen (DN 2000 / 2200) - Projekt Flusswärmepumpe 3 Mannheim
+
+Lot description [DEU]:
+Zeitplan, s. Anhang zu Teil A

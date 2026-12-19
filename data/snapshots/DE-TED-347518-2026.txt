@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 347518-2026
+Notice type: can-standard
+Publication date: 2026-05-21+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 06: WDVS-Fassaden
+Notice title [ENG]: Germany – Facade work – Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 06: WDVS-Fassaden
+Procedure title [DEU]: Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 06: WDVS-Fassaden
+Buyer [DEU]: Stadt Großräschen
+Winner [DEU]: Nowothnick-Hollnack Bau&Sanierung
+CPV: 45443000, 45320000, 45321000
+Place of performance (NUTS): DE40B
+Procedure type: open
+Contract nature: works
+Total value: 84844.89 EUR
+Result value: 84844.89 EUR
+Procedure identifier: d8379111-c38b-48bb-aa09-409ae13d23fb
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Großräschen beabsichtigt im Rahmen des mehrteilig angelegten Strukturwandelprojekts "CAMPUS IBA-Terrassen" Großräschen im 2. Bauabschnitt Teil 2 die Errichtung einer sog. Energiewerkstatt unter Einbeziehung der zugehörigen Freiflächen und technischen Ver- und Entsorgungsanlagen am Standort Seestraße 100 in 01983 Großräschen. Die vorliegende Ausschreibung betrifft das Los 06: WDVS-Fassaden
+Lot title [DEU]: Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 06: WDVS-Fassaden
+
+Lot description [DEU]:
+- ca. 270 m2 WDVS-Fassaden inkl. Sockelausbildung (ca. 35 m2) mit gleichem Putzsystem und Endbeschichtung, flächenbündiger Anschluss im Sockelübergang, Gesamttiefe ca. 180 mm, mit mineralischem Putz auf Silikatbasis, Anstrich vom AG nach Bemusterung festzulegen Einbauort: Fassade West, sowie Fassadenbereiche Nord-West und Süd-West um die Ecke, Außenwandflächen um das tieferliegende Umkehrdach herum (Terrasse, Technik- Aufstellfläche) - ca. 290 m2 senkrechte Perimeterdämmung (160 mm) und Abdichtung (MDS/FPD) an der Außenwand West entlang der Baugrenze zum Besucherstollen - an diese wird die StB-Wand des Besucherstollens im nächsten Bauabschnitt direkt ranbetoniert - ca. 35 m2 überputzter und abgedichteter Sockelbereich für VHF-Fassade Einbauort: Fassade Ost - ca. 80 m2 senkrechte Perimeterdämmung (160 mm, ca. 50 cm tief) Einbauort: um die gesamte wärmegedämmte Gebäudehülle (Bereiche WDVS-Fassade, VHF-Fassaden, Pfosten-Riegel-Fassaden, Außentüren und bodengleiche Fenster) - ca. 80 m2 Abdichtung mit flexibler polymermodifizierter Dichtschlämme (PMBC) nach DIN 18533 W4-E und teils W1-E Einbauort: stirnseitig an Bodenplatten und an Außenwände, welche eine Dämmung erhalten Leibungsputz, Eckausbildung, Details, Anpassungen an Höhen OK Gelände und Bodenplatten - ca. 430 m2 Beschichtung und Anstrich ungedämmter Betonwände mit Abdichtung am Sockelbereich, Einbauort: Kaltbereich Süd an Trafostation (Wände Stahlbeton C25/30 aus StB-Fertigteilen) sowie Portalwände (geschalt) der Eingangsbereiche Nord und Süd) und Portaldecken

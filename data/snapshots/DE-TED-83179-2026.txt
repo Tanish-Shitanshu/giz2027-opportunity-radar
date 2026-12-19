@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 83179-2026
+Notice type: can-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Bau von Tiefgaragen – Baulich-technische Sanierung Tiefgarage Marktplatz Sindelfingen: Metallbauarbeiten - Türen und Tore
+Notice title [ENG]: Germany – Underground car park construction work – Baulich-technische Sanierung Tiefgarage Marktplatz Sindelfingen: Metallbauarbeiten - Türen und Tore
+Procedure title [DEU]: Baulich-technische Sanierung Tiefgarage Marktplatz Sindelfingen: Metallbauarbeiten - Türen und Tore
+Buyer [DEU]: Stadt Sindelfingen, Amt für Finanzen, Zentrale Vergabestelle
+Winner [DEU]: Schwarzwald Elemente GmbH
+CPV: 45223310, 45262670
+Place of performance (NUTS): DE112
+Procedure type: open
+Contract nature: works
+Total value: 356477.67 EUR
+Result value: 356477.67 EUR
+Procedure identifier: 69674959-12b3-4283-92cd-48185825c414
+Official language: DEU
+
+Procedure description [DEU]:
+Die in Ortbeton-Massivbauweise hergestellte Tiefgarage wurde in den Jahren 1981-82 in Deckelbauweise erbaut und verfügt über drei Geschosse. Im Rahmen der Sanierungsarbeiten an der Tiefgarage wurden nahezu sämtliche brandschutztechnischen Elemente, darunter Brandschutztüren und -tore, bis auf wenige Ausnahmen demontiert. Im Zuge der Wiederherstellung sind nun sämtliche dieser Bauteile durch neue zu ersetzen. Dabei kommen Brandschutztüren und -tore, sowie Rauchschürzen in verschiedenen Maßen und Ausführungen zum Einsatz, die den aktuellen Anforderungen an den baulichen Brandschutz entsprechen. Die Montage der Elemente erfolgt in Mauerwerks- oder Stahlbetonwänden. Ein Treppenhaus der Tiefgarage ist mit barrierefreien Zugängen auszustatten. Bei der Montage ist auf den Bauablauf zu achten, da einige Türen erst nach Abschluss der Beschichtungs- und Bodenbelagsarbeiten können. Zur Sicherstellung der Betriebssicherheit und Funktionalität sind darüber hinaus jährliche Inspektions- und Wartungsmaßnahmen für sämtliche Elemente geplant. Die Maßnahme wird in zwei Bauabschnitten umgesetzt. Brandschutztüren: ca. 65 Stk., Rauchschürzen: 6 Stk., Brandschutztore: 6 Stk.
+Lot title [DEU]: Baulich-technische Sanierung Tiefgarage Marktplatz Sindelfingen: Metallbauarbeiten - Türe und Tore
+
+Lot description [DEU]:
+Die in Ortbeton-Massivbauweise hergestellte Tiefgarage wurde in den Jahren 1981-82 in Deckelbauweise erbaut und verfügt über drei Geschosse. Im Rahmen der Sanierungsarbeiten an der Tiefgarage wurden nahezu sämtliche brandschutztechnischen Elemente, darunter Brandschutztüren und -tore, bis auf wenige Ausnahmen demontiert. Im Zuge der Wiederherstellung sind nun sämtliche dieser Bauteile durch neue zu ersetzen. Dabei kommen Brandschutztüren und -tore, sowie Rauchschürzen in verschiedenen Maßen und Ausführungen zum Einsatz, die den aktuellen Anforderungen an den baulichen Brandschutz entsprechen. Die Montage der Elemente erfolgt in Mauerwerks- oder Stahlbetonwänden. Ein Treppenhaus der Tiefgarage ist mit barrierefreien Zugängen auszustatten. Bei der Montage ist auf den Bauablauf zu achten, da einige Türen erst nach Abschluss der Beschichtungs- und Bodenbelagsarbeiten können. Zur Sicherstellung der Betriebssicherheit und Funktionalität sind darüber hinaus jährliche Inspektions- und Wartungsmaßnahmen für sämtliche Elemente geplant. Die Maßnahme wird in zwei Bauabschnitten umgesetzt. Brandschutztüren: ca. 65 Stk., Rauchschürzen: 6 Stk., Brandschutztore: 6 Stk.

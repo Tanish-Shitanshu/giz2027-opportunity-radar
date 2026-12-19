@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 388297-2026
+Notice type: cn-standard
+Publication date: 2026-06-05+02:00
+Notice title [DEU]: Deutschland – Bodenbelagsarbeiten – Los 27 - Bodenbelagsarbeiten - GNUE LSA: Landesschule Pforta - Sanierung Schulgebäude, 2. TM - Zentrales Schulgebäude; Teil 2, Schulstr. 12, 06628 Naumburg, OT Schulpforte (SLB-2026-0252)
+Notice title [ENG]: Germany – Floor-covering work – Los 27 - Bodenbelagsarbeiten - GNUE LSA: Landesschule Pforta - Sanierung Schulgebäude, 2. TM - Zentrales Schulgebäude; Teil 2, Schulstr. 12, 06628 Naumburg, OT Schulpforte (SLB-2026-0252)
+Procedure title [DEU]: Los 27 - Bodenbelagsarbeiten - GNUE LSA: Landesschule Pforta - Sanierung Schulgebäude, 2. TM - Zentrales Schulgebäude; Teil 2, Schulstr. 12, 06628 Naumburg, OT Schulpforte (SLB-2026-0252)
+Buyer [DEU]: Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe
+CPV: 45432130, 45214200, 45453100, 45432100
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-09+02:00
+Procedure identifier: b0c589c8-1913-411f-b51e-0794f2546d31
+Official language: DEU
+
+Procedure description [DEU]:
+Los 27 - Bodenbelagsarbeiten
+Lot title [DEU]: Los 27 - Bodenbelagsarbeiten - GNUE LSA: Landesschule Pforta - Sanierung Schulgebäude; 2. TM - Zentrales Schulgebäude; Teil 2, Schulstr. 12, 06628 Naumburg, OT Schulpforte (SLB-2026-0252)
+
+Lot description [DEU]:
+Los 27 - Bodenbelagsarbeiten: Bodenbelagsarbeiten Naturwissenschaften / Fachkabinette ca. 700 m² Böden absaugen ca. 370 m² Schalung, Holzspanplatte P3, Nut-Feder-Profil, 16 mm ca. 80 m² Schalung, Holzspanplatte P3, Nut-Feder-Profil, 12 mm ca. 250 m² Untergrund Trockenestrich schleifen, bürsten, absaugen ca. 250 m² Untergrund Trockenestrich, spachteln, vollflächig, Zementspachtel, 1-2 mm ca. 450 m² Untergrund Verlegeplatte. spachteln, vollflächig, Zementspachtel, 1-2 mm ca. 700 m² wie vor Haftgrund auf Unterboden ca. 700 m² Kautschukbelag, 3,5mm liefern und verlegen, Einsatz in sehr hoch belasteten Bereichen ca. 230 m² Kautschukbelag, verfugen, in feuchtegefährdeten Bereichen ca. 700 m² Ersteinpflege ca. 50 m² Erstbeschichtung 2K Polyurethanlack, Beton ca. 23 m² Bodenfliesen ESD, liefern und verlegen ca. 19 m Bodenfliese ESD, Randausbildung Rampe

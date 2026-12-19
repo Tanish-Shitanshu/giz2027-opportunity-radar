@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 792693-2026
+Notice type: can-standard
+Publication date: 2026-11-13+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Auftragsbekanntmachung Erweiterung des Schulzentrums in Hünxe Erd- und Rohbauarbeiten (Kopie)
+Notice title [ENG]: Germany – Structural shell work – Auftragsbekanntmachung Erweiterung des Schulzentrums in Hünxe Erd- und Rohbauarbeiten (Kopie)
+Procedure title [DEU]: Auftragsbekanntmachung Erweiterung des Schulzentrums in Hünxe Erd- und Rohbauarbeiten (Kopie)
+Buyer [DEU]: Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Gemeinde Hünxe
+Winner [DEU]: Bauunternehmung Te Strote GmbH & Co. KG
+CPV: 45223220, 45262311, 45262310, 45214200, 45112000, 45221250
+Place of performance (NUTS): DEA1F
+Procedure type: open
+Contract nature: works
+Total value: 2117539.64 EUR
+Result value: 2117539.64 EUR
+Estimated value: 2298000 EUR
+Procedure identifier: 3365abad-c10b-48b2-bb09-ad39d3ce3623
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hünxe beabsichtigt die Erweiterung des Schulzentrums Hünxe, In den Elsen 34, 46569 Hünxe, bestehend aus der Karl-Vogels-Schule (KVS), einer Grundschule mit offenem Ganztagsangebot, sowie der Gesamtschule Hünxe (GSH). Geplant ist ein zweigeschossiges Gebäude, das sich aus zwei Baukörpern zusammensetzt: einem kompakten Riegel als Hauptkörper und einem auskragenden Gebäudeteil sowie einem Außentreppenhaus. Das Gebäude ist teilunterkellert und wird in Massivbauweise errichtet. Die Dächer werden als Gründächer ausgeführt. Auf der obersten Dachfläche wird eine Photovoltaik-Anlage installiert.
+Lot title [DEU]: Auftragsbekanntmachung Erweiterung des Schulzentrums in Hünxe Erd- und Rohbauarbeiten (Kopie)
+
+Lot description [DEU]:
+Erd- und Rohbauarbeiten für das Schulzentrum Hünxe mit folgenden Hauptmassen (alle Angaben ca. Angaben): Erdarbeiten Aushub Auffüllungen 1765 m³ Aushub Bodenaushub 3168 m³ Verfüllen 1134 m³ Tragschichten 2159 m² Beton und Stahlbetonarbeiten Bodenplatten 268 m³ Streifenfundamente 98 m³ Einzelfundamente 108 m³ Deckenplatten 999 m³ Wände Ortbeton 425 m³ Wände Elementwände WU 269 m² Wände Elementwände 30 m² Über-/Unterzüge 149 m³ Stützen 24 m³ Treppenläufe Fertigteile 10 St Treppen Ortbeton 7,20 m³ Maurerarbeiten Wände Mauerwerk 11,5 cm 349 m² 3Wände Mauerwerk 17,5 cm 66 m² Wände Mauerwerk 24 cm 195 m² Bewehrung und Einbaueile Baustahlgewebe BSt 500 M 70 to Baustabstahl BSt 500 S 230 to Dübelleisten 125 St Ankeranschluss MW Stahl 864 St andere baustellenbedingte Tätigkeiten und Teilnahme an wöchentlichen Baubesprechungen

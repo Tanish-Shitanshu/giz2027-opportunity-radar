@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 59686-2026
+Notice type: can-standard
+Publication date: 2026-01-27+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Trockenbauarbeiten 2 - Werkstätten
+Notice title [ENG]: Germany – Plasterboard works – Trockenbauarbeiten 2 - Werkstätten
+Procedure title [DEU]: Trockenbauarbeiten 2 - Werkstätten
+Buyer [DEU]: Landkreis Rottal-Inn
+Winner [DEU]: Innenausbau Direkt GmbH
+CPV: 45324000, 45210000, 45262800, 45214310
+Place of performance (NUTS): DE22A
+Procedure type: open
+Contract nature: works
+Total value: 466233.94 EUR
+Result value: 466233.94 EUR
+Procedure identifier: 88dc545f-83fe-423d-bb7c-620a931704b1
+Official language: DEU
+
+Procedure description [DEU]:
+489-3612-001 Trockenbauarbeiten 2 - Werkstätten
+Lot title [DEU]: Trockenbauarbeiten 2 - Werkstätten
+
+Lot description [DEU]:
+Als Teil des Neubaus eines beruflichen Schulzentrums in Pfarrkirchen wird ein viergeschossiges Schulgebäude aus Stahlbeton als Stützen-Platten-Konstruktion und vier Werksattgebäude in monolithischer Bauweise aus Stahlbeton benötigt. Die Werkstattgebäude sind in Teilflächen eingeschossig und in Teilflächen dreigeschossig. Die Gebäude werden in Hanglage eingebaut. Die Baugrube ist bereits ausgehoben und Verbauarbeiten ausgeführt. Stützen sind in Ortbeton vorgesehen, Wände in Ortbeton, im Fassadenbereich sind teils Brüstungen aus Halbfertigteilen zwischen Stützen über einzelne Betonierabschnitte vorgesehen. Bei dem Schulgebäude werden in Teilbereichen vorgehängte Stahlbeton-Fertigteil-Fassadenelemente und Blechelemente als Verkleidung aufgebracht. Die Bodenplatten des Schulbereiches und der Werkstattgebäude sind derzeit fertiggestellt. Ein ebenfalls auf dem Baugrund vorgesehenes und in der Ausführung teils gleichzeitig stattfindendes Logistikgebäude wurde bereits im Rohbau fertiggestellt. Zur Erstellung des Trockenbaues in der Schule sind nachfolgende Leistungen nötig. Art und Umfang der Leistung (im Wesentlichen): Wände: - Metallständerwände, 1-fach CW/UW100, 2-lagig Zementbaupl. C2: ca. 210 m2 - Vorsatzschalen freistehend, CW/UW75, 2-lagig Zementbaupl. C2: ca. 70 m2 - Beplankung baus. Sanitärinstallationswände, 2-lagig Zementbaupl. C2: ca. 580 m2 - 3-seitige UK aus Rechteckrohren 50/50/4 in Türöffnungen und von OKRB bis UKRD: ca. 18 St Decken: - Abgehängte Decken, 1-lagig Gipspl. H2: ca. 700 m2 - Abgehängte Decken, 1-lagig Gipslochplatten 15/30 R: ca. 4.515 m2 - Randfriese um gelochte abgehängte Decken, B=0,15 bis 0,40 m, 1-lagig Gipspl. A: ca. 1.900 m - Verkofferungen, 2-seitig, 1-lagig Gipspl. A: ca. 12 m

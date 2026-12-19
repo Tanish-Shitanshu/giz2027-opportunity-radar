@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 38992-2026
+Notice type: cn-standard
+Publication date: 2026-01-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – GS Querum (Rohbauarbeiten)
+Notice title [ENG]: Germany – Structural shell work – GS Querum (Rohbauarbeiten)
+Procedure title [DEU]: GS Querum (Rohbauarbeiten)
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+CPV: 45223220
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-04+01:00
+Procedure identifier: d098a820-bc35-407d-af09-b458ce56376a
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbau außerhalb der Gebäude Elektrotechnik Heizung, Lüftung, Sanitär Erweiterter Rohbau Sonstige Arbeiten, Zubehör etc. Ausführung der Arbeiten und Dokumentation gem. DGNB (Gütesiegel Klasse Gold) mit Qualitätssiegel Nachhaltiges Gebäude (QNG Plus)
+Lot title [DEU]: GS Querum (Rohbauarbeiten)
+
+Lot description [DEU]:
+Tiefbau außerhalb der Gebäude ca. 3.650 m3 Aushubarbeiten für Kanäle, Rückhaltungsbehälter, Leitungsgräben, Wiedereinbau entsprechend ca. 2.500 m2 Baugrubenverbau, Stahlspundwand ca. 620 m Rohrleitungen ca. 24 St Kontroll-, Regenwasser- und Systemschächte ca. 3 St Behälter Regenwasserrückhaltung ca. 140 m2 Pflaster aufnehmen und wiederherstellen Elektrotechnik ca. 2.150 m Flach- und Rundleiter der Erdungsanlage ca. 500 m Leerrohre Heizung, Lüftung, Sanitär ca. 2 St Zisternenanlage mit Regenwassernutzungsanlage ca. 1 St Fettabscheider ca. 1.150 m Grundleitungen (Abwasserkanal Regen- und Schmutzwasser, Druckrohre Betriebsund Trinkwasser, Wärmeleitung) ca. 25 St Bodenabläufe ca. 9 St Gebäudeein- und -ausführungen Erweiterter Rohbau ca. 3.000 m3 Aushubarbeiten Gebäude, Wiedereinbau entsprechend ca. 6.300 m2 Arbeitsgerüst, Standzeiten ca. 3.000 m3 Stahlbetonarbeiten, darunter WU- und Sichtbeton Schalung, Öffnungen, Aussparungen ca. 65 St Stahlbeton-Fertigteile als Treppenläufe, Tribünenstufen, Vordach ca. 490 t Bewehrung Stahlbeton, B 500 SA Durchstanzbewehrung, Isokörbe, Stahlbauteile etc. ca. 2.900 m2 Mauerarbeiten, KS Öffnungen, Aussparungen, Maueranschlüsse, Ringbalken ca. 450 m2 Bitumen-Dickbeschichtung im Sockelbereich ca. 700 m2 Perimeterdämmung ca. 2.400 m2 Verblendmauerwerk ca. 300 St Konsolanker Fertigteilstürze abgehängt und aufgelegt Sonstige Arbeiten, Zubehör etc. Ausführung der Arbeiten und Dokumentation gem. DGNB (Gütesiegel Klasse Gold) mit Qualitätssiegel Nachhaltiges Gebäude (QNG Plus)

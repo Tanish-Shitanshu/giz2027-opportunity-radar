@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 36046-2026
+Notice type: can-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Umweltbundesamt - Dahlemer Dreieck Haus 1 - Stahlbau- und Metallbauarbeiten - Vergabe 2107/2025
+Notice title [ENG]: Germany – Construction work – Umweltbundesamt - Dahlemer Dreieck Haus 1 - Stahlbau- und Metallbauarbeiten - Vergabe 2107/2025
+Procedure title [DEU]: Umweltbundesamt - Dahlemer Dreieck Haus 1 - Stahlbau- und Metallbauarbeiten - Vergabe 2107/2025
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben
+Winner [DEU]: Partenheimer & Co. GmbH
+CPV: 45000000, 45262670, 45341000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 688019.34 EUR
+Result value: 688019.34 EUR
+Procedure identifier: 11c322e0-c750-4c95-80e3-af78a1501b79
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau Labor- und Bürogebäude - Umweltbundesamt - Dahlemer Dreieck Haus 1 Thielallee 88 - 92, 14195 Berlin KKE 36910 – VE Stahlbau- ATV DIN 18335 & Metallbauarbeiten ATV DIN 18360
+Lot title [DEU]: Umweltbundesamt - Dahlemer Dreieck Haus 1 - Stahlbau- und Metallbauarbeiten - Vergabe 2107/2025
+
+Lot description [DEU]:
+KKE 36910 – VE Stahlbau- ATV DIN 18335 & Metallbauarbeiten ATV DIN 18360 Allgemeine Informationen: Verbundene Teilbereiche: 1. Neubau Laborgebäude in Stahlbetonbauweise mit einer Holzsandwichfassade und davorgestellten Architekturbetonelementen. Kubatur differenziert sich weiterhin durch rückversetzte Dachterrassen und einem zweigeschossigem Technikaufbau mit Flachdach. 2. Umfassende Sanierung denkmalgeschütztes Bestandgebäudes (Altbau) der vorletzten Jahrhundertwende. Leistungen Neubau: - Herstellen von Treppen- und Podestgeländer mit Stäben und Gurten inkl. Handlauf ca. 110 m - Herstellen von Flachtstahlwangen an Stahlbeton-Treppenläufen ca. 37 m - Herstellen einer Stahlgeländertrennwand B 2100 / H 2400 1 Stk. - Herstellung taktiler Hinweise an Handlauf 10 Stk. - Herstellung Stahl-Wangentreppen 12 St / 4 St 2 Stk. - Herstellung Steigleiter 5-stufig 1 Stk. - Gitterrost als Laufstegabdeckung versch. Größen 6 Stk - Herstellung Stahlgeländer ca. 10 m - Herstellung Stahlrahmenunterkonstruktion für Aufstellung von Rückkühlern auf Flachdach 1 Stk - Herstellung der Beschilderung Hausnummer 1 Stk Leistungen Altbau: - Bestandsgeländer abtrennen neues Geländer an Schnittstelle anschweißen ca. 27 m - Zusätzlichen Handlauf herstellen ca. 15 m - Umbau und Umpositionierung von 2 Bestands-Stahltreppen 2 Stk - Herstellen von Treppengeländer Überhöhungen und zusätzliche Absturzsicherung ca 100 m - Einbau Absturzsicherung ca 11 m - Denkmalgerechte Sanierung bauzeitlicher Glastrennwände mit und ohne integrierte Tür und bauzeitlichem Innenfenster ca 42 qm - Komplettaufarbeitung bauzeitlicher Trennwand ca 10 qm - Herstellen einer Stahl-Glastrennwand inkl. Tür ca 10 qm - Herstellung einer Glasunterdecke als Pfosten-Riegel-Konstruktion mit liegender Verschattungsanlage und Brandschutzanstrich ca. 24 qm - Denkmalgerechte Sanierung einer bauzeitlichen Staubdecke (Stahlrahmenkonstruktion) 1 Stk. - Herstellung eines verglasten Satteldaches als Stahlkonstruktion 1 Stk. - Instandsetzung diverser bauzeitlicher Stahlbauteile ca. 60 qm - Herstellen eines Revisionssteges inkl. Geländer 1 Stk. - Denkmalgerechte Restaurierung des Tragwerks und der Glasfassade eines Erkers ca. 25 qm 1 Stk. Beginn und Ende der Auftragsausführung Ausführungsbeginn: Innerhalb von 12 Werktagen nach Zugang der Aufforderung durch die Auftraggebenden, die Aufforderung wird Ihnen voraussichtlich bis zum 22.12.2025 zugehen. Baubeginn der Leistungen: 02. KW 2026 Endtermin der Leistungen: 35. KW 2026 Verbindliche Einzelfristen Es sind temporäre Unterbrechungen in den Bauablauf einzukalkulieren.

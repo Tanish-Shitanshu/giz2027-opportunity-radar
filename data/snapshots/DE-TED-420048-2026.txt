@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 420048-2026
+Notice type: can-standard
+Publication date: 2026-06-18+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Neubau Mehrzweckgebäude in Krauschwitz Los 502 Außenanlagen
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Neubau Mehrzweckgebäude in Krauschwitz Los 502 Außenanlagen
+Procedure title [DEU]: Neubau Mehrzweckgebäude in Krauschwitz Los 502 Außenanlagen
+Buyer [DEU]: Gemeinde Krauschwitz i.d. O.L.
+Winner [DEU]: NADEBOR Tief- und Landeskulturbau GmbH
+CPV: 45200000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Procedure identifier: a7e6aa61-440c-4c8f-a6c8-e60da1134051
+Official language: DEU
+
+Procedure description [DEU]:
+Außenanlagen
+Lot title [DEU]: Neubau Mehrzweckgebäude in Krauschwitz Los 502 Außenanlagen
+
+Lot description [DEU]:
+Los 502 - Außenanlagen 590 m3 Auskofferung, einschl.Abtransp., Bkl.3/5 Z2 705 m2 Geotextil liefern, 1 Lage 750 m2 Frostschutzschicht, d= 48 cm 750 m2 Schottertragschicht d= 20 cm 188 m3 Auskofferungen, einschl. Abtransp.,bei Verunreinigungen 185 m KG 2000 DN 100bid 150 Baulänge bis 5000 mm 13 m Entwässerungsrinne 1 St Regenwasserzisterne 48 m Fertigteil Winkel-Stützelement, H= 80 - 105 cm 646 m2 Ökopflaster, 24 x 16 cm anthrazit 800 m2 Großpflaster 30 x 20 x 8 cm mediterrano standard 115 m2 Rechteckpflaster 20 x 10 x 8 cm mediterrano 150 m2 Terrassenplatten 80 x 80 x 2 cm 200 m Betonbordstein als Hochbord 390 m Betonbordstein als Tiefbord 17 m2 Ortbeton der Fundamentplatte,C25/30 XC4 WF, d= 25 cm 282 m Kabelgraben 0,30 x 0,80 m herstellen und schließen 30 St Fundamente für Ladestation und Leuchten 175 m3 Oberboden liefern und andecken Dicke: ca. 30-40 cm

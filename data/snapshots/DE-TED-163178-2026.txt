@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 163178-2026
+Notice type: cn-standard
+Publication date: 2026-03-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 38001 00 Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – 38001 00 Baumeisterarbeiten
+Procedure title [DEU]: 38001 00 Baumeisterarbeiten
+Buyer [DEU]: Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung, SG Bau
+CPV: 45223220, 45112000, 45111240
+Place of performance (NUTS): DE252
+Procedure type: open
+Contract nature: works
+Total value: 8826285.71 EUR
+Estimated value: 8826285.71 EUR
+Tender deadline: 2026-04-14+02:00
+Procedure identifier: 25a9bfda-4292-417a-acaf-f156db308ad2
+Official language: DEU
+
+Procedure description [DEU]:
+Ca. 1.700 m3 Bodenaushub Ca. 1.700 m3 Entsorgung Erdaushub Wasserhaltungsarbeiten Ca. 180 lfm Abwasser-/Leitungsanlagen Ca. 780 lfm Leerohre im Beton Ca. 11.300 lfm Blitzschutz-/ Erdungsanlage, inkl. Erdungsfestpunkte Ca. 110 m3 Beton Fundamente Ca. 1.550 m3 WU - Beton Bodenplatten Ca. 8.960 m2 Beton / WU-Beton Wände Ca. 180 m3 Ortbeton Deckenplatten Ca. 200 m3 Beton Stützen/Unterzüge/Träger Ca. 790 m2 Beton FT-Decken Ca. 1.400 m2 Beton HFT- Wände Ca. 5.500 m2 Beton HFT- Decke Ca. 21 St Stahlbeton Fertigteile Treppenläufe Ca. 725 t Betonstahl Dübelleisten, Durchstanzbewehrungen, Ankerschienen Ca. 3.300 m2 Frirschbetonverbundfolie, inkl. Ecken, Übergänge, usw. Ca. 450 m2 Perimeterdämmung Ca. 1.650 m2 KS-Mauerwerk EMV-Schutzmaßnahmen
+Lot title [DEU]: 38001 00 Baumeisterarbeiten
+
+Lot description [DEU]:
+Ca. 1.700 m3 Bodenaushub Ca. 1.700 m3 Entsorgung Erdaushub Wasserhaltungsarbeiten Ca. 180 lfm Abwasser-/Leitungsanlagen Ca. 780 lfm Leerohre im Beton Ca. 11.300 lfm Blitzschutz-/ Erdungsanlage, inkl. Erdungsfestpunkte Ca. 110 m3 Beton Fundamente Ca. 1.550 m3 WU - Beton Bodenplatten Ca. 8.960 m2 Beton / WU-Beton Wände Ca. 180 m3 Ortbeton Deckenplatten Ca. 200 m3 Beton Stützen/Unterzüge/Träger Ca. 790 m2 Beton FT-Decken Ca. 1.400 m2 Beton HFT- Wände Ca. 5.500 m2 Beton HFT- Decke Ca. 21 St Stahlbeton Fertigteile Treppenläufe Ca. 725 t Betonstahl Dübelleisten, Durchstanzbewehrungen, Ankerschienen Ca. 3.300 m2 Frirschbetonverbundfolie, inkl. Ecken, Übergänge, usw. Ca. 450 m2 Perimeterdämmung Ca. 1.650 m2 KS-Mauerwerk EMV-Schutzmaßnahmen

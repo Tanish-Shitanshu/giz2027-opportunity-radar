@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 72752-2026
+Notice type: can-standard
+Publication date: 2026-02-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – HD, Uni, med. Fakultät Mannheim, Ersatzneubau, Hörsaalgebäude, Gebäude 6 Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – HD, Uni, med. Fakultät Mannheim, Ersatzneubau, Hörsaalgebäude, Gebäude 6 Rohbauarbeiten
+Procedure title [DEU]: HD, Uni, med. Fakultät Mannheim, Ersatzneubau, Hörsaalgebäude, Gebäude 6 Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Mannheim
+Winner [DEU]: Bold GmbH & Co.KG
+CPV: 45223220
+Place of performance (NUTS): DE126
+Procedure type: open
+Contract nature: works
+Total value: 3518014.01 EUR
+Result value: 3518014.01 EUR
+Estimated value: 3417432.19 EUR
+Procedure identifier: 31046b59-1152-454d-a44e-f57cde0aac8c
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Negativbeton / Ausgleichsbeton auf Verbauwand ca. 400 m²; Feinplanum ca. 750 m²; Perimeterdämmung ca. 1.300 m²; FPO-Frischbetonverbundsystem (FBVS) ca. 1.350 m²; Vertikale Dränschicht / Noppenbahn ca. 620 m²; Boden / Graben lösen, lagern, verfüllen und verdichten ca. 1.130 m³; Ortbeton / Bodenplatte STB C30/37 WU ca. 500 m³; Ortbeton / Kelleraußenwand STB C30/37 WU ca. 140 m³; Ortbeton / Wände C30/37 ca. 800 m³; Ortbeton / Decken C30/37 ca. 1.540 m³; Betonkerntemperierung ca. 7.500 m; Schalung / Wände tlw. SB3 ca. 7.400 m²; Schalung / Decken tlw. SB3 ca. 8.040 m²; Betonstabstahl B 500 ca. 400 t; Innenwand (MW) ca. 1.130 m²; Ortbeton / Ringbalken ca. 200 m; Treppenlauf gerade/ Fertigteil B ca. 13 St; Außentreppe trapezartig / Fertigteil ca. 3 St.; Kabelzugschacht / STB-Fertigteil ca. 1 St.; Diverse Erdungs- und Blitzschutzarbeiten; Diverse Rohr- und Entwässerungsarbeiten Ergänzend ist die Vergabe von 'Instandhaltungsleistungen' Gegenstand des Verfahrens.

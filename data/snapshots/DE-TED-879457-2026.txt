@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 879457-2026
+Notice type: can-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Ausstellungsgebäude – TPA.PHY.612.01 Ausstellungsbau Physik
+Notice title [ENG]: Germany – Construction work for buildings relating to exhibitions – TPA.PHY.612.01 Ausstellungsbau Physik
+Procedure title [DEU]: TPA.PHY.612.01 Ausstellungsbau Physik
+Buyer [DEU]: Deutsches Museum von Meisterwerken der Naturwissenschaft und Technik (AdöR)
+Winner [DEU]: Sehner GmbH
+CPV: 45212310, 45421000, 45316000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Total value: 833804.4 EUR
+Result value: 833804.4 EUR
+Procedure identifier: 45e4a143-4002-461f-a16e-f3e61e9f5791
+Official language: DEU
+
+Procedure description [DEU]:
+Der Sammlungsbau wird im Rahmen der Sanierung brandschutztechnisch ertüchtigt, die Infrastruktur sowie die technische Gebäudeausrüstung saniert bzw. weitgehend erneuert. Die Ausstellungen werden inhaltlich, medial und gestalterisch neu gestaltet oder aktualisiert und entsprechend den neu entwickelten Ausstellungsclustern im Sammlungsbau angeordnet. Sanierung Sammlungsbau: TPA.PHY.612.01 Ausstellungsbau Physik
+Lot title [DEU]: TPA.PHY.612.01 Ausstellungsbau Physik
+
+Lot description [DEU]:
+Bestandteil dieser Ausschreibung ist die Herstellung, Lieferung und Montage von Ausstellungsbauten einschl. Teilen damit verbundener Leistungen für Grafik und Vitrinenbau in den Teilberechen Auftakte, Bereich Bewegung und Kraft, Bereich Wärme und Kälte, Bereich Elektrizität und Magnetismus, Energywall, Vorführfläche / Aida, und Allgemeines. Untrennbarer Bestandteil sind die beinhalteten Leistungen zur Beleuchtungs- und Steuerungstechnik, sowie für Elektroinstallationsarbeiten.

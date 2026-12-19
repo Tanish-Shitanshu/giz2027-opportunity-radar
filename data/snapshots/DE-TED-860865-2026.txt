@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 860865-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Umbau und Erweiterung der Nationalparkschule Grundschule "Ostseeblick" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser
+Notice title [ENG]: Germany – Building construction work – Umbau und Erweiterung der Nationalparkschule Grundschule "Ostseeblick" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser
+Procedure title [DEU]: Umbau und Erweiterung der Nationalparkschule Grundschule "Ostseeblick" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser
+Buyer [DEU]: BIG Städtebau GmbH
+CPV: 45210000
+Place of performance (NUTS): DE80L
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 6864795a-47f2-4c8c-afce-7781869f71d8
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistungen gemäß Leistungsverzeichnis Treppen und Handläufe, neu Treppenkonstruktion zum Verbinder, EG 1 St Treppenkonstruktion Bibliothek, 2.OG 1 St Handlauf auf Stützen Verbindungsbau 12 m Handlauf, Edelstahl, auf Handlaufstütze 20 m Absturzgeländer im 1.OG, Fenster 2 m Absturzgeländer im 1.OG, Fenster, Schule Bestand 1,4 m Handlauf, Edelstahl, 90-Grad-Bogen, Zulage 16 St Handlauf, Endstück 15 St neue Handläufe an Wand 22 m Treppen KG Heizraum Treppe, 1-lfg., 4 Steig.,1 Pod., B= 1.500 mm 1 St Treppe, 1-lfg., 4 Steig.,1 Pod., B= 1.000 mm 1 St Treppengeländer TRH 1 Treppengeländer Tr.-H. , grundiert 14,5 m Podest- und Absturzgeländer 7,5 m Handlauf, Edelstahl, auf Handlaufstütze, TRH 1 17 m Handlauf, Edelstahl, 90-Grad-Bogen, Zulage 16 St Handlauf, Endstück 16 St Fräsen von Taschen in Stahlbeton 25 St Statischer Nachweis 1 St Erstellen Werkplanung 1 psch Metalltüren KG 2-flgl. T30 cs - Tür, 1,44 x 1,80 m R 004 (ST1) 1 St 1-flgl. T30 cs - Tür, 1,01 x 2,00 m, R 015 (ST2) 1 St 1-flgl. T30 Tür, 1,02 x 1,63 m, R 001 (ST3) 1 St 1-flgl. T30 Tür, 0,885 x 1,85 , R 006 (ST4) 1 St 1-flgl. T30 Tür, 0.78 x 1,66 m , R 014 (ST5) 1 St 1-flgl. T30 cs Metall-Tür, 0,885 x 1,90 , R 003 (ST6) 1 St 1-flgl. Metall-Tür, 1,04 x 0,91 m , R 005 / 017 (ST7) 1 St 1-flgl. T30 Tür, 1,00 x 2,00 m, R 011 Technik (ST8) 1 St 1-flgl. T30 Tür, 1,01 x 2,01 m, Technik (ST9) 3 St 1-flgl. Metall-Tür, 1,01 x 2,01 m , Elt (ST10) 1 St 1-flgl. Metall-Tür, 0,885 x 2,01 m , (ST11) 1 St 1-flgl. T30 Tür, 0.80 x 1,82 m , R 010 (ST12) 1 St 1-flgl. T30 Tür, 1,01 x 1,95 m , R 013.1 EDV (ST13) 1 St Feuerschutzelement Tür, einschl. Zarge, ausbauen. 1 St Innentür Holz mit Blendrahmen ausbauen 2 St Stahltür mit Blendrahmen ausbauen 2 St T30 Feurschutztür in Brandwand, DG Ausbau Holzschwelle mit Brettschalung 1 St Schwelle aus Beton herstellen h ca. 13 cm 1 St Innentür Drehflügeltür 1flg B 800 mm H 1650 mm T30 Eckzarge (ST14) 1 St Anschlag für Alu-Glas-Türen Anlehnbügel als Anschlag für Alu-Glas-Türen mit Puffer 2 St Fundament für Türanschlag, unbewehrt, 70/25/50 cm 2 St
+Lot title [DEU]: Los 14 Metallbau / Schlosser
+
+Lot description [DEU]:
+Bauleistung gem. Leistungsverzeichnis

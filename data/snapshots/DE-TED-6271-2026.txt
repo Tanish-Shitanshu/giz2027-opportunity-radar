@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 6271-2026
+Notice type: can-standard
+Publication date: 2026-01-07+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Ernst-Bergeest-Weg 54 - Schlosser
+Notice title [ENG]: Germany – Metalworking – Ernst-Bergeest-Weg 54 - Schlosser
+Procedure title [DEU]: Ernst-Bergeest-Weg 54 - Schlosser
+Buyer [DEU]: GMH | Gebäudemanagement Hamburg GmbH
+Winner [DEU]: KG Robert Seidel GmbH &amp; Co.
+CPV: 45262670
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 43988 EUR
+Result value: 43988 EUR
+Estimated value: 5795000 EUR
+Procedure identifier: c08efd08-a4b5-4c43-87bb-112b6cac256b
+Official language: DEU
+
+Procedure description [DEU]:
+Die GMH | Gebäudemanagement Hamburg GmbH ist ein städtisches Unternehmen, welches u.a. für über 50 allgemeinbildende Schulen im Süden Hamburgs (Wilhelmsburg und Harburg) sowie für Gebäude des Hochschul- und Kommunalbaus die Dienstleistungen des Baus, des Betriebes und der Bewirtschaftung wahrnimmt. --------------- Durch den zweigeschossigen Neubau mit einer Größe von ca. 1950 qm BGF am Grundschulstandort Ernst-Bergeest-Weg wird eine Mensa, eine Einfeld-Sporthalle und ein Bewegungsraum mit entsprechenden Nebenräumen hergestellt. Die Mensa ist ausgelegt für 672 Verzehrteilnehmer in drei Schichten je 224 Personen als Vitalküche - Multifunktion. Hieraus ergibt sich auf Grund der erforderlichen Größe die Einordnung der Mensa als Versammlungsstätte. Die Anlieferung erfolgt von Norden über die bestehende Zufahrt in das Untergeschoss, und mit dem Aufzug direkt in den Küchenbereich. Das Untergeschoss wird massiv aus Stahlbeton und Mauerwerk ausgebildet, darüber ein leichteres Obergeschoss mit einer Mischkonstruktion aus massiven Bauelementen und Holzrahmenbau. Die Konstruktion lässt sich auch in den Fassaden ablesen. Auf einem Sockel aus Ziegel wird das Obergeschoss mit einer hinterlüfteten Holzfassade ausgeführt. Das Dach der Mensa und Einfeldsporthalle wird als Holzbinderdach mit Warmdachaufbau ausgeführt. Auf der Dachfläche befindet sich ein Gründach und eine Photovoltaikanlage. Das Dach des Bewegungsraumes wird als Stahlbetonkonstruktion mit Warmdachaufbau ausgeführt. In beiden Dachflächen werden Oberlichter zur Belichtung und Belüftung ausgeführt. --------------- Hier: Schlosser --------------- Außentreppen: 1 psch Werk- und Montageplanung; 1 Stück Außentreppe mit 7 Steigungen, 17/16 cm, 1,00 m lichte Treppenlaufbreite, Austrittspodest L=2,10m; 1 Stück Außentreppe mit 18 Steigungen, 17/29 cm, 1,20 m lichte Treppenlaufbreite, Zwischenpodest L=1,50 m, Austrittspodest L=2,40 m ; 17 m Stabstahlgeländer an Treppenwange, 14,50 m Handlauf Stahlrohr an Geländer; 8,50 m Handlauf Stahlrohr an Außenfassade Innentreppen: 10,0 m Stabstahlgeländer an STB-Treppen, H 1,30 m; 4,50 m an Podestebenen, H 1,15m; 18,0 m Holzhandlauf
+Lot title [DEU]: Ernst-Bergeest-Weg 54 - Schlosser
+
+Lot description [DEU]:
+Die GMH | Gebäudemanagement Hamburg GmbH ist ein städtisches Unternehmen, welches u.a. für über 50 allgemeinbildende Schulen im Süden Hamburgs (Wilhelmsburg und Harburg) sowie für Gebäude des Hochschul- und Kommunalbaus die Dienstleistungen des Baus, des Betriebes und der Bewirtschaftung wahrnimmt. --------------- Durch den zweigeschossigen Neubau mit einer Größe von ca. 1950 qm BGF am Grundschulstandort Ernst-Bergeest-Weg wird eine Mensa, eine Einfeld-Sporthalle und ein Bewegungsraum mit entsprechenden Nebenräumen hergestellt. Die Mensa ist ausgelegt für 672 Verzehrteilnehmer in drei Schichten je 224 Personen als Vitalküche - Multifunktion. Hieraus ergibt sich auf Grund der erforderlichen Größe die Einordnung der Mensa als Versammlungsstätte. Die Anlieferung erfolgt von Norden über die bestehende Zufahrt in das Untergeschoss, und mit dem Aufzug direkt in den Küchenbereich. Das Untergeschoss wird massiv aus Stahlbeton und Mauerwerk ausgebildet, darüber ein leichteres Obergeschoss mit einer Mischkonstruktion aus massiven Bauelementen und Holzrahmenbau. Die Konstruktion lässt sich auch in den Fassaden ablesen. Auf einem Sockel aus Ziegel wird das Obergeschoss mit einer hinterlüfteten Holzfassade ausgeführt. Das Dach der Mensa und Einfeldsporthalle wird als Holzbinderdach mit Warmdachaufbau ausgeführt. Auf der Dachfläche befindet sich ein Gründach und eine Photovoltaikanlage. Das Dach des Bewegungsraumes wird als Stahlbetonkonstruktion mit Warmdachaufbau ausgeführt. In beiden Dachflächen werden Oberlichter zur Belichtung und Belüftung ausgeführt. --------------- Hier: Schlosser --------------- Außentreppen: 1 psch Werk- und Montageplanung; 1 Stück Außentreppe mit 7 Steigungen, 17/16 cm, 1,00 m lichte Treppenlaufbreite, Austrittspodest L=2,10m; 1 Stück Außentreppe mit 18 Steigungen, 17/29 cm, 1,20 m lichte Treppenlaufbreite, Zwischenpodest L=1,50 m, Austrittspodest L=2,40 m ; 17 m Stabstahlgeländer an Treppenwange, 14,50 m Handlauf Stahlrohr an Geländer; 8,50 m Handlauf Stahlrohr an Außenfassade Innentreppen: 10,0 m Stabstahlgeländer an STB-Treppen, H 1,30 m; 4,50 m an Podestebenen, H 1,15m; 18,0 m Holzhandlauf

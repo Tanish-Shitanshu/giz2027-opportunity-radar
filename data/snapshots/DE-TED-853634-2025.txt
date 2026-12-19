@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 853634-2025
+Notice type: can-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulgebäude – Sanierung Windeck-Gymnasium, Dacharbeiten
+Notice title [ENG]: Germany – Construction work for school buildings – Sanierung Windeck-Gymnasium, Dacharbeiten
+Procedure title [DEU]: Sanierung Windeck-Gymnasium, Dacharbeiten
+Buyer [DEU]: Stadt Bühl
+Winner [DEU]: Gebrüder Rückert GmbH & Co. KG
+CPV: 45214200, 45261410, 45261420, 45261300, 45260000
+Place of performance (NUTS): DE124
+Procedure type: open
+Contract nature: works
+Total value: 696035.11 EUR
+Result value: 696035.11 EUR
+Procedure identifier: e02e1e72-1c38-4af3-9008-3aa69e69345a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Bühl plant in der Humboldtstraße 3, am bestehenden Windeck-Gymnasium, die Sanierung des Bauteils II. von 1970, mit Erweiterung eines dreiseitig umlaufenden Fluchtbalkons und die Errichtung eines Technikgebäudes. Die offene zweigeschossige Eingangshalle verknüpft räumlich die Nutzungsbereiche und Bauteile miteinander, stellt den zentralen Bereich der gesamten Schule dar und unterstützt Schüler und Besucher in der Orientierung im Gebäude. Durch eine großzügige Sitzstufenanlage kann die Eingangshalle als Aula für Veranstaltungen, Pausen, Vesper, etc. genutzt werden. Sie verknüpft das Erdgeschoss mit dem Obergeschoss, den Eingangsbereich mit dem Schülercafé. Die Dachfläche über der Aula wird als weitgespannte Holzkonstruktion in Form eines Trägerrostes ausgeführt, in dessen Kassettenfelder Oberlichter Tageslicht einbringen und im Brandfall Rauch abführen. Die anschließenden Flurbereiche erhalten eine hohe Aufenthaltsqualität mit Sitznischen und natürlicher Belichtung durch den neuen ebenfalls zentral angeordneten Innenhof, zu dessen Gunsten die beiden kleineren, bestehenden, flankierenden Innenhöfe zu einem großen, zentralen Innenhof zusammengefasst werden. Die Konzeption der Eingangshalle und des zentralen Innenhofs hat umfangreiche Abbruch- und Neubaumaßnahmen im Bestand zur Folge, welche sensible Abstütz- und Unterfangungsmaßnahmen erfordern. In Achse 13, als Grenze des Sanierungsbereichs, ist eine Brandwand gegenüber dem Bestand, Bauteil I., zu erstellen. Die hohe Flexibilität in der Aula und den Flurbereichen wird durch die Anordnung der neuen, außenliegenden, dreiseitig umlaufenden Fluchtbalkone als Stahlkonstruktion erreicht, welche den 1. Rettungsweg darstellen. Das Gebäude wird mit einer senkrechten, gelochten Trapezblech- und Pfosten-Riegel-Fassade geplant. Im Obergeschoss befinden sich vorwiegend Unterrichtsräume und das Schülercafé. Im Erdgeschoss befinden sich ebenfalls vorwiegend Unterrichtsräume, aber auch Nebenräume unter der Freitreppe und Elternbesprechung sowie 1.Hilfe, in direkter Nähe des Haupteingangs. Das Gebäude wird mit einer senkrechten, gelochten Trapezblech- und Pfosten-Riegel-Fassade erstellt. Die Glas-Fassade besteht aus einer 3-fach-Verglasung mit Alurahmen und Öffnungsflügel als Fluchttüren als 1. Rettungsweg. Das Innere des Sanierungsbereichs wird im Wesentlichen von drei Materialien bestimmt: Holz, Glas und Beton. Das Gebäude ist eine Massivbauweise aus Beton. Das bedeutet, dass alle statisch relevanten Elemente aus Stahlbeton bestehen: Die innenliegenden Wände zur Aussteifung, die innenliegenden Stützen zur Lastabtragung und die Decken/Bodenplatte/Dach zum Überspannen der Abstände. Das statische Konzept wird in den meisten Bereichen nicht versteckt, sondern in den öffentlichen Bereichen und Fluren als Sichtbeton ausgeführt. Somit trägt der Baustoff zum einen zur Statik bei, zum andern auch zum Erscheinungsbild innerhalb des Gebäudes bei. Das Glas dient zur natürlichen Belichtung des Gebäudes. Alle Räume an der außenliegenden Spange sowie am Innenhof angeschlossen, haben eine in der Fassade liegende Verglasung. Zusätzlich wird in besonderen Bereichen wie der Aula und einem innenliegenden Flur über Oberlichter im Dach natürliches Licht ins Gebäude gebracht. Das Dach wird als flachgeneigtes Dach mit 2% Gefälledämmung ausgeführt. Es wird mit Bitumen abgedichtet und zur Reduzierung des Regenabflusswertes extensiv begrünt und durch eine PV-Anlage ergänzt. Das Gebäude wird mit dem Energiestandard KFW55 errichtet. Nutzfläche: ca. 3.395 m², Bruttorauminhalt: ca. 24.735 m³
+Lot title [DEU]: Dacharbeiten
+
+Lot description [DEU]:
+ca. 2.000m² Dämmung EPS als Grund- und Gefälledämmung in verschiedenen Stärken, ca. 2.800m² Bitumendampfsperre und -abdichtung, ca. 2.140m² Extensive Dachbegrünung inkl. Sedum-Sprossen, 12 Stück Dachentwässerung als Druckentwässerung, 16 Stück Speier, Unterkonstruktion PV-Anlage für ca. 380 PV-Module, ca. 370 lfm Absturzsicherung als Seilsystem, ca. 340 lfm Blechabdeckungen.

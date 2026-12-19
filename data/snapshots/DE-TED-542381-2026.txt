@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 542381-2026
+Notice type: cn-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Estricharbeiten
+Notice title [ENG]: Germany – Screed works – Estricharbeiten
+Procedure title [DEU]: Estricharbeiten
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Neubrandenburg
+CPV: 45262320
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-10+02:00
+Procedure identifier: 50d20a98-0611-42db-b33f-128cf836734b
+Official language: DEU
+
+Procedure description [DEU]:
+Estricharbeiten für den Neubau der Raumschießanlage im Polizeipräsidium Waldeck. ca. 2300m² Dampfsperre auf Bodenplatte, 440m² 2-lagige Abdichtun Bodenfläche, ca. 1.500m² Zementestrich auf Trennlage, 290m² schwimmender Zementestrich, 580m² Heiz-Zementestrich, 165m Abstellwinkel, 4stk Stb.Fundamente für RLT-Anlage, 23m³ Ortbeton und 120m² Entkopplungsmatte
+Lot title [DEU]: Estricharbeiten
+
+Lot description [DEU]:
+Estricharbeiten für den Neubau der Raumschießanlage im Polizeipräsidium Waldeck. ca. 2300m² Dampfsperre auf Bodenplatte, 440m² 2-lagige Abdichtun Bodenfläche, ca. 1.500m² Zementestrich auf Trennlage, 290m² schwimmender Zementestrich, 580m² Heiz-Zementestrich, 165m Abstellwinkel, 4stk Stb.Fundamente für RLT-Anlage, 23m³ Ortbeton und 120m² Entkopplungsmatte

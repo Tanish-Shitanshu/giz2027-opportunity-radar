@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 169022-2026
+Notice type: cn-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Baureifmachung und Abräumung – Stadt Bernburg (Saale)-Kurhaus-Umbau, Sanierung u. Erweiterung Los 18 Tiefbau-, Pflaster-, u. Entwässerungsarbeiten
+Notice title [ENG]: Germany – Site preparation and clearance work – Stadt Bernburg (Saale)-Kurhaus-Umbau, Sanierung u. Erweiterung Los 18 Tiefbau-, Pflaster-, u. Entwässerungsarbeiten
+Procedure title [DEU]: Stadt Bernburg (Saale)-Kurhaus-Umbau, Sanierung u. Erweiterung Los 18 Tiefbau-, Pflaster-, u. Entwässerungsarbeiten
+Buyer [DEU]: Stadt Bernburg (Saale)
+CPV: 45111200, 45231100
+Place of performance (NUTS): DEE0C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-16+02:00
+Procedure identifier: 755af623-6dd6-48ce-9deb-e2c4f4379bbe
+Official language: DEU
+
+Procedure description [DEU]:
+Los 18 - Tiefbau-, Pflaster- u. Entwässerungsarbeiten; Ausrüstungsgegenstände
+Lot title [DEU]: Stadt Bernburg (Saale)-Kurhaus-Umbau, Sanierung u. Erweiterung Los 18 Tiefbau-, Pflaster-, u. Entwässerungsarbeiten
+
+Lot description [DEU]:
+Los 18 Baustelleneinr. herst., vorhalt., räumen 1,00Psch Bauzaun 100,00 m Bäume roden 2,00St Hecke roden und entsorgen 110,00m Pflaster aufnehmen u. lagern 900,00 m2 Natursteinborde aufnehmen und seitlich lagern 240,00 m Unterbau lösen, laden u. entsorgen 500,00 m3 Ortbeton aufbrechen, laden u. ents. 5,00 m3 Such- und Handschachtungen 30,00 m Oberboden liefern und einbauen. 50,00to Erdplanum 1.120,00 m2 Frostschutzschicht herstellen FSS - 31 cm 760,00 m2 Frostschutzschicht herstellen FSS - 15 cm 360,00 m2 Brechkorngem. STS - 15 cm 1.240,00 m2 Entwässerungsrinne herstellen - 2-reihig 225,00m Vorh. Natursteinborde versetzen 240,00 m Natursteinkleinpflaster liefern 460,00 m2 Natursteinkleinpfl. seitlich gelagert, herstellen 100,00 m2 Natursteinmosaikpflaster seitlich gelagert , einbauen 100,00 m2 Natursteinmosaikpflaster, seitlich gelagert, einbauen 100,00 m2 Metallbandeinfassung 4x150 mm liefern u. einbauen 225,00 m Wassergebundene Decke herstellen 180,00 m2 Kiesstreifen als Spritzschutz 70,00 m Hochbeet 600 mm x600 mm 4,00 St Bank Innenhof liefern und montieren 3,00 St Papierkörbe liefern und montieren 5,00 St Fahrradständer 10,00 St Poller liefern und montieren 11,00 St Verkehrsschilder 3,00 St Fahnenmasten liefern und aufstellen 6,00 St Leitungsgr. mi. Schachtbaugr. herstellen und verfüllen 350,00 m3 Kabel liefern, verlegen, Trassenband, Verfüllung 100,00 m Kabel - Anschlüsse herstellen incl. Kernbohrungen 2,00 St Trinkwasserleitung liefern und verlegen DA 90 160,00 m Trinkwasserleitung liefern und verlegen DA 40 40,00 m Anschlüsse an vorhandene Leitungen einschließlich Kernbohrungen 2 St KG 2000 DN/DN 100, DN 150, DN 200 liefern und verlegen 100,00 m KG 2000 Bögen DN 200, Abzweige, 1,00 psch Fassaden- und Terrassenrinne , Drainrinnen incl. Zubehör 20,00 m Nahwärmeleitung liefern u. verlegen, incl. aller Nebenleistungen 70,00 m Anschluss an vorhandene Leitungen 4 St

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 198472-2026
+Notice type: cn-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Kindergärten – Neubau einer fünfgruppigen Kindertagesstätte in 67595 Bechtheim - Garten- und Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Construction work for kindergarten buildings – Neubau einer fünfgruppigen Kindertagesstätte in 67595 Bechtheim - Garten- und Landschaftsbauarbeiten
+Procedure title [DEU]: Neubau einer fünfgruppigen Kindertagesstätte in 67595 Bechtheim - Garten- und Landschaftsbauarbeiten
+Buyer [DEU]: Verbandsgemeindeverwaltung Wonnegau
+CPV: 45214100, 71421000, 45112723
+Place of performance (NUTS): DEB3B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-21+02:00
+Procedure identifier: 667aff79-bb07-4ea6-8a71-f2673d3b016b
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ortsgemeinde Bechtheim plant den Abriss und Neubau der Kindertagesstätte “Kunterbunt“ auf dem Grundstück “Im Bongarten 6“. Der Neubau ist als zweigeschossiges, nichtunterkellertes Gebäude in Massivbauweise geplant. Bedingt durch die Hanglage wird das unterste Geschoss (Gartengeschoss) zum größten Teil in Betonbauweise errichtet. Die Fassade zum Garten hin wird in Holzständerbauweise, die Decke über dem Gartengeschoss in Stahlbeton ausgeführt. Das von der Straße aus erschlossene Erdgeschoss wird in Holzständerbauweise mit einer Brettsperrholzdecke und umlaufender Attika errichtet. Die Gebäudeabmessungen betragen ca. 41,70 x 17,77 m, die Höhe der Attika ca. 7,50m im Gartenbereich und ca. 4,10m straßenseitig. Die Zufahrt zum Baugrundstück erfolgt über die Straße “Im Bongarten“.
+Lot title [DEU]: Garten- und Landschaftsbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Leistung ist die Herstellung der Außenanlage der Kindertagesstätte Bechtheim mit Parkplätzen, Wegen, Einfriedungen usw. sowie die Herstellung der erforderlichen Entwässerungsanlagen für Schmutz- und Oberflächenwasser bis zum Anschlusspunkt.

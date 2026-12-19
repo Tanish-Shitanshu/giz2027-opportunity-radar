@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 291343-2026
+Notice type: can-standard
+Publication date: 2026-04-28+02:00
+Notice title [DEU]: Deutschland – Installation von Schaltanlagen – Schüchtermann-Klinik, Neubau Kardiologie, Gebäudeautomation
+Notice title [ENG]: Germany – Switching station installation work – Schüchtermann-Klinik, Neubau Kardiologie, Gebäudeautomation
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Gebäudeautomation
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: AGW Große Wördemann
+CPV: 45315700, 48921000, 45311000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 130416.34 EUR
+Result value: 130416.34 EUR
+Procedure identifier: a73d6748-19f7-42e1-b2fd-50302a41bf32
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage verbaut. Zwischen den Fenstern sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Gebäudeautomation
+
+Lot description [DEU]:
+In der Schüchtermann Klinik ist eine Gebäude- und Anlagenautomation inkl. Gebäudeleitsystem der Fa. Siemens installiert. Derzeit ist die Siemens Desigo insight GLT installiert. Ein Update auf die Siemens Desigo CC wird gerade umgesetzt. Alle im LV enthaltenen Leistungen sind in dieses bestehende System einzubinden. Sollten aufgrund des gewählten alternativen Herstellers durch den AN zusätzliche Leistungen (Bauteile, Schnittstellen, Dienstleistung) notwendig sein um diese Einbindung zu realisieren sind diese mit in die Einheitspreise einzukalkulieren. Die Schaltschränke werden im Untergeschoss in der Technikzentrale aufgestellt. Der zu erweiternde Schaltschrank befindet sich ebenfalls im Untergeschoss in der Technikzentrale. Durch die im LV enthaltenen Leistungen sind folgende Leistungen anderer Gewerke zu regeln: - RLT-Anlage (KVS-WRG, Erhitzer, Kühler, adiab. Abluftkühlung, Filter, Rauchmelder, Klappen) - Brandschutzklappen mit Motor - Variable Volumenstromregler - Primär- und Sekundärseitige Hydraulik Kältemaschine - statischer Heizkreis - diverse Stör- und Betriebsmeldungen Es handelt sich um die Gebäudeautomation. Dazu gehören im Wesentlichen folgende Leistungen: - 8 Schaltschrankanlagen BUS-System für Brandschutzklappen Erweiterung bestehender Gebäudeleittechnik - ca. 800 Datenpunkte

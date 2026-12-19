@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 146579-2026
+Notice type: can-standard
+Publication date: 2026-03-03+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – Rostock-Gartenstadt/ Stadtweide, Bw 121 - Ersatzneubau Brücke Rennbahnallee
+Notice title [ENG]: Germany – Road bridge construction work – Rostock-Gartenstadt/ Stadtweide, Bw 121 - Ersatzneubau Brücke Rennbahnallee
+Procedure title [DEU]: Rostock-Gartenstadt/ Stadtweide, Bw 121 - Ersatzneubau Brücke Rennbahnallee
+Buyer [DEU]: Hanse- und Universitätsstadt Rostock, Tiefbauamt
+Winner [DEU]: BG Bauunternehmen Gerd Müller GmbH und EUROVIA Verkehrswegebau GmbH
+CPV: 45221111, 45233200, 45316000, 45111100
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Total value: 4323559.5 EUR
+Result value: 4323559.5 EUR
+Procedure identifier: 13dac70e-de2d-4d53-97f0-ae0f6621ea48
+Official language: DEU
+
+Procedure description [DEU]:
+Brücken-, Straßen- und Tiefbau Die Brücke Nr. 121 im Zuge der Rennbahnallee soll als Ersatzneubau ohne Straßenbahnüberführung an selber Stelle neu hergestellt werden. Unterhalb der Brücke sind ein Gleis der DB INFRAGO AG (Strecke 6921 Wismar - Rostock ca. km 53,4+50) und ein Weg des Zoo Rostock vorhanden. Das Bauwerk wird als Stahlbetonrahmenbauwerk hergestellt. Die Gründung erfolgt auf einem Bodenaustausch mit flach gegründeten Fundamenten. Der Ausbaubereich der Straße "Rennbahnallee" umfasst rund 150 m. Die Fahrbahnbreite beträgt 6,50 m. Es werden Fuß- und Radwege erneuert. Im Ausbaubereich befindet sich der Knoten Rennbahnallee/ Tannenweg. Der Tannenweg wird auf rund 25 m angepasst. Im Bereich des Knoten befindet sich ein Linksabbiegerstreifen in der Rennbahnallee. Im Zuge der Baumaßnahme wird die Straßenbeleuchtung (6 Leuchten) erneuert und der signalisierte Knoten Rennbahnallee/Tannenweg mit einer neuen LSA ausgestattet.
+Lot title [DEU]: Rostock-Gartenstadt/ Stadtweide, Bw 121 - Ersatzneubau Brücke Rennbahnallee
+
+Lot description [DEU]:
+Die Baumaßnahme umfasst im Wesentlichen folgende Hauptleistungen: - Einrichten der Umleitung, Herstellen der Vollsperrung der Straße, Herstellen der bauzeitlichen Verkehrsführungen - Baumfällarbeiten - Herstellung bauzeitlicher und verbleibender Zaunanlagen - Abbruch Bestandsbrücke Straße incl. Straßenbahnteil - Abbruch Straßenanbindung - Herstellung eines verankerten Verbaus - Herstellung Bauwerk - Straßenbau in der Rennbahnallee, Zooweg und dem Tannenweg - Neubau der Entwässerungsanlagen - Neubau der Straßenbeleuchtung - Neubau Lichtsignalanlagen - Gleisbauarbeiten (DB InfraGO). Wesentlicher Leistungsumfang: - Ausführungsplanung Brückenbauwerk und Baubehelfe - Straßen- und Wegeaufbruch ca. 2.000 m² - Erdarbeiten (Aushub + Verfüllung) ca. 6.000 m³ - Verbauarbeiten (Spundwände, Trägerbohlwände) ca. 600 m² - Rückbau Bestandsbauwerk (Stahlbeton) ca. 1.300 m³ - unbew. Unterbeton ca. 400 m³ - Stahlbetonarbeiten Unterbauten ca. 700 m³ - Stahlarbeiten Überbau ca. 75 t - Stahlbetonarbeiten Überbau ca. 350 m³ - Straßen- und Wegebau einschl. Entwässerung ca. 2.000 m²

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 829005-2026
+Notice type: cn-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – A4, AS Dresden-Neustadt bis AD Dresden-Flughafen, Los 7 Beschilderung
+Notice title [ENG]: Germany – Motorway construction works – A4, AS Dresden-Neustadt bis AD Dresden-Flughafen, Los 7 Beschilderung
+Procedure title [DEU]: A4, AS Dresden-Neustadt bis AD Dresden-Flughafen, Los 7 Beschilderung
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Ost
+CPV: 45233110, 45233124
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 503048 EUR
+Estimated value: 503048 EUR
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 05992770-3062-4ac6-949a-55da1f956717
+Official language: DEU
+
+Procedure description [DEU]:
+A4, AS Dresden-Neustadt bis AD Dresden-Flughafen, Los 7 Beschilderung
+Lot title [DEU]: A4, AS Dresden-Neustadt bis AD Dresden-Flughafen, Los 7 Beschilderung
+
+Lot description [DEU]:
+Die Ausschreibung beinhaltet Leistungen für die Erneuerung der wegweisenden und KleinBeschilderung im Zuge der Fahrbahnerneuerung auf der Bundesautobahn (BAB) 4 zwischen AS Dresden-Neustadt und AD Dresden-Nord, Richtungsfahrbahn Görlitz zwischen Betr.-km 6,3 und Betr.-km 0,7. Zusätzlich sind für die beiden Verkehrskragarme BW1VK2 l (AS Dresden-Flughafen) und BW3VK1 l (AS Dresden-Hellerau) Ersatzneubauten zu errichten. Grobmengen: Rückbau Beschilderung Strecke Verkehrsschild bis 1,1 m² mit Aufstellvorrichtung abbauen 78 St Verkehrsschild bis 1,1 m² abbauen, Aufstellvorrichtung verbleibt 21 St Verkehrsschild über 1,1 m² bis 5 m² abbauen 2 St Verkehrsschild über 5 m² bis 10 m² abbauen 1 St Verkehrsschild über 10 m² bis 15 m² abbauen 4 St Verkehrsschild über 15 m² bis 20 m² abbauen 2 St Verkehrsschild über 20 m² bis 25 m² abbauen 1 St Verkehrsschild über 25 m² bis 30 m² abbauen 1 St Verkehrsschild über 30 m² bis 35 m² abbauen 1 St Demontage vorhandener Schildhalterungen 41 St Neubau Beschilderung Strecke Verkehrsschild Ronde, Dreieck, Quadrat, Größe 2 und 3, anbringen 36 St Verkehrsschild VZ 450-50, 450-51, 450-52 anbringen 9 St Verkehrsschild VZ 333, 0,95 m x 3,45 m, anbringen 2 St Verkehrsschild VZ 625 und VZ 626 anbringen 15 St Verkehrsschild VZ 310, 311.1, 330.1, 330.2 anbringen 12 St Verkehrsschild VZ 430 anbringen 8 St Verkehrsschild VZ 460-xx anbringen 5 St Zusatzzeichen anbringen 3 St Kilometertafel, 0,26 m x 0,50 m, anbringen 11 St Großflächigen Wegweiser über 9 m² bis 10 m² anbringen 1 St Großflächigen Wegweiser über 10 m² bis 12 m² anbringen 3 St Großflächigen Wegweiser über 12 m² bis 14 m² anbringen 1 St Großflächigen Wegweiser über 14 m² bis 16 m² anbringen 2 St Großflächigen Wegweiser über 20 m² bis 24 m² anbringen 1 St Großflächigen Wegweiser über 24 m² bis 28 m² anbringen 1 St Großflächigen Wegweiser über 32 m² bis 36 m² anbringen 1 St Schildhalter bis 5 m herstellen und montieren 41 St Rohrpfosten aufstellen 20 St Gabelständer aufstellen 55 St Rohrrahmen aufstellen einschl. Fundament 6 St Schildfundament als Fertigteil herstellen (55 Stück) 36 m³ Ersatzneubau VKT Aluminiumkonstruktion abbrechen 12,000 t Beton abbrechen 28,000 m³ Strauchbestand roden 20,000 m² Oberboden abtragen und andecken 10,000 m³ Gelagerten Boden bzw. Fels des AG aufnehmen 4,000 m³ Planum herstellen 33,000 m² Rasenansaat herstellen 90,000 m² Baugrube herstellen 135,000 m³ Suchgraben herstellen 15,000 m³ Baustoff liefern und in Baugrube einbauen 9,000 m³ Boden des AG in Baugrube einbauen 131,000 m³ Stahlspundwand herstellen und ziehen 80,000 m² Beton für Sauberkeitsschicht herstellen 36,000 m² Bewehrten Beton einbauen einschl. Schalung 44,000 m³ Betonstahl einbauen 4,000 t Stahlkonstruktion herstellen und montieren 7,200 t Stahlankerkonstruktion einbauen 2 St Messbolzen einbauen 4 St Stahlbauteile vorbereiten und mit Korrosionsschutz versehen 6 St Bauwerksschild und Typenschild liefern und einbauen 4 St

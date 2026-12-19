@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 716844-2026
+Notice type: pin-only
+Publication date: 2026-10-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Filmarchiv Hoppegarten II. BA
+Notice title [ENG]: Germany – Construction work – Neubau Filmarchiv Hoppegarten II. BA
+Procedure title [DEU]: Neubau Filmarchiv Hoppegarten II. BA
+Buyer [DEU]: Brandenburgischer Landesbetrieb für Liegenschaften und Bauen (BLB)
+CPV: 45000000
+Place of performance (NUTS): DE409
+Contract nature: works
+Total value: 55248703 EUR
+Estimated value: 55248703 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Filmarchiv Hoppegarten II. BA

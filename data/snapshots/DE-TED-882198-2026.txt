@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882198-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Heimen – Fensterarbeiten
+Notice title [ENG]: Germany – Sheltered housing construction work – Fensterarbeiten
+Procedure title [DEU]: Fensterarbeiten
+Buyer [DEU]: Vergabekammer Nordbayern, Postfach 606, 91511 Ansbach
+Winner [DEU]: Schuller-Holzbau GmbHAmberger Str. 3992260 Ammertahl
+CPV: 45211200, 45000000
+Place of performance (NUTS): DE242
+Procedure type: open
+Contract nature: works
+Total value: 560175 EUR
+Result value: 560175 EUR
+Procedure identifier: 83c36997-4864-4e97-bd65-43d3fbeabb69
+Official language: DEU
+
+Procedure description [DEU]:
+Kunststofffenster, Rollladen, Pfosten-Riegel-Elemente
+Lot title [DEU]: Fensterarbeiten
+
+Lot description [DEU]:
+Fenster liefern und einbauen, Rollläden, Pfosten-Riegel-Elemente

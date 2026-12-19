@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 717116-2026
+Notice type: pin-only
+Publication date: 2026-10-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Marktinformation zum Oberbauprogramm 2027
+Notice title [ENG]: Germany – Railway construction works – Marktinformation zum Oberbauprogramm 2027
+Procedure title [DEU]: Marktinformation zum Oberbauprogramm 2027
+Buyer [DEU]: DB Netz AG (Bukr 16)
+CPV: 45234100, 45236000
+Place of performance (NUTS): DE712
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Marktinformation zu geplanten Oberbauvergaben der DB InfraGO AG Geschäftsbereich Fahrweg im Rahmen des Oberbauprogramms in 2027 (alle Regionen)

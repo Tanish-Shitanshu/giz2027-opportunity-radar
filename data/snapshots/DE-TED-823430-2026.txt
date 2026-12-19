@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 823430-2026
+Notice type: can-standard
+Publication date: 2026-11-26+01:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B0009 Brücke Königsbrücker Straße Los 1 Ingenieurbau
+Notice title [ENG]: Germany – Bridge construction work – B0009 Brücke Königsbrücker Straße Los 1 Ingenieurbau
+Procedure title [DEU]: B0009 Brücke Königsbrücker Straße Los 1 Ingenieurbau
+Buyer [DEU]: AGG, best. aus Landeshauptstadt Dresden/Straßen- u. Tiefbauamt u. Dresdner Verkehrsbetriebe AG
+Winner [DEU]: BiGe Hentschke Bau GmbH / Metzner GmbH
+CPV: 45221110, 45233120, 45112000, 45111100
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 12501716.62 EUR
+Result value: 12501716.62 EUR
+Estimated value: 15243809.86 EUR
+Procedure identifier: 6f730008-6af1-4ded-9b40-3409af80ecd0
+Official language: DEU
+
+Procedure description [DEU]:
+2026-66-00024 B0009 - Brücke im Zuge der Königsbrücker Straße über die Anlagen der DB AG Los 1 Ingenieur- und Straßenbau
+Lot title [DEU]: B0009 Brücke Königsbrücker Straße Los 1 Ingenieurbau
+
+Lot description [DEU]:
+Abbruch Brücken Zug a+b+c mit Stützwänden: 5.200 m³ Rückbau Bestandsbauwerke Neubau Brücken Zug a+b+c mit Stützwänden: 17.000 m³ Baugrube herstellen; 21.000 m³ Bauwerkshinterfüllung herstellen; 190 m Ortbetonpfahl herstellen; 6.000 m³ Stahlbeton herstellen; 900 m² Spundwandprofile; 200 m Stabanker; 320 t Stahlträger - Schweißprofile; 250 m³ Stahlbeton-Halbfertigteile Fahrbahnplatte; 250 m³ Ortbetonergänzung Fahrbahnplatte herstellen Verkehrsanlage: 1.300 m³ Asphaltbefestigung aufnehmen, 2.000 m² Asphaltbefestigung einbauen

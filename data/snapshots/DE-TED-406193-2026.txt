@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 406193-2026
+Notice type: cn-standard
+Publication date: 2026-06-12+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten_rerl
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten_rerl
+Procedure title [DEU]: Baumeisterarbeiten_rerl
+Buyer [DEU]: Münchner Wohnen GmbH
+CPV: 45000000, 45210000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-15+02:00
+Procedure identifier: 8c874737-ae70-49bc-b741-79bc6f4dbbd8
+Official language: DEU
+
+Procedure description [DEU]:
+Im Rahmen des Projekts wird eine umfassende energetische Sanierung des Gebäudes durchgeführt. Es wird eine thermische Hülle um das Gebäude gebildet. Die thermische Hülle umfasst das Ersetzen der Fenster durch neue, energieeffiziente Fenster, die Ergänzung eines WDVS an den Fassaden und die Dämmung der Keller- und Speicherdecke von der Unterseite. Zur Anbringung der Kellerdeckendämmung ist der vollständige Rückbau sämtlicher Mieterabteile im Keller erforderlich. Das Mietereigentum wird für die Dauer der Arbeiten fachgerecht ausgeräumt, zwischengelagert und nach Abschluss der Maßnahmen wieder eingebracht. Ziel der Sanierungsmaßnahme ist das Erreichen des EH55. Grobmassen der Schwerpunktpositionen: Miet- bzw. Wohneinheiten (Dokumentation, Beihilfe bei Räumung, Abbruch der Abteile, Bestandsaufnahme, Entsorgung, Montage neue Abteile, etc. 111 Stück Bauzaun, Stahlrohrrahmen: 885 m Baumschutzzaun: 400 m Lagercontainer (20ft Seecontainer) 11 Stück Absetzcontainer: 80 Stück Tausch der Kellerfenster (Kunststoff, 2-fach verglast, Größe ca. 0,7/0,6 m, 1,40/0,58m, 1,0/0,55m, 1,10/0,50m, 0,9/0,5m, 1,55/1,25m, 1,10/1,0 m, 0,5/0,5 m : 153 Stück De- und Neumontage der Mietertrennwände: 300 lfm Kellerdeckendämmung (mineralisch geb. Holzwolle – Dämmplatten 105mm): 1700 m2 Flankendämmung innenseitig KG: 700 m2 Fenster Abbruch EG-3. Bzw. 4.OG: 786 Stück Abbruch Rollladen EG: 124 Stück Glattstrich der Leibungen ca. bis 15cm: 6300 lfm Putzarbeiten Fenster- und Türleibungen: 4700 lfm Kernbohrungen Mauerwerk bzw. Stahlbeton (DN 100 - DN 150): 166 Stück Verschließen von Kaminöffnungen: 166 Stück Dämmung der Speicherdecke (Mineralwolle mit Holzspanverlegeplatten): 2572,21 m2 Dämmung Treppenraum: 285 m2 De- und Neumontage T30 Türen: 24 Stück Aushub Sockelzone: 152 m3 Wiederverfüllen mit geliefertem Kies: 152 m3
+Lot title [DEU]: Baumeisterarbeiten_rerl
+
+Lot description [DEU]:
+Im Rahmen des Projekts wird eine umfassende energetische Sanierung des Gebäudes durchgeführt. Es wird eine thermische Hülle um das Gebäude gebildet. Die thermische Hülle umfasst das Ersetzen der Fenster durch neue, energieeffiziente Fenster, die Ergänzung eines WDVS an den Fassaden und die Dämmung der Keller- und Speicherdecke von der Unterseite. Zur Anbringung der Kellerdeckendämmung ist der vollständige Rückbau sämtlicher Mieterabteile im Keller erforderlich. Das Mietereigentum wird für die Dauer der Arbeiten fachgerecht ausgeräumt, zwischengelagert und nach Abschluss der Maßnahmen wieder eingebracht. Ziel der Sanierungsmaßnahme ist das Erreichen des EH55. Grobmassen der Schwerpunktpositionen: Miet- bzw. Wohneinheiten (Dokumentation, Beihilfe bei Räumung, Abbruch der Abteile, Bestandsaufnahme, Entsorgung, Montage neue Abteile, etc. 111 Stück Bauzaun, Stahlrohrrahmen: 885 m Baumschutzzaun: 400 m Lagercontainer (20ft Seecontainer) 11 Stück Absetzcontainer: 80 Stück Tausch der Kellerfenster (Kunststoff, 2-fach verglast, Größe ca. 0,7/0,6 m, 1,40/0,58m, 1,0/0,55m, 1,10/0,50m, 0,9/0,5m, 1,55/1,25m, 1,10/1,0 m, 0,5/0,5 m : 153 Stück De- und Neumontage der Mietertrennwände: 300 lfm Kellerdeckendämmung (mineralisch geb. Holzwolle – Dämmplatten 105mm): 1700 m2 Flankendämmung innenseitig KG: 700 m2 Fenster Abbruch EG-3. Bzw. 4.OG: 786 Stück Abbruch Rollladen EG: 124 Stück Glattstrich der Leibungen ca. bis 15cm: 6300 lfm Putzarbeiten Fenster- und Türleibungen: 4700 lfm Kernbohrungen Mauerwerk bzw. Stahlbeton (DN 100 - DN 150): 166 Stück Verschließen von Kaminöffnungen: 166 Stück Dämmung der Speicherdecke (Mineralwolle mit Holzspanverlegeplatten): 2572,21 m2 Dämmung Treppenraum: 285 m2 De- und Neumontage T30 Türen: 24 Stück Aushub Sockelzone: 152 m3 Wiederverfüllen mit geliefertem Kies: 152 m3

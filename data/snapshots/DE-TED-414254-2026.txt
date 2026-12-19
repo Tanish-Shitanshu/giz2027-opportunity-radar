@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 414254-2026
+Notice type: cn-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Militärgebäude und -einrichtungen – Leitungsbau, Stützwand
+Notice title [ENG]: Germany – Construction work for military buildings and installations – Leitungsbau, Stützwand
+Procedure title [DEU]: Leitungsbau, Stützwand
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+CPV: 45216200
+Place of performance (NUTS): DEG02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-23+02:00
+Procedure identifier: 16d269e7-1ca4-42e7-8722-c0907918346a
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau zentrales Waffenkammergebäude in der Liegenschaft Pionierkaserne Gera-Hain, Zum Hain 1 in 07554 Gera
+Lot title [DEU]: Leitungsbau, Stützwand
+
+Lot description [DEU]:
+Neubau zentrales Waffenkammergebäude Leitungsbau, Stützwand . auszugsweiser Leistungsumfang 2.540,00 m² Geotextil 2.108,00 m² Schottertragschicht 160,00 m³ Verfüllung mit Schotter 200,00 m² mähen, Oberboden abtragen, wieder auftragen, Rasenplanung, Rasensaat 175,00 m Kabeltrasse ausheben, Rückverfüllung 770,00 m Kabelschutzrohr 260,00 m³ Leitungsgraben für Nahwärmeleitung ausheben und Verfüllung 63,00 m³ Leitungsgraben für TW-Leitung ausheben und Verfüllung 35,00 m Verlegung Druckrohrleitung für TW-Anschluss 300,00 m³ Schachtgräben für Schmutzwasserkanal ausheben und Verfüllung 172,00 m offene Wasserhaltung 110,00 m Steinzeugrohre verlegen sowie Schächte versetzen 884,00 m³ Schachtgräben für Regenwasserkanal ausheben und Verfüllung 182,00 m Entwässerungsleitung 112,00 m³ Aushub für Zisterne 1,00 St Regenspeicher liefern und montieren 22,00 m Ortbeton-Stützmauer inkl. Schalung, Betonstahl, Fugenausbildung, etc.

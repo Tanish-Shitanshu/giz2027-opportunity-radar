@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 700788-2026
+Notice type: cn-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – NSS Neubau 2-Feld-Sporthalle, Schwerin, VE060 Gerüstarbeiten
+Notice title [ENG]: Germany – Scaffolding work – NSS Neubau 2-Feld-Sporthalle, Schwerin, VE060 Gerüstarbeiten
+Procedure title [DEU]: NSS Neubau 2-Feld-Sporthalle, Schwerin, VE060 Gerüstarbeiten
+Buyer [DEU]: Erzbistum Hamburg
+CPV: 45262100
+Place of performance (NUTS): DE804
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: c9154007-877e-437d-a373-9f875ee942c8
+Official language: DEU
+
+Procedure description [DEU]:
+Es soll eine 2-Feld-Sporthalle und ein einseitiger Sozialtrakt errichtet werden. Der Gebäudegrundriss hat Außenabmessungen von 49,00m x 34,15m, d.h. ca. 1.440m2. Diese Vergabeeinheit beinhaltet das Auf- und Abbauen sowie das Vorhalten von Arbeits- und Schutzgerüsten. Weiterer Inhalt ist eine Bautreppe, Maßnahmen zum Bautenschutz, Technische Bearbeitungen, Baustelleneinrichtung für die eigenen Leistungen und Hebezeug.
+Lot title [DEU]: NSS Neubau 2-Feld-Sporthalle, Schwerin, VE060 Gerüstarbeiten
+
+Lot description [DEU]:
+Gegenstand der Leistung Vergabeeinheit VE 060 Gerüstarbeiten sind das Aufbauen- und Abbauen sowie das Vorhalten zur Gebrauchsüberlassung ca. 20 Wochen von Arbeits- und Schutzgerüsten DIN 4420 zur Nutzung für Montagearbeiten u.a. hinterlüftete Brettholz-Fassadenbekleidung, Alu-Blechverwahrungen, -Simse, -Deckleisten der Gewerke Fensterbau und P/R-Fassaden, Alu-Attikaverwahrung sowie Technischer Ausbau u.a. RW-Fallrohre, Blitzschutz, Lüftungsgitter an den Außenwänden einer Sporthalle mit Sozialtrakt in Holzbauweise ab OK Stahlbeton-Bodenplatte sowie zum Schutz gegen Absturz für die Ausführung von Dachdichtungsarbeiten. Fassadengerüste nach DIN EN 12810: Ausführung von ca. 1.682m2 längenorientierter Standgerüste LK3 SW09 mit innenliegenden Etagenleitern, Aufbau Gerüst an 7 Außenwänden in Holzrahmenbauweise; Attikahöhen ab OKG ca. 9,60 bis 10,95m Sporthalle/Haupterschließung, ca. 7,40m Sozialtrakt; Ausführung der obersten Gerüstlage als Fanglage mit Geländer und Seitenschutz nach DIN 4420-1, ca. 58m Seitenschutz (Innengeländer) Fassade, 2 Gerüsttreppentürme als einläufige Podesttreppen nach BGR 113 und DIN EN 12811-1 "Arbeitsgerüste", aus Systemteilen in das Fassadengerüst integriert, 3 Übertritte von Gerüstlage zur Dachkonstruktion ca. 14m Überbrückungen, ca. 12m Schutzdächer zum Schutz der Zugangsbereiche vor herabfallenden Gegenständen, ca. 255m2 Schutznetze als Gerüstbekleidungen. Sonstiges: 1 Bautreppe, einläufig zur vertikalen Erschließung einer Geschossebene, Überbrückung Geschosshöhe ca. 3m; ca. 45m Maßnahmen zum Bautenschutz auf dem Flachdach; Technische Bearbeitung: Projektierung = Erstellen Werkstatt- und Montageplanung Gerüst Nachweise = Erstellen Gerüststatik Baustelleneinrichtung: Einrichten, Betreiben und Vorhalten bis Fertigstellung der Leistung und rückstandloser Rückbau alle für die Durchführung der eigenen Leistung erforderlichen Maßnahmen, Hilfsmittel, Geräte und Serviceeinrichtungen auf der Baustelle. Montage: Hebezeuge für die Anlieferung und Montage der Bauteile bis zum Einbauort.

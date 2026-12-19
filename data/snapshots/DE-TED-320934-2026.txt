@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 320934-2026
+Notice type: cn-standard
+Publication date: 2026-05-11+02:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – VE 3.13 Fliesenarbeiten
+Notice title [ENG]: Germany – Tiling work – VE 3.13 Fliesenarbeiten
+Procedure title [DEU]: VE 3.13 Fliesenarbeiten
+Buyer [DEU]: Ausbildungszentrum Gesundheit und Pflege Havelland GmbH
+CPV: 45431000, 45214800, 45261420
+Place of performance (NUTS): DE408
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: 909f75a0-a81a-48e5-b08f-b212d310182f
+Official language: DEU
+
+Procedure description [DEU]:
+Die AGP Havelland GmbH, eine Tochtergesellschaft der Havelland Kliniken GmbH und des Landkreises Havelland für die Aus- und Fortbildung in Gesundheitsberufen, plant den 2. Bauabschnitt für die Errichtung einer beruflichen Schule am Standort Nauen. Die Schule ist insgesamt 4-zügig auszulegen, in einem ersten Bauabschnitt (Fertigstellung 2019) sind bereits die ersten zwei Züge errichtet worden. Insgesamt werden rund 1.340 qm Nutzfläche im 2. Bauabschnitt realisiert. Daraus ergibt sich eine Bruttogrundfläche BGF von etwa 1.850 qm. Für die Realisierung steht das Grundstück im Neubaugebiet "Ketziner Straße" in Nauen mit einer Größe von etwa 4.735 qm zur Verfügung, das innerhalb eines rechtsgültigen Bebauungsplans liegt. Verbunden mit dem Grundstück ist die Wärmeversorgung über ein bestehendes Nahwärmenetz. Das Gebäude soll für eine 4-zügige generalistische Pflegeausbildung konzipiert werden. Nach den ersten beiden Zügen aus dem 1.BA werden jetzt der dritte und vierte Zug in einem Erweiterungsbau realisiert. Zentrale Einrichtungen des ersten Bauabschnitts (Raumprogramm, Haustechnik) sind bereits für die Erweiterung bzw. die Erweiterbarkeit ausgelegt. Es handelt sich um einen dreigeschossigen Erweiterungsbau, der auf der Nordseite über einen "Verbinder" an die Giebelwand des dreigeschossigen Bestandsbaus angeschlossen wird. Der Anbau wird in Massivbauweise mit Massivdach ausgeführt und ist nicht unterkellert. Abmessungen des Erweiterungsbaus, inkl. Verbinder: Grundfläche: ca. 42 x 16m - Erweiterungsbau: ca. 36m x 16m - Verbinder: 6m x 12m Höhe: bis ca. 13,2m über Gelände
+Lot title [DEU]: VE 3.13 Fliesenarbeiten
+
+Lot description [DEU]:
+Die Errichtung des Erweiterungsbaus erfolgt im laufenden Lehrbetrieb. Tragende Bauteile: überwiegend Stahlbeton-Halbfertigteile Leistungen: Fliesen- und Abdichtungsarbeiten im Innenbereich. Die Leistungen umfassen die Vorbereitung und den Belagsaufbau für ca. 670 m² Wand- und Bodenflächen: Vorbereitung & Abdichtung: Untergrundvorbereitung sowie Verbundabdichtung der Klassen W0-I bis W3-I (ca. 630 m²). Bodenbeläge: ca. 270 m² Feinsteinzeug (30x60 cm, R10B) und 50 m² (60x60 cm, R11) sowie die Belegung von 42 Treppenstufen. Wandbeläge: ca. 350 m² Steingutfliesen (30x60 cm). Abschluss & Zubehör: Einbau von Edelstahlprofilen, elastische Verfugung, 14 Wandspiegel (60x90 cm) sowie 3 Sauberlaufsysteme.

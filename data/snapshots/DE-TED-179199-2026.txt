@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 179199-2026
+Notice type: cn-standard
+Publication date: 2026-03-16+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Bildungscampus - Neue Oberschule in Görlitz | Los 1202 - Rohbau Altbau | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Notice title [ENG]: Germany – Structural shell work – Bildungscampus - Neue Oberschule in Görlitz | Los 1202 - Rohbau Altbau | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Procedure title [DEU]: Bildungscampus - Neue Oberschule in Görlitz | Los 1202 - Rohbau Altbau | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Buyer [DEU]: Stadtverwaltung Görlitz
+CPV: 45223220
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-14+02:00
+Procedure identifier: 019ce66f-4ba6-4ebb-9024-075b55aad8df
+Official language: DEU
+
+Procedure description [DEU]:
+Bildungscampus - Neue Oberschule in Görlitz | Los 1202 - Rohbau Altbau | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Lot title [DEU]: Bildungscampus - Neue Oberschule | Los 1202 - Rohbau Altbau
+
+Lot description [DEU]:
+Die Rohbauarbeiten umfassen 3 Gebäude in unterschiedlichen Abmessungen: Altbau Ost, Altbau West und Fahrradremise. Die Arbeiten beinhalten insgesamt: Ausbau von 23 Stück Metallfensterelementen, unterschiedlicher Größe; 770 m² Innenputz an Wänden und Decken abschlagen und entsorgen, 116 m² Wandfliesen im Dickbett abbrechen und entsorgen, 400 m² Bodenplatte und Unterbau, innerhalb der Gebäude abbrechen und entsorgen, Mauerwerksöffnungen herstellen, bzw. schließen, Mauerwerksdicke bis 65 cm, 40 m² Mauerwerksbehandlung zur Schwammsanierung, Einbau einer zusätzlichen Stahlbeton-Decke, 220 m², und einer ¼ gewendelten Treppe, 125 m² neue Stahlbeton-Innenwände, 7 m neue Stahlbetonstützen bis 20/40 cm, 384 m² Herstellen neue Bodenplatte, inkl. Unterbau, 170 m² nachträgliche Abdichtung auf Außenwänden, 380 m² Abdichtung auf Bodenflächen, radondicht, 70 m Horizontalsperre in Wänden im Mauersägeverfahren herstellen, 58 m Risse im Mauerwerk sanieren, 50 m Grundleitungsverlegung, 1 Stück Portalrahmen aus Stahlbeton als Fertigteil, Abmessung: Breite 3 m, Höhe 3,20 m, Tiefe 1 m, Bauteilstärke 0,3 m; Sicherungsmaßnahmen mit 185 m² Öffnungsverschluss, 42 m Absturzsicherung, 30 m² Öffnungsüberdeckung;

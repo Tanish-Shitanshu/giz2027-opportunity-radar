@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851480-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten - Gesamtschule Münster-West - Erweiterungsneubau
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten - Gesamtschule Münster-West - Erweiterungsneubau
+Procedure title [DEU]: Rohbauarbeiten - Gesamtschule Münster-West - Erweiterungsneubau
+Buyer [DEU]: Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement
+CPV: 45223220, 45000000, 45112000, 45232450, 45262310, 45262520, 45320000
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-21+01:00
+Procedure identifier: ae5de314-1c12-4061-91f3-1eeb2bed7f41
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten - Gesamtschule Münster-West - Erweiterungsneubau
+
+Lot description [DEU]:
+Erd- und Entwässerungsarbeiten, Maurer-, Stahlbeton- und Klinkerarbeiten, Abdichtungsarbeiten

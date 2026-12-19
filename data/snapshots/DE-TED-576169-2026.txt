@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 576169-2026
+Notice type: cn-standard
+Publication date: 2026-08-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wohnhäuser – Kurz GÜ Generalübernehmerleistungen BV Zum Hechtgraben 1
+Notice title [ENG]: Germany – Construction work for houses – Kurz GÜ Generalübernehmerleistungen BV Zum Hechtgraben 1
+Procedure title [DEU]: Kurz GÜ Generalübernehmerleistungen BV Zum Hechtgraben 1
+Buyer [DEU]: HOWOGE Wohnungsbaugesellschaft mbH
+CPV: 45211100, 45211340
+Place of performance (NUTS): DE300
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 5a8c5a18-a6cc-42e9-bfce-8ec3d7395942
+Official language: DEU
+
+Procedure description [DEU]:
+Die HOWOGE Wohnungsbaugesellschaft mbH (HOWOGE) plant auf dem Grundstück Zum Hechtgraben 1, 13051 Berlin-Lichtenberg OT Hohenschönhausen die Umnutzung und energetische Sanierung eines ehemaligen Verwaltungsgebäudes zu einem Wohngebäude mit ergänzenden Gewerbeeinheiten im Erdgeschoss. Das Gebäude wurde ursprünglich als Seniorenwohnheim errichtet, später als Verwaltungsgebäude genutzt und steht derzeit leer. Es handelt sich um ein Gebäude in Stahlbeton-Skelett-Bauweise (Bautyp SKBM 72). Dieses wird im Vorfeld einer Teilentkernung sowie Schadstoffsanierung unterzogen und die Stahlbetonbalkone werden zurückgebaut – separat vergebene Leistungen-. Die vorhandene Tragstruktur bleibt im Wesentlichen erhalten und wird durch erforderliche konstruktive, technische und brandschutztechnische Maßnahmen - als Teil der GÜ-Leistungen - ergänzt. An den Außenlängswänden kommen nichttragende Holztafelelemente in feuerhemmender Bauweise (F30-B) zum Einsatz (Außenbeplankung mit zementgebundenen Bauplatten oder gleichwertig, nichtbrennbarer Dämmung, Luftdichtheitsebene/Dampfbremse gemäß bauphysikalischem Konzept, Innenbeplankung aus Holzwerkstoffplatte und Gipsfaser-/Gipsplatte).Es sollen 91 Mietwohnungen und 2 Gewerbeeinheiten entstehen. Die Leistung umfasst die schlüsselfertige und bezugsfertige Herstellung des Bauvorhabens einschließlich der erforderlichen Planungs-, Koordinations-, Nachweis-, Bau- und Dokumentationsleistungen auf Grundlage der funktionalen Leistungsbeschreibung und der weiteren Planungsunterlagen (erst Bestandteil der Vergabeunterlagen, die später an die ausgewählten Bieter übergeben werden). Die Leistungsphasen 1-4 sowie 5 (hier nur FLB mit Leitdetails) wurden durch einen Generalplaner erbracht. Mit der Erteilung der Baugenehmigung wird im Laufe des Vergabeverfahrens gerechnet.
+Lot title [DEU]: Kurz GÜ Generalübernehmerleistungen
+
+Lot description [DEU]:
+Die zu vergebenden Leistungen betreffen die schlüsselfertige und bezugsfertige Herstellung des Bauvorhabens durch einen Generalübernehmer basierend auf der vom AG erstellten Entwurfsplanung (LP3) und der Genehmigungsplanung (LP4) und der Leitdetails (LP5.) Bestandteil der Leistung sind sowohl sämtliche zur vollständigen Herstellung des Bauvorhabens erforderlichen hochbaulichen, fachtechnischen sowie garten- und landschaftsbaulichen Bauleistungen als auch sämtliche noch erforderlichen Planungsleistungen der Ausführungsplanung für die Objektplanung, die Technische Ausrüstung, die Tragwerksplanung und die Freianlagenplanung, einschließlich aller noch erforderlichen Gutachter- und Sachverständigenleistungen. Für die zu vergebenden Leistungen (KG 200700) wird eine Kostenobergrenze von 2.900,00 €/m² Mietfläche (inkl. 19% Ust.) Bei einer Mietfläche von ca. 7.250 m² insgesamt daher ca. 21,0 Mio. € (brutto), die unbedingt einzuhalten ist. Diese Kostenobergrenze wurde ermittelt auf der Grundlage eines festgelegten Investitionsbudgets. Dieses Investitionsbudget stellt die für die Beauftragung des Generalübernehmers maximal zur Verfügung stehenden finanziellen Mittel und damit die maximal zulässige Vergütung dar, die für die zu vergebenden Leistungen versprochen und ausgegeben werden kann und darf. Zuschlagsfähige Angebote, die die vorbezeichnete Kostenobergrenze überschreiten, werden vom Vergabeverfahren ausgeschlossen. Sollten alle zuschlagsfähigen Angebote die vorbezeichnete Kostenobergrenze überschreiten, wird die Vergabe wegen Unwirtschaftlichkeit aufgehoben.

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883656-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Umbau und Sanierung Bahnhofgebäude, Am Bahnhof 17 in 09599 Freiberg
+Notice title [ENG]: Germany – Carpentry installation work – Umbau und Sanierung Bahnhofgebäude, Am Bahnhof 17 in 09599 Freiberg
+Procedure title [DEU]: Umbau und Sanierung Bahnhofgebäude, Am Bahnhof 17 in 09599 Freiberg
+Buyer [DEU]: Stadtverwaltung Freiberg – Dezernat für Stadtentwicklung und Bauwesen
+Winner [DEU]: HTS Holzbau GmbH
+CPV: 45422000
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Total value: 70793.7 EUR
+Result value: 70793.7 EUR
+Estimated value: 86957.4 EUR
+Procedure identifier: 01a0d34e-ef3e-4bb5-b809-74d7fd039b46
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau und Sanierung Bahnhofgebäude, Am Bahnhof 17 in 09599 Freiberg
+Lot title [DEU]: Los 02.1 - Sanierung Holzdecken GT5
+
+Lot description [DEU]:
+Im Los 02.1 - Sanierung Holzdecken GT5 sind u.a. folgende Leistungen erhalten: • 245 m² Seekieferplatten, bis 25 mm, abschnittsweise ausbauen, entsorgen • 245 m² Geschossdecke, Holz, abstützen • 410 m Deckenbalken entfernen, entsorgen • 10,6 m³ Brettschichtholz GL24, Fichte/Tanne/Kiefer, liefern, 16/28 cm • 440 m Abbund, Brettschichtholz, Deckenkonstruktion • 245 m² Deckenbelag, OSB/3-Platte, Nut und Feder, 25 mm • 3 m³ Bauschnittholz, C24, Fichte/Tanne/Kiefer, liefern, bis 20/28 cm • 200 m Abbund Bauholz bis 20/28 cm

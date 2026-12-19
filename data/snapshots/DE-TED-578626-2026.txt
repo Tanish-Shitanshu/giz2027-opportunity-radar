@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 578626-2026
+Notice type: cn-standard
+Publication date: 2026-08-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Staatliches Bauamt Schweinfurt
+CPV: 45223220, 45112000, 45232410, 45262310, 45262426
+Place of performance (NUTS): DE266
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-01+02:00
+Procedure identifier: dcaa4d1d-4697-47e1-8c99-bc19a5a5bd07
+Official language: DEU
+
+Procedure description [DEU]:
+B62HE065130001 KÖN_FA, Neubau Bearbeitungsstelle KÖN Bohrpfähle ca. 390 m3 Erdarbeiten 880 m2 Schalung Sichtbeton 505 m2 Baustahl 170 t Schaumglasschotter 545 m3
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+B62HE065130001 KÖN_FA, Neubau Bearbeitungsstelle KÖN Bohrpfähle ca. 390 m3 Erdarbeiten 880 m2 Schalung Sichtbeton 505 m2 Baustahl 170 t Schaumglasschotter 545 m3

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 170644-2026
+Notice type: cn-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Gymnasium im Schloss - Neubau EB II - Fassadenarbeiten mit Stahlelementen und Sonnenschutz
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Gymnasium im Schloss - Neubau EB II - Fassadenarbeiten mit Stahlelementen und Sonnenschutz
+Procedure title [DEU]: Gymnasium im Schloss - Neubau EB II - Fassadenarbeiten mit Stahlelementen und Sonnenschutz
+Buyer [DEU]: Stadt Wolfenbüttel
+CPV: 45421100, 45210000, 45261410
+Place of performance (NUTS): DE91B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-09+01:00
+Procedure identifier: b3d738e8-2db8-4651-a60c-11513a1de8d2
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Wolfenbüttel beabsichtigt auf dem Gelände des Gymnasiums im Schloss die Baumaßnahme „GIS Erweiterungsbau II“ umzusetzen und dafür die Fassadenarbeiten mit Stahlelementen und Sonnenschutz zu vergeben.
+Lot title [DEU]: Gymnasium im Schloss - Neubau EB II - Fassadenarbeiten mit Stahlelementen und Sonnenschutz
+
+Lot description [DEU]:
+Erweiterungsbau an das bestehende Gymnasium im Schloss, Schlossplatz 13, in Wolfenbüttel. Erweiterungsbau mit tragenden Elementen aus Stahlbeton, mit Innen- und Außenwänden aus Holztafelwänden und Decken als Holzverbunddecken, in der Sanitärmittelzone mit Stahlbetonkern. Folgende Leistungen sollen ausgeführt werden: Herstellung und Montage von vorgefertigten Holztafelbau-Außenwänden Herstellung und Montage von vorgefertigten Holztragelementen der Holzverbunddecken Herstellung und Montage von vorgefertigter Holzbauattika und Sheddach

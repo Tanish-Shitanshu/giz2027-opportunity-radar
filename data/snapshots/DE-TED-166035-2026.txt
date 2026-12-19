@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 166035-2026
+Notice type: can-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Um- und Neubau Rathaus Grefrath - Putzarbeiten (Außenwandputz / Fassadenputz)
+Notice title [ENG]: Germany – Plastering work – Um- und Neubau Rathaus Grefrath - Putzarbeiten (Außenwandputz / Fassadenputz)
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Putzarbeiten (Außenwandputz / Fassadenputz)
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: Mesa Putz und Trockenbau
+CPV: 45410000
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Total value: 97762.35 EUR
+Result value: 97762.35 EUR
+Procedure identifier: 2f08fb82-a0cd-4de2-a97e-8d0dc6f50a38
+Official language: DEU
+
+Procedure description [DEU]:
+Putzarbeiten (Außenwandputz / Fassadenputz)
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Putzarbeiten (Außenwandputz / Fassadenputz)
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der bauseitige Rohbau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Leistungen: Außenwandputz auf Ziegelmauerwerk mit Egalisierungsanstrich an Nord-, Ost- und Westfassade EG bis 2. OG, Nordseite = ca. 500 m², Ostgiebel = ca. 180 m², Westgiebel = ca. 150 m²

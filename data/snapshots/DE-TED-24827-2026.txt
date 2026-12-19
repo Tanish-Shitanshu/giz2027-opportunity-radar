@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 24827-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rettungszentrum West, Neubau, Saturnstraße, Los 306 Rohbau
+Notice title [ENG]: Germany – Structural shell work – Rettungszentrum West, Neubau, Saturnstraße, Los 306 Rohbau
+Procedure title [DEU]: Rettungszentrum West, Neubau, Saturnstraße, Los 306 Rohbau
+Buyer [DEU]: Stadt Leipzig
+CPV: 45223220
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-20+01:00
+Procedure identifier: 04096d84-9cc5-4531-94c1-ebff32e534c7
+Official language: DEU
+
+Procedure description [DEU]:
+Los 306 Rohbau
+Lot title [DEU]: Rettungszentrum West, Neubau, Saturnstraße, Los 306 Rohbau
+
+Lot description [DEU]:
+3.750 m² Kampfmitteluntersuchung Fläche 3.750 m² Bodenaushub unter Aufsicht Landesamt für Archäologie 3.500 m² Frostschutzschicht, Mineralgemisch, d=bis30cm, Feinplanum 705 m³ Dämmung, unter Bodenplatte, Schaumglasschotter, 220/250 mm 700 m Grundleitungen DN100 / DN 125 1.600 m² Fahrzeughalle als Stahlbeton-Fertigteilbauweise 1.560 m² Sozialgebäude als Stahlbeton-/KS-Mauerwerkbauweise

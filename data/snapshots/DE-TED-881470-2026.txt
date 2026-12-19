@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881470-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Anstrich- und Verglasungsarbeiten – VE-312 Maler- und Lackierarbeiten
+Notice title [ENG]: Germany – Painting and glazing work – VE-312 Maler- und Lackierarbeiten
+Procedure title [DEU]: VE-312 Maler- und Lackierarbeiten
+Buyer [DEU]: Stadt Roth
+CPV: 45440000, 45442000, 45442100, 45442110
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: ef566c11-fa31-4806-9b90-d61b2e260d18
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. Das Gesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände beste hen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtung und einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf: R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau Position Beschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² - Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UK Dach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-312 Maler- und Lackierarbeiten
+
+Lot description [DEU]:
+-Hauptmassen:82 + 3 Stück Zargen von Innentüren und -fenstern lackieren + 3 Aufzugsportale 3.300 m² Beschichtung Wandflächen260 m² Beschichtung Deckenflächen 2.950 m² Malervlies

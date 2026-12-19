@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 755594-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Bau von Theatern – Los 24 - Schlosserarbeiten; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden
+Notice title [ENG]: Germany – Theatre construction work – Los 24 - Schlosserarbeiten; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden
+Procedure title [DEU]: Los 24 - Schlosserarbeiten; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden
+Buyer [DEU]: Landkreis Altenburger Land
+CPV: 45212322, 45262670
+Place of performance (NUTS): DEG0M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-08+01:00
+Procedure identifier: 140a2102-a537-444d-96e6-580a6247feb0
+Official language: DEU
+
+Procedure description [DEU]:
+Los 24 - Schlosserarbeiten; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden --- Art und Umfang des Loses: siehe 5.1 Aus verfahrenstechnischen Gründen wird jedes Los in einer separaten Auftragsbekanntmachung veröffentlicht.
+Lot title [DEU]: Los 24 - Schlosserarbeiten; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden
+
+Lot description [DEU]:
+Los 24 - Schlosserarbeiten; Landestheater Altenburg, Theaterplatz 19, 04600 Altenburg, Sanierung Kronenboden: - Planung: - Werk- und Montageplanung 1 St. Lamellenfenster/-türen: - Lüftungsfenster fest Lamelle B 900 H 900 mm 1 St. - Lüftungsfenster 1-flg. Lamelle B 900 H 900 mm 1 St. - Lüftungsfenster 2-flg. Lamelle B 1205 H 1390 mm 3 St. - Außentür Drehflügeltür 1-flg. Lamelle B 1205 H 1375 mm 1 St. Absturzsicherung: - Halterplatte Du 60 mm Dorn 15 mm 120 St. - Absturzsicherung Rundrohr Du 40x3 mm Stahl 2000-2200 34 St. - Absturzsicherung Rundrohr Du 40x3 mm Stahl 1800-2000 6 St. - Absturzsicherung Rundrohr Du 40x3 mm Stahl 1600-1800 6 St. - Absturzsicherung Rundrohr Du 40x3 mm Stahl 1400-1600 10 St. - Absturzsicherung Rundrohr Du 40x3 mm Stahl 1200-1400 2 St. Leiterelement: - Traggerüst L 100 mm B 1450 mm H 1445 mm, Vertikalverband Gitterrost , Geländer, Leiter 5 Stufen 1 St. --- Die vorliegende Bauleistung wird nicht weiter in Lose aufgeteilt. Weitere Lose zur Gesamtbaumaßnahme werden separat veröffentlicht. Angebote sind für ein oder mehrere Lose der Gesamtbaumaßnahme möglich.

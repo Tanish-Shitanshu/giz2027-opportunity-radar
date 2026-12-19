@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881989-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Sanitäreinrichtungen – Gas-, Wasser- und Entwässerungsanlagen innerhalb von Gebäuden
+Notice title [ENG]: Germany – Sanitary fixture installation work – Gas-, Wasser- und Entwässerungsanlagen innerhalb von Gebäuden
+Procedure title [DEU]: Gas-, Wasser- und Entwässerungsanlagen innerhalb von Gebäuden
+Buyer [DEU]: Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH
+Winner [DEU]: H.Trojan GmbH
+CPV: 45332400
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 431082.43 EUR
+Result value: 431082.43 EUR
+Procedure identifier: 4d7ac02e-fee3-447d-b2fa-a1d19514e0c6
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitär und Heizung
+Lot title [DEU]: Gas-, Wasser- und Entwässerungsanlagen innerhalb von Gebäuden
+
+Lot description [DEU]:
+Sanitär und Heizung

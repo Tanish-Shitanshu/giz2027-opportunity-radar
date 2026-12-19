@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 551160-2026
+Notice type: cn-standard
+Publication date: 2026-08-10+02:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – VE 1: Brücke
+Notice title [ENG]: Germany – Road bridge construction work – VE 1: Brücke
+Procedure title [DEU]: VE 1: Brücke
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Westfalen
+CPV: 45221111, 45000000, 45233124
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-11+02:00
+Procedure identifier: 4a110be6-0163-45d5-9dcd-4b988fbdb2b7
+Official language: DEU
+
+Procedure description [DEU]:
+A30, ENB 3816566, K206 Europastraße, VE 1: Brücke
+Lot title [DEU]: VE 1: Brücke
+
+Lot description [DEU]:
+Ersatzneubau zweier Brückenbauwerke im Zuge der BAB A30 im Bereich Melle. Dazu: - Brückenbau: • ca. 2.500 - 3.000 m³ Beton • ca. 350 - 450 t Bewehrungsstahl • ca. 1.200 - 1.500 m³ Spannbeton-Fertigteile - Abbruch: • ca. 1.200 - 1.800 m³ Stahlbeton / Spannbeton • ca. 120 - 180 t Bewehrungsstahl • ca. 1.500 - 2.000 m² Fahrbahn- und Kappenbeläge • mehrere 100 m³ Fundamentrückbau - Straßenbau K206: • ca. 3.000 m³ Erdarbeiten • ca. 1.180 m³ Frostschutzschicht • ca. 2.000 m² Schottertragschicht • ca. 2.450 m² Asphalttragschicht • ca. 2.420 m² Asphaltdeckschicht • ca. 550 m² Asphalttragdeckschicht - Brückenausstattung mit Fahrzeug Rückhaltesystemen, Markierung, Geländern und Übergangskonstruktionen

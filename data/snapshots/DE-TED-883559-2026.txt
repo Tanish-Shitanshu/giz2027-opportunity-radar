@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883559-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Blitzschutzarbeiten – Blitzschutzanlagen
+Notice title [ENG]: Germany – Lightning-protection works – Blitzschutzanlagen
+Procedure title [DEU]: Blitzschutzanlagen
+Buyer [DEU]: Blitzschutzanlagen
+CPV: 45312310, 45312311, 31216100
+Place of performance (NUTS): DE922
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: d7fd8c3c-7441-4850-b57e-ec1077bb73ad
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadtwerke EVB Huntetal Freizeit GmbH beabsichtigen auf dem Gelände des aktuellen Freibades den Neubau eines Allwetterbades. Der Standort des Bauprojektes befindet sich an folgender Adresse: Postdamm 9 in 49356 Diepholz (Direkt am Müntepark).
+Lot title [DEU]: Blitzschutzanlagen
+
+Lot description [DEU]:
+ca. 250m² Potenzialsteuerungsmatte ca. 1400m Ringerder ca. 850m Fundamenterder ca. 300m Ableitungen ca. 1300m Fangleitungen ca. 60St. Fangstangen

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 845760-2026
+Notice type: cn-standard
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Leuschnerstraße 13 - Putz
+Notice title [ENG]: Germany – Plastering work – Leuschnerstraße 13 - Putz
+Procedure title [DEU]: Leuschnerstraße 13 - Putz
+Buyer [DEU]: SBH | Schulbau Hamburg
+CPV: 45410000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 35400000 EUR
+Estimated value: 35400000 EUR
+Tender deadline: 2026-12-08+01:00
+Procedure identifier: 7025b7c2-6031-4e2c-a8d2-93698e903a1d
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Auf der Belegenheit Leuschnerstraße 13 wird eine neue Stadtteilschule mit Dreifeldsporthalle gebaut. Die Erstellung von ca. 11.000 m² Gebäudefläche mit Räumen für den allgemeinen Unterricht, Fachräumen, Verwaltungs- und Gemeinschaftsflächen und einer Mensa ist geplant. --------------- Hier: Putz --------------- Putzarbeiten Wände mit Vorbehandlung: ca 5250 m² Putzarbeiten Leibungen mit Vorbehandlung: ca 2700 m Spachtelung Stützen: ca 400 m² Schienen: ca 5900 m Wärmedämmverbundsystem: ca: 50 m² Holzwolle-Mehrschichtplatte: ca 100 m² Wetterschutzgitter: 1 Stück
+Lot title [DEU]: Leuschnerstraße 13 - Putz
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Auf der Belegenheit Leuschnerstraße 13 wird eine neue Stadtteilschule mit Dreifeldsporthalle gebaut. Die Erstellung von ca. 11.000 m² Gebäudefläche mit Räumen für den allgemeinen Unterricht, Fachräumen, Verwaltungs- und Gemeinschaftsflächen und einer Mensa ist geplant. --------------- Hier: Putz --------------- Putzarbeiten Wände mit Vorbehandlung: ca 5250 m² Putzarbeiten Leibungen mit Vorbehandlung: ca 2700 m Spachtelung Stützen: ca 400 m² Schienen: ca 5900 m Wärmedämmverbundsystem: ca: 50 m² Holzwolle-Mehrschichtplatte: ca 100 m² Wetterschutzgitter: 1 Stück

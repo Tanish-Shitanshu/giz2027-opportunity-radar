@@ -1,0 +1,37 @@
+Source: World Bank procurement notices
+Notice: OP00486166
+Notice type: Contract Award
+Notice date: 08-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-PWD (HP)-568807-CW-RFB
+Bid description: ACTIVITY 108 (UNA)
+ Periodical maintenance on Bharolian Badehar Charatgarh road km.0/0 to 4/200 ( SH:-P/L 25 mm thick BC, edge lines & cat eyes)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P513815-Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Loan/Credit/TF Info:IBRD-99280
+Bid/Contract Reference No:IN-PWD (HP)-568807-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Periodical maintenance on Bharolian Badehar Charatgarh road km.0.0 Tender Title: to 4.200 (HP1205VR074) (SH P.L 25 mm thick BC edge lines and cat eyes) under State head
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/04/09
+Duration of Contract
+1 Month(s)
+Awarded Bidder(s):
+BT CONSTRUCTION COMPANY (1143710)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 6164770.20
+Signed Contract price
+INR 8027044.53
+[REDACTED]

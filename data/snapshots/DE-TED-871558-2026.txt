@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 871558-2026
+Notice type: can-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Neubau Bauhof Greifswald
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – Neubau Bauhof Greifswald
+Procedure title [DEU]: Neubau Bauhof Greifswald
+Buyer [DEU]: Universitäts- und Hansestadt Greifswald, Der Oberbürgermeister
+Winner [DEU]: bsb Bau Malchin GmbH
+CPV: 45221250, 45112500
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 41959.54 EUR
+Result value: 41959.54 EUR
+Procedure identifier: 9ea6d92a-5ca3-4393-92f3-e96796f7105f
+Official language: DEU
+
+Procedure description [DEU]:
+Los 505.2 ungebundene Schichten und Betonboden für Hackschnitzelhalle
+Lot title [DEU]: Neubau Bauhof Greifswald
+
+Lot description [DEU]:
+Auflistung der wesentlichen Leistungen: 290 qm Hallenboden aus Ortbeton 100 cbm Erdarbeiten für Fundamente

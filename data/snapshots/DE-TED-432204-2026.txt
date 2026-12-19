@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 432204-2026
+Notice type: cn-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Installation von elektrischen Leitungen – Baustrom
+Notice title [ENG]: Germany – Electrical installation work – Baustrom
+Procedure title [DEU]: Baustrom
+Buyer [DEU]: Wetteraukreis
+CPV: 45310000
+Place of performance (NUTS): DE71E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-30+02:00
+Procedure identifier: fa7d16b2-b063-4257-bbb1-83b05b7cd5c1
+Official language: DEU
+
+Procedure description [DEU]:
+Baustrom Ausführungsort: Jim-Knopf-Schule, Wölfersheim-Södel Allgemeine Bau-Beschreibung: Bei dem Bauvorhaben handelt es sich um die Erweiterung des Ganztagsangebotes der Jim-Knopf-Schule. Im Zuge dieser Maßnahme. Es soll auf dem Schulgrundstück ein barrierefreier Neubau mit Aufzugsanlage entstehen und kleinere Umbaumaßnahmen im Bestand durchgeführt werden. Die barrierefreie Erschließung der Geschosse und die Anbindung an den Bestand erfolgt über das am Schulhof liegende Treppenhaus und die Aufzuganlage. Diese bedient im Obergeschoss als Durchlader beidseitig den Bestand und den Neubau. Demnach können dann nach Abschluss der Maßnahme beide Geschosse des Bestandsgebäudes barrierefrei erschlossen werden. Der zweite Flucht- und Rettungsweg erfolgt über die neue außenliegende Stahltreppe und den direkten Ausgang aus der Mensa ins Freie. Im Erdgeschoss ist ein Mensabereich inklusive Kochküche, Lager, Spülküche und Essensausgabe geplant. Zudem entstehen neue Sanitärbereiche für die Schüler und ein barrierefreies WC. Die Gebäudetechnik mit der Lüftungsanlage und der Wärmepumpe und die Elektrotechnik werden im Erdgeschoss untergebracht. Neben den vier Ganztags- und Betreuungsräumen werden im Obergeschoss zwei Büros, ein Besprechungsraum und eine Bibliothek untergebracht. Innenliegend werden Nebenräume wie das Lager IT, der Putzmittelraum, die WCs für die Lehrerund der Lagerraum für Verbrauchsmaterial platziert. Es gibt hier zudem noch weitere Technikflächen. Bauweise: Der Erweiterungsbau soll als kompaktes, barrierefreies Gebäude in Massivbauweise errichtet werden. Die Geschossdecken sollen in Stahlbeton ausgeführt werden. Die Fassadengestalt wird nach Absprache mit dem Auftraggeber festgelegt. Es ist ein WDVS in der Kostenschätzung enthalten. Als Dach kommt ein versetztes Pultdach zur Ausführung. Die Dacheindeckung ist ein Stehlfalzblech. Als Dach kann ein leichtgeneigtes Pultdach zur Ausführung kommen. Der Bau einer PV-Anlage ist in der Kostenschätzung enthalten. Eine Entscheidung erfolgt abschließend nach Prüfung seitens der Führungsebene des Wetteraukreises. Die Arbeiten werden bei laufendem Schulbetrieb durchgeführt. Es ist jederzeit auf schulorganisatorische Belange und Personen Rücksicht zu nehmen. Mengen: Baustromantrag EVU: 1 St. Baustromverteiler mit Messeinrichtung 250 A: 1 St. Haupt-Baustromverteiler 250 A: 1 St. Baustromverteiler 100 A: 1 St. Mobiler Baustromverteiler 32 A: 1 St. Gummileitungen H07RN-F bis 6 mm² (5x2,5 / 5x4 / 5x6): 80 m Gummileitungen H07RN-F 35-150 mm² (5x35 / 5x95 / 5x120 / 5x150): 210 m Abzweigdosen: 5 St. Verbindungsdosen UV-fest: 10 St. CEE-Stecker 16 A: 6 St. CEE-Stecker 32 A: 4 St. CEE-Stecker 63 A: 2 St. CEE-Kupplungen 32 A: 2 St. Bauzeit / Vorhaltung: Vorhaltungszeit 163 Wochen (ca. 38 Monate). Geplanter Ausführungszeitraum, Beginn: Direkt nach der Zuschlagserteilung, voraussichtlich 35. KW 2026
+Lot title [DEU]: Baustrom
+
+Lot description [DEU]:
+Gewerke-Beschreibung, Mengen: Baustromantrag EVU: 1 St. Baustromverteiler mit Messeinrichtung 250 A: 1 St. Haupt-Baustromverteiler 250 A: 1 St. Baustromverteiler 100 A: 1 St. Mobiler Baustromverteiler 32 A: 1 St. Gummileitungen H07RN-F bis 6 mm² (5x2,5 / 5x4 / 5x6): 80 m Gummileitungen H07RN-F 35-150 mm² (5x35 / 5x95 / 5x120 / 5x150): 210 m Abzweigdosen: 5 St. Verbindungsdosen UV-fest: 10 St. CEE-Stecker 16 A: 6 St. CEE-Stecker 32 A: 4 St. CEE-Stecker 63 A: 2 St. CEE-Kupplungen 32 A: 2 St. Bauzeit / Vorhaltung: 163 Wochen (ca. 38 Monate) geplanter Ausführungszeitraum: Beginn: 35. KW

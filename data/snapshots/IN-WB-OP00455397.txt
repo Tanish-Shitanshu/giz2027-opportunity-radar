@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00455397
+Notice type: Contract Award
+Notice date: 08-Jul-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-469573-CW-RFB
+Bid description: Dharoi - Providing protective Coating on various components of Dharoi Project
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-469573-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:protective coating on various components of Gravity dam of sabarmati reservoir project
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/12/17
+Duration of Contract
+90 Day(s)
+Awarded Bidder(s):
+APAAR INFRATECH PRIVATE LIMITED (1103562)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 18672228.60
+Signed Contract price
+INR 18672228.60
+[REDACTED]

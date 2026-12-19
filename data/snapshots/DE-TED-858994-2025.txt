@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 858994-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Aushubarbeiten – Neubau Bildungszentrum Geradstetten: Rohbauarbeiten
+Notice title [ENG]: Germany – Excavating work – Neubau Bildungszentrum Geradstetten: Rohbauarbeiten
+Procedure title [DEU]: Neubau Bildungszentrum Geradstetten: Rohbauarbeiten
+Buyer [DEU]: Bildungsakademie der Bauwirtschaft Baden-Württemberg gGmbH
+Winner [DEU]: Gottlob Rommel Bauunternehmung GmbH & Co.KG
+CPV: 45112400, 45214800, 45223220, 45232410, 45232460, 45261420, 45262311, 45262522, 45311200, 45321000
+Place of performance (NUTS): DE116
+Procedure type: open
+Contract nature: works
+Procedure identifier: 7a092051-5715-4742-bd8f-85585c8c38cc
+Official language: DEU
+
+Procedure description [DEU]:
+Die Rohbauarbeiten umfassen alle vorbereitenden Maßnahmen, Tiefergründungen und Erdarbeiten sowie die Ausführung von Stahlbetonarbeiten in Ortbeton und Fertigteilen, einschließlich Treppen, Wänden, Sockeln, Stützen und Deckenplatten. Mauerwerksarbeiten betreffen nichttragende Wände, ergänzt durch Dämm- und Abdichtungsarbeiten. Weiterhin werden Aufzugsanlagen, Elektro- und Blitzschutzinstallationen, Sanitäranlagen mit Grundleitungen, Abscheidern und Trinkwasserinstallationen sowie Infrastrukturanlagen wie Misch- und Regenwasserkanäle ausgeführt. Ergänzende Leistungen erfolgen bei Bedarf als Stundenlohnarbeiten. Die Hauptmassen ergeben sich wie folgt: Erdarbeiten: - Aushub ca. 3.750 m³ - Abfuhr ca. 7.200 to Stahlbetonarbeiten: - Ortbeton ca. 1.500 m³ - Bewehrungsstahl Ortbeton ca. 220 to STB-Fertigteile: - Treppenläufe / Podeste ca. 40 St - Wände ca. 255 St - vorgehängte FT-Sockel ca. 75 St - Stützen / Unterzüge ca. 40 St - vorgespannte Deckenplatten ca. 5.900 m² - Deckenplatte ca. 580 m² - Stahlträger mit Betonverguss ca. 40 m² Mauerwerksarbeiten: - nichttragende Wände ca. 115 m² Dämmarbeiten: - Dämmschicht horizontal ca. 1.850 m²
+Lot title [DEU]: Neubau Bildungszentrum Geradstetten: Rohbauarbeiten
+
+Lot description [DEU]:
+Die Rohbauarbeiten umfassen alle vorbereitenden Maßnahmen, Tiefergründungen und Erdarbeiten sowie die Ausführung von Stahlbetonarbeiten in Ortbeton und Fertigteilen, einschließlich Treppen, Wänden, Sockeln, Stützen und Deckenplatten. Mauerwerksarbeiten betreffen nichttragende Wände, ergänzt durch Dämm- und Abdichtungsarbeiten. Weiterhin werden Aufzugsanlagen, Elektro- und Blitzschutzinstallationen, Sanitäranlagen mit Grundleitungen, Abscheidern und Trinkwasserinstallationen sowie Infrastrukturanlagen wie Misch- und Regenwasserkanäle ausgeführt. Ergänzende Leistungen erfolgen bei Bedarf als Stundenlohnarbeiten. Grundlage für die Angebotsabgabe bilden die aufgeführten Leistungen im Leistungsverzeichnis.

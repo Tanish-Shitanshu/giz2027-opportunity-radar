@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 845126-2026
+Notice type: pin-only
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wohnhäuser – beabsichtigte Ausschreibung, Leuthener Str. 24, Komplexmodernisierung
+Notice title [ENG]: Germany – Construction work for houses – beabsichtigte Ausschreibung, Leuthener Str. 24, Komplexmodernisierung
+Procedure title [DEU]: beabsichtigte Ausschreibung, Leuthener Str. 24, Komplexmodernisierung
+Buyer [DEU]: Gebäudewirtschaft Cottbus GmbH
+CPV: 45211100, 45315000
+Place of performance (NUTS): DE402
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+1. geplante Baumaßnahmen/-Leistungen Bei der Gesamtmaßnahme handelt es sich um die Instandsetzung/Modernisierung eines Mehrfamilienhauses, mit folgendem Leistungsumfang in verschiedenen Losen/ Gewerken. - Baustelleneinrichtung - Abbrucharbeiten - Gerüstarbeiten / Fassade (WDVS) / allseitig - Dacharbeiten (Instandsetzungsarbeiten + Geschossdeckendämmung) - Kellerdeckendämmung (max. 5cm/ Deckenhöhe) - Balkontüren / Fenster (inkl. Fensterbank) - Wohnungseingangstüren / Innentüren / Hauseingangstüren inkl. Briefkasten - Maler- / Fliesen- / Bodenbelagsarbeiten - Treppenhausüberarbeitung - Anstellbalkone (nordseitig) - Strangsanierungsarbeiten / - Brandschutztechnische Ertüchtigungen - HLS (Luftwärmepumpe Warmwasser + Heizung) + PV Anlage - ELT (Erneuerung ELT-Anlagen) - Außenanlagen, Stellplätze (6 Stellplätze, inkl. Parkbügel) / Zaun & Fahrradbox

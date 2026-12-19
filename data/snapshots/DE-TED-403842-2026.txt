@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 403842-2026
+Notice type: cn-standard
+Publication date: 2026-06-12+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Umbau Alte Weberei zum KreativCampus - Los 05 Rohbau
+Notice title [ENG]: Germany – Construction work – Umbau Alte Weberei zum KreativCampus - Los 05 Rohbau
+Procedure title [DEU]: Umbau Alte Weberei zum KreativCampus - Los 05 Rohbau
+Buyer [DEU]: Stadt Finsterwalde
+CPV: 45000000
+Place of performance (NUTS): DE407
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: 6336d753-89e9-4844-86f9-e8967fc9c572
+Official language: DEU
+
+Procedure description [DEU]:
+Los 05 - Rohbau: -Ausheben der Baugrube 406, m3 - Seitliche Mörtelsicherung Bestandsfundamente, Injektionsmörtel GP CSIV, 45 m2 - Demontage einer Betonfertigteildecke über 2.OG. einschließlich Freilegen des Auflagers, 396 m2 - Auflager für Rohrleitungen im Rohrgraben gemäß DIN EN 1610 fachgerecht herstellen, 45 m - Erdung als Fundamenterder bzw. Funktionspotential- ausgleichleiter, 390 m - Mauerwerk der Außenwand Steinsorte: Porenbeton, 615 m2 - Unterbeton unbewehrt, Betonqualität C8/10 ,246 m2 - Ortbeton C25/30 für Bodenplatte, d = 20 cm , m3 - Betonstahlmatten, Lagermatten 26,590 KG
+Lot title [DEU]: Umbau Alte Weberei zum KreativCampus - Los 05 Rohbau
+
+Lot description [DEU]:
+Los 05 - Rohbau: -Ausheben der Baugrube 406, m3 - Seitliche Mörtelsicherung Bestandsfundamente, Injektionsmörtel GP CSIV, 45 m2 - Demontage einer Betonfertigteildecke über 2.OG. einschließlich Freilegen des Auflagers, 396 m2 - Auflager für Rohrleitungen im Rohrgraben gemäß DIN EN 1610 fachgerecht herstellen, 45 m - Erdung als Fundamenterder bzw. Funktionspotential- ausgleichleiter, 390 m - Mauerwerk der Außenwand Steinsorte: Porenbeton, 615 m2 - Unterbeton unbewehrt, Betonqualität C8/10 ,246 m2 - Ortbeton C25/30 für Bodenplatte, d = 20 cm , m3 - Betonstahlmatten, Lagermatten 26,590 KG

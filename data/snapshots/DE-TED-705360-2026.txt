@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 705360-2026
+Notice type: cn-standard
+Publication date: 2026-10-13+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Generalsanierung der Grundschule in Neufahrn i.NB - Baumeisterarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Generalsanierung der Grundschule in Neufahrn i.NB - Baumeisterarbeiten
+Procedure title [DEU]: Generalsanierung der Grundschule in Neufahrn i.NB - Baumeisterarbeiten
+Buyer [DEU]: Gemeinde Neufahrn i.NB
+CPV: 45200000
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-13+01:00
+Procedure identifier: 7471bf44-01d5-4f27-9ea5-197e4fff1321
+Official language: DEU
+
+Procedure description [DEU]:
+Generalsanierung der Grundschule in Neufahrn i.NB - Baumeisterarbeiten
+Lot title [DEU]: Generalsanierung der Grundschule in Neufahrn i.NB - Baumeisterarbeiten
+
+Lot description [DEU]:
+- Bauzaun: 230 m - Ringerdung: 520 m - Boden lösen, laden und in Haufwerke lagern: 980 m³ - Boden entsorgen: 1.643 m³ (unbelastet, Z1.1, Z1.2) - Ausbau und Entsorgung best. Außentür- und Fensterelemente: 93 St. (verschiedene Größen) - Ausbau und Entsorgung best. Innentürelemente: 56 St. (verschiedene Größen) - Ausbau Bodenbelag: 1.840 m² (Textil, Holz, PVC/Linoleum/Kautschuk) - Abbruch der best. Deckenverkleidungen (Gipskarton, Metall, Holz): 2.450 m² - Abbruch Zement-Estrich: 820 m² - Innenmauerwerk aus Ziegel abbrechen: 100 m³ - Innenwände aus Stahlbeton abbrechen: 50 m³ (Normal, Wandartiger Träger) - Bodenplatte aus Stahlbeton abbrechen: 20 m³ - Abbruch des best. Wandputz: 1.350 m² - Stb.- Bodenplatte: 40 m³ (UG Innenbereich, Anbau Nebengebäude, Wärmepumpe) - Stb.- Aufzugsschacht: 15 m³ (Bodenplatte, Wände) - XPS-Dämmplatte 035 PW im Sockelbereich kleben: 120 m² - Betonstahl: 8,1 to (Stäbe, Matten) - Ziegelmauerwerk, innen: 130 m² (verschiedene Dicken) - Außenmauerwerk: 90 m² (verschiedene Dicken) - Keilförmiges Aufmauern einer schrägen Brüstung aus Ziegelmauerwerk: 220m - Zementestrich schwimmend, C30, 70mm: 740 m² - Formstahltäger als Abfangträger: 3.000 kg (HEB 220; HEB 200) - Innenwandputz/Feinputz: 1.400 m² - Außenwand-Sockelputz: 160 m² - Außenputzflächen partiell egalisieren für bauseitige Fassaden-UK: 160 m² - Erstellen Abbau Arbeits- Schutzgerüst Standgerüst: 1.770 m² - Leitungsgräben, Wiedereinbau, DN 250, Tiefe bis 1,25 m: 633 m² - Kanal- und Abwasserrohr: 320 m (DN 110-DN 250) - Regenwasserrückhaltung als Behälter Rigole: 2 St. (Schulhof, Grünfläche) - Herstellen von Kabelgräben, Bodenklasse 1-4: 180 m³

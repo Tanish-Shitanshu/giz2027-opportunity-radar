@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 90887-2026
+Notice type: cn-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Erweiterung Haus B GeSoTec Neubrandenburg, Los 3 Erweiterter Rohbau
+Notice title [ENG]: Germany – Building construction work – Erweiterung Haus B GeSoTec Neubrandenburg, Los 3 Erweiterter Rohbau
+Procedure title [DEU]: Erweiterung Haus B GeSoTec Neubrandenburg, Los 3 Erweiterter Rohbau
+Buyer [DEU]: Landkreis Mecklenburgische Seenplatte
+CPV: 45210000, 45112000
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-19+01:00
+Procedure identifier: b40668bb-5686-49ba-b9f8-20a3da0027e0
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung Haus B GeSoTec Neubrandenburg, Los 3 Erweiterter Rohbau
+Lot title [DEU]: Erweiterung Haus B GeSoTec Neubrandenburg, Los 3 Erweiterter Rohbau
+
+Lot description [DEU]:
+Das Berufsschulzentrum in Neubrandenburg RBB Neubrandenburg GeSoTec verfügt über einen Schulcampus mit verschiedenen Gebäuden in der Sponholzer Straße. Haus B ist ein in industrieller Bauweise errichtetes Schulgebäude (DDR Typenprojekt, Wandbauweise WBS 70), 3geschossig mit Flachdach und wurde zu Beginn der 2010er Jahre umfassend saniert. Das Gebäude Haus B wird unter Berücksichtigung folgender Aspekte erweitert: - Erweiterung des Schulgebäudes mit Foyerflächen, Cafeteria und Ausgabeküche, mit 4 Unterrichtsräumen sowie 2 Gruppenräumen - Herstellen der barrierefreien Erschließung des Gebäudes (Anbau Aufzug über alle Geschosse) - Überprüfen und Ergänzen notwendiger sanitärer Anlagen inklusive Herstellens eines barrierefreien WC Die nachfolgend genannten wesentlichen Leistungen werden im vorliegenden Los vergeben: - Abbruch Treppe aus Stahlbeton und Betonwerkstein - Erdarbeiten, Aushub ca. 650m3, Einbau ca. 550m3 - Streifenfundamente ca. 75m3 - Bodenplatte Stahlbeton ca. 325m2 - Fertigteil-Vollwandplatten ca. 1.000m2 - Ortbeton-Ringbalken ca. 350m - Fertigteil-Treppenlauf 1 Stück mit 6 Steigungen - Fertigteil-Betondecken aus Spannbeton ca. 495m2 - Schließen von Öffnungen mit Mauerwerk ca. 100m2 - Abdichtung Sohlplatte ca. 300m2 - Verlegung von Blockstufen ca. 17,5m - Verlegung Grundleitungen - Verlegung Blitzschutz, ca. 150m Fundamenterder, 100m Ringerder

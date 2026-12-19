@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 760819-2026
+Notice type: cn-standard
+Publication date: 2026-11-03+01:00
+Notice title [DEU]: Deutschland – Erschließungsarbeiten – Techn. Anlagen und Leitungsbau Erschließung und Techn. Anlagen Entwässerung in Außenanlagen
+Notice title [ENG]: Germany – Site-development work – Techn. Anlagen und Leitungsbau Erschließung und Techn. Anlagen Entwässerung in Außenanlagen
+Procedure title [DEU]: Techn. Anlagen und Leitungsbau Erschließung und Techn. Anlagen Entwässerung in Außenanlagen
+Buyer [DEU]: GESOBAU AG
+CPV: 45111291, 45111240, 45232450
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-03+01:00
+Procedure identifier: 08b688d0-5795-446c-abcb-4126c090a6c6
+Official language: DEU
+
+Procedure description [DEU]:
+Herrichtung des Leitungssystems, wie Regenwasser-, Trinkwasser und Abwasserleitungen sowie Elektroleitungen. 1. Abbrucharbeiten unterschiedlicher Materialien und Oberflächen: vorhandene Asphaltbaustraße, Betonpflaster, Grasnarben, Mahd von Rasen, Strauch- und Baumrodung, Ortbeton und eventuelle Hindernisse im Boden wie: Bauschutt, Feldsteine, Baureste, Bodenaushub. 2. Herrichten von Kabel- und Leitungsgräben mit dem dazu notwendigen Verbau. Den Einbau von Leerrohren, sowie Kabel für Elektronik- und Kommunikationstechnik, Den Leitungsbau für Abwasser- und Trinkwasser, Regenentwässerung sowie die Errichtung von drei Rückhaltebecken. Größen der Gräben und Verbaueinrichtungen : - ca. 3.205 m³ Graben - ca. 95 m Waagrechter Verbau: Tiefe 1,0m - ca. 20 m Waagrechter Verbau: Tiefe 2,5m Das Regenentwässerungssystem bestehend aus: - drei Rückhaltebecken. RB 1: 20,80x5,60x1,32 m RB 2: 9,60x5,60x1,32 m RB 3: 5,60x4,00x1,32 m und ca. 1.800 m Regenwasserleitungen Wärmeversorgung: ca. 300 m Elektronische Leitungen: ca. 400 m Kommunikations, -sicherheits- und Informationsanlagen: ca. 555 m
+Lot title [DEU]: Techn. Anlagen und Leitungsbau Erschließung und Techn. Anlagen Entwässerung in Außenanlagen
+
+Lot description [DEU]:
+Herrichtung des Leitungssystems, wie Regenwasser-, Trinkwasser und Abwasserleitungen sowie Elektroleitungen. 1. Abbrucharbeiten unterschiedlicher Materialien und Oberflächen: vorhandene Asphaltbaustraße, Betonpflaster, Grasnarben, Mahd von Rasen, Strauch- und Baumrodung, Ortbeton und eventuelle Hindernisse im Boden wie: Bauschutt, Feldsteine, Baureste, Bodenaushub. 2. Herrichten von Kabel- und Leitungsgräben mit dem dazu notwendigen Verbau. Den Einbau von Leerrohren, sowie Kabel für Elektronik- und Kommunikationstechnik, Den Leitungsbau für Abwasser- und Trinkwasser, Regenentwässerung sowie die Errichtung von drei Rückhaltebecken. Größen der Gräben und Verbaueinrichtungen : - ca. 3.205 m³ Graben - ca. 95 m Waagrechter Verbau: Tiefe 1,0m - ca. 20 m Waagrechter Verbau: Tiefe 2,5m Das Regenentwässerungssystem bestehend aus: - drei Rückhaltebecken. RB 1: 20,80x5,60x1,32 m RB 2: 9,60x5,60x1,32 m RB 3: 5,60x4,00x1,32 m und ca. 1.800 m Regenwasserleitungen Wärmeversorgung: ca. 300 m Elektronische Leitungen: ca. 400 m Kommunikations, -sicherheits- und Informationsanlagen: ca. 555 m

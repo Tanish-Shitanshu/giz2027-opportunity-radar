@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 517701-2026
+Notice type: can-standard
+Publication date: 2026-07-27+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – BvA: Energieverwertung Schwaben gKU, Dach- und Fassadenarbeiten, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Notice title [ENG]: Germany – Roof-covering work – BvA: Energieverwertung Schwaben gKU, Dach- und Fassadenarbeiten, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Procedure title [DEU]: BvA: Energieverwertung Schwaben gKU, Dach- und Fassadenarbeiten, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Buyer [DEU]: Kommunale Energieverwertung Schwaben gKU
+Winner [DEU]: Riedle Ingenieur-Bau GmbH
+CPV: 45261210, 45443000, 44112410, 45261320, 45261310
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Total value: 708539.8 EUR
+Result value: 708539.8 EUR
+Procedure identifier: b8de4dc5-17d2-497e-9316-5f87885e3a50
+Official language: DEU
+
+Procedure description [DEU]:
+Baubeschreibung: Das geplante Gebäude besteht aus Hallen für die Klärschlamm-Upcycling-Anlage und einem Verwaltungsgebäude. Die Halle ist ein L-förmiger Baukörper mit einer Gesamtlänge 60,00 m und einer Breite von 40,10 m. Die Halle ist Erdgeschossig. Der nördliche Hallenteil, in dem die Anlieferung untergebracht ist, ist teilweise unterkellert. Die Firsthöhe des Pultdaches liegt bei ca. 11,12 m. Die Lange Seite der Halle hat eine Pultdachhöhe von ca. 16,20 m. Im Süd-westlichen Hallenteil befindet sich eine Pelletheizung. Die Halle wird in Stahlbeton-Skelettbauweise mit Dachtragwerk aus Holzbindern mit Sandwichpaneel ausgeführt. Die gesamte Bruttogrundfläche der Halle beträgt 1.642 m². Im Südwesten der Halle befindet sich das Verwaltungsgebäude, das durch eine Brandwand abgetrennt erstellt wird. Das Verwaltungsgebäude besteht aus einem Erdgeschoss und einem Obergeschoss. Es hat eine Länge von 15,19 m und eine Breite von 9,89 m. Das gesamte Gebäude wird in massiver Bauart aus Stahlbeton errichtet. Das Dach wird als Flachdach mit Attika und Bitumenabdichtung erstellt. Das oberste Geschoss, in dem Aufenthaltsräume möglich sind, liegt im Mittel 3,21 m über der Geländeoberfläche. Das Verwaltungsgebäude besteht aus einer Nutzungseinheit. Die Bruttogrundfläche des Verwaltungsgebäudes beträgt 151 m² Höhe 7,00m. Das Leistungsverzeichnis sowie der Terminplan werden ergänzend in Bezug genommen.
+Lot title [DEU]: BvA: Energieverwertung Schwaben gKU, Dach- und Fassadenarbeiten, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+
+Lot description [DEU]:
+Zimmererarbeiten (Schwerpunkte): - Baustelleneinrichtung - Gerüstarbeiten - Sandwichdach - Blechverwahrungsarbeiten Dach - Dachrinnenarbeiten - Fassadenverkleidung aus Isowandpaneelen - Fenster-, Tür- und Toraussparungen - Fassadenöffnungen - Blechverwahrungsarbeiten Fassade - Laufsteganlage - Technische Bearbeitung - Firmenlogo / Werbeanlage Terminvorgaben: Ausführungsbeginn: 28.09.2026 Halle dicht: 30.10.2026 Fertigstellung: 06.11.2026 Im Übrigen wird auf den Terminplan (Vertragstermine) der Vergabeunterlagen Bezug genommen. Das Leistungsverzeichnis sowie die in den Vergabeunterlagen enthaltenen Unterlagen und Pläne werden ergänzend in Bezug genommen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 24489-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – OV (EU) I Metallbau- Schlosser
+Notice title [ENG]: Germany – Metalworking – OV (EU) I Metallbau- Schlosser
+Procedure title [DEU]: OV (EU) I Metallbau- Schlosser
+Buyer [DEU]: Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe
+CPV: 45262670
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-13+01:00
+Procedure identifier: 6c1292e4-5174-4c18-97f6-d802ea6a5c43
+Official language: DEU
+
+Procedure description [DEU]:
+Metallbauarbeiten (DIN 18 360); Schlosserarbeiten;
+Lot title [DEU]: OV (EU) I Metallbau- Schlosser
+
+Lot description [DEU]:
+Das Land Hessen und die Justus-Liebig-Universität Gießen beabsichtigen die Errichtung des Neubaus Seminargebäude 1. Das Gebäude ist als freistehender viergeschossiger multifunktionaler Hochschulbau geplant, der im wesentlichen Seminarräume und Büros enthält. Der Neubau befindet sich auf dem Campus Philosophikum 1, der Justus-Liebig-Universität-Gießen im Südosten der Stadt, Rathenaustraße 21, 35394 Gießen. Das Baufeld liegt direkt an der Rathenaustraße, die Abmessungen betragen ca. 33m x 64m. Die Geländehöhe von etwa 160 bis 161m über NN ist relativ eben und liegt leicht unterhalb des Straßenniveau Alter Steinbacher Weg. Im südwestlichen Bereich befinden sich die Baustelleneirichtung der Nachbarbaustelle Neubau Universitätsbibliothek. Das Gebäude wird als fugenloser Stahlbetonbau in Ortbetonbauweise geplant. Der Ortbeton wird in Teilen als Sichtbeton SB3 ausgebildet. Die Grundrissstruktur wird konstruktiv als gerichtetes Stützen/Unterzugsystem mit quer verlaufenden Rippen umgesetzt. Die Unterzüge werden teilweise als Betonfertigteile ausgebildet. Das viergeschossige Gebäude verfügt über einen regelmäßigen Grundriss mit sich gegenüber liegenden Verkehrskernen und dazwischen liegenden Seminar- bzw. Bürobereichen. Die Technikzentrale ist als separat ausgesteifte Mischkonstruktion ausgeführt. Die Stützen sind als Stahlbetonstützen, ausgeführt, die Bedachung wird als Stahlbetonkonstruktion hergestellt. Die Außenwand der Technikzentrale ist als verputzte Porenbetonwand geplant. Der Leistungsumfang beinhaltet alle im Leistungsverzeichnis positionsweise, detailliert, aufgeführten Leistungen. Dies sind im Wesentlichen: -Baustelleneinrichtung -Geländer Fluchttreppenhäuser 1 und 2 -Geländer haupttreppe Foyer, EG-1.OG -Handlauf Haupttreppe Halle 1.-2.OG -Geländer Halle 2.OG -Absturzsicherung an Dachaustritt -Techniküberstiege -Stundenlohnarbeiten

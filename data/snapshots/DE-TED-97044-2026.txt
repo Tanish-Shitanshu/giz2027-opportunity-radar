@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 97044-2026
+Notice type: cn-standard
+Publication date: 2026-02-11+01:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-06.1 Außenfenster Aluminium Sporthalle
+Notice title [ENG]: Germany – Installation of windows – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-06.1 Außenfenster Aluminium Sporthalle
+Procedure title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-06.1 Außenfenster Aluminium Sporthalle
+Buyer [DEU]: Burgenlandkreis
+CPV: 45421132, 44221100
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 143975.84 EUR
+Estimated value: 143975.84 EUR
+Tender deadline: 2026-03-17+01:00
+Procedure identifier: 92ced22e-c848-4c1a-9163-a2936305414c
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis als Bauherr beabsichtigt die Errichtung eines neuen Schulcampus auf dem Areal „ Stadtquartier Schönburger Straße “, bestehend aus Schulgebäude und 3 - Felder - Sporthalle. Das ebenfalls auf dem Gelände geplante Zentrum für das Berufsvorbereitende Jahr ( BVJ ) ist nicht Gegenstand dieser Ausschreibung. Das Baufeld für den geplanten Campusneubau befindet sich östlich des Naumburger Zentrums im Geltungsbereich eines rechtsgültigen Bebauungsplanes ( B - Plan Nr . 62 “ Stadtquartier Schönburger Straße" ). Die ehemalige Bebauung sowie die Oberflächenbeläge wurden bereits zurückgebaut. Das Schulgrundstück selbst liegt an der südlich verlaufenden Schönburger Straße sowie an der östlich verlaufenden, im Zuge des B- Plan- Verfahrens neu geplanten und errichteten Dr. - Wilhelm- Kniest- Straße zwischen der Schönburger Straße und der Grochlitzer Straße an. Zum Campus gehört noch das Grundstück mit der Flurstücksnummer 692. Das Straßenquartier zwischen Schönburger- , Rosa-Luxemburg und Grochlitzer Straße ist gekennzeichnet durch eine weitgehend homogen wirkende Bebauung durch meist dreigeschossige Wohngebäude. Das Grundstück ist weitgehend eben und umfasst eine Fläche von 25.196m2. Die baulichen Anlagen des neuen Schulcampus werden auf drei Gebäudebereiche verteilt . In der Angebotsaufforderung sind die Gebäudeteile des Bauvorhabens wie folgt bezeichnet: Teilobjekt A Schulgebäude Das Gebäude, d as die Schulräume der Förderschule, d er Sekundarschule und Teile des BVJ beherbergt, bildet als größte Baumasse das Zentrum der Anlage und ist selbst in drei „ Gebäudekuben“ gegliedert, höhenmäßig gestaffelt zwischen zwei und vier Obergeschossen. D ie drei Baukörperbereiche sind jeweils um einen Innenhofkern gegliedert. Die Gebäude werden in Massivbauweise mit tragenden Wänden und Stützen aus Stahlbeton sowie Stahlbetondecken mit Flachdach errichtet. Die Gründung erfolgt auf Stahlbetonbodenplatten . Der mittlere Gebäudeteil ( A 1) ist unterkellert, d ie nördlichen und südlichen Gebäudeteile ( A2 und A3 ) sind nicht unterkellert. Teilobjekt B Sporthalle Die Drei -Feld-Sporthalle ist im Anschluss an das Schulgebäude nördlich angeordnet . An dem großen Hallenraum mit DIN- Maßen ( 4 5 x 2 7 m ) schließt sich an der südlichen Längsseite ein zweigeschossiger Funktionstrakt an. Die Gebäudegründung für den Sozialtrakt erfolgt als Plattengründung mit bewehrten Stahlbeton- Bodenplatten, die Halle wird mit Einzelfundamenten und Fundamentstreifen unter den Außenwänden gegründet. Die tragenden Wände, Stützen sowie die Geschossdecken im Sozialtrakt werden in Stahlbetonbauweise errichtet. Das Hallendach wird mit Leimholzbindern und einer Tragschale aus Stahltrapezblech ausgebildet. Werkstattgebäude des BVJ (Bauteil C) nicht Gegenstand dieser Ausschreibung
+Lot title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-06.1 Außenfenster Aluminium Sporthalle
+
+Lot description [DEU]:
+Lieferung und Montage von Fensterelementen aus Aluminium, 9 St Fenster, 4- teilig, Größe ca. 4.760 x 1.950/2.500 mm 1 St Fenster, 5-teilig, Größe ca. 6.010 x 1.950/2.500 mm 5 Öffnungsflügel als Dreh- , Kipp- oder Drehkipp- Flügel; Kippflügel mit Antrieb 3- fach Verglasung mit Sonnenschutz, z.T. Sonnenschutz-VSG-Glas Integrierte, elektromotorisch betriebene Blendschutzrollos (Textil)

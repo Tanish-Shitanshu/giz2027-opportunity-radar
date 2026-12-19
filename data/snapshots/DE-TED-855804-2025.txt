@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 855804-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Mittelberg-Grundschule Generalsanierung mit Erweiterungsbau: Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Mittelberg-Grundschule Generalsanierung mit Erweiterungsbau: Rohbauarbeiten
+Procedure title [DEU]: Mittelberg-Grundschule Generalsanierung mit Erweiterungsbau: Rohbauarbeiten
+Buyer [DEU]: Stadt Biberach an der Riss
+Winner [DEU]: Manfred Löffler, Wohn- und Gewerbebau Bauunternehmen GmbH
+CPV: 45223220
+Place of performance (NUTS): DE146
+Procedure type: open
+Contract nature: works
+Total value: 496084.91 EUR
+Result value: 496084.91 EUR
+Procedure identifier: e2e14aa5-93d3-42af-bb74-49b90e4d0448
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 340 m Bauzaun, Baustelleneinrichtung; ca. 7 Stk. Wurzelstöcke roden, Baufeld freimachen; ca. 610 qm Sträucher roden, Baufeld freimachen; ca. 40 t Beton unbewehrt entsorgen, Baufeld freimachen; ca. 580 qm Filtervlies liefern und verlegen; ca. 106 t Aushub entsorgen; ca. 350 t Oberboden verwerten; ca. 4 Stk. Betonfertigteiltreppen; ca. 15 Stk. Brunnenfundamente; ca. 130 qm Bodenplatten; ca. 180 qm Halbbetonfertigteile Doppelwandelemente; ca. 80 m Ortbeton Aufkantungen; ca. 73 m Ortbeton Unter- und Überzüge; ca. 33 m Ortbeton Ringbalken; ca. 120 qm Pi-Plattendecke; ca. 25 qm Filigrandecken; ca. 4 m Kernbohrungen in Beton; ca. 19 t Betonstabstahl; ca. 16 t Betonmattenstahl; ca. 20 m Stahlstürze; ca. 290 qm Ziegelmauerwerk HLZ; ca. 90 qm Ziegelmauerwerk PP4; ca. 20 Stk. Ziegelstürze; ca. 280 qm Abdichtung, erdberührter Bauteile; ca. 330 qm Dämmung der Außenwand mit Perimeterdämmung; ca. 225 qm Drain- und Schutzschicht
+Lot title [DEU]: Mittelberg-Grundschule Generalsanierung mit Erweiterungsbau: Rohbauarbeiten
+
+Lot description [DEU]:
+ca. 340 m Bauzaun, Baustelleneinrichtung; ca. 7 Stk. Wurzelstöcke roden, Baufeld freimachen; ca. 610 qm Sträucher roden, Baufeld freimachen; ca. 40 t Beton unbewehrt entsorgen, Baufeld freimachen; ca. 580 qm Filtervlies liefern und verlegen; ca. 106 t Aushub entsorgen; ca. 350 t Oberboden verwerten; ca. 4 Stk. Betonfertigteiltreppen; ca. 15 Stk. Brunnenfundamente; ca. 130 qm Bodenplatten; ca. 180 qm Halbbetonfertigteile Doppelwandelemente; ca. 80 m Ortbeton Aufkantungen; ca. 73 m Ortbeton Unter- und Überzüge; ca. 33 m Ortbeton Ringbalken; ca. 120 qm Pi-Plattendecke; ca. 25 qm Filigrandecken; ca. 4 m Kernbohrungen in Beton; ca. 19 t Betonstabstahl; ca. 16 t Betonmattenstahl; ca. 20 m Stahlstürze; ca. 290 qm Ziegelmauerwerk HLZ; ca. 90 qm Ziegelmauerwerk PP4; ca. 20 Stk. Ziegelstürze; ca. 280 qm Abdichtung, erdberührter Bauteile; ca. 330 qm Dämmung der Außenwand mit Perimeterdämmung; ca. 225 qm Drain- und Schutzschicht

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 758192-2026
+Notice type: cn-standard
+Publication date: 2026-11-02+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – TUT,AG,(N),Werderstr.8,2.BA Putz- und Stuckarbeiten - Brandschutzputz - (TUT - AG)
+Notice title [ENG]: Germany – Building construction work – TUT,AG,(N),Werderstr.8,2.BA Putz- und Stuckarbeiten - Brandschutzputz - (TUT - AG)
+Procedure title [DEU]: TUT,AG,(N),Werderstr.8,2.BA Putz- und Stuckarbeiten - Brandschutzputz - (TUT - AG)
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Konstanz
+CPV: 45210000
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Total value: 123412.99 EUR
+Estimated value: 123412.99 EUR
+Tender deadline: 2026-12-09+01:00
+Procedure identifier: d3f68739-093e-4da0-bc50-e69ba7e3f01d
+Official language: DEU
+
+Procedure description [DEU]:
+Putz- und Stuckarbeiten - Brandschutzputz - (TUT - AG)
+Lot title [DEU]: Putz- und Stuckarbeiten - Brandschutzputz - (TUT - AG)
+
+Lot description [DEU]:
+- Brandschutzputz an Stahlbeton-Rippendecken zur Ertüchtigung der Feuerwiderstandsdauer von F30 auf F90, ca. 410 m², - Brandschutzputz an Stahlbeton-Flachdecken zur Ertüchtigung auf F90, ca. 30 m², - Gipsputz als Nassputz an Innenwänden aus Mauerwerk und Stahlbeton, ca. 1.500 m² - Kalkzementputz in Feuchträumen, ca. 74 m² einschließlich erforderlicher Nach- und Beiputzarbeiten nach Montage von Türen, Leitungen, Installationen und sonstigen Einbauteilen. Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

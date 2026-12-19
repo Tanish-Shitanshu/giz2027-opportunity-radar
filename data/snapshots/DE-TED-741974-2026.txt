@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 741974-2026
+Notice type: cn-standard
+Publication date: 2026-10-27+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – HWK DO VE501 H7 Außenanlagen Haus 7
+Notice title [ENG]: Germany – Excavating and earthmoving work – HWK DO VE501 H7 Außenanlagen Haus 7
+Procedure title [DEU]: HWK DO VE501 H7 Außenanlagen Haus 7
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45112000, 45112700, 45231000, 45233200, 45262620, 45232410, 45112500
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: a9e93911-aabb-4f01-b9f8-117fc75d0b2e
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung erfasst die notwendigen Arbeiten für die Außenanlagen.
+Lot title [DEU]: HWK DO VE501 H7 Außenanlagen Haus 7
+
+Lot description [DEU]:
+Fläche Verbundsteinpflaster Bk 1,8 ca. 900m2 Betonsteinpflaster ca. 200m2 Rasenfugenpflaster im Parkplatzbereich ca. 100 m2 Aufnehmen und Wiedereinbauen von Pflaster des AG ca. 200 m2Pflanzarbeiten von Hochstämmen 3 St, Strauch 16St und Staudenpflanzungen inkl. Bodendeckender ca. 900 St inklusive Fertigstellungspflege Kanalbau/Entwässerung: Entwässerungsrinnen ca 116m Kanäle DN 150 bis DN 250 SW/RW ca. 100m Einsteigsschächte DN100 ca. 3 St Erstellung einer Retentionsmulde mit Basisabdichtung und Zuleitungen der Dachentwässerungen mit Grünfläche ca. 100m2 Medienkanaltrassen: Verlegung von Lerrohren ca. 700m und Kabelschächten ca. 5 St Aufnahme und Erneuerung im Bestand von Pflaster ca. 85m2 Asphalt ca. 100m2

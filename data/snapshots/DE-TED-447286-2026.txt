@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 447286-2026
+Notice type: can-standard
+Publication date: 2026-06-30+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Abbruch
+Notice title [ENG]: Germany – Demolition work – Abbruch
+Procedure title [DEU]: Abbruch
+Buyer [DEU]: Landratsamt Haßberge
+Winner [DEU]: MMRHP - Metzner recycling GmbH
+CPV: 45111100
+Place of performance (NUTS): DE267
+Procedure type: open
+Contract nature: works
+Total value: 392519.91 EUR
+Result value: 392519.91 EUR
+Procedure identifier: 8c22ec73-71c1-49f3-88e9-2b495ff48d07
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch
+Lot title [DEU]: Abbruch
+
+Lot description [DEU]:
+Baubeschreibung: Bauteil B in Massivbauweise, Stahl- Stützen/-Träger, Stahlbeton, Kalksandstein, Ziegelbauweise, 1- geschossig, nicht unterkellert, Sheddach-/Flachdachaufbau Verbindungsbauten ost/west in Massivbauweise, Stahlbeton, Ziegelbauweise, 2- geschossig, unterkellert, Flachdachaufbau Ausgeschriebene Massen: Umbauter Raum Bauteil B: 7.255m³; Verbindungsbau west: 415m³; Verbindungsbau ost: 460m³; umfangreiche schadstoffhaltige Materialien: Asbest, PAK, PCB; KMF

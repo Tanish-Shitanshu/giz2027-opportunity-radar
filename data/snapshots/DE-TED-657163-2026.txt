@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 657163-2026
+Notice type: cn-standard
+Publication date: 2026-09-24+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Neubau Sporthalle Altenahr (Dachdeckung)
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Neubau Sporthalle Altenahr (Dachdeckung)
+Procedure title [DEU]: Neubau Sporthalle Altenahr (Dachdeckung)
+Buyer [DEU]: Verbandsgemeinde Altenahr
+CPV: 45260000
+Place of performance (NUTS): DEB12
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-23+02:00
+Procedure identifier: 61bc9679-115c-4a61-bb22-76fa5aac90f1
+Official language: DEU
+
+Procedure description [DEU]:
+Dachdeckungsarbeiten für den Neubau der Sporthalle Altenahr
+Lot title [DEU]: Neubau Sporthalle Altenahr (Dachdeckung)
+
+Lot description [DEU]:
+Wesentliche Leistungen: Flachdachaufbau, Steinwolle, auf Trapezbl., 1637 m2 Flachdachaufbau, EPS, auf Stahlbeton, 974 m2 Gründachaufbau mit Retentionselementen, 2469 m2 Attikaabdeckung, Alu, 358 m Kollektivschutz, Geländer, klappbar, 316 m RWA-Flachdachfenster, 2 Stk. RWA-Lichtkuppeln, 6 Stk. Abdichtung Bodenplatte, 2477 m2 Entwicklungspflege 1.-5. Standjahr, 2111 m2 Einzelheiten siehe Leistungsverzeichnis

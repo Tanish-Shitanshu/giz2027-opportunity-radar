@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 570250-2026
+Notice type: can-standard
+Publication date: 2026-08-18+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+Notice title [ENG]: Germany – Structural shell work – Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+Procedure title [DEU]: Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+Buyer [DEU]: Universitäts- und Hansestadt Greifswald, Der Oberbürgermeister
+Winner [DEU]: HDFB Hoch-, Dach- und Fassadenbau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 3624754.76 EUR
+Result value: 3624754.76 EUR
+Procedure identifier: a86deca6-6e56-4f1d-a2ce-caeb2af5216a
+Official language: DEU
+
+Procedure description [DEU]:
+VE03-1 Erweiterter Rohbau Neubau
+Lot title [DEU]: Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+
+Lot description [DEU]:
+Wesentliche Leistungen: VE03-1 - Erweiterter Rohbau Neubau - ca. 1 Stck Turmdrehkran stationär obendrehend Laufkatzausleger aufbauen und abbauen - ca. 9 StMt Vorhaltung Turmdrehkran - ca. 1400 m2 Kapillarbrechende Schicht aus Kies - ca. 1400 m2 Ortbeton Sauberkeitsschicht Bodenplatte unbewehrt - ca. 130 m Grundleitung Abwasser - ca. 110 m Grundleitung Regenentwässerung - ca. 1900 m2 Perimeterdämmung unter Bodenplatte / Kelleraußenwand - ca. 3300 m2 Schalung Außenwand - ca. 5700 m2 Schalung Innenwand - ca. 4220 m2 Schalung Deckenplatten - ca. 400 m2 Schalung Überzüge / Unterzüge - ca. 776 Stck Schalung Aussparung Außenwand, Innenwände und Geschossdecken - ca. 562 t Bewehrung Betonstabstahl - ca. 1500 m2 Ortbeton Bodenplatte Stahlbeton - ca. 1000 m2 Ortbeton Außenwand, Innenwand Stahlbeton - ca. 4017 m2 Ortbeton Deckenplatten Stahlbeton - ca. 300 m2 Halbfertigteilwand Element-Wandplatte

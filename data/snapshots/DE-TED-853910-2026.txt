@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 853910-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 32a - Geothermie
+Notice title [ENG]: Germany – Construction work – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 32a - Geothermie
+Procedure title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 32a - Geothermie
+Buyer [DEU]: Stadt Schwedt/Oder
+CPV: 45000000, 45251141, 76300000, 45221250
+Place of performance (NUTS): DE40I
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 0f9faa32-6b70-41a0-a9cd-98d42ee020df
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a Leistung: Los 32a - Geothermie
+Lot title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 32a - Geothermie
+
+Lot description [DEU]:
+Die Stadt Schwedt/Oder plant den Neubau eines Service- und Transformationsgebäudes im Westbereich des bisherigen Omnibusbahnhofes in Schwedt (ZOB). Der Neubau soll als viergeschossiger Strukturbau aus Stahl mit den Außenabmessungen von ca. 39 Metern mal 31,5 Metern realisiert werden. Die Bruttogrundfläche des Neubaus wird über alle Geschosse ca. 4200 Quadratmeter betragen. Baukonstruktiv ist der Neubau in einem Tragwerksraster von 3,75 x 7,00 - 8,00 m geplant. Das flexible Stahlskelett aus Stützen und Trägern wird durch elementierte Brettsperrholzdecken ergänzt. Die vertikale Aussteifung des Gebäudes erfolgt durch diagonal angeordnete Träger. Ortbeton kommt für die Gründung zum Einsatz. Die hochelementierte Pfosten-Riegel Fassade erhält Fensterelemente mit einer Dreifachverglasung. Alle geschlossenen Flächen bestehen aus demontablen, hochgedämmten Holzständerwänden mit Fassadenblechen. Die Innenwände werden hauptsächlich in Trockenbauweise ausgeführt. Eine Geothermieanlage mit Wärmepumpe versorgt das Gebäude im Winter mit Wärme und sorgt im Sommer für moderate Kühlung. Die Geothermieanlage wird durch eine grundlastoptimierte PV-Anlage auf dem Dach ergänzt. Eine mechanische Lüftungsanlage belüftet sowohl die großen Veranstaltungs- und Seminarräume im Erdgeschoss als auch die innenliegenden Räume in der Kernzone. LOS 32a - Geothermie Neubau Service- und Transformationsgebäude - Herstellen von 20 Geothermiebohrungen á 110 m, einschließlich Einmessen der Bohrungen - Montage von 20 Erdwärmesonden (PE-Doppel-U-Rohr), einschließlich Anschlussleitungen, Befüllen mit Glycolgemisch - Sammel- und Verteilerschacht aus PE - Alle Erarbeiten für Leitungen und Komponenten - Einschließlich Bohranzeige, Verdichtungsnachweise und Bodenbeprobung

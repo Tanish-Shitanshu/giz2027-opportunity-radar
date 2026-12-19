@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00440028
+Notice type: Contract Award
+Notice date: 21-Apr-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-294276-CW-RFB
+Bid description: (1) Supply, manufacturing,fabrication and testing of one set of stop-log gate for main spillway gates and HR gates (2) Replacement of CDU components in hoist mechanism (Radial Gate size: 49â€™x37â€™â€”10 Nos.)@ panam Irrigation Project, Dist.Panchmahal (G
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-294276-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Technical bid opened on 2.3.2022 and only one agency fill the tender
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/08/01
+Duration of Contract
+120 Day(s)
+Awarded Bidder(s):
+ANAR CORPORATION (1081325)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 27853670.00
+Signed Contract price
+INR 27853670.00

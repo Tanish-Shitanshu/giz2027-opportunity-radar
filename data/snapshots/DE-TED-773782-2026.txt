@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 773782-2026
+Notice type: can-standard
+Publication date: 2026-11-06+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – SLUB Interim Ergänzungsneubau
+Notice title [ENG]: Germany – Structural shell work – SLUB Interim Ergänzungsneubau
+Procedure title [DEU]: SLUB Interim Ergänzungsneubau
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: LEONHARD WEISS GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 3833219.23 EUR
+Result value: 3833219.23 EUR
+Procedure identifier: b058ec20-365b-4c9a-89ec-8f2720714643
+Official language: DEU
+
+Procedure description [DEU]:
+01 Rohbauarbeiten ENB
+Lot title [DEU]: SLUB Interim Ergänzungsneubau
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung sind die Rohbauarbeiten für diesen Ergänzungsneubau und umfassen die Baustelleneinrichtung, Verbauarbeiten, Erdarbeiten, Wasserhaltungsarbeiten, Beton- und Stahlbetonarbeiten, Mauerarbeiten, Abdichtungsarbeiten, Grundleitungen und Gebäudeeinführungen. Im Rahmen der Rohbauarbeiten fallen folgende Leistungen an: Trägerbohlenwand ca. 520 m² Verpressanker ca. 330 m Boden Baugrube lösen lagern B 50-60m L 45 50m T bis 7m ca. 12.000 m³ Boden Verwertung zuführen ca. 10.750 m³ Offene Wasserhaltung Pumpensumpf Brunnenring ca. 5 St. Offene Wasserhaltung Sickerleitung ca. 230 m Offene Wasserhaltung Saugleitung ca. 250 m Füllmaterials Schottertragschicht einbauen ca. 1.900 m³ Wärmedämmschicht Schaumglas D60 mm unter BDPL ca. 1.400 m² Ortbeton Bodenplatte+Außenwand U1(BDPL) Stahlbeton+ FBVS ca. 1.000 m³ Wärmedämmschicht Schaumglas D50-200 mm Wände ca. 1.300 m² Innenwand (IW) Stahlbeton/ Elementwandplatten ca. 1.000 m² Außenwand (AW) Stahlbeton/ Elementwandplatten ca. 1.600 m² Ortbeton Stützen, Unter-/ Überzüge Stahlbeton ca. 30 m³ Decken Stahlbeton alle Geschosse/ Elementdeckenplatten ca. 4.900 m² Treppenanlage Ortbeton 3- läufig ca. 3 m³ Betonfertigteile Treppenläufe + Treppenpodestplatten ca. 15 St. Betonfertigteile Schächte U- förmig ca. 36 St. Betonfertigteile Sockelplatte HBT ca. 110/230/12 cm ca. 54 St. Betonfertigteil Vordach mit Attika HBT ca. 860/200/20 cm 1 St. VS Verbindung Seilschlaufen ca. 165 m Bewehrungsrückbiegeanschluss Wand HBT ca. 169 m Bewehrungs- Schraubanschl. Anschlusstab/ Muffenstab ca. 160 St. Dübelleisten HDB ca. 1.260 St. Betonstabstahl und -Matten ca. 585 t Innenwände Kalksandstein 24 cm ca. 500 m² Frischbetonverbundsystem horizontal Bodenplatte ca. 1.200 m² Frischbetonverbundsystem vertikal Wände ca. 650 m² Mineralische Dichtschlämme ca. 220 m² Polymerbitumen-Schweißbahnen ca. 60 m² Abwasserkanal PP-MD Schmutzwasser DN 110- 125 ca. 40 m

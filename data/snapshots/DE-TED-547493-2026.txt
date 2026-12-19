@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 547493-2026
+Notice type: cn-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Fenster, Türen- und Verglasungsarbeiten
+Notice title [ENG]: Germany – Construction work – Fenster, Türen- und Verglasungsarbeiten
+Procedure title [DEU]: Fenster, Türen- und Verglasungsarbeiten
+Buyer [DEU]: Rheingau-Taunus-Kreis
+CPV: 45000000, 45421100, 45421140
+Place of performance (NUTS): DE71D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-10+02:00
+Procedure identifier: a866009c-ade2-462f-89a3-35265a1093cc
+Official language: DEU
+
+Procedure description [DEU]:
+Fenster, Türen- und Verglasungsarbeiten
+Lot title [DEU]: Fenster, Türen- und Verglasungsarbeiten
+
+Lot description [DEU]:
+Im Zuge der geplanten Umstrukturierung, Generalsanierung und Erweiterung der Rheingauschule in Geisenheim werden in den Bauteilen B, F, C und D umfangreiche Fenster-, Türen- und Verglasungsarbeiten ausgeführt. Die Maßnahmen umfassen die Sanierung und Erneuerung der bestehenden Bauteile sowie die Ausstattung des neu entstehenden Anbaus mit den erforderlichen Fenster- und Türelementen. Im unterkellerten, dreigeschossigen Stahlbeton-Skelettbau des Bauteils B werden im Rahmen der Generalsanierung die vorhandenen Bauelemente entsprechend den zukünftigen Anforderungen angepasst bzw. erneuert. Der dreigeschossige Neubau des Bauteils F als teilunterkellert ausgeführter Massivbau erhält eine zeitgemäße Gebäudehülle mit den erforderlichen Fenster-, Tür- und Verglasungselementen. Ebenso werden die eingeschossigen Pavillons der Bauteile C und D mit den notwendigen Fenster- und Türelementen ausgestattet. Die Leistungen des Gewerks umfassen die Herstellung, Lieferung und fachgerechte Montage der Fenster-, Tür- und Verglasungselemente einschließlich der erforderlichen Rahmenkonstruktionen, Verglasungen, Beschläge, Dichtungen sowie der zugehörigen Anschluss- und Abdichtungsarbeiten. Dabei sind die Anforderungen an Wärme-, Schall- und Sonnenschutz, Luftdichtheit, Schlagregenschutz sowie die sicherheitsrelevanten Vorgaben entsprechend der Nutzung als Schulgebäude zu berücksichtigen.

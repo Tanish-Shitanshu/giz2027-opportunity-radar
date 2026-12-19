@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 523004-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Verlegen von Parkettböden – Parkettarbeiten Haus 7
+Notice title [ENG]: Germany – Parquet flooring – Parkettarbeiten Haus 7
+Procedure title [DEU]: Parkettarbeiten Haus 7
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45432113, 45432100, 45430000
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-19+02:00
+Procedure identifier: 905cfb63-231b-4645-b9d0-8af49905e43f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung erfasst die notwendigen Arbeiten für die Parkettarbeiten.
+Lot title [DEU]: Parkettarbeiten Haus 7
+
+Lot description [DEU]:
+Parkettarbeiten: ca. 596 m2 Hirnholzparkett Eiche, einschließlich Versiegelung mit 2K-Polyurethanlack ca. 192 m Sockelleiste weiß, Clipsystem, einschließlich dauerelastischer Verfugung Ersteinpflege der v.g. Parkettflächen

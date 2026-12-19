@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 801127-2026
+Notice type: can-standard
+Publication date: 2026-11-18+01:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug - Gerüstbauarbeiten
+Notice title [ENG]: Germany – Scaffolding work – VWR43_Erweiterung Jugendmaßregelvollzug - Gerüstbauarbeiten
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug - Gerüstbauarbeiten
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+Winner [DEU]: Hanisch Gerüstbau GmbH
+CPV: 45262100, 45262120, 45262110
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 78286.94 EUR
+Result value: 78286.94 EUR
+Procedure identifier: 65943e63-22bd-45cc-9516-07c06b7a76ae
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Gegenstand der vorliegenden EU-weiten Ausschreibung ist das Fachlos Gerüstbauarbeiten. Die Erweiterung ist mit einem 2-geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil- (Wände/Decken) und Mauerwerkskonstruktion konzipiert. Das Flachdach im Bereich des Sportraums wird aus Trapezprofilblechen hergestellt, die auf einem Primärtragwerk aufliegen. Eine separate Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang. Die vorliegende Ausschreibung betrifft das Fachlos Gerüstbauarbeiten (Lieferung, Auf- und Abbau sowie Vorhaltung der Arbeits- und Schutzgerüste für Haus 49 und die Werkhalle). Die maßgeblichen Hauptmengen sind der nachfolgenden Beschreibung der Beschaffung zu entnehmen (Leistungsverzeichnis VWR43-300-04).
+Lot title [DEU]: Gerüstbauarbeiten
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung sind die Gerüstbauarbeiten für die o. g. Baumaßnahme (Lieferung, Auf- und Abbau, Vorhaltung/Gebrauchsüberlassung von Arbeits- und Schutzgerüsten). Die Gerüste dienen der Ausführung von Dachabdichtungs-, Metallbau-, Verglasungs- und Fassadenarbeiten an Haus 49 und der Werkhalle. Die wesentlichen Leistungspositionen gemäß Leistungsverzeichnis VWR43-300-04 sind: ca. 3.850 m² Arbeits- und Schutzgerüst (2,0 kN/m², Lastklasse 3, Breitenklasse W06) für Haus 49 und Werkhalle – Fassaden-/Standgerüst nach DIN EN 12810-1 / DIN EN 12811-1. ca. 1.460 m Belagverbreiterung (wandseitig, mit Konsolen). ca. 460 m Ausbau zum Dachfanggerüst nach DIN 4420-1. 4 Stück Treppenaufgänge (zzgl. Leitergänge und Systemgitterträger-Überbrückungen bis 8 m Spannweite). ca. 1.060 m² Schutznetz zur Verschattung. Hinzu kommen Gebrauchsüberlassung/Vorhaltung der Gerüste sowie Regiearbeiten. Hinsichtlich der Einzelheiten wird auf das Leistungsverzeichnis Bezug genommen.

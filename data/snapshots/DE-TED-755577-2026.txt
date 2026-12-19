@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 755577-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Bau von Kliniken – Hochwaldkrankenhaus Bad Nauheim 3. BA Neubau: Rohbauarbeiten
+Notice title [ENG]: Germany – Clinic construction work – Hochwaldkrankenhaus Bad Nauheim 3. BA Neubau: Rohbauarbeiten
+Procedure title [DEU]: Hochwaldkrankenhaus Bad Nauheim 3. BA Neubau: Rohbauarbeiten
+Buyer [DEU]: Gesundheitszentrum Wetterau gGmbH
+CPV: 45215130, 45223220
+Place of performance (NUTS): DE71E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-01+01:00
+Procedure identifier: 01a1771b-3a32-42ca-ba3d-a7fbf0f6c391
+Official language: DEU
+
+Procedure description [DEU]:
+Hochwaldkrankenhaus Bad Nauheim 3. BA Neubau: Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbau inkl. Abdichtung DIN 18330 Mauerarbeiten DIN 18331 Betonarbeiten DIN 18336 Abdichtungsarbeiten "Baustelleneinrichtung, 6.450 m² Standgerüst, 16.550 m³ Erdhaushub, " 5.350 m² Bodenplatte, 5.950 m² Ortbeton-Außenwände, 300 m² Ortbeton-Innenwände, 17.800 m² Ortbetondecken, 2.900 m² Mauerwerkswände, 6.400 m² Abdichtungsverbundsystem

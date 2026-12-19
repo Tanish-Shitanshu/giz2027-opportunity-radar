@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 711577-2026
+Notice type: can-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Attraktivierung und Modernisierung Trixi-Bad Großschönau - Los 1.10 Malerarbeiten
+Notice title [ENG]: Germany – Construction work for swimming pool – Attraktivierung und Modernisierung Trixi-Bad Großschönau - Los 1.10 Malerarbeiten
+Procedure title [DEU]: Attraktivierung und Modernisierung Trixi-Bad Großschönau - Los 1.10 Malerarbeiten
+Buyer [DEU]: Landratsamt Görlitz
+Winner [DEU]: SKS Ausbau GmbH
+CPV: 45212212, 45442110
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Total value: 64703 EUR
+Result value: 64703 EUR
+Estimated value: 64703 EUR
+Procedure identifier: 019f023a-92d7-4b15-bc8f-c82fcc0354c8
+Official language: DEU
+
+Procedure description [DEU]:
+Attraktivierung und Modernisierung Trixi-Bad Großschönau - Los 1.10 Malerarbeiten
+Lot title [DEU]: Los 1.10 Malerarbeiten
+
+Lot description [DEU]:
+ 738 m Abkleben mit Klebeband  1.316 m² Schutzabdeckung Fenster  2.055 m² Schutzabdeckung Boden  958 m² Schutzabdeckung Wand  100 m² Entfernen Tapezierung  70 m² Entfernen Altbeschichtung  350 m² Untergrundvorbereitung Wand Gipskarton  1.980 m² Untergrundvorbereitung Wand Putz  50 m² Untergrundvorbereitung Wand Beton  195 m² Untergrundvorbereitung Wand Altfliesen  195 m² Zementfeinputz  633 m² Zementspachtel  530 m² Dispersionsspachtel  965 m² Flächenarmierung Zellulosevlies  75 m² Putzbewehrung  470 m² Erstbeschichtung Wand Dispersionsfarbe  1.995 m² Erstbeschichtung Wand Latexfarbe  450 m² Untergrundvorbereitung Decke Gipskarton  465 m² Untergrundvorbereitung Decke Stahlbeton  465 m² Erstbeschichtung Decke Dispersionsfarbe  450 m² Erstbeschichtung Decke Latexfarbe  45 m² Erstbeschichtung Aluminiumkonstruktionen  30 m² Erstbeschichtung Lasur Holz

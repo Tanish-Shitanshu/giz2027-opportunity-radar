@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 784003-2026
+Notice type: pin-only
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Bautischlerei-Einbauarbeiten – M E T A L L - R A H M E N - G L A S - E L E M E N T E
+Notice title [ENG]: Germany – Joinery and carpentry installation work – M E T A L L - R A H M E N - G L A S - E L E M E N T E
+Procedure title [DEU]: M E T A L L - R A H M E N - G L A S - E L E M E N T E
+Buyer [DEU]: Landratsamt Forchheim
+CPV: 45420000, 45441000, 45000000, 44221111
+Place of performance (NUTS): DE248
+Contract nature: works
+Total value: 228230.1 EUR
+Estimated value: 228230.1 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Bei den anzubieten Leistungen handelt es sich pulverbeschichtete Stahlrohrrahmen-Elemente teilw. mit Innentüren, teilw. mit Verglasungselementen und Festverglasungen, teilw. mit Brandschutz / Schallschutz 2-flg. Stahlrohrrahmentüren mit Oberlicht 14 Stück Stahlrohrrahmenelemente mit Türen / Festverglasungen 7 Stück Innenfenster 1 Stück

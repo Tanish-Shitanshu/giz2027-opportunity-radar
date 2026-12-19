@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 364957-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Großer Markt 10 in 19348 Perleberg, Los 23c - Regalsystem "606"
+Notice title [ENG]: Germany – Building construction work – Großer Markt 10 in 19348 Perleberg, Los 23c - Regalsystem "606"
+Procedure title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 23c - Regalsystem "606"
+Buyer [DEU]: BIG Städtebau GmbH - Treuhänderischer Sanierungsträger der Stadt Perleberg
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 31000 EUR
+Estimated value: 31000 EUR
+Tender deadline: 2026-06-15+02:00
+Procedure identifier: acd439fa-bcb4-409b-bfb2-a873830e92a9
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Baumaßnahme ist der Umbau des Gebäudes am Großen Markt 10 zur Stadtbibliothek und Stadtinformation in 19348 Perleberg. Das geplante Bauvorhaben beinhaltet folgende Baumaßnahmen: - Umbau und Sanierung des denkmalgeschützten vollunterkellerten ehemaligen Wohn- und Geschäftshaus aus verputzen Mauerwerk mit Holzbalkendecken und Holzdachstuhl. inkl. Ausbau des Dachgeschosses (Vorderhaus Großer Markt 10) - Umbau und Sanierung des denkmalgeschützten ehemaligen Speichergebäudes aus unverputzten Ziegelmauerwerk (Saalgebäude auf den hinteren Teil des Grundstücks zur Schuhstraße) - Neubau des zum Teil zweigeschossigen, nicht unterkellerten Verbindungsbau aus Stahlbeton mit Klinkerfassade (Verbindungsbau zwischen Vorderhaus und dem Saalgebäude) Das Gebäudeensemble wird zukünftig als Stadtbibliothek und Stadtinformation genutzt.
+Lot title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 23c - Regalsystem "606"
+
+Lot description [DEU]:
+Leistungen Los 23c - Regalsystem "606": Auftragsgegenstand nach dem LV ist das Liefern und Montieren von wandhängenden Regalsystemen im Bereich der Stadtbücherei beziehungsweise Stadtinformation. Regalsystem bestehend aus an der Wand montierten Schienen zum Einhängen von Regelbrettern beziehungsweise Modulen mit Schubladen in verschiedenen Abmessungen: 4 Stück Regalsystem mit Abmessungen B/H = 4560 x 1710 mm 4 Stück Regalsystem mit Abmessungen B/H = 2736 x 1710 mm 1 Stück Regalsystem mit Abmessungen B/H = 2001 x 1710 mm 1 Stück Regalsystem mit Abmessungen B/H = 1824 x 1710 mm 2 Stück Regalsystem mit Abmessungen B/H = 1334 x 1710 mm 1 Stück Regalsystem mit Abmessungen B/H = 667 x 1710 mm

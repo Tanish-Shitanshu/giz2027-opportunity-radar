@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 707292-2026
+Notice type: cn-standard
+Publication date: 2026-10-13+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – GREEN HUB - Los 005 Zimmerer-/Holzbauarbeiten
+Notice title [ENG]: Germany – Construction work – GREEN HUB - Los 005 Zimmerer-/Holzbauarbeiten
+Procedure title [DEU]: GREEN HUB - Los 005 Zimmerer-/Holzbauarbeiten
+Buyer [DEU]: Bekotec GmbH
+CPV: 45000000
+Place of performance (NUTS): DE40B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-12+01:00
+Procedure identifier: aaa2b9ec-0685-4a80-bec7-c93145da872c
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmerer- und Holzbauarbeiten für einen Neubau bestehend aus Anlieferung und Aufbau der Dach- und Holzwandkonstruktion.
+Lot title [DEU]: GREEN HUB - Los 005 Zimmerer-/Holzbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind die Zimmerer- und Holzbauarbeiten im Rahmen des Neubaus eine Coworking-Space in Lübbenau/Spreewald. Der Neubau besteht aus vier Etagen (drei Voll- und ein Staffelgeschoss). Das Gebäude ist rund 20 m breit, 50 m breit und rund 17 m hoch. An den Giebeln befindet sich je ein Treppenhaus mit Aufzugsschacht. Diese sowie die Geschossdecken bestehen aus Stahlbeton. Die restlichen Wände bestehen zum einen Teil aus einer Holzständerkonstruktion mit vorgesteller Holzfassade sowie einer Pfosten-Riegel-Konstruktion. Im Zentrum des Gebäudes befindet sich ein Atrium welches sich von der 1. bis zur 4. Etage erstreckt und mit einer Glaskonstruktion abschließt um Tageslicht in das Gebäudeinnere zu bringen. Die hier ausgeschriebenen Arbeiten beinhalten die Erstellung des Dachstuhls sowie der Holzbauarbeiten im Bereich der Außen- und Innenwände.

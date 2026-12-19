@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 311195-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B 1 OU Coppenbrügge-Marienau, Bauwerk Co 11
+Notice title [ENG]: Germany – Bridge construction work – B 1 OU Coppenbrügge-Marienau, Bauwerk Co 11
+Procedure title [DEU]: B 1 OU Coppenbrügge-Marienau, Bauwerk Co 11
+Buyer [DEU]: Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäftsbereich Hameln
+CPV: 45221110, 45233120, 45262310
+Place of performance (NUTS): DE923
+Procedure type: open
+Contract nature: works
+Total value: 866000 EUR
+Estimated value: 866000 EUR
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: 45213da4-0941-43e4-a05b-57a3f047cfc6
+Official language: DEU
+
+Procedure description [DEU]:
+Verlegung der B 1 von westlich Coppenbrügge bis südlich Marienau Neubau BW Co11, einschließlich Irritationsschutzwände. Folgender Leistungsumfang ist zu erbringen: U. a.: Erdbewegung ca. 6.240m³ Stahlbeton ca. 380m³ Wandelemente-LSW Irritationsschutzwand ca. 152m²
+Lot title [DEU]: B 1 OU Coppenbrügge-Marienau, Bauwerk Co 11
+
+Lot description [DEU]:
+siehe kurze Beschreibung

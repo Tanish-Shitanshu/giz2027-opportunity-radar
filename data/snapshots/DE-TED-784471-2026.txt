@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 784471-2026
+Notice type: can-standard
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Ersatzneubau der Sporthalle des Wilhelm-Gymnasiums - Erw. Rohbauarbeiten_MS
+Notice title [ENG]: Germany – Structural shell work – Ersatzneubau der Sporthalle des Wilhelm-Gymnasiums - Erw. Rohbauarbeiten_MS
+Procedure title [DEU]: Ersatzneubau der Sporthalle des Wilhelm-Gymnasiums - Erw. Rohbauarbeiten_MS
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+Winner [DEU]: Industriebau Wernigerode GmbH
+CPV: 45223220
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: f75cd1a0-85f8-42b4-b754-97cd48efa50f
+Official language: DEU
+
+Procedure description [DEU]:
+Erw. Rohbauarbeiten
+Lot title [DEU]: Ersatzneubau der Sporthalle des Wilhelm-Gymnasiums - Erw. Rohbauarbeiten_MS
+
+Lot description [DEU]:
+Die Leistungen umfassen insbesondere die Erd-, Wasserhaltungs-, Stahlbeton-, Fertigteil-, Mauerwerks- und Abdichtungsarbeiten zur Herstellung der Gründung und des Tragwerks. Bestandteil sind außerdem erdverlegte Leitungen und Gebäudedurchführungen, die Erdungsanlage, elektrotechnische Einbauteile, Betonkosmetik sowie die zugehörigen Planungs-, Prüf- und Nachweisleistungen. Umfang der Leistung: • Erdarbeiten einschließlich Aushub, Planum, Verfüllung und Entsorgung • offene Wasserhaltung • erdverlegte Abwasser-, Trinkwasser- und Heizungsleitungen • Bodenabläufe, Futterrohre, Ringraumdichtungen und Gebäudedurchführungen • Ring- und Fundamenterder einschließlich Potentialausgleich • Sauberkeitsschichten und Gründungsbauteile • WU-Bodenplatte einschließlich Fugenabdichtungen • Ortbeton- und Stahlbetonarbeiten • Sichtbetonbauteile der Klasse SB 2 • Schalungen, Traggerüste und temporäre Abstützungen • Betonstahl und Betonstahlmatten • Fertigteiltreppen und Fertigteilstützen • Kalksandsteinmauerwerk • zusätzliche bituminöse Abdichtung der WU-Bodenplatte • Betonkosmetik, Strahlarbeiten und mineralische Betonlasuren • Recyclingbeton und QNG-Nachweisführung • Leerrohre und Installationsdosen für die Elektrotechnik • Gerüst-, Nachweis- und Stundenlohnarbeiten Wesentliche Massen der zu vergebenden Bauleistungen: Erdarbeiten Boden lösen und fördern ca. 1.089 m³ Erdarbeiten Planum herstellen ca. 1.425 m² Entsorgung Boden und Steine verwerten beziehungsweise entsorgen ca. 2.050 t Wasserhaltung Offene Wasserhaltung 8 Wochen Vorhaltung, 30 Tage Betrieb Entwässerung Abwasserleitungen DN 110 bis DN 160 ca. 195 m Erdungsanlage Ring- und Fundamenterder ca. 1.010 m Gründung Sauberkeitsschicht aus Beton, 10 cm dick ca. 1.216 m² Gründung Perimeterdämmung unter der Bodenplatte ca. 1.158 m² Stahlbetonarbeiten WU-Bodenplatte, 25 cm dick ca. 1.158 m² Stahlbetonarbeiten Ortbetondecken einschließlich geneigter Decken ca. 1.413 m² Stahlbetonarbeiten Ortbetonwände, überwiegend Sichtbetonklasse SB 2 ca. 1.243 m² Traggerüste Traggerüste für Decken bis ca. 8,50 m Höhe ca. 1.472 m² Bewehrung Betonstabstahl und Betonstahlmatten ca. 246 t Nachhaltigkeit Zulage für Recyclingbeton ca. 350 m³ Fertigteile Stahlbetonfertigteiltreppen 4 St. Fertigteile Stahlbetonfertigteilstützen 16 St. Mauerwerksarbeiten Kalksandsteinmauerwerk ca. 162 m² Abdichtungsarbeiten Abdichtung der WU-Bodenplatte und Wandsockel ca. 1.277 m² Elektrotechnik Leer- und Schutzrohre im Beton beziehungsweise Erdreich ca. 1.800 m Elektrotechnik Installations- und Schalterabzweigdosen im Beton ca. 480 St Sichtbetonarbeiten Strahlen und minerali. Lasur von Sichtbetonflächen ca. 1.256 m²

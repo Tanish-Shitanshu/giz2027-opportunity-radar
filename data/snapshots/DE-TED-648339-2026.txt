@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 648339-2026
+Notice type: cn-standard
+Publication date: 2026-09-21+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Bad Liebenstein, Schloss und Park Altenstein, Schloss Altenstein, Umbau und Sanierung für eine kulturelle Nutzung - Los 030-2 Putz- und Malerarbeiten 2
+Notice title [ENG]: Germany – Plastering work – Bad Liebenstein, Schloss und Park Altenstein, Schloss Altenstein, Umbau und Sanierung für eine kulturelle Nutzung - Los 030-2 Putz- und Malerarbeiten 2
+Procedure title [DEU]: Bad Liebenstein, Schloss und Park Altenstein, Schloss Altenstein, Umbau und Sanierung für eine kulturelle Nutzung - Los 030-2 Putz- und Malerarbeiten 2
+Buyer [DEU]: Stiftung Thüringer Schlösser und Gärten
+CPV: 45410000, 45442100, 45443000
+Place of performance (NUTS): DEG0R
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-01+02:00
+Procedure identifier: 66cc48d1-3548-4dc5-affa-201056aa05e0
+Official language: DEU
+
+Procedure description [DEU]:
+Putzarbeiten Malerarbeiten
+Lot title [DEU]: Bad Liebenstein, Schloss und Park Altenstein, Schloss Altenstein, Umbau und Sanierung für eine kulturelle Nutzung - Los 030-2 Putz- und Malerarbeiten 2
+
+Lot description [DEU]:
+- 50 m² Neuputzflächen kleinteilig Holzfachwerk außen ab 0,03 m² Einzelfläche - 60 m² Neuputzflächen Wände außen - 250 m² Oberputz Wände innen - 200 m² Anstrich Holzfachwerk, offene Holzkonstruktion, Deckenbalken, Sparren - 125 m² Anstrich Holzflächen außen (Schalung) - 60 m² Anstrich Putzoberflächen Wände außen - 50 m² Anstrich Gewölbeflächen - 50 m² Anstrich Putzoberflächen kleinteilig Holzfachwerk außen ab 0,03 m² Einzelfläche - 250 m² Anstrich Putzoberflächen innen - 340 m² Anstrich Holzoberflächen innen (Formsparren)

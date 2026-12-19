@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 641589-2026
+Notice type: cn-standard
+Publication date: 2026-09-17+02:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Tiefbauarbeiten zum Neubau des Berufskollegs in Meschede
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – Tiefbauarbeiten zum Neubau des Berufskollegs in Meschede
+Procedure title [DEU]: Tiefbauarbeiten zum Neubau des Berufskollegs in Meschede
+Buyer [DEU]: Hochsauerlandkreis
+CPV: 45221250, 45000000, 45200000
+Place of performance (NUTS): DEA57
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-27+01:00
+Procedure identifier: 4a306266-ba99-42cf-b96b-45556b0b60dd
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbauarbeiten zum Neubau des Berufskollegs in Meschede
+Lot title [DEU]: Tiefbauarbeiten zum Neubau des Berufskollegs in Meschede
+
+Lot description [DEU]:
+Wesentliche Leistungen: - Freimachung des Baufeldes: ca. 14.000 m2 - Schaffung eines Planums für Neubau und Baustellenlogistikflächen - Aushub: ca. 14.000 m3 - Auffüllung: ca. 8.000 m3 - Davon Bodenverbesserung: ca. 6.000 m3 - Schacht- und Grabenaushub Regenwasser/Schmutzwasser - Schacht- und Leistungseinbau - Stellen von L-Steinen als Fertigteile - Vorbereitung Fläche für Winkelstützwand Ortbeton (Rohbau) Konkretere Angaben sind den Vergabeunterlagen zu entnehmen

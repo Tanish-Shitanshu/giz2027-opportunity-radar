@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 409132-2026
+Notice type: cn-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Rohrleitungen, Fernmelde- und Stromleitungen – Los 01 - Tiefbauarbeiten 7.1a
+Notice title [ENG]: Germany – Construction work for pipelines, communication and power lines – Los 01 - Tiefbauarbeiten 7.1a
+Procedure title [DEU]: Los 01 - Tiefbauarbeiten 7.1a
+Buyer [DEU]: Ökumenisches Hainich Klinikum gGmbH Mühlhausen
+CPV: 45231000
+Place of performance (NUTS): DEG09
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-17+02:00
+Procedure identifier: f842a2f1-5e73-40c7-a19a-dbf51c2909a4
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbauarbeiten für den Infrastrukturabschnitt A7.1a in der Ökumenischen Hainich Klinikum gGmbH Mühlhausen
+Lot title [DEU]: Los 01 - Tiefbauarbeiten 7.1a
+
+Lot description [DEU]:
+Grobmengen: - Baustelleneinrichtung - Beweissicherung - Verkehrssicherung - Freimachung Baufeld - Einzäunung Baufeld - Oberbodenarbeiten (abtragen und andecken bzw. liefern und andecken) ca. 15.000 m3 Aushub (Medienkanal, Entwässerung, Elektro-. FM- u. IT-Anlagen, sowie Verkehrsanlagen) - ca. 180 m Medienkanalfertigteile Lichte H/B = 2,25/2,00 m, Länge 3,00 m, inkl. Passstücken, Sonderbauteilen, Gründung, Sauberkeitsschicht und Erdung - 3 St. Bauwerke Medienkanal in Monolithischer Bauweise (Länge bis 9,50 m, Breite bis 4,60 m, Höhe bis 4,00 m) inkl. Gründung, Sauberkeitsschicht, Erdung und Ausstattung - ca. 770 m Sickerleitung inkl. Erdarbeiten (Medienkanal in Baugrube und Straßendrainagen) inkl. 46 Schächte DN 400 - ca. 870 m Kanalrohrleitungen verlegen (DN 150 bis DN 500) - ca. 30 St. Schachtbauwerke aus Stahlbeton errichten - ca. 10 Straßeneinläufe inkl. Herstellung Anschlussleitungen - ca. 810 m Bordsteine liefern und setzen (HB, RB und TB) - ca. 530 m2 Pflasterbefestigung d = 8 bzw. 10 cm inkl. Erdarbeiten und Tragschichten ohne Bindemittel -ca. 1.150 m2 gebundener Oberbau (AC 32 TN und AC 8 DN) inkl. Erdarbeiten, Tragschichten ohne Bindemittel, Fugen und Beschilderung

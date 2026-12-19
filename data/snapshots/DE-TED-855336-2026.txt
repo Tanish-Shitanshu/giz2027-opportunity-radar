@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 855336-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Diverse Oberbauarbeiten – Rostock-Groß Klein, Neubau Erschließungsstraße Feuerwache Groß Klein
+Notice title [ENG]: Germany – Various surface works – Rostock-Groß Klein, Neubau Erschließungsstraße Feuerwache Groß Klein
+Procedure title [DEU]: Rostock-Groß Klein, Neubau Erschließungsstraße Feuerwache Groß Klein
+Buyer [DEU]: Hanse- und Universitätsstadt Rostock, Tiefbauamt
+CPV: 45233200, 45233292, 45316110
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 1888813b-ead6-4865-9177-bbd6a28d5ced
+Official language: DEU
+
+Procedure description [DEU]:
+Straßen-, Ingenieur- und Tiefbau Neubau einer ca. 265 m langen Erschließungsstraße zum Feuerwehrgelände auf Hochwasserschutzniveau einschließlich Stahlspundwand mit Betonholm (ca. 85 m) und Absturzsicherung, Straßenbeleuchtung, Markierung, Beschilderung und Fahrzeugrückhaltesystem
+Lot title [DEU]: Rostock-Groß Klein, Neubau Erschließungsstraße Feuerwache Groß Klein
+
+Lot description [DEU]:
+Wesentlicher Leistungsumfang: - ca. 4.750 m³ Bodenabtrag, Verbesserung mit Bindemittel und Wiedereinbau - ca. 1.600 m³ Bodenaustausch - ca. 2.500 m³ Boden liefern und einbauen - ca. 1.000 m³ Frostschutzschicht - ca. 1.900 m² hydraulische Verfestigung - ca. 1.850 m² Asphaltarbeiten - ca. 1.060 m² Stahlspundwand herstellen - ca. 90 m Stahlgeländer - ca. 100 m Fahrzeugrückhaltesystem - Straßenbeleuchtung - Beschilderung

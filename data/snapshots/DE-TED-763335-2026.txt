@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 763335-2026
+Notice type: can-standard
+Publication date: 2026-11-03+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – Neuerrichtung des Hochwasserpumpwerkes Speckebach
+Notice title [ENG]: Germany – Construction work for water projects – Neuerrichtung des Hochwasserpumpwerkes Speckebach
+Procedure title [DEU]: Neuerrichtung des Hochwasserpumpwerkes Speckebach
+Buyer [DEU]: Lutherstadt Wittenberg - Der Oberbürgermeister
+Winner [DEU]: OST BAU; Osterburger Straßen-, Tief und Hochbau GmbH
+CPV: 45240000, 45223500, 45350000, 45317100, 44212410, 45262212, 45232423
+Place of performance (NUTS): DEE0E
+Procedure type: open
+Contract nature: works
+Total value: 1361028.21 EUR
+Result value: 1361028.21 EUR
+Procedure identifier: 441ec5ce-c745-40fd-a2aa-eeffcf570516
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten, Spezialtiefbauarbeiten, Beton- und Stahlbetonarbeiten, Stahlwasserbau - Errichtung einer teilgeböschten Baugrube mit Spundwandverbau und Unterwasserbetonsohle ab Schnittstelle zur Baumaßnahme Flächensanierung - Rückbau des vorhandenen Schachtbauwerkes R211 - Bauzeitliche Wasserumleitung - Massivbau Pumpwerk und Wiederherstellung Anschluss an Kanalstrecken - Technische Ausrüstung und Elektrifizierung/MSR Steuerung - Flächenwiederherstellung bis zur Schnittstelle Baumaßnahme Freianlagen - Planungsleistungen und Technische Bearbeitung der Baumaßnahme; insbesondere Fortschreibung/Anpassung von Ausführungsunterlagen für Baugrubenverbau (inkl. Standsicherheitsprüfung), Erstellen von Planunterlagen für Ausstattung und weitere Baubehelfe, Erstellung von Bestandsunterlagen Umfang der Leistung: - ca. 500 m³ Aushub - ca. 200 m³ Widerverfüllung - ca. 25 m³ Stahlbeton Abbruch - ca. 1500 m³ Verfüllung Baugrube, Material liefert AG - ca. 150 m³ Stahlbetonbau - ca. 24 t Betonstahl liefern, einbauen - 160 m³ Unterwasserbetonsohle herstellen - ca. 18 m³ Füllbeton herstellen - ca. 210 t SPW-Bohlen liefern - ca. 900 m² SPW-Profile einbringen - 2 Stück Spiralgehäusepumpe, Förderstrom 100 l/s, liefern und montieren - 1Stück Abwassertauchpumpe, Förderstrom 10 l/s, liefern und montieren - 1 Stück Abwassertauchpumpe, Förderstrom 45 l/s, liefern und montieren
+Lot title [DEU]: Neuerrichtung des Hochwasserpumpwerkes Speckebach
+
+Lot description [DEU]:
+Erdarbeiten, Spezialtiefbauarbeiten, Beton- und Stahlbetonarbeiten, Stahlwasserbau - Errichtung einer teilgeböschten Baugrube mit Spundwandverbau und Unterwasserbetonsohle ab Schnittstelle zur Baumaßnahme Flächensanierung - Rückbau des vorhandenen Schachtbauwerkes R211 - Bauzeitliche Wasserumleitung - Massivbau Pumpwerk und Wiederherstellung Anschluss an Kanalstrecken - Technische Ausrüstung und Elektrifizierung/MSR Steuerung - Flächenwiederherstellung bis zur Schnittstelle Baumaßnahme Freianlagen - Planungsleistungen und Technische Bearbeitung der Baumaßnahme; insbesondere Fortschreibung/Anpassung von Ausführungsunterlagen für Baugrubenverbau (inkl. Standsicherheitsprüfung), Erstellen von Planunterlagen für Ausstattung und weitere Baubehelfe, Erstellung von Bestandsunterlagen Umfang der Leistung: - ca. 500 m³ Aushub - ca. 200 m³ Widerverfüllung - ca. 25 m³ Stahlbeton Abbruch - ca. 1500 m³ Verfüllung Baugrube, Material liefert AG - ca. 150 m³ Stahlbetonbau - ca. 24 t Betonstahl liefern, einbauen - 160 m³ Unterwasserbetonsohle herstellen - ca. 18 m³ Füllbeton herstellen - ca. 210 t SPW-Bohlen liefern - ca. 900 m² SPW-Profile einbringen - 2 Stück Spiralgehäusepumpe, Förderstrom 100 l/s, liefern und montieren - 1Stück Abwassertauchpumpe, Förderstrom 10 l/s, liefern und montieren - 1 Stück Abwassertauchpumpe, Förderstrom 45 l/s, liefern und montieren

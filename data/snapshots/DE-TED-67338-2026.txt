@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 67338-2026
+Notice type: cn-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Kindertagesstätte Hergensweiler - Rohbau- und Erdbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Kindertagesstätte Hergensweiler - Rohbau- und Erdbauarbeiten
+Procedure title [DEU]: Neubau Kindertagesstätte Hergensweiler - Rohbau- und Erdbauarbeiten
+Buyer [DEU]: Gemeinde Hergensweiler
+CPV: 45223220, 45112000, 45113000, 45232452, 45262520
+Place of performance (NUTS): DE27A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-12+01:00
+Procedure identifier: 80feb1e4-7603-4b04-b56e-4e87b6a83831
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hergensweiler beabsichtigt den Rückbau und Neubau der Kindertagesstätte St. Ambrosius für rund 130 Kinder auf einem Grundstück im Zentrum von Hergensweiler. Der Neubau soll zweigeschossig in Holzbauweise erstellt werden. Die bestehenden Gebäude sollen komplett rückgebaut werden. Zu vergeben sind die Rohbau- und Erbauarbeiten, aufgeteilt in zwei Lose. Voraussichtlicher Ausführungszeitraum: 03.07.2026 bis ca. 31.03.2028 inkl. Containerbereitstellung: -Los 1 (Erdbau): ca. 03.07.2026 bis ca. 12.08.2026 bzw. Bereitstellung Container bis ca. 31.03.2028 -Los 2 (Rohbau): ca. 03.07.2026 bis ca. 26.08.2027 Die einzelnen Ausführungszeiträume können dem Bauzeitenplan entnommen werden.
+Lot title [DEU]: Los 1: Erdbau
+Lot title [DEU]: Los 2: Rohbau
+
+Lot description [DEU]:
+Baustelleneinrichtung inkl. Containerbereitstellung, Erdabeiten inkl. Entwässerungskanalarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung inkl. Turmdrehkran bzw. -kräne, Abbruch- und Rückbauarbeiten, Erdarbeiten, Mauerarbeiten, Schalungen, Ortbeton, Bewehrung, Abdichtungs- und Dämmarbeiten und Einbauteile, Betonfertigteilfassade, Terrasse

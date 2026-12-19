@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 869981-2026
+Notice type: cn-standard
+Publication date: 2026-12-15+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Mensa UE VE313 Rohbau
+Notice title [ENG]: Germany – Structural shell work – Mensa UE VE313 Rohbau
+Procedure title [DEU]: Mensa UE VE313 Rohbau
+Buyer [DEU]: Studierendenwerk Thüringen
+CPV: 45223220, 45210000, 45212000, 45262310, 45262300, 45332300, 45112000, 45232410, 45262522, 45261420, 45320000
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Total value: 1800000 EUR
+Estimated value: 1800000 EUR
+Tender deadline: 2027-01-25+01:00
+Procedure identifier: cde6298d-af90-4feb-916f-fe7ceee7687f
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bauvorhaben "Neubau Mensa Universität Erfurt" befindet sich auf dem Campusgelände der Universität Erfurt, Nordhäuser Straße 63 in 99089 Erfurt. Vorgesehen sind zwei Geschosse mit Teilunterkellerung. Im EG befinden sich Speisesaal, Cafeteria und Küche mit Lager-/Kühl-/Spülbereichen; im OG Speisesaal, Büros und Lüftungszentrale; im UG Technikräume. Zur Gründung ist eine Tiefgründung mit Ortbeton-Bohrpfählen erforderlich. Das Untergeschoss wird als WU-Konstruktion ausgeführt. Massivbau als Stahlbeton-Skelettbau
+Lot title [DEU]: Mensa UE VE313 Rohbau
+
+Lot description [DEU]:
+Betonarbeiten/Rohbau, inkl. Grundleitungen unter Bodenplatte gem. Leistungsverzeichnis Baustelleneinrichtung inkl. Winterbaumaßnahmen Gründung und WU-Bodenplatte FBVF Ortbeton: Wände, Stützen, Decken FT-Treppen (RC-Beton) Mauerwerksarbeiten Erdarbeiten

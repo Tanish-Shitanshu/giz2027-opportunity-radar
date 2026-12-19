@@ -1,0 +1,37 @@
+Source: World Bank procurement notices
+Notice: OP00486408
+Notice type: Contract Award
+Notice date: 09-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-PWD (HP)-568856-CW-RFB
+Bid description: ACTIVITY 116 (BANGANA)
+Annual Maintenance Plan for MDR Roads for the Year 2024-25 on Una Aghar Barsar Jahu Bhambla Nerchowk Road. (SH:- Providing and Laying 30mm thick Bitumen Concrete in Km. 2/000 to 4/000).
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P513815-Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Loan/Credit/TF Info:IBRD-99280
+Bid/Contract Reference No:IN-PWD (HP)-568856-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Annual Maintenance Plan for MDR Roads for the Year 2024-25 on Una Aghar Barsar Jahu Bhambla Nerchowk Road. (SH:- Providing and Laying 30mm thick Bitumen Concrete in Km. 2/000 to 4/000).
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/05/24
+Duration of Contract
+3 Month(s)
+Awarded Bidder(s):
+BT CONSTRUCTION COMPANY (1143710)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 5075319.55
+Signed Contract price
+INR 6886458.00
+[REDACTED]

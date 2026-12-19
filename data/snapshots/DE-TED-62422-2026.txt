@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 62422-2026
+Notice type: can-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Schreinerarbeiten 1, Innentüren verg.
+Notice title [ENG]: Germany – Carpentry installation work – Schreinerarbeiten 1, Innentüren verg.
+Procedure title [DEU]: Schreinerarbeiten 1, Innentüren verg.
+Buyer [DEU]: Landkreis Rottal-Inn
+Winner [DEU]: objekt + raum ausbausysteme GmbH
+CPV: 45422000, 45421131, 45421160, 45210000
+Place of performance (NUTS): DE22A
+Procedure type: open
+Contract nature: works
+Total value: 600129 EUR
+Result value: 600129 EUR
+Procedure identifier: 684eee9f-8545-4ae3-b9b4-dedf945c5157
+Official language: DEU
+
+Procedure description [DEU]:
+489-3660-001 Schreinerarbeiten 1, Innentüren
+Lot title [DEU]: Schreinerarbeiten 1, Innentüren verg.
+
+Lot description [DEU]:
+Als Teil des Neubaus eines beruflichen Schulzentrums in Pfarrkirchen wird ein viergeschossiges Schulgebäude aus Stahlbeton als Stützen-Platten-Konstruktion und vier Werksattgebäude in monolithischer Bauweise aus Stahlbeton benötigt. Die Werkstattgebäude sind in Teilflächen eingeschossig und in Teilflächen dreigeschossig. Die Gebäude werden in Hanglage eingebaut. Die Baugrube ist bereits ausgehoben und Verbauarbeiten ausgeführt. Stützen sind in Ortbeton vorgesehen, Wände in Ortbeton, im Fassadenbereich sind teils Brüstungen aus Halbfertigteilen zwischen Stützen über einzelne Betonierabschnitte vorgesehen. Bei dem Schulgebäude werden in Teilbereichen vorgehängte Stahlbeton-Fertigteil-Fassadenelemente und Blechelemente als Verkleidung aufgebracht. Die Bodenplatten des Schulbereiches und der Werkstattgebäude sind derzeit fertiggestellt. Ein ebenfalls auf dem Baugrund vorgesehenes und in der Ausführung teils gleichzeitig stattfindendes Logistikgebäude wurde bereits im Rohbau fertiggestellt. Zur Erstellung der Innentüren in der Schule, in den Werkstätten 1-4 sind nachfolgende Leistungen nötig. Art und Umfang der Leistung (im Wesentlichen): A) Holztüren mit HPL beschichtet mit Stahlumfassungszargen : 1-flügelige Tür Breite 0,76 bis 1,26 m x Höhe 2,135 bis 2,385 m ca. 140 St Davon mit Zarge aus nichtrostendem Edelstahl: ca. 19 St B) Holztüren mit Echtholzfurnier beschichtet mit Stahlumfassungszargen 1-flügelige Tür Breite 1,01 bis 1,135 m x Höhe 2,135 bis 2,385 m ca. 92 St 1-flügelige Tür mit feststehendem Seitenteil Breite 1,51 bis 2,01 m x Höhe 2,385 m ca. 68 St 2-flügelige Tür Breite 1,51 bis 21,885 m x Höhe 2,385 m ca. 18 St 1-flügelige Schiebetür Breite 1,51 x Höhe 2,385 m ca. 1 St

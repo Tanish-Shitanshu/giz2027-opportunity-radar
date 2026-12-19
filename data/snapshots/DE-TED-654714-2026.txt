@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 654714-2026
+Notice type: pin-only
+Publication date: 2026-09-23+02:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Online Marktinformation ABS Hanau – Gelnhausen PFA 5.15 & 5.14 Baumaßnahmen ab 2027
+Notice title [ENG]: Germany – Railway bridge construction work – Online Marktinformation ABS Hanau – Gelnhausen PFA 5.15 & 5.14 Baumaßnahmen ab 2027
+Procedure title [DEU]: Online Marktinformation ABS Hanau – Gelnhausen PFA 5.15 & 5.14 Baumaßnahmen ab 2027
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221112
+Place of performance (NUTS): DE719
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Projekt ABS Hanau–Gelnhausen (PFA 5.14 und 5.15) Im Rahmen des viergleisigen Ausbaus der Ausbaustrecke Hanau–Gelnhausen ab 2027 zahlreiche Vergabeverfahren in den Bereichen Tiefbau, Ingenieurbau, Bahntechnik sowie Umwelt- und Artenschutzmaßnahmen vorgesehen. Geplant sind unter anderem die Herstellung von Baustelleneinrichtungsflächen und Baustraßen, Kampfmittelsondierungen, Grundwassermessstellen, Freischnitt- und Vergrämungsmaßnahmen, der Neubau einer Eisenbahnüberführung, die Errichtung eines ESTW einschließlich Kabeltiefbau, Leit- und Sicherungstechnik, Telekommunikations-, Energie- und Oberleitungsanlagen sowie die spätere Hauptbaumaßnahme zum viergleisigen Streckenausbau mit Verkehrsstationen, Bahnsteigen, Brücken- und Ingenieurbauwerken sowie Schallschutzanlagen. Im Rahmen der vorgesehenen Vergaben werden insbesondere Leistungen aus den folgenden Warengruppen beschafft. Die zugehörigen Warengruppenklassifizierungen sind nachstehend aufgeführt.

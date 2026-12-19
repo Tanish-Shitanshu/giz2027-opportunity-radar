@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 867901-2026
+Notice type: cn-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Universitätsgebäude – Gerüstarbeiten
+Notice title [ENG]: Germany – Construction work for university buildings – Gerüstarbeiten
+Procedure title [DEU]: Gerüstarbeiten
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+CPV: 45214400, 45262100
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 82916721-ecb7-49b4-9546-d1de5f84d2d0
+Official language: DEU
+
+Procedure description [DEU]:
+Universität Erfurt, Grundsanierung Audimax
+Lot title [DEU]: Gerüstarbeiten
+
+Lot description [DEU]:
+Leistungsumfang: Stat. Berechnungen für Trag- und Arbeitsgerüste; Saal: 5.859 m3 Aufbau, einmal. Hochsetzten, Abbau flächenorientiertes Standgerüst LK 4, DIN EN 12810-1; 467 m2 Aufbau, Abbau längenorientiertes Standgerüst, Innengerüst DIN EN 12810-1, LK 3; 1 Stück Aufbau, Umbau, Abbau Treppenaufgang für Gerüst, einläufig, h über 7 m, Laufbreite 0,5-0,75 m; 1 Stück Bauaufzug für den Materialtransport als Schrägaufzug DIN EN 12158-2, Traglast 200 kg; Bühne: 1.395 m3 Aufbau, einmal. Hochsetzten, Abbau flächenorientiertes Standgerüst LK 4, DIN EN 12810-1 Foyer: 1.674 m3 Aufbau, einmal. Hochsetzten, Abbau flächenorientiertes Standgerüst LK 4, DIN EN 12810-1; 378 m2 Aufbau, Abbau längenorientiertes Standgerüst, Innengerüst DIN EN 12810-1, LK 3; 1 Stck Aufbau, Abbau Treppenaufgang für Gerüst, einläufig, h über 7 m, Laufbreite 0,5-0,75 m; Traggerüste: 585 m3 Aufbauen, Abbauen Traggerüste 5kN/m2 unter Bühne; 2.116 m3 Aufbauen, Abbauen Traggerüste 5kN/m2 unter Saal; 795 m3 Aufbauen, Abbauen Traggerüste 5kN/m2 unter Foyer EG; 964 m3 Aufbauen, Abbauen Traggerüste 5kN/m2 unter Foyer UG;

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 875342-2026
+Notice type: cn-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Baumeisterarbeiten
+Notice title [ENG]: Germany – Building construction work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Stadt Illertissen
+CPV: 45210000, 45200000, 45216110, 45223220, 45262310, 45262520, 45112400, 45111100
+Place of performance (NUTS): DE279
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-01+01:00
+Procedure identifier: 5f9fea6a-ba88-4f39-9eaa-cf9478b6d09a
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten / Aushub ca. 250 m³ Stahlbetonarbeiten, teils WU, teils SB4 ca. 95 m³ Innenwände Mauerwerk ca. 80 m² gedämmte Fassadenvormauerung ca. 510 m² eingefärbte FT-Stützen Kragarm 9 St. Stahlträgerträger und -stützen ca. 2.900 kg Bewehrungsstahl ca. 2,7 t Abbruch Stahlbeton ca. 45 m³ Abbruch Mauerwerk ca. 45 m³
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Erdarbeiten / Aushub ca. 250 m³ Stahlbetonarbeiten, teils WU, teils SB4 ca. 95 m³ Innenwände Mauerwerk ca. 80 m² gedämmte Fassadenvormauerung ca. 510 m² eingefärbte FT-Stützen Kragarm 9 St. Stahlträgerträger und -stützen ca. 2.900 kg Bewehrungsstahl ca. 2,7 t Abbruch Stahlbeton ca. 45 m³ Abbruch Mauerwerk ca. 45 m³

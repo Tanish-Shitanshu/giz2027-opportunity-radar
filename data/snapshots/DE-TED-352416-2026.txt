@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 352416-2026
+Notice type: can-standard
+Publication date: 2026-05-22+02:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 49 - Neufertigung Holzfenster EG BA2
+Notice title [ENG]: Germany – Plumbing and sanitary works – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 49 - Neufertigung Holzfenster EG BA2
+Procedure title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 49 - Neufertigung Holzfenster EG BA2
+Buyer [DEU]: Wohnungsbaugesellschaft der Stadt Wittenberge mbH
+Winner [DEU]: Tischlerei Walter & Mewis GmbH
+CPV: 45330000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 111475 EUR
+Result value: 111475 EUR
+Estimated value: 160000 EUR
+Procedure identifier: e14aeb83-fbcb-48e8-ba3d-33bc681399c3
+Official language: DEU
+
+Procedure description [DEU]:
+Im Auftrag der Wohnungsbaugesellschaft der Stadt Wittenberge mbH erfolgt die vollständige Sanierung des Bahnhofsempfangsgebäudes in Wittenberge. Das denkmalgeschützte Bahnhofsgebäude (Einzeldenkmal) befindet sich auf dem Bahnhofsvorplatz (Salomon-Herz-Platz) der Stadt Wittenberge. Östlich des Gebäudes schließen der Hausbahnsteig und der Gleiskörper der Bahn an. Die Brutto - Grundfläche (BGF) des Gebäudes beträgt 7.564 m² Das Gebäude gliedert sich nach Errichtungszeit und Nutzung in vier Bauteile: BT A: dreigeschossiger Mauerwerksbau von 1846, Keller mit Außenwänden aus Feldstein- und Zwischenwänden aus Ziegelmauerwerk, Geschossdecke über KG tlw. als Ziegelkappendecken, tlw. später massiv, obere Geschossdecken Holzbalken mit Fehlboden, flaches Drempelgeschoss mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT A leerstehend BT B1 und B2: zweigeschossiger Mauerwerksbau als Erweiterung 1873, Keller mit Ziegelmauerwerk, Geschossdecke über KG als Ziegelkappendecken, tlw. später massiv, obere Geschossdecke Holzbalken mit Fehlboden, Kriechdach mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT B1 mit zweigeschossigem Saal, BT B2 in Nutzung (Büro- und Funktionsräume Deutsche Bahn) BT C: eingeschossiger Mauerwerksbau als Erweiterung 1924, Teilunterkellerung, Außenwände in Ortbeton, Decken über KG: Stahlsteindecken zwischen Trägern Gebäudeabmessungen insgesamt (größte Ausdehnung) Gebäudebreite: ca. 112 m Gebäudetiefe: ca. 25 m Gebäudehöhe: ca. 17m
+Lot title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 49 - Neufertigung Holzfenster EG BA2
+
+Lot description [DEU]:
+Die in diesem Leistungsverzeichnis beschriebenen Arbeiten beinhalten die Herstellung und den Einbau von Holzfenstern im Erd- und Dachgeschoss von Bauteil A, B und C: - 5 Stk. Fenster 3-flg., gekoppelt, 2,90m x 2,70m, IV68, Typ 6 - 6 Stk. Fenster 3-teilig, gekoppelt, 2,80m x 1,50m, IV 68, Typ 7 - 10 Stk. Fenster 1-flg., 1,10m x 1,60m, IV 68, Typ 8 - 2 Stk. Fenster, festverglast, 1,20m x 2,50m, IV 68, Typ 9 - 14 Stk. Fenster, festverglast, 1,20m x 1,30m, IV 68, Typ 10 - 4 Stk. Fenster-Aufdopplung, 1,20m x 1,30m, IV 38, Typ 11 - 32 Stk. Fenster 1-flg., 0,30m x 0,40m, IV 38, Typ 40 Gesonderte Anfahrten entsprechend des Bauablauf zur zeitlich getrennten Ausführung der Arbeiten sind in die Kalkulation einzurechnen

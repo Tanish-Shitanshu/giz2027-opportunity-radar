@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 769006-2026
+Notice type: cn-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BCD Neubau, Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – BCD Neubau, Erweiterte Rohbauarbeiten
+Procedure title [DEU]: BCD Neubau, Erweiterte Rohbauarbeiten
+Buyer [DEU]: Immobilien Bremen - Eigenbetrieb der Stadtgemeinde Bremen
+CPV: 45223220, 45113000, 45112000, 45262120, 45262500, 45262310, 45261420
+Place of performance (NUTS): DE501
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: 6cdf6d91-31e4-40ca-a84f-255df1b3c90c
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: BCD Neubau, Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+- 259 m Bauzaun, Höhe 2 m, mit Bauzaunfüße aus Beton sowie Bauzaunverbinder - 646 m2 Baustellenbefestigung aus Mineralgemisch mit späterem Rückbau - 1 Baukran, Hakenhöhe ca. 25 m, Ausleger ca. 55 m, einschl. Gründung - 230 m2 Freimachen Gelände mit aufnehmen vorh. Pflasterung und Plattenbeläge - 150 m Abbruch von vorh. Zaunanlagen aus Stahlgittermatten, H 1200 mm und 1500 mm - 1 St Sanitärcontainer 20" für H - 1 St Sanitärcontainer 10" mit Duschen für H - 1 St Sanitärcontainer 10" für D - 1 St Doppelbürocontainer 20" - 1 St Schuttcontainer 5 m3 für reinen Schutt (recyclingfähig) - 1 St Schuttcontainer 5 m3 für Bauabfälle (gemischt) - 3.350 m2 Fassadengerüst, längsorientiert, GK 4, W 09, H 1 - 3 St außen liegende Treppenaufgänge, einläufig - 3 St Materialaufzüge am Fassadengerüst - 6 St Rollgerüste für Innenarbeiten - 2.950 m3 Bodenaushub und -Abtrag von Bodenmaterial BM-0 bis BM-F2 - 290 to Entsorgung Bodenaushub der BM-0 - 2.555 to Entsorgung Bodenaushub der BM-F1 - 970 to Entsorgung Bodenaushub der BM-F2 - 5.810 m Bodenverbesserung aus unbewehrten VVB-Pfählen, Durchmesser ca. 38 cm - 1.350 m2 Lastverteilungsschicht aus zementverfestigtem Schotter, 2-lagig, D 60 cm - 300 m2 Holzbohlenverbau (Berliner Verbau) in mehreren Teilbereichen - 1.386 m2 Perimeterdämmung der Sohplatte und Streifen- u. Einzelfundamente aus XPS, WLG 035, D 100 mm - 247 m2 Perimeterdämmung unter Streifenfundamente aus Schaumglas, WLG 045, D 100 mm - 590 m3 Ortbeton der Bodenplatte aus Stahlbeton C30/37 WU - 190 m3 Ortbeton der Streifen- und Einzelfundamente aus Stahlbeton C30/37 - 400 m3 Ortbeton der Außenwände und -Stützen aus Stahlbeton C30/37, D 15 - 30 cm - 195 m3 Ortbeton der Innenwände und -Stützen aus Stahlbeton C30/37, D 20 - 30 cm - 372 m2 Schalung der Wandöffnungen in Außen- und Innenwänden - 1.190 m2 Ortbeton der Dachdecke aus Stahlbeton C30/37, XC4/XC1, D 25 - 26 cm - 2.200 m2 Ortbeton der Deckenplatten aus Stahlbeton C30/37, XC1, D 25 - 26 cm - 140 m3 Ortbeton der Unterzüge aus Stahlbeton C30/37, XC1, B 25 - 40 cm, H 55 - 147 cm - 716 St Dübelleisten für Durchstanzbewehrung, 2-4 Anker, DN 12 mm - 20 St Fertigteil-Treppenläufe Beton C30/37, Platten-D 22 cm, Lauf-B 150 cm, 7-14 Steigungen - 180 m2 Decken-Vollplatten als Fertigteil für Balkone und Vordach, H i.M.25 cm, C30/37 In Einzelgrößen über 3,12 - 24,0 m2 - 342,3 to Stahlbewehrung B500 A, DIN 488-2, für Betonbauteile - 251 m2 Innenmauerwerk aus Kalksandstein SFK12-RDK1,8, Wanddicke 17,5 cm - 74 m Ortbeton-Ringbalken C20/25, H 80 cm, D 17,5 cm - 224 m Dämmelement aus Schaumglas für Fußpunktdämmung unter Verblendschale - 812 m2 Verblendmauerwerk aus Klinker KHLz-B 28/1.8, D 11,5 cm, Format NF - 812 m2 Fassadendämmung aus Mineralwolle WLG 032, A1 - 480 m Wärmegedämmte Vorwandmontagewinkel zur Montage von Fensterelemente in Dämmebene - 110 m Verblendstürze als Fertigteilsturz, in Teilen mit Konsolabfangung, - 1.280 m2 Bauwerksabdichtung mit Bitumen-Dichtungsbahn HDPE KSK der Erdberührten Bauteile und Sohlplatte nach WU-Richtlinie - 74 m Mauersperrbahn unter Mauerwerkswand aus HDPE KSK W4-E - 129 m Sockelabdichtung an bodentiefen Fenstern und Türen - 302 m2 Vertikale Schutz- und Dränmatte für erdberührte Bauteile des Sockels - 250 m Dränleitung aus Kunststoff-Vollsickerrohr, DN 100 -14 St Spül-Kontroll-Sammelschächte PVC-U DN315 - 150 m3 Einbringen Dränschicht Kiessand

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00435033
+Notice type: Contract Award
+Notice date: 27-Mar-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 22(1)/BR/RFB-IR/U-PREPARE/2025
+Bid description: Rebidding- Construction of 120 mtr. Span Pedestrian Bridge over Mainagaad in Pipalkoti-Math-Syun-Bemru Bridle road district Chamoli
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179749-Uttarakhand Disaster Preparedness and Resilience Project
+Loan/Credit/TF Info:IBRD-96540
+Bid/Contract Reference No:22(1)/BR/RFB-IR/U-PREPARE/2025
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of 120M Span Pedestrian Bridge over Mainagad in Pipalkoti-Math-Syun-Bemru Bridle Road in District Chamoli.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/12/05
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+KAILASH HILLWAYS ENGINEERING ASSOCIATES (362206)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 91954865.97
+Signed Contract price
+INR 183909731.94
+[REDACTED]

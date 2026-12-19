@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00485806
+Notice type: Invitation for Bids
+Notice date: 05-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569366-CW-RFB
+Bid description: Restoration of approach road to switchyard from outfall  of  TRC   to   upstream  Ganvi-II Power House RD 45.00 to 60.00 m damaged due to heavy flood in Ganvi  khad on intervening  night of 13.08.2025  and 14.08.2025.  under  Ganvi  Power
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-12-05T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+NOT FOR PUBLISHING
+Removal  of debris intake Tunnel of  stage-II

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 849680-2025
+Notice type: can-standard
+Publication date: 2025-12-19+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung und Erweiterung Erlebnisbad Senftenberg - Los 4: Bauhauptleistung
+Notice title [ENG]: Germany – Building construction work – Sanierung und Erweiterung Erlebnisbad Senftenberg - Los 4: Bauhauptleistung
+Procedure title [DEU]: Sanierung und Erweiterung Erlebnisbad Senftenberg - Los 4: Bauhauptleistung
+Buyer [DEU]: Stadt Senftenberg
+Winner [DEU]: SLB Stadt- u. Landbau Bautzen GmbH
+CPV: 45210000, 45111000, 45112000, 45262000
+Place of performance (NUTS): DE40B
+Procedure type: open
+Contract nature: works
+Total value: 1140270.12 EUR
+Result value: 1140270.12 EUR
+Procedure identifier: f6e9d6ba-b08d-4893-bb40-632202dd5092
+Official language: DEU
+
+Procedure description [DEU]:
+Los 4: Bauhauptleistung
+Lot title [DEU]: Sanierung und Erweiterung Erlebnisbad Senftenberg - Los 4: Bauhauptleistung
+
+Lot description [DEU]:
+Baustelleneinrichtung Stahlbau- und Schlosserarbeiten 10 t Profilstahl für Hilfskonstruktionen Zimmer- und Holzbauarbeiten 12 m3 Bauholz für Hilfskonstruktionen Erdarbeiten 600 m3 Bodenaushub 500 m3 Bodenverfüllung Abbrucharbeiten 300 m3 Beton, Stahlbeton, Mauerwerk, Fliesen abbrechen und entsorgen Betonbohr- und -schneidarbeiten 4.550 cm Beton, Mauerwerk und Stahlbeton bohren 190 m2 Beton, Stahlbeton und Mauerwerk sägen Entwässerungskanalarbeiten 170 m Grundleitungen Erdungsarbeiten 910 m Fundament- und Ringerder Beton- und Stahlbetonarbeiten 590 m3 Beton- und Stahlbeton 2.300 m2 Betonschalung für Fundamente, Wände, Unterzüge, Stützen, Decken 80 t Betonstahl Mauerwerksarbeiten 170 m2 Mauerwerk 11,50 bis 24,00 cm 75 m3 Mauerwerk 25,00 bis 120,00 cm Abdichtungs- und Dämmarbeiten 310 m2 Perimeterdämmung 100 mm Betonsanierungs- und Korrosionsschutzarbeiten 350 m2 Betonflächen sandstrahlen, schleifen, abstemmen 2.450 m Korrosionsschutz Betonstahl

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 702831-2026
+Notice type: can-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – 26S80071, Wilhelmstein-Kaserne, Neubau zentrales Waffenkammergebäude, Rohbauarbeiten (Maurer-, Stahlbeton-, Putz-, Erd- und Pflasterarbeiten)
+Notice title [ENG]: Germany – Building construction work – 26S80071, Wilhelmstein-Kaserne, Neubau zentrales Waffenkammergebäude, Rohbauarbeiten (Maurer-, Stahlbeton-, Putz-, Erd- und Pflasterarbeiten)
+Procedure title [DEU]: 26S80071, Wilhelmstein-Kaserne, Neubau zentrales Waffenkammergebäude, Rohbauarbeiten (Maurer-, Stahlbeton-, Putz-, Erd- und Pflasterarbeiten)
+Buyer [DEU]: Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen
+Winner [DEU]: A. Dierken Bauunternehmen GmbH & Co. KG
+CPV: 45210000
+Place of performance (NUTS): DE929
+Procedure type: restricted
+Contract nature: works
+Total value: 1122028.72 EUR
+Result value: 1122028.72 EUR
+Procedure identifier: 5d5f9d56-bd56-4bec-ae47-9590ebc3e951
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: 26S80071, Wilhelmstein-Kaserne, Neubau zentrales Waffenkammergebäude, Rohbauarbeiten (Maurer-, Stahlbeton-, Putz-, Erd- und Pflasterarbeiten)
+
+Lot description [DEU]:
+Rohbauarbeiten für eingeschossigen massiven Flachdachbau ca. 100,00m x 19,00m, Höhe ca. 5,00m; Aussenwände als zweischaliges Mauerwerk mit Vollklinker, tragendes Mauerwerk und Innenmauerwerk aus Kalksandstein; Stahlbeton-Sohle, -Fundamente, -Sichtbetonwände und -Decke; Innenputzarbeiten; Pflasterung der Eingangsbereiche

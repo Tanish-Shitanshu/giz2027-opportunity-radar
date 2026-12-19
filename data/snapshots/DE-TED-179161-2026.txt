@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 179161-2026
+Notice type: cn-standard
+Publication date: 2026-03-16+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – 2026-1004869_Flughafen München_Erw. Winterdienstgebäude_Außenanlagen
+Notice title [ENG]: Germany – Landscaping work – 2026-1004869_Flughafen München_Erw. Winterdienstgebäude_Außenanlagen
+Procedure title [DEU]: 2026-1004869_Flughafen München_Erw. Winterdienstgebäude_Außenanlagen
+Buyer [DEU]: Flughafen München GmbH
+CPV: 45112700, 45112710, 45112000, 45233200, 45233222, 45232452
+Place of performance (NUTS): DE21B
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 217cc6b9-0af1-4e37-860a-654ca0308fff
+Official language: DEU
+
+Procedure description [DEU]:
+- 1300 m² Oberboden liefen und einbauen - 120 m³ Bodenaustausch bis 1 m über MHW - 250 m² FSS - 250 m² KTS - 75 m³Boden Graben lösen - 150 m Kabelschutzrohr Typ 75 - 205 m² Betonpflaster 200/100mm liefern und einbauen - 162 m² Betonpflaster 200/200mm liefern und einbauen - 1300 m² Vegetationstragschicht lockern - 14 Stk. Hochstamm StU 16-20 cm liefern und pflanzen - 1300 m² Rasenansaat - 200 m² Rückbau Betonpflaster - 25 m Rückbau Bordstein - 75 m Entwässerungsrinne B125 - 25 m Fassadenrinne - 100 m Muldenrinne 3 zeilig - 275 m Betonbord TB8/20 - 69 m Betonbord TB8/50 - 10 m Winkelstützelemente - 11 Stk. Blockstufe Betonfertigteil - 13,5 m³ Ortbeton Einzelfundament Stahlbeton C20/25 - 1300 m² Wässern Rasen - 14 Stk. Wässern Hochstämme - 6 Stk. Fahrradanlehnbügel
+Lot title [DEU]: 2026-1004869_Flughafen München_Erw. Winterdienstgebäude_Außenanlagen
+
+Lot description [DEU]:
+- 1300 m² Oberboden liefen und einbauen - 120 m³ Bodenaustausch bis 1 m über MHW - 250 m² FSS - 250 m² KTS - 75 m³Boden Graben lösen - 150 m Kabelschutzrohr Typ 75 - 205 m² Betonpflaster 200/100mm liefern und einbauen - 162 m² Betonpflaster 200/200mm liefern und einbauen - 1300 m² Vegetationstragschicht lockern - 14 Stk. Hochstamm StU 16-20 cm liefern und pflanzen - 1300 m² Rasenansaat - 200 m² Rückbau Betonpflaster - 25 m Rückbau Bordstein - 75 m Entwässerungsrinne B125 - 25 m Fassadenrinne - 100 m Muldenrinne 3 zeilig - 275 m Betonbord TB8/20 - 69 m Betonbord TB8/50 - 10 m Winkelstützelemente - 11 Stk. Blockstufe Betonfertigteil - 13,5 m³ Ortbeton Einzelfundament Stahlbeton C20/25 - 1300 m² Wässern Rasen - 14 Stk. Wässern Hochstämme - 6 Stk. Fahrradanlehnbügel

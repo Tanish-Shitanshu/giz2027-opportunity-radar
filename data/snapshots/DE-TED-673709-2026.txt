@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 673709-2026
+Notice type: can-standard
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Installateurarbeiten und Verlegung von Abwasserleitungen – Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Abwasser-, Wasser- und Gasanlagen
+Notice title [ENG]: Germany – Plumbing and drain-laying work – Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Abwasser-, Wasser- und Gasanlagen
+Procedure title [DEU]: Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Abwasser-, Wasser- und Gasanlagen
+Buyer [DEU]: Stadt Bad Oldesloe
+Winner [DEU]: Holsteiner Kabel- und Leitungsbau Willi Pohl GmbH & Co. KG
+CPV: 45332000
+Place of performance (NUTS): DEF0F
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: d148d711-e920-493e-9459-4f8332401f11
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ida-Ehre-Schule, eine Gemeinschaftsschule mit Oberstufe, soll an ihrem Standort in der Olivet-Allee 4-6 in D-23843 Bad Oldesloe erweitert werden. Bei dem Neubau handelt es sich um einen freistehenden Baukörper auf einer nicht befestigten Freifläche im Nordosten des Schulgeländes, angrenzend zu privaten Hinterhöfen. Für die Schule wurde ein Mehrbedarf an Nutzfläche für Fach- und Oberstufenklassen als auch an Aufenthalts- und Freizeitbereichen der Schüler festgestellt. Mit dem Neubau sollen außerdem Räume für Musikunterricht und Schulsozialarbeit entstehen. Geplant ist ein dreigeschossiger, gestaffelter Massivbau aus Kalksandstein und Stahlbeton mit einer Bruttogrundrissfläche von ca. 1.650 m² und einer Nutzfläche von ca. 1.100 m², zuzüglich ca. 200 m² Terrasse im 1.OG.
+Lot title [DEU]: Neubau der Ida-Ehre-Schule in D-23843 Bad Oldesloe, Abwasser-, Wasser- und Gasanlagen
+
+Lot description [DEU]:
+Details können dem Leistungsverzeichnis entnommen werden.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 588549-2026
+Notice type: cn-standard
+Publication date: 2026-08-26+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Bauleistungen für Dachbegrünungen – PV-Dach und Holzbauarbeiten Neubau und Mensa
+Notice title [ENG]: Germany – Landscaping work for roof gardens – PV-Dach und Holzbauarbeiten Neubau und Mensa
+Procedure title [DEU]: PV-Dach und Holzbauarbeiten Neubau und Mensa
+Buyer [DEU]: Landeshauptstadt Hannover - Fachbereich Gebäudemanagement
+CPV: 45112713, 45261000, 45261100, 45261200, 45261210, 45261213
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-05+02:00
+Procedure identifier: 843fee4f-f99e-4a0f-a84c-29fa6558aaa1
+Official language: DEU
+
+Procedure description [DEU]:
+Die Baumaßnahmen im Bereich der alten Turnhalle und des Neubaus umfassen vornehmlich den Abriss der Sporthalle aus den 70-er Jahren; die Erweiterung der Schule mit einem Neubau; die umfassende Sanierung der historischen Turnhalle unter dem Aspekt des Denkmalschutzes. Der Neubau wird als 3-geschossiger Massivbau in Kalksandsteinmauerwerk und Stahlbeton mit hellen Verblendmauerwerkziegel ausgeführt. Arbeiten aus diesem Leistunsverzeichnis: Das Dachtragwerk über der Sporthalle wird aus Holz (Brettschichtholzbinder und Vollholz-Nebenträger und Pfetten) ausgeführt und das flachgeneigte Satteldach wird mit einer integrierten PV-Anlage eingedeckt. Über dem Aulabereich ist ein Flachdach mit Wärmedämmung aus Mineralfaser und Dachbegrünung als oberste Schicht geplant.
+Lot title [DEU]: PV-Dach und Holzbauarbeiten Neubau und Mensa
+
+Lot description [DEU]:
+Mensa: u.a. Rückbau Bitumen, 2-lagig, 380m²; Dachtragwerk, 155m. Abdichtung, u.a.: Polymerbitumen-Schweißbahn, Oberlage, 380m². Verbindungsbau, u.a.: Dacheindeckung Titan-Zink, Doppelstehfalz, 26m². Flachdach, extensiv begrünt, u.a.: Gefälledämmung, Mineralfaser, 035, d= 40-200mm, 130m². Holzbau u.a.: Brettschichtholz, GL24c, 24x105-165cm, Querzugverstärkung: 54 eingeklebte Gewindestangen M12-4.6, 5St; Pfetten u. Sparren, 1.335m. Satteldach, u.a.: Zwischensparrendämmung Mineralwolle, 032, d=240mm, Holzfaserdämmplatte, 046, d=40mm, Leichtbetonplatte, zementgebunden und glasfaserbewehrt, d=30mm, 780m². PV-Indach-Anlage, Unterkonstrunktion mit PV-Modulen, abgestimmtes Gesamtpaket, ein Hersteller u.a.: Module, Alu-Tragschienen, Breite ca. 75mm, 775m; Tragschienenverbinder Stöße 500St; WT-Profile, Alu-Strangguss, schwarz eloxiert, horizontale Auflage mit Schraubkanal für Module und zur Verschraubung der Klemmleisten, 1.775m; DC-Kabel und Verlegesysteme Solarkabel, inkl. MC4-Stecker u. -Buchsen 1.6000m; Kabelführungsblech, Solarkabel 500m. Blitz- und Überspannungsschutz, u.a.: Anschlusskasten mit DC-Überspannungsschutz Typ 1+2, 8 Strings 1St; Wechselrichter u. Zubehör, u.a.: 125kW, Netzeinspeisewechselrichter, trafolos

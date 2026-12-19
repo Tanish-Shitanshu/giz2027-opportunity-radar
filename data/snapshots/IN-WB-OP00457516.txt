@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00457516
+Notice type: Contract Award
+Notice date: 18-Jul-2026
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: WAGILA BRIDGE
+Bid description: Construction of 1 x 50.0 m Span Trussed Girder Bridge with Approaches at Wagila (Balance Work)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P154990-Jhelum and Tawi Flood Recovery Project
+Loan/Credit/TF Info:IDA-56950
+Bid/Contract Reference No:WAGILA BRIDGE
+Procurement Method:RFB-Request for Bids
+Scope of Contract:CONSTRUCTION OF 1X50m SINGLE SPAN TRUSSED GIRDER BRIDGE WITH APPROACHES AT WAGILA (BALANCE PORTION)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/04/22
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+SHAN CONSTRUCTIONS (1107080)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 33669130.00
+Signed Contract price
+INR 33669130.00
+[REDACTED]

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 361053-2026
+Notice type: cn-standard
+Publication date: 2026-05-27+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Außenanlagen / Neubau Waldbad Warburg
+Notice title [ENG]: Germany – Construction work for swimming pool – Außenanlagen / Neubau Waldbad Warburg
+Procedure title [DEU]: Außenanlagen / Neubau Waldbad Warburg
+Buyer [DEU]: Stadtwerke Warburg GmbH
+CPV: 45212212, 44113600, 45112000, 45231300, 45223300, 45233260, 77310000, 44113100
+Place of performance (NUTS): DEA44
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-02+02:00
+Procedure identifier: 6cfe013d-e4c9-485a-8a6c-8b667b0a8e3e
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau des Waldbades in Warburg hier: Außenanlagen
+Lot title [DEU]: Außenanlagen / Neubau Waldbad Warburg
+
+Lot description [DEU]:
+Ca. 1750 m2 Abbruch und Entsorgung von Belägen Beton und Asphalt Ca. 4800 m3 Boden aussieben Ca. 4500 m3 Bodenentsorgung Ca. 15000 m2 Geländeplanum Ca. 1520 m2 Grabenaushub Ca. 7200 m2 Vegetationsflächen 80% Rasen 20% Pflanzung Ca. 7800 m2 Verkehrsflächen mit Unterbau 80% Beton 20% Asphalt Ca. 2100 m Einfassungskanten Ca. 850 m Entwässerungsleitungen Ca. 275 m2 Gabionenwände bis 4 m Höhe Ca. 105 m Betonwinkelsteinmaueren bis 2,5 m Höhe Ca. 110 m Betonblockstufen Ca. 110 m3 Betonarbeiten mit Schalung und Armierung Ca. 380 m Stabgitterzaun Ca. 1430 m3 Bodenverbesserung mit kalk/Zement

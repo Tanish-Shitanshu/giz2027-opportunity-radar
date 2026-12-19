@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883108-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Versuchs- und Aufschlussbohrungen – Baugrunderkundung und Gründungsabnahmen auf der Eifelstrecke 2631
+Notice title [ENG]: Germany – Test drilling and boring work – Baugrunderkundung und Gründungsabnahmen auf der Eifelstrecke 2631
+Procedure title [DEU]: Baugrunderkundung und Gründungsabnahmen auf der Eifelstrecke 2631
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45120000
+Place of performance (NUTS): DEB23
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: db0c3883-7b26-4bcc-baf6-43c265cc406b
+Official language: DEU
+
+Procedure description [DEU]:
+Im Zuge der Planung und Bauausführung werden Baugrunderkundungen erforderlich. Vorzugsweise für Kranstellplätze oder BE-Flächen (siehe LV). Des Weiteren werden baubegleitende Gründungsabnahmen für Flach- und evtl. Tiefgründungen erforderlich.
+Lot title [DEU]: Baugrunderkundung und Gründungsabnahmen auf der Eifelstrecke 2631
+
+Lot description [DEU]:
+Im Zuge der Planung und Bauausführung werden Baugrunderkundungen erforderlich. Vorzugsweise für Kranstellplätze oder BE-Flächen (siehe LV). Des Weiteren werden baubegleitende Gründungsabnahmen für Flach- und evtl. Tiefgründungen erforderlich.

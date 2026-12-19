@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 736088-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten - TrÜbPl Altengrabow, Neubau von 3U100 (MBB-2026-0412)
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten - TrÜbPl Altengrabow, Neubau von 3U100 (MBB-2026-0412)
+Procedure title [DEU]: Rohbauarbeiten - TrÜbPl Altengrabow, Neubau von 3U100 (MBB-2026-0412)
+Buyer [DEU]: Amt für Immobilien- und Baumanagement Magdeburg (AIB Magdeburg)
+CPV: 45223220, 45216200
+Place of performance (NUTS): DEE06
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: 176b538a-09ca-4ec5-8fb9-4179f7e6ee71
+Official language: DEU
+
+Procedure description [DEU]:
+siehe Abschnitt Los 1
+Lot title [DEU]: Rohbauarbeiten - TrÜbPl Altengrabow, Neubau von 3U100 (MBB-2026-0412)
+
+Lot description [DEU]:
+Rohbau von 2 baugleichen und einem gespiegelten 3-geschossigen Unterkunfstgebäude für je 100 Personen mit den Abmaßen 50 x 13 x 11m 3000m³ baubegleitende Kampfmittelräumung durch eine Person §19 SprengG 3000m³ Baugrubenaushub mit Oberbodenabtrag 1155m³ Auffüllung mit Kies-Sand-Gemisch 660m³ C25/30 Bodenplatte Stahlbeton einschl. umlaufende Frostschürze und Schalung 2055m² Abdichtung einschl. Voranstrich auf Bodenplatte 11700m² Mauerwerk KS für Innen- und Außenwände D 17,5-24,0cm 957m Ringanker KS-U-Schale B bis 24cm 6165m² Elementdecken d=20cm, Stahlbeton C25/30 einschl. Schalung 24 St. Fertigteil Treppenlauf d=16cm, Stahlbeton C 30/37 255t Betontahl Bst 500S für Decken, Gründung, Unterzüge, Stützen 2475t Bodenaushub entspr. DepV entsorgen 180m Grundleitung KG-Rohr DN 150 einschl. Bettung 2250m Fundament- und Ringerder

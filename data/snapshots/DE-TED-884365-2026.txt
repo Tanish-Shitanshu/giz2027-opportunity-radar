@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884365-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Leibungsverkleidungen (VE52.01), CVK, DHZC
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Leibungsverkleidungen (VE52.01), CVK, DHZC
+Procedure title [DEU]: Leibungsverkleidungen (VE52.01), CVK, DHZC
+Buyer [DEU]: Charité - Universitätsmedizin Berlin
+CPV: 45421100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 2fb3495a-7ba8-47a3-8b60-c523ff28cf2a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Charité -Universitätsmedizin Berlin, Campus Virchow-Klinikum (CVK), Augustenburger Platz 1, 13353 schreibt für den Neubau des Deutschen Herzzentrums der Charité inkl. ZNA und ZSVA, CVK (DHZC) folgende Bauleistung aus: Leibungsverkleidung Fenster: Typ 01: ca. 250 St Typ 02: ca. 150 St Fensterbänke: Typ 01: ca. 300 St Typ 02: ca. 20 St Typ 03: ca. 10 St Nähere Informationen können den auf der Vergabeplattform der Charité (https://vergabeplattform.charite.de) zur Verfügung gestellten Unterlagen entnommen werden. Es bestehen gesonderte Anforderungen nach dem Berliner Ausschreibungs- und Vergabegesetz (BerlAVG), siehe Vergabeunterlagen.
+Lot title [DEU]: Leibungsverkleidungen (VE52.01), CVK, DHZC
+
+Lot description [DEU]:
+Die Charité -Universitätsmedizin Berlin, Campus Virchow-Klinikum (CVK), Augustenburger Platz 1, 13353 schreibt für den Neubau des Deutschen Herzzentrums der Charité inkl. ZNA und ZSVA, CVK (DHZC) folgende Bauleistung aus: Leibungsverkleidung Fenster: Typ 01: ca. 250 St Typ 02: ca. 150 St Fensterbänke: Typ 01: ca. 300 St Typ 02: ca. 20 St Typ 03: ca. 10 St Nähere Informationen können den auf der Vergabeplattform der Charité (https://vergabeplattform.charite.de) zur Verfügung gestellten Unterlagen entnommen werden. Es bestehen gesonderte Anforderungen nach dem Berliner Ausschreibungs- und Vergabegesetz (BerlAVG), siehe Vergabeunterlagen.

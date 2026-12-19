@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 646145-2026
+Notice type: cn-standard
+Publication date: 2026-09-18+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Johann-Peter-Hebel Grundschule: Erdbau/Rohbau/Holzbau
+Notice title [ENG]: Germany – Structural shell work – Neubau Johann-Peter-Hebel Grundschule: Erdbau/Rohbau/Holzbau
+Procedure title [DEU]: Neubau Johann-Peter-Hebel Grundschule: Erdbau/Rohbau/Holzbau
+Buyer [DEU]: Gemeinde Gundelfingen
+CPV: 45223220, 45112000, 45262310, 45422000, 45232450
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: e6e5ec31-ed6e-4aae-b2f9-426762f989f9
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Rohbau- und Holzbauarbeiten im Zuge des Neubaus der Johann-Peter-Hebel-Grundschule in Gundelfingen.
+Lot title [DEU]: Neubau Johann-Peter-Hebel Grundschule: Erdbau/Rohbau/Holzbau
+
+Lot description [DEU]:
+Erd-, Rohbau- und Holzbauarbeiten im Zuge des Neubaus der Johann-Peter-Hebel-Grundschule in Gundelfingen. Im Einzelnen/wesentliche Hauptmengen: 1.100 m³ Erdarbeiten / Grabenaushub; 4.800 m³ Verfüll- und Kies-/Sandgemische; 3.000 m³ Stahlbeton / Ortbeton; 7.000 m² Wand- und Deckenschalungen; 815 t Betonstahl für Ortbeton- und Fertigteilbauteile; 48 St. Stahlbeton-Fertigteilstützen; 420 m² Stahlbeton-Fertigteilwände; 745 m Stahlbeton-Fertigteilunterzüge; 102 St. Stahlbeton-Vollfertigteil-Deckenplatten; 235 m² Stahlbeton-Halbfertigteil-Deckenplatten; ca. 125 St. Balkon-, Loggien- und Attika-Fertigteile; Stahlbeton-Fertigteiltreppen; ca. 70 m³ BSH-Stützen ca. 55 m³ BSH-Träger; 20 m³ Brettsperrholz; 3300m² Holz-Beton-Verbund-Rippendecken; Stahlbau-Unterkonstruktionen und Stahldeckenkonstruktion. Die konkreten Leistungsinhalte finden sich im Leistungsverzeichnis nebst den dazugehörigen Anlagen.

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 607565-2026
+Notice type: cn-standard
+Publication date: 2026-09-03+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VE3001 Erd-, Verbau-, Rohbau- und Stahlbauarbeiten
+Notice title [ENG]: Germany – Construction work – VE3001 Erd-, Verbau-, Rohbau- und Stahlbauarbeiten
+Procedure title [DEU]: VE3001 Erd-, Verbau-, Rohbau- und Stahlbauarbeiten
+Buyer [DEU]: RheinEnergie AG -L-
+CPV: 45000000, 45223220, 45112000, 45223210, 45262212
+Place of performance (NUTS): DEA23
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: cee7000b-799f-4ca9-a6a1-526c5e9bf453
+Official language: DEU
+
+Procedure description [DEU]:
+Vorbemerkung: Die RheinEnergie AG ist als Einkaufsdienstleisterin für die RheinNetz GmbH tätig. Projektziel: Neubau einer Querverbundleitstelle Projektbeschreibung: Die Bauaufgabe für die RheinNetz GmbH (im weiteren RNG genannt) umfasst den Neubau einer Querverbundleitstelle für die leitungsgebundenen Energie- und Wasserversorgung und einem Rechenzentrum im Untergeschoss (nachfolgend QVLneo genannt) im Kölner Norden. Dabei handelt es sich um die Netz- und Anlagenführung der Sparten Strom, Gas, Wasser und Fernwärme sowie um das zentrale Entstörmanagement für den Großraum Köln. Das Gebäude hat eine BGF von ca. 11.540 m². Weitere Informationen, siehe Auftragsunterlage "Projektbeschreibung".
+Lot title [DEU]: VE3001 Erd-, Verbau-, Rohbau- und Stahlbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung: Die Ausschreibung enthält im Wesentlichen folgende Leistungsbereiche: - Erstellung von Baustellenzufahrten / BE-Einrichtungsflächen - Erdarbeiten: Abmessungen Baugrube (LxBxH) ca. 57 x 90 x 7 m Aushub Baugrube ca. 35.000 m³ Im Rahmen Baugrubenerstellung ist eine baubegleitende Kampfmittelräumung erforderlich - Verbauarbeiten: Verbau mit Rückverankerung ca. 650 m² Verbau ohne Rückverankerung ca. 450 m² - Entwässerungskanalarbeiten: Grundleitungen ca. 180 m - Leerrohre Elektroinstallation: Leerrohre in Betonbauteilen ca. 590 m Leerrohre unter Bodenplatte ca. 890 m - Betonarbeiten: Stahlbeton-Bodenplatte WU ca. 1.600 m³ Stahlbeton Wände WU ca. 630 m³ Stahlbeton-Wände ca. 3.090 m³ Stahlbeton-Geschossdecken WU ca. 470 m³ Stahlbeton-Geschossdecken/Unterzüge ca. 1.780 m³ Decken aus π-Deckenplatten ca. 1.130 m² - Mauerarbeiten: Mauerwerkswände ca. 540 m² - Stahlbau Dach: Stahlkonstruktion aus verschiedenen Profilen ca. 210 to Begehbare Gitterroste auf Stahlkonstruktion ca. 2.480 m² Bekleidung Streckmetall ca. 1.100 m²

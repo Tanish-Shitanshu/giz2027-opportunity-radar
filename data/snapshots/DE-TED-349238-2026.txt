@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 349238-2026
+Notice type: cn-standard
+Publication date: 2026-05-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung und Erweiterung der Grundschule Tannenkirch
+Notice title [ENG]: Germany – Structural shell work – Sanierung und Erweiterung der Grundschule Tannenkirch
+Procedure title [DEU]: Sanierung und Erweiterung der Grundschule Tannenkirch
+Buyer [DEU]: Stadt Kandern
+CPV: 45223220
+Place of performance (NUTS): DE139
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-26+02:00
+Procedure identifier: 67d35392-a494-43b2-9be1-6d4005bd21bc
+Official language: DEU
+
+Procedure description [DEU]:
+Der 2-geschossige Anbau wird als Hybrid Bau errichtet. Das Untergeschoss liegt durch die Hanglage des Grundstücks teilweise im Erdreich und wird in Stahlbeton konstruiert. Auf der Stahlbetondecke über dem UG wird der Anbau als Holzkonstruktion aus Holzständerwänden und einer Brettsperrholzdecke errichtet.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Der 2-geschossige Anbau wird als Hybrid Bau errichtet. Das Untergeschoss liegt durch die Hanglage des Grundstücks teilweise im Erdreich und wird in Stahlbeton konstruiert. Auf der Stahlbetondecke über dem UG wird der Anbau als Holzkonstruktion aus Holzständerwänden und einer Brettsperrholzdecke errichtet. Abbrucharbeiten StB - Wand /Türöffnungen ca. 50 m² Abbrucharbeiten MW - Wand /Türöffnungen ca. 200 m² Rückbauarbeiten - Trapezblechdach ca. 400 m² - Fassade ca. 100 m² Rückbauarbeiten innen / Aussen - Trockenbau, Wand-. Bodenbeläge - Asphalt gemeinsam ca. 600 m² Erdarbeiten - Aushub ca. 2800 m³ - Unterfangungen/ Entw.kanalarbeiten ca. 20 lfm Rohbauarbeiten - Mauerwerk ca. 50 m² - Stahlbeton ca. 500 m³ - Schalung ca. 2.000 m² - Perimenterdämmung 500 m² - StB Sandwich Fertigteile 100 m² - Stabstahl 45 t - Betonstahlmatten 17 t

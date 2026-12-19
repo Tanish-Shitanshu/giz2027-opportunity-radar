@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883421-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE403 - Lüftungsanlagen
+Notice title [ENG]: Germany – Ventilation installation work – Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE403 - Lüftungsanlagen
+Procedure title [DEU]: Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE403 - Lüftungsanlagen
+Buyer [DEU]: Landratsamt München - Zentrale Vergabestelle und Einkauf
+Winner [DEU]: Rixner Brochier Gebäudetechnik GmbH
+CPV: 45331210, 45331200, 42520000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Result value: 1 EUR
+Procedure identifier: 7d07abd5-f013-4a62-883b-880b9c3fd933
+Official language: DEU
+
+Procedure description [DEU]:
+Gewerk 403 Lüftungsanlagen: • Lüftungsgeräte • Abluftventilatoren • Lüftungskanäle und Lüftungsrohre verzinkt einschl. Dämmung • Lüftungskanäle für Küchenlüftung einschl. Dämmung • Küchenlüftungsdecke • Ablufthauben Küche • Lüftungstürme • Brandschutzklappen, Volumenstromregler, Lüftungsdurchlässe ---------- Mit den Hauptmassen: • Lüftungsgeräte – 8 Stck • Abluftventilatoren – 2 Stck • Dezentrale Kompaktlüftungsgeräte – 2 Stck • Lüftungskanäle einschl. Formstücke bis Kantenlänge 2.500 mm - ca. 2.900 m² • Lüftungsrohre bis DN 400 - ca. 1.500 m • Lüftungskanäle für Küchenlüftung bis Kantenlänge 2.500 mm - ca. 400 m² • Küchenlüftungsdecke - ca. 180 m² • Ablufthauben Küche - 6 Stck • Lüftungstürme - 3 Stck
+Lot title [DEU]: Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE403 -Lüftungsanlagen
+
+Lot description [DEU]:
+Gewerk 403 Lüftungsanlagen: • Lüftungsgeräte • Abluftventilatoren • Lüftungskanäle und Lüftungsrohre verzinkt einschl. Dämmung • Lüftungskanäle für Küchenlüftung einschl. Dämmung • Küchenlüftungsdecke • Ablufthauben Küche • Lüftungstürme • Brandschutzklappen, Volumenstromregler, Lüftungsdurchlässe - - - - - - Mit den Hauptmassen: • Lüftungsgeräte – 8 Stck • Abluftventilatoren – 2 Stck • Dezentrale Kompaktlüftungsgeräte – 2 Stck • Lüftungskanäle einschl. Formstücke bis Kantenlänge 2.500 mm - ca. 2.900 m² • Lüftungsrohre bis DN 400 - ca. 1.500 m • Lüftungskanäle für Küchenlüftung bis Kantenlänge 2.500 mm - ca. 400 m² • Küchenlüftungsdecke - ca. 180 m² • Ablufthauben Küche - 6 Stck • Lüftungstürme - 3 Stck

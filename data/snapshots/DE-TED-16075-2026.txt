@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 16075-2026
+Notice type: can-standard
+Publication date: 2026-01-12+01:00
+Notice title [DEU]: Deutschland – Maurerarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Masonry and bricklaying work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Staatliches Bauamt Augsburg
+Winner [DEU]: innovo Bau GmbH
+CPV: 45262500
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Total value: 143975.9 EUR
+Result value: 143975.9 EUR
+Procedure identifier: 7363d001-4824-4499-94e6-1f992f616e46
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 120m² Sichtmauerwerk ca. 35m² Stahltrapezprofil als Deckenkonstruktion ca. 2,5m³ Stahlbeton auf Trapezblech ca. 65m² Schnellestrich
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+ca. 120m² Sichtmauerwerk ca. 35m² Stahltrapezprofil als Deckenkonstruktion ca. 2,5m³ Stahlbeton auf Trapezblech ca. 65m² Schnellestrich

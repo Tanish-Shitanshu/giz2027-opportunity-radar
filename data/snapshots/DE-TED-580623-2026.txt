@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 580623-2026
+Notice type: can-standard
+Publication date: 2026-08-21+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 144 - Stahlbauarbeiten Außenanlagen
+Notice title [ENG]: Germany – Building construction work – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 144 - Stahlbauarbeiten Außenanlagen
+Procedure title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 144 - Stahlbauarbeiten Außenanlagen
+Buyer [DEU]: Wohnungsbaugesellschaft der Stadt Wittenberge mbH
+Winner [DEU]: MELA Metallbau und Landtechnik Glöwen
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 58901.77 EUR
+Result value: 58901.77 EUR
+Estimated value: 58000 EUR
+Procedure identifier: 40965b35-b44a-45e6-b318-534b6444dfc3
+Official language: DEU
+
+Procedure description [DEU]:
+Im Auftrag der Wohnungsbaugesellschaft der Stadt Wittenberge mbH erfolgt die vollständige Sanierung des Bahnhofsempfangsgebäudes in Wittenberge. Das denkmalgeschützte Bahnhofsgebäude (Einzeldenkmal) befindet sich auf dem Bahnhofsvorplatz (Salomon-Herz-Platz) der Stadt Wittenberge. Östlich des Gebäudes schließen der Hausbahnsteig und der Gleiskörper der Bahn an. Die Brutto - Grundfläche (BGF) des Gebäudes beträgt 7.564 m² Das Gebäude gliedert sich nach Errichtungszeit und Nutzung in vier Bauteile: - BT A: dreigeschossiger Mauerwerksbau von 1846, Keller mit Außenwänden aus Feldstein- und Zwischenwänden aus Ziegelmauerwerk, Geschossdecke über KG tlw. als Ziegelkappendecken, tlw. später massiv, obere Geschossdecken Holzbalken mit Fehlboden, flaches Drempelgeschoss mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT A leerstehend - BT B1 und B2: zweigeschossiger Mauerwerksbau als Erweiterung 1873, Keller mit Ziegelmauerwerk, Geschossdecke über KG als Ziegelkappendecken, tlw. später massiv, obere Geschossdecke Holzbalken mit Fehlboden, Kriechdach mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT B1 mit zweigeschossigem Saal, BT B2 in Nutzung (Büro- und Funktionsräume Deutsche Bahn) - BT C: eingeschossiger Mauerwerksbau als Erweiterung 1924, Teilunterkellerung, Außenwände in Ortbeton, Decken über KG: Stahlsteindecken zwischen Trägern Gebäudeabmessungen insgesamt (größte Ausdehnung) Gebäudebreite: ca. 112 m Gebäudetiefe: ca. 25 m Gebäudehöhe: ca. 17m
+Lot title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 144 - Stahlbauarbeiten Außenanlagen
+
+Lot description [DEU]:
+Die in diesem Leistungsverzeichnis beschriebenen Arbeiten umfassen die Leistungen der Stahlbauarbeiten der Außenanlagen. Die zu fertigenden Elemente dienen als Abschluss und Einfassung der Platzfläche unterhalb des Vordaches auf der Bahnsteigseite des Gebäudes. In die Randeinfassung sind Sitzbankkonstruktionen mit Holzauflagen, sowie Pflanzkübel und Trogstufen zum bauseitigen Auspflastern erfasst. Die einzelnen Elemente sollen vor Ort gefügt und montiert werden Verarbeitet wird die Konstruktion aus wetterfestem Baustahl S355WH in 8mm Stärke. Insgesamt werden ca. 3,2t Stahl durch Zuschnitt, Kantungen, miteinander verschraubt und verschweißt. Gesonderte Anfahrten entsprechend des Bauablauf zur zeitlich gestaffelten Ausführung der Arbeiten sind in die Kalkulation einzurechnen.

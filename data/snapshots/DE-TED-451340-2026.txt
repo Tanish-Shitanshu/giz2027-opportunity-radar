@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 451340-2026
+Notice type: cn-standard
+Publication date: 2026-07-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Stadt Hemmingen - GS Arnum - Erw. Holzbauarbeiten
+Notice title [ENG]: Germany – Construction work – Stadt Hemmingen - GS Arnum - Erw. Holzbauarbeiten
+Procedure title [DEU]: Stadt Hemmingen - GS Arnum - Erw. Holzbauarbeiten
+Buyer [DEU]: Stadt Hemmingen
+CPV: 45000000, 45422100
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-30+02:00
+Procedure identifier: 46ba705f-3454-4472-8c78-50c4abf4e07d
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der ausgeschriebenen Leistung sind Zimmer- und Holzbauarbeiten, Behelfsabdichtung Dach, Fassadenarbeiten und zugehörige Leistungen zur Errichtung einer Mensa als Neubau. Die Gründung einschließlich Sockelaufkantungen aus Stahlbeton wird im Vorfeld durch ein Rohbauunternehmen hergestellt und ist nicht Bestandteil dieser Ausschreibung. Art und Umfang der Leistung: - Ca. 1.215 m2 Holzrahmenbauwände - Ca. 200 m2 Brettsperrholzwände - Ca. 350 m2 Brettsperrholzdecken - 4 St Treppenläufe aus Brettsperrholz, mit Zwischenpodesten - Ca. 48 m3 Dachbalken aus BSH einschl. ca. 836 m Abbund - Ca. 550 m2 Behelfsabdichtung - Ca. 677 m2 Fassadenbekleidung Wechselfalzschalung mit Vergrauungslasur Baustelleneinrichtung, Fassadengerüste
+Lot title [DEU]: Stadt Hemmingen - GS Arnum - Erw. Holzbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der ausgeschriebenen Leistung sind Zimmer- und Holzbauarbeiten, Behelfsabdichtung Dach, Fassadenarbeiten und zugehörige Leistungen zur Errichtung einer Mensa als Neubau. Die Gründung einschließlich Sockelaufkantungen aus Stahlbeton wird im Vorfeld durch ein Rohbauunternehmen hergestellt und ist nicht Bestandteil dieser Ausschreibung. Art und Umfang der Leistung: - Ca. 1.215 m2 Holzrahmenbauwände - Ca. 200 m2 Brettsperrholzwände - Ca. 350 m2 Brettsperrholzdecken - 4 St Treppenläufe aus Brettsperrholz, mit Zwischenpodesten - Ca. 48 m3 Dachbalken aus BSH einschl. ca. 836 m Abbund - Ca. 550 m2 Behelfsabdichtung - Ca. 677 m2 Fassadenbekleidung Wechselfalzschalung mit Vergrauungslasur Baustelleneinrichtung, Fassadengerüste

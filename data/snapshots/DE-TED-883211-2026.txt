@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883211-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – 26-0543 Entwicklung und Realisierung einer Wahlleistungsstation - Ingenieurleistung Objektplanung, LPH 1 bis LPH 8
+Notice title [ENG]: Germany – Architectural, construction, engineering and inspection services – 26-0543 Entwicklung und Realisierung einer Wahlleistungsstation - Ingenieurleistung Objektplanung, LPH 1 bis LPH 8
+Procedure title [DEU]: 26-0543 Entwicklung und Realisierung einer Wahlleistungsstation - Ingenieurleistung Objektplanung, LPH 1 bis LPH 8
+Buyer [DEU]: Stadt Wolfsburg
+CPV: 71000000, 71240000, 71320000, 45215100, 71221000
+Place of performance (NUTS): DE913
+Procedure type: open
+Contract nature: services
+Total value: 439738.69 EUR
+Estimated value: 439738.69 EUR
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 055b9a31-d6cc-471a-a361-146f41bfd82d
+Official language: DEU
+
+Procedure description [DEU]:
+Entwicklung und Realisierung einer Wahlleistungsstation Ingenieurleistung Objektplanung, LPH 1 bis LPH 8
+Lot title [DEU]: 26-0543 Entwicklung und Realisierung einer Wahlleistungsstation - Ingenieurleistung Objektplanung, LPH 1 bis LPH 8
+
+Lot description [DEU]:
+Eine bestehende Bettenstation im Hauptgebäude Haus G soll zu einer hochwertigen Wahlleistungsstation bzw. Wahlleistungsunterkunft umgebaut und weiterentwickelt werden. Ziel ist die Schaffung eines modernen, komfortorientierten und wirtschaftlich erfolgreichen Angebots für privatversicherte Patienten sowie weitere anspruchsvolle Patientengruppen. Dabei sind höchste Anforderungen an Aufenthaltsqualität, Komfort, Service, Ausstattung, Gestaltung und Funktionalität zu berücksichtigen. Gleichzeitig soll die Maßnahme zur nachhaltigen Steigerung der Erlöse aus Wahlleistungen und privaten Krankenhausleistungen beitragen. Die definierten Inhalte und Anforderungen ergeben sich aus den Projekt- und Planungszielen.

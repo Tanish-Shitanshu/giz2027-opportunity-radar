@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 824010-2026
+Notice type: cn-standard
+Publication date: 2026-11-26+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Grundschule Brake - Anbau eines OGS-Gebäudes / Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Grundschule Brake - Anbau eines OGS-Gebäudes / Rohbauarbeiten
+Procedure title [DEU]: Grundschule Brake - Anbau eines OGS-Gebäudes / Rohbauarbeiten
+Buyer [DEU]: Stadt Bielefeld - Amt für Zentrale Leistungen
+CPV: 45214000, 45111100, 45262310, 45262500, 45410000
+Place of performance (NUTS): DEA41
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-06+01:00
+Procedure identifier: e9c6e1d6-e28f-4428-95d6-140f147a4953
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung der Rohbauarbeiten für den Anbau einer Mensa und zusätzlicher OGS-Räume an der Grundschule Brake. Die Leistungen umfassen insbesondere Betonstahlarbeiten, Mauerarbeiten sowie Abbruch- und Anpassungsarbeiten im Bestand gemäß Leistungsverzeichnis.
+Lot title [DEU]: Grundschule Brake - Anbau eines OGS-Gebäudes / Rohbauarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung und Ausführung der Rohbauarbeiten für den Anbau an der Grundschule Brake. Der Auftrag umfasst ca. 315 m2 Stahlbetonsohlplatten, ca. 755 m2 Stb. -Innen- und Außenwände in Ortbeton, ca. 150 m Stb. Stützen und ca. 1.160 m2 Stahlbetondecken sowie Stahlbetontreppenläufe über 3 Geschosse. Hinzu kommen ca. 250 m2 Kalksandsteinmauerwerk unterschiedlicher Dicken, Maurer- und Abbrucharbeiten im Bestand sowie ca. 460 m2 Wandputz aus Kalkzementmörtel. Ausführung gemäß Leistungsverzeichnis.

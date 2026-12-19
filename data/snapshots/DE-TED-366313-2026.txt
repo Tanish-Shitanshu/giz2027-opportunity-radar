@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 366313-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Verblendmauerwerk – Verblendarbeiten Haus 7
+Notice title [ENG]: Germany – Facing brickwork – Verblendarbeiten Haus 7
+Procedure title [DEU]: Verblendarbeiten Haus 7
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45262521
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-01+02:00
+Procedure identifier: 568d87b6-b7d3-4361-a310-738ccedfc60a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung erfasst die notwendigen Arbeiten für die Verblendarbeiten.
+Lot title [DEU]: Verblendarbeiten Haus 7
+
+Lot description [DEU]:
+ca. 725 m2 Verblendmauerwerk mit Kerndämmung aus Steinwolle ca. 115 m2 Polystyrol Hartschaumdämmung am Fußpunkt ca. 125 m Schaumglasdämmsteine ca. 60 m Fertigteilstürze aus VerblendMW einschließlich Edelstahlabfangungen, einschließlich statischer Berechnung ca. 190 m2 Butylfolie ca. 45 m Betonfertigteil-Fensterbänke ca. 130 m2 Verblendmauerwerk ohne Dämmung

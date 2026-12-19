@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 696168-2026
+Notice type: cn-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Bau von Mehrfamilienhäusern – NB MFH Hegermühlenstr. 11A-G
+Notice title [ENG]: Germany – Multi-dwelling buildings construction work – NB MFH Hegermühlenstr. 11A-G
+Procedure title [DEU]: NB MFH Hegermühlenstr. 11A-G
+Buyer [DEU]: Strausberger Wohnungsbaugesellschaft mbH
+CPV: 45211340, 45211000, 71320000, 45211300
+Place of performance (NUTS): DE409
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: 7d286402-3be2-4fae-8944-68f0bba7f4a5
+Official language: DEU
+
+Procedure description [DEU]:
+Die Strausberger Wohnungsbaugesellschaft mbH beabsichtigt, sechs Mehrfamilienhäuser als Wohngebäude, mit insgesamt 80 Wohnungen zu errichten. Der Leistungsumfang umfasst die schlüsselfertige Errichtung der Wohngebäude, die Herstellung der Freianlagen und der Erschließungsstraße inkl. Medienversorgung. Ausgehend von der vorliegenden Baugenehmigung sind fachübergreifend Planungsleistungen ab der Leistungsphase 5 (Ausführungsplanung) zu erbringen.
+Lot title [DEU]: NB MFH Hegermühlenstr. 11A-G
+
+Lot description [DEU]:
+Generalunternehmerleistung inkl. Planungsleistungen

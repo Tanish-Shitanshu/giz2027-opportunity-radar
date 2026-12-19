@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 9141-2026
+Notice type: cn-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Zimmer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Zimmer- und Holzbauarbeiten
+Procedure title [DEU]: Zimmer- und Holzbauarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45422000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-14+01:00
+Procedure identifier: 26ec1571-d2c1-4334-9e19-223b0b826151
+Official language: DEU
+
+Procedure description [DEU]:
+Grundschule, Berner Straße, Turnhalle und Amtsmeisterwohnung, Sanierung; Gewerk: Zimmer- und Holzbauarbeiten
+Lot title [DEU]: Zimmer- und Holzbauarbeiten
+
+Lot description [DEU]:
+- BSH-Dachbinder Turn- und Gymnastikhalle, ca. 145 m³ - Dachfläche (Schalung, etc.) ca. 1.100 m² - Dachstuhl Nebenräume sowie Turn- und Gymnastikhalle, NH-BSH-KVH ca. 70 m³ - BSP-Innenwand, ca. 85 m² - Fassadenaufdopplung inkl. Holz-VHF, ca. 700 m³ - Fassadenverkleidung Faserzement-VHF, ca. 55 m²

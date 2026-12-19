@@ -1,0 +1,14 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 844649-2026
+Notice type: pin-only
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Ausschreibungsinformation gem. VOB/ A §12 Öffentliche Ausschreibung für Abbrucharbeiten
+Notice title [ENG]: Germany – Demolition work – Ausschreibungsinformation gem. VOB/ A §12 Öffentliche Ausschreibung für Abbrucharbeiten
+Procedure title [DEU]: Ausschreibungsinformation gem. VOB/ A §12 Öffentliche Ausschreibung für Abbrucharbeiten
+Buyer [DEU]: Zentrale Vergabestelle
+CPV: 45111100
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau und Modernisierung des Gebäudes Asperger Straße 51 in Markgröningen

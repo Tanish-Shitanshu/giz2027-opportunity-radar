@@ -1,0 +1,54 @@
+Source: World Bank procurement notices
+Notice: OP00359337
+Notice type: Contract Award
+Notice date: 07-Apr-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, NAHAN-457318-CW-RFQ
+Bid description: construction of secondary water harvesting structures in Ponta and Nahan units under  DPO Sirmour.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P164901-Scaling-Up Water Supply, Sanitation and Hygiene Project
+Loan/Credit/TF Info:IDA-63750
+Bid/Contract Reference No:C1/CS/30
+Procurement Method:CQS-Consultant Qualification Selection
+Scope of Contract:Project Consulting for service for Construction Supervision
+Notice Version No:3
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/02/04
+Duration of Contract
+12 Month(s)
+Minimum Qualifying Score
+75
+Awarded Firm(s):
+PISECCON (LAO) CO., LTD IN JOINT VENTURE WITH SLS DESIGN CONSULTANT, CONSTRUCTION, OPERATION AND MAINTENANCE SOLE CO., L (934848)
+[REDACTED]
+Country: Lao People's Democratic Republic
+Scores
+Technical:
+82.64
+Consultant Specific Experience:
+38.94
+Methodology:
+0
+Key Personnel:
+43.70
+Financial:
+0
+Combined:
+82.63
+Rank:
+1
+Final Evaluation Price
+USD 338548.00
+Signed Contract Price
+USD 295000.00
+Price:
+Currency:
+Amount:
+United States Dollars (United States Dollars)
+295000.00

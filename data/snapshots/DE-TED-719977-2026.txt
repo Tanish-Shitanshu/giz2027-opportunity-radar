@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 719977-2026
+Notice type: can-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Förderanlagen
+Notice title [ENG]: Germany – Lift installation work – Förderanlagen
+Procedure title [DEU]: Förderanlagen
+Buyer [DEU]: Sprinkenhof GmbH
+Winner [DEU]: Schindler Aufzüge und Fahrtreppen GmbH
+CPV: 45313100
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 291230 EUR
+Result value: 291230 EUR
+Procedure identifier: 15453fe3-7516-4c41-b8f6-aa920b6d157a
+Official language: DEU
+
+Procedure description [DEU]:
+Im Zuge der geplanten Sanierungs- und Modernisierungsmaßnahmen der Hamburgischen Staatsoper werden im Sommer 2027 zwei neue Personenaufzugsanlagen als Zweiergruppe errichtet. Die Maßnahme dient der Verbesserung der barrierefreien Erschließung des Gebäudekomplexes sowie der Optimierung der Besucherführung innerhalb des Zuschauerhauses. Die vorhandenen Aufzugsanlagen bleiben von dieser Maßnahme unberührt. Die beiden neuen Aufzüge werden in einem neu zu errichtenden Stahlbeton-Fahrschacht untergebracht. Aus statischen Gründen werden die Aufzugsanlagen in zwei separaten Fahrschächten angeordnet. Die Aufzüge werden als maschinenraumlose Personenaufzüge mit getriebelosem Treibscheibenantrieb ausgeführt.
+Lot title [DEU]: Förderanlagen
+
+Lot description [DEU]:
+Im Zuge der geplanten Sanierungs- und Modernisierungsmaßnahmen der Hamburgischen Staatsoper werden im Sommer 2027 zwei neue Personenaufzugsanlagen als Zweiergruppe errichtet. Die Maßnahme dient der Verbesserung der barrierefreien Erschließung des Gebäudekomplexes sowie der Optimierung der Besucherführung innerhalb des Zuschauerhauses. Die vorhandenen Aufzugsanlagen bleiben von dieser Maßnahme unberührt. Die beiden neuen Aufzüge werden in einem neu zu errichtenden Stahlbeton-Fahrschacht untergebracht. Aus statischen Gründen werden die Aufzugsanlagen in zwei separaten Fahrschächten angeordnet. Die Aufzüge werden als maschinenraumlose Personenaufzüge mit getriebelosem Treibscheibenantrieb ausgeführt.

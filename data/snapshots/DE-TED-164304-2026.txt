@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 164304-2026
+Notice type: cn-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – L667 Hamm - ENB Lippebrücken
+Notice title [ENG]: Germany – Construction work – L667 Hamm - ENB Lippebrücken
+Procedure title [DEU]: L667 Hamm - ENB Lippebrücken
+Buyer [DEU]: Regionalniederlassung Münsterland
+CPV: 45000000, 45221100
+Place of performance (NUTS): DEA54
+Procedure type: open
+Contract nature: works
+Total value: 11000000 EUR
+Estimated value: 11000000 EUR
+Tender deadline: 2026-05-20+02:00
+Procedure identifier: 2bc89b9f-0325-4654-9748-7d5ffb0b8da6
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung der drei Brückenbauwerke im Zuge der L 667 über die Lippe, den Lippe-Seitengraben und den Mühlengraben und den Neubau eines fahrbahnbegleitenden Geh-/Radwegs
+Lot title [DEU]: L667 Hamm - ENB Lippebrücken
+
+Lot description [DEU]:
+Die im Leistungsverzeichnis ausgeschriebenen Arbeiten enthalten u.a. folgende Hauptleistungen: ca. 1.980 m3 Abbruch Bauwerk (Beton und Mauerwerk) ca. 420 m Bohrpfähle ca. 2.240 m3 Ortbeton ca. 470 t Betonstahl ca. 460 t Baustahl ca. 67 m Winkelstützwände ca. 9.900 m2 Asphaltbefestigung aufnehmen ca. 1.100 m Schutz und Leiteinrichtung ca. 3.500 m3 Frostschutzschicht (0/45) ca. 11.200 m2 Asphalttragschicht ca. 6.300 m2 Asphaltbindersicht ca. 14.350 m2 Asphaltdeckschicht ca. 270 m2 Pflasterflächen herstellen Verkehrssicherung Ausführungsunterlagen

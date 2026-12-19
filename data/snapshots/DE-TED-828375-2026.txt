@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 828375-2026
+Notice type: can-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Installation von elektrischen Kabeln – TUD BOT 2. BA - Erricht. ELT-Zentrale, Sanierung und Erweiterung Herbarium
+Notice title [ENG]: Germany – Electrical wiring work – TUD BOT 2. BA - Erricht. ELT-Zentrale, Sanierung und Erweiterung Herbarium
+Procedure title [DEU]: TUD BOT 2. BA - Erricht. ELT-Zentrale, Sanierung und Erweiterung Herbarium
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: EAB Bautzen GmbH
+CPV: 45311100, 45311200, 45314320, 32562300, 45315600
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 142643.75 EUR
+Result value: 142643.75 EUR
+Procedure identifier: 26452093-1060-4008-9b2d-997201ad2d72
+Official language: DEU
+
+Procedure description [DEU]:
+ELT, vorgezogene Maßnahmen
+Lot title [DEU]: TUD BOT 2. BA - Erricht. ELT-Zentrale, Sanierung und Erweiterung Herbarium
+
+Lot description [DEU]:
+Baustrom- und Energieversorgung • 1 Stück Baustromanschlussschrank 173 kVA • 2 Stück Kranverteilerschränke 111 kVA • 2 Stück Baustromverteiler 69 kVA • 4 Stück Baustromverteiler 44 kVA • 7 Stück Baustromverteiler 24 kVA • 2 Stück Beleuchtungsverteilerschränke • ca. 14 Umsetzungen von Baustromverteilern • ca. 10 Containeranschlüsse • ca. 750 m Energie- und Baustromkabel verschiedener Querschnitte • ca. 300 m Hilfskonstruktionen/Kabelabfangungen aus Holz • 2 Stück Erdungsanlagen für Krananschlüsse einschließlich Staberdersystemen • 60 m Kabelschutzrohr für Energieversorgung Baustellen- und Außenbeleuchtung • 5 stationäre Mastleuchten • 5 LED-Lichtsäulen mit 360°-Ausleuchtung • 6 LED-Lichtschläuche • 30 Feuchtraumleuchten IP65 • diverse Schalter- und Abzweigkastensysteme für die Beleuchtungsversorgung Nachrichten- und Datentechnik • ca. 1.200 m LWL-Kabel Singlemode OS2 (12 Fasern) • 60 OTDR-Messungen • 3 LWL-Spleißboxen • 1 LWL-Patchfeld 12 × LC-Duplex • 10 Medienkonverter einschließlich SFP-Modul • ca. 200 m Cat.7-Datenkabel • 18 Datenanschlussdosen verschiedener Ausführungen • 36 LWL-Patchkabel • 25 RJ45-Patchkabel Cat.6A • Blitz- und Überspannungsschutz für Telekommunikationsleitungen Fernmelde- und Steuerkabel • ca. 350 m Außenkabel A-2YF(L)2Y 4x2x0,8 • ca. 100 m Außenkabel A-2YF(L)2Y 20x2x0,6 • zugehörige Anschluss-, Rangier- und LSA-Technik Rohr- und Kabeltrassenbau • ca. 750 m Kabelschutzrohr DN 50 • ca. 30 m Schlitzarbeiten im Mauerwerk • mehrere Kernbohrungen und Wand-/Deckendurchführungen in Stahlbeton • Brandschutzabschottungen und Ringraumdichtungen für Gebäudeeinführungen

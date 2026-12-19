@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 815502-2026
+Notice type: cn-standard
+Publication date: 2026-11-24+01:00
+Notice title [DEU]: Deutschland – Bau von Brücken – St2309 Neubau BW 04 06 07 bei Kleinwalls
+Notice title [ENG]: Germany – Bridge construction work – St2309 Neubau BW 04 06 07 bei Kleinwalls
+Procedure title [DEU]: St2309 Neubau BW 04 06 07 bei Kleinwalls
+Buyer [DEU]: Staatliches Bauamt Aschaffenburg
+CPV: 45221110, 45262620
+Place of performance (NUTS): DE269
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: dac244d3-85cb-4406-aa2e-95214f364af5
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau diverser Bauwerke im Vorfeld des Neubaus der Brücke bei Kleinwallstadt über den Main
+Lot title [DEU]: St2309 Neubau BW 04 06 07 bei Kleinwalls
+
+Lot description [DEU]:
+Neubau diverser Bauwerke im Vorfeld des Neubaus der Brücke bei Kleinwallstadt über den Main: - Technische Bearbeitung für die drei Bauwerke und sämtliche Baubehelfe - Allgemeine Baustelleneinrichtung herstellen - Verkehrssicherung - Freimachen des Baugeländes - Verkehrswegebauarbeiten - Erdarbeiten - Asphaltarbeiten - SiGeKo-Leistungen - Herstellen Brückenbauwerk (BW04): - Beton- und Stahlbetonarbeiten: Ortbeton ca. 1.250 m3 (Fundamente, Widerlager, Fahrbahnplatte, Kappen), Fertigteile ca. 60 m3 (Überbau), Betonstahl ca. 200 t - Spannstahl: ca. 3,5 t (Fertigteile Überbau) - Herstellung Baugrubenverbau - Abdichtungsarbeiten - Stahl- und Metallbauarbeiten: Erstellung einer Irritationsschutzwand auf dem Bauwerk (Pfosten aus Profilstahl, Wandelemente aus Aluminium, Wandfläche ca. 200 m2), inkl. zugehörige Korrosionsschutzarbeiten - Herstellen Stützwand (BW06): - Beton- und Stahlbetonarbeiten: Ortbeton ca. 290 m3 (Fundamente, aufgehende Bauteile, Wandkopf), Betonstahl ca. 15 t - Herstellung Baugrubenverbau - Stahl- und Metallbauarbeiten: Erstellung Holmgeländer, inkl. Korrosionsschutz - Herstellen Stützwand (BW07): - Beton- und Stahlbetonarbeiten: Ortbeton ca. 400 m3 (Fundamente, aufgehende Bauteile, Wandkopf), Betonstahl ca. 20 t - Stahl- und Metallbauarbeiten: Erstellung Holmgeländer, inkl. Korrosionsschutz - Abbrucharbeiten (bestehende Einfriedungsmauer aus Beton, ca. 75 m3) - Pflasterarbeiten

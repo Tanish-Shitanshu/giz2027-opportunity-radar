@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862681-2025
+Notice type: cn-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bauhof Stadtwerke Grünstadt - Los 01 - Erd-, Maurer-, Betonarbeiten
+Notice title [ENG]: Germany – Construction work – Bauhof Stadtwerke Grünstadt - Los 01 - Erd-, Maurer-, Betonarbeiten
+Procedure title [DEU]: Bauhof Stadtwerke Grünstadt - Los 01 - Erd-, Maurer-, Betonarbeiten
+Buyer [DEU]: Entsorgungs- und Servicebetrieb Grünstadt AöR
+CPV: 45000000
+Place of performance (NUTS): DEB3C
+Procedure type: open
+Contract nature: works
+Total value: 1539878.28 EUR
+Estimated value: 1539878.28 EUR
+Tender deadline: 2026-02-05+01:00
+Procedure identifier: a0e0c479-d579-4bd1-9273-2fc00235cd79
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Bauhof der Stadtwerke Grünstadt
+Lot title [DEU]: Bauhof Stadtwerke Grünstadt - Los 01 - Erd-, Maurer-, Betonarbeiten
+
+Lot description [DEU]:
+Los 01 - Erd-, Maurer-, Betonarbeiten - ca. 2.480m3 Erdarbeiten inklusive ca. 1.700m3 Abfuhr - ca. 1.500m3 Geländeauffüllung - Herstellung von ca. 550m Blitzschutzerder und ca.410m Fundamenterder - Herstellung von ca. 1.500m2 Sauberkeitsschicht aus Magerbeton - Herstellung von ca. 410m3 Fundamenten samt ca. 1.280m2 Bodenplatte und ca. 530m2 Schalung - Herstellung von ca. 102m3 Stahlbetonbauteilen wie Unterzüge, Wände, Stützen etc. samt ca.800m2 Schalung - Herstellung von ca.1.030m2 Geschoßdecke auf Filigranelementen mit ca. 187m3 Aufbeton und Deckenrandschalung - Lieferung und Verarbeitung von ca. 37,5t BST500B und ca. 33,5t BST500A - Herstellung von ca. 785m2 Porenbetonaußenwand PP4-0.50-10W/mK D=36,5cm - Herstellung von Kalksandsteinmauerwerk D=24cm ca. 800m2; D=17,5cm ca. 575m2; D=11,5 ca. 105m2 - Herstellung von ca.845m2 Pflaster auf ca. 800m3 Tragschicht samt Abstellung durch 66m 55er Mauerscheiben und ca. 74m NW Einlaufrinnen samt Anschluss an die Entwässerung Zwischentermin bei der Leistungserbringung: - Fundamente Fahrzeughalle 27.6.26 - Richtfertigkeit Werkstätten: 29.9.26 - Verwaltung samt Attika fertig für Flachdachabdichtung 5.9.26

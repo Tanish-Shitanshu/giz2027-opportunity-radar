@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882915-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Auftrag von Schutzanstrichen – DLR Standort Oberpfaffenhofen: Neubau Betriebsrestaurant und Konferenzzentrum (BRK), Beschichtungsarbeiten Sanitärbereiche (26-0277_B)
+Notice title [ENG]: Germany – Application work of protective coatings – DLR Standort Oberpfaffenhofen: Neubau Betriebsrestaurant und Konferenzzentrum (BRK), Beschichtungsarbeiten Sanitärbereiche (26-0277_B)
+Procedure title [DEU]: DLR Standort Oberpfaffenhofen: Neubau Betriebsrestaurant und Konferenzzentrum (BRK), Beschichtungsarbeiten Sanitärbereiche (26-0277_B)
+Buyer [DEU]: Deutsches Zentrum für Luft- und Raumfahrt e. V.
+CPV: 45442000
+Place of performance (NUTS): DE21L
+Procedure type: open
+Contract nature: works
+Total value: 106290.47 EUR
+Estimated value: 106290.47 EUR
+Procedure identifier: bafa588b-8c5a-4914-9261-ced7f620f445
+Official language: DEU
+
+Procedure description [DEU]:
+Der Neubau für das Betriebsrestaurant und Konferenzzentrum befindet sich in der Mitte des DLR Standorts in Oberpfaffenhofen. Essen – Konferieren – Vernetzen. Die wesentlichen Funktionen werden in einer Raumcollage auf der X-, Y- und Z-Achse arrangiert. Küche/ Speisenausgabe, die beiden Restaurants, der große Konferenzsaal sowie die Besprechungsräume werden als Bausteine mit variierender Raumhöhe auf unterschiedlichen Ebenen angeordnet.
+Lot title [DEU]: DLR Standort Oberpfaffenhofen: Neubau Betriebsrestaurant und Konferenzzentrum (BRK), Beschichtungsarbeiten Sanitärbereiche (26-0277_B)
+
+Lot description [DEU]:
+- Wandbeschichtung 2K-Polyurethan: ca. 620 m2 - Abdichtung 2k PU, AIV-F, W1-I: ca. 190 m2 - Bodenbeschichtung 2K-Polyurethan: ca. 190 m2 - Bodenbeschichtung mineralisch, CT C40 F8, Kleinflächen Treppenhäuser: ca. 255m2 Ausführungszeitraum: voraussichtlich Februar 2027 - Juni 2027

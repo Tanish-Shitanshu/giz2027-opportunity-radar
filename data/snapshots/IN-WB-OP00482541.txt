@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00482541
+Notice type: Invitation for Bids
+Notice date: 19-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569617-CW-RFB
+Bid description: Repair of Overhauling of regulation gate, shingle flushing gate and spilweir gate of 2x11.25MW Ganvi -1 Power House which was damaged due to heavy flood in ganvi khad on dated 13.08.2025
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-19T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+Not For Publising
+Repair and overhauling gate of stage-I

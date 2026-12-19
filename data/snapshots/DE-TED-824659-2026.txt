@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 824659-2026
+Notice type: cn-standard
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Bau von Kaimauern – Rückverankerung der Kaimauer Schlagde - Spezialtiefbau, Stahlbetonbau und Stahlbau
+Notice title [ENG]: Germany – Quay wall construction work – Rückverankerung der Kaimauer Schlagde - Spezialtiefbau, Stahlbetonbau und Stahlbau
+Procedure title [DEU]: Rückverankerung der Kaimauer Schlagde - Spezialtiefbau, Stahlbetonbau und Stahlbau
+Buyer [DEU]: Stadt Minden über Kreis Minden-Lübbecke
+CPV: 45243600
+Place of performance (NUTS): DEA46
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 4764227c-5542-47bc-b7d7-d774433793f8
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung und Rückverankerung der Kaimauer Schlagde, Minden Gegenstand der Ausschreibung sind umfangreiche Wasserbau-, Spezialtiefbau-, Stahlbeton- und Sicherungsarbeiten zur Sanierung und dauerhaften Stabilisierung der bestehenden Kaimauer an der Schlagde in Minden. Die wesentlichen Leistungen umfassen: Baustelleneinrichtung einschließlich wasserseitiger Arbeitsplattformen, Schwimmpontons, Kranstellungen und erforderlicher Sicherungsmaßnahmen. Technische Bearbeitung einschließlich Ausführungsplanung, statischer Nachweise und erforderlicher Abstimmungen. Herstellung der Rückverankerung mittels verpresster Mikropfähle mit Stahltraggliedern. Rückbau- und Stahlbetonarbeiten an der bestehenden Kaimauerkonstruktion einschließlich Herstellung und Anpassung konstruktiver Bauteile. Kampfmittelsondierungen einschließlich erforderlicher Bohrungen und wasserseitiger Schrägsondierungen. Weitere Angaben in der ausführlichen Beschreibung.
+Lot title [DEU]: Rückverankerung der Kaimauer Schlagde - Spezialtiefbau, Stahlbetonbau und Stahlbau
+
+Lot description [DEU]:
+Sanierung und Rückverankerung der Kaimauer Schlagde, Minden Gegenstand der Ausschreibung sind umfangreiche Wasserbau-, Spezialtiefbau-, Stahlbeton- und Sicherungsarbeiten zur Sanierung und dauerhaften Stabilisierung der bestehenden Kaimauer an der Schlagde in Minden. Die wesentlichen Leistungen umfassen: Baustelleneinrichtung einschließlich wasserseitiger Arbeitsplattformen, Schwimmpontons, Kranstellungen und erforderlicher Sicherungsmaßnahmen. Technische Bearbeitung einschließlich Ausführungsplanung, statischer Nachweise und erforderlicher Abstimmungen. Herstellung der Rückverankerung mittels verpresster Mikropfähle mit Stahltraggliedern. Rückbau- und Stahlbetonarbeiten an der bestehenden Kaimauerkonstruktion einschließlich Herstellung und Anpassung konstruktiver Bauteile. Kampfmittelsondierungen einschließlich erforderlicher Bohrungen und wasserseitiger Schrägsondierungen. Erforderliche wasserseitige Baggerarbeiten und Materialentsorgung. Baubegleitendes Verformungsmonitoring zur Überwachung der Bestandskonstruktion während der Bauausführung. Die Arbeiten erfolgen unmittelbar an der Weser unter Berücksichtigung wechselnder Wasserstände, eingeschränkter Baustellenzugänglichkeit sowie besonderer Anforderungen an die Standsicherheit der bestehenden Kaimauer. Die Maßnahme dient der langfristigen Sicherung der Kaimauer und bildet eine wesentliche Voraussetzung für die anschließende Neugestaltung der Weserpromenade. Es sind mindestens drei Referenzen über bereits ausgeführte Bauvorhaben vergleichbarer Größenordnung und technischer Anforderungen vorzulegen. Hierbei sind insbesondere Erfahrungen mit vergleichbaren Wasserbaustellen und Spezialtiefbauarbeiten nachzuweisen. Qualifikationsnachweise für die vorgesehenen Fachunternehmen und das eingesetzte Fachpersonal: - Schweißerprüfungen nach DIN EN ISO 9606-1 - Schweißaufsicht nach DIN EN ISO 14731 - Qualifikationsnachweis gemäß ZTV-ING, Teil 3, Abschnitt 4, für Schutz und Instandsetzung von Betonbauteilen (SIVV) - Zertifizierung der werkseigenen Produktionskontrolle nach DIN EN 1090-1 sowie erforderliche Qualifikation für Stahlbauteile mindestens der Ausführungsklasse EXC3 nach DIN EN 1090-2

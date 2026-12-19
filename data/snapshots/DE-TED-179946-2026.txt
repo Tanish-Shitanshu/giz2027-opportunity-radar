@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 179946-2026
+Notice type: can-standard
+Publication date: 2026-03-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Abbrucharbeiten / Schadstoffsanierung - Vergabe 3033/2025
+Notice title [ENG]: Germany – Construction work – Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Abbrucharbeiten / Schadstoffsanierung - Vergabe 3033/2025
+Procedure title [DEU]: Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Abbrucharbeiten / Schadstoffsanierung - Vergabe 3033/2025
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben
+Winner [DEU]: M.A.N.N. Abbruch & Schadstoffsanierungs GmbH
+CPV: 45000000, 45111100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 186526.35 EUR
+Result value: 186526.35 EUR
+Procedure identifier: 44a4b3a0-d96d-48dc-975b-a9385d3b880e
+Official language: DEU
+
+Procedure description [DEU]:
+Bundesanstalt für Immobilienaufgaben, Fasanenstraße 87, 10623 Berlin Grundsanierung des BImA - Dienstsitzes Abbrucharbeiten / Schadstoffsanierung - DIN 18459 KKE 300.45 06757-03 BT B Fassadensanierung
+Lot title [DEU]: Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Abbrucharbeiten / Schadstoffsanierung - Vergabe 3033/2025
+
+Lot description [DEU]:
+06757-03 BT B Fassadensanierung Abbrucharbeiten und Schadstoffsanierung 1 St Einkammerschleuse im Außenbereich 904 m2 Flachdachdämmung Mineralwolle nicht schadstoffbelastet abbrechen 904 m2 Dachabdichtung Bitumenbahn 2lagig nicht schadstoffbelastet abbrechen Arbeitsplan TRGS 519 1890 m2 Rückbau Dachaufbau mit Teerkorkdämmung 2750 m2 Abfräsen PAK-Anstrich auf Überestrich 791 m Überhangstreifen Titanzink 164 m Mauerabdeckung Titanzink der Betonbrüstung 67 St Pfeilerabdeckung Titanzink der Betonbrüstung 275 m Traufenabdeckung Titanzink 1500 mm Breite 26 m Traufenabdeckung Titanzink 1000 mm Breite 180 m Traufenabdeckung Titanzink 500 mm Breite 27 m2 Metalldachdeckung Titanzink 150 m2 Dachschalung Traufe 132 m Traufbrett 590 m Dachrinne 40 m Dunstrohre 2750 m2 Blitzschutzanlage demontieren 1850 m2 Seilsicherungssystem demontieren 30 m3 Stahlbetonbrüstung 5 m3 Schornsteinköpfe 8 m3 Stahlbeton Pfeiler 10 m Pfostengeländer Stahl 20 m Bügelgeländer Stahl 206 St Außenjalousie Alu bis 4,0 m2 140 t Transport und Entsorgung nicht gefährlicher Abfall 67 t Transport und Entsorgung von gefährlichem Abfall Bearbeitung Entsorgungsnachweis Termine: Beginn der Ausführung 06/2026 Fertigstellung 07/2027

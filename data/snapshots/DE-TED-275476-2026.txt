@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 275476-2026
+Notice type: cn-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Erneuerung EÜ Lahnstraße II, Strecke 3702, km 164,262
+Notice title [ENG]: Germany – Railway bridge construction work – Erneuerung EÜ Lahnstraße II, Strecke 3702, km 164,262
+Procedure title [DEU]: Erneuerung EÜ Lahnstraße II, Strecke 3702, km 164,262
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221112
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-26+02:00
+Procedure identifier: 65a205da-f31a-4282-a3fe-8590d165cfb8
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung EÜ Lahnstraße II, Strecke 3702, km 164,262 in Gießen Rückbau und Erneuerung einer einfeldrigen WIB-Brücke inkl. Widerlager sowie Neubau eines Stützbauwerks Neubau eines flach gegründetem Stahlbeton-Halbrahmens mit einer Stützweite von 12,00 m Halbrahmen seitlich herstellen und in einer Strecken-Totalsperrung einbauen Abbruch: ca. 550 m3 Baugrubenaushub: ca. 2.900 m3 Verbau: ca. 380 m2 Stahlbeton: ca. 555 m3 Neubau einer Bahndammsicherung aus Spundbohlen mit Stahlbeton-Kopfbalken, Länge 20,00 m Spundwand: ca. 250 m2 (Sichtfläche) Stahlbeton: ca. 11 m3 Rückbau und Neubau DB-Fahrweg: ca. 110 m2
+Lot title [DEU]: Erneuerung EÜ Lahnstraße II, Strecke 3702, km 164,262
+
+Lot description [DEU]:
+Erneuerung EÜ Lahnstraße II, Strecke 3702, km 164,262 in Gießen Rückbau und Erneuerung einer einfeldrigen WIB-Brücke inkl. Widerlager sowie Neubau eines Stützbauwerks Neubau eines flach gegründetem Stahlbeton-Halbrahmens mit einer Stützweite von 12,00 m Halbrahmen seitlich herstellen und in einer Strecken-Totalsperrung einbauen Abbruch: ca. 550 m3 Baugrubenaushub: ca. 2.900 m3 Verbau: ca. 380 m2 Stahlbeton: ca. 555 m3 Neubau einer Bahndammsicherung aus Spundbohlen mit Stahlbeton-Kopfbalken, Länge 20,00 m Spundwand: ca. 250 m2 (Sichtfläche) Stahlbeton: ca. 11 m3 Rückbau und Neubau DB-Fahrweg: ca. 110 m2

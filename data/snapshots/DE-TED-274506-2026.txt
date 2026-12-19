@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 274506-2026
+Notice type: can-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Bau von Bürogebäuden – Estricharbeiten – Erweiterung und Sanierung Kreishaus
+Notice title [ENG]: Germany – Office block construction work – Estricharbeiten – Erweiterung und Sanierung Kreishaus
+Procedure title [DEU]: Estricharbeiten – Erweiterung und Sanierung Kreishaus
+Buyer [DEU]: Kreis Herzogtum Lauenburg
+Winner [DEU]: Andic GmbH
+CPV: 45213150, 45262320, 45262321
+Place of performance (NUTS): DEF06
+Procedure type: open
+Contract nature: works
+Total value: 133461.62 EUR
+Result value: 133461.62 EUR
+Procedure identifier: 62d25454-5f1e-4810-93b2-c68b0312dc6a
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung und Sanierung des Kreishauses in Ratzeburg. Erweiterungsbau als Neubau mit 4 Vollgeschossen + Staffelgeschoss und ca. 6.200m² BGF. Davon ca. 1.000m² BGF Tiefgarage. Ausführung in Massivbauweise aus Stahlbeton mit Verblendmauerwerkfassade. Fenster als Holz-Aluminium-Fenster, PR-Fassaden als Aluminiumfassaden. Dächer als Flachdächer mit extensiver Begrünung. Anbindung an Bestand im Bereich der Tiefgaragen und als "Brücken" im 1. und 2. Obergeschoss. Vollsanierung des denkmalgeschützten Bestandsgebäudes aus 1980 mit 2 Untergeschossen, 2-3 Vollgeschossen + Dachgeschoss, ca. 21.350m² BGF. Davon ca. 6.000m² Tiefgarage. Massivbauweise aus Stahlbeton mit Verblendmauerwerksfassade. Fenster und PR-Fassaden aus Aluminium. Holzdachstuhl als Walmdach mit Ziegeleindeckung. 4.450 m² Zementestrich, 45 m² Stichestrich
+Lot title [DEU]: Estricharbeiten - Erweiterung und Sanierung Kreishaus
+
+Lot description [DEU]:
+Erweiterung und Sanierung des Kreishauses in Ratzeburg. Erweiterungsbau als Neubau mit 4 Vollgeschossen + Staffelgeschoss und ca. 6.200m² BGF. Davon ca. 1.000m² BGF Tiefgarage. Ausführung in Massivbauweise aus Stahlbeton mit Verblendmauerwerkfassade. Fenster als Holz-Aluminium-Fenster, PR-Fassaden als Aluminiumfassaden. Dächer als Flachdächer mit extensiver Begrünung. Anbindung an Bestand im Bereich der Tiefgaragen und als "Brücken" im 1. und 2. Obergeschoss. Vollsanierung des denkmalgeschützten Bestandsgebäudes aus 1980 mit 2 Untergeschossen, 2-3 Vollgeschossen + Dachgeschoss, ca. 21.350m² BGF. Davon ca. 6.000m² Tiefgarage. Massivbauweise aus Stahlbeton mit Verblendmauerwerksfassade. Fenster und PR-Fassaden aus Aluminium. Holzdachstuhl als Walmdach mit Ziegeleindeckung. 4.450 m² Zementestrich, 45 m² Stichestrich

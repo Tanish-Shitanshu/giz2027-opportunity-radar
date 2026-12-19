@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00443996
+Notice type: Contract Award
+Notice date: 09-May-2026
+Country: India
+Project: P174593 - Assam Integrated River Basin Management Program
+Bid reference: HIU REFURBISHMENT CW-2
+Bid description: Refurbishment of Interior Works at 1st Floor at Assam Water Centre(AWC) for Hydro Informatics Unit(HIU) under AIRBMP
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P174593-Assam Integrated River Basin Management Program
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:HIU REFURBISHMENT CW-2
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Refurbishment of interior work of 1st floor at Assam Water Centre for Hydro Informatics Unit
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/11/04
+Duration of Contract
+45 Day(s)
+Awarded Bidder(s):
+ADITI CONSTRUCTION CO. (704265)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 6363914.11
+Evaluated Bid Price
+INR 6363914.11
+Signed Contract price
+INR 6363914.11
+[REDACTED]

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884302-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Sanitär Schule und Schwimmbad
+Notice title [ENG]: Germany – Plumbing and sanitary works – Sanitär Schule und Schwimmbad
+Procedure title [DEU]: Sanitär Schule und Schwimmbad
+Buyer [DEU]: Regens-Wagner-Stiftung Erlkam als Rechtsträger von Regens Wagner Rottenbuch, vertreten durch die Direktion der Regens-Wagner-Stiftungen
+CPV: 45330000, 45332000, 45332400, 45332300, 45332200
+Place of performance (NUTS): DE21N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-03-09+01:00
+Procedure identifier: 6adbc827-4a2d-429e-9c66-c0db5d307e42
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahmennummer: DBR_RB03 Neubau Don-Bosco-Schule RottenbuchRB 03 Schule-Herstellen einer provisorischen Wasserversorgung: 160 m-Abwasserleitungen aus PP DN 50 bis DN125: 1.350 m-Trinkwasserleitungen aus Edelstahl DN 15 bis DN 40: 1.320 m-Absperr- und Regulierarmaturen DN 15 bis DN 40: 90 St-R90 Brandschutzdurchführungen DN 15 bis DN 125: 88 St-WC-Anlagen, einschließlich Montageelemente: 19 St-WC-Anlagen nach DIN 18040, einschließlich Montageelemente: 4 St-Urinalanlagen, einschließlich Montageelemente: 6 St-Waschtischanlagen, einschließlich Montageelemente und Armatur: 20 St-Schulwaschtischanlagen, einschließlich Montageelemente und Armatur: 24 St-Waschtischanlagen nach DIN 18040, einschließlich Montageelemente und Armatur: 4 St-Duschanlagen nach DIN 18040: 2 StRB 16 Schwimmbad-Demontage von Rohrleitungen: 30 m-Abwasserleitungen aus PP DN 50 bis DN125: 134 m-Trinkwasserleitungen aus Edelstahl DN 15 bis DN 80: 247 m-Absperr- und Regulierarmaturen DN 15 bis DN 50: 34 St-WC-Anlagen, einschließlich Montageelemente: 1 St-WC-Anlagen nach DIN 18040, einschließlich Montageelemente: 1 St-Waschtischanlagen, einschließlich Montageelemente und Armatur: 3 St-Waschtischanlagen nach DIN 18040, einschließlich Montageelemente und Armatur: 1 St-Duschanlagen nach DIN 18040: 1 St
+Lot title [DEU]: Sanitär Schule und Schwimmbad
+
+Lot description [DEU]:
+RB 03 Schule-Herstellen einer provisorischen Wasserversorgung160 m-Abwasserleitungen aus PP DN 50 bis DN1251.350 m-Trinkwasserleitungen aus Edelstahl DN 15 bis DN 401.320 m-Absperr- und Regulierarmaturen DN 15 bis DN 4090 St-R90 Brandschutzdurchführungen DN 15 bis DN 12588 St-WC-Anlagen, einschließlich Montageelemente19 St-WC-Anlagen nach DIN 18040, einschließlich Montageelemente4 St-Urinalanlagen, einschließlich Montageelemente6 St-Waschtischanlagen, einschließlich Montageelemente und Armatur20 St-Schulwaschtischanlagen, einschließlich Montageelemente und Armatur24 St-Waschtischanlagen nach DIN 18040, einschließlich Montageelemente und Armatur4 St-Duschanlagen nach DIN 180402 StRB 16 Schwimmbad-Demontage von Rohrleitungen30 m-Abwasserleitungen aus PP DN 50 bis DN125134 m-Trinkwasserleitungen aus Edelstahl DN 15 bis DN 80247 m-Absperr- und Regulierarmaturen DN 15 bis DN 5034 St-WC-Anlagen, einschließlich Montageelemente1 St-WC-Anlagen nach DIN 18040, einschließlich Montageelemente1 St-Waschtischanlagen, einschließlich Montageelemente und Armatur3 St-Waschtischanlagen nach DIN 18040, einschließlich Montageelemente und Armatur1 St-Duschanlagen nach DIN 180401 StRB 16 Schwimmbad-Demontage von Rohrleitungen30 m-Abwasserleitungen aus PP DN 50 bis DN125134 m-Trinkwasserleitungen aus Edelstahl DN 15 bis DN 80247 m-Absperr- und Regulierarmaturen DN 15 bis DN 5034 St-WC-Anlagen, einschließlich Montageelemente1 St-WC-Anlagen nach DIN 18040, einschließlich Montageelemente1 St-Waschtischanlagen, einschließlich Montageelemente und Armatur3 St-Waschtischanlagen nach DIN 18040, einschließlich Montageelemente und Armatur1 St-Duschanlagen nach DIN 180401 StRB 16 Schwimmbad-Demontage von Rohrleitungen30 m-Abwasserleitungen aus PP DN 50 bis DN125134 m-Trinkwasserleitungen aus Edelstahl DN 15 bis DN 80247 m-Absperr- und Regulierarmaturen DN 15 bis DN 5034 St-WC-Anlagen, einschließlich Montageelemente1 St-WC-Anlagen nach DIN 18040, einschließlich Montageelemente1 St-Waschtischanlagen, einschließlich Montageelemente und Armatur3 St-Waschtischanlagen nach DIN 18040, einschließlich Montageelemente und Armatur1 St-Duschanlagen nach DIN 180401 StGetrennte Rechnungsstellung für RB03 und RB16

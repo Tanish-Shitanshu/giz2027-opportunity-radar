@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 16989-2026
+Notice type: cn-standard
+Publication date: 2026-01-12+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Denkmal - Rohbau- und Zimmerarbeiten
+Notice title [ENG]: Germany – Structural shell work – Denkmal - Rohbau- und Zimmerarbeiten
+Procedure title [DEU]: Denkmal - Rohbau- und Zimmerarbeiten
+Buyer [DEU]: Humboldt-Universität zu Berlin
+CPV: 45223220, 45422100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-11+01:00
+Procedure identifier: 97a1cdce-f9e6-493a-9c44-6d39a3c1392d
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau und Sanierung Institut für Rehabilitationswissenschaften Ziegelstraße 5 in 10117 Berlin Rohbau und Zimmerarbeiten im denkmalgeschützen Bestandsbauwerk - Boden liefern, einbauen, verdichten: ca. 630 m³ - Boden entsorgen, teils schadstoffbelastet: ca. 600 t - Regen- und Schmutzwasserleitungen, Grundleitungen: ca. 50 lfm - Injektionsverfahren: 266 lfm - Abdichtung horizontal/vertikal: ca. 1.100 m² - Abbruch Mauerwerk/Decken: ca. 350 m² - Rückbau Bodenplatte: ca. 555 m² - Mz-Mauerwerk: ca. 200 m² - MZ-Decken: ca. 190 m² - Einbau Stahlträger in MW-Wand: ca. 18 t - Ortbetonplatten/-fundamente: ca. 560 m² - Bewehrung: ca. 8,5 t - Holzbalkendecke, Rückbau und Erneuerung: ca. 2.500 m² - div. Nebenarbeiten
+Lot title [DEU]: Denkmal - Rohbau- und Zimmerarbeiten
+
+Lot description [DEU]:
+Umbau und Sanierung Institut für Rehabilitationswissenschaften Ziegelstraße 5 in 10117 Berlin Rohbau und Zimmerarbeiten im denkmalgeschützen Bestandsgebäude - Boden liefern, einbauen, verdichten: ca. 630 m³ - Boden entsorgen, teils schadstoffbelastet: ca. 600 t - Regen- und Schmutzwasserleitungen, Grundleitungen: ca. 50 lfm - Injektionsverfahren: 266 lfm - Abdichtung horizontal/vertikal: ca. 1.100 m² - Abbruch Mauerwerk/Decken: ca. 350 m² - Rückbau Bodenplatte: ca. 555 m² - Mz-Mauerwerk: ca. 200 m² - MZ-Decken: ca. 190 m² - Einbau Stahlträger in MW-Wand: ca. 18 t - Ortbetonplatten/-fundamente: ca. 560 m² - Bewehrung: ca. 8,5 t - Holzbalkendecke, Rückbau und Erneuerung: ca. 2.500 m² - div. Nebenarbeiten

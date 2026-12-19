@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 416946-2026
+Notice type: can-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterung und Sanierung GS Ichenhausen Rohbauarbeiten - Erweiterungsbau
+Notice title [ENG]: Germany – Structural shell work – Erweiterung und Sanierung GS Ichenhausen Rohbauarbeiten - Erweiterungsbau
+Procedure title [DEU]: Erweiterung und Sanierung GS Ichenhausen Rohbauarbeiten - Erweiterungsbau
+Buyer [DEU]: Stadt Ichenhausen
+Winner [DEU]: Höfle & Wohlrab Bau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE278
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: f19bb1e0-dea8-4ffb-88ba-62a13dec9b39
+Official language: DEU
+
+Procedure description [DEU]:
+An der Grundschule Ichenhausen wird eine Generalsanierung in mehreren Teilmaßnahmen durchgeführt. In einer ersten Teil-Baumaßnahme erfolgt die Erstellung eines eingeschossigen Erweiterungsbaus in Holzmassivbauweise auf betonierter Bodenplatte, in zwei weiteren Bauabschnitten wird das Bestandsgebäude saniert. Hier ist neben der Modernisierung der technischen Ausstattung der Umbau hinsichtlich moderner Lernformen maßgebend, sowie die Barrierefreiheit. Zu diesem Zweck wird ein Aufzug realisiert. Die Außenanlagen werden überarbeitet und an die neue Gebäudesituation angepasst. Die gesamte Maßnahme findet bei laufendem Schulbetrieb statt
+Lot title [DEU]: Erweiterung und Sanierung GS Ichenhausen Rohbauarbeiten - Erweiterungsbau
+
+Lot description [DEU]:
+Bauhauptarbeiten des gesamten 1. Teilabschnitts der Sanierung und Erweiterung Grundschule Ichenhausen bestehend aus: • Rückbauarbeiten - Asphalt/Pflaster ca. 1.000 m2 - Spielgeräte • Baustelleneinrichtung inkl. 1 Kranstellungen und Baugrubenerstellung (ca. 1.200 m3 ohne Lockerungsfaktor) • Herstellen eines Verbindungsganges 6,60 x 2,55 m zwischen Bestand / Neubau als Überbrückung eines Lichtgrabens; Ausführung in Massivbauweise Ortbeton bzw. StB-Fertigteilen + WDVS. • Anarbeitung/Ausbessern Bestand – Bereich Verbindungsgang - Bestandsöffnung in Achse Verbindungsgang Rückbauen, mit StB schließen - Fundamentverbreiterung im Bereich der Wandartigen Stützen zur Lastaufnahme der Deckenplatte Verbindungsgang - Ausmauerungsarbeiten und Ausbesserungsarbeiten an Bestandsfundament / Sockel; inkl. Abdichtungsarbeiten • Errichten einer erdberührten Bodenplatte, auf Höhe des natürlichen Geländes, als Flächengründung in Stahlbeton bestehend aus, Frostschürze und Sockelaufkantung (30 cm ü. GOK), zur Aufnahme einer Holzrahmenbaukonstruktion; inkl. Perimeterdämmung horizontal (unter Bodenplatte) und Vertikal (Sockelaufkantung/Frostschürze) - Bodenplatte ca. 520 m2 - Frostschürze b/h 0,30/1,00/m (unter GOK) - Inkl. Abdichtungsarbeiten

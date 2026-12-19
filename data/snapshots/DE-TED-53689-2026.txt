@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 53689-2026
+Notice type: can-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterter Rohbau, Erd- und Kanalarbeiten, Stahlbetonarbeiten, Gerüst
+Notice title [ENG]: Germany – Structural shell work – Erweiterter Rohbau, Erd- und Kanalarbeiten, Stahlbetonarbeiten, Gerüst
+Procedure title [DEU]: Erweiterter Rohbau, Erd- und Kanalarbeiten, Stahlbetonarbeiten, Gerüst
+Buyer [DEU]: Kreis Schleswig-Flensburg - Der Landrat
+Winner [DEU]: Claus Wieben Bauunternehmung GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DEF0C
+Procedure type: open
+Contract nature: works
+Total value: 1162620.25 EUR
+Result value: 1162620.25 EUR
+Procedure identifier: b1000000-c0de-4000-a000-00d459780247
+Official language: DEU
+
+Procedure description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln.
+Lot title [DEU]: Erweiterter Rohbau, Erd- und Kanalarbeiten, Stahlbetonarbeiten, Gerüst
+
+Lot description [DEU]:
+ALLGEMEINE BESCHREIBUNG DER BAUMAßNAHME Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche : 2.053 m² Nettoraumfläche (NRF) : 2.637 m² Grundfläche (GRF) : 668 m² Grundfläche Tiefgarage : 1.136 m² Die Rohbauarbeiten für das Gebäude ruhen seit Oktober 2025 und werden vom bisher beauftragten Unternehmen nicht mehr fortgeführt. Das Vertragsverhältnis wurde inzwischen gelöst. Die Gründungsarbeiten sind abgeschlossen. Die Arbeiten wurden durch den Prüfstatiker begleitet und abgenommen. Das Grundstück wird erschlossen über eine Stichstraße von der Wassermühlenstraße aus. Der Unterbau der Stichstraße ist hergestellt und dient als Baustellenzufahrt. KONSTRUKTION Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die Tiefgarage wird gepflastert. Die Betongüte erfordert, die Ausführung als Ü2 Baustelle. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nichttragend und werden aus Holz-Rahmenbau - Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die Bodenverhältnisse erfordern eine Ringdrainage in der Bauphase und dem dauerhaften Betrieb.

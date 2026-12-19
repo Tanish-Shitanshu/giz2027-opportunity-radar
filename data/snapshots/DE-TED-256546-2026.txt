@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 256546-2026
+Notice type: cn-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Kindergärten – H92 KiHa Pollnstraße - Tischlerarbeiten mobile Trennwand (NEU)
+Notice title [ENG]: Germany – Construction work for kindergarten buildings – H92 KiHa Pollnstraße - Tischlerarbeiten mobile Trennwand (NEU)
+Procedure title [DEU]: H92 KiHa Pollnstraße - Tischlerarbeiten mobile Trennwand (NEU)
+Buyer [DEU]: Große Kreisstadt Dachau
+CPV: 45214100, 45421160, 45421141, 45421152, 44112310
+Place of performance (NUTS): DE217
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-18+02:00
+Procedure identifier: f68afe5a-4220-4fff-880b-532d0b78b5c9
+Official language: DEU
+
+Procedure description [DEU]:
+Baubeschreibung: Neubau einer teilunterkellerten dreigeschossigen Kindertagesstätte mit einer vier-gruppigen Kinderkrippe, eines 2-gruppigen Kindergartens sowie sechs Wohneinheiten im zweiten Obergeschoss. Das Gebäude wird auf einer elastisch gebetteten Stahlbetonbodenplatte gegründet. Weiter ist für die Obergeschosse ein Erschließungskern in STB-Massivbauweise geplant. Treppen werden in Stahlbetonfertigteilen gefertigt. In den Obergeschossen ist das Gebäude als Holzbau mit Brettsperrholzkonstruktion in Sichtqualität geplant. Tragende Außenwände und Innenwände werden in Brettsperrholz ausgeführt. Decken aus Kreuzlagenholz in F 30. Trennwände ohne tragende Funktion werden als Gipskarton-Ständerwand mit unterschiedlichen Wandstärken und Beplankungen ausgeführt. Die Fassadenschalung wird als hinterlüftete Holz-Nut-Feder-Schalung in Weißtanne ausgeführt, die sowohl vertikal als auch horizontal orientiert ist. Die Wärmedämmung setzt sich aus einer ca. 400 mm dicken Holzweichfaserplatte zusammen. Hinter dieser Platte befindet sich die Hauptdämmschicht von ca. 240 mm aus Zellulosefaser. Beschreibung der Beschaffung Art und Umfang der Bauarbeiten Fertigung, Einbau und Montage von einer mobilen Trennwand
+Lot title [DEU]: H92 KiHa Pollnstraße - Tischlerarbeiten mobile Trennwand (NEU)
+
+Lot description [DEU]:
+Baubeschreibung: Neubau einer teilunterkellerten dreigeschossigen Kindertagesstätte mit einer vier-gruppigen Kinderkrippe, eines 2-gruppigen Kindergartens sowie sechs Wohneinheiten im zweiten Obergeschoss. Das Gebäude wird auf einer elastisch gebetteten Stahlbetonbodenplatte gegründet. Weiter ist für die Obergeschosse ein Erschließungskern in STB-Massivbauweise geplant. Treppen werden in Stahlbetonfertigteilen gefertigt. In den Obergeschossen ist das Gebäude als Holzbau mit Brettsperrholzkonstruktion in Sichtqualität geplant. Tragende Außenwände und Innenwände werden in Brettsperrholz ausgeführt. Decken aus Kreuzlagenholz in F 30. Trennwände ohne tragende Funktion werden als Gipskarton-Ständerwand mit unterschiedlichen Wandstärken und Beplankungen ausgeführt. Die Fassadenschalung wird als hinterlüftete Holz-Nut-Feder-Schalung in Weißtanne ausgeführt, die sowohl vertikal als auch horizontal orientiert ist. Die Wärmedämmung setzt sich aus einer ca. 400 mm dicken Holzweichfaserplatte zusammen. Hinter dieser Platte befindet sich die Hauptdämmschicht von ca. 240 mm aus Zellulosefaser. Beschreibung der Beschaffung Art und Umfang der Bauarbeiten Fertigung, Einbau und Montage von einer mobilen Trennwand

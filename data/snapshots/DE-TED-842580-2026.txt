@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 842580-2026
+Notice type: can-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude des Sozialwesens – Erweiterung des Nachsorge Zentrums Augsburg - Paradiesgarten
+Notice title [ENG]: Germany – Construction work for social services buildings – Erweiterung des Nachsorge Zentrums Augsburg - Paradiesgarten
+Procedure title [DEU]: Erweiterung des Nachsorge Zentrums Augsburg - Paradiesgarten
+Buyer [DEU]: Gemeinnützige Gesellschaft zur nachklinischen Versorgung von Hirngeschädigten mbH
+Winner [DEU]: GLASS GMBH BAUUNTERNEHMUNG
+CPV: 45215200
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Total value: 2888763.67 EUR
+Result value: 2888763.67 EUR
+Procedure identifier: 66916419-7998-4b78-8c9b-dee58d8db68f
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeister-Baugrube-Umschließung
+Lot title [DEU]: Baumeister-Baugrube-Umschließung
+
+Lot description [DEU]:
+Spundung_gegen drückendes Wasser_mit Rückverankerung __2.325 m2 Erdaushub, 4,50 bis 5,00m __4.802 m3 Grundleitung _mit Erdaushub, DN100-200 __260 m Ortbeton-WU_gegen drückendes Wasser_Fundamentplatte-Wände __551 m3 Ortbeton_Deckenplatte-Wände __1.447 m3 Fertigteil-Treppenanlagen-einläufig __15 Stück Fertigteil-Balkonplatte, 4,50 bis 5,00m __46 Stück Mauerwerk-innen, samt Verputzarbeiten __514 m2

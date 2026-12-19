@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 563994-2026
+Notice type: cn-standard
+Publication date: 2026-08-14+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Sanierung und Erweiterung der Grundschule Tannenkirch - Gewerk Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Sanierung und Erweiterung der Grundschule Tannenkirch - Gewerk Holzbauarbeiten
+Procedure title [DEU]: Sanierung und Erweiterung der Grundschule Tannenkirch - Gewerk Holzbauarbeiten
+Buyer [DEU]: Stadt Kandern
+CPV: 45422000
+Place of performance (NUTS): DE139
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-14+02:00
+Procedure identifier: ff489ad3-4660-4ece-822b-12c2eeef4916
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Kandern führt eine Sanierung und Erweiterung der Grundschule im Ortsteil Tannenkirch durch. Diese Maßnahme umfasst neben den Anbau einer Mensa auch einer Teilsanierung des Bestandsgebäudes
+Lot title [DEU]: Sanierung und Erweiterung der Grundschule Tannenkirch - Gewerk Holzbauarbeiten
+
+Lot description [DEU]:
+Holzbau Bestand: Arbeiten Schrägdach, Eindeckung Stahltrapez, Dämmung, Lichtkuppeln, Schalungen, Gerüste Holzbau Neubau: Erweiterung Gerüst, Zimmerarbeiten Erweiterung, BSH Elemente, Holztafelwände, Fassadenbekleidung, Deckenelemente, Stahleinbauteile, Dämmung, OSB Decken

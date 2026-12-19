@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 174593-2026
+Notice type: can-standard
+Publication date: 2026-03-13+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau "Zentrum für seelische Gesundheit (ZfsG)'' am Klinikum Nürnberg, Rohbau - Baumeister
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau "Zentrum für seelische Gesundheit (ZfsG)'' am Klinikum Nürnberg, Rohbau - Baumeister
+Procedure title [DEU]: Neubau "Zentrum für seelische Gesundheit (ZfsG)'' am Klinikum Nürnberg, Rohbau - Baumeister
+Buyer [DEU]: Klinikum Nürnberg
+Winner [DEU]: Anton Schick GmbH
+CPV: 45215100
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: d1048481-c0bd-4171-9781-084bb0a46c3d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für die oben genannte Baumaßnahme
+Lot title [DEU]: Los 1: BAUABSCHNITT 1 - Rohbau Versorgungsgang
+Lot title [DEU]: Los 2: BAUABSCHNITT 2 – Rohbau
+
+Lot description [DEU]:
+Das Projekt ZfsG wird gemäß Artikel 11 des Bayerischen Krankenhausgesetzes (BayKrG) in zwei getrennte För-dermaßnahmen mit zwei Bauabschnitten gefördert, daher wurde das Projekt in zwei Bauabschnitte geteilt. Um eine vergaberechtliche und abrechnungstechnische Trennung der Bauabschnitte sicherzustellen und so Transparenz sowie Rechtskonformität hinsichtlich der Verwendungsnachweise und Mittelverwendungen zu gewährleisten, gibt die Förderstelle vor, die Bauleistun-gen formal in Lose zu trennen. Gemäß § 5 der Vergabe- und Vertragsordnung für Bau-leistungen (VOB/A) sowie § 97 des Gesetzes gegen Wettbewerbsbeschränkungen (GWB) dürfen beide Lose gemeinsam vergeben werden, wenn wirtschaftliche oder technische Grunde dies erfordern. Auf Grund der Trennung in zwei Fördermaßnahmen besteht die Notwendigkeit, die zu erbringenden Leistun-gen in zwei Lose aufzuteilen. Um die Angebote in der Auswertung betrachten zu kön-nen, muss der Bieter, beide Lose (Bauabschnitte BA 1 und BA2) anbieten. Wurden nur einzelne Lose angebo-ten, ist das Gesamtangebot nicht wertbar und muss aus-geschlossen werden. Es wird ausdrücklich darauf hingewiesen, dass nach den Bauabschnitten differenzierte (Teil-) Schlussrechnungen und Abnahmen für beide Lose vorgesehen sind. Die Aufmaßer- und Rechnungsstellung müssen ebenso los-weise erfolgen. Nachträge sind getrennt nach Losen zu erstellen. Durch diese Vorgehensweise wird sichergestellt, dass das Projekt wirtschaftlich, transparent und technisch effizient umgesetzt werden kann. Das Leistungsverzeichnis ist in Lose aufgeteilt: - Los 1: Baumeisterarbeiten des unterirdischen Versor-gungsganges - Los 2: Baumeisterarbeiten für Gebäude ZfsG. Bohr-pfahlarbeiten. Kennzahlen des Gebäudes: NUF 23.134 m2, davon 13.496 m² NF, BGF 26.875 m²; BRI 107.100 m³. UG bis OG4 (6 Geschos-se) Hauptmaßen 1. Erdarbeiten Aushub: ca. 3.500 m³ Verfüllungen: ca. 12.000 m³ 2. Stahlbetonarbeiten Bodenplatten: ca. 7.200 m², Stärke 750–1.200 mm Decken: ca. 26.000 m², Stärke 350–550 mm Außenwände (erdberührt): ca. 5.000 m² Außenwände (übrige): ca. 16.800 m² Innenwände: ca. 7.000 m², Stärke 220–350 mm Stützen: ca. 340 Stk., Länge gesamt ca. 1.200 m Trägerkonstruktionen (Ortbeton/Fertigteile) Treppen (Ortbeton/Fertigteile): 4 Stk. Betonstahl B500A: ca. 3.000 t Pfahlgründung: ca. 450 m Bohrpfähle DN 900 mm 3. Dämm- und Abdichtungsarbeiten Frischbetonverbundfolie: ca. 4.800 m² Perimeterdämmung: ca. 6.500 m² 4. Mauerwerk Mauerwerksflächen: ca. 2.400 m² 5. Andere Grundleitungen: ca. 900 m Bauwasserhaltung: ca. 500 m Sammelleitungen inkl. 23 Pumpensümpfe Fundament- und Ringerder: ca. 3.700 m

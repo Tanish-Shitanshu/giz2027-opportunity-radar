@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 157397-2026
+Notice type: can-standard
+Publication date: 2026-03-06+01:00
+Notice title [DEU]: Deutschland – Bau von Gerichtsgebäuden – 25E Baumeisterarbeiten BA I
+Notice title [ENG]: Germany – Court building construction work – 25E Baumeisterarbeiten BA I
+Procedure title [DEU]: 25E Baumeisterarbeiten BA I
+Buyer [DEU]: Staatliches Bauamt Bayreuth
+Winner [DEU]: Angermüller Bau GmbH
+CPV: 45216112, 45223220
+Place of performance (NUTS): DE242
+Procedure type: open
+Contract nature: works
+Total value: 1057663 EUR
+Result value: 1057663 EUR
+Procedure identifier: 5e68e10d-3593-4cc6-be05-13437a74fe4b
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbauarbeiten: o 250 m² Oberboden abtragen o 640 m³ Grabenarbeiten für Leitungsbau o 135 m Abwasserkanal PP-MD Regenwasser o 70 m Trinkwasserleitung Druckrohr PE100 o 280 m Wärmeleitung Kunststoff-Mediumrohr-Verbundsystem PE-HD Rohbauarbeiten: o 790 m³ Bodenaushub für Baugrube o 880 m Herstellung von CSV- Säulen zur Bodenstabilisierung o 120 m Dränleitung o 165 m³ Ortbeton für Bodenplatte C35/45 o 4 St Treppenläufe als Fertigteile o 155 m ³ Ortbeton für Außenwände C25/30 in Sichtbeton Klasse 3 o 195 m ³ Ortbeton für Innenwände C25/30 in Sichtbeton Klasse 3 o 215 m³ Ortbeton für Decken C25/30 Unterseite in Sichtbeton Klasse 3 o 445 m² XPS Perimeterdämmung unter Bodenplatte D = 20 cm HLSE-Arbeiten: o 380 m Erdung Fundamenterder Stahl verz Rd10 o 530 m Erdung Ringerder Stahl niro Rd10 o 1455 m Elektroinstallationsrohr PVC-U AD 16 2 5mm o 60 m Abwasserkanal PP homogen
+Lot title [DEU]: 25E Baumeisterarbeiten BA I
+
+Lot description [DEU]:
+Tiefbauarbeiten: o 250 m² Oberboden abtragen o 640 m³ Grabenarbeiten für Leitungsbau o 135 m Abwasserkanal PP-MD Regenwasser o 70 m Trinkwasserleitung Druckrohr PE100 o 280 m Wärmeleitung Kunststoff-Mediumrohr-Verbundsystem PE-HD Rohbauarbeiten: o 790 m³ Bodenaushub für Baugrube o 880 m Herstellung von CSV- Säulen zur Bodenstabilisierung o 120 m Dränleitung o 165 m³ Ortbeton für Bodenplatte C35/45 o 4 St Treppenläufe als Fertigteile o 155 m ³ Ortbeton für Außenwände C25/30 in Sichtbeton Klasse 3 o 195 m ³ Ortbeton für Innenwände C25/30 in Sichtbeton Klasse 3 o 215 m³ Ortbeton für Decken C25/30 Unterseite in Sichtbeton Klasse 3 o 445 m² XPS Perimeterdämmung unter Bodenplatte D = 20 cm HLSE-Arbeiten: o 380 m Erdung Fundamenterder Stahl verz Rd10 o 530 m Erdung Ringerder Stahl niro Rd10 o 1455 m Elektroinstallationsrohr PVC-U AD 16 2 5mm o 60 m Abwasserkanal PP homogen

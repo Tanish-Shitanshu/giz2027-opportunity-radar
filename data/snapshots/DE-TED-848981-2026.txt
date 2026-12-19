@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 848981-2026
+Notice type: can-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Abwasserkanäle – Löberstraße, Puschkinstraße-Stauffenbergallee 3.BA und Notentwässerung - Komplexer Tiefbau
+Notice title [ENG]: Germany – Sewer construction work – Löberstraße, Puschkinstraße-Stauffenbergallee 3.BA und Notentwässerung - Komplexer Tiefbau
+Procedure title [DEU]: Löberstraße, Puschkinstraße-Stauffenbergallee 3.BA und Notentwässerung - Komplexer Tiefbau
+Buyer [DEU]: Landeshauptstadt Erfurt, Stadtverwaltung, Stadtkämmerei-Vergabestelle
+Winner [DEU]: Eurovia Verkehrsbau GmbH
+CPV: 45232400, 45221250, 45233120
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Total value: 1231960.76 EUR
+Result value: 1231960.76 EUR
+Procedure identifier: 84081dff-f911-4734-9c04-19a8eaad36f5
+Official language: DEU
+
+Procedure description [DEU]:
+Los 1: LT 02 Abwasserentsorgung und LT 23 EMSR, Los 2: LT 08 Straßenbau und LT 11 Freiflächengestaltung LT 01 Allgemeine Leistungen für Los 1 und Los 2
+Lot title [DEU]: Löberstraße, Puschkinstraße-Stauffenbergallee 3.BA und Notentwässerung - Komplexer Tiefbau
+
+Lot description [DEU]:
+Los 1: LT 02 Abwasserentsorgung und LT 23 EMSR, Los 2: LT 08 Straßenbau und LT 11 Freiflächengestaltung Los 1 Abwasserentsorgung und EMSR LT 02: Abwasserentsorgung - Umbau eines Trenn- und Drosselbauwerkes inkl. 4 St. Neuerstellung und Verschluss bestehender Einstiegsöffnungen, Erneuerung der kompletten Ausrüstungstechnik einschließlich Bypassleitung und Drosselleitung in DN 300 Edelstahl mit Pass- und Ausbaustücken, 2 St. Plattenschieber DN 300 als Absperrarmaturen in beiden Leitungen, 1 St. gedükertes MID mit Regelschieber in der Drosselleitung, 1 St. Lenzpumpe, 1 St. Rohrlüfter, Beleuchtung etc. - Herstellung eines Schieberschachtbauwerkes aus Stahlbeton, - Herstellung einer Stahlbetonabdeckhaube/ Sicherungskonstruktion eines verrohrten Gewässers, - Tiefbauarbeiten für die Verlegung von Gasrohrleitungen DN 200 und DN 300, - Tiefbauarbeiten für Trinkwasserleitungen DN 250, DN 300 und DN 400 GGG einschließlich Erdarbeiten, Abwasserlenkung, diversen Abbruch- und Umbaumaßnahmen im Altbestand und baubegleitender Verkehrslenkung und -sicherung für alle Arbeiten. LT 23: EMSR- Technik für ein Trenn- und Drosselbauwerk Los 2 Straßeninstandsetzung LT 8: - 7 St. Straßenabläufe, 50 m Rohr DN 150 PP, 80 m Kabelleerrohr DN 110, - 2 St. Kabelziehschächte, - Für Lichtsignalanlage: 5 St. Fundamente, 2 St. Kabelschächte, 55 m Kabelleerrohr DN 110, - Für Fahrbahn: 985 m² Asphalttragschicht d=12 cm, 985 m² Asphaltbinder d=6 cm, 1370 m² Asphaltbeton d=4 cm, - Für Radweg: 130 m² Asphalttragschicht d=8 cm, 130 m³ Asphaltbeton d=3 cm - 240 m Betonborde, 42 m Pflasterrinne aus Schlackegroßpflaster des AG, - 15 m Granitborde des AG, 17 m Kasseler Querungsborde, 125 m Granitkantensteine, - 280 m² Betonplattenbelag, 125 m² Granitkleinpflaster, 115 m² Betonpflaster, - 7 m² Rippenplatten anthrazit, 6 m² Noppenplatten anthrazit, - 14 St. neue Verkehrszeichen und Fahrbahnmarkierung LT 11: - 350 m² Oberboden andecken, 225 m² Rasenansaat, 125 m² Mulchfläche, - 50 m² Böschungssicherung mit Jute-Gewebe, Schutz für vorh. Großbäume, - 310 St. Bodendecker pflanzen inkl. Fertigstellungs- und Entwicklungspflege LT 01 Allgemeine Leistungen für Los 1 und Los 2

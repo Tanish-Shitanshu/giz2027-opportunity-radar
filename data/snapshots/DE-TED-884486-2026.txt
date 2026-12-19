@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884486-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Bf. Hamburg-Altona VP 3.1.42.3 LSW 203, 207b, 207c, 210
+Notice title [ENG]: Germany – Railway construction works – Bf. Hamburg-Altona VP 3.1.42.3 LSW 203, 207b, 207c, 210
+Procedure title [DEU]: Bf. Hamburg-Altona VP 3.1.42.3 LSW 203, 207b, 207c, 210
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+Winner [DEU]: EUROVIA Infrastructure GmbH
+CPV: 45234100
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 12e77311-3a34-440a-bad1-e44c0a6e6819
+Official language: DEU
+
+Procedure description [DEU]:
+Das Vergabepaket VP 3.1.42.3 beinhaltet den Bau der Lärmschutzwände 203, 207b, 207c und 210. Die LSW 203 befindet sich im an der Strecke 1220 im 3,1+15 und Streckt sich über eine Länge von 235m bis zum km 3,3+50, bei einer Höhe von 2m. Die LSW 207b befindet sich im an der Strecke 1225 im 0,6+08 und Streckt sich über eine Länge von 27,5m bis zum km 0,6+55, bei einer Höhe von 4m. Die LSW 207b soll auf Kragarmpfosten errichtet werden, die in diesem VP beplant und umgesetzt werden müssen. Die LSW 207c befindet sich im an der Strecke 1225 im 0,6+53 und Streckt sich über eine Länge von 34m bis zum km 0,6+87, bei einer Höhe von 4m. Die LSW 207c soll auf einem Torsionsbalken errichtet werden, welcher in diesem VP beplant und umgesetzt werden muss. Die LSW 210 befindet sich im an der Strecke 1225 im 0,6+89 und Streckt sich über eine Länge von 155m bis zum km 0,8+44, bei einer Höhe von 3m. Die LSW 210 befindet sich in der Lage auf einer Brücke, welche um die Stresemannstraße führt. Hierfür muss eine entsprechende Konstruktion beplant und umgesetzt werden. Für die Herstellung der Lärmschutzwände sind die im Rahmenterminplan festgehaltenen Sperrpausen zwingend einzuhalten.
+Lot title [DEU]: Bf. Hamburg-Altona VP 3.1.42.3 LSW 203, 207b, 207c, 210
+
+Lot description [DEU]:
+Das Vergabepaket VP 3.1.42.3 beinhaltet den Bau der Lärmschutzwände 203, 207b, 207c und 210. Die LSW 203 befindet sich im an der Strecke 1220 im 3,1+15 und Streckt sich über eine Länge von 235m bis zum km 3,3+50, bei einer Höhe von 2m. Die LSW 207b befindet sich im an der Strecke 1225 im 0,6+08 und Streckt sich über eine Länge von 27,5m bis zum km 0,6+55, bei einer Höhe von 4m. Die LSW 207b soll auf Kragarmpfosten errichtet werden, die in diesem VP beplant und umgesetzt werden müssen. Die LSW 207c befindet sich im an der Strecke 1225 im 0,6+53 und Streckt sich über eine Länge von 34m bis zum km 0,6+87, bei einer Höhe von 4m. Die LSW 207c soll auf einem Torsionsbalken errichtet werden, welcher in diesem VP beplant und umgesetzt werden muss. Die LSW 210 befindet sich im an der Strecke 1225 im 0,6+89 und Streckt sich über eine Länge von 155m bis zum km 0,8+44, bei einer Höhe von 3m. Die LSW 210 befindet sich in der Lage auf einer Brücke, welche um die Stresemannstraße führt. Hierfür muss eine entsprechende Konstruktion beplant und umgesetzt werden. Für die Herstellung der Lärmschutzwände sind die im Rahmenterminplan festgehaltenen Sperrpausen zwingend einzuhalten.

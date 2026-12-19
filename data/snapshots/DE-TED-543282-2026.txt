@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 543282-2026
+Notice type: cn-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Bau von Kliniken – Baumeisterarbeiten
+Notice title [ENG]: Germany – Clinic construction work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Landratsamt Eichstätt
+CPV: 45215130, 45223220, 45223500, 45200000
+Place of performance (NUTS): DE219
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-11+02:00
+Procedure identifier: e64fbe9d-a7c8-4259-93a9-38ef21872fe6
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Gebäude C am Klinikum Naturpark Altmühltal Grobmassen: - 5000m3 Boden Baugrube lösen laden - 5045m3 Entsorgung von Baugrubenaushub - 5000m3 Arbeitsraum verfüllen Kies liefern - 210m3 Ortbeton Kelleraußenwand Stahlbeton - 130m3 Ortbeton Außenwand Stahlbeton - 205m2 Mauerwerk Innenwand KS - 707m3 Ortbeton Deckenplatte Stahlbeton - 325t Betonstahl B500B Gebäude
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Neubau Gebäude C am Klinikum Naturpark Altmühltal Grobmassen: - 5000m3 Boden Baugrube lösen laden - 5045m3 Entsorgung von Baugrubenaushub - 5000m3 Arbeitsraum verfüllen Kies liefern - 210m3 Ortbeton Kelleraußenwand Stahlbeton - 130m3 Ortbeton Außenwand Stahlbeton - 205m2 Mauerwerk Innenwand KS - 707m3 Ortbeton Deckenplatte Stahlbeton - 325t Betonstahl B500B Gebäude

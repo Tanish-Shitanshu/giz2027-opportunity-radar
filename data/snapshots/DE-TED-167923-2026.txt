@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 167923-2026
+Notice type: can-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Pforzheim, Einrichtung einer Abschiebungshafteinrichtung Maler- und Lackierarbeiten - Bodenbeschichtung 4. BA; DIN 18363, 18365
+Notice title [ENG]: Germany – Painting work – Pforzheim, Einrichtung einer Abschiebungshafteinrichtung Maler- und Lackierarbeiten - Bodenbeschichtung 4. BA; DIN 18363, 18365
+Procedure title [DEU]: Pforzheim, Einrichtung einer Abschiebungshafteinrichtung Maler- und Lackierarbeiten - Bodenbeschichtung 4. BA; DIN 18363, 18365
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Pforzheim
+Winner [DEU]: Dekorative Beschichtungen UG
+CPV: 45442100, 45432130
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Total value: 13279.5 EUR
+Result value: 13279.5 EUR
+Estimated value: 12339.5 EUR
+Procedure identifier: aa071323-6939-424f-9260-1c615c9c2ff9
+Official language: DEU
+
+Procedure description [DEU]:
+Maler- und Lackierarbeiten - Bodenbeschichtung 4. BA; DIN 18363, 18365
+Lot title [DEU]: Maler- und Lackierarbeiten - Bodenbeschichtung 4. BA; DIN 18363, 18365
+
+Lot description [DEU]:
+Zementestrich 40 ² in Teilflächen schadstoffbelastet fräsen und entsorgen, Stahlbeton 5 m² kugelstrahlen und absaugen, Scheinfuge / Riss schließen, Untergrund ausgleichen, anschleifen und absaugen Zementestrich in Teilflächen, 75 m²; Bodenbeschichtungen (Epoxidharzbeschichtung) mit Hohlkehlsockel Estrich 1K-EP, 35 m²; Erstbeschichtung Estrich, 40 m², Anarbeitung; Kontrasteinstreuung Colorchips, 75 m², Abdichtung Bauteilfuge Boden, 105 m Zur Ausführung der Leistungen sind die Anforderungen der Gemeinsamen Verwaltungsvorschrift Fremdpersonenüberprüfung vom 25.07.2017 (GABl. 2017, Seite 453) zu erfüllen.

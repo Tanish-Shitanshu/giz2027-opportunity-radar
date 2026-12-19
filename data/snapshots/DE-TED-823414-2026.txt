@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 823414-2026
+Notice type: cn-standard
+Publication date: 2026-11-26+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – HZA-GI_Rohbauarbeiten Gebäude B
+Notice title [ENG]: Germany – Building construction work – HZA-GI_Rohbauarbeiten Gebäude B
+Procedure title [DEU]: HZA-GI_Rohbauarbeiten Gebäude B
+Buyer [DEU]: Bundesanstalt für Immobilienaufgaben, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe
+CPV: 45210000
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 51b9e10f-11ad-4c85-8d73-6086e035743d
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch- und Rückbauarbeiten (DIN 18 459); Abdichtungsarbeiten (DIN 18 336); Mauerarbeiten (DIN 18 330); Drän- und Versickerarbeiten (DIN 18 308); Entwässerungskanalarbeiten (DIN 18 306); Betonarbeiten (DIN 18 331);
+Lot title [DEU]: HZA-GI_Rohbauarbeiten Gebäude B
+
+Lot description [DEU]:
+Das zu sanierende Gebäude B ist leerstehend und war zuvor als Büro- und Verwaltungsgebäude genutzt. Das fünfgeschossige Gebäude wurde in den 50er Jahren in Massivbauweise aus Mauerwerk / Stahlbeton errichtet. Rechteckiger Grundriss ca. 60,90 m x ca. 17 m Brutto-Rauminhalt BRI ca. 18.336 m³ Bruttogrundfläche BGF ca. 5.214 m² Ca. 600 m³ Erdaushub Ca. 200 m³ Abbruch Mauerwerk Ca.150 m³ Abbruch Beton Ca. 200 m³ Betonarbeiten Ca. 350 m² Mauerwerksabdichtung Ca. 500 m² Dämmarbeiten Diverse Mauerwerksarbeiten

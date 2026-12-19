@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 835580-2026
+Notice type: can-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Marienschule, Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Marienschule, Erd- und Rohbauarbeiten
+Procedure title [DEU]: Marienschule, Erd- und Rohbauarbeiten
+Buyer [DEU]: Stadt Kleve
+Winner [DEU]: Heinrichs & Overkämping Objektbau GmbH
+CPV: 45223220, 45112000
+Place of performance (NUTS): DEA1B
+Procedure type: open
+Contract nature: works
+Total value: 545958.73 EUR
+Result value: 545958.73 EUR
+Procedure identifier: 90e924f9-1e77-4757-a02f-df23c8822d36
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten
+Lot title [DEU]: Marienschule, Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Baugrube herstellen - 350,00 m³, Gräben bis 350 cm - 555,00 m³, Grundleitungen SW und RW DN 100 bis 250 - 385,00 m, Brunnengründung d= 150cm - 3,00 m, STB- Sohlplatte Ortbeton- 165,00 m², STB- Wände Ortbeton - 23,75 m³, Filigranwände - 140,00 m², STB- Deckenplatten - 302,00 m², Betonsägearbeiten horizontal und vertikal - 16,50 m², KS-Mauerwerk 11,5 bis 20 cm - 670,00 m², Türöffnungen in Bestandsmauerwerk anlegen oder vergrößern - 14,00 Stk., Tür- und Fensteröffnungen zumauern - 22,00 Stk., Deckendurchbrüche schließen bis 5m² - 8,00 Stk., Sockelabdichtung und -dämmung - 190,00 m²

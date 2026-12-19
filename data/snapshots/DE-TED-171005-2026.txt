@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 171005-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Hangsicherungsmaßnahmen Neckargemünd Am Mühlwald OT Rainbach
+Notice title [ENG]: Germany – Road construction works – Hangsicherungsmaßnahmen Neckargemünd Am Mühlwald OT Rainbach
+Procedure title [DEU]: Hangsicherungsmaßnahmen Neckargemünd Am Mühlwald OT Rainbach
+Buyer [DEU]: Stadtverwaltung Neckargemünd
+CPV: 45233120, 45233100, 45111230, 45233200, 45262620, 45112000
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-17+02:00
+Procedure identifier: e7fb830c-bd3f-4551-8cc0-e2e8f93ebf66
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Neckargemünd plant im Bereich "Am Mühlwald OT Rainbach" eine Hangsicherung mittels tangierender Bohrpfahlwände durchzuführen.
+Lot title [DEU]: Hangsicherungsmaßnahmen Neckargemünd Am Mühlwald OT Rainbach
+
+Lot description [DEU]:
+Die Stadt Neckargemünd plant im Bereich "Am Mühlwald OT Rainbach" eine Hangsicherung mittels tangierender Bohrpfahlwände durchzuführen. Im Wesentlichen sind nachfolgende Arbeiten geplant: 1.) Einrichten einer Wasserhaltung sowohl für Regenwasser als auch Schmutzwasser. 2.) Einrichten einer Notversorgung für Wasserversorgung, Stromversorgung und Telekommunikation für die Häuser 3.) Einbau von tangierenden Bohrpfählen und rückwärtigen Einzelpfählen gemäß Statik 4.) Herstellen von Mikropfählen zur Rückverankerung der Bohrpfahlwand 5.) Verlegen von Kanalisation mit Kombischächten in GFK Verlegen von einer Trinkwasserleitung und verlegen von Kabelleerrohren für Leitungsträger 6.) Einbau von zwei Pfahlkopfbalken für die tangierende Bohrpfahlwand und die rückwärtigen Pfähle in Stahlbeton 7.) Einbringen der Fertigteile der Kragbalken: Die Kragbalken werden als Halbfertigteile geplant. Innerhalb der Fertigteile ist im Bereich der Bohrpfahlwand eine Aussparungen vorgesehen, durch die die Anschlussbewehrung aus dem Pfahlkopfbalken geführt wird. Die Anbindung an den Pfahlkopfbalken oberhalb der Einzelpfähle erfolgt über Schraubanschlüsse. 8.) Ausbetonieren Anschlussbereich Kragbalken - Pfahlkopfbalken (oberhalb der Einzelpfähle) mit Vergussbeton 9.) Verlegen von Fertigteilplatten zwischen den Kragbalken. 10.) Ausbetonieren der Platte und der Kragbalken. 11.) Montage der Fertigteilkappen 12.) Straßenwiederherstellung Die Ausführungs- und Werkplanung der Bohrpfahlwand, Stahlbetonarbeiten sowie Anker ist Teil der Ausschreibung.

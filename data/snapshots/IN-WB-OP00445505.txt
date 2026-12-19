@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00445505
+Notice type: Contract Award
+Notice date: 18-May-2026
+Country: India
+Project: P174593 - Assam Integrated River Basin Management Program
+Bid reference: FREMAA_CW8_SOLAR POWER
+Bid description: Supply, Installation and Commissioning of 60 Kwp On-Grid Solar Power Plant using existing Solar PV Modules and existing MMS including 5 Year of CAMC in Assam Water Centre
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P174593-Assam Integrated River Basin Management Program
+Loan/Credit/TF Info:IBRD-94870
+Bid/Contract Reference No:FREMAA_CW8_SOLAR POWER
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Supply, Installation and Commissioning of 60Kwp on-Grid Solar Power Plant using existing Solar PV Module and existing MMS including 5 years of CAMC
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/06/26
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+SUMO INTERNATIONAL PVT LTD (1089822)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 598880.00
+Evaluated Bid Price
+INR 598880.00
+Signed Contract price
+INR 598880.00
+[REDACTED]

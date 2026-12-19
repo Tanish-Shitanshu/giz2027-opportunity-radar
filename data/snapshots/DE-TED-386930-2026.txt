@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 386930-2026
+Notice type: cn-standard
+Publication date: 2026-06-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Roh- und Holzbau; 26-136 E
+Notice title [ENG]: Germany – Construction work – LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Roh- und Holzbau; 26-136 E
+Procedure title [DEU]: LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Roh- und Holzbau; 26-136 E
+Buyer [DEU]: LWL - Bau- und Liegenschaftsbetrieb (LWL-BLB)
+CPV: 45000000
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: f8f6db32-c3fd-4eb1-bf73-20c11ba467ff
+Official language: DEU
+
+Procedure description [DEU]:
+Roh- und Holzbauarbeiten im Hochbau
+Lot title [DEU]: LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Roh- und Holzbau; 26-136 E
+
+Lot description [DEU]:
+"BGF: 5.827 m2 (Neubau) Konstruktion: Holzhybridbauweise; Beton Betonarbeiten: Sauberkeitsschicht ca. 165 m3 Bodenplatten ca. 710 m3 Fertigteilwände ca. 440 m3 HBV-Decken ca. 445 m3 Ortbeton-Decken ca. 175 m3 Holzbauarbeiten: BSH ca. 500 m3 Vollholz ca. 140 m3 Weitere Tätigkeiten/Leistungen: Baustelleneinrichtung Werk- und Montageplanung Erdarbeiten Grundleitungen Fettabscheider Frischbetonverbundfolie Holzbetonverbunddecken (vBG vorhanden) Witterungsschutz"

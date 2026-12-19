@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 570625-2026
+Notice type: can-standard
+Publication date: 2026-08-18+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Hochstraßensystem, Helmut-Kohl-Allee (HKA), Bereich Nord, Vergabepaket 3.04 Rückbau Ing. Bauwerke Hochstraße Nord Teil 1
+Notice title [ENG]: Germany – Demolition work – Hochstraßensystem, Helmut-Kohl-Allee (HKA), Bereich Nord, Vergabepaket 3.04 Rückbau Ing. Bauwerke Hochstraße Nord Teil 1
+Procedure title [DEU]: Hochstraßensystem, Helmut-Kohl-Allee (HKA), Bereich Nord, Vergabepaket 3.04 Rückbau Ing. Bauwerke Hochstraße Nord Teil 1
+Buyer [DEU]: Bauprojektgesellschaft Ludwigshafen mbH (BPG)
+Winner [DEU]: Max Wild GmbH
+CPV: 45111100
+Place of performance (NUTS): DEB34
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 21486574.51 EUR
+Result value: 21486574.51 EUR
+Procedure identifier: 217b8c95-a291-4a3e-9192-4956a8171f34
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch von Ingenieurbauwerken bestehend aus Spannbetonbrücken, Stahlbrücken, Stahlbetonstützwänden und Straßenbahntunnel / Geh- und Radwegtunnel inkl. Planung der Abbrucharbeiten und Entsorgung der Abbruchmaterialien. Die für den Rückbau der Ingenieurbauwerke ausgeschriebenen Leistungen umfassen neben Bau-/ bzw. Abbruchleistungen, Entsorgung / Verwertung auch Planungsleistungen. Die Leistungen für den Rückbau werden funktional ausgeschrieben (Leistungsbeschreibung mit Leistungsprogramm).
+Lot title [DEU]: Hochstraßensystem, Helmut-Kohl-Allee (HKA), Bereich Nord, Vergabepaket 3.04 Rückbau Ing. Bauwerke Hochstraße Nord Teil 1
+
+Lot description [DEU]:
+Unter anderem beinhaltet die Leistung den Abbruch nachstehender Bauwerke: BW 107 Spannbetonbrücke -Vorlandbrücke B 44 RiFa DÜW 17.800 to BW 109 Spannbetonbrücke B44 Einfahrt Parkhaus Rathaus Center 3.300 to BW 117 Stahlbrücke B44 Einfahrt Parkhaus Rathaus Center 17.900 to BW 108 Spannbetonbrücke Auffahrtsbrücke zur B44 von LU nach DÜW 10.900 to BW 125 Spannbetonbrücke -Vorlandbrücke B 44 RiFa MA 16.600 to BW 126 Spannbetonbrücke Auffahrtsbrücke zur B44 nach MA 6.400 to BW 127 Stahlbrücke e Ausfahrt Rathaus Center Ri MA 160 to BW 128 Spannbetonbrücke Auffahrtsbrücke zur B44 von LU Oppau nach MA 4.100 to BW 129 Spannbetonbrücke Auffahrtsbrücke zur B44 von LU Mitte nach MA 7.700to BW 130 Spannbetonbrücke Ausfahrt von B44 nach LU Oppau 13.600 to BW 131 Spannbetonbrücke Ausfahrt von B44 nach LU Mitte 4.300 to BW 54 Stahlbeton Geh- und Radwegtunnel unter Rheinuferstraße 2.700 to BW 83 Stahlbeton Tunnel unter Rheinuferstraße bestehend aus: ca 12.000 to BW 55 Straßenbahntunnel BW 56 Gehwegtunnel unter Rheinuferstraße BW 118 Stahlrampenbrücke Straßenbahn, Stahlbeton 950 to, Baustahl 490 to - Ges. 1.440 to BW 136 Stahlbetonbrücke Rad- und Fußgängerbrücke Mitte-Hemshof 540 to BW 147 Stahlbeton-Stützwand Parkplatz unter BW 107 400 to BW 148 Stahlbeton-Stützwand Rheinuferstraße 1. BA 3.750 to Wegen der weiteren Einzelheiten wird auf die Ausschreibungsunterlagen, insbesondere die Leistungsbeschreibung mit Leistungsprogramm verwiesen.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 574725-2026
+Notice type: can-standard
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – Dachdeckerarbeiten
+Notice title [ENG]: Germany – Roof-covering work – Dachdeckerarbeiten
+Procedure title [DEU]: Dachdeckerarbeiten
+Buyer [DEU]: Rennbahn Hoppegarten GmbH & Co. KG
+Winner [DEU]: MB Dachbau u Service GmbH u Co. KG
+CPV: 45261210, 45261300
+Procedure type: open
+Contract nature: works
+Total value: 450972.83 EUR
+Result value: 450972.83 EUR
+Estimated value: 352000 EUR
+Procedure identifier: bc435a2e-1b3c-452d-b579-db84b3e1f83e
+Official language: DEU
+
+Procedure description [DEU]:
+Ausgeschrieben werden Dachabdichtungsarbeiten inklusive Klempnerarbeiten im Bestand im Rahmen der Zuwendungsmaßnahme Rennbahn Hoppegarten - Haupttribüne am Standort Goetheallee 1, 15366 Hoppegarten.
+Lot title [DEU]: Dachdeckerarbeiten
+
+Lot description [DEU]:
+Gegenstand der Vergabe sind Bauleistungen im Rahmen der Zuwendungsmaßnahme Rennbahn Hoppegarten - Haupttribüne am Standort Goetheallee 1, 15366 Hoppegarten. Die Maßnahme umfasst die bauliche Instandsetzung, Anpassung und teilweise Erneuerung der bestehenden Haupttribüne. Die Arbeiten erfolgen überwiegend im Bestand und in Abstimmung mit parallel ausgeführten Gewerken. Diese Ausschreibung umfasst Abdichtungs- und Klempnerarbeiten an der Haupttribüne, einschließlich der Erneuerung von Dachbelägen, Anschlussblechen, Verwahrungen und Entwässerungselementen. Die flachgeneigten Dächer (bis 10°) sowie die steileren Dächer der Treppenhäuser und Anzeigetafeln werden teilweise repariert oder komplett erneuert. Die Dachsanierung erfolgt mit zweilagiger Polymerbitumen-Dachabdichtung. Zusätzlich werden Absturzsicherungen installiert, neue RWA-Öffnungen geschaffen und das Treppenhaus 1 mit einer neuen Stahlbeton-Dachkonstruktion und einem Dachausstieg versehen. Im Zwischengeschoss werden die Gesims- und Fensterbankabdeckungen erneuert. Eine Vor-Ort-Besichtigung wird empfohlen.

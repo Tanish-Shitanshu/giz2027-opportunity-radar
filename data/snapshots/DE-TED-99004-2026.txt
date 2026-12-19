@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 99004-2026
+Notice type: cn-standard
+Publication date: 2026-02-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 384-1 Abbrucharbeiten, Demontage Physiksaal
+Notice title [ENG]: Germany – Construction work – 384-1 Abbrucharbeiten, Demontage Physiksaal
+Procedure title [DEU]: 384-1 Abbrucharbeiten, Demontage Physiksaal
+Buyer [DEU]: Stadt Geretsried
+CPV: 45000000, 45214220
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-16+02:00
+Procedure identifier: 10165282-0686-4f58-904d-bb3632eb3b3e
+Official language: DEU
+
+Procedure description [DEU]:
+ASMS Erweiterung der Mittelschule GeretsriedAbbrucharbeiten, Demontage Physiksaal:Einzel- und Streifenfundamente Stahlbeton abbrechen entsorgen ca. 71 m3,Bodenplatte Stahlbeton abbrechen entsorgen ca. 21 m3,Decke Stahlbeton abbrechen entsorgen ca. 45 m3,Unter- und Überzüge Stahlbeton abbrechen entsorgen ca. 8 m3,Attika Stahlbeton abbrechen entsorgen ca. 10 m3,Stütze Stahlbeton abbrechen entsorgen ca. 3 m3,Innenwand Stahlbeton entsorgen abbrechen ca. 10 m3,Außenwand Stahlbeton entsorgen abbrechen ca. 20 m3,Fensterelement Holz/Alu entsorgen abbrechen ca. 13 Stück,Totalverdunkelungsanlage entsorgen abbrechen ca. 11 Stück,Raffstore abbrechen entsorgen ca. 8 Stück, Außentürelement Holz/Alu abbrechen entsorgen ca. 1 Stück,Innentür abbrechen entsorgen ca. 4 Stück,Bodenbelag PVC abbrechen entsorgen ca. 160 m2,Bodenbelag Parkett abbrechen entsorgen ca. 20 m2,Bodenbelag Zementestrich abbrechen entsorgen ca. 160 m2,Bodenbelag Gussasphaltestrich abbrechen entsorgen ca. 20 m2,Bitumenbahnen Dach / Boden abbrechen entsorgen ca. 3 to,Dachkonstruktion Holz abbrechen entsorgen ca. 10 m3,Metalldachdeckung Stahl Trapezblech abbrechen und entsorgen ca. 185 m2,Metalldachdeckung Aluminium abbrechen und entsorgen ca. 210 m2,Dämmung Boden/Fassade/Dach abbrechen entsorgen (KMF-Schadstoffsanierung) 720 m2
+Lot title [DEU]: 384-1 Abbrucharbeiten, Demontage Physiksaal
+
+Lot description [DEU]:
+Erweiterungsbau der Adalbert-Stifter-Mittelschule GeretsriedAbbrucharbeiten, Demontage Physiksaal:Einzel- und Streifenfundamente Stahlbeton abbrechen entsorgen ca. 71 m3,Bodenplatte Stahlbeton abbrechen entsorgen ca. 21 m3,Decke Stahlbeton abbrechen entsorgen ca. 45 m3,Unter- und Überzüge Stahlbeton abbrechen entsorgen ca. 8 m3,Attika Stahlbeton abbrechen entsorgen ca. 10 m3,Stütze Stahlbeton abbrechen entsorgen ca. 3 m3,Innenwand Stahlbeton entsorgen abbrechen ca. 10 m3,Außenwand Stahlbeton entsorgen abbrechen ca. 20 m3,Fensterelement Holz/Alu entsorgen abbrechen ca. 13 Stück,Totalverdunkelungsanlage entsorgen abbrechen ca. 11 Stück,Raffstore abbrechen entsorgen ca. 8 Stück, Außentürelement Holz/Alu abbrechen entsorgen ca. 1 Stück,Innentür abbrechen entsorgen ca. 4 Stück,Bodenbelag PVC abbrechen entsorgen ca. 160 m2,Bodenbelag Parkett abbrechen entsorgen ca. 20 m2,Bodenbelag Zementestrich abbrechen entsorgen ca. 160 m2,Bodenbelag Gussasphaltestrich abbrechen entsorgen ca. 20 m2,Bitumenbahnen Dach / Boden abbrechen entsorgen ca. 3 to,Dachkonstruktion Holz abbrechen entsorgen ca. 10 m3,Metalldachdeckung Stahl Trapezblech abbrechen und entsorgen ca. 185 m2,Metalldachdeckung Aluminium abbrechen und entsorgen ca. 210 m2,Dämmung Boden/Fassade/Dach abbrechen entsorgen (KMF-Schadstoffsanierung) 720 m2

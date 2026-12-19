@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 258366-2026
+Notice type: cn-standard
+Publication date: 2026-04-16+02:00
+Notice title [DEU]: Deutschland – Fundamentierungsarbeiten – Neubau 6-Klassen-Pavillon und Aula, Schule an der Treene SV Friedrichstadt - Gründungsarbeiten
+Notice title [ENG]: Germany – Foundation work – Neubau 6-Klassen-Pavillon und Aula, Schule an der Treene SV Friedrichstadt - Gründungsarbeiten
+Procedure title [DEU]: Neubau 6-Klassen-Pavillon und Aula, Schule an der Treene SV Friedrichstadt - Gründungsarbeiten
+Buyer [DEU]: Amt Nordsee-Treene
+CPV: 45262210
+Place of performance (NUTS): DEF07
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-05+02:00
+Procedure identifier: a141f6ea-deb8-4038-b7d4-ffafc13bf405
+Official language: DEU
+
+Procedure description [DEU]:
+Gründungsarbeiten
+Lot title [DEU]: Neubau 6-Klassen-Pavillon und Aula, Schule an der Treene SV Friedrichstadt - Gründungsarbeiten
+
+Lot description [DEU]:
+Gründungsarbeiten - Pfahlgründung Neubau 6-Klassen-Pavillon und Aula, Schule an der Treene, Friedrichstadt Herstellung von ca. 40 erschütterungsfreien Ortbeton-Verdrängungsbohrpfählen (d ~ 38-51 cm, l ~ 13-14 m) gemäß Baugrundgutachten der Geo-Rohwedder GmbH, Albersdorf. Die Gründung erfolgt aufgrund wechselhafter Baugrundverhältnisse mit organischen Weichschichten sowie der Nähe zur Bestandsbebauung emissionsarm nach EC 7, DIN EN 1536 und DIN 4014. Die Leistungen umfassen Baustelleneinrichtung, Herstellung der Arbeitsebene, Einmessung der Pfahlpositionen, statischen Nachweis der äußeren Tragfähigkeit, Bohrgutentsorgung, Pfähle kappen sowie Integritätsmessungen an 20 Pfählen.

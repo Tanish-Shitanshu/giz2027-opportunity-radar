@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 770609-2026
+Notice type: cn-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau eines Wohngebäudes mit multifunktionalen Seminarflächen Holzbau-/Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau eines Wohngebäudes mit multifunktionalen Seminarflächen Holzbau-/Rohbauarbeiten
+Procedure title [DEU]: Neubau eines Wohngebäudes mit multifunktionalen Seminarflächen Holzbau-/Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Stuttgart
+CPV: 45223220
+Place of performance (NUTS): DE111
+Procedure type: restricted
+Contract nature: works
+Total value: 6367163.54 EUR
+Estimated value: 6367163.54 EUR
+Procedure identifier: 85acde16-18f6-4c4a-8691-cc19f28f103f
+Official language: DEU
+
+Procedure description [DEU]:
+Holzbau-/Rohbauarbeiten
+Lot title [DEU]: Holzbau-/Rohbauarbeiten
+
+Lot description [DEU]:
+Art der baulichen Anlage: Projekt der Internationalen Bauausstellung IBA 2027 StadtRegion Stuttgart, Wohngebäude mit Multifunktionsflächen in Holz-Beton-Hybridbauweise, GKL 5 Beschreibung: Umfassende Holzbau- und Rohbauarbeiten für ein mehrgeschossiges Holz-Beton-Hybridbauwerk. Der Leistungsumfang umfasst Baustelleneinrichtung, Erd-, Gründungs-, Stahlbeton- und WU-Betonarbeiten einschließlich Fertig- und Sichtbetonteilen sowie Entwässerungsarbeiten, Planung, Lieferung und Montage der Holzkonstruktion einschließlich Holz-Beton-Verbunddecken, Brettsperrholz-Decken und -Wänden, Brettschichtholz- und Konstruktionsvollholzbauteilen sowie der Dachkonstruktion. Aufgrund der innerstädtischen Lage bestehen besondere Anforderungen an Baustellenlogistik, Kran- und Montagekonzept sowie Schutz- und Sicherungsmaßnahmen. Gebäudeabmessungen: - Gesamtlänge ca. 96m (UG+EG) - Gesamtlänge ca. 74m (1.OG-DG) - Gebäudetiefe/-breite: ca. 10,5m - Gebäudehöhe: ab UG: ca. 26,30m Es werden sechs Bewerber mit den höchsten Gesamtpunktzahlen zur Angebotsabgabe für die 2. Phase aufgefordert. Bei Gesamtpunktgleichheit entscheidet das Losverfahren, kein anderes Kriterium. Es handelt sich hier um ein 2 stufiges Verfahren! In der 1. Stufe (Bewerbung) ist kein Angebot einzureichen.

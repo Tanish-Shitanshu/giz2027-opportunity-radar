@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 871354-2026
+Notice type: can-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Betonrohbauarbeiten – DOM | Erlebniswelt Deutsches Optisches Museum | Erweiterter Rohbau Neubau
+Notice title [ENG]: Germany – Concrete carcassing work – DOM | Erlebniswelt Deutsches Optisches Museum | Erweiterter Rohbau Neubau
+Procedure title [DEU]: DOM | Erlebniswelt Deutsches Optisches Museum | Erweiterter Rohbau Neubau
+Buyer [DEU]: Stiftung Deutsches Optisches Museum c/o Abbe-Zentrum Beutenberg
+Winner [DEU]: Leonhard Weiss GmbH&Co.KG
+CPV: 45262311, 45261420
+Place of performance (NUTS): DEG03
+Procedure type: open
+Contract nature: works
+Total value: 4123748.57 EUR
+Result value: 4123748.57 EUR
+Procedure identifier: a19f48bb-2303-4a19-8031-0bbfe90bc6e0
+Official language: DEU
+
+Procedure description [DEU]:
+Die Leistung umfasst die Beton- und Maurerarbeiten, Stahlbauarbeiten und Abdichtungsarbeiten für diese Baumaßnahme. Hauptpositionen aus dem LV sind: - Stahlbeton Bodenplatte ca. 880 m2 - Ortbeton Aussenwände Erdberührend ca. 760 m2 - Ortbeton Innen/Aussenwände ca. 2500 m2 - Ortbeton Rippen-/Glattdecken ca. 2900 m2 - Ortbeton Tonnendach ca. 1200 m2 - Treppenanlagen Fertigteile/ Ortbeton siehe LV - Fassade aus Betonfertigteilelementen siehe LV
+Lot title [DEU]: DOM | Erlebniswelt Deutsches Optisches Museum | Erweiterter Rohbau Neubau
+
+Lot description [DEU]:
+Die Leistung umfasst die Beton- und Maurerarbeiten, Stahlbauarbeiten und Abdichtungsarbeiten für diese Baumaßnahme. Hauptpositionen aus dem LV sind: - Stahlbeton Bodenplatte ca. 880 m2 - Ortbeton Aussenwände Erdberührend ca. 760 m2 - Ortbeton Innen/Aussenwände ca. 2500 m2 - Ortbeton Rippen-/Glattdecken ca. 2900 m2 - Ortbeton Tonnendach ca. 1200 m2 - Treppenanlagen Fertigteile/ Ortbeton siehe LV - Fassade aus Betonfertigteilelementen siehe LV

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 585750-2026
+Notice type: cn-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Bautischlerei-Einbauarbeiten – Schüchtermann-Klinik, Neubau Kardiologie Tischlerarbeiten - Innenwandbekleidung
+Notice title [ENG]: Germany – Joinery and carpentry installation work – Schüchtermann-Klinik, Neubau Kardiologie Tischlerarbeiten - Innenwandbekleidung
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie Tischlerarbeiten - Innenwandbekleidung
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+CPV: 45420000, 45421000, 45430000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-23+02:00
+Procedure identifier: 76a2470c-e34e-4f1b-a102-fc857ff5d87c
+Official language: DEU
+
+Procedure description [DEU]:
+Allgemein: Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage verbaut. Zwischen den Fenstern sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Die Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie Tischlerarbeiten - Innenwandbekleidung
+
+Lot description [DEU]:
+Es handelt sich um Tischlerarbeiten Innenwandbekleidungen. Dazu gehören im Wesentlichen folgende Leistungen: Wandhandläufe ca. 450 lfm Wand und Rammschutz ca. 1450 m²

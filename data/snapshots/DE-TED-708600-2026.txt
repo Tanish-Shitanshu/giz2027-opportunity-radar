@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 708600-2026
+Notice type: cn-standard
+Publication date: 2026-10-14+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Stahlbau / Sanierung Freibad Remscheid Eschbachtal
+Notice title [ENG]: Germany – Construction work for swimming pool – Stahlbau / Sanierung Freibad Remscheid Eschbachtal
+Procedure title [DEU]: Stahlbau / Sanierung Freibad Remscheid Eschbachtal
+Buyer [DEU]: Stadt Remscheid, Fachdienst Sport und Freizeit
+CPV: 45212212, 45223100, 45223200, 45223210, 45262400, 45262410, 45442120
+Place of performance (NUTS): DEA18
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-12+01:00
+Procedure identifier: 3103a2eb-4474-406f-bc40-4843ed2051ec
+Official language: DEU
+
+Procedure description [DEU]:
+Im Rahmen der Sanierung des Freibades Eschbachtal wird die Beckenlandschaft modernisiert und aufgewertet. Neben der Erneuerung der Technik werden die Becken als Edelstahlbecken aufgebaut. Im Bereich des Mehrzweckbeckens entsteht ein Wasserklettergarten, welcher ein Traggerüst benötigt. Das Traggerüst in Stahlbauweise trägt ebenfalls eine PV Anlage
+Lot title [DEU]: Stahlbau / Sanierung Freibad Remscheid Eschbachtal
+
+Lot description [DEU]:
+Hauptmassen aus den Ausschreibungsunterlagen: 7,2 to Konstruktionsstahl IPE 500, L= 15,50 m 3,7 to Konstruktionsstahl HEA 120, L= 20,00 m 6,6 to Konstruktionsstahl HEB 300, L= 5,50 m 32 St Zugstabsystem für Windverband, Durchm. 12mm, L=6,50 m 16 St Zugstabsystem für Windverband, Durchm. 16mm, L=5,20 m 320 m2 Dachsandwichelement mit Hartschaumkern, L = ca. 20,00 m 50 m Seilsicherungssystem 100 m2 Wartungsweg Alle Stahlkonstruktionen erhalten einen Korrosionsschutz C4-H

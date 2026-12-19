@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 552897-2026
+Notice type: cn-standard
+Publication date: 2026-08-10+02:00
+Notice title [DEU]: Deutschland – Erschließungsarbeiten – Industrie- und Gewerbestandort Bentwisch B-Plan 20 Großgewerbegebiet Bentwisch
+Notice title [ENG]: Germany – Site-development work – Industrie- und Gewerbestandort Bentwisch B-Plan 20 Großgewerbegebiet Bentwisch
+Procedure title [DEU]: Industrie- und Gewerbestandort Bentwisch B-Plan 20 Großgewerbegebiet Bentwisch
+Buyer [DEU]: Gemeinde Bentwisch über Bentwisch GmbH
+CPV: 45111291, 45112000, 45231100, 45231400, 45232410, 45232423, 45233120, 45233128, 45247110, 45316110
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-17+02:00
+Procedure identifier: 1b36dbb2-3b6a-48a4-a7ce-6e47b3a85cc6
+Official language: DEU
+
+Procedure description [DEU]:
+Industrie- und Gewerbestandort Bentwisch B-Plan 20 Großgewerbegebiet Bentwisch
+Lot title [DEU]: Industrie- und Gewerbestandort Bentwisch B-Plan 20 Großgewerbegebiet Bentwisch
+
+Lot description [DEU]:
+Auszuführende Leistungen Das Projekt zur Erweiterung des Gewerbegebiets Bentwisch gemäß Bebauungsplan 20 verfolgt das Ziel, eine nachhaltige und wirtschaftsnahe Infrastruktur zu schaffen. Die Planung sieht eine bauliche und verkehrliche Erschließung vor, die sowohl den bestehenden Anforderungen der ansässigen Unternehmen als auch den Anforderungen neuer Investoren gerecht wird. Der Bebauungsplan umfasst dabei die Errichtung und Erweiterung von Straßen, die Umsetzung einer schaflosen und leistungsstarken Wasserbewirtschaftung, die Integration in den öffentlichen Nahverkehr sowie eine zuverlässige und bedarfsgerechte Versorgung mit Strom, Gas, Wasser und Telekommunikation. Diese Maßnahmen dienen auch als Voraussetzung für die Erweiterung des Gewerbegebietes gemäß der 1. Änderung des Flächennutzungsplanes 2017 (Arbeitstitel B-Plan 26). Das Bauvorhaben setzt sich ausfolgenden Teilmaßnahmen zusammen: - Neubau der Planstraßen A bis C - Neubau von 2 Kreisverkehren - Ausbau der Bentwischer Straße zw. Goorstorf und Hansestraße einschließlich Entwässerungsgraben - Herstellen von Pkw- und Lkw-Stellplätzen - Aufstellen einer Straßenbeleuchtung entlang der Straßen - Geländeauffüllungen - Errichtung neues Vorflutgrabensystem mit angrenzenden Einstauflächen - Neubau der Regenwasserkanalisation durch das B-Plan Gebiet (Planstraße und Bentwischer Straße) - Teilw. verdämmen der vorh. Vorflutleitung - Neubau Schmutzwasserkanalisation in den Planstraßen und in der Bentwischer Straße - Errichtung Abwasserpumpwerk mit Anbindung über SWDRL an bestehende Kanalisation Straße am Graben - Vorverlegung Abwasserdruckrohrleitung für spätere Erschließung B-Plan 26 - Ertüchtigung vorhandenes Abwasserpumpwerk "Am Campus" - Herstellung Grundstücksanschlüsse Regenwasser, Schmutzwasser - Verlegung Einzugsrohre für Grundstücksanschlüsse Trinkwasser - Errichtung von Löschwasserentnahmestellen (Zisternen und Hydranten) - Umverlegung von Abwasserdruckrohr- und Gasleitungen sowie Strom- und Telekommunikationskabel - Erdarbeiten für die Verlegung von Kabeln für Stromversorgung und Telekommunikation

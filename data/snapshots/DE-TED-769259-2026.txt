@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 769259-2026
+Notice type: cn-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Baugrundverfestigungsarbeiten – RÖM104 - Neubau Wohnheim Heidelberg - Baugrundverbesserung mittels Rüttelstopfsäulen
+Notice title [ENG]: Germany – Ground-stabilisation work – RÖM104 - Neubau Wohnheim Heidelberg - Baugrundverbesserung mittels Rüttelstopfsäulen
+Procedure title [DEU]: RÖM104 - Neubau Wohnheim Heidelberg - Baugrundverbesserung mittels Rüttelstopfsäulen
+Buyer [DEU]: Studierendenwerk Heidelberg AöR
+CPV: 45111230
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-04+01:00
+Procedure identifier: efb3e612-f232-43f2-bf44-397963344d82
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Studierendenwohnheims für das Studierendenwerk Heidelberg AöR in der Römerstraße 104 in Heidelberg. Auf dem Grundstück in der Heidelberger Weststadt entsteht ein viergeschossiges Wohnheim mit Innenhof, Staffelgeschoss und Dachterrasse. Das Gebäude umfasst insgesamt 282 Wohnplätze in 260 Wohneinheiten einschließlich barrierefreier Apartments, Wohngruppen und Gemeinschaftsflächen. Im Untergeschoss sind zusätzlich 50 temporäre Notunterkunftsplätze vorgesehen. Die Bruttogrundfläche beträgt ca. 8.257 m², der Bruttorauminhalt ca. 23.840 m³. Das Gebäude wird in konventioneller Bauweise aus Stahlbeton und Mauerwerk mit tragender Bodenplatte in WU-Ausführung errichtet. Zum Vorhaben gehören außerdem Außenanlagen mit PKW-Stellplätzen, rund 200 Fahrradstellplätzen, Innenhof, Dachterrasse sowie PV-Anlagen auf den Dachflächen.
+Lot title [DEU]: RÖM104 - Neubau Wohnheim Heidelberg - Baugrundverbesserung mittels Rüttelstopfsäulen
+
+Lot description [DEU]:
+Baugrundverbesserung mittels Rüttelstopfsäulen (ca. 1.200 m)

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 682390-2026
+Notice type: cn-standard
+Publication date: 2026-10-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BLB NRW / K / BB / Tomburg Kaserne Rheinbach, Neubau Unterkunftsgebäude, GU
+Notice title [ENG]: Germany – Construction work – BLB NRW / K / BB / Tomburg Kaserne Rheinbach, Neubau Unterkunftsgebäude, GU
+Procedure title [DEU]: BLB NRW / K / BB / Tomburg Kaserne Rheinbach, Neubau Unterkunftsgebäude, GU
+Buyer [DEU]: Bau- und Liegenschaftbetrieb NRW Bundesbau
+CPV: 45000000, 45200000, 45216200
+Place of performance (NUTS): DEA2C
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 72c7f204-e359-4b37-b7a1-f7209070f1ea
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bundesministerium der Verteidigung (BMVg) plant den Neubau eines Unterkunftsgebäudes in der Tomburg-Kaserne in Rheinbach. Vorgesehen ist die Errichtung eines dreistöckigen , nicht unterkellerten Gebäudes mit insgesamt 127 Unterkunftszimmern mit jeweils einem eigenen Duschbad, davon soll eine Unterkunftseinheit in barrierefreier Ausführung erfolgen.
+Lot title [DEU]: BLB NRW / K / BB / Tomburg Kaserne Rheinbach, Neubau Unterkunftsgebäude, GU
+
+Lot description [DEU]:
+Das Bundesministerium der Verteidigung (BMVg) plant den Neubau eines Unterkunftsgebäudes in der Tomburg-Kaserne in Rheinbach. Vorgesehen ist die Errichtung eines dreistöckigen , nicht unterkellerten Gebäudes mit insgesamt 127 Unterkunftszimmern mit jeweils einem eigenen Duschbad, davon soll eine Unterkunftseinheit in barrierefreier Ausführung erfolgen. Grundlage ist die Entwurfs- und Genehmigungsplanung. Die Entwurfsplanung basiert auf einem konventionellen Massivbau mit Mauerwerk und Stahlbeton. Eine mögliche Abweichung von der Bauweise ist durch die Abgabe von Nebenangeboten möglich. Der Leistungsumfang des AN umfasst die schlüssel- und gebrauchsfertige sowie funktionsgerechte Erstellung des kompletten Bauwerks einschließlich integrierter Ausführungsplanung und Dokumentation. Dies umfasst sämtliche erforderliche Planungs- und Bauleistungen zur Erstellung und Übergabe eines mangelfreien und baurechtlich abgenommenen Bauwerkes. Hierzu gehören auch sämtliche Leistungen von Gutachtern, Sachverständigen und Prüfingenieuren, ausgenommen der Prüfingenieur für die Standsicherheit. Die Prüfstatik liegt bereits vor und die Begleitung bei der Ausführung ist nicht Teil der Ausschreibung. Lediglich bei einer Abweichung von der Genehmigungsplanung wäre vom AN auch ein Prüfstatiker zu stellen. Im Rahmen dieser Ausschreibung sind zum angebotenen Festpreis in der vereinbarten Zeit (siehe Anlage 1.02 Rahmenterminplan) ein vollständiges, betrieblich und technisch uneingeschränkt funktionsfähiges, nach den in Kapitel 9 Übersicht aktueller Vorschriften im Geschäftsbereich des BMVg beschriebenen spezifischen Vorgaben errichtetes und abnahmefähiges Gebäude, sowie die zugehörigen Verkehrs - und Außenanlagen entsprechend der vorliegenden funktionalen Leistungsbeschreibung (Leistungsbeschreibung inkl. Anhängen) fertigzustellen.

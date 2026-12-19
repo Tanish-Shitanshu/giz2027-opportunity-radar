@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 319375-2026
+Notice type: cn-standard
+Publication date: 2026-05-08+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau eines Feuerwehrgerätehauses Stadt Friedrichstadt - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau eines Feuerwehrgerätehauses Stadt Friedrichstadt - Rohbauarbeiten
+Procedure title [DEU]: Neubau eines Feuerwehrgerätehauses Stadt Friedrichstadt - Rohbauarbeiten
+Buyer [DEU]: Amt Nordsee-Treene
+CPV: 45223220
+Place of performance (NUTS): DEF07
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-12+02:00
+Procedure identifier: 3c1e539d-ea5c-4817-a14d-76ccad48ac33
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau eines Feuerwehrgerätehauses Stadt Friedrichstadt - Rohbauarbeiten
+
+Lot description [DEU]:
+Die Stadt Friedrichstadt beabsichtigt den Neubau eines Feuerwehrgerätehauses. Das neue Feuerwehrhaus wird an der Schleswiger Straße 27 in 25840 Friedrichstadt errichtet. Das Baufeld liegt zwischen der Schleswiger Straße und der 2023 in nördlicher Richtung neu gebauten Sporthalle. Das Baufeld (Grundstücksgröße 53.000 m2) wird von der Schleswiger Straße angefahren. Um eine ebengleiche Zufahrt von der Straße zum Gebäude zu erreichen, wird das Gelände ca. 1,00 m aufgehöht. Das Gebäude ist in Gebäudeklasse 3 kategorisiert und ist 1-geschossig und auf einer ca. 0.70 - 1.15 m dicken Stahlbetonsohle und zusätzlichen Pfählen gegründet. Eine Lagerempore in der Fahrzeughalle bildet das Obergeschoss. Ein Erweiterungsgebäudeteil wird mit einem Balkenrost anstelle einer Sohle mit hergestellt. Eine mögliche Erweiterung um einen Stellplatz ist dann später möglich ohne zusätzliche notwendige Gründungsarbeiten. Die Sohle und der Balkenrost werden aufgrund der Baugrundverhältnisse mit Stb.-Pfählen tiefgegründet. Das Gebäude wird in Massivbauweise aus KS und Verblendsteinen hergestellt und umfasst 7 Feuerwehrfahrzeug-Einstellplätze. Die Dachflächen werden als Flachdächer aus Stahlbeton und Stahltrapezblech hergestellt und begrünt. Art und Umfang der Leistung: - ca. 1.300m2 Stahlbetonsohle d=70cm, teilweise d= 1,15 m teilweise mit Gefälle. WU-Beton - ca. 51 m Stb-Stützen - ca. 275 m Stb-Balken - ca. 92 m2 Stb-Wand - ca. 73 m2 Ringbalken - ca. 820 m2 Stb-Decken d= 18-24 cm - Fertigteiltreppe - Fertigteilstützen 18 Stück, ca. 130 m - Fertigteil-Dachbinder 8 Stück, ca. 100 m - Fertigteil-Balken 16 Stück, ca. 64 m - ca. 112 m2 Vorgespannte Hohldielendecke - ca.170 to Betonstahl - ca. 130 m2 chemische Betonoberflächenvergütung - ca. 1.510 m2 KS-Mauerwerk verschiedene Wandstärken - ca. 595 m2 Verblendmauerwerk - ca. 2.500 m2 Gips- und Kalkzementputz

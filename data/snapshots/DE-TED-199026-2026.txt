@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 199026-2026
+Notice type: can-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Neubau Michaelisschule / Putzarbeiten
+Notice title [ENG]: Germany – Plastering work – Neubau Michaelisschule / Putzarbeiten
+Procedure title [DEU]: Neubau Michaelisschule / Putzarbeiten
+Buyer [DEU]: Stadt Georgsmarienhütte
+Winner [DEU]: T.A.S Putztechnik Hamburg GmbH
+CPV: 45410000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 157586.05 EUR
+Result value: 157586.05 EUR
+Procedure identifier: 549f30b1-8e08-463f-bf5b-bbe7407142c6
+Official language: DEU
+
+Procedure description [DEU]:
+Das Leistungsverzeichnis beinhaltet das Verputzen von Stahlbeton - und KS -Wänden inkl. der Laibungen und Stützen , verputzen der Unterseite der Fluchtbalkone und schließen der Schlitze und Risse .
+Lot title [DEU]: Neubau Michaelisschule / Putzarbeiten
+
+Lot description [DEU]:
+Grobmassen Putzarbeiten Schule : Unebenheiten Ausgleichen: 1 .000 m2 Innenputz: 4 .950 m2 Innenputz Laibung: 220 m2 Mineralische Haftbrücke Stb. Wand: 130 m2 Mineralische Haftbrücke MW Wand : 4.820 m2 Kantenprofile Innenputz 1.200 m Außenputz Decke : 395 m2 Putzabschlussleiste : 250 m Jugendtreff: Unebenheiten Ausgleichen: 1 50 m2 Innenputz: 1.400 m2 Innenputz Laibung: 54 m2 Mineralische Haftbrücke Stb. Wand: 32 m2 Mineralische Haftbrücke MW Wand : 1368 m2 Kantenprofile Innenputz 340 m Außenputz Decke : 80 m2 Putzabschlussleiste : 55 m

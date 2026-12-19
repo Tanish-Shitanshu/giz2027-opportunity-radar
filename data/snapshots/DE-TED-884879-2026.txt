@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884879-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Konstruktionen und baulichen Anlagen – LKW-Grube, Kfz-Hebebühnen, Kfz-Leistungsprüfstand
+Notice title [ENG]: Germany – Structures construction work – LKW-Grube, Kfz-Hebebühnen, Kfz-Leistungsprüfstand
+Procedure title [DEU]: LKW-Grube, Kfz-Hebebühnen, Kfz-Leistungsprüfstand
+Buyer [DEU]: Handwerkskammer Dortmund
+Winner [DEU]: MAHA Maschinenbau Haldenwang GmbH
+CPV: 45223000, 43800000, 42416300, 42413500
+Place of performance (NUTS): DEA5B
+Procedure type: open
+Contract nature: works
+Procedure identifier: dc142290-1551-4794-b263-a252b12dfb39
+Official language: DEU
+
+Procedure description [DEU]:
+Die Kreishandwerkerschaft Hellweg-Lippe plant den Neubau und die Modernisierung des Bildungszentrum Soest. Die Gesamtfläche des Grundstücks beträgt ca. 31.963 m². Das Projekt umfasst den Rückbau von 3 Hallen und Neubau sowie die Modernisierung einer weiteren Halle. Das Projekt teilt sich auf in drei Bauabschnitte. Nutzer ist die Handwerkskammer Dortmund.
+Lot title [DEU]: LKW-Grube, Kfz-Hebebühnen, Kfz-Leistungsprüfstand
+
+Lot description [DEU]:
+Die nachfolgende Leistungsbeschreibung beinhaltet Arbeiten der Herstellung einer LKW-Grube sowie der Errichtung von Kfz-Hebebühnen und Kfz-Leistungsprüfstand. Folgende Positionen werden im Leistungsverzeichnis abgefragt: - Grubenkörper - Bremsenprüfstand Grube - Achsspieltester Grube - Grubenheber - Zwei-Stempel-Hebebühne Bodenversenkt - Vier-Stempel-Hebebühne Bodenversenkt - LPS 1 - Leistungsprüfstand - BPS 1 - Bremsprüfstand - Wartung

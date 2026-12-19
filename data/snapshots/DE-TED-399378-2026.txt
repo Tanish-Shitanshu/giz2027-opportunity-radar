@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 399378-2026
+Notice type: can-standard
+Publication date: 2026-06-11+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Generalsanierung und Erweiterung der Grundschule Th. Eckert mit Neubau einer Dreifachturnalle
+Notice title [ENG]: Germany – Building construction work – Generalsanierung und Erweiterung der Grundschule Th. Eckert mit Neubau einer Dreifachturnalle
+Procedure title [DEU]: Generalsanierung und Erweiterung der Grundschule Th. Eckert mit Neubau einer Dreifachturnalle
+Buyer [DEU]: Große Kreisstadt Deggendorf
+Winner [DEU]: Streicher Wohnbau KG
+CPV: 45210000
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Total value: 5788172 EUR
+Result value: 5788172 EUR
+Procedure identifier: 351a3b6a-1315-4c63-bbc6-cc0346cc2016
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudebeschreibung: Rechteckiger Baukörper mit Vor- u. Rücksprüngen Lage sh. beiliegenden Lageplan bzw. Baustelleneinrichtungsplan Gebäudeabmessung: Zwei Baukörper, durch den Abbruch des Turnhallenbereichs räumlich getrennt. Baukörper Ost: L/B ca. 21 m x 24,5 m Höhe ca. 15,20 m Anbau eingeschossig: L/B ca. 12,5 m x 13 m Höhe ca. 4,00 m Baukörper Nord: L/B ca. 21 m x 14 m Höhe ca. 15,20 m Anbau: L/B ca. 10,5m x 8 m Höhe ca. 15,20 m Baujahr1970 Bauart Massivbau aus Stahlbeton, Wände, Treppen und Stützen in Beton, Aussen- und Innenwände in Mauerwerk teilweise mit Glasbausteinen Außenwände teilweise doppelschalig Innenwände teilweise aus GKB oder mit Trockenputz Dachkonstruktion: - Flachdach , Bitumendach mit darunterliegender Bitumenabdichtung und Wärmedämmung, Gasbetonplatten Fenster- und Aussentüren: -Holz- und Metallfenster und -türen Abgehängte Decken: - Aus GK-Bauplatten teilweise als GK-Lochdecken und Metalldecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: -Zement- und Gussasphaltestrich und Beläge aus PVC, Teppich und Fliesen Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Baugrubenaushub für den Neubau einer Turnhalle-2400 m³ Bodenaushub -1500 m Kanalleitungen-3370 m² Stb-Wände-4200 m² Decken-16 Stk Fertigteilbinder-265 m³ Abbruch Mauerwerk-265 m³ Abbruch Betonbauteile-1000 m² Erstellung Mauerwerk-3800 m² Innenputz

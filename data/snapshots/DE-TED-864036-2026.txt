@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 864036-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeister
+Notice title [ENG]: Germany – Structural shell work – Baumeister
+Procedure title [DEU]: Baumeister
+Buyer [DEU]: Gemeinde Buch a.Erlbach
+CPV: 45223220, 45240000
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: e2dc1984-c4c7-4b42-a138-9d56fb468f6a
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 1425 m² Bodenstabilisierung mittels CSV-Säulen ca. 1400 m³ Bodenabtrag ca. 2100 m³ Boden liefern und einbauen ca. 800 m³ Ortbeton für Gründungen, aufgehende Bauteile und Decken ca. 310 m² Mauerwerk aus Mauerziegel, D 17,5 cm bis 36,5 cm ca. 610 m² Innenputz und 150 m² Außenputz ca. 470 m² Flachdachabdichtung ca. 430 m² Estrich, teilweise im Gefälle ca. 430 m² Fliesenarbeiten Boden ca. 1100 m² Auskleidung mit Betonschutzplatten PE-HD (Trinkwasserbereich)
+Lot title [DEU]: Baumeister
+
+Lot description [DEU]:
+ca. 1425 m² Bodenstabilisierung mittels CSV-Säulen ca. 1400 m³ Bodenabtrag ca. 2100 m³ Boden liefern und einbauen ca. 800 m³ Ortbeton für Gründungen, aufgehende Bauteile und Decken ca. 310 m² Mauerwerk aus Mauerziegel, D 17,5 cm bis 36,5 cm ca. 610 m² Innenputz und 150 m² Außenputz ca. 470 m² Flachdachabdichtung ca. 430 m² Estrich, teilweise im Gefälle ca. 430 m² Fliesenarbeiten Boden ca. 1100 m² Auskleidung mit Betonschutzplatten PE-HD (Trinkwasserbereich)

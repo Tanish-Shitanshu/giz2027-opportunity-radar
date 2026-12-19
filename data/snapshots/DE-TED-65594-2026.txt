@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 65594-2026
+Notice type: cn-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Generalsanierung des Dreifachturnhallenkomplexes Fürstenstein - Baumeisterarbeiten
+Notice title [ENG]: Germany – Construction work – Generalsanierung des Dreifachturnhallenkomplexes Fürstenstein - Baumeisterarbeiten
+Procedure title [DEU]: Generalsanierung des Dreifachturnhallenkomplexes Fürstenstein - Baumeisterarbeiten
+Buyer [DEU]: Gemeinde Fürstenstein
+CPV: 45000000
+Place of performance (NUTS): DE228
+Procedure type: open
+Contract nature: works
+Total value: 1422000 EUR
+Estimated value: 1422000 EUR
+Tender deadline: 2026-03-05+01:00
+Procedure identifier: d6c70481-5058-4e46-97bb-cacb924bc88e
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau-, Beton-, Stahlbeton-, Gerüstbau, Maurer- und Abbrucharbeiten, Entwässerung
+Lot title [DEU]: Baumeister
+
+Lot description [DEU]:
+Rohbau-, Beton-, Stahlbeton-, Gerüstbau, Maurer- und Abbrucharbeiten, Entwässerung Abbrucharbeiten aller Aufbauten, wie Bodenaufbauten 2000 m² Deckenverkleidungen 2000 m² Wandverkleidungen und Prallwände Entkernung von Sanitär- und Umkleideräumen mit 175 m² Neubau eines neuen Eingangsbereiches mit ca. 55 m² Nutzfläche in Massivbauweise mit Flachdach, mit Aufzug über zwei Geschoße und Änderung der Anbindung an die Grundschule, Änderungen von Fenster- und Türöffnungen, Unterfangungen Einbau von Technikräumen 40² mit Nutzfläche Gebäudeentwässerung 280 m Die Maßnahme wird aus verschiedenen Förderprogrammen finanziert. Aus diesem Grund ist die Ausschreibung in die nachfolgenden Förderbereiche gegliedert: Los 01 - Bundesförderung (Turnhalle C) Los 02 – Städtebauförderung (Kulturzentrum, Jugendräume) Los 03 – FAG (Turnhallen A und B, Sanitärbereiche, Umkleiden) Los 04 – FAG + 15 % (Nachmittagsbetreuung) Los 05 – Übergeordneter Bereich Infolge dieser Gliederung ist es erforderlich, inhaltlich gleiche Leistungspositionen mehrfach, jeweils zugeordnet zu unterschiedlichen Förderbereichen, auszuweisen. Die ausgewiesenen Mengen sind jedoch insgesamt zu betrachten, da die Maßnahme in einem einheitlichen und zusammenhängenden Ausführungsvorgang realisiert wird. Entsprechend sind Mindermengenzuschläge nicht anzusetzen, auch wenn in einzelnen Förderbereichen geringere Mengen ausgewiesen sind, die isoliert betrachtet eine solche Zuschlagskalkulation zulassen würden. Im Titel 05 werden die allgemeinen Leistungspositionen aufgeführt, die den Förderbereichen jeweils anteilig zugeordnet werden können. Die Maßnahme wird in einem Bauabschnitt durchgeführt und im Gesamten vergeben. Die Abrechnung erfolgt jedoch nach Teillosen mit einzelnen Rechnungen pro Los.

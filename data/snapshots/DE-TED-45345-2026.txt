@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 45345-2026
+Notice type: cn-standard
+Publication date: 2026-01-21+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – KAW Northeim - Neubau Betriebshof - Mauer- und Stahlbetonarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete work – KAW Northeim - Neubau Betriebshof - Mauer- und Stahlbetonarbeiten
+Procedure title [DEU]: KAW Northeim - Neubau Betriebshof - Mauer- und Stahlbetonarbeiten
+Buyer [DEU]: Landkreis Northeim
+CPV: 45262310, 45262311, 45262520
+Place of performance (NUTS): DE918
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-23+01:00
+Procedure identifier: 83162d32-4837-4c8e-a9e3-4da0362fc02e
+Official language: DEU
+
+Procedure description [DEU]:
+Mauer- und Stahlbetonarbeiten für den Neubau Betriebshof KAW
+Lot title [DEU]: KAW Northeim - Neubau Betriebshof - Mauer- und Stahlbetonarbeiten
+
+Lot description [DEU]:
+Mauerarbeiten, Stahlbetonarbeiten, Blitzschutzanlage, Betonarbeiten, Entwässerungskanalarbeiten, Betonfertigteilgruben für das Verwaltungsgebäude, Werktstatt und Tankstelle

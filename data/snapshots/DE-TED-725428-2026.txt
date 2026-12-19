@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 725428-2026
+Notice type: cn-standard
+Publication date: 2026-10-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Rohbau Umbau BT-D; 26-137 E
+Notice title [ENG]: Germany – Construction work – LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Rohbau Umbau BT-D; 26-137 E
+Procedure title [DEU]: LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Rohbau Umbau BT-D; 26-137 E
+Buyer [DEU]: LWL - Bau- und Liegenschaftsbetrieb (LWL-BLB)
+CPV: 45000000
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-19+01:00
+Procedure identifier: e0da1461-6657-467f-8da5-a70021a4d0ba
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten im Bestand - Umbau Gebäude D
+Lot title [DEU]: LWL - Förderschule - Rhein.-Westf. Realschule , Förderschwerpunkt, Dortmund; Teilersatzneubau Rhein.- Westf. Realschule; Rohbau Umbau BT-D; 26-137 E
+
+Lot description [DEU]:
+BGF: 1.293 m2 (Bestand Gebäude D) Konstruktion: Massivbau (Stahlbeton, KS-Mauerwerk) Abbruch: Mauerwerksschneidearbeiten ca. 90 m Abbruch Mauerwerk ca. 205 m2 Abbruch Treppenhaus (Treppenläufe 6 Stk. / Podeste 3. Stk.) Wand-/Deckendurchbrüche ca. 130 Stk. (von 0,05 qm - 1,00 qm; Beton & MW) Ortbeton-Decken ca. 10 m3 Stahlträger/-stützen einbauen ca. 7,0 t Fassadendämmung ca. 115 m2 Verblendmauerwerk ca. 140 m2 Weitere Tätigkeiten/Leistungen: Baustelleneinrichtung Werk- und Montageplanung Abstützungen Bausubstanz Herstellen von Türöffnungen/Auflagertaschen Sonstige Rohbauarbeiten Witterungsschutz

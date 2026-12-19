@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 54831-2026
+Notice type: cn-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Auftrag von Schutzanstrichen – Um- und Neubau Rathaus Grefrath - Sichtbeton-Beschichtung
+Notice title [ENG]: Germany – Application work of protective coatings – Um- und Neubau Rathaus Grefrath - Sichtbeton-Beschichtung
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Sichtbeton-Beschichtung
+Buyer [DEU]: Gemeinde Grefrath
+CPV: 45442000, 45442100, 45442110, 45442120
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-23+01:00
+Procedure identifier: 577e4d6f-45d7-4971-9531-ba58952ef595
+Official language: DEU
+
+Procedure description [DEU]:
+Sichtbeton-Beschichtung
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Sichtbeton-Beschichtung
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der bauseitige Rohbau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Leistungen: - ca. 840 m² farblose, matte Beschichtung von Sichtbeton-Deckenunterseiten und -Treppenlaufunterseiten inkl. vorheriger Reinigung und Grundierung - ca. 1.055 m² farblose, matte Beschichtung von Sichtbeton-Wänden, -Treppenhauswänden sowie -Stützen inkl. vorheriger Reinigung und Grundierung

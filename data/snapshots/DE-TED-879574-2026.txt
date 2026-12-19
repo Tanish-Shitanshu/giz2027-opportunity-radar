@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 879574-2026
+Notice type: can-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – "Baggerung und Transport von Baggergut und Treibgut aus der BWaStr. Neckar für die Jahre 01/2027 bis 12/2028"
+Notice title [ENG]: Germany – Construction work for water projects – "Baggerung und Transport von Baggergut und Treibgut aus der BWaStr. Neckar für die Jahre 01/2027 bis 12/2028"
+Procedure title [DEU]: "Baggerung und Transport von Baggergut und Treibgut aus der BWaStr. Neckar für die Jahre 01/2027 bis 12/2028"
+Buyer [DEU]: Wasserstraßen- und Schifffahrtsamt Neckar
+Winner [DEU]: Hülskens Wasserbau
+CPV: 45240000
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 88470202-9884-4cca-86df-000b489dbe36
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der vorliegenden Ausschreibung ist die Nassbaggerarbeit zur Beseitigung von Ablagerungen in und auf der Bundeswasserstrasse (BWaStr) Neckar im Bereich des Wasserstraßen- und Schifffahrtsamtes (WSA) Neckar zwischen Neckar-Kilometer (N-km) 4,600 - 201,650. Die Bauleistung beinhaltet die in den Monaten 01/2027 bis 12/2028 erforderliche Beseitigung von wiederkehrenden Nassbaggergutablagerungen in den Bereichen der Schifffahrtsfahrrinne, sowie eventuell in den Oberwasserbereichen der Wehre. Auch beinhaltet die aufgeführte Bauleistung das Herstellen einer Notfahrrinne nach Angaben des Arbeitgebers (AG) und die Beseitigung von Treibgutablagerungen im Schleusen- und Wehrbereich. Es handelt sich hierbei um eine zeitlich durchgehende Maßnahme, die sich abschnitts-weise in der Bauzeit wiederholen kann, mit einer kalkulierten Nassbagger- und Treibgutmenge von 105.000 t (52.500 t/a). Beinhaltet sind darin auch die Massen aus der Herstellung der Notfahrrinnenbaggerung und die Räumung von Treibgutablagerungen, welche auf Stundenlohnbasis abgerechnet werden.
+Lot title [DEU]: "Baggerung und Transport von Baggergut und Treibgut aus der BWaStr. Neckar für die Jahre 01/2027 bis 12/2028"
+
+Lot description [DEU]:
+a) Nassbaggerarbeit zur Beseitigung von Ablagerungen in und auf der Bundeswasser-strasse (BWaStr) Neckar im Bereich des Wasserstraßen- und Schifffahrtsamtes (WSA) Neckar zwischen Neckar-Kilometer (N-km) 4,600 - 201,650. Die Bauleistung beinhaltet die in den Monaten 01/2027 bis 12/2028 erforderliche Beseitigung von wiederkehrenden Nassbaggergutablagerungen in den Bereichen der Schifffahrtsfahrrinne, sowie eventuell in den Oberwasserbereichen der Wehre. b) Herstellen einer Notfahrrinne nach Angaben des Arbeitgebers (AG) c) Beseitigung von Treibgutablagerungen im Schleusen- und Wehrbereich. Es handelt sich hierbei um eine zeitlich durchgehende Maßnahme, die sich abschnittsweise in der Bauzeit wiederholen kann, mit einer kalkulierten Nassbagger- und Treibgutmenge von 105.000 t (52.500 t/a). Beinhaltet sind darin auch die Massen aus der Herstellung der Notfahrrinnenbaggerung und die Räumung von Treibgutablagerungen, welche auf Stundenlohnbasis abgerechnet werden.

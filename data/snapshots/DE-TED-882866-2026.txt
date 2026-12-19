@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882866-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Fenster, Pfosten-Riegel Anlagen
+Notice title [ENG]: Germany – Construction work – Fenster, Pfosten-Riegel Anlagen
+Procedure title [DEU]: Fenster, Pfosten-Riegel Anlagen
+Buyer [DEU]: Evangelische Kirchengemeinde Staaken
+CPV: 45000000, 45421100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-01+01:00
+Procedure identifier: 4c283cc2-b126-4f2e-87ce-4a30e1893fb3
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung sind die Lieferung und Montage von Fenstern, Außentüren, Pfosten- Riegel-Anlagen und Lüftungsgitter, sowie von Sonnenschutzanlagen, Fensterbänken und Leibungsverkleidungen für den Neubau des Begegnungszentrum Zuversicht in Spandau.
+Lot title [DEU]: Fenster, Pfosten-Riegel Anlagen
+
+Lot description [DEU]:
+Gegenstand der Leistungsbeschreibung sind die Lieferung und Montage von Fenstern, Außentüren, Pfosten- Riegel-Anlagen und Lüftungsgitter, sowie von Sonnenschutzanlagen, Fensterbänken und Leibungsverkleidungen für den Neubau des Begegnungszentrum Zuversicht in Spandau. Fenter, aus Holz mit Außenschale aus Aluminium Pfosten-Riegel-Anlagen aus Aluminium, verglast Außentüren, Rohrrahmen aus Aluminium Sonneschutzanlagen, Raffstore, Fensterbänke, Leibungsverkleidungen aus Aluminiumblech.

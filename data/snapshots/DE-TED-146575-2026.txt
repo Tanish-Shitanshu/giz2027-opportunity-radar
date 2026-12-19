@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 146575-2026
+Notice type: cn-standard
+Publication date: 2026-03-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten PKM MKI
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten PKM MKI
+Procedure title [DEU]: Baumeisterarbeiten PKM MKI
+Buyer [DEU]: Staatliches Bauamt München 2
+CPV: 45000000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-07+02:00
+Procedure identifier: 5271a27f-ad59-406f-8839-091a8d44de80
+Official language: DEU
+
+Procedure description [DEU]:
+KUM INK Ziems1, 22019 San. Ziemssenbau (Baumschutz ca. 2 Stück) Baugelände abräumen ca. 350 m2 Oberboden abtragen ca. 350 m2 Erdaushub ca. 120 m2 Schalung Fundamente ca. 90 m2 Ortbeton Fundamente ca. 20 m3 Stahlträger ca. 90 m Stahltrapezprofil ca. 100 m2 Abbruch Estrich ca. 20 m2 Abbruch Fliesen ca. 20 m2 (Schuttcontainer 6 St.) Fundamenterder ca. 60 m Ringerder ca. 70 m
+Lot title [DEU]: Baumeisterarbeiten PKM MKI
+
+Lot description [DEU]:
+KUM INK Ziems1, 22019 San. Ziemssenbau (Baumschutz ca. 2 Stück) Baugelände abräumen ca. 350 m2 Oberboden abtragen ca. 350 m2 Erdaushub ca. 120 m2 Schalung Fundamente ca. 90 m2 Ortbeton Fundamente ca. 20 m3 Stahlträger ca. 90 m Stahltrapezprofil ca. 100 m2 Abbruch Estrich ca. 20 m2 Abbruch Fliesen ca. 20 m2 (Schuttcontainer 6 St.) Fundamenterder ca. 60 m Ringerder ca. 70 m

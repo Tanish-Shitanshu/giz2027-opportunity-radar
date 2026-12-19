@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 640485-2026
+Notice type: pin-only
+Publication date: 2026-09-17+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Eibenkamp 1 - Vorinformation Tragwerk und Gebäudehülle BIM
+Notice title [ENG]: Germany – Carpentry installation work – Eibenkamp 1 - Vorinformation Tragwerk und Gebäudehülle BIM
+Procedure title [DEU]: Eibenkamp 1 - Vorinformation Tragwerk und Gebäudehülle BIM
+Buyer [DEU]: SBH | Schulbau Hamburg
+CPV: 45422000, 45262300, 45262310, 45443000, 45421100, 45422100
+Place of performance (NUTS): DE600
+Contract nature: works
+Total value: 10844000 EUR
+Estimated value: 10844000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. Projektbeschreibung Auf dem Grundstück Eibenkamp 1, 22559 Hamburg errichtet Schulbau Hamburg für die Stadtteilschule und das Gymnasium Rissen ein gemeinsames Oberstufenhaus. Das Gebäude soll aufgrund seiner Lage am Landschaftsschutzgebet als nachhaltig innovativer Holzbau mit offenen Lernflächen, Gemeinschaftsflächen und einer Einfeld-Sporthalle realisiert werden. Das Gebäude fällt in die Gebäudeklasse 3 nach HBauO. Eine Baugenehmigung (Zustimmung) liegt vor. Die bautechnischen Nachweise zu Wärmeschutz, Schallschutz und Brandschutz werden für die Angebotsphase zur Verfügung gestellt. Der Standsicherheitsnachweis befindet sich in Prüfung. Es gelten die Anforderungen der LBBau in der Fassung von 2023. Die Planung des Gebäudes erfolgte nach der BIM-Methode. Das Baufeld ist bereits komplett geräumt, frei von Kampfmitteln und gemäß den gesetzlichen Anforderungen zum Schutz von Flora und Fauna hergerichtet. Die Gründung des Neubaus erfolgt als Flachgründung mit einer 35 cm dicken Stahlbeton-Sohlplatte und einer umlaufenden Fundamentverdickung. Das konstruktive Prinzip sieht für das Gebäude ein Holz-Skelett-Tragwerk mit aussteifenden BSP-Massivholz-Wandscheiben vor. Die Geschossdecken werden als Holzbetonverbunddecke und als BSP-Massivholzdecke, in Teilbereichen als Rippendecke ausgeführt. Dachdecken werden als weit gespannte Hohldecke über der Sporthalle und als BSP-Massivholzdecke oder Rippendecke konstruiert. Außenliegende Rettungsbalkone werden als StB-Fertigteilplatten mit Stahlstützen geplant. Auf dem extensiven Gründach soll eine PV-Anlage durch einen Drittanbieter errichtet werden. Die opaken Außenwände erhalten eine vorgehängte hinterlüftete Verkleidung aus Faserzement-Fassadenplatten mit sichtbarer Befestigung. Die Fenster werden als Holz-Alu-Elemente ausgeführt mit integrierten Außentüren auf die Rettungsbalkone und integrierten Lüftungsgittern. Außentüren an Haupt- und Nebeneingängen sind als Stahl-Rohrrahmentüren mit Glasfüllung geplant. Wesentliche Gebäudedaten: 3 Geschosse (lichte Raumhöhe 3,0m) OKFB EG +/- 0,0m, OKFB 1. OG +3,50m, OKFB 2. OG +7,0m • Grundfläche thermische Hülle ca. 34,0 x 48,5 m • Grundfläche/ Außenkanten Laubengang ca. 35,7 x 51,8 m • BGF der thermischen Hülle: ca. 3.657 m² (ohne Laubengänge) • BGF Laubengänge: ca. 725 m² • Fassadenfläche: ca. 1.765 m², davon ca. 960 m² Fenster-/ Türfläche --------------- Hier: Vorinformation für die Vergabe der Bauleistung Tragwerk und Gebäudehülle

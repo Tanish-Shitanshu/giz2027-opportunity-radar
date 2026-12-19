@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 176113-2026
+Notice type: can-standard
+Publication date: 2026-03-13+01:00
+Notice title [DEU]: Deutschland – Sanitäre Anlagen – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 4-01: Sanitärtechnik
+Notice title [ENG]: Germany – Sanitary works – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 4-01: Sanitärtechnik
+Procedure title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 4-01: Sanitärtechnik
+Buyer [DEU]: Burgenlandkreis
+Winner [DEU]: KÖSSEL Heizungsbau GmbH
+CPV: 45232460, 45332400
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 1374060.06 EUR
+Result value: 1374060.06 EUR
+Estimated value: 1317285.37 EUR
+Procedure identifier: e01fecfa-de15-4efc-a25a-84c38b0b9136
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis als Bauherr beabsichtigt die Errichtung eines neuen Schulcampus auf dem Areal „ Stadtquartier Schönburger Straße “, bestehend aus Schulgebäude und 3 - Felder - Sporthalle. Das ebenfalls auf dem Gelände geplante Zentrum für das Berufsvorbereitende Jahr ( BVJ ) ist nicht Gegenstand dieser Ausschreibung. Das Baufeld für den geplanten Campusneubau befindet sich östlich des Naumburger Zentrums im Geltungsbereich eines rechtsgültigen Bebauungsplanes ( B - Plan Nr . 62 “ Stadtquartier Schönburger Straße" ). Die ehemalige Bebauung sowie die Oberflächenbeläge wurden bereits zurückgebaut. Das Schulgrundstück selbst liegt an der südlich verlaufenden Schönburger Straße sowie an der östlich verlaufenden, im Zuge des B- Plan- Verfahrens neu geplanten und errichteten Dr. - Wilhelm- Kniest- Straße zwischen der Schönburger Straße und der Grochlitzer Straße an. Zum Campus gehört noch das Grundstück mit der Flurstücksnummer 692. Das Straßenquartier zwischen Schönburger- , Rosa-Luxemburg und Grochlitzer Straße ist gekennzeichnet durch eine weitgehend homogen wirkende Bebauung durch meist dreigeschossige Wohngebäude. Das Grundstück ist weitgehend eben und umfasst eine Fläche von 25.196m2. Die baulichen Anlagen des neuen Schulcampus werden auf drei Gebäudebereiche verteilt . In der Angebotsaufforderung sind die Gebäudeteile des Bauvorhabens wie folgt bezeichnet: Teilobjekt A Schulgebäude Das Gebäude, d as die Schulräume der Förderschule, d er Sekundarschule und Teile des BVJ beherbergt, bildet als größte Baumasse das Zentrum der Anlage und ist selbst in drei „ Gebäudekuben“ gegliedert, höhenmäßig gestaffelt zwischen zwei und vier Obergeschossen. D ie drei Baukörperbereiche sind jeweils um einen Innenhofkern gegliedert. Die Gebäude werden in Massivbauweise mit tragenden Wänden und Stützen aus Stahlbeton sowie Stahlbetondecken mit Flachdach errichtet. Die Gründung erfolgt auf Stahlbetonbodenplatten . Der mittlere Gebäudeteil ( A 1) ist unterkellert, d ie nördlichen und südlichen Gebäudeteile ( A2 und A3 ) sind nicht unterkellert. Teilobjekt B Sporthalle Die Drei -Feld-Sporthalle ist im Anschluss an das Schulgebäude nördlich angeordnet . An dem großen Hallenraum mit DIN- Maßen ( 4 5 x 2 7 m ) schließt sich an der südlichen Längsseite ein zweigeschossiger Funktionstrakt an. Die Gebäudegründung für den Sozialtrakt erfolgt als Plattengründung mit bewehrten Stahlbeton- Bodenplatten, die Halle wird mit Einzelfundamenten und Fundamentstreifen unter den Außenwänden gegründet. Die tragenden Wände, Stützen sowie die Geschossdecken im Sozialtrakt werden in Stahlbetonbauweise errichtet. Das Hallendach wird mit Leimholzbindern und einer Tragschale aus Stahltrapezblech ausgebildet. Werkstattgebäude des BVJ (Bauteil C) nicht Gegenstand dieser Ausschreibung
+Lot title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 4-01: Sanitärtechnik
+
+Lot description [DEU]:
+Schulgebäude: 1 Stück Fettabscheider NS 4 mit Hebeanlage, erdverlegt 1 Stück Fettabscheider NS 7 mit Hebeanlage, erdverlegt 3 Stück Hebeanlagen ca. 900 m Schmutzwasserleitungen, PE-Rohr DN/OD40 bis 160 ca. 600 m Regenwasserleitungen, PE-Rohr DN/OD75 bis 315 ca. 300 m Fetthaltige Schmutzwasserleitungen, Edelstahl-Rohr DN40 bis 150 3 Stück Entwässerungsrinnen aus Edelstahl, Länge je 1,0 m ca. 1500m Trinkwasserleitung, Edelstahl, gepresst AD 12mm bis AD 108 mm 1 Stück Sicherheitstrennstation für Anschluss Regenwassernutzungsanlage, 7 m3/h 20 Stück Elektro- Durchlauferhitzer 6,5 kW,11 kW,13,5 kW, 13,5 kW, 18 kW und 27 kW 1 Stück Enthärtungsanlage Förderstrom 38 m3/h, 56 Stück Waschtische, 42 Stück WC-Anlagen 24 Stück Urinale 7 Stück Ausgussbecken 2 Stück Trinkbrunnen ca. 80m Brenngasleitung, Edelstahl, gepresst AD 15mm bis AD 22 mm Sporthalle: 1 Stück Warmwasserbereitungsanlage,450kW, ca. 250 m Schmutzwasserleitungen, PE-Rohr DN/OD32 bis 160 6 Stück Entwässerungsrinnen aus Edelstahl, Länge je 3,0 m ca. 360 m Regenwasserleitungen, PE-Rohr DN/OD75 bis 315 ca. 600m Trinkwasserleitung, Edelstahl, gepresst AD 12mm bis AD 76,1 mm 1 Stück Elektro- Durchlauferhitzer 6,5 kW,11 kW,13,5 kW, 13,5 kW, 18 kW und 27 kW 19 Stück Waschtische, 13 Stück WC-Anlagen 2 Stück Urinale 2 Stück Ausgussbecken 22 Stück Duschen 1 Stück Trinkbrunnen

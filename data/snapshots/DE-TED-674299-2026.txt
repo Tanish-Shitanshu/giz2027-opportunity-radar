@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 674299-2026
+Notice type: cn-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Holzbau | VHF-Fassade
+Notice title [ENG]: Germany – Construction work – Holzbau | VHF-Fassade
+Procedure title [DEU]: Holzbau | VHF-Fassade
+Buyer [DEU]: Stadtwerke Warendorf GmbH
+CPV: 45000000, 45260000, 45261100, 45422000, 45422100
+Place of performance (NUTS): DEA38
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-30+01:00
+Procedure identifier: d3926ee2-96d2-424a-a563-e2fbafa6d681
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Heizwerkes - EmsWerk - mit Speicher für Flusswasser-Wärmepumpen an der Ems. Gewerk: Holzbau und VHF-Fassade
+Lot title [DEU]: Holzbau | VHF-Fassade
+
+Lot description [DEU]:
+Baustelleneinrichtung Prüffähiger statischer Nachweis Holzfassade Werkstatt-/Abbundpläne Baudokumentation ca. 1000 m² Auffangnetz Holzkonstruktion Dach 17 Stk Dachbinder BSH GL28h 220*480*13.800mm 10 Stk Dachbinder BSH GL28h 200*440*7.800mm 9 m³ KVH NSi C24 600 m Abbinden und Aufstellen Dachkonstruktion 18 Stk Wandverband zur Aussteifung/Gabellagerung HT 4 Stk X-Stabanker M16 170 kg Stahlbauteile geschweißt für Anschlüsse/Verankerungen 100 Stk Bolzenverbindungen 200 Stk Bolzenanker FAZ II 760 Stk Kleineisenteile (Balkenschuhe, Winkelverbinder u.ä) Trapezblechdach 730 m2 Dachfläche Stahltrapezprofil 50/250 Positivlage tn=1,25mm 400 m2 Dachfläche Stahltrapezprofil 85/280 Positivlage tn=1,50mm 200 m statischer Randwinkel 615mm 1-K 64 m Profilfüller Mineralwolle >1000° 64 m Zahnbleche VHF-Fassadenbekleidung 18 m³ KVH C24 Holz-UK Dämmebene 2.960 m Abbinden und Aufstellen Holz-UK 1.090 m² Diffusionsoffene Fassadenbahn 460 m Anschlüsse Fassadenbahn 1.090 m2 Einblasdämmung Mineralwolle WLG035, 120mm ca. 1200 Stk Schraubanker 10-120mm ca. 200 Stk Bolzenanker FAZ II 700 Stk Kleineisenteile 30 m2 CT-Schalung in Kleinflächen (Sockelbereich) 120 m Sockelbekleidung Faserzement auf Alu-UK 940 m Holz-UK 30/50 mm 1.100 m Holz-UK 60/60 mm 550 m horizontale Traglattung 30/50 mm 800 m horizontale Traglattung 40/60 mm 300 m Alu-Lüftungsprofile 660 m² vertikale Lärchenholzschalung 80-140*24 mm (verschiedene Brettbreiten) 430 m2 vertikale Lärchenholzschalung 80*24 mm 1090 m2 silikatische Vergrauungslasur, 1. Auftrag 1090 m² 2. Lasurauftrag, Zulage 110 m Titanzink-Abdeckungen/Tropfbleche/Leibungsbleche, Abw. bis 300mm, 3K 7 Stk Wetterschutzgitter (bauseitiger Anschluss Lüftungsleitungen)

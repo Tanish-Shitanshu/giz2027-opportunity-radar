@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 852325-2025
+Notice type: can-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 31000 Baumeisterarbeiten inkl. Abbrucharbeiten mit Schadstoffsanierung sowie Gerüstarbeiten
+Notice title [ENG]: Germany – Construction work – Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 31000 Baumeisterarbeiten inkl. Abbrucharbeiten mit Schadstoffsanierung sowie Gerüstarbeiten
+Procedure title [DEU]: Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 31000 Baumeisterarbeiten inkl. Abbrucharbeiten mit Schadstoffsanierung sowie Gerüstarbeiten
+Buyer [DEU]: Gemeinde Reit im Winkl
+Winner [DEU]: Mayer Hoch- und Tiefbau GmbH
+CPV: 45000000, 45111000, 45210000, 45111100, 45262100, 45262660, 45262300, 45262500, 45113000
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Total value: 1097521 EUR
+Result value: 1097521 EUR
+Estimated value: 1100000 EUR
+Procedure identifier: c60a50ee-9dd7-419f-ba03-d327dfbde09b
+Official language: DEU
+
+Procedure description [DEU]:
+Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 31000 Baumeisterarbeiten inkl. Abbrucharbeiten mit Schadstoffsanierung sowie Gerüstarbeiten -- Kernmengen: Altbau - Kran, L=40m: 1 Stück - Abbrucharbeiten inkl. Schadstoffsanierung - Stb-Wände 90 m² - Außenwände MW 40-60cm: 122 m² - Balkonplatte/konstruktion Holz 73 m² - Podeste/Fundamente 11 m³ - Holzschalung Fassade 230 m² - Fenster 91 Stück - Wandfliesen 380 m² - Bodenfliesen 240 m² - Bodenbelag und Bodenaufbau 930 m² - Estrich 1200 m² - Innenputz Wand 1310 m² - Innenwände (versch. Wanddicken) 730m² - Zwischensparrendämmung Mineralwolle 420 m² - Decken-Beplankung 300m² - Außenfensteröffnungen versetzen (verschiedene) 7 Stk - Außenmauerwerk 36,5cm: 90 m² - Stahlträger (verschiedene) 203 lfm - Innentüröffnung in Bestandswand (verschiedene): 28 Stk - Innenwandöffnung ausmauern (verschiedene): 165 m² - KS-Innenwand Aufzug 24cm: 100 m² - Stb-Decke 25cm: 110m² - Außenwandabdichtung: 100m² - Fassaden-Metallgerüst 1150m² Neubau - Ortbeton Bodenplatte 35cm WU: 690 m² - Ortbeton Außenwände 24cm WU: 260 m² - Ortbeton Innenwände 24cm WU: 115m² - Innen-Deckenplatte 24cm: 300 m² - Betonstabstahl B5000B: 48 t - Betonmattenstahl B500B: 8 t - Ringerder als Flachbandstahl V4A 30 x 3,5 mm: 480 m - Außenmauerwerk d=42,5cm: 40 m² - Innenmauerwerk d=24cm: 115m² - Fassaden-Metallgerüst 980m²
+Lot title [DEU]: Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 31000 Baumeisterarbeiten inkl. Abbrucharbeiten mit Schadstoffsanierung sowie Gerüstarbeiten
+
+Lot description [DEU]:
+Generationenbrücke in Reit im Winkl - Nutzungsänderung zu einer 4-Gruppigen Kindertagesstätte und Einbau von 6-9 Wohneinheiten für Senioren mit einem Begegnungsort -- 31000 Baumeisterarbeiten inkl. Abbrucharbeiten mit Schadstoffsanierung sowie Gerüstarbeiten -- Kernmengen: Altbau - Kran, L=40m: 1 Stück - Abbrucharbeiten inkl. Schadstoffsanierung - Stb-Wände 90 m² - Außenwände MW 40-60cm: 122 m² - Balkonplatte/konstruktion Holz 73 m² - Podeste/Fundamente 11 m³ - Holzschalung Fassade 230 m² - Fenster 91 Stück - Wandfliesen 380 m² - Bodenfliesen 240 m² - Bodenbelag und Bodenaufbau 930 m² - Estrich 1200 m² - Innenputz Wand 1310 m² - Innenwände (versch. Wanddicken) 730m² - Zwischensparrendämmung Mineralwolle 420 m² - Decken-Beplankung 300m² - Außenfensteröffnungen versetzen (verschiedene) 7 Stk - Außenmauerwerk 36,5cm: 90 m² - Stahlträger (verschiedene) 203 lfm - Innentüröffnung in Bestandswand (verschiedene): 28 Stk - Innenwandöffnung ausmauern (verschiedene): 165 m² - KS-Innenwand Aufzug 24cm: 100 m² - Stb-Decke 25cm: 110m² - Außenwandabdichtung: 100m² - Fassaden-Metallgerüst 1150m² Neubau - Ortbeton Bodenplatte 35cm WU: 690 m² - Ortbeton Außenwände 24cm WU: 260 m² - Ortbeton Innenwände 24cm WU: 115m² - Innen-Deckenplatte 24cm: 300 m² - Betonstabstahl B5000B: 48 t - Betonmattenstahl B500B: 8 t - Ringerder als Flachbandstahl V4A 30 x 3,5 mm: 480 m - Außenmauerwerk d=42,5cm: 40 m² - Innenmauerwerk d=24cm: 115m² - Fassaden-Metallgerüst 980m²

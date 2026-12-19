@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 395584-2026
+Notice type: cn-standard
+Publication date: 2026-06-10+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – UBA1-Straßen- u. Tiefbau/ Instandsetzung BW (FL01)
+Notice title [ENG]: Germany – Construction work – UBA1-Straßen- u. Tiefbau/ Instandsetzung BW (FL01)
+Procedure title [DEU]: UBA1-Straßen- u. Tiefbau/ Instandsetzung BW (FL01)
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45233124, 45233251, 45231100, 45221100, 45233290
+Place of performance (NUTS): DEA1B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-15+02:00
+Procedure identifier: b19a1969-eb6c-4e37-aa37-647c5033e719
+Official language: DEU
+
+Procedure description [DEU]:
+A57, Bundesgrenze NL/D - AS Goch, grundhafte Erneuerung, UBA1-Straßen- u. Tiefbau/ Instandsetzung BW (FL01)
+Lot title [DEU]: UBA1-Straßen- u. Tiefbau/ Instandsetzung BW (FL01)
+
+Lot description [DEU]:
+ca. 23.000 m3 Erdarbeiten ca. 38.360 m² Bankette zurückbauen ca. 2.000 m Rohrleitungen DN 300 ca. 1.000 m Rohrleitungen DN 400 ca. 125.000 m2 Rückbau Betonfahrbahn ca. 126.000 m2 Tragschicht mit hydraulischem Bindemittel (Verfestigung) herstellen ca. 122.000 m2 Asphalttragschicht aus AC 32 T S ca. 121.000 m2 Asphaltbinderschicht aus SMA 16 B S ca. 118.000 m2 Asphaltdeckschicht aus SMA 8 LA ca. 4.500 m2 Asphaltdeckschicht aus SMA 8 S ca. 38.360 m² Bankette aus Naturgestein 0/32 ca. 2.245 m Bord-Rinnenanlage, monolithischer Ortbeton-Gleitschalungsbauweise (z.T. als Pendelrinne) 6 St Einleitstellen inkl. Sedimantationsanlagen ca. 11.000 m Wildschutzzaun Sanierungsarbeiten an drei Bauwerken

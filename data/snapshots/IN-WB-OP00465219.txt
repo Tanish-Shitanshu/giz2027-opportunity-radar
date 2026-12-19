@@ -1,0 +1,61 @@
+Source: World Bank procurement notices
+Notice: OP00465219
+Notice type: Invitation for Bids
+Notice date: 27-Aug-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: IN-DRINKING WATER-554229-CW-RFQ
+Bid description: UJN - Construction of Protection work for Damage retaining wall and Boundary wall near MPS (towards River side) of 3 MLD STP Bajawala (Kaulagarh) Dehradun
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-09-17T00:00:00Z
+Contact organization: CERC-Drinking Water
+
+Notice text:
+NOTICE INVITING QUOTATION
+The Government of India has received financing from the World Bank towards the cost of the U-PREPARE and intends to apply part of the proceeds for following packages of works. On behalf of Programme Manager, PIU DDWS, The Superintending Engineer, Construction Circle, Uttarakhand Peyjal Nigam, Dehradun invites e-quotation for the following works. Quotation documents in English will be available on website https://uktenders.gov.in from dated 27.08.2026, 17.00 hours to 17.09.2026, 15.00 hours and may be downloaded by interested eligible bidders from the website. Quotation must be submitted online on the above mentioned website.
+S. No
+Ref. Package No.
+Name of Package
+Quotation Security
+(Rs. in Lakhs)
+Cost of Document (Rs.) Incl. GST
+Completion Period
+1
+IN-DRINKING WATER-554219-CW-RFQ/UJN
+Repair & Restoritaion of damage Haldwari Water Supply Scheme  due to Natural Calamity (Deviya Aapda in year 2025-26) in Block Raipur Distt. Dehradun.
+2.00
+4000.00 + 18% GST
+9 Months
+2
+IN-DRINKING WATER-554220-CW-RFQ/UJN
+Repair & Restoritaion of damage 08 Water Supply Scheme  due to Deviya Aapda in year 2025-26 in Block Sahaspur & Doiwala  Distt. Dehradun.
+2.80
+4000.00 + 18% GST
+9 Months
+3
+IN-DRINKING WATER-554225-CW-RFQ / UJN
+Repaing and Cleaning of Damaged & Chocked Sewer Line in Rispana River from Rispana Bridge (near vidhan sabha) to Rajeev Nagar Bridge Dehradun (M.H. No 3 to 13) (Phase-2)
+1.90
+4000.00 + 18% GST
+6 Months
+4
+IN-DRINKING WATER-554227-CW-RFQ / UJN
+Repaing and Cleaning of Damaged & Chocked Sewer Line in Rispana River from Balbeer Road Bridge to Chuna Bhatta Bridge, Dehradun (M.H. No 44 to 60) (Phase-2)
+1.65
+4000.00 + 18% GST
+6 Months
+5
+IN-DRINKING WATER-554228-CW-RFQ / UJN
+Repaing and Cleaning of Damaged & Chocked Sewer Line in Rispana River from Chuna Bhatta Bridge to Mayur Vihar Bridge Dehradun (M.H. No 83- 95) (Phase-2)
+0.80
+2500.00 + 18% GST
+6 Months
+6
+IN-DRINKING WATER-554229-CW-RFQ / UJN
+Construction of Protection work for Damage retaining wall and Boundary wall near MPS (towards River side) of 3 MLD STP Bajawala (Kaulagarh) Dehradun
+1.50
+4000.00 + 18% GST
+6 Months
+Note:-1. The corrigendum for the above packages will be uploaded on website www.uktenders.gov.in.
+2. For any clarification or information, bidders may contact on Email id [REDACTED].  .

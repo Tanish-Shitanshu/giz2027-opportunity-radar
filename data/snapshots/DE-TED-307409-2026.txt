@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 307409-2026
+Notice type: can-standard
+Publication date: 2026-05-05+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – A 09-25 WeA Heilbronn - Rohbau
+Notice title [ENG]: Germany – Structural shell work – A 09-25 WeA Heilbronn - Rohbau
+Procedure title [DEU]: A 09-25 WeA Heilbronn - Rohbau
+Buyer [DEU]: Albtal-Verkehrs-Gesellschaft mbH
+Winner [DEU]: Stauch Bau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE117
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 38162751-dbc5-4882-806f-26a9de79d2fc
+Official language: DEU
+
+Procedure description [DEU]:
+VE310 Rohbauarbeiten, inkl. Spezialtiefbau
+Lot title [DEU]: A 09-25 WeA Heilbronn - Rohbau
+
+Lot description [DEU]:
+Aushub z.T. kontaminierter Boden incl. Entsorgung ca. 3.500 m³ Betonbohrpfähle Durchmesser ca. 90 cm, Längen bis 18 m ca. 60 Stück Bodenplatte gegen Erdreich d = 35 cm ca. 1.000 m² / 350 m³ Geschossdeckenplatten d = 25 - 32 cm ca. 2.200 m² / 650 m³ Stahlbetonwände d = 20 - 30 cm ca. 2.600 m² / 520 m³ Fertigteil-Treppenläufe 18 Stufen 4 Stück Ortbeton-Treppenläufe 8 Stufen 2 Stück Stahlbetonstützen 25/25 cm bis 35/45 cm, Länge bis 5,80 m ca. 150 m / 20 m³ dazu Grundleitungen, Einlegearbeiten Elt. etc.

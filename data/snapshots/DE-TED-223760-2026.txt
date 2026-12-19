@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 223760-2026
+Notice type: cn-standard
+Publication date: 2026-04-01+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Diakoniewerk Wilhelmshof e.V.
+CPV: 45210000
+Place of performance (NUTS): DEE0D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-04+02:00
+Procedure identifier: 019d3eef-51aa-401e-99e7-2da4e48ce5c8
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+550 m Grundleitungen, 120 m³ Bodenaushub, 2.300 m² Sauberkeitsschicht, 2.300 m² Stahlbetonbodenplatte, 2.500 m² Filigrandeckenelemente, 450 m³ Ortbeton, 80 t Betonmattenstahl, 10 t Betonstabstahl, 1.200 m² Außenmauerwerk, 340 m³ Giebelmauerwerk, 1.900 m² Innenwände KS-Mauerwerk, 2.200 m² Abdichtung Bodenplatte, 360 m² Abdichtung Außenwand

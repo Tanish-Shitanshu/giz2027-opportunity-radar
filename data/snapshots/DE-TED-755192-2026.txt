@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 755192-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau CKU 2030 - TP 01 - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau CKU 2030 - TP 01 - Rohbauarbeiten
+Procedure title [DEU]: Neubau CKU 2030 - TP 01 - Rohbauarbeiten
+Buyer [DEU]: Christliches Klinikum Unna gGmbH
+CPV: 45223220
+Place of performance (NUTS): DEA5C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-01+01:00
+Procedure identifier: 46626aeb-5fe5-4434-b140-3e792ebaa530
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau CKU 2030 - TP 01 - Rohbauarbeiten
+
+Lot description [DEU]:
+- Grundleitungen ca. 500 m - Stb-Bodenplatten: ca. 3.500 m3 - Stb-Wände (WU). ca. 450 m3 - Stb-Aussenwände ca. 1.000 m3 - Stb-Decken ca. 9.500 m3 - Stb-Treppenläufe (Fertigteile + Ortbeton): ca. 35 Stück - Bewehrungsstahl ca. 2.000 Tonnen

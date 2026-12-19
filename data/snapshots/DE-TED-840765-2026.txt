@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 840765-2026
+Notice type: can-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BMP Ersatzneubau Brücke BW 2 Lochhausen
+Notice title [ENG]: Germany – Construction work – BMP Ersatzneubau Brücke BW 2 Lochhausen
+Procedure title [DEU]: BMP Ersatzneubau Brücke BW 2 Lochhausen
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südbayern
+Winner [DEU]: Xaver Lutzenberger GmbH & Co. KG
+CPV: 45000000, 45233100, 45233110, 45233130, 45221100, 45221111
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Procedure identifier: 07f1c903-3bd9-41ab-9dfb-8f09524f85fe
+Official language: DEU
+
+Procedure description [DEU]:
+Brücke A 8 West über GVS Lochhausen-Obermenzing
+Lot title [DEU]: BMP Ersatzneubau Brücke BW 2 Lochhausen
+
+Lot description [DEU]:
+Ersatzneubau Brück BW 2 Unterführung Lochhauser Straße auf der A 8 West Verbauarbeiten Abbrucharbeiten Ersatzneubau Stahlbeton Ausstattung Brückenbauwerk

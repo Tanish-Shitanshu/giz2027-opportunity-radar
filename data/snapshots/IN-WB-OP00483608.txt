@@ -1,0 +1,21 @@
+Source: World Bank procurement notices
+Notice: OP00483608
+Notice type: Invitation for Bids
+Notice date: 25-Nov-2026
+Country: India
+Project: P170590 - West Bengal Electricity Distribution Grid Modernization Project
+Bid reference: IN-WBSEDCL-583908-CW-RFB
+Bid description: Design, Development, Deployment, Operation, and Maintenance of E-Mobility Portal and App (EV charging) for the State of West Bengal
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-12-21T00:00:00Z
+Contact organization: West Bengal State Electricity Distribution Company Limited
+
+Notice text:
+E-Tender Notice No.:
+WBSEDCL/Project-III/EVCS/App/01 dated 20.11.2026.
+National Open Competitive Procurement
+(Two envelope Bidding Process with e-Procurement)
+The Chief Engineer, Project-III Department, WBSEDCL, Vidyut Bhavan (2nd Floor, ‘C’ Block), Salt Lake, Kolkata-700091 invites e-tender vide:
+NIT No: WBSEDCL/Project-III/EVCS/App/01 dated 20.11.2026 for selection of agency for the work of “Design, Development, Deployment, Operation, and Maintenance of E-Mobility Portal and App (EV charging) for the State of West Bengal.”
+The pre-bid meeting date is on 02.12.2026 at 11.30 am. The period of download of bid document online is from 05:00 p.m. of 23.11.2026 to 21.12.2026 at 02:00 p.m. Other details of tenders are available in the websites www.wbtenders.gov.in & www.wbsedcl.in.

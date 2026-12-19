@@ -1,0 +1,20 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 403730-2026
+Notice type: cn-standard
+Publication date: 2026-06-12+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Beschichtung Trinkwasserspeicher HB6
+Notice title [ENG]: Germany – Painting work – Beschichtung Trinkwasserspeicher HB6
+Procedure title [DEU]: Beschichtung Trinkwasserspeicher HB6
+Buyer [DEU]: Stadtwerke Düsseldorf AG
+CPV: 45442100, 45442200, 44113330
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 88553351-1516-44ae-88c5-a8c24b8baaf1
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadtwerke Düsseldorf betreiben im Stadtteil Gerresheim die Trinkwasserversorgungsanlage "Auf der Hardt". Zur Sicherstellung des erforderlichen Speichervolumens wurde ein neuer Trinkwasserbehälter in Stahlbetonbauweise errichtet. Gegenstand der Ausschreibung sind Beschichtungsarbeiten in der Wasserkammer.
+Lot title [DEU]: Beschichtung Trinkwasserspeicher HB6
+
+Lot description [DEU]:
+Zum Zeitpunkt der EU-weiten Bekanntmachung liegen dem Auftraggeber noch nicht die erforderlichen Gremienbeschlüsse vor. Das Vergabeverfahren erfolgt daher unter Vorbehalt, dass die erforderlichen Gremienbeschlüsse erteilt werden. Allgemeinde Hinweise Die Stadtwerke Düsseldorf betreiben im Stadtteil Gerresheim die zentrale Trinkwasserversorgungsanlage "Auf der Hardt". Auf dem Grundstück befinden sich 5 Wasserbehälter von deren sich auf Grund des alters und Bauzustandes nur noch die beiden Behälter 4 und 5 in Betrieb befinden. Um den, für die Wasserversorgung erforderlichen Speicherraum zur Verfügung zu stellen ist jedoch ein Neubau erforderlich. Der Neubau ist als rechteckiges Stahlbetonbauwerk mit einer Wasserkammer und vorgebauten Betriebsgebäude, in dem die technischen Einrichtungen untergebracht sind, errichtet. Für sämtliche Bauarbeiten sind verschiedene gesetzliche Randbedingungen zu beachten. Es ist vorgesehen die gesamten Innenflächen der Wasserklammer mit einer rein mineralischen, wasserdruckhaltenden Innenbeschichtung (Typ 1 nach DVGW W300-5) zu versehen. Die Vorbereitung der Betonoberflächen, die Beschichtung sowie die Nachbehandlung erfolgen gemäß den Technischen Regeln für die Instandhaltung von Betonbauwerken (DAfStb). Die Maßnahmen umfassen insbesondere die systematische Untergrundvorbereitung, die Sicherstellung der erforderlichen Haftzugfestigkeit, die kontrollierte Applikation der Schichten sowie die dokumentierte Nachbehandlung. Das sind die Bodenfläche, sämtliche Wandflächen, Stützen sowie die Deckenuntersicht. Die Bauteile bestehen aus wasserundurchlässigem Beton (bis 70N/mm2), in Schalung mit geordneten Stößen, ohne besondere Anforderungen hergestellt. Bei der Herstellung sind speziell in der Wasserkammer höchste qualitative und hygienische Anforderungen einzuhalten.

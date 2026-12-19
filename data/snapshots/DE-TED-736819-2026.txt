@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 736819-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45324000, 45421146
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: 99ec33d6-2b7b-401a-a0c9-6ced7ec88438
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil-(Wände/ Decken) und Mauerwerkskonstruktion konzipiert. Die Geschossdecken werden als Flachdecken inklusive Unterzügen als Ortbeton in Stahlbeton gem. statischen Anforderungen ausgebildet mit unterschiedlichen Dicken, gemäß Statik. Die Deckenbekleidung wird unter Berücksichtigung der baulichen Besonderheiten eines Maßregelvollzuges aus Zementbauplatten erstellt. Sie erfolgt auf der geschlossenen Station nur in den Fluren und in den Patientenzimmern nur im Bereich der Nasszellen; die übrigen Sichtbetonflächen der Decken erhalten eine Lasur. In den Fluren kommen aufgrund der Revisionierbarkeit Akustik-Langfeld Kassettendecken zum Einsatz, d.h. robustes Metall-Deckensystem mit glattem Randfries. In den Räumen für Personal sowie u.a. in den Abstell-, Lager-, und Hauswirtschaftsräumen werden Unterdecken aus Gipsplatten vorgesehen. In den Bereichen mit höheren Personenaufkommen wie Aufenthalts- und Gruppenräumen sind Akustik- Plattendecken mit Gipslochplatten geplant.
+Lot title [DEU]: Trockenbauarbeiten
+
+Lot description [DEU]:
+VWR43-300-08 Trockenbauarbeiten 29 m² Schachtwand 6 Stk. Revisionstür 2-flüglig 152 m² Unterdecke Gipsplatte 424 m² Unterdecke Gipslochplatte 76 Stk. Revisionsklappe mit GK-Einlage 124 m² Unterdecke Zementbauplatte 2-lagig 28 Stk. Revisionsklappe mit Zementbaupl.-Einlage 416 m Randfries Zementbaupl. 2-lagig glatt 361 m² Metall-Langfelddecke als Sicherheitsdecke

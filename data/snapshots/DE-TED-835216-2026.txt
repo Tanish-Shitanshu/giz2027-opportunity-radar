@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 835216-2026
+Notice type: cn-standard
+Publication date: 2026-12-01+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bundespräsidialamt - Gesamtmaßnahme Ertüchtigung der baulichen Anlagen - Spezialtiefbau, Los 1 und Unterfangungen, Los 2 - Vergabe 2515/2026
+Notice title [ENG]: Germany – Construction work – Bundespräsidialamt - Gesamtmaßnahme Ertüchtigung der baulichen Anlagen - Spezialtiefbau, Los 1 und Unterfangungen, Los 2 - Vergabe 2515/2026
+Procedure title [DEU]: Bundespräsidialamt - Gesamtmaßnahme Ertüchtigung der baulichen Anlagen - Spezialtiefbau, Los 1 und Unterfangungen, Los 2 - Vergabe 2515/2026
+Buyer [DEU]: Bundesrepublik Deutschland diese vertreten durch das Bundesamt für Bauwesen und Raumordnung
+CPV: 45000000, 45262212, 45262213, 45112400
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-15+01:00
+Procedure identifier: 33c72518-5550-4e8e-88d6-5b9fe502ab25
+Official language: DEU
+
+Procedure description [DEU]:
+Bundespräsidialamt - Gesamtmaßnahme Ertüchtigung der baulichen Anlagen, Spreeweg 1, 10557 Berlin Spezialtiefbau KKE 308B - Los 1 / Unterfangungen KKE 310C - Los 2 - DIN 18 299 Bitte beachten Sie, dass Ihnen die Vergabeunterlagen erst nach Einreichung der unterzeichneten Verschwiegenheitserklärung zur Verfügung stehen. Es sind 2 Lose ausgeschrieben. Angebote sind möglich für ein oder mehrere Lose. Kopplungsangebote (Los 1, Los 2) sind zulässig. Die Lose können einzeln oder gemeinsam vergeben werden. Es wird das wirtschaftlichste Los bzw. die wirtschaftlichste Los-Kombination beauftragt.
+Lot title [DEU]: Bundespräsidialamt - Gesamtmaßnahme Ertüchtigung der baulichen Anlagen - Spezialtiefbau, Los 1 - Vergabe 2515/2026
+Lot title [DEU]: Bundespräsidialamt - Gesamtmaßnahme Ertüchtigung der baulichen Anlagen - Unterfangungen, Los 2 - Vergabe 2515/2026
+
+Lot description [DEU]:
+Bitte beachten Sie, dass Ihnen die Vergabeunterlagen erst nach Einreichung der unterzeichneten Verschwiegenheitserklärung zur Verfügung stehen. Es sind 2 Lose ausgeschrieben. Angebote sind möglich für ein oder mehrere Lose. Kopplungsangebote (Los 1, Los 2) sind zulässig. Die Lose können einzeln oder gemeinsam vergeben werden. Es wird das wirtschaftlichste Los bzw. die wirtschaftlichste Los-Kombination beauftragt. Los 1: KKE 308B Spezialtiefbau Folgende Leistungen sind Bestandteil des Vergabepaketes • Spezialtiefbauarbeiten, Schlitzwandherstellung, Düsenstrahlarbeiten • Tiefbauarbeiten, Erdbauarbeiten und Entsorgung • Abbrucharbeiten • Wasserhaltung Die oben genannten Leistungen beinhalten unter anderem: • Herstellung von ca. 14.000 m3 Ortbetonschlitzwänden • Herstellung von ca. 1.300 m3 Dichtwänden • Herstellung von ca. 6.400 m2 tiefliegender Düsenstrahlsohle • Herstellung von ca. 500 Verpressankern • Herstellung von ca. 380 Mikropfähle zur Auftriebssicherung des Neubaus • Herstellung und teilweiser Rückbau von ca. 320 m3 Stahlbetonholmen • Ein- und teilweiser Rückbau von ca. 225 t Steifen und Gurtung als Verbauaussteifung • Herstellung der Bauwasserhaltung mit Restwasserhaltung • ca. 63.000 m3 Bodenaushub lösen und entsorgen • Rückbau und Entsorgung von unterirdischen Bauteilen sowie Bestandsleitungen im Erdreich im Zuge des Bodenaushubes Termine: Ausführungsbeginn: Februar 2027 Ende der Leistungserbringung (ohne Wasserhaltung): Januar 2029 Ende der Wasserhaltung: Juni 2030 Verbindliche Einzelfristen
+
+Lot description [DEU]:
+Bitte beachten Sie, dass Ihnen die Vergabeunterlagen erst nach Einreichung der unterzeichneten Verschwiegenheitserklärung zur Verfügung stehen. Es sind 2 Lose ausgeschrieben. Angebote sind möglich für ein oder mehrere Lose. Kopplungsangebote (Los 1, Los 2) sind zulässig. Die Lose können einzeln oder gemeinsam vergeben werden. Es wird das wirtschaftlichste Los bzw. die wirtschaftlichste Los-Kombination beauftragt. Los 2: KKE 310C Unterfangungen Menge und Umfang der Hauptmaßnahmen Abbrucharbeiten: - Abbrucharbeiten o tragendes Mauerwerk, ca. 15 m3 o Stahlbetondecke, ca. 51 m2 o Bestandsfundamente aus Feldstein und Beton, ca. 144 m3 o inkl. Abfallentsorgung - Erdbauarbeiten: o Baugrube/Verbau und Arbeitsräume herstellen ca. 140 m3 o Inkl. Wiederverfüllen und verdichten - HDI-Arbeiten: o Düsenstrahlkörper als Unterfangungen und Dichtsohle, ca. 4.600 m3 o Inkl. Durchbohren durch Stahlbeton, Beton, Fels und schwarzer Wanne - Schleierinjektion o Voruntersuchungen, o Bohrlöcher in Böden und Wänden anlegen, ca. 3.500 St. o Setzen von Injektionspacker, ca. 3.400St. o Schleierinjektionen an Böden und Wänden, ca. 200 m2 - Kampfmitteltechnische Baubegleitung o Baubegleitend inkl. Sondierungen o Ergebnisberichte - Wasserhaltung in zwei Trögen o Grundwasserabsenkung, Beobachtungsrohre, Überwachung, Absetzbecken vorhalten, Pumpversuche - Rohbauarbeiten o Mauerwerksarbeiten,  Innenwände, ca. 83m2  Türöffnungen ausmauern, ca. 65m2 o Fundamente und Abfangbalken  Stahlbeton-Abfangbalken, 2 Stück, H 100cm, Länge ca. 15m  Bodenplatte wiederherstellen, unbewehrt, ca. 13m2  Fundamente, unbewehrt, ca. 155m3 Termine: Ausführungsbeginn: 03/2027 Ausführungsende: 01/2028 Verbindliche Einzelfristen

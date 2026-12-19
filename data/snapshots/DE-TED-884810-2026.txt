@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884810-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – A92 Archäologie inkl. Geräteleistung
+Notice title [ENG]: Germany – Motorway construction works – A92 Archäologie inkl. Geräteleistung
+Procedure title [DEU]: A92 Archäologie inkl. Geräteleistung
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südbayern
+CPV: 45233110
+Place of performance (NUTS): DE21H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: 0bad377e-198b-434e-bae5-58cefbeded37
+Official language: DEU
+
+Procedure description [DEU]:
+A92, AD Feldmoching-AK Neufahrn3001, A92 Archäologie inkl. Geräteleistung
+Lot title [DEU]: A92 Archäologie inkl. Geräteleistung
+
+Lot description [DEU]:
+A92 Archäologie inkl. Geräteleistung

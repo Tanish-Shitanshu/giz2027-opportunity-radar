@@ -1,0 +1,29 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 192544-2026
+Notice type: can-standard
+Publication date: 2026-03-19+01:00
+Notice title [DEU]: Deutschland – Oberbauarbeiten für Parkanlagen – Tiefbauleistungen und didaktische Stationen für 5. Bauabschnitt des Projektes "Weiterentwicklung der touristischen Infrastruktur in Rurberg"
+Notice title [ENG]: Germany – Flatwork for parks – Tiefbauleistungen und didaktische Stationen für 5. Bauabschnitt des Projektes "Weiterentwicklung der touristischen Infrastruktur in Rurberg"
+Procedure title [DEU]: Tiefbauleistungen und didaktische Stationen für 5. Bauabschnitt des Projektes "Weiterentwicklung der touristischen Infrastruktur in Rurberg"
+Buyer [DEU]: Gemeinde Simmerath - Der Bürgermeister
+Winner [DEU]: BS-Bauserv, Harald Schröder
+Winner [DEU]: hochkant GmbH
+CPV: 45236250, 43325000, 03120000, 45233225
+Place of performance (NUTS): DEA2D
+Procedure type: open
+Contract nature: works
+Total value: 1500000 EUR
+Result value: 1500000 EUR
+Procedure identifier: 741d78f4-0cac-4579-b6d2-6714921e2b23
+Official language: DEU
+
+Procedure description [DEU]:
+Im vorliegenden Verfahren wurden die Arbeiten für den 5. Bauabschnitt des Projektes "Weiterentwicklung der touristischen Infrastruktur in Rurberg" vergeben.
+Lot title [DEU]: Tief- und Stahlbauleistungen
+Lot title [DEU]: Didaktikstationen
+
+Lot description [DEU]:
+Die Tiefbauleistungen umfassen insbesondere folgende Hauptgewerke: 835 m3 Bodenaushub für Wegeflächen und sonstige Baugruben 85 St Tiefengründung Laufsteg mit Schraubpfählen 48 m3 Stahlbeton in Ortbetonbauweise 31 St Einzelfundamente aus Stahlbeton, versch. Abmessungen 7 St Baumstamm als Fertigteil 2000 m2 Fußweg mit Asphaltbefestigung 305 m2 Laufsteg aus Stahlrahmenkonstruktion mit Gitterrosten 2 St Stahlbrücken, L = 11,00 m bzw. 5,30 m 20 m Stahlband/Balanciersteg 130 m2 wassergebundene Decke 190 m2 Fallschutzfläche aus Hackschnitzel 9 St Baumpflanzunge
+
+Lot description [DEU]:
+Das Los 2 beinhaltet die Herstellung, Lieferung und Montage folgender Elemente: Reisighaufen Kletternetz Kletterstämme Trampoline Holzpolter

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 585527-2026
+Notice type: cn-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – GGJR Ganztagsgymnasium Johannes Rau, Siegesstraße 134 - Rohbauarbeiten für Neubau und Bestandsgebäude EW1 und EW2
+Notice title [ENG]: Germany – Structural shell work – GGJR Ganztagsgymnasium Johannes Rau, Siegesstraße 134 - Rohbauarbeiten für Neubau und Bestandsgebäude EW1 und EW2
+Procedure title [DEU]: GGJR Ganztagsgymnasium Johannes Rau, Siegesstraße 134 - Rohbauarbeiten für Neubau und Bestandsgebäude EW1 und EW2
+Buyer [DEU]: Stadt Wuppertal
+CPV: 45223220, 45223500, 45262300, 45262310, 45262311, 45262330, 45232452, 45262520, 45261420, 45262212, 45111100, 45112000, 45232453, 45214220
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-07+02:00
+Procedure identifier: 6fc71f7f-ce69-4d56-91c9-b976a34e64fc
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten, mit: Baustelleneinrichtung; ca. 1.650 m³ Aushubarbeiten für Rohrgräben, Drainage, Fundamente, ca. 620 m³ Schottertragschicht, ca. 920 m³ Verfüll- / Anfüllarbeiten, ca. 370 m Entwässerungs- / Drainagearbeiten; ca. 710 m² Spritzbeton, ca. 2.600 m³ Betonarbeiten verschiedener Festigkeitsklassen, teilw. WU-Beton / Aufbeton Filigrandecken, ca. 7000 m² Schalung Außen- / Innenwände ein- und zweihäuptig, ca. 425 m² Schalung Deckenplatten, ca. 1.675 m² Schalung Unter- / Überzüge, ca. 3.280 m² Filigrandeckenplatten, ca. 650 t Betonstahl, ca. 830 m² Mauerwerksarbeiten unterschiedlicher Formate / Festigkeitsklassen; ca. 2.800 m ELT-Leerrohre PVC-U; ca. 900 m² Außenabdichtung, ca. 2.100 m² Frischbetonfolie, ca. 770 m Fugenbleche, teilw. Arbeitsfugenband PVC oder Sollrissfuge, ca. 3.100 m² XPS-Außendämmplatten unterschiedlicher Dicke; Betoninstandsetzung: ca. 3.650 m² Trockensandstrahlen Wände / Decken, ca. 3.000 m² Spritzbeton für Betoninstandsetzung.
+Lot title [DEU]: GGJR Ganztagsgymnasium Johannes Rau, Siegesstraße 134 - Rohbauarbeiten für Neubau, Bestandsgebäude EW1 und EW2
+
+Lot description [DEU]:
+Rohbauarbeiten mit: Baustelleneinrichtung; ca. 1.650 m³ Aushubarbeiten für Rohrgräben, Drainage, Fundamente, ca. 620 m³ Schottertragschicht, ca. 920 m³ Verfüll- / Anfüllarbeiten, ca. 370 m Entwässerungs- / Drainagearbeiten; ca. 710 m² Spritzbeton, ca. 2.600 m³ Betonarbeiten verschiedener Festigkeitsklassen, teilw. WU-Beton / Aufbeton Filigrandecken, ca. 7000 m² Schalung Außen- / Innenwände ein- und zweihäuptig, ca. 425 m² Schalung Deckenplatten, ca. 1.675 m² Schalung Unter- / Überzüge, ca. 3.280 m² Filigrandeckenplatten, ca. 650 t Betonstahl, ca. 830 m² Mauerwerksarbeiten unterschiedlicher Formate / Festigkeitsklassen; ca. 2.800 m ELT-Leerrohre PVC-U; ca. 900 m² Außenabdichtung, ca. 2.100 m² Frischbetonfolie, ca. 770 m Fugenbleche, teilw. Arbeitsfugenband PVC oder Sollrissfuge, ca. 3.100 m² XPS-Außendämmplatten unterschiedlicher Dicke; Betoninstandsetzung: ca. 3.650 m² Trockensandstrahlen Wände / Decken, ca. 3.000 m² Spritzbeton für Betoninstandsetzung.

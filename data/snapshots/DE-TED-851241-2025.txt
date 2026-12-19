@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851241-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fernstraßen und Straßen – L 1027 OD Winterstein, 5. BA + Umleitung; Ingenieur- und Straßenbau, Gehwegbau, Kanalbau, Erneuerung Versorgungsleitungen - Gemeinschaftsmaßnahme
+Notice title [ENG]: Germany – Construction work for highways, roads – L 1027 OD Winterstein, 5. BA + Umleitung; Ingenieur- und Straßenbau, Gehwegbau, Kanalbau, Erneuerung Versorgungsleitungen - Gemeinschaftsmaßnahme
+Procedure title [DEU]: L 1027 OD Winterstein, 5. BA + Umleitung; Ingenieur- und Straßenbau, Gehwegbau, Kanalbau, Erneuerung Versorgungsleitungen - Gemeinschaftsmaßnahme
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr, Referat 42 - Region Mitte
+CPV: 45233100
+Place of performance (NUTS): DEG0C
+Procedure type: open
+Contract nature: works
+Total value: 8542824 EUR
+Estimated value: 8542824 EUR
+Tender deadline: 2026-01-08+01:00
+Procedure identifier: 4cc53501-bda6-40c1-be99-ae6dc752cd6f
+Official language: DEU
+
+Procedure description [DEU]:
+ACHTUNG: Aus platztechnischen Gründen hier nur die Auflistung der einzelnen Leistungsteile. Eine nähere Beschreibung der Beschaffung finden Sie unter dem Punkt 2.1.4 Zusätzliche Informationen. - LT 01 Allgemeine Leistungen (Bauvor-/-nachbereitende Maßnahmen) - LT 02 Ingenieurbauwerke - LT 03 Böschung links der Emse/Anliegerbrücke/Wehr - LT 04 Trinkwasserleitung - LT 05 Schmutz-/Regenwasserkanal und Pumpwerk - LT 06 Straßenentwässerung - LT 07 Gasleitung (Tiefbau) - LT 08 MS, NS, Leerrohr Straßenbeleuchtung (Tiefbau) - LT 09 Straßenbau Fahrbahn - LT 10 Straßenbau Stadt Waltershausen - LT 11 Anpassungsflächen
+Lot title [DEU]: L 1027 OD Winterstein, 5. BA + Umleitung; Ingenieur- und Straßenbau, Gehwegbau, Kanalbau, Erneuerung Versorgungsleitungen – Gemeinschaftsmaßnahme
+
+Lot description [DEU]:
+ACHTUNG: Aus platztechnischen Gründen hier nur die Auflistung der einzelnen Leistungsteile. Eine nähere Beschreibung der Beschaffung finden Sie unter dem Punkt 2.1.4 Zusätzliche Informationen. - LT 01 Allgemeine Leistungen (Bauvor-/-nachbereitende Maßnahmen) - LT 02 Ingenieurbauwerke - LT 03 Böschung links der Emse/Anliegerbrücke/Wehr - LT 04 Trinkwasserleitung - LT 05 Schmutz-/Regenwasserkanal und Pumpwerk - LT 06 Straßenentwässerung - LT 07 Gasleitung (Tiefbau) - LT 08 MS, NS, Leerrohr Straßenbeleuchtung (Tiefbau) - LT 09 Straßenbau Fahrbahn - LT 10 Straßenbau Stadt Waltershausen - LT 11 Anpassungsflächen

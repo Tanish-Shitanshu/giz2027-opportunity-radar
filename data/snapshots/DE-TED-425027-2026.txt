@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 425027-2026
+Notice type: can-standard
+Publication date: 2026-06-22+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 27.15 - Generalsanierung Albert-Schweitzer-Schule - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 27.15 - Generalsanierung Albert-Schweitzer-Schule - Rohbauarbeiten
+Procedure title [DEU]: 27.15 - Generalsanierung Albert-Schweitzer-Schule - Rohbauarbeiten
+Buyer [DEU]: Schulverband Albert-Schweitzer-Schule
+Winner [DEU]: GEWE Gmbh
+CPV: 45223220
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Procedure identifier: 998acb2b-4a9e-44a1-a9f9-ade1acb60df1
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: 27.15 - Generalsanierung Albert-Schweitzer-Schule - Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten Ca. 180 m² Herstellung Aufzug mit Unterfahrt Ca. 60 Stk. Öffnungen in Mauerwerk schließen Ca. 18 m² Öffnung in Mauerwerk schließen Ca. 20 m² Türöffnungen schließen Ca. 9 m² Türöffnungen in Mauerwerk ausbrechen Ca. 50 Stk. Öffnungen in Decken schließen 27 m² Schalung Ortbetonwand 2.000 kg Betonstabstahl + Matten 28 m² Schalung Ortbetonwand 40 Stk. nachträglicher Bewehrungsanschluss mit Injektionsmörtel

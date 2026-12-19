@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 806130-2026
+Notice type: pin-only
+Publication date: 2026-11-19+01:00
+Notice title [DEU]: Deutschland – Dampf, Warmwasser und zugehörige Produkte – Interessenbekundung zur Ermittlung technischer Lösungen für eine Wärmelieferung für Bundeswehr-Liegenschaften in Berlin
+Notice title [ENG]: Germany – Steam, hot water and associated products – Interessenbekundung zur Ermittlung technischer Lösungen für eine Wärmelieferung für Bundeswehr-Liegenschaften in Berlin
+Procedure title [DEU]: Interessenbekundung zur Ermittlung technischer Lösungen für eine Wärmelieferung für Bundeswehr-Liegenschaften in Berlin
+Buyer [DEU]: Bundesrepublik Deutschland, vertreten durch das Bundesministerium der Verteidigung (BMVg), vertreten durch das Bundesamt für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr (BAlUDBw), Kompetenzzentrum Baumanagement Strausberg (KompZ BauMgmt), vertreten durch das Bundesamt für Bauwesen und Raumordnung
+CPV: 09320000, 09323000, 09324000, 45251000, 71314000, 65400000
+Place of performance (NUTS): DE300
+Contract nature: supplies
+Official language: DEU
+
+Procedure description [DEU]:
+Markterkundung zur Errichtung und Betrieb eines Wärmenetzes auf der Liegenschaft General-Steinhoff-Kaserne, Kladower Damm 182, 14089 Berlin Bitte die Beschreibung in Teil 2 und 3 beachten: Die Bundeswehr ist bestrebt, den Anteil Erneuerbarer Energien an der Wärmeversorgung ihrer Liegenschaften signifikant zu erhöhen. Durch moderne, resiliente und energieeffiziente Wärmeerzeugungsanlagen sollen dabei eine hohe Umweltverträglichkeit und Versorgungssicherheit gewährleistet werden. In diesem Zuge soll mittelfristig auch die Wärmeversorgung für die Liegenschaften in Berlin-Kladow (General-Steinhoff-Kaserne, ggf. auch die Blücherkaserne) so umgestellt werden, dass das Ziel der Klimaneutralität bis zum Jahr 2045 erreichbar wird. Prinzipiell sind dafür eine Wärmelieferung sowie auch die Erzeugung auf der Liegenschaft selbst möglich. Erste interne Planungen zur Umstellung der Wärmeversorgung wurden bereits angegangen. Zur Prüfung des möglichen Einsatzes Tiefer Geothermie wurde von der Bundeswehr eine entsprechende Studie beauftragt, in deren Ergebnis festgestellt wurde, dass die Entwicklung und Durchführung eines Geothermie-Projekts für die Liegenschaft General-Steinhoff-Kaserne grundsätzlich möglich und bei erfolgreicher Realisierung wirtschaftlich sinnvoll sind. Zur Sicherung des Rechts für den Bund, im Bereich der Liegenschaften sowie des Einflussbereichs einer zukünftigen Wärmegewinnung die entsprechenden bergfreien Bodenschätze aufzusuchen, wurde beim zuständigen Bergamt (LBGR) eine Aufsuchungserlaubnis für das Erlaubnisfeld Berlin-Kladow beantragt und am 04.06.2025 erteilt. Weiterführende Beschreibung unter Teil 3

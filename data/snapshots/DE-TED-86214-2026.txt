@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 86214-2026
+Notice type: can-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Gesundheitszentrum in Bad Waldliesborn GmbH - Anbau an Klinik Eichholz
+Notice title [ENG]: Germany – Excavating and earthmoving work – Gesundheitszentrum in Bad Waldliesborn GmbH - Anbau an Klinik Eichholz
+Procedure title [DEU]: Gesundheitszentrum in Bad Waldliesborn GmbH - Anbau an Klinik Eichholz
+Buyer [DEU]: Gesundheitszentrum in Bad Waldliesborn GmbH
+Winner [DEU]: AKD-BAU GmbH
+CPV: 45112000, 45262300, 45262310, 45262500
+Place of performance (NUTS): DEA5B
+Procedure type: open
+Contract nature: works
+Total value: 1335095.68 EUR
+Result value: 1335095.68 EUR
+Procedure identifier: 6766a72b-5b73-4162-a228-2c39bbf57c82
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau für eine Erweiterung der Klinik Eichholz in Lippstadt. Der Erweiterungsbau besteht aus einem 3-geschossigen Anbau (UG - 1.OG) auf der Ostseite für Therapieräume und Bewegungsbecken. Die hierfür erforderlichen Rohbauarbeiten sind Inhalt der vorliegenden Leistungsbeschreibung.
+Lot title [DEU]: 300.11 Rohbauarbeiten
+
+Lot description [DEU]:
+Restaushub Baugrube, Verfüllung Arbeitsraum, Einbau Grundleitungen Blitzschutz, Aushub Einzel-Streifenfundamente, Schottertragschicht, Boden- und Deckenplatten, UG-Außenwände als Halbfertigteile, Ortbeton Außen- Innenwände und Unterzüge, Ortbetonschwimmbecken, Mauerwerksinnenwände, Ortbeton-Innenstützen, Treppenläufe gerade als Fertigteil 460 m3 Boden abtragen und seitlich lagern (Restaushub Baugrube) 620 m2 Schotterpolster als Tragschicht 1.730 m3 Arbeitsraum verfüllen 57 m3 Ortbeton Einzel- und Streifenfundamente 1.100 m2 Perimeterdämmung 377 m3 Ortbeton Bodenplatten 352 m2 Beton-Elementwandplatten 141 m3 Ortbeton Außenwand inkl. Attika 140 m3 Ortbeton Innenwand 681 m3 Ortbeton Deckenplatten 111 m Ortbeton Innenstützen 80 m2 Ortbeton-Schwimmbecken 87 m Ortbeton-Unterzug 230 t Betonstabstahl 43 t Betonstahlmatten 363 m2 Mauerwerk Innenwand 3 Stk Lichtschacht, Betonfertigteil 6 Stk Treppenlauf gerade, Betonfertigteil 200 m Abwasser Grundleitungen 1.400 m Erdungsleitung 80 m Kanalrückbau

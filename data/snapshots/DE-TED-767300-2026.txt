@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 767300-2026
+Notice type: can-standard
+Publication date: 2026-11-04+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – B 112 OU FFO, 3. VA, Baulos 11
+Notice title [ENG]: Germany – Construction work – B 112 OU FFO, 3. VA, Baulos 11
+Procedure title [DEU]: B 112 OU FFO, 3. VA, Baulos 11
+Buyer [DEU]: Landesbetrieb Straßenwesen Brandenburg Dienststätte Eberswalde
+Winner [DEU]: Rask Brandenburg GmbH
+CPV: 45000000
+Place of performance (NUTS): DE409
+Procedure type: open
+Contract nature: works
+Procedure identifier: 00a33f94-7b19-49d4-b36b-6b703f3a2bce
+Official language: DEU
+
+Procedure description [DEU]:
+Herstellung von Bauwerk 3a als Überführung eines Wirtschaftsweges im Zuge des Neubaues der B 112 OU FfO
+Lot title [DEU]: B 112 OU FFO, 3. VA, Baulos 11
+
+Lot description [DEU]:
+1 psch Standsicherheitsnachweis 1 psch Ausführungszeichnungen 1.300 m³ Baugrube herstellen 1.700 m³ Stahlbeton herstellen 110 t Betonstahl einbauen 88 m² Natursteinverblendung herstellen 24 m Rohrgeländer herstellen 170 m² Anti-Graffiti-Beschichtung herstellen 320 m² Betonoberfläche vorbereiten, versiegeln, abdichten 100 m Bordstein setzen 24 m Böschungstreppe herstellen 1 psch Bestandsunterlagen liefern 1 psch Bestandsvermessung

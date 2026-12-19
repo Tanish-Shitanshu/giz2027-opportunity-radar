@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 195749-2026
+Notice type: cn-standard
+Publication date: 2026-03-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung Sport- und Kulturzentrum - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Sanierung Sport- und Kulturzentrum - Rohbauarbeiten
+Procedure title [DEU]: Sanierung Sport- und Kulturzentrum - Rohbauarbeiten
+Buyer [DEU]: Gemeinde Sandhausen
+CPV: 45223220
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-20+02:00
+Procedure identifier: 0ca5f06b-2388-4683-b982-77897ae17c10
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Sanierung Sport- und Kulturzentrum - Rohbauarbeiten
+
+Lot description [DEU]:
+1. Baustelleneinrichtung Rohbau • Übergeordnete Baustelleneinrichtung • Provisorische Abdichtungen, Witterungsschutz- und Schutzvorrichtungen • Straßenreinigung 2. Verbauarbeiten • Verbau- und Baugrubensicherung mittels Beton • Unterfangungen 3. Erdarbeiten • Gründungsarbeiten • Bauwerksverfüllungen von ca. 140 m³ 4. Entwässerungsarbeiten • Entwässerungsleitungen im Gebäudeinneren 5. Beton- und Stahlbetonarbeiten • Wände in Ortbeton, ca. 200 m² in unterschiedlichen Qualitäten • Fundamente und Bodenplatten • Stützen aus Ortbeton und als Fertigteilstützen • Decken- und Podestplatten, ca. 400 m³ Ortbeton • Unter- und Überzüge, ca. 12 m³ Ortbeton • Attiken, ca. 30 m³ Ortbeton • Spannbeton-/Stahlbetonfertigteile (u. a. TT-Halbfertigdecken) • Fertigteiltreppen in unterschiedlichen Ausführungen • Betonstahl/Einbauteile: - Stabstahl ca. 110 t - Mattenstahl ca. 80 t • Betonsanierungsarbeiten im Gebäude (Reprofilierungen, Rissabdichtungen) 6. Mauerwerksarbeiten • Herstellung neuer Kalksandsteinwände, ca. 400 m² 7. Abdichtungs- und Dämmarbeiten • Außendämmungen im Erdreich, ca. 1.200 m², einschließlich Bauwerksabdichtungen 8. Bestandsrückbau • Abbruch Fundament/Bodenplatte, ca. 40 m² • Abbruch Stahlbetonwände, ca. 75 m² • Abbruch Bestandsmauerwerk, ca. 130 m² • Abbruch Putzflächen, ca. 60 m² • Schutzmaßnahmen einschließlich Rückbau bauseits hergestellter Schutzmaßnahmen

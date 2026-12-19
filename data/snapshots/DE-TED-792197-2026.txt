@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 792197-2026
+Notice type: cn-standard
+Publication date: 2026-11-13+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Ostwache, Neubau einer Rettungswache; Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Ostwache, Neubau einer Rettungswache; Trockenbauarbeiten
+Procedure title [DEU]: Ostwache, Neubau einer Rettungswache; Trockenbauarbeiten
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+CPV: 45324000, 45421146
+Place of performance (NUTS): DEF02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-22+01:00
+Procedure identifier: d144b293-0f4d-467c-b82f-d993b018560c
+Official language: DEU
+
+Procedure description [DEU]:
+Trockenbauarbeiten
+Lot title [DEU]: Ostwache, Neubau einer Rettungswache; Trockenbauarbeiten
+
+Lot description [DEU]:
+Die Stadt Kiel beabsichtigt einen Neubau für die Rettungswache Ost mit einem Büroteil für den vorbeugenden Brandschutz. Die Gebäudeabmessungen betragen ca. 49,50 / 20,5 m. Eine Unterkellerung des Gebäudes ist nicht vorgesehen. Die Bruttogrundfläche beträgt ca. 936 m2. Die Traufhöhe liegt bei 9,83m. Die Gründung erfolgt auf baugrundverbessernde Schottersäulen mit einer Lastverteilungsschicht. Das Gebäude ist in Massiv-Bauweise vorgesehen. Das Dach erhält eine Stahlbaukonstruktion mit Trapezblech, teilweise auch in Stahlbeton. Die Fassaden sind aus Klinkermauerwerk und vorgehängten Metallpaneelen vorgesehen. ca. 500 m² abgehängte Gipskartondecken unterschiedlicher Bauart ca. 180 m² Unterdecke aus Zementbauplatten, mit Dämmung aus Mineralwolle, im Außenbereich.

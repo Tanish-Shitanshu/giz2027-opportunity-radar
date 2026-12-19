@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 353686-2026
+Notice type: cn-standard
+Publication date: 2026-05-22+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain - Estricharbeiten
+Notice title [ENG]: Germany – Screed works – Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain - Estricharbeiten
+Procedure title [DEU]: Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain - Estricharbeiten
+Buyer [DEU]: Gemeinde Bayerisch Gmain
+CPV: 45262320
+Place of performance (NUTS): DE215
+Procedure type: open
+Contract nature: works
+Total value: 129800 EUR
+Estimated value: 129800 EUR
+Tender deadline: 2026-06-17+02:00
+Procedure identifier: 9965654f-a32b-4b6d-9e12-ae48cc863275
+Official language: DEU
+
+Procedure description [DEU]:
+Estricharbeiten
+Lot title [DEU]: Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain - Estricharbeiten
+
+Lot description [DEU]:
+Estricharbeiten Die Baustelle befindet sich an der Großgmainer Straße 14 in 83457 Bayerisch Gmain, zwischen der Kreisstraße und dem Kurpark. Die unmittelbare Nähe zur Kreisstraße ist bei der Kalkulation zu berücksichtigen. Im Zuge der Umgestaltung und Erweiterung wurde der südliche Gebäudeteil mit Touristeninformation und Wohnung, einschließlich dem Kellergeschoss abgebrochen, um Platz für die Errichtung einer Tiefgarage mit 23 Stellplätzen und Kellerräume zu schaffen. Das Erdgeschoss wird neu gestaltet und um wichtige Einrichtungen ergänzt: Es entstehen eine öffentliche Toilette, eine neue Touristeninformation, eine Bücherei sowie Flächen für die Sparkasse. Die Gastronomie im Untergeschoss wird modernisiert und erweitert, indem ein Trafo ausgelagert und die Küche in diesen Bereich integriert wird. Unterhalb der Küche wird ein Technikgeschoss instandgesetzt, das die Küchentechnik aufnimmt. Die Gastronomie bleibt während der Ausführung der Zimmererarbeiten in Betrieb. Der Veranstaltungssaal im Erdgeschoss wird umfassend saniert und die Nebenräume für die Saalnutzung neu angeordnet. Ein neues Foyer wird errichtet, das die Kreisstraße mit dem bestehenden Kurpark verbindet. Die Geschosse ab der Decke über dem Kellergeschoss werden im Mauerwerksbau errichtet, während das Untergeschoss in Stahlbeton ausgeführt wird. Zur energetischen Verbesserung der bestehenden Gebäudeteile wird eine gedämmte Holzfassadenkonstruktion hergestellt.

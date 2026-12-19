@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 120691-2026
+Notice type: cn-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Neubau Feuerwehr Oppenheim - Abriss Bestandsgebäude -
+Notice title [ENG]: Germany – Demolition work – Neubau Feuerwehr Oppenheim - Abriss Bestandsgebäude -
+Procedure title [DEU]: Neubau Feuerwehr Oppenheim - Abriss Bestandsgebäude -
+Buyer [DEU]: Verbandsgemeinde Rhein-Selz
+CPV: 45111100
+Place of performance (NUTS): DEB3J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-30+02:00
+Procedure identifier: 7b04a5d4-dc25-4481-8186-ce3f9b062efa
+Official language: DEU
+
+Procedure description [DEU]:
+Grobmassenzusammenstellung Rückbau ehem. Lebensmittelmarkt, Oppenheim - ca. 1.000 m2 Rückbau Akkustikdecken, schadstoffbelastet KMF - ca. 1.000 m2 Deckendämmauflage, schadstoffbelastet KMF - ca. 200 lfm Rückbau Rohrisolierung schadstoffbelastet KMF - offene Wasserhaltung für die eigenen Arbeiten - Rückbau Grundleitungen, ca. 300 lfm - Rückbau ehem. Geschäftsgebäude, ca. 4.200 m3 BRI - Rückbau Einzelfundamente 3 St x 1,75m x 2,75m x 1,0m - Rückbau Einzelfundamente 13 St x 1,50m x 2,50m x 1,0m - Rückbau Streifenfundamente b = 0,50m, t = 1,0m, l = ca. 215m - Rückbau Bodenplatte aus Stahlbeton (konstruktiv bewehrt) ca. 15cm mit Verbundestrich ca. 7 m, Fläche ca. 1.150 m2 - Rückbau ehem. Parkplatzfläche mit Pflasterbelag, ca. 1.300 m2 - Entsorgung Beton, ca. 600 to - Entsorgung Bauschutt, ca. 300 to - Entsorgung Holz A4, ca. 16 to - Entsorgung Oberboden, ca. 100 to - Entsorgung anderes Dämmmaterial, das gefährliche Stoffe enthält, ca. 5 to
+Lot title [DEU]: Abriss Bestandsgebäude
+
+Lot description [DEU]:
+Grobmassenzusammenstellung Rückbau ehem. Lebensmittelmarkt, Oppenheim - ca. 1.000 m2 Rückbau Akkustikdecken, schadstoffbelastet KMF - ca. 1.000 m2 Deckendämmauflage, schadstoffbelastet KMF - ca. 200 lfm Rückbau Rohrisolierung schadstoffbelastet KMF - offene Wasserhaltung für die eigenen Arbeiten - Rückbau Grundleitungen, ca. 300 lfm - Rückbau ehem. Geschäftsgebäude, ca. 4.200 m3 BRI - Rückbau Einzelfundamente 3 St x 1,75m x 2,75m x 1,0m - Rückbau Einzelfundamente 13 St x 1,50m x 2,50m x 1,0m - Rückbau Streifenfundamente b = 0,50m, t = 1,0m, l = ca. 215m - Rückbau Bodenplatte aus Stahlbeton (konstruktiv bewehrt) ca. 15cm mit Verbundestrich ca. 7 m, Fläche ca. 1.150 m2 - Rückbau ehem. Parkplatzfläche mit Pflasterbelag, ca. 1.300 m2 - Entsorgung Beton, ca. 600 to - Entsorgung Bauschutt, ca. 300 to - Entsorgung Holz A4, ca. 16 to - Entsorgung Oberboden, ca. 100 to - Entsorgung anderes Dämmmaterial, das gefährliche Stoffe enthält, ca. 5 to

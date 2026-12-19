@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00469985
+Notice type: Contract Award
+Notice date: 21-Sep-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 29/BR/RFB-EPC/U-PREPARE/2025
+Bid description: Construction of 120M length pedestrian bridge to connect Malana village with KM 06 of Arakot Chinwa Balcha motor road in district uttarkashi.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179749-Uttarakhand Disaster Preparedness and Resilience Project
+Loan/Credit/TF Info:IBRD-96540
+Bid/Contract Reference No:29/BR/RFB-EPC/U-PREPARE/2025
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of 120M length pedestrian bridge to connect Malana village with KM o6 of Arakot Chinwa Balcha motor road under vikaskhand Mori in District Uttarkashi
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/31
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+ARKS UNIVERSAL PVT. LTD. (974698)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 83600000.00
+Signed Contract price
+INR 83600000.00
+[REDACTED]

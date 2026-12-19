@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00426130
+Notice type: Contract Award
+Notice date: 11-Feb-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - NP-497833-CW-RFB
+Bid description: Procurement of Plantation and allied activities (Works)  for Uttarpara  WDS WUA  by following proper guidelines under Horticulture Programme “Orchard/Other Plantation” for Kharif season, 2025-26 in the district of North 24 Pgs
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - NP-497833-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:TECHNICAL EVALUATION
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/31
+Duration of Contract
+7 Day(s)
+Awarded Bidder(s):
+J.K. ENTERPRISE (1053218)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 126111.00
+Signed Contract price
+INR 126111.00
+[REDACTED]

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00475427
+Notice type: Contract Award
+Notice date: 15-Oct-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 03/RPW/RFB-EPC/U-PREPARE/2026
+Bid description: Road Protection/treatment works of slope from Ch. 8.000Km-Ch. 8.220Km along Narendranagar-Ranipokhari Road (SH-77)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179749-Uttarakhand Disaster Preparedness and Resilience Project
+Loan/Credit/TF Info:IBRD-96540
+Bid/Contract Reference No:03/RPW/RFB-EPC/U-PREPARE/2026
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Road Protectionrrreatment works Of slope from Ch. 08.000 km- Ch. 08.220 km Narendranagar-Ranipokhri Road (SH-77) in District Tehri Garhwal.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/07
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+SHANVI ASSOCIATES (1128230)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 63397819.53
+Signed Contract price
+INR 63397819.53
+[REDACTED]

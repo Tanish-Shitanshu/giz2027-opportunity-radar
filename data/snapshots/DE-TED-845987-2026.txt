@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 845987-2026
+Notice type: cn-standard
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Bau von Bahnhöfen – Westbahnhof FFM, 3. Bauabschnitt: Herstellung des Aufzugsbauwerks am Mittelbahnsteig Gleis 4/5
+Notice title [ENG]: Germany – Railway station construction work – Westbahnhof FFM, 3. Bauabschnitt: Herstellung des Aufzugsbauwerks am Mittelbahnsteig Gleis 4/5
+Procedure title [DEU]: Westbahnhof FFM, 3. Bauabschnitt: Herstellung des Aufzugsbauwerks am Mittelbahnsteig Gleis 4/5
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+CPV: 45213321
+Place of performance (NUTS): DE712
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 179c93e1-d020-4551-a8a0-daacef8a43d2
+Official language: DEU
+
+Procedure description [DEU]:
+Barrierefreier Ausbau der Verkehrsstation Bf Frankfurt (Main) West, 3. Bauabschnitt. Der Mittelbahnsteig Gleis 4/5 wird über einen Aufzug an die Personenunterführung angebunden. Ausgeschrieben werden die Baugrube mit Bohrpfahlwand und Düsenstrahlverfahren, der Aufzugsschacht in Stahlbeton mit Anschluss an die Personenunterführung, die bauzeitlichen Sicherungen am Bahnsteig, die Wiederherstellung des Bahnsteigs mit Blindenleitsystem und Kabeltiefbau sowie die gleisgebundene Logistik. Ausführung März bis Juli 2027, Sperrpause Gleise 4/5 vom 21.05. bis 09.07.2027.
+Lot title [DEU]: Westbahnhof FFM, 3. Bauabschnitt: Herstellung des Aufzugsbauwerks am Mittelbahnsteig Gleis 4/5
+
+Lot description [DEU]:
+Barrierefreier Ausbau der Verkehrsstation Bf Frankfurt (Main) West, 3. Bauabschnitt. Der Mittelbahnsteig Gleis 4/5 wird über einen Aufzug an die Personenunterführung angebunden. Ausgeschrieben werden die Baugrube mit Bohrpfahlwand und Düsenstrahlverfahren, der Aufzugsschacht in Stahlbeton mit Anschluss an die Personenunterführung, die bauzeitlichen Sicherungen am Bahnsteig, die Wiederherstellung des Bahnsteigs mit Blindenleitsystem und Kabeltiefbau sowie die gleisgebundene Logistik. Ausführung März bis Juli 2027, Sperrpause Gleise 4/5 vom 21.05. bis 09.07.2027.

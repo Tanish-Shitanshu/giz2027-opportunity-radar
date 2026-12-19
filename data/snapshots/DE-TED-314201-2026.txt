@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 314201-2026
+Notice type: cn-standard
+Publication date: 2026-05-07+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Revitalisierung Ringstraße 60 Los 4 Abbruch
+Notice title [ENG]: Germany – Demolition work – Revitalisierung Ringstraße 60 Los 4 Abbruch
+Procedure title [DEU]: Revitalisierung Ringstraße 60 Los 4 Abbruch
+Buyer [DEU]: Leipziger Wohnungs-und Baugesellschaft mbH
+CPV: 45111100
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-13+02:00
+Procedure identifier: b12b58a0-a21c-48c2-b524-783f9404ecf0
+Official language: DEU
+
+Procedure description [DEU]:
+Los 4 Abbruch
+Lot title [DEU]: Revitalisierung Ringstraße 60 Los 4 Abbruch
+
+Lot description [DEU]:
+- Beweissicherung - 155 Stück Absturzsicherung für Fenster- und Türöffnungen - 50 m³ Bauschutt beräumen - 15 t Sperrmüll beräumen und entsorgen - Abbruch/ Demontage und Entsorgung u.a.: o 2 Treppenanlagen o 3 Lichtschächte o Vordachkonstruktion o 115 Sanitärzellen aus Stahlbeton inkl. Waschbecken, Badewanne/ Dusche, WC-Anlagen o Ca. 880 m² Trennwände aus Stahlbeton/ Holz bis d= 15 cm, teilweise mit Innentüren o 200 m² Mauerwerk bis d=24 cm o Ca. 650 m² Trockenbauwände aus GK u. UK o 635 m² Fliesen bzw. Platten mit Mörtelbett an Wänden/ Decken o 880 m² Paneelverkleidungen mit UK o 1.625 m² Keller Lattenverschläge o 22.550 m² Tapete an Wänden und Decke o 240 m² Unterhang-/ -rasterdecken aus GK oder MiWo o Stahltor/-tür o Ca. 50 Alu-Glas Türen 1- und 2-flg. o Sonnenschutzeinrichtungen o Ca. 240 verschieden große Fenster aus Holz oder Kunststoff o 120 verschieden große Loggiatüren aus Holz oder Kunststoff o Ca. 530 verschiedene Innentüren einschl. Zarge (Falt-, Schiebetüren) o Ca.5.050 m² Fußbodenbelag aus PVC, Linoleum, Textilbelag, Laminat o Ca. 5.050 m² Zementestrich - Demontage und Entsorgung technischer Gebäudeausrüstung u.a.: o 550 m Heizleitungen teilweise mit Wärmedämmung o 200 Heizkörper l= bis 1.600 mm o 200 m² Lüftungsleitungen, Kantenlänge bis 1.000 mm o 1.280 m Trinkwasserleitung DN 15 bis 65 o 750 m Abwasserleitungen DN 50 bis 150 o 2.750 Altinstallationsgeräte / Leuchten o 12.000 m Kabel und Leitungen - Freistemmen von 126 Deckendurchbrüchen - Schadstoffe ausbauen und fachgerecht entsorgen: o 610 m² MiWo und Isolierpappe im Drempelgeschoss o Ca. 1.020m Fugen am Balkonanschluss (Morinol) und Fenstern o 200 m Rohrisolierung aus KMF

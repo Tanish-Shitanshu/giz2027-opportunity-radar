@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 762111-2026
+Notice type: can-standard
+Publication date: 2026-11-03+01:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – GS Rosa Luxemburg, Holzfassade
+Notice title [ENG]: Germany – Facade work – GS Rosa Luxemburg, Holzfassade
+Procedure title [DEU]: GS Rosa Luxemburg, Holzfassade
+Buyer [DEU]: Stadt Halle (Saale), Fachbereich Recht, Team Vergabe Bauleistungen/Bauplanungen
+Winner [DEU]: Holzbau & Innenausbau Hartmut Bohne
+CPV: 45443000, 45320000, 45214200, 45422000, 45262670
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Total value: 349328 EUR
+Result value: 349328 EUR
+Procedure identifier: 6e5b23dd-2842-4d77-8144-0727c9aa5342
+Official language: DEU
+
+Procedure description [DEU]:
+Los 10 Holzfassade
+Lot title [DEU]: GS Rosa Luxemburg, Holzfassade
+
+Lot description [DEU]:
+- 1 psch Baustelleneinrichtung - 1 psch Standsicherheitsnachweis - 1 psch Technische Bearbeitung, WMP der Fassadenkonstruktion Holzbau - 500 kg Kleineisenteile, verzinkt, liefern + montieren - 500 kg Zulage für Kleineisenteile im Farbton RAL 1036 - 1.000 m² Mineralwolle-Dämmung, auf Stahlbeton-Wand, 160 mm - 1.000 m² Liefern und Einbauen einer Fassadenbahn, winddicht - 1.000 m² Unterkonstruktion für die Holzfassade - 1.000 m² 21 mm Holzschalung waagerecht, b = 120 mm, fugenlos - 1.000 lfm Insektenschutzgitter/ Kleintierschutz, belüftete Ebene - 100 m² Mehrpreis für die Ausführung der Fassadenschalung als hinterlüftete Metallfassade - 100 m² Zulage für Blechmehrstärke je 1 mm - 100 m² Minderpreis für Fassadenstärke, d min 170 mm - 20 lfm Zulage für die Ausbildung einer Gebäudedehnfuge - 500 lfm Leibungsbleche für Fenster und Türen aus Aluminium 2 mm - 37 St Anschlusswinkel, L * B = ca. 1,05 * 0,20 m - 170 lfm Sockelblech, RAL 1036 Perlgold - 300 lfm Fensterbank aus Aluminiumblech auf Alu-Konsolen - 200 St Stoßverbinder Sonder-RAL 1036 - 350 lfm Liefern und Einbauen einer Brandsperre umlaufend - 2 St Revisionsöffnung Außenzapfhahn in AWB 1 - 6 St Revisionsklappe Fallrohre RW - 75 lfm verdeckte Montage Fallrohre RW - 25 St Fledermaus-Spaltenquartier - 20 St Fledermaus-Ganzjahresquartier - 18 St Mauersegler-Nistkästen - 2 St Haussperling-Nistkästen - 1 psch Dokumentation / Revisionsunterlagen

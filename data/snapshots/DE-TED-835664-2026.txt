@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 835664-2026
+Notice type: can-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Abwasserrohre – BvA: Energieverwertung Schwaben gKU, Druckleitung, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Notice title [ENG]: Germany – Construction work for sewage pipes – BvA: Energieverwertung Schwaben gKU, Druckleitung, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Procedure title [DEU]: BvA: Energieverwertung Schwaben gKU, Druckleitung, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Buyer [DEU]: Kommunale Energieverwertung Schwaben gKU
+Winner [DEU]: Max Wild GmbH
+CPV: 45232440, 45231300, 45232400, 42131220, 44163111, 45232451, 42130000, 45252100, 42122220
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Total value: 259227.26 EUR
+Result value: 259227.26 EUR
+Estimated value: 275650.35 EUR
+Procedure identifier: 4f58285a-2f5e-4f55-bcc3-d9dddda5e111
+Official language: DEU
+
+Procedure description [DEU]:
+Das geplante Gebäude besteht aus Hallen für die Klärschlamm-Upcycling-Anlage und einem Verwaltungsgebäude. Die Halle ist ein L-förmiger Baukörper mit einer Gesamtlänge 60,00 m und einer Breite von 40,10 m. Die Halle ist Erdgeschossig. Der nördliche Hallenteil, in dem die Anlieferung untergebracht ist, ist teilweise unterkellert. Die Firsthöhe des Pultdaches liegt bei ca. 11,12 m. Die Lange Seite der Halle hat eine Pultdachhöhe von ca. 16,20 m. Im Süd-westlichen Hallenteil befindet sich eine Pelletheizung. Die Halle wird in Stahlbeton-Skelettbauweise mit Dachtragwerk aus Holzbindern mit Sandwichpaneel ausgeführt. Die gesamte Bruttogrundfläche der Halle beträgt 1.642 m². Im Südwesten der Halle befindet sich das Verwaltungsgebäude, das durch eine Brandwand abgetrennt erstellt wird. Das Verwaltungsgebäude besteht aus einem Erdgeschoss und einem Obergeschoss. Es hat eine Länge von 15,19 m und eine Breite von 9,89 m. Das gesamte Gebäude wird in massiver Bauart aus Stahlbeton errichtet. Das Dach wird als Flachdach mit Attika und Bitumenabdichtung erstellt. Das oberste Geschoss, in dem Aufenthaltsräume möglich sind, liegt im Mittel 3,21 m über der Geländeoberfläche. Das Verwaltungsgebäude besteht aus einer Nutzungseinheit. Die Bruttogrundfläche des Verwaltungsgebäudes beträgt 151 m² Höhe 7,00m. Das Leistungsverzeichnis sowie der Terminplan werden ergänzend in Bezug genommen.
+Lot title [DEU]: BvA: Energieverwertung Schwaben gKU, Druckleitung, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+
+Lot description [DEU]:
+Druckleitung (Schwerpunkte): - 551 Abwasseranlagen: - Abwasserdruckleitung Terminvorgaben: Druckleitung: Beginn 29.03.2027; Fertigstellung 28.05.2027 Im Übrigen wird auf den Terminplan (Vertragstermine) der Vergabeunterlagen Bezug genommen. Das Leistungsverzeichnis sowie die in den Vergabeunterlagen enthaltenen Unterlagen und Pläne werden ergänzend in Bezug genommen.

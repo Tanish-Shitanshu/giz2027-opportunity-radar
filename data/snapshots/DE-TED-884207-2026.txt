@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884207-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Holzarbeiten – GS Hohenebra Los23 Holzfassade
+Notice title [ENG]: Germany – Woodwork – GS Hohenebra Los23 Holzfassade
+Procedure title [DEU]: GS Hohenebra Los23 Holzfassade
+Buyer [DEU]: Landratsamt Kyffhäuserkreis
+CPV: 45422100, 45443000, 45422000
+Place of performance (NUTS): DEG0A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: b70f8aba-785b-43ab-8808-57b2b99a55f5
+Official language: DEU
+
+Procedure description [DEU]:
+Los 23 Holzfassade als vorgehängte hinterlüftete Fassade
+Lot title [DEU]: GS Hohenebra Los23 Holzfassade
+
+Lot description [DEU]:
+VHF, gedämmt mit N/F-Schalung ca. 30 m2 VHF, ungedämmt mit N/F-Schalung ca. 300 m2 Ablauf- und Tropfbleche Alu ca. 80 m Sockelblech, Alu ca. 85 m

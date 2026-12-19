@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 186282-2026
+Notice type: cn-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Tunnel – A81, Los 1: TU Heilsberg Rohbau und BTA
+Notice title [ENG]: Germany – Construction work for tunnels – A81, Los 1: TU Heilsberg Rohbau und BTA
+Procedure title [DEU]: A81, Los 1: TU Heilsberg Rohbau und BTA
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45221240, 45233139, 45233141, 45233124
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-22+02:00
+Procedure identifier: 33c5b4a0-38d7-4908-ac0e-aa4a0ca53091
+Official language: DEU
+
+Procedure description [DEU]:
+A81, Los 1: TU Heilsberg Rohbau und BTA
+Lot title [DEU]: A81, Los 1: TU Heilsberg Rohbau und BTA
+
+Lot description [DEU]:
+Bauwerke: -Tunnel Heilsberg: Länge Nordröhre = 448,50 m; Länge Südröhre = 479,00 m Lichtraumprofil: B/H = 10,00/4,50 m Ein Querstollen als Querverbindung B/H = 4,00/3,00 m Baujahr: 1990 -Betriebsgebäude Druckerhöhungsanlage: L/B/H = 5,00/4,00/3,00 m -Betriebsgebäude: L/B/H = 7,20/6,00/3,20 m -Löschwasserbecken: L/B/H = 9,20/4,00/3,22 m -Havariewasserbecken: L/B/H = 10,00/4,10/3,57 m Mit folgenden Hauptmassen: Bauwerke: -5.200 m3 Erdarbeiten -55t Stahl B500B -250 m3 Stahlbeton -13.500 m2 Abbruch- und Indstandsetzungsarbeiten Betriebstechnische Ausstattung -Komplette Neuausstattung beider Tunnelröhren Verkehrsanlagen: -2.400 m3 Asphaltfräsarbeiten -8.500 m3 Schichten ohne Bindemittel -5.000 m3 Erdarbeiten -2.400 m3 Asphaltdeckschichtarbeiten -270 m3 Gussasphaltdeckschichtarbeiten -1.000 m Entwässerungskanal- und Sickerleitungsarbeiten -900m Schlitzrinnen

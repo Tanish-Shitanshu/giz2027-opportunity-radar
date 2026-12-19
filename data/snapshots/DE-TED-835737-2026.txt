@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 835737-2026
+Notice type: pin-only
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Tunnel – VDE 8.1 ABS Nürnberg-Ebensfeld, Güterzugstrecke 5955 inkl. Güterzugtunnel Fürth
+Notice title [ENG]: Germany – Construction work for tunnels – VDE 8.1 ABS Nürnberg-Ebensfeld, Güterzugstrecke 5955 inkl. Güterzugtunnel Fürth
+Procedure title [DEU]: VDE 8.1 ABS Nürnberg-Ebensfeld, Güterzugstrecke 5955 inkl. Güterzugtunnel Fürth
+Buyer [DEU]: FE.EI - Beschaffung Infrastruktur
+CPV: 45221240, 45000000, 45221200, 45223500, 45262212, 45262310
+Place of performance (NUTS): DE253
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die Güterzugstrecke ist Teil des Verkehrsprojektes Deutsche Einheit (VDE) 8 (München-Berlin). Diese Verbindung bildet einen Teil des transeuropäischen Verkehrskorridors Skandinavien-Mittelmeer (TENV, Scan-Med). Die Güterzugstrecke soll im Bereich des Knotens Nürnberg-Fürth-Erlangen eine Direktverbindung zwischen Nürnberg Rangierbahnhof und der viergleisigen Ausbaustrecke (ABS) Erlangen-Strullendorf-Bamberg schaffen. Die zweigleisige Güterzugstrecke von Nürnberg Rangierbahnhof – Eltersdorf ist rund 15 km lang. Beginnend mit dem 4-gleisigen Ausbau der Bestandstrecke 5950 und taucht im Bereich des Bahnhof Nürnberg Großmarkt in einen Tunnel ab. Der 7,5 km lange Tunnel unterfährt Stadtteile Nürnbergs und verläuft im Stadtgebiet Fürth unter der Trasse der Bundesautobahn A73. Ab dem Tunnelende in Fürth-Kronach wird die Trasse eng mit der bestehenden BAB A73 gebündelt und mündet bei Eltersdorf in die bestehenden Gleisanlagen. Die Güterzugstrecke erstreckt sich über drei Planfeststellungsabschnitte. Der PFA 13 (km G 4,5 – 13,5) beginnt im südlichsten Abschnitt und beinhaltet das Tunnelbauwerk, und den viergleisigen Ausbau der Bestandsstrecke 5950 mit Anpassung der bestehenden Brückenbauwerke. Der PFA 16 (km G 13,5 – 16,8) führt die zweigleisige Güterzugstrecke in mit der Bundesautobahn A73 gebündelter Lage in Richtung des Knoten Eltersdorf. Der PFA 17 (km G 16,8 – 32,4) beinhaltet die Einfädelung der Güterzugstrecke in die bestehenden Bahnanlagen des Knoten Eltersdorf.

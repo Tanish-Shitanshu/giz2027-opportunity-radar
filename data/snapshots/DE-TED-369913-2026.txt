@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 369913-2026
+Notice type: cn-standard
+Publication date: 2026-05-29+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Trockenbauarbeiten - Erweiterungsneubau Grundschule Bungerhof
+Notice title [ENG]: Germany – Plasterboard works – Trockenbauarbeiten - Erweiterungsneubau Grundschule Bungerhof
+Procedure title [DEU]: Trockenbauarbeiten - Erweiterungsneubau Grundschule Bungerhof
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45324000
+Place of performance (NUTS): DE942
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: 6a31b0f6-c2f5-4a99-aa10-1acd5ae6f8de
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Bungerhof soll erweitert werden. Hierzu wird ein freistehender Neubau errichtet. Wesentliche Konstruktionsmerkmale des Neubaus Anordnung: freistehend Geschosse: 2 Geschosse, EG-1.OG Gründung: Flachgründung Tragwerk: tragende Wände als Stahlbeton-/Mauerwerksbau, Betonstützen/-pfeiler Decken als Spannbeton-Hohldielen Fundament: Streifenfundamente, Einzelfundamente, Bodenplatte. Außenwände: Beton, innenseitig geputzt Innenwände: Beton, Mauerwerk, Trockenbauwände, Massivwände mit Putz Treppen: Betonpodeste, Fertigteiltreppenläufe. Böden: schwimmende Zementestriche mit verschiedenen Belägen/Oberböden (elastische Beläge, Fliesen, Betonwerkstein) Decken: Unterdecken als Akustik-Rasterdecken, teilweise Hygienedecken, untergeordnete Bereiche ohne Unterdecken Dach: flach geneigtes Dach, Warmdachaufbau, einschl. Gefälledämmschicht mit bituminöser Dachabdichtung, extensive Dachbegrünung Fassade: Wärmedämmschicht mit Verblenderfassade, Aluminium-Fenster, Türen als verglaste Aluminium-Rahmentüren Dachzentrale: Tragkonstruktion aus Stahlprofilen, Dach und Fassade aus Sandwichpaneelen (Deckschalen aus Stahlblech mit Kern aus Wärmedämmung) Gebäudeeckdaten des Neubaus max. Höhe Attika: ca. 9,30 m über OK Gelände Höhe First Dachzentrale: ca. 12,20 m über OK Gelände max. Breite: ca. 30 m (ohne außenliegende Fluchttreppe) max. Länge: ca. 41 m
+Lot title [DEU]: Trockenbauarbeiten - Erweiterungsneubau Grundschule Bungerhof
+
+Lot description [DEU]:
+Trennwand ohne Anforderung, H 4 m, D 125 mm, Gipsplatte 2-lagig ca. 100 m2 Trennwand ohne Anforderung, H 4 m, D 150 mm, Gipsplatte 2-lagig ca. 100 m2 Trennwand Rw 58 dB, H 4 m, D 150 mm, Gipsplatte 2-lagig ca. 250 m2 Trennwand Rw 63 dB, H 4 m, D 150 mm, Gips-Feuerschutzplatte 2-lagig ca. 250 m2 Trennwand F30, H 4 m, D 150 mm, Gipsplatte 2-lagig ca. 60 m2 Trennwand F30, H 4 m, D 150 mm, Gipsplatte 2-lagig, imprägniert ca. 130 m2 Trennwand Rw 58 dB, F30, H 4 m, D 150 mm, Gipsplatte 2-lagig ca. 80 m2 Trennwand Rw 63 dB, F30, H 4 m, D 150 mm, Gips-Feuerschutzplatte 2-lagig ca. 220 m2 Trennwand Doppelständer, H 4 m, D 350 - 400 mm, Gipsplatte 2-lagig ca. 100 m2 Vorsatzschalen, H 4 m, D bis 300 mm, teils Rw 58 bzw. 63, teils impr. Feuerschutzpl. ca. 120 m2 Unterdecke, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 580 mm ca. 25 m2 Unterdecke, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 850 mm ca. 15 m2 Unterdecke, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 930 mm ca. 65 m2 Unterdecke, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 1.100 mm ca. 80 m2 Unterdecke Alpha w 1, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 500 mm ca. 500 m2 Unterdecke Alpha w 1, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 580 mm ca. 460 m2 Unterdecke Alpha w 1, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 850 mm ca. 50 m2 Unterdecke Alpha w 1, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 930 mm ca. 175 m2 Unterdecke Alpha w 1, Mineralplatte D 15 mm, L/B 625/625, Abhänge-H 1.100 mm ca. 500 m2 Anschluss Winkelprofil, verzinkter Stahl, Weiß ca. 1.150 m Unterdecke, Mineralplatte Hygiene D 20 mm, L/B 625/625, Abhänge-H 850 mm ca. 20 m2 Unterdecke, Mineralplatte Hygiene D 20 mm, L/B 625/625, Abhänge-H 1.100 mm ca. 85 m2 Unterdecke Alpha w 1, Mineralplatte Hygiene D 20 mm, L/B 625/625, Abhänge-H 850 mm ca. 20 m2 Unterdecke Alpha w 0,95, Mineralpl. Hygiene D 20 mm, L/B 625/625, Abhänge-H 850 mm ca. 20 m2 Anschluss Winkelprofil an Hygienedecke, verzinkter Stahl, Weiß ca. 240 m Wandabsorber, LxBxT 2700/600/40 mm, Schallabsorptionsgrad 1, Absorptionsklasse A ca. 140 m2 Wandabsorber Hygiene, LxBxT 2700/600/40 mm, Schallabs. 1, Absorptionsklasse A ca. 10 m2

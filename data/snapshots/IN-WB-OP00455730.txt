@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00455730
+Notice type: Contract Award
+Notice date: 09-Jul-2026
+Country: India
+Project: P179337 - Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Bid reference: IN-AHIDMS-526826-CW-RFB
+Bid description: Repair and renovation work in Karimganj Civil Hospital, Sribhumi, Assam under ASSIST project.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179337-Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Loan/Credit/TF Info:IBRD-95700
+Bid/Contract Reference No:IN-AHIDMS-526826-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Repair and Renovation works under ASSIST project for Repair and renovation work in Karimganj Civil Hospital, Sribhumi, Assam
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/07
+Duration of Contract
+2 Year(s)
+Awarded Bidder(s):
+M/S MACROCOSM BUILDERS (592197)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 132989999.68
+Signed Contract price
+INR 132989999.68
+[REDACTED]

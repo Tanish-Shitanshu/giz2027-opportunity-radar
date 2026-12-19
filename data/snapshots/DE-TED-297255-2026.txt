@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 297255-2026
+Notice type: can-standard
+Publication date: 2026-04-30+02:00
+Notice title [DEU]: Deutschland – Einbau von Toren – Hallbergmoos "Neubau Feuerwehr Goldach'' - Toranlage
+Notice title [ENG]: Germany – Installation of gates – Hallbergmoos "Neubau Feuerwehr Goldach'' - Toranlage
+Procedure title [DEU]: Hallbergmoos "Neubau Feuerwehr Goldach'' - Toranlage
+Buyer [DEU]: BayernGrund Grundstücksbeschaffungs- und -erschließungs-GmbH
+Winner [DEU]: Neimcke GmbH & Co KG
+CPV: 45421148
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 9bf764f1-5e2e-4e0f-8683-a4cfc322de9c
+Official language: DEU
+
+Procedure description [DEU]:
+Toranlage für den Neubau eines Feuerwehrgerätehauses mit Waschhalle und Schlauchturm in Hallbergmoos
+Lot title [DEU]: Hallbergmoos "Neubau Feuerwehr Goldach'' - Toranlage
+
+Lot description [DEU]:
+Neubau eines Feuerwehrgerätehauses mit Waschhalle und Schlauchturm LAGE DER BAUSTELLE: - Gemeinde: Hallbergmoos - Gemarkung: 85399 Goldach - Flurstück: Nr. 2024/2 Hauptstraße ANGABEN ZUR BAUSTELLE - Grundstücksfläche: ca. 10.000 m² - Grundfläche Gebäude: ca. 3.100 m² - Grundfläche Außenanlagen: ca. 4.000 m² - Brutto-Rauminhalt: ca. 19.100.00 m³ - OKFB 0.00 = 462.60 ü.NN - GOK i.M. = 461.95 ü.NN BAUWEISE: Flächengründung, Streifen- und Einzelfundamente Massivbau Stahlbeton und Mauerwerk Tragwerk als Holzkonstruktion aus Bindern und Pfetten Dachaufbau Schalung, Dämmung, Abdichtung und Begrünung Fassade in Teilbereichen Metall-Kassetten BAUSEITIGE VORLEISTUNGEN: Voraushub und Bodenaustausch, Rohbau, Zimmerer, Dachabdichtung, Fassade LEISTUNGEN Toranlagen: - 7 Sektionaltore für die Fahrzeughalle - 1 Sektionaltor für die Waschhalle

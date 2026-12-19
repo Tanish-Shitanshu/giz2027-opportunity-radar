@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 26011-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 14895 Neubau eines Bevölkerungsschutzzentrums in Verl - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 14895 Neubau eines Bevölkerungsschutzzentrums in Verl - Rohbauarbeiten
+Procedure title [DEU]: 14895 Neubau eines Bevölkerungsschutzzentrums in Verl - Rohbauarbeiten
+Buyer [DEU]: Kreis Gütersloh
+CPV: 45223220, 45262311
+Place of performance (NUTS): DEA42
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-22+01:00
+Procedure identifier: cf0433a6-43c7-4ffd-8a66-f942cab8891d
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten: - ca. 1.000 m3 Fundamentaushub - ca. 70 m3 Lieferung und Einbau RC-Material Betonarbeiten Hauptgebäude u. Fahrzeughallen: - ca. 7.800 m2 Perimeterdämmung - ca. 1.250 m2 Schalung Bodenplatte u. Fundamente - ca. 2.850 m3 Ortbeton Bodenplatte u. Fundamente C30/37 WU D 25-50cm - ca. 7.000 m2 Flügelglätten Bodenplatte - ca. 1.250 m3 Ortbeton Wände C30/37 D 25-25cm - ca. 4.750 m2 Schalung Wände - ca. 720 m3 Ortbeton Wände C30/37 SB 2 D 15-25 cm - ca. 5.800 m2 Schalung Wände SB 2 - ca. 1.770 m3 Ortbeton Decken u. UZ C30/37 - ca. 9.600 m2 Schalung Decken u. UZ - ca. 400 m3 Ortbeton Wände C30/37 SB 3 D 15-25 cm - ca. 3.000 m2 Schalung Wände SB 3 - ca. 940 t Betonstabstahl B500A - Fertigteiltreppen SB 3 - ca. 50 St Einzelfundamente mit Köcher - ca. 400 m Fertigteil-Stützen rechteckig C50/60 SB 2 - ca. 410 m Fertigteil-Vollwandplatten C30/37 Stahlbauarbeiten: - ca. 145 t Fachwerkträger Stahl S235 L 25m Abdichtungsarbeiten, Mauerarbeiten und TGA siehe weitere Beschreibung
+Lot title [DEU]: 14895 Neubau eines Bevölkerungsschutzzentrums in Verl - Rohbauarbeiten
+
+Lot description [DEU]:
+Erdarbeiten: - ca. 1.000 m3 Fundamentaushub - ca. 70 m3 Lieferung und Einbau RC-Material Betonarbeiten Hauptgebäude u. Fahrzeughallen: - ca. 7.800 m2 Perimeterdämmung - ca. 1.250 m2 Schalung Bodenplatte u. Fundamente - ca. 2.850 m3 Ortbeton Bodenplatte u. Fundamente C30/37 WU D 25-50cm - ca. 7.000 m2 Flügelglätten Bodenplatte - ca. 1.250 m3 Ortbeton Wände C30/37 D 25-25cm - ca. 4.750 m2 Schalung Wände - ca. 720 m3 Ortbeton Wände C30/37 SB 2 D 15-25 cm - ca. 5.800 m2 Schalung Wände SB 2 - ca. 1.770 m3 Ortbeton Decken u. UZ C30/37 - ca. 9.600 m2 Schalung Decken u. UZ - ca. 400 m3 Ortbeton Wände C30/37 SB 3 D 15-25 cm - ca. 3.000 m2 Schalung Wände SB 3 - ca. 940 t Betonstabstahl B500A - Fertigteiltreppen SB 3 - ca. 50 St Einzelfundamente mit Köcher - ca. 400 m Fertigteil-Stützen rechteckig C50/60 SB 2 - ca. 410 m Fertigteil-Vollwandplatten C30/37 Stahlbauarbeiten: - ca. 145 t Fachwerkträger Stahl S235 L 25m Abdichtungsarbeiten: ca. 2.900 m2 Dampfsperre Bitumenbahn Al+G200S5 ca. 1.300 m2 Abdichtung W2.1 PYE-PV200S5 Mauerarbeiten: - ca. 1.350 m2 Verblendklinker HD-Mauerziegel Kategorie I NF anthrazit nuanciert - ca. 1.350 m2 Kerndämmung MW 035 D 14cm - ca. 210 m Fertigteil-Läufersturz Bekleidung Klinker-Riemchen TGA: - ca. 580 m Grundleitungen - ca. 100 m Kabelschutzrohre - ca. 2.000 m Leerrohre - ca. 3.500 m2 Industriebodenheizung - ca. 1.250 m Fundamenterder Blitzschutzanlage

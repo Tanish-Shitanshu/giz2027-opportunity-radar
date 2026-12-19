@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 2219-2026
+Notice type: can-standard
+Publication date: 2026-01-05+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – SV-JWA-250321-001 - TW - TMN, Bauleistung Brückenbauwerk über DB Nordring
+Notice title [ENG]: Germany – Construction work for bridges – SV-JWA-250321-001 - TW - TMN, Bauleistung Brückenbauwerk über DB Nordring
+Procedure title [DEU]: SV-JWA-250321-001 - TW - TMN, Bauleistung Brückenbauwerk über DB Nordring
+Buyer [DEU]: Stadtwerke München GmbH
+Winner [DEU]: Max Bögl Stiftung & Co. KG
+CPV: 45221100, 45221110
+Place of performance (NUTS): DE212
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 2a2464b4-f7fd-47f4-ad9f-b36626ef5708
+Official language: DEU
+
+Procedure description [DEU]:
+TW - TMN, Bauleistung Brückenbauwerk über DB Nordring
+Lot title [DEU]: SV-JWA-250321-001 - TW - TMN, Bauleistung Brückenbauwerk über DB Nordring
+
+Lot description [DEU]:
+Die Maßnahme umfasst die Arbeiten für den Neubau eines Brückenbauwerks und der zugehörigen Rampenbauwerke mit Stützwänden im Zuge der Straßenbahnneubaustrecke Tram Münchner Norden. Das Brückenbauwerk führt über mehrere elektrifizierte Gleise der Deutschen Bahn AG auf einer Gesamtlänge von ca. 310 m. Wesentliche Mengen für den Überbau lauten: Stahl ca. 7000 t, Stahlbeton ca. 3100 m3. Die Herstellung des Überbaus erfolgt teils im Taktschiebeverfahren und teils im Einhubverfahren. Im Zuge der Maßnahme erfolgt auch der Rück- und Neubau von Lärmschutzwänden. Straßen- und Gleisarbeiten gehören nicht zum Umfang dieser Ausschreibung, allein Stopf- und Richtarbeiten im Bereich der DB-Gleise sind im Leistungsumfang enthalten.

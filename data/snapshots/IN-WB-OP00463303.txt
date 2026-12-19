@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00463303
+Notice type: Contract Award
+Notice date: 18-Aug-2026
+Country: India
+Project: P507865 - Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Bid reference: IN-ASSAM PWD-510399-CW-RFB
+Bid description: Package 44- Construction of additional 5 Nos. of classrooms with labs and additional facilities in 4 Nos. of secondary schools each under HAFLONG TERRITORIAL BUILDING DIVISION, HAFLONG, DIMA HASAO DISTRICT
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P507865-Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-ASSAM PWD-510399-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Package 44- Construction of additional 5 Nos. of classrooms with labs and additional facilities in 4 Nos. of secondary schools each under HAFLONG TERRITORIAL BUILDING DIVISION, HAFLONG, DIMA HASAO
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/01/28
+Duration of Contract
+1.5 Year(s)
+Awarded Bidder(s):
+M/S ATW (INDIA) PVT. LTD (629801)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 171176000.00
+Signed Contract price
+INR 171176000.00
+[REDACTED]

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 828839-2026
+Notice type: cn-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Erweiterung Waldstadt-GS (27), Los 14.3_neu Sanitär Neubau, Potsdam
+Notice title [ENG]: Germany – Plumbing and sanitary works – Erweiterung Waldstadt-GS (27), Los 14.3_neu Sanitär Neubau, Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.3_neu Sanitär Neubau, Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45330000, 45332400, 45232460, 45332000, 45332200, 45332300
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-13+01:00
+Procedure identifier: a329cd2b-77cc-4b5f-ad19-559f28103a34
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.3_neu Sanitär Neubau, Potsdam
+
+Lot description [DEU]:
+Installation von Trinkwasser-und Abwasserleitungen sowie sanitärer Einrichtungsgegenstände Installation von trockenen Feuerlöschleitungen

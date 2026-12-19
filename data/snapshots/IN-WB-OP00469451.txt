@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00469451
+Notice type: Invitation for Bids
+Notice date: 25-Nov-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-PUNJAB WRD-563402-CW-RFB
+Bid description: Dam Rehabilitation and Basic Facilities Civil Works-Package -1 of Perch Dam, District SAS Nagar, Punjab under DRIP-II.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-12-21T00:00:00Z
+Contact organization: Punjab Water Resources Division
+
+Notice text:
+Structural Rehabilitation Measures, Basic Facilities Improvement Works at PERCH DAM, Distt. S.A.S. Nagar, Punjab under DRIP Project.

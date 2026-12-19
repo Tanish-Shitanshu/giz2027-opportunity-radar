@@ -1,0 +1,27 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 518708-2026
+Notice type: cn-standard
+Publication date: 2026-07-27+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Lessing-Gymnasium, Lampertheim - Neubau Schulgebäude - Rohbau (T3)
+Notice title [ENG]: Germany – Structural shell work – Lessing-Gymnasium, Lampertheim - Neubau Schulgebäude - Rohbau (T3)
+Procedure title [DEU]: Lessing-Gymnasium, Lampertheim - Neubau Schulgebäude - Rohbau (T3)
+Buyer [DEU]: Eigenbetrieb Schule und Gebäudewirtschaft - Kreis Bergstraße - Vergabestelle
+CPV: 45223220, 45223500, 45262521
+Place of performance (NUTS): DE715
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-03+02:00
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 4ea0c1b6-de1c-457f-b5c5-3371fc8cf1aa
+Official language: DEU
+
+Procedure description [DEU]:
+Los 1 - Rohbauarbeiten: Stahlbeton-Skelettbau mit nachfolgenden Hauptpositionen 01.03: Gerüstarbeiten ca. 7.300 m² 01.04: Baugrube ca. 2.100 m³ 01.06: Grundleitungen ca. 200 m 01.17: Bodenplatte inkl. Abdichtung als FBV ca. 3.000 m² 01.18: Wände und Brüstungen ca. 10.000 m² 01.19: Stützen ca. 350 Stk. 01.20: Decken ca. 11.500 m² 01.24: Schalung Wände ca. 21.000 m² 01.25: Schalung Stützen ca. 2.000 m² 01.26: Schalung Decken ca. 11.500 m² 01.29: Treppen-Fertigteile: 32 Stk. 01.34: Dämmung Bodenplatte ca. 3.000 m² Los 2 - Verblendmauerwerk: Klinker und Formstein-Klinker mit nachfolgenden Hauptpositionen 01.01: Gerüstarbeiten ca. 7.300 m² 01.02: Kerndämmung Verblendmauerwerk: ca. 4.000 m² 01.03: Konsolanker und Unterkonstruktion: ca. 2.000 Stk. 01.03: Verblender Normalstein EG + E1: ca. 1.200 m² 01.03: Verblender Formstein E2-E4: ca. 2.800 m² 01.03: Fertigteile als Sturz: ca. 1.000 m 01.03: Fertigteile als Fensterbänke: ca. 1.000 m
+Lot title [DEU]: Lessing-Gymnasium, Lampertheim - Neubau Schulgebäude - Rohbau - Los 1: Rohbauarbeiten (T3)
+Lot title [DEU]: Lessing-Gymnasium, Lampertheim - Neubau Schulgebäude - Rohbau - Los 2: Verblendmauerwerk (T3)
+
+Lot description [DEU]:
+Los 1 - Rohbauarbeiten: Stahlbeton-Skelettbau mit nachfolgenden Hauptpositionen 01.03: Gerüstarbeiten ca. 7.300 m² 01.04: Baugrube ca. 2.100 m³ 01.06: Grundleitungen ca. 200 m 01.17: Bodenplatte inkl. Abdichtung als FBV ca. 3.000 m² 01.18: Wände und Brüstungen ca. 10.000 m² 01.19: Stützen ca. 350 Stk. 01.20: Decken ca. 11.500 m² 01.24: Schalung Wände ca. 21.000 m² 01.25: Schalung Stützen ca. 2.000 m² 01.26: Schalung Decken ca. 11.500 m² 01.29: Treppen-Fertigteile: 32 Stk. 01.34: Dämmung Bodenplatte ca. 3.000 m²
+
+Lot description [DEU]:
+Los 2 - Verblendmauerwerk: Klinker und Formstein-Klinker mit nachfolgenden Hauptpositionen 01.01: Gerüstarbeiten ca. 7.300 m² 01.02: Kerndämmung Verblendmauerwerk: ca. 4.000 m² 01.03: Konsolanker und Unterkonstruktion: ca. 2.000 Stk. 01.03: Verblender Normalstein EG + E1: ca. 1.200 m² 01.03: Verblender Formstein E2-E4: ca. 2.800 m² 01.03: Fertigteile als Sturz: ca. 1.000 m 01.03: Fertigteile als Fensterbänke: ca. 1.000 m

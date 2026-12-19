@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 10714-2026
+Notice type: cn-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Isestraße 144-146 - Werksteinfassade
+Notice title [ENG]: Germany – Facade work – Isestraße 144-146 - Werksteinfassade
+Procedure title [DEU]: Isestraße 144-146 - Werksteinfassade
+Buyer [DEU]: SBH | Schulbau Hamburg
+CPV: 45443000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 9750000 EUR
+Estimated value: 9750000 EUR
+Tender deadline: 2026-02-10+01:00
+Procedure identifier: 77157f68-73a8-48ef-90c1-fd0f7bf8767f
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Die Freie und Hansestadt Hamburg, vertreten durch Schulbau Hamburg I SBH beabsichtigt, aufgefordert durch die Behörde für Schule und Berufsbildung, am Standort Isestraße 144-146 in 20149 Hamburg Eimsbüttel zwei Bestandsgebäude zur Neugründung einer Grundschule zu sanieren. Das Grundstück beherbergt derzeit das Landesinstitut für Lehrerbildung und Schulentwicklung (LI) und soll nach Baufertigstellung des 1.BA 2025 bereits teilweise, ab Beendigung des 2.BA 2027 vollständig, der zukünftigen 2,5 zügigen Grundschule Isestraße Raum bieten. Montieren einer hinterlüfteten Fassade als Werksteinfassade inkl. Wärmedämmung und Unterkonstruktion. --------------- Hier: Werksteinfassade --------------- Werksteinfassade inkl. Unterkonstruktion, befestigt an Stahlbeton oder Mauerwerk, 350 m2 Wärmedämmung für hinterlüftete Fassade, Mineralwolle, ca. 300 m2 Sockeldämmung/ Perimeterdämmung ca. 150 m2
+Lot title [DEU]: Isestraße 144-146 - Werksteinfassade
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Die Freie und Hansestadt Hamburg, vertreten durch Schulbau Hamburg I SBH beabsichtigt, aufgefordert durch die Behörde für Schule und Berufsbildung, am Standort Isestraße 144-146 in 20149 Hamburg Eimsbüttel zwei Bestandsgebäude zur Neugründung einer Grundschule zu sanieren. Das Grundstück beherbergt derzeit das Landesinstitut für Lehrerbildung und Schulentwicklung (LI) und soll nach Baufertigstellung des 1.BA 2025 bereits teilweise, ab Beendigung des 2.BA 2027 vollständig, der zukünftigen 2,5 zügigen Grundschule Isestraße Raum bieten. Montieren einer hinterlüfteten Fassade als Werksteinfassade inkl. Wärmedämmung und Unterkonstruktion. --------------- Hier: Werksteinfassade --------------- Werksteinfassade inkl. Unterkonstruktion, befestigt an Stahlbeton oder Mauerwerk, 350 m2 Wärmedämmung für hinterlüftete Fassade, Mineralwolle, ca. 300 m2 Sockeldämmung/ Perimeterdämmung ca. 150 m2

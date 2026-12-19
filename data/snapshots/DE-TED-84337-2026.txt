@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 84337-2026
+Notice type: can-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Industriebauten – VE 300-061 Gebäude Druckerhöhungsanlage L0211A
+Notice title [ENG]: Germany – Construction work for industrial buildings – VE 300-061 Gebäude Druckerhöhungsanlage L0211A
+Procedure title [DEU]: VE 300-061 Gebäude Druckerhöhungsanlage L0211A
+Buyer [DEU]: Facility for Antiproton and Ion Research in Europe GmbH (FAIR GmbH)
+Winner [DEU]: S & V Bau GmbH
+CPV: 45213250, 45223220, 45261410, 45262670, 45233228, 45231300, 45112713
+Place of performance (NUTS): DE711
+Procedure type: open
+Contract nature: works
+Total value: 518973.71 EUR
+Result value: 518973.71 EUR
+Procedure identifier: 8c87a7a2-4445-474d-967c-94a7fafdedac
+Official language: DEU
+
+Procedure description [DEU]:
+Die FAIR GmbH errichtet im Rahmen eines internationalen Forschungsvorhabens den neuen Beschleunigerkomplex "FAIR" (Facility for Antiproton and Ion Research) - nachfolgend als Projekt FAIR bezeichnet - mit Anbindung an die vorhandene GSI- Beschleunigeranlage. Gegenstand des vorliegenden Vergabeverfahrens (VE300-061) ist der Neubau eines ausbaufähigen Gebäudes "L0211A" inkl. Grundleitungen für eine Pumpendruckerhöhungsanlage.
+Lot title [DEU]: VE 300-061 Gebäude Druckerhöhungsanlage L0211A
+
+Lot description [DEU]:
+Gegenstand des Auftrags ist der Neubau des Gebäudes "L0211A Pumpdruckerhöhungsanlage Frischwasser" als ausbaufähiges Gebäude mit Grundleitungen für das Internationalen Beschleunigerzentrum für die Forschung mit Ionen und Antiprotonen. Die wesentlichen Leistungen sind: - Ca. 100 m3 Erdaushub für Baugrube, - Ca. 20 m3 Bodenaustausch - Ca. 450 m2 Betonarbeiten für Bodenplatte, Außenwände und Dachdecke, WU-Beton, mit SB1 einschl. Schalung, Bewehrung und Einbauteilen - Ca. 110 m2 Dachabdichtungsaufbau mit Dampfsperre, Gefälledämmung EPS / CG und 3- lagiger bituminöser Abdichtung, - Ca. 45 lfm Randbohle mit Dachrandabschlussprofil, Dachrinne, Fallrohr, Anschlussstücke - Ca. 150 m2 Fassadenarbeiten mit CG-Dämmung und großflächigen Streckmetallelementen, - Ca. 2 St. 2-flg. Außentüren, Abmessungen (H x B) 3,00 x 2,3 m, mit Schwelle und außenliegendem Gitterrost, befahrbar mit Gabelstapler, - Ca. 95 m2 Bodenbeschichtung aus Epoxidharz inkl. vorbereitender Maßnahmen, - Ca. 110 m2 Wandbeschichtung Dispersionsfarbe, inkl. vorbereitender Maßnahmen - Ca. 95 m2 Deckenbeschichtung Dispersionsfarbe, inkl. vorbereitender Maßnahmen - Grundleitungen bis 3m vor Rohbau im Außenbereich, PEHD Nennweiten DN150 bis DN300, sowie KG-Leitungen DN150 - Ca. 60m2 Dachbegrünungsarbeiten Einschl. Baustelleneinrichtung, Gerüsten und Technischer Bearbeitung

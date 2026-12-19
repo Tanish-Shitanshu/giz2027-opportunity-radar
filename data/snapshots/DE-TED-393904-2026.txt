@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 393904-2026
+Notice type: can-standard
+Publication date: 2026-06-09+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – 6141-14 Umbau und Erweiterung Bürgersaal in Geisenhausen, Gewerk 2418-303 Baumeisterarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete work – 6141-14 Umbau und Erweiterung Bürgersaal in Geisenhausen, Gewerk 2418-303 Baumeisterarbeiten
+Procedure title [DEU]: 6141-14 Umbau und Erweiterung Bürgersaal in Geisenhausen, Gewerk 2418-303 Baumeisterarbeiten
+Buyer [DEU]: Markt Geisenhausen
+Winner [DEU]: Breiteneicher GmbH
+CPV: 45262310, 45000000, 45223220, 45262500
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Total value: 1107185.47 EUR
+Result value: 1107185.47 EUR
+Procedure identifier: 3dc3b370-a3f9-46ee-939d-d9dff334b548
+Official language: DEU
+
+Procedure description [DEU]:
+Erstellung der Rohbauarbeiten vorwiegend in Stahlbeton. - Ca. 230m³ Beton für Bodenplatte - Ca. 240m² Stahlbetonwände in Ortbeton - Ca. 1050m² Stahlbetondecken als Halbfertigteil - Ca. 350m² Stahlbetonwände als Halbfertigteil - Ca. 500m² Stahlbetonwände als Thermowand - Ca. 100t Betonstahl
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Erstellung der Rohbauarbeiten vorwiegend in Stahlbeton. - Ca. 230m³ Beton für Bodenplatte - Ca. 240m² Stahlbetonwände in Ortbeton - Ca. 1050m² Stahlbetondecken als Halbfertigteil - Ca. 350m² Stahlbetonwände als Halbfertigteil - Ca. 500m² Stahlbetonwände als Thermowand - Ca. 100t Betonstahl

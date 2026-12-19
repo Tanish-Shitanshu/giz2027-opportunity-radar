@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 28690-2026
+Notice type: cn-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Ausrüstung für Kläranlage – Klärwerk Osnabrück - Erneuerung Biologie 1-2 Los M3
+Notice title [ENG]: Germany – Sewage plant equipment – Klärwerk Osnabrück - Erneuerung Biologie 1-2 Los M3
+Procedure title [DEU]: Klärwerk Osnabrück - Erneuerung Biologie 1-2 Los M3
+Buyer [DEU]: SWO Netz GmbH
+CPV: 45252130
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: 3d55d849-bc58-4e68-ab41-52a295d09bf6
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung Biologie 1-2 - Los M3 Verfahrens- und maschinentechnische Ausrüstung Rücklaufschlammpumpen
+Lot title [DEU]: Klärwerk Osnabrück - Erneuerung Biologie 1-2 Los M3
+
+Lot description [DEU]:
+- Baustelleneinrichtung, Erstellung von Werkstatt und Montageplanung, Dokumentation und Nachweisen - Durchführung Inbetriebnahme und Probebetrieb der neuen Anlagen - Restentleerung und Reinigung der Rücklaufschlammkammern - Demontage und Entsorgung der 3 alten Schneckenpumpen - Lieferung, Montage und Inbetriebnahme der 3 neuen Rohrschneckenpumpen - Lieferung und Montage Edelstahlaufkantung auf der Stahlbeton-Wandkrone zur Abdichtung gegen Rückfließen von Oberwasser

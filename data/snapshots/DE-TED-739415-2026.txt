@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 739415-2026
+Notice type: cn-standard
+Publication date: 2026-10-26+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Stadtbahnprogrammm Halle, Vorhaben 14.4 Merseburger Straße Süd, BUW Ammendorf, Hochbau
+Notice title [ENG]: Germany – Building construction work – Stadtbahnprogrammm Halle, Vorhaben 14.4 Merseburger Straße Süd, BUW Ammendorf, Hochbau
+Procedure title [DEU]: Stadtbahnprogrammm Halle, Vorhaben 14.4 Merseburger Straße Süd, BUW Ammendorf, Hochbau
+Buyer [DEU]: Hallesche Verkehrs-Aktiengesellschaft
+CPV: 45210000, 45232220
+Place of performance (NUTS): DEE02
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: d1263d63-f857-45fa-afc9-4fa9c6ffcceb
+Official language: DEU
+
+Procedure description [DEU]:
+Das neue BUW Ammendorf ersetzt nach Fertigstellung das bestehende BUW Ammendorf. Bei dem Hochbau für das BUW handelt es sich um ein mit einem Kriechkeller unterkellertes eingeschossiges Gebäude, welches auf einer Bodenplatte aus wu-Beton gegründet wird. Die aufgehenden Wände werden im Wesentlichen aus Stahlbeton-Halbfertigteilen, ein Teil der Innenwände auch als Voll-Fertigteil erstellt. Die Kellerdecke im Sozialbereich wird ebenfalls als Voll-Fertigteil gefertigt. Die Anlagenräume erhalten einen aufgeständerten Schaltwartenboden (Bestandteil Los 4) und die Traforäumen einen aufgeständerten Fußboden mit Trafoführungsschienen und Gitterrosten. Die Gebäudedecke wird aus Filigrandecken sowie Aufbeton gefertigt. Das Gesamtbauvorhaben gliedert sich in mehrere Lose, welche von unterschiedlichen Firmen ausgeführt werden. LOS 1 Tiefbau für Hochbau LOS 2 Hochbau LOS 3 Kabel, Tiefbau LOS 4 Technische Ausrüstung LOS 5 Fahrleitung LOS 6 Arbeiten im Bestand
+Lot title [DEU]: Stadtbahnprogrammm Halle, Vorhaben 14.4 Merseburger Straße Süd, BUW Ammendorf, Hochbau
+
+Lot description [DEU]:
+Bei dem Hochbau für das BUW handelt es sich um ein mit einem Kriechkeller unterkellertes eingeschossiges Gebäude, welches auf einer Bodenplatte aus wu-Beton gegründet wird. Die aufgehenden Wände werden im Wesentlichen aus Stahlbeton-Halbfertigteilen, ein Teil der Innenwände auch als Voll-Fertigteil erstellt. Die Kellerdecke im Sozialbereich wird ebenfalls als Voll-Fertigteil gefertigt. Die Anlagenräume erhalten einen aufgeständerten Schaltwartenboden (Bestandteil Los 4) und die Traforäumen einen aufgeständerten Fußboden mit Trafoführungsschienen und Gitterrosten. Die Gebäudedecke wird aus Filigrandecken sowie Aufbeton gefertigt. Die mit gegenständlicher Veröffentlichung abrufbaren Vergabeunterlagen werden zum Zeitpunkt der Aufforderung zur Angebotsabgabe noch weiter konkretisiert. Die mit Bekanntmachung veröffentlichten Vergabeunterlagen sind als Grundlage zu sehen, interessierten Unternehmen eine Entscheidung über die Teilnahme zu ermöglichen (siehe auch Erfordernis nach Begründung zu § 41 Abs. 1 SektVO)

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00469793
+Notice type: Contract Award
+Notice date: 19-Sep-2026
+Country: India
+Project: P175728 - Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Bid reference: IN-AMC-525193-CW-RFP
+Bid description: Rehabilitation of Sewer line for Eastern side of city (Package 3) from i) Odhav 310 to Panjrapole Char Rasta to Nirant Cross Road to Mahadev imperial ii) Metro Pillar No 99 to Nirant Char Rasta
+Procurement group: CW
+Procurement method: RFP - Request for Proposals
+
+Notice text:
+Contract Award
+Project:P175728-Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Loan/Credit/TF Info:IBRD-94490
+Bid/Contract Reference No:IN-AMC-525193-CW-RFP
+Procurement Method:RFP-Request for Proposals
+Scope of Contract:Rehabilitation of Existing Sewer Lines on Eastern Side of City of Ahmedabad Package 3
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/18
+Duration of Contract
+730 Day(s)
+Awarded Bidder(s):
+WELSPUN MICHIGAN ENGINEERS LIMITED (1064188)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1217601360.00
+Signed Contract price
+INR 1310466075.10
+[REDACTED]

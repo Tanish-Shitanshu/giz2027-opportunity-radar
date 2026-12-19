@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 181777-2026
+Notice type: cn-standard
+Publication date: 2026-03-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Moselvorgelände und Festplatz in Zell (Mosel) - Los 12 - Betonbauarbeiten (Aussichtsplattform)-
+Notice title [ENG]: Germany – Construction work – Moselvorgelände und Festplatz in Zell (Mosel) - Los 12 - Betonbauarbeiten (Aussichtsplattform)-
+Procedure title [DEU]: Moselvorgelände und Festplatz in Zell (Mosel) - Los 12 - Betonbauarbeiten (Aussichtsplattform)-
+Buyer [DEU]: Verbandsgemeindeverwaltung Zell (Mosel)
+CPV: 45000000, 45262300
+Place of performance (NUTS): DEB1C
+Procedure type: open
+Contract nature: works
+Total value: 430000 EUR
+Estimated value: 430000 EUR
+Tender deadline: 2026-04-15+02:00
+Procedure identifier: 49bf01cb-4905-42fc-9502-1b8f85eff37d
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Zell beabsichtigt die Neugestaltung des Moselufers in mehreren Abschnitten. Im Rahmen der Baumaßnahme werden die Oberflächen neu gestaltet, Treppen- und Sitzstufenanlagen errichtet und die Bepflanzung hergestellt.
+Lot title [DEU]: Moselvorgelände und Festplatz in Zell (Mosel) - Los 12 - Betonbauarbeiten (Aussichtsplattform)-
+
+Lot description [DEU]:
+Neugestaltung des Moselvorgeländes und des Festplatzes in Zell (Mosel) Los 12 - Betonbauarbeiten (Aussichtsplattform) - ca. 750 m3 Erdaushub für Baugrube durchführen - ca. 30 m3 Beton für Bodenplatte einbauen - ca. 10 t Baustahl für aufgehende Wände einbauen - ca. 90 m3 Ortbeton für aufgehende Wände einbauen - ca. 11 t Baustahl für Überbau einbauen - ca. 40 m3 Ortbeton für Überbau einbauen - ca. 50 m2 Verblendmauerwerk aus Naturstein senkrecht herstellen - 1 Stück Schriftzug aus Betonfertigteil einbauen

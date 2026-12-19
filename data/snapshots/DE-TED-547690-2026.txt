@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 547690-2026
+Notice type: cn-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterung und Sanierung Maria-Friedenschule - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Erweiterung und Sanierung Maria-Friedenschule - Rohbauarbeiten
+Procedure title [DEU]: Erweiterung und Sanierung Maria-Friedenschule - Rohbauarbeiten
+Buyer [DEU]: Stadt Coesfeld
+CPV: 45223220
+Place of performance (NUTS): DEA35
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-25+02:00
+Procedure identifier: 636d76ad-ddec-4cbb-8f74-9167dc208fa7
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Coesfeld beabsichtigt, die in den 1970er Jahren erbaute Grundschule Maria-Frieden auf dem ca. 11500m² großen Grundstück umfassend barrierefrei zu sanieren und baulich zu erweitern. Das Bestandsgebäude mit ca. 2740m² BGF erhält eine vorgehängte Holzrahmenfassade inkl. Betonsockel und wurde im 1. Bauabschnitt um einen im Süden liegenden und direkt anschließenden Anbau in Massivbauweise und Holzrahmenfassade inkl. Betonsockel zweigeschossig mit ca. 1520m² BGF Fläche erweitert. Die OGS findet in einem kleineren eingeschossigen Anbau mit ca. 215m² BGF an der Ostseite des Grundstücks direkt hinter der Sporthalle, ebenfalls mit Holzrahmenfassade und Betonsockel platz. Die Sporthalle mit insgesamt ca. 525m² BGF wird im Rahmen der Fassadensanierung wie die Schule mit einer Holzrahmenfassade und Betonsockel äußerlich saniert. Die Freianlagen werden grundlegend neu gestaltet. Zukünftig soll die Schule dreizügig betrieben werden und durch clusterartige Raumstrukturen den Anforderungen an einen zeitgemäßen Schulbau gerecht werden. Die zu planende Hauptnutzfläche beträgt ca. 3.200m². Für das Projekt Maria Frieden Gesamtschule wird eine Zertifizierung nach den Vorgaben der Deutschen Gesellschaft für Nachhaltiges Bauen (DGNB) in dem Nutzungsprofil Sanierung Bildungsbauten - Version 2021 angestrebt.
+Lot title [DEU]: Erweiterung und Sanierung Maria-Friedenschule - Rohbauarbeiten
+
+Lot description [DEU]:
+Übersicht der Massen Umbau, Erweiterung 2 Räume OGS: Erdaushub für neue Sohle ca. 90 t Arbeits- und Schutzgerüst ca. 1.170 m2 Ortbeton ca. 280 m3 Schalung ca. 730 m2 Aufzugsschacht aus Ortbeton Betonstahl ca. 33 t Mauerwerk ca. 480 m2 Stahlbau 2,4 t Abwasserkanal ca. 800 m Schächte ca. 16 Stück

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 676093-2026
+Notice type: cn-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – SCS-ERT-BAII-Abbrucharbeiten AB
+Notice title [ENG]: Germany – Construction work – SCS-ERT-BAII-Abbrucharbeiten AB
+Procedure title [DEU]: SCS-ERT-BAII-Abbrucharbeiten AB
+Buyer [DEU]: Stadt Augsburg
+CPV: 45000000, 45111100
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-16+02:00
+Procedure identifier: 77090f59-f52c-4a59-8245-2f1b8b6708e9
+Official language: DEU
+
+Procedure description [DEU]:
+-Rückbauarbeiten von Stahlbeton- und Mauerwerksteilen -Demontage Bestandsfenster und -türen -Rückbauarbeiten von Stahl und Metallbauteilen -Rückbauarbeiten der Bodenbeläge und Estrich -Demontage der Abhang- und Trockenbaudecken -Rückbauarbeiten der Wandbeläge -Rückbauarbeiten der WC-Trennwände -Demontage sonstiger Bauteile wie Stützenverkleidungen, Einbauschränken, Kleinstbauteilen und Zäunen im Außenbereich -Rückbauarbeiten der Dachkonstruktion
+Lot title [DEU]: SCS-ERT-BAII-Abbrucharbeiten AB
+
+Lot description [DEU]:
+-Rückbauarbeiten von Stahlbeton- und Mauerwerksteilen -Demontage Bestandsfenster und -türen -Rückbauarbeiten von Stahl und Metallbauteilen -Rückbauarbeiten der Bodenbeläge und Estrich -Demontage der Abhang- und Trockenbaudecken -Rückbauarbeiten der Wandbeläge -Rückbauarbeiten der WC-Trennwände -Demontage sonstiger Bauteile wie Stützenverkleidungen, Einbauschränken, Kleinstbauteilen und Zäunen im Außenbereich -Rückbauarbeiten der Dachkonstruktion

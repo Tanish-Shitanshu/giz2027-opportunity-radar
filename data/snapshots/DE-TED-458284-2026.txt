@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 458284-2026
+Notice type: cn-standard
+Publication date: 2026-07-03+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Gymnasium im Schloss - Neubau Entlastungsbau II - Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Gymnasium im Schloss - Neubau Entlastungsbau II - Trockenbauarbeiten
+Procedure title [DEU]: Gymnasium im Schloss - Neubau Entlastungsbau II - Trockenbauarbeiten
+Buyer [DEU]: Stadt Wolfenbüttel
+CPV: 45324000, 45421148
+Place of performance (NUTS): DE91B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-03+02:00
+Procedure identifier: 79c7a296-28d2-4507-a1e2-b559626477cd
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Wolfenbüttel beabsichtigt für den Entlastungsbau II des Gymnasiums im Schloss die dazu notwendigen Trockenbauarbeiten zu vergeben.
+Lot title [DEU]: Gymnasium im Schloss - Neubau Entlastungsbau II - Trockenbauarbeiten
+
+Lot description [DEU]:
+Erweiterungsbau an das bestehende Gymnasium im Schloss, Schlossplatz 13, in Wolfenbüttel. Erweiterungsbau mit tragenden Elementen aus Stahlbeton, mit Innen- und Außenwänden aus Holztafelwänden und Decken als Holzverbunddecken, in der Sanitärmittelzone mit Stahlbetonkern. Folgende Leistungen sollen ausgeführt werden: Trockenbauarbeiten

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 131004-2026
+Notice type: cn-standard
+Publication date: 2026-02-25+01:00
+Notice title [DEU]: Deutschland – Installation von elektrischen Leitungen – VE-404 Elektrotechnik
+Notice title [ENG]: Germany – Electrical installation work – VE-404 Elektrotechnik
+Procedure title [DEU]: VE-404 Elektrotechnik
+Buyer [DEU]: Stadt Roth
+CPV: 45310000, 45311000, 45314000, 45315100, 45317300
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-26+01:00
+Procedure identifier: 0506589f-9097-49cf-bf91-3628dabc30bf
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. Das Gesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände bestehen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtung und einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf: R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau Position Beschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² - Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UK Dach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-404 Elektrotechnik
+
+Lot description [DEU]:
+Baustrom - 1x NSHV - 3 Unterverteilungen + Kleinverteiler- KNX-System - ca. 200 m Kabelrinne- ca. 10.000 m NYM-Leitungen- ca. 290 Leuchten- ca. 350 Steckdosen- äußerer Blitzschutz- IP-Klingelanlage

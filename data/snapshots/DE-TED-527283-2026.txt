@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 527283-2026
+Notice type: can-standard
+Publication date: 2026-07-30+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Erweiterung Grundschule Trostberg - Gewerk: Fassadenbekleidungsarbeiten
+Notice title [ENG]: Germany – Facade work – Erweiterung Grundschule Trostberg - Gewerk: Fassadenbekleidungsarbeiten
+Procedure title [DEU]: Erweiterung Grundschule Trostberg - Gewerk: Fassadenbekleidungsarbeiten
+Buyer [DEU]: Stadt Trostberg
+Winner [DEU]: Frahammer GmbH & Co. KG
+CPV: 45443000
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Total value: 176777 EUR
+Result value: 176777 EUR
+Procedure identifier: bca95ce3-fc53-495a-832c-53bc07df3b21
+Official language: DEU
+
+Procedure description [DEU]:
+Arbeiten für vorgehängte, hinterlüftete Fassade am Erweiterungsbau der Grundschule
+Lot title [DEU]: Erweiterung Grundschule Trostberg - Gewerk: Fassadenbekleidungsarbeiten
+
+Lot description [DEU]:
+Die hinterlüftete Fassadenbekleidung ist auf bauseitigen Wänden aus Stahlbeton herzustellen. Gesamtaufbau ca. 30 cm. Höhe von ca. 0,0 m bis ca. 13 m ab OK Gelände. Unterkonstruktion in Aluminium mit System Profilen. Befestigung der Fassadenplatten sichtbar mit Systembefestigungsmitteln. 3 verschiedene Fassadenplattentypen bzw. Farbtöne. Zu den Arbeiten gehören unter anderem: - UK ca 470 m² - Wärmedämmung aus Steinwolle 200 ca. 450 m² - Wärmedämmung Außenwand Sockel EPS 20 cm ca. 110 m² - Fassadenbekleidung Aluminiumverbundplatten ca. 450 m² - statische Berechnung und Werkplanung der Fassadenbekleidung

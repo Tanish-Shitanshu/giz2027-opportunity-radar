@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 651150-2026
+Notice type: cn-standard
+Publication date: 2026-09-22+02:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Baumeisterarbeiten
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Markt Freihung
+CPV: 45252100
+Place of performance (NUTS): DE234
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-26+01:00
+Procedure identifier: 00e5a46d-632c-4e0d-939a-baa6429027d5
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Kläranlage Baumeisterarbeiten
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Sanierung Kläranlage, Baumeisterarbeiten- Abbruch Stahlbeton, ca. 50 m³, ca. 300 m Rückbau Rohrleitungen- Wasserhaltungsmaßnahmen- Erdarbeiten, ca. 11.045 m³- Stahlbetonarbeiten, ca. 1.076 m³- Rohrleitungsbau- Straßen- und Wegebauarbeiten, ca. 1.900 m²

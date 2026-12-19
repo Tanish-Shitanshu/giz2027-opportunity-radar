@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00421897
+Notice type: Contract Award
+Notice date: 21-Jan-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - DINAJPUR-497958-CW-RFB
+Bid description: All in one Bid for Orchard Plantation Works Including Surface Preparation, Pit Digging, Plantation and Fencing  at Kunor WUA, Kaliyaganj Block under DPMU Uttar Dinajpur under Horticulture Programme, WBADMI Phase II for Kharif Season 2025-26.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - DINAJPUR-497958-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Orchard Plantation Works Including Surface Preparation, Pit Digging, Plantation and Fencing at Kunor WUA, Kaliyaganj Block under DPMU Uttar Dinajpur under Horticulture Programme, WBADMI Phase II
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/24
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+S S CONSTRUCTION AND GENERAL ORDER SUPPLY (1054028)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 150027.00
+Signed Contract price
+INR 150027.00
+[REDACTED]

@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 779546-2026
+Notice type: pin-only
+Publication date: 2026-11-10+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Digitale Marktinformation Bauleistungen für das Projekt Erdinger Ringschluss
+Notice title [ENG]: Germany – Railway construction works – Digitale Marktinformation Bauleistungen für das Projekt Erdinger Ringschluss
+Procedure title [DEU]: Digitale Marktinformation Bauleistungen für das Projekt Erdinger Ringschluss
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234100, 45221112
+Place of performance (NUTS): DE21B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Im Vorfeld der geplanten Vergabe der Bauleistungen für das Projekt „Erdinger Ringschluss – Los A3 Überwerfungsbauwerk Flughafen München West“ soll in Kürze eine Online-Marktinformation durchgeführt werden. Im Rahmen der Veranstaltung wird die geplante Baumaßnahme vorgestellt. Diese umfasst die Herstellung des Überwerfungsbauwerks S1/S8 sowie die vorgesehenen Maßnahmen an den Eisenbahnüberführungen Pförreraugraben und Goldach. Dabei werden insbesondere die Leistungsbereiche, die betroffenen Gewerke, der vorgesehene Projektzeitraum und das Projektgebiet erläutert. Im Fokus der Vergabe stehen vier Lose: der Spezialtiefbau und der konstruktive Ingenieurbau des Überwerfungsbauwerks, die Erweiterung der Eisenbahnüberführung Pförreraugraben sowie der Neubau der Eisenbahnüberführung Goldach.

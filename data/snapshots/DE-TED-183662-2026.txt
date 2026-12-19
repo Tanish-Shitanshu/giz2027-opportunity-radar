@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 183662-2026
+Notice type: can-standard
+Publication date: 2026-03-17+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau II NEA, Trafo, Müll
+Notice title [ENG]: Germany – Structural shell work – Rohbau II NEA, Trafo, Müll
+Procedure title [DEU]: Rohbau II NEA, Trafo, Müll
+Buyer [DEU]: Ministerium für Finanzen und Digitalisierung Mecklenburg-Vorpommern
+Winner [DEU]: bsb Bau Malchin GmbH
+CPV: 45223220
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Total value: 119845.17 EUR
+Result value: 119845.17 EUR
+Procedure identifier: 5aeb0c7f-cec7-4c2d-9f89-e0fc71d305b3
+Official language: DEU
+
+Procedure description [DEU]:
+Fassadengerüst, Lastklasse ca. 250 m2; Bodenaushub ca. 500 m3; Boden- und Natursteinschotter Verfüllung 340,00 m3; Beton C30/37 für Gründung, aufgehende und waagerechte Bauteile 90 m3; Schalung für Gründung sowie aufgehende und waagerechte Bauteile 310m2; Bewehrung, BST 500S(B) 15t
+Lot title [DEU]: Rohbau II NEA, Trafo, Müll
+
+Lot description [DEU]:
+Fassadengerüst, Lastklasse ca. 250 m2; Bodenaushub ca. 500 m3; Boden- und Natursteinschotter Verfüllung 340,00 m3; Beton C30/37 für Gründung, aufgehende und waagerechte Bauteile 90 m3; Schalung für Gründung sowie aufgehende und waagerechte Bauteile 310m2; Bewehrung, BST 500S(B) 15t

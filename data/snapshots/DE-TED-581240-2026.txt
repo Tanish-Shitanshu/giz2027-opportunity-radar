@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 581240-2026
+Notice type: cn-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - Elektroarbeiten
+Notice title [ENG]: Germany – Electrical fitting work – Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - Elektroarbeiten
+Procedure title [DEU]: Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - Elektroarbeiten
+Buyer [DEU]: ProPotsdam GmbH
+CPV: 45311200, 45310000, 45311000, 45315100, 45317000, 45317300
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-02+02:00
+Procedure identifier: cbb4ac7e-201b-4bfe-941e-881abd4f845e
+Official language: DEU
+
+Procedure description [DEU]:
+Rote Kaserne West WA8 - Elektroarbeiten Bei der Baumaßnahme handelt es sich um den Neubau von 4 viergeschossigen Gebäuden für studentisches Wohnen einschließlich vier Gewerbeeinheiten in den Erdgeschossen der Gebäude A und B entlang der Georg-Hermann-Allee. Gebäude D ist nördlich an der Planstraße D gelegen, Gebäude C im südlichen Teil. Die dritten Obergeschosse von Gebäude C und D sind als Staffelgeschoss ausgebildet, Gebäude A und B haben vier Vollgeschosse. Die Dächer sind als Flachdach mit Extensivbegrünung ausgebildet. Die Gebäude werden als Holzbau errichtet. Kellergeschosse, sowie Flurwände und Flurdecken im EG, sowie die Wände und Decken der Gewerberäume in Gebäude A und B und des Gemeinschaftsraums in Gebäude C werden in Stahlbeton ausgeführt. Treppenhäuser werden ebenfalls in Stahlbeton ausgeführt. Die Eingänge zu den Wohngebäuden liegen hofseitig. Die Gebäude sind freistehend. Gebäude A und B sind vollunterkellert, Gebäude C und D sind teilunterkellert.
+Lot title [DEU]: Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - Elektroarbeiten
+
+Lot description [DEU]:
+Die ausgeschriebene Leistung umfasst folgende Leistungen für die Häuser A-D: KG 440 - Elektrische Anlagen, KG 450 - Kommunikations- , sicherheits- und informationstechnische Anlagen, KG 490 - Sonstige Maßnahmen für technische Anlagen, KG 550 - Technische Anlagen in Außenanlagen.

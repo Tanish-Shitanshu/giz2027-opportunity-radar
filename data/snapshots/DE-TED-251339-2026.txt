@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 251339-2026
+Notice type: can-standard
+Publication date: 2026-04-14+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Holzbau, Dach, Fenster
+Notice title [ENG]: Germany – Carpentry installation work – Holzbau, Dach, Fenster
+Procedure title [DEU]: Holzbau, Dach, Fenster
+Buyer [DEU]: Gemeinde Kranzberg
+Winner [DEU]: Gebr. Meier GmbH
+CPV: 45422000, 45261410, 45443000, 45421100, 45212190
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Total value: 1339901.11 EUR
+Result value: 1339901.11 EUR
+Procedure identifier: 30280c37-39f7-4fbe-a5f1-8e22d268187c
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung Flächengerüst 1400m² Wandelemente Rahmenbau Holz 600m² Montage an Rohbau Stahlbeton Dachelemente Rahmenbau Holz 375m² Montage an Rohbau Stahlbeton Verbindungsmittel / Stahlteile Innenbekleidung Aussenwand Inst.-Schicht / Mehrschichtplatte 3s 470m² Holzfassade Deckleistenschalung hinterlüftet 600m² partiell vorvergraut Brüstung Dachterrasse Stahl / Holzkonstruktion 20lfm Dachdeckung Stehfalz Aluminium 450m² Rinnen, Fallrohre, Blechanschlüsse Abdichtung Flachdach Polymerbitumen 75m² Holzfensterelemente ca b280/h210cm 31 St. Fassadenelemente Holz / Glas / Türen 120 m² Sonnenschutz Fallarmmarkisen ca b280/h210cm 31 St.
+Lot title [DEU]: Holzbau, Dach, Fenster
+
+Lot description [DEU]:
+Baustelleneinrichtung Flächengerüst 1400m² Wandelemente Rahmenbau Holz 600m² Montage an Rohbau Stahlbeton Dachelemente Rahmenbau Holz 375m² Montage an Rohbau Stahlbeton Verbindungsmittel / Stahlteile Innenbekleidung Aussenwand Inst.-Schicht / Mehrschichtplatte 3s 470m² Holzfassade Deckleistenschalung hinterlüftet 600m² partiell vorvergraut Brüstung Dachterrasse Stahl / Holzkonstruktion 20lfm Dachdeckung Stehfalz Aluminium 450m² Rinnen, Fallrohre, Blechanschlüsse Abdichtung Flachdach Polymerbitumen 75m² Holzfensterelemente ca b280/h210cm 31 St. Fassadenelemente Holz / Glas / Türen 120 m² Sonnenschutz Fallarmmarkisen ca b280/h210cm 31 St.

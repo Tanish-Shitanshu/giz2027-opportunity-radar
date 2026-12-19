@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 207393-2026
+Notice type: can-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Installateurarbeiten und Verlegung von Abwasserleitungen – LK - Neubau Schulzentrum Emmerthal - VE411.01 Sanitärtechnik
+Notice title [ENG]: Germany – Plumbing and drain-laying work – LK - Neubau Schulzentrum Emmerthal - VE411.01 Sanitärtechnik
+Procedure title [DEU]: LK - Neubau Schulzentrum Emmerthal - VE411.01 Sanitärtechnik
+Buyer [DEU]: Landkreis Hameln-Pyrmont
+Winner [DEU]: Wagner GmbH
+CPV: 45332000, 45332200, 45332300, 45332400
+Place of performance (NUTS): DE923
+Procedure type: open
+Contract nature: works
+Total value: 522003.28 EUR
+Result value: 522003.28 EUR
+Procedure identifier: ba79e03c-d086-4f1c-8122-154342fa6454
+Official language: DEU
+
+Procedure description [DEU]:
+VE411.01 Sanitärtechnik
+Lot title [DEU]: LK - Neubau Schulzentrum Emmerthal - VE411.01 Sanitärtechnik
+
+Lot description [DEU]:
+2-3-geschossiger Schulneubau einschl. Mensa. Schulgebäude besteht aus 3 einzelnen "Schulhäusern", die durch eine gemeinsame "Schulstraße" über alle Ebenen miteinander verbunden sind. - Herstellung, Lieferung, Montage der Sanitärtechnik Schule u. Mensa Abwasserseitige Installation mit Kunststoffrohr in hochschallgedämmter Ausführung, neuer Trinkwasser-Hausanschluss mit Wasseraufbereitung u. Leckageüberwachung, Verrohrung mit Kupfer-Presstechnik und -Rohr, Sanitärgegenstände mit UP-Traggerüsten, dezentrale elektr. TWW-Bereitung in Mensaküche

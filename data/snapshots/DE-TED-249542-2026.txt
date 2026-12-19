@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 249542-2026
+Notice type: cn-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Beschlagarbeiten – Tischler- und Beschlagsarbeiten
+Notice title [ENG]: Germany – Ironmongery work – Tischler- und Beschlagsarbeiten
+Procedure title [DEU]: Tischler- und Beschlagsarbeiten
+Buyer [DEU]: Gemeinde Eitting
+CPV: 45421160, 45421131, 45421130, 45421100, 39515400
+Place of performance (NUTS): DE21A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-13+02:00
+Procedure identifier: 8bb438e4-57ad-43cb-829e-e52f46ca2084
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines sechsgruppigen Kinderhauses mit dreigruppiger Kinderkrippe und dreigruppigem Kindergarten, Lindenstraße, 85462 Eitting. Stahlbeton-/Mauerwerksbauweise mit vorgehängter Weißtanne-Holzfassade, Satteldach, Gebäudeklasse 3. Gegenstand der Ausschreibung sind Tischler- und Beschlagsarbeiten umfassend die Herstellung, Lieferung und Montage von ca. 48 Holz-Aluminium-Fenster- und Fenstertürelementen (Weißtanne natur/ALU eloxiert,3-fach-Verglasung,Uw ≤ 0,90 W/(m²K), Rw ≥ 36 dB, RC2),10 Aluminium-Außentürelementen einschließlich Haupteingangselement mit Fluchttürsicherung und Panikbeschlägen gemäß DIN EN 179, 4 provisorischen Bautüren für die Bauphase, 52 absperrbaren Fenstergriffen mit Kindersicherung, 22 Türöffnungsbegrenzern, 8 Obertürschließern, 105 m Aluminium-Außenfensterbänken, 29 motorisierten Raffstoreanlagen mit Seilführung (ALU-Lamellen80mm, 230 V Mittelmotor), 340 m umlaufenden Fensterumrahmungen aus BSP/Fichte lamelliert
+Lot title [DEU]: Tischler- und Beschlagsarbeiten
+
+Lot description [DEU]:
+Neubau eines sechsgruppigen Kinderhauses mit dreigruppiger Kinderkrippe und dreigruppigem Kindergarten, Lindenstraße, 85462 Eitting. Stahlbeton-/Mauerwerksbauweise mit vorgehängter Weißtanne-Holzfassade, Satteldach, Gebäudeklasse 3. Gegenstand der Ausschreibung sind Tischler- und Beschlagsarbeiten umfassend die Herstellung, Lieferung und Montage von ca. 48 Holz-Aluminium-Fenster- und Fenstertürelementen (Weißtanne natur/ALU eloxiert,3-fach-Verglasung,Uw ≤ 0,90 W/(m²K), Rw ≥ 36 dB, RC2),10 Aluminium-Außentürelementen einschließlich Haupteingangselement mit Fluchttürsicherung und Panikbeschlägen gemäß DIN EN 179, 4 provisorischen Bautüren für die Bauphase, 52 absperrbaren Fenstergriffen mit Kindersicherung, 22 Türöffnungsbegrenzern, 8 Obertürschließern, 105 m Aluminium-Außenfensterbänken, 29 motorisierten Raffstoreanlagen mit Seilführung (ALU-Lamellen80mm, 230 V Mittelmotor), 340 m umlaufenden Fensterumrahmungen aus BSP/Fichte lamelliert

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 162538-2026
+Notice type: cn-standard
+Publication date: 2026-03-09+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 5-01 Tiefbau und Freianlagen
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 5-01 Tiefbau und Freianlagen
+Procedure title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 5-01 Tiefbau und Freianlagen
+Buyer [DEU]: Burgenlandkreis
+CPV: 45200000, 45222000
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 4791141.44 EUR
+Estimated value: 4791141.44 EUR
+Tender deadline: 2026-04-14+02:00
+Procedure identifier: 0f91953f-5652-498e-b7cd-b4a760d76d27
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis als Bauherr beabsichtigt die Errichtung eines neuen Schulcampus auf dem Areal „ Stadtquartier Schönburger Straße “, bestehend aus Schulgebäude und 3 - Felder - Sporthalle. Das ebenfalls auf dem Gelände geplante Zentrum für das Berufsvorbereitende Jahr ( BVJ ) ist nicht Gegenstand dieser Ausschreibung. Das Baufeld für den geplanten Campusneubau befindet sich östlich des Naumburger Zentrums im Geltungsbereich eines rechtsgültigen Bebauungsplanes ( B - Plan Nr . 62 “ Stadtquartier Schönburger Straße" ). Die ehemalige Bebauung sowie die Oberflächenbeläge wurden bereits zurückgebaut. Das Schulgrundstück selbst liegt an der südlich verlaufenden Schönburger Straße sowie an der östlich verlaufenden, im Zuge des B- Plan- Verfahrens neu geplanten und errichteten Dr. - Wilhelm- Kniest- Straße zwischen der Schönburger Straße und der Grochlitzer Straße an. Zum Campus gehört noch das Grundstück mit der Flurstücksnummer 692. Das Straßenquartier zwischen Schönburger- , Rosa-Luxemburg und Grochlitzer Straße ist gekennzeichnet durch eine weitgehend homogen wirkende Bebauung durch meist dreigeschossige Wohngebäude. Das Grundstück ist weitgehend eben und umfasst eine Fläche von 25.196m2. Die baulichen Anlagen des neuen Schulcampus werden auf drei Gebäudebereiche verteilt . In der Angebotsaufforderung sind die Gebäudeteile des Bauvorhabens wie folgt bezeichnet: Teilobjekt A Schulgebäude Das Gebäude, d as die Schulräume der Förderschule, d er Sekundarschule und Teile des BVJ beherbergt, bildet als größte Baumasse das Zentrum der Anlage und ist selbst in drei „ Gebäudekuben“ gegliedert, höhenmäßig gestaffelt zwischen zwei und vier Obergeschossen. D ie drei Baukörperbereiche sind jeweils um einen Innenhofkern gegliedert. Die Gebäude werden in Massivbauweise mit tragenden Wänden und Stützen aus Stahlbeton sowie Stahlbetondecken mit Flachdach errichtet. Die Gründung erfolgt auf Stahlbetonbodenplatten . Der mittlere Gebäudeteil ( A 1) ist unterkellert, d ie nördlichen und südlichen Gebäudeteile ( A2 und A3 ) sind nicht unterkellert. Teilobjekt B Sporthalle Die Drei -Feld-Sporthalle ist im Anschluss an das Schulgebäude nördlich angeordnet . An dem großen Hallenraum mit DIN- Maßen ( 4 5 x 2 7 m ) schließt sich an der südlichen Längsseite ein zweigeschossiger Funktionstrakt an. Die Gebäudegründung für den Sozialtrakt erfolgt als Plattengründung mit bewehrten Stahlbeton- Bodenplatten, die Halle wird mit Einzelfundamenten und Fundamentstreifen unter den Außenwänden gegründet. Die tragenden Wände, Stützen sowie die Geschossdecken im Sozialtrakt werden in Stahlbetonbauweise errichtet. Das Hallendach wird mit Leimholzbindern und einer Tragschale aus Stahltrapezblech ausgebildet. Werkstattgebäude des BVJ (Bauteil C) nicht Gegenstand dieser Ausschreibung
+Lot title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 5-01 Tiefbau und Freianlagen
+
+Lot description [DEU]:
+Der Burgenlandkreis baut einen neuen Schulcampus auf dem Areal „Stadtquartier Schönburger Straße“, bestehend aus Schulgebäude und Sporthalle und den entsprechenden Freianlagen. Bestandteil dieser Ausschreibung sind der Tiefbau und die ca. 18.000m² großen Freianlagen für diesen 1. Bauabschnitt des Bildungscampus. Wesentlicher Bestandteil der zukünftigen Freiflächen sind Anlagen für den Schulsport wie ein Mehrzweckspielfeld, eine Laufbahn mit Weitsprunggrube und ein Beachvolleyball-Spielfeld. Hinzu kommen Anlagen zum Spielen und Lernen, Gerätehäuser, Sonnensegel, Einfriedungen, Pflasterflächen, Stellplatzanlagen auf dem Grundstück und entlang der Schönburger Straße und große Grünflächen. Bestandteil dieser Ausschreibung ist auch das Herstellen der Regenwasserversickerung über Rigolen, das Einleiten von Schmutzwasser in die Kanalisation, das Herstellen der Gartenbewässerung inkl. Zisternen und der Tiefbau für andere Gewerke wie Elektro.

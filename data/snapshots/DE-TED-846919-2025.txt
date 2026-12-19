@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 846919-2025
+Notice type: can-standard
+Publication date: 2025-12-19+01:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen und Rolltreppen – Schule Loitz Föderzentrum Los 22 TGA Hublift
+Notice title [ENG]: Germany – Lift and escalator installation work – Schule Loitz Föderzentrum Los 22 TGA Hublift
+Procedure title [DEU]: Schule Loitz Föderzentrum Los 22 TGA Hublift
+Buyer [DEU]: Landkreis Vorpommern-Greifswald - Der Landrat
+Winner [DEU]: tave GmbH
+CPV: 45313000
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Procedure identifier: 1e105cdf-1ad3-41d5-93ed-550d24a392c2
+Official language: DEU
+
+Procedure description [DEU]:
+Los 22 TGA Hublift
+Lot title [DEU]: Schule Loitz Föderzentrum Los 22 TGA Hublift
+
+Lot description [DEU]:
+Hofseitige Barrierefreiheit Das Förderzentrum soll hofseitig barrierefrei erschießbar sein . Hierfür soll ein Hublift für die Erschließung des Sanitärtraktes aufgestellt werden . Bauseitig soll für den Hublift ( Plattform - treppenlifte ) eine Umfassung aus Ortbeton neben der Stahltreppe hergestellt werden . Über ein Podest der Treppenkonstruktion wird der Zugang zum Sanitärtrakt erreicht . Der Kellerbereich ist über eine überdachte Treppe als Notausgang erschließbar . Für diese Treppe ( Beton ) soll ein Behindertensenkrechtlift geliefert und montert werden . Der Stromanschluß für die Positionen soll bauseitig erfolgen

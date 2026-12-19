@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 129666-2026
+Notice type: can-standard
+Publication date: 2026-02-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Stahlkonstruktionen – Neubau Kita Kuhweid und MGH Weinheim, Stahlbauarbeiten
+Notice title [ENG]: Germany – Structural steelworks – Neubau Kita Kuhweid und MGH Weinheim, Stahlbauarbeiten
+Procedure title [DEU]: Neubau Kita Kuhweid und MGH Weinheim, Stahlbauarbeiten
+Buyer [DEU]: Stadt Weinheim
+Winner [DEU]: Metallbau Kuhn GmbH
+CPV: 45223210
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Procedure identifier: bf545b4c-147d-4b9f-b648-cec947f5b725
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Kita Kuhweid und MGH Weinheim, Stahlbauarbeiten
+Lot title [DEU]: Neubau Kita Kuhweid und MGH Weinheim, Stahlbauarbeiten
+
+Lot description [DEU]:
+Stahlbauarbeiten Traggerüst 420 m³ Stahlbau Balkon/ Laubengang (Außen) ca. 9.000 kg Stahlbau Technikpodest (Innen) ca. 1.400 kg Stahlbau Brücke (Außen) ca. 3.700 kg Gitterrostabdeckungen ca. 50 m²

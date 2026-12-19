@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 473995-2026
+Notice type: cn-standard
+Publication date: 2026-07-09+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 37_STF-LAN: FL 06 - Fassade
+Notice title [ENG]: Germany – Construction work – 37_STF-LAN: FL 06 - Fassade
+Procedure title [DEU]: 37_STF-LAN: FL 06 - Fassade
+Buyer [DEU]: Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Zentrales Vergabebüro
+CPV: 45000000, 45216121
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 282897.48 EUR
+Estimated value: 282897.48 EUR
+Tender deadline: 2026-08-11+02:00
+Procedure identifier: e6fba8fd-ece2-4278-b2ee-4ec5c318c68a
+Official language: DEU
+
+Procedure description [DEU]:
+FL 06 - Fassade
+Lot title [DEU]: 37_STF-LAN: FL 06 - Fassade
+
+Lot description [DEU]:
+Baustelleneinrichtung, Fassadenstatik, Je 100m Querschnittsabdichtungen und Z-Sperren, ca. 85m² Perimeterdämmung XPS, ca. 475m² Mineralwolle-Kerndämmung, Ca. 650m² Verblendmauerwerk mit Lochmauerwerk und zwei Arten von reliefiertem Mauerwerk, ca. 6m² Verblendmauerwerk auf geneigter Stahlbeton-Schachtwand, 13 Betonfertigteilstürze mit Riemchenbekleidung über Wandöffnungen, Betonfertigteile als Attikaabdeckung, Betonfertigteil als Sockelelement am Schachtbauwerk, Konsolen für Fertigteilstürze und Vormauerschale, Seilsystem für Fassadenbegrünung, Dämmkonsolen für Befestigung von Fassadenleuchten, Bauzeitlicher Witterungsschutz und Reinigung der Fassade nach Fertigstellung +++ weitere Fristen siehe Weitere Besondere Vertragsbedingungen als Ergänzung zum Formblatt 214 - Pkt. 10.1 +++ +++ Folgende Unterlagen sind auf gesondertes Verlangen der Vergabestelle vorzulegen: - Urkalkulation Inhalt der Urkalkulation: Diese ist mindestens gemäß dem Inhalt nach Formblatt 223 - Aufgliederung der Einheitspreise von ALLEN Positionen zu erstellen, d. h.: LV-Position; Kurzbezeichnung; Menge; Mengeneinheit; Zeitansatz; Teilkosten einschl. Zusätze in Euro je Mengeneinheit (Löhne, Stoffe, Geräte, Sonstiges); angebotener Einheitspreis (Summe aus Löhne, Stoffe, Geräte, Sonstiges). +++

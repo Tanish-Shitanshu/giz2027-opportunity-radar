@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 319327-2026
+Notice type: cn-standard
+Publication date: 2026-05-08+02:00
+Notice title [DEU]: Deutschland – Bau von Fußgängerbrücken – Brückenschlag am Schellenberg, LOS 3 Brückenbauarbeiten
+Notice title [ENG]: Germany – Footbridge construction work – Brückenschlag am Schellenberg, LOS 3 Brückenbauarbeiten
+Procedure title [DEU]: Brückenschlag am Schellenberg, LOS 3 Brückenbauarbeiten
+Buyer [DEU]: Große Kreisstadt Donauwörth
+CPV: 45221113, 71322300, 45221115, 45221100, 45316110, 45317300, 45312310, 45233280
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-08+02:00
+Procedure identifier: 37febcc2-b1d4-41e4-a3c4-3314e532a33f
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung eines Fußgängerstegs mit Stahlüberbau und Unterbauten aus Stahlbeton. 8-feldriges Bauwerk in semi-integraler Bauweise mit Stahlhohlkasten als Tragwerk, kastenförmigen Widerlagern und Stützpfeilern mit konischem Querschnitt. Das Bauwerk erhält eine Geländerkonstruktion mit Pfosten aus Flachstahl und Seilnetzausfachung. Gesamtlänge des Bauwerks: ca 170 m, Breite zwischen den Geländern 4,0 m Das Bauwerk erhält eine Handlaufbeleuchtung, Blitzschutz- und Erdungsanlage sowie Ausstattung zur Stromverteilung
+Lot title [DEU]: Brückenschlag am Schellenberg, LOS 3 Brückenbauarbeiten
+
+Lot description [DEU]:
+Errichtung eines Fußgängerstegs mit Stahlüberbau und Unterbauten aus Stahlbeton. 8-feldriges Bauwerk in semi-integraler Bauweise mit Stahlhohlkasten als Tragwerk, kastenförmigen Widerlagern und Stützpfeilern mit konischem Querschnitt. Das Bauwerk erhält eine Geländerkonstruktion mit Pfosten aus Flachstahl und Seilnetzausfachung. Gesamtlänge des Bauwerks: ca 170 m, Breite zwischen den Geländern 4,0 m Das Bauwerk erhält eine Handlaufbeleuchtung, Blitzschutz- und Erdungsanlage sowie Ausstattung zur Stromverteilung

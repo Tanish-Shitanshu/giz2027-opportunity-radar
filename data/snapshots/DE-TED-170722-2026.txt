@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 170722-2026
+Notice type: cn-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Freizeiteinrichtungen – Sanierung Trixi-Bad Großschönau Los 1.4 Außenfenster und -türen Metall
+Notice title [ENG]: Germany – Construction work of leisure facilities – Sanierung Trixi-Bad Großschönau Los 1.4 Außenfenster und -türen Metall
+Procedure title [DEU]: Sanierung Trixi-Bad Großschönau Los 1.4 Außenfenster und -türen Metall
+Buyer [DEU]: Landratsamt Görlitz
+CPV: 45212100, 45212212, 45421130
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-14+02:00
+Procedure identifier: 019cd73e-61af-420c-99d4-7cc4395ee0e0
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Trixi-Bad Großschönau Los 1.4 Außenfenster und -türen Metall
+Lot title [DEU]: Los 1.4. Außenfenster und -türen Metall
+
+Lot description [DEU]:
+1 St. Bogenschiebetüranlage 1 St. Eingangsmatte mit Ripseinlage 1 St. Luftschleieranlage 4,7 m² Rückbau Pflasterdecke/ Wiederverlegung 0,37 m³ Ortbeton als Bodenplattenerweiterung 37,5 kg Bewehrung als Betonstabstahl B500B 1 St. Außentür als Aluminium Rahmentür mit Aluminium Paneelfüllung 1 St. Einhand-Türwächter 2 St. Außenfenster aus Aluminium

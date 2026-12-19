@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883873-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Erweiterung und Umbau der Roßdorfschule - Elektroinstallation
+Notice title [ENG]: Germany – Electrical fitting work – Erweiterung und Umbau der Roßdorfschule - Elektroinstallation
+Procedure title [DEU]: Erweiterung und Umbau der Roßdorfschule - Elektroinstallation
+Buyer [DEU]: Stadt Nürtingen
+CPV: 45311200
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: 559300c9-2d54-401d-8136-44292d7a4ffe
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung und Umbau der Roßdorfschule - Elektroinstallation
+Lot title [DEU]: Erweiterung und Umbau der Roßdorfschule - Elektroinstallation
+
+Lot description [DEU]:
+Im Zuge der Baumaßnahme an der Rossdorfschule Nürtingen werden die elektrotechnischen Anlagen entsprechend der vorliegenden Planung neu errichtet, erweitert bzw. an die bestehenden Anlagen angepasst. Die Maßnahme umfasst insbesondere die Erneuerung und Erweiterung der Niederspannungsverteilungen einschließlich der erforderlichen Schutz-, Schalt- und Messeinrichtungen. Die vorhandene Elektroinstallation wird durch neue Kabel- und Leitungsanlagen, Verlegesysteme sowie Installationsgeräte ergänzt und an die neuen Nutzungsanforderungen angepasst. Hierzu gehören ebenfalls die erforderlichen Verkabelungen und Anschlüsse für die Gewerke der technischen Gebäudeausrüstung. Weiterhin werden die Innen- und Außenbeleuchtungsanlagen einschließlich Sicherheitsbeleuchtung, die Gebäudesystemtechnik, ein strukturiertes Datennetz sowie die Anlagen für den Sonnenschutz neu errichtet bzw. angepasst. Der bestehende Sonnenschutz wird entsprechend den Anforderungen in die Gebäudeleittechnik eingebunden. Im Bereich der sicherheitstechnischen Anlagen sind die Brandmeldeanlage sowie die elektroakustische Anlage Bestandteil der Maßnahme. Ergänzend erfolgen die erforderlichen Arbeiten für Potentialausgleich und vorbeugenden Brandschutz sowie Anpassungs-, Demontage- und Rückbauarbeiten an vorhandenen elektrotechnischen Einrichtungen. Die Leistungen umfassen sämtliche für die betriebsfertige Herstellung erforderlichen Montage-, Anschluss-, Prüf- und Inbetriebnahmearbeiten. Ebenso enthalten sind erforderliche Anpassungsarbeiten im Bestand, Baustrom und Baubeleuchtung sowie die Erstellung und Übergabe der Revisionsunterlagen, Prüf- und Messprotokolle. Die Ausführung der gesamten elektrotechnischen Anlagen erfolgt nach den zum Ausführungszeitpunkt gültigen DIN-/VDE-Bestimmungen, den einschlägigen technischen Regelwerken, den Herstellervorgaben sowie den Vorgaben der zuständigen Netzbetreiber und Behörden.

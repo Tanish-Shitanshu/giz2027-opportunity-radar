@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 77240-2026
+Notice type: can-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Erschließungsarbeiten – Tiefbauarbeiten Erschliessung, Saaleck-Kaserne Hammelburg
+Notice title [ENG]: Germany – Site-development work – Tiefbauarbeiten Erschliessung, Saaleck-Kaserne Hammelburg
+Procedure title [DEU]: Tiefbauarbeiten Erschliessung, Saaleck-Kaserne Hammelburg
+Buyer [DEU]: Staatliches Bauamt Schweinfurt
+Winner [DEU]: Gebr. Stolz GmbH & Co. KG
+CPV: 45111291, 45231300, 45200000
+Place of performance (NUTS): DE265
+Procedure type: open
+Contract nature: works
+Total value: 4048339.77 EUR
+Result value: 4048339.77 EUR
+Procedure identifier: e8f1c24e-22b1-439e-a32b-9fd0deceb634
+Official language: DEU
+
+Procedure description [DEU]:
+B62H.E402040016 HAB SaaleckKa, Neubau WiGeb 1800/BetrGeb - 195 m Entwässerungskanal aus PP DA 160 bis 315 - 245 m Entwässerungskanal aus Stahlbeton DN 500 - 1.290 m Fernwärmeleitung aus Verbundmantelrohr Stahl DA 140 bis 355 - 2.175 m Kabelschutzrohr aus PE DA 160 - 12.400 m³ Baugrubenaushub
+Lot title [DEU]: Tiefbauarbeiten Erschliessung, Saaleck-Kaserne Hammelburg
+
+Lot description [DEU]:
+B62H.E402040016 HAB SaaleckKa, Neubau WiGeb 1800/BetrGeb - 195 m Entwässerungskanal aus PP DA 160 bis 315 - 245 m Entwässerungskanal aus Stahlbeton DN 500 - 1.290 m Fernwärmeleitung aus Verbundmantelrohr Stahl DA 140 bis 355 - 2.175 m Kabelschutzrohr aus PE DA 160 - 12.400 m³ Baugrubenaushub

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 110229-2026
+Notice type: cn-standard
+Publication date: 2026-02-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – A12, km 22 - 31, beide RF - LOS 3 FRS
+Notice title [ENG]: Germany – Motorway construction works – A12, km 22 - 31, beide RF - LOS 3 FRS
+Procedure title [DEU]: A12, km 22 - 31, beide RF - LOS 3 FRS
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Nordost
+CPV: 45233110
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-26+01:00
+Procedure identifier: 435ef337-1f16-4eb1-bdc0-50048e7f1832
+Official language: DEU
+
+Procedure description [DEU]:
+A12, km 22 - 31, beide RF - LOS 3 FRS
+Lot title [DEU]: A12, km 22 - 31, beide RF - LOS 3 FRS
+
+Lot description [DEU]:
+A12, km 22 - 31, beide RF - LOS 3 FRS ca. 66 St AEK aus Stahl abbauen ca. 44 St AEK für FRS herstellen ca. 480 St Leitpfosten abbauen ca. 590 St Leitpfosten aufstellen ca. 39890 m SE aus Stahl abbauen ca. 420 m SE aus Beton abbauen ca. 32932 m SE am äußeren Fahrbahnrand herstellen (Stahl) ca. 2860 m SE auf Brücken und Stützw. herstellen (Stahl) ca. 33976 m SE im Mittelstreifen herstellen (Stahl) ca. 240 St ÜK/ÜE für FRS herstellen ca. 560 St Stationszeichen Leitpfosten sichern und wiederherstellen ca. 26680 St Grasstopp-Platte liefern und einbauen ca. 1962 m SE aus Beton herstellen ca. 1211 m² Beton f. Sauberkeitsschicht herstellen ca. 506 m³ Bew. Beton herst. (Stahlbeton) ca. 1984 m² Schalung herstellen und Beseitigen ca. 1406 m Verschwenkung des FRS herst.

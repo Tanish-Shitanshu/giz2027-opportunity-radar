@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 489441-2026
+Notice type: cn-standard
+Publication date: 2026-07-15+02:00
+Notice title [DEU]: Deutschland – U-Bahnhof – U8, Weinmeisterstraße, Treppe und Bahnsteig
+Notice title [ENG]: Germany – Underground railway station – U8, Weinmeisterstraße, Treppe und Bahnsteig
+Procedure title [DEU]: U8, Weinmeisterstraße, Treppe und Bahnsteig
+Buyer [DEU]: Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft
+CPV: 45234125
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-17+02:00
+Procedure identifier: a98f7625-ca62-4f16-9b6e-42cdcf3856b0
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistungen
+Lot title [DEU]: U8, Weinmeisterstraße, Treppe und Bahnsteig
+
+Lot description [DEU]:
+Das LV beinhaltet die Erneuerung der beiden Treppen vom Bahnsteig zu den Vorhallen und einen Teilneubau der Bahnsteigplatte vor der Innentreppe II und bei beiden Gleisgängen sowie eine Teilerneuerung der Bahnsteigkanten auf beiden Gleisseiten. Baustelleneinrichtung -BE einrichten inkl. aller Maßnahmen Gerüstbauarbeiten -Raumgerüste 55 m2 Mauerarbeiten -Mauerwerk KSV 3 m3 -T30-Stahltüren 4 St Betonarbeiten -Stahlbeton 49 m3 -Bewehrung 6 t Natursteinarbeiten -BLS/Granitsteinplatten 45 m2 -Treppenbeläge (Stufen, Sockel usw.) 128 m2 Fliesen- und Plattenarbeiten -BLS/Fliesenmaterial 78 m2 Gussasphaltarbeiten -Gussasphaltestrich 206 m2 Metallbauarbeiten -Einstiegsluken 2 St Baureinigungsarbeiten -Bau- und Feinreinigung 2.130 m2 Maler- und Lackierarbeiten -Wandbeschichtungen 130 m2 Abbrucharbeiten -Abbruch massive Bauteile (Stahlbeton) 42 m3 -Abbruch Mauerwerk 4 m3 -Abbruch Gussasphalt 215 m2 Winterbau-, Schutzmaßnahmen -Gleisbettschutz 200 m2 -Staubschutzwände 245 m3 Entsorgungsleistungen -Entsorgung Erd- und Abruchmaterialien, ungefährlicher Abfall 192 t -Entsorgung Erd- und Abruchmaterialien, gefährlicher Abfall 11t

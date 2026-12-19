@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 673858-2026
+Notice type: cn-standard
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Umbau, Sanierung und Erweiterung Grundschule am Harrl - Zimmererarbeiten Phase 4
+Notice title [ENG]: Germany – Construction work – Umbau, Sanierung und Erweiterung Grundschule am Harrl - Zimmererarbeiten Phase 4
+Procedure title [DEU]: Umbau, Sanierung und Erweiterung Grundschule am Harrl - Zimmererarbeiten Phase 4
+Buyer [DEU]: Stadt Bückeburg
+CPV: 45000000, 45422000
+Place of performance (NUTS): DE928
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-30+01:00
+Procedure identifier: 677803e3-6217-4a85-92eb-abced0d5874e
+Official language: DEU
+
+Procedure description [DEU]:
+Das Schulgebäude ist ein ca. 1876 erbauter historischer Massivbau, unterkellert und 4- geschossig. Das Schulgebäude ist als Baudenkmal nach § 3 Abs. 2 NDSchG eingestuft. Das Hauptgebäude enthält die Unterrichts-, Gruppen- und Differenzierungsräume, die Verwaltung, Mehrzweckräume sowie Nebenräume. Im UG befindet sich neben Lager- und Technikräumen ein Werkraum sowie eine Lehrküche, diese Nutzungen sollen im Zuge des Umbaus ertüchtigt werden. In der Phase 1 wurde ein drittes Treppenhaus über alle Geschosse und ein Mensaneubau (mit Musikräumen im 2.OG) errichtet. In der Phase 2 wurde das 3.OG (ehemalige Hausmeisterwohnung und der nicht genutzte Dachboden) zu Schulräumen umgenutzt und eine Lüftungsanlage im Dachboden eingebaut. Die Sanierung der Sanitärkerne mit Erstellung von neuen Steigesträngen erfolgte ebenfalls in Phase 2. Die Sanitärkerne und das 2.OG (Phase 3) sind derzeit noch Baustellenbereich. Ursprünglich sollte das Schulgebäude im laufenden Betrieb in den nächsten Jahren abschnittsweise saniert, umgebaut und erweitert werden. Damit die restlichen Geschosse unabhängig vom Schulbetrieb fertiggestellt werden können, wird der komplette Schulbetrieb ausgelagert. Voraussichtlich kann nach den Herbstferien 2026 die restliche Sanierung starten. In diesem Bauabschnitt (Phase 4) soll das 1. OG/ EG und der Rest des Kellergeschosses in einem Zuge saniert werden. Hinweis: Bei allen Abbrucharbeiten sind Feuerlöscher in unmittelbarer Nähe bereitzuhalten.
+Lot title [DEU]: Umbau, Sanierung und Erweiterung Grundschule am Harrl - Zimmererarbeiten Phase 4
+
+Lot description [DEU]:
+100 m2 Brettschalung histor. abbrechen 20 m² Ausbau Lehmschlag 20 m² Ausbau Schalung 5 m3 Einbau VH aus NH C24 60 m Abbund NH C24 64 Stck Wechsel NHC 24 40 m² OSB 22 mm 100 m² NF-Schalung 24 mm

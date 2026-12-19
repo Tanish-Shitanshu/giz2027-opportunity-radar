@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884806-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Berthold-Beitz-Boulevard - VE 1.12 Erdbauarbeiten und Stützwände
+Notice title [ENG]: Germany – Construction work – Berthold-Beitz-Boulevard - VE 1.12 Erdbauarbeiten und Stützwände
+Procedure title [DEU]: Berthold-Beitz-Boulevard - VE 1.12 Erdbauarbeiten und Stützwände
+Buyer [DEU]: Stadt Essen - Amt für Straßen und Verkehr
+CPV: 45000000, 45221250
+Place of performance (NUTS): DEA13
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: 63778590-d389-4893-93bf-4fae63dd1add
+Official language: DEU
+
+Procedure description [DEU]:
+Die gegenständlichen Leistungen gehören zum Projekt "Berthold-Beitz Boulevard, Bauabschnitt 3.1" und zum Projekt "Citybahn". Es handelt sich um öffentliche Infrastrukturprojekte, welche die Stadt Essen gemeinsam mit der Ruhrbahn realisiert. Das Planungsgebiet beziehungsweise die Baustelle befindet sich im Gebiet der Stadt Essen, zwischen Frohnhauser Straße und Hans-Böckler-Straße.
+Lot title [DEU]: Berthold-Beitz-Boulevard - VE 1.12 Erdbauarbeiten und Stützwände
+
+Lot description [DEU]:
+Das Leistungsziel des Auftragnehmers besteht darin, das Gelände abzuräumen und zu profilieren. Dafür sind die vorhandenen Befestigungen, Aufbauten/ Einbauten und Materialien zurückzubauen, zu sortieren/ analysieren, zu entsorgen oder auf dieser oder einer anderen Baustelle wieder einzubauen. Neben dem Auf- und Abtrag ist damit zu rechnen, dass auch unterhalb des herzustellenden Geländeprofils in Teilbereichen Bodenaustausch durchzuführen ist, wenn dies aus statischen, umwelttechnischen oder anderen Gründen erforderlich wird. Zur Herstellung des Geländeprofils ist die Errichtung von Stützbauwerken erforderlich, was ebenfalls zum Leistungssoll des Auftragnehmers gehört. Das vom AN herzustellende Geländeprofil bildet die Grundlage, auf der die später tätigen Straßen- und Gleisbauer ihre Leistungen ausführen werden.

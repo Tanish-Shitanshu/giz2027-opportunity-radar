@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 21362-2026
+Notice type: can-standard
+Publication date: 2026-01-13+01:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Außenputz WDVS für den Neubau einer Kindertagesstätte Theresienspitalstiftung Bad Kissingen
+Notice title [ENG]: Germany – Facade work – Außenputz WDVS für den Neubau einer Kindertagesstätte Theresienspitalstiftung Bad Kissingen
+Procedure title [DEU]: Außenputz WDVS für den Neubau einer Kindertagesstätte Theresienspitalstiftung Bad Kissingen
+Buyer [DEU]: Stadt Bad Kissingen
+Winner [DEU]: Putz-, Stuck- u. Malerbetrieb Greubel GmbH & Co. KG
+CPV: 45443000, 45442120, 45410000, 45321000
+Place of performance (NUTS): DE265
+Procedure type: open
+Contract nature: works
+Total value: 193346.55 EUR
+Result value: 193346.55 EUR
+Procedure identifier: ac7c1ed1-7932-4a74-9d89-c8e3173b3497
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäude Das neue Gebäude für die Kindertagesstätte wird im Norden des Baugrundstückes platziert und über die Straße Steinstraße" erschlossen. Der Neubau besteht aus zwei oberirdischen Geschossen. Das Gebäude wird ohne Unterkellerung als Massivbau errichtet. Der Dachbereich ist unterteilt in Satteldächer und Flachdächer. Im EG befinden sich 3 Kinderkrippengruppen, 1 Mischgruppe, sowie Personalräume, Ausgabeküche mit Speisesaal und Technikräume. Im OG sind die 2 Gruppenräume für die Mittagsbetreuung der Schulkinder angesiedelt und 3 Kindergartengruppen, Mehrweck- und Mulifunktionsraum, sowie die Verwaltung und weitere Technikräume. Es gibt ein Haupttreppenhaus mit Aufzug, welches die Barrierefreiheit im Gebäude gewährleistet, sowie ein Nebentreppenhaus. Die Gebäudehülle erhält 20mm Mineralwolldämmung und eine Putzfassade. Das Flachdach wird mit einer Gefälledämmung ausgeführt, mit einer darüberliegenden EPDM Abdichtung und Bekiesung. Das Satteldach erhält eine Ziegeleindeckung. Die Fensterelemente werden als Kunststofffenster ausgeführt. Die Wärmeversorgung wird über Fernwärme sicher gestellt. Die Beheizung der Räume erfolgt mittels Fußbodenheizung. Es werde dezentrale Lüftungsgeräte mit einer Wärmerückgewinnung eingeplant. Eine Blitzschutzanlage und eine PV-Anlage auf dem Dach ist ebenfalls vorgesehen. Die Außenanlagen werden um das Gebäude neu angelegt. Der Zugang erfolgt von der Straße "Steinstraße" zum Haupteingang der Kindertagesstätte. Es wird eine Einhausung für Kinderwägenund Müll angeordnet. Es sind Spiel- und Aufenthaltsflächen für den Bereich Krippe und Kiga/Hort geplant. Die Außenanlage wird durch einen Stabgitterzaun eingefriedet. Gebäudeabmessung (lxb): 60,44*20,38m Gebäudehöhe: gepl. Gelände EG bis OK Attika Flachdach 7,65m gepl. Gelände KG bis OK First Satteldach 10,53m Geschossanzahl: 2 (EG und OG) Gebäudefunktion: Geb.Klasse 3 gem. BayBO Sonderbau 2geschossig, EG und OG Flachdach und Satteldach Tragkonstruktion: Bodenplatte aus Stahlbeton Außenwände und tragende Innenwände Mauerwerk bzw. Stahlbeton Decken aus Stahlbeton Satteldach aus Holzkonstruktion Montage-Gegebenheiten am Objekt Zufahrtsmöglichkeiten: öffentl. Zufahrt Die Baustelle ist von der Straße "Steinstraße" zu erschließen. Lagerfläche am Bau: vorhanden Elektrischer Anschluss: vorhanden Stromverbrauch: zahlt AG Wasserverbrauch: zahlt AG Arbeitsgerüste: sind einzukalkulieren Schutzgerüst: gem. LV
+Lot title [DEU]: Außenputz WDVS für den Neubau einer Kindertagesstätte Theresienspitalstiftung Bad Kissingen
+
+Lot description [DEU]:
+Ausführungszeichnungen Vor Beginn der Fertigung sind objektbezogene Ausführungszeichnungen (M1:50 bis 1:1) zur Prüfung und Genehmigung anzufertigen. Diese sind dem Architekten auf Verlangen vorzulegen und werden nicht vergütet. Pläne Als Kalkulationsgrundlage gelten die beiliegenden Pläne: - Grundrisse, Schnitte, Ansichten Details

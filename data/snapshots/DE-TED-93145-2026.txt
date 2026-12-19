@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 93145-2026
+Notice type: cn-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Universität Stuttgart, HLRS, III. Ausbaustufe Stahlbauarbeiten DIN 18335
+Notice title [ENG]: Germany – Building construction work – Universität Stuttgart, HLRS, III. Ausbaustufe Stahlbauarbeiten DIN 18335
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Stahlbauarbeiten DIN 18335
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45210000, 45262670
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 2636832 EUR
+Estimated value: 2636832 EUR
+Tender deadline: 2026-03-10+01:00
+Procedure identifier: 2260b8b5-c1db-4699-b094-af2d70ae6a9f
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbauarbeiten DIN18335
+Lot title [DEU]: Stahlbauarbeiten DIN 18335
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für die Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Die Leistung des AN umfasst die kompletten Stahlbauarbeiten. Mengen: Stahlbauarbeiten: Stahlkonstruktion,Innenraum, beschichtet 110t Stahlkonstruktion, Außenraum, verzinkt 215t Stahltreppen 21 Steigungen, Außenraum, verzinkt 2 Stk Gitterrostebene, Außenraum, verzinkt 690m2 Lärmschutz- Lamellenfassade, Außenraum, Aluminium 815m2 Trennwand, Wellblechkonstuktion, Innenraum, beschichtet 500m2

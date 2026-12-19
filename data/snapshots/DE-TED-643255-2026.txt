@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 643255-2026
+Notice type: cn-standard
+Publication date: 2026-09-18+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Malerarbeiten
+Notice title [ENG]: Germany – Painting work of buildings – Malerarbeiten
+Procedure title [DEU]: Malerarbeiten
+Buyer [DEU]: Staatliches Bauamt München 2
+CPV: 45442110, 45442100, 45442180, 45442300, 45432130, 45233228, 45410000, 45442000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-26+01:00
+Procedure identifier: 278d2c70-e863-46f5-b25d-7d5da8df0975
+Official language: DEU
+
+Procedure description [DEU]:
+MRI Stamm, Erschließung Strahlenbunker Das Staatliche Bauamt München plant die Errichtung eines neuen Strahlenbunkers auf dem Klinik-gelände rechts der Isar. Hierfür erfolgt im 1. Bauabschnitt die Erweiterung der Ver- und Entsorgungsanlagen in unterschiedlichen Bereichen und Geschoßen der Strahlenklinik. Spachtelarbeiten 310 m² Putzarbeiten 115 m² Wandbeschichtung DSF2 NAK2 Gipskarton / Beton /Kalkzement 730 m² Deckenbeschichtungsarbeiten Stahlbeton DSF2 NAK2 138 m² Bodenbeschichtungsarbeiten Epoxidharz 130 m²
+Lot title [DEU]: Malerarbeiten
+
+Lot description [DEU]:
+MRI Stamm, Erschließung Strahlenbunker Das Staatliche Bauamt München plant die Errichtung eines neuen Strahlenbunkers auf dem Klinik-gelände rechts der Isar. Hierfür erfolgt im 1. Bauabschnitt die Erweiterung der Ver- und Entsorgungsanlagen in unterschiedlichen Bereichen und Geschoßen der Strahlenklinik. Spachtelarbeiten 310 m² Putzarbeiten 115 m² Wandbeschichtung DSF2 NAK2 Gipskarton / Beton /Kalkzement 730 m² Deckenbeschichtungsarbeiten Stahlbeton DSF2 NAK2 138 m² Bodenbeschichtungsarbeiten Epoxidharz 130 m²

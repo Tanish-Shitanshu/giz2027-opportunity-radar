@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00473939
+Notice type: Invitation for Bids
+Notice date: 08-Oct-2026
+Country: India
+Project: P168633 - Kerala Solid Waste Management Project
+Bid reference: IN-ULB TSR WAD-575192-CW-RFQ
+Bid description: KSWMP- Annual plan Upgradation of MCF Storage and sorting area 1000 sq. ft Wadakkanchery Municipality-wadakkanchery ULB-940/2023/R02/DPM- General electrical work.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-10-28T00:00:00Z
+Contact organization: ULB THRISSUR WADAKKANCHERY
+
+Notice text:
+KSWMP- Annual Plan Upgradation of MCF Storge and Sorting Area 1000 sqft -
+Wadakkancherry Municipality -Wadakkancherry ULB - 940/2023/RO2/DPM-General Electrical Work.

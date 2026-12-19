@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 804426-2026
+Notice type: cn-standard
+Publication date: 2026-11-19+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bauhauptarbeiten
+Notice title [ENG]: Germany – Construction work – Bauhauptarbeiten
+Procedure title [DEU]: Bauhauptarbeiten
+Buyer [DEU]: Gemeinde Baltrum
+CPV: 45000000, 45216121, 45200000, 45112000
+Place of performance (NUTS): DE947
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: 7f4e6248-a709-4fc1-b3d4-f62459fba319
+Official language: DEU
+
+Procedure description [DEU]:
+- Allgemeine Baustelleinrichtung - Erdarbeiten für Fahrzeuggrube und Fundamente - 245 m Regenwasser- und Schmutzwasserleitungen - 93 m³ Stahlbetonfundamente in verlorener Schalung - 640 m² WU-Stahlbetonbodenplatte - 77 m² WU-Stahlbetonkellerwand - 452 m² Stahlbetondecke - 1 Stück Stahlbetontreppenanlage EG-OG, 3-läufig - 1 Stück Stahlbetontreppenanlage OG-DG, 1-läufig - 10 Stück große Hallenbetonstützen 24/62/670 cm bis 24/102/670 cm - 26,5 m³ Stahlbetonfundamentplatten für Stützwände im Außenbereich - 136 m² Stahlbetonstützwände im Außenbereich - 395 m² Abdichtung nach Lastfall W2.2-E - Abdichtung mit FPD an Sockel und Wänden - 1.053 m² Kalksandsteinmauerwerk in verschiedenen Dicken - diverse im KS-Mauerwerk liegende Stahlbetonstützen, -ringbalken, -stürze - 415 m² Verblendmauerwerk, verfugt - 415 m² Hohlschichtdämmung - diverse Mauerwerkskonsolen für Verblendmauerwerl
+Lot title [DEU]: Bauhauptarbeiten
+
+Lot description [DEU]:
+- Allgemeine Baustelleinrichtung - Erdarbeiten für Fahrzeuggrube und Fundamente - 245 m Regenwasser- und Schmutzwasserleitungen - 93 m³ Stahlbetonfundamente in verlorener Schalung - 640 m² WU-Stahlbetonbodenplatte - 77 m² WU-Stahlbetonkellerwand - 452 m² Stahlbetondecke - 1 Stück Stahlbetontreppenanlage EG-OG, 3-läufig - 1 Stück Stahlbetontreppenanlage OG-DG, 1-läufig - 10 Stück große Hallenbetonstützen 24/62/670 cm bis 24/102/670 cm - 26,5 m³ Stahlbetonfundamentplatten für Stützwände im Außenbereich - 136 m² Stahlbetonstützwände im Außenbereich - 395 m² Abdichtung nach Lastfall W2.2-E - Abdichtung mit FPD an Sockel und Wänden - 1.053 m² Kalksandsteinmauerwerk in verschiedenen Dicken - diverse im KS-Mauerwerk liegende Stahlbetonstützen, -ringbalken, -stürze - 415 m² Verblendmauerwerk, verfugt - 415 m² Hohlschichtdämmung - diverse Mauerwerkskonsolen für Verblendmauerwerl

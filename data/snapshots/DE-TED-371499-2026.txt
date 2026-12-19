@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 371499-2026
+Notice type: cn-standard
+Publication date: 2026-06-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45232460, 45332400, 45332000, 45332200
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: dfc1ca8d-bd2c-45e1-8106-6d5db7a6fc31
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil-(Wände/ Decken) und Mauerwerkskonstruktion konzipiert. Eine sep. Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang und somit zur Baumaßnahme. Die Werkhalle ist ebenfalls als Ortbeton- und Halbfertigteilkonstruktion (Wände) konzipiert. Die Schmutzwasserentwässerung erfolgt über Freispiegelentwässerung (Guss/PP). Für die Trinkwasserinstallation ist Edelstahlrohr geplant. Die Warmwasserbereitung erfolgt über eine Frischwasserstation. Die Ausstattung der Nasszellen erfolgt in Sanitärporzellan, teilweise in Edelstahl, Vandalengeschützt.
+Lot title [DEU]: Sanitärtechnik
+
+Lot description [DEU]:
+VWR43-400-09 Sanitärtechnik - 95 Stück Einrichtungsgegenstände mit Zubehör mit erhöhtem Sicherheitsstandard - Ca. 1600 lfdm Trinkwasserrohrleitungen DN 12 – DN 65 aus Edelstahl-Pressrohrsystem mit Zubehör - Ca. 250 Ifdm Feuerlöschleitungen DN 50 + DN 80 aus Edelstahl-Pressrohrsystem mit Zubehör und Löschwasserentnahmestellen - Ca. 450 Ifdm Schmutzwasserrohrleitungssystem aus muffenlosem Gusseisen einschl. Zubehör - Ca. 80 Ifdm Regenwasserrohrleitungen aus verzinktem Stahlrohr als Stecksystem mit Zubehör - 1 Stück zentrale Warmwasserbereitung bestehend aus Vorwärm- und Nacherwärmstufe - 1 Stück UV-Entkeimung für Trinkwasseranlage - 1 Stück Doppel-Tauchpumpenanlage mit Zubehör

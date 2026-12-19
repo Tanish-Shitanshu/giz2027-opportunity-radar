@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 45046-2026
+Notice type: can-standard
+Publication date: 2026-01-21+01:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Sanierung und Umbau Schloss - Zimmer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Woodwork – Sanierung und Umbau Schloss - Zimmer- und Holzbauarbeiten
+Procedure title [DEU]: Sanierung und Umbau Schloss - Zimmer- und Holzbauarbeiten
+Buyer [DEU]: Schloss-Stadt Hückeswagen
+Winner [DEU]: Schorn GmbH & Co KG
+CPV: 45422100, 24314200, 45261100, 45262660, 45454100
+Place of performance (NUTS): DEA2A
+Procedure type: open
+Contract nature: works
+Total value: 774282.43 EUR
+Result value: 774282.43 EUR
+Procedure identifier: 692c8117-3c53-4899-9ad3-ea28cf7641ad
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung sind die Zimmer- und Holzbauarbeiten für die Sanierung des Schlosses Hückeswagen. Die Arbeiten umfassen unter anderem: - Sanierung und Erneuerung von Holzkonstruktionen - Dachstuhlarbeiten und Balkendeckensanierung - Holzschutzmaßnahmen nach DIN 68800 - Abbruch- und Entsorgungsarbeiten, einschl. schadhaften Holzbauteilen - Denkmalgerechte Wiederherstellung der Holzkonstruktionen
+Lot title [DEU]: Sanierung und Umbau Schloss - Zimmer- und Holzbauarbeiten
+
+Lot description [DEU]:
+1.1 Holzschutzarbeiten - Reinigung Sparren, Wechsel, Pfetten etc.; Menge 1285 m - Reinigung Balken; Menge 1480 m - Beschichtung, Reinigung Sparren, Wechsel, Pfetten etc. mechanisch, entfernen; Menge 273 m - Bebeilen, Holzoberflächen; Menge 85 m2 - Balken imprägnieren; Menge 500 m - Sparren imprägnieren; Menge 688 m 1.2 Rückbau-/Abbrucharbeiten - Rückbau, Schieferdeckung (Naturschiefer); Menge 1518 m2 - Rückbau, Asbesthaltige Unterspannbahn; Menge 1518 m2 - Rückbau, Dachschalung; Menge 1518 m2 - Rückbau von Dachflächenfenster; Menge 21 Stück - Rückbau von Gauben; Menge 11 Stück - Ausbau nicht tragender Balken; Menge 110 m - Dachrinnen demontieren und entsorgen; Menge 205m - Fallrohre demontieren und entsorgen; Menge 153 m 1.3 Verwertung und Entsorgung der Abbruchabfälle - AVV 17 01 07 - Schieferdeckung; Menge 69 t - AVV 17 06 05* - Dachbahn (Asbesthaltige Baustoffe); Menge 10 t - AVV 17 06 05* - Schalung (Asbesthaltige Baustoffe); Menge 18 t - AVV 17 02 04* - Abbruchholz A IV; Menge 12 t - AVV 17 03 02 - Dachpappe bitumenhaltig; Menge 0,65 t - AVV 17 09 04 - Sonstige Bau- und Abbruchabfälle; Menge 40 t 1.4. Balkendecke - Errichten von Balkendecke aus KVH; Menge 135 m3, Abbinden 3240 m - Schalung Balkendecke, Menge 1125 m2 1.5. Dachstuhlkonstruktionen - Errichtung von Dachstuhl aus KVH; Menge 3,8 m3, Abbinden 118,5m, - Dachschalung inkl. Lattung und Spannbahnen; Menge 1518 m2, - Gauben Sanierung nach Vorgabe Denkmalschutz; Menge 8 Stück - Neue Gauben; Menge 17 Stück - Instandsetzung Bestand Dachstuhlkonstruktion - Kirchturm; Menge div - Instandsetzung Bestand Dachstuhlkonstruktion 1.6. Empore - Schlosssaal - Leistung: Errichtung von Empore aus KVH und Elementdecke, Menge 3,9 m3, Fläche 20 m2 1.7. Sonstiges - Leistung: Wartungsgang Holz; Menge 55mm, Wettersicherung; Menge 500 m2,

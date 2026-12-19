@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 76389-2026
+Notice type: can-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B 240 NOU Eschershausen, Neubau BW Esch 5
+Notice title [ENG]: Germany – Bridge construction work – B 240 NOU Eschershausen, Neubau BW Esch 5
+Procedure title [DEU]: B 240 NOU Eschershausen, Neubau BW Esch 5
+Buyer [DEU]: Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäftsbereich Hameln
+Winner [DEU]: Matthäi Bauunternehmen GmbH & Co. KG
+CPV: 45221110, 45233120, 45221111
+Place of performance (NUTS): DE923
+Procedure type: open
+Contract nature: works
+Total value: 1169492 EUR
+Result value: 1169492 EUR
+Estimated value: 974845 EUR
+Procedure identifier: 1c761ea8-c42f-44d4-b4a3-15df3695ab59
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Bauwerk Esch 5 im Zuge der B 240 Nordostumgehung Eschershausen (Brückenfläche ca. 180 m²). U. a. sind folgende Leistungen zu erbringen (Hauptmengen): - ca. 500 m³ Oberboden abtragen - ca. 1485 m³ Baugrube herstellen - ca. 290 m³ Bodenaustausch durchführen - ca. 3530 m³ Bauwerkhinterfüllung herstellen - ca. 290 m² Dränschicht am Bauwerk herstellen - ca. 160 m² Beton für Sauberkeitsschicht herstellen - ca. 460 m³ bewehrter Beton einschließlich Schalung herstellen - ca. 66m Aluminiumgeländer einbauen - Verkehrssicherungsarbeiten
+Lot title [DEU]: B 240 NOU Eschershausen, Neubau BW Esch 5
+
+Lot description [DEU]:
+Siehe Kurze Beschreibung.

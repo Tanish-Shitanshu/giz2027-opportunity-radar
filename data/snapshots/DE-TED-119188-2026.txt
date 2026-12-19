@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 119188-2026
+Notice type: can-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Neubau Kinderhaus Hohenlinden - Gebäudeautomation
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Neubau Kinderhaus Hohenlinden - Gebäudeautomation
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Gebäudeautomation
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: SZ Regel- und Klimatechnik GmbH & Co.KG
+CPV: 45311000, 45315700, 48921000
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 50222 EUR
+Result value: 50222 EUR
+Procedure identifier: 4c777d73-4a42-4b53-97b7-930946ee8b5b
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton Bodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche: ca. 1100 m² Geschossfläche: ca. 1830 m² Gebäudehöhe: bis ca. 8,6 m Gegenstand der Vergabeeinheit Gewerk Gebäudeautomation sind folgende Arbeiten: - Errichtung eines Automationsschwerpunktes für Heizung und Lüftung - Errichtung von 2 Schaltschränken - 1 Stück Regelung eines separaten Küchenzu- und Abluftanlagensystems - 4 Stück Heizkreisregelung für verschiedene Verbraucher - Anklemm- und Inbetriebnahmearbeiten - 1 Stück datenpunktmäßige Aufschaltung eines Kompaktgerätes auf den neuen Automationsschwerpunkt (ASP)
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Gebäudeautomation
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf StahlbetonBodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche: ca. 1100 m² Geschossfläche: ca. 1830 m² Gebäudehöhe: bis ca. 8,6 m Gegenstand der Vergabeeinheit Gewerk Gebäudeautomation sind folgende Arbeiten: - Errichtung eines Automationsschwerpunktes für Heizung und Lüftung - Errichtung von 2 Schaltschränken - 1 Stück Regelung eines separaten Küchenzu- und Abluftanlagensystems - 4 Stück Heizkreisregelung für verschiedene Verbraucher - Anklemm- und Inbetriebnahmearbeiten - 1 Stück datenpunktmäßige Aufschaltung eines Kompaktgerätes auf den neuen Automationsschwerpunkt (ASP)

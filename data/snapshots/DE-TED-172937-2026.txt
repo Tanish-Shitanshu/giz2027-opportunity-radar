@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 172937-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – NSS Neubau 2-Feld-Sporthalle, Schwerin, VE 040 Erdbau, Rohbau
+Notice title [ENG]: Germany – Construction work – NSS Neubau 2-Feld-Sporthalle, Schwerin, VE 040 Erdbau, Rohbau
+Procedure title [DEU]: NSS Neubau 2-Feld-Sporthalle, Schwerin, VE 040 Erdbau, Rohbau
+Buyer [DEU]: Erzbistum Hamburg
+CPV: 45000000
+Place of performance (NUTS): DE804
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-10+02:00
+Procedure identifier: bf9657aa-0183-4314-9f0c-c095b0fa28f6
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten und Rohbauarbeiten: Erdarbeiten DIN 18300: - Aushub der Baugrube sowie Geländemodellierungen inkl. Bodenaustauschmaßnahmen zur Herstellung eines tragfähigen Untergrunds für den Neubau und für bauseitig herzustellende befahrbare Verkehrsflächen, - Trennen von wieder einbaubarem und nicht verwertbarem Aushubmaterial bzw. der Entsorgung, - Herstellung von Gräben zur Verlegung von Grundleitungen, - Herstellung der Baugruben für die Regenwasserrückhaltung, RW-Reinigungsanlage, Medienschächte sowie das Verfüllen der Arbeitsräume. Verbauarbeiten DIN 18303: - Verbauarbeiten in einem Teilbereich der geplanten Ostfassade des Neubaus, angrenzend an das Wohngebäude Eisenbahnstr. 15 als Berliner Verbau wahlweise eingespannt oder mit Rückverankerung, Wasserhaltungsarbeiten DIN 18305: - Ableitung von Tages-, Schichten- und Sickerwasser über einen Tagwasserbehälter mit rückstaufreier, gedrosselter Ableitung in das öffentliche Netz. Entwässerungskanalarbeiten: - Verlegung von Regen- und Schmutzwasserleitungen und Schächten unterhalb und außerhalb der Grundfläche des Neubaus. Regenwasserrückhaltung: - Herstellung einer unterirdisch verlegten Sedimentationsanlage sowie einer Rückhalteanlage zum Auffangen des Niederschlagswasser aus der Dachentwässerung des Sporthallenneubaus und der Oberflächenentwässerung innerhalb des Grundstücks zur gedrosselten Ableitung des zurückgehaltenen Niederschlagswassers mittels RW-Hebeanlage in das öffentliche Kanalnetz. Betonarbeiten: - Herstellung von Stahlbetonbodenplatten in Ortbeton, teilweise in WU-Beton, Schalung und Bewehrung, - Treppenlauf in Fertigteilbauweise, - Sockelelemente in Fertigteilbauweise, Sichtbetonqualität, einschl. werkseitiger Graffitischutzbeschichtung
+Lot title [DEU]: NSS Neubau 2-Feld-Sporthalle, Schwerin, VE 040 Erdbau, Rohbau
+
+Lot description [DEU]:
+Das Gebäude besteht aus einer 2-Feld-Sporthalle und einem einseitig angegliederten Sozialtrakt mit Erschließung im L-förmigen Grundriss. Die Halle, Grundmaße 46,00 x 22,00m, wird in Querrichtung von auf den Außenwänden in Holzrahmenbauweise aufliegenden Brettschichtholzbindern überspannt. Der Sozial- /Erschließungstrakt auf der Nordseite ist ca. 7,15m breit und ca. 3,00m länger als die Halle. Am Kopfende (Ost) im Bereich Haupteingang weist der Erschließungstrakt eine Breite von 11,0m auf. Dieser schließt an die Giebelwand des Nachbargebäudes an. Im 2-geschossigen Sozial-/Erschließungstrakt sind neben zwei unabhängigen Treppenanlagen die Geräteräume, Umkleide- und Sanitärräume sowie Technikräume angeordnet. Eine Unterkellerung ist nicht vorgesehen. Ein ca. 5,00 x 3,20m großer Bereich unter der Erschließungstreppe Ost dient der Einführung der Medien (Wasser, Strom, Telekom, etc.) ins Gebäude und von dort in den Steigschacht. Dieser Bereich wird lokal um ca. 1,5m tiefer als die restliche Bodenplatte geführt. Der Sozial-/Erschließungstrakt ist ebenfalls in Holzbauweise geplant. Neben tragenden Holzrahmen- und CLT-Wänden sind Holzstapel-Flachholzdecken vorgesehen. Der Gebäudegrundriss hat Außenabmessungen von 49,00m x 34,15m, d.h. ca. 1.440m2. Die Gebäudehöhe beträgt 9,60m im Bereich der Halle und des Hauptzuganges bzw. 7,40m im Bereich des nordseitigen Sozialtrakt-/Erschließungsriegels, jeweils ab EFH (= 48,60 ü NN). Außenabmessungen: 46,00m + 3,00m x 30,00m + 4,15m Anzahl der Geschosse: 1 (Halle), 2 (Nebenräume), 3 (Hauptzugang Ost) Bauweise: Gründung (Fundamente + Bodenplatte) in Stahlbetonbauweise Hallentragwerk inkl. Außenwände in Holzbauweise Unterkellerung: keine

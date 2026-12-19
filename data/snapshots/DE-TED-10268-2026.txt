@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 10268-2026
+Notice type: cn-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Universität Stuttgart, HLRS, III. Ausbaustufe Estrich- und Bodenbeschichtungsarbeiten sowie Maschinenfundamente
+Notice title [ENG]: Germany – Screed works – Universität Stuttgart, HLRS, III. Ausbaustufe Estrich- und Bodenbeschichtungsarbeiten sowie Maschinenfundamente
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Estrich- und Bodenbeschichtungsarbeiten sowie Maschinenfundamente
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45262320
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 323140.1 EUR
+Estimated value: 323140.1 EUR
+Tender deadline: 2026-02-10+01:00
+Procedure identifier: 185059ef-e1b1-4683-811c-2d3560eee849
+Official language: DEU
+
+Procedure description [DEU]:
+Estrich- und Bodenbeschichtungsarbeiten sowie Maschinenfundamente
+Lot title [DEU]: Estrich- und Bodenbeschichtungsarbeiten sowie Maschinenfundamente
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Die Leistung des AN umfasst die kompletten Estricharbeiten 1 inkl. Bodenbeschichtungsarbeiten und Maschinenfundamente Mengen: Estricharbeiten: Untergrund fräsen in zwei Durchgängen, Abtrag 1mm 2540m2 Untergrund kugelstrahlen 2540m2 Verbundestrich C40 F6 40mm 2120m2 Randabstellungen 175m Randdämmstreifen 700m Anarbeiten an Durchdringungen und weitere Bauteile 199 St Bodenbeschichtungsarbeiten: Bodenbeschichtung 1 Epoxidharz, chemikalienresistent 80m2 Beschichten Sockelbereich 68m Bodenbeschichtung 2 Epoxidharz 2460m2 Beschichten Sockelbereich 1840m Bodenbeschichtung 3 Epoxidharz, chemikalienresistent 1730m2 Beschichten Sockelbereich 440m Ölfester Anstrich Fahrstuhlschacht inkl. Sockelbereich 27m2 Maschinenfundamente: Ca. 80 Maschinenfundamente unterschiedlicher Größe 75m3 Schalung Fundamente H bis 50cm 670m Hohlkehle herstellen 670m

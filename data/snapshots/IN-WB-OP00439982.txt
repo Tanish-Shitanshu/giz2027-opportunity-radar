@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00439982
+Notice type: Contract Award
+Notice date: 21-Apr-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-469581-CW-RFB
+Bid description: Panam - Gantry Crane
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-469581-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:તા.૨૦.૦૧.૨૦૨૫નાં રોજ ફાઈનાન્શિયલ બીડ ઓપન કરેલ છે.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/02/21
+Duration of Contract
+120 Day(s)
+Awarded Bidder(s):
+R.K. CONSTRUCTION (1081166)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 25500000.00
+Signed Contract price
+INR 25500000
+[REDACTED]

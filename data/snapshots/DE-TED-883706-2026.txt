@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883706-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wasserstraßen – Vorbereitungsmaßnahme Kanalbrücke Ems - bei DEK km 78,806N; Herstellen von 4 Horizontalbrunnen, Drainagen und Auflastfiltern
+Notice title [ENG]: Germany – Construction work for waterways – Vorbereitungsmaßnahme Kanalbrücke Ems - bei DEK km 78,806N; Herstellen von 4 Horizontalbrunnen, Drainagen und Auflastfiltern
+Procedure title [DEU]: Vorbereitungsmaßnahme Kanalbrücke Ems - bei DEK km 78,806N; Herstellen von 4 Horizontalbrunnen, Drainagen und Auflastfiltern
+Buyer [DEU]: Wasserstraßen-Neubauamt Datteln
+CPV: 45247100
+Place of performance (NUTS): DEA37
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-16+01:00
+Procedure identifier: dbe80782-b5e0-45ab-a31a-474b651341df
+Official language: DEU
+
+Procedure description [DEU]:
+Im Zuge der Ausbaumaßnahmen des westdeutschen Kanalnetzes ist zum sicheren Bau des Doppeltroges Kanalbrücke Ems bei DEK-km 78,806N eine Umfahrungsstrecke gebaut worden. Diese Umfahrungsstrecke quert den Fluss Ems bei DEK-km 78,806N und befindet sich nördlich der Ems im Regierungsbezirk Steinfurt und südlich der Ems im Regierungsbezirk der Stadt Münster. Das Querungsbauwerk besteht aus einem 60m langen Stahltrog über die Ems und zwei an die Brückenwiderlager anschließenden Betontrögen. Im Rahmen dieser Ausschreibung sollen zusätzliche Sicherungsmaßnahmen an dem im Jahr 2015/16-2021 erstellten Querungsbauwerk in Form von Horizontalbrunnen, Drainagen und Auflastfiltern an den Böschungskegeln Richtung Ems durchgeführt werden, um diese für den Lastfall ausgefallene Kanaldichtung zu ertüchtigen. Dabei fallen je Quadrant mit unterschiedlichen Böschungssituationen folgende wesentliche Leistungen an: - Herstellen von Baustraßen und Zufahrten - teilweise Aufnahme der vorhandenen Böschungsbefestigung einschließlich Treppenanlage - Erstellung einer geböschten Baugrube/Arbeitsebene mit Einkornbeton als Sicherung - Horizontalbohrung bis rd. 12,5m einschl. Herstellung von Horizontalbrunnen aus Schlitzbrückenfilterrohren DN 150 mit Klebefilterummantelung - Verlegung von Drainagen im Zuge der Verfüllung - Verlegen von Geotextil und Filtern - Stellen von Gabionen, Schütten von Auflastfiltern und Erstellen von Erosionssicherungen - Durchführen von Entlastungsbohrungen in vorhandenen Winkelstützwänden mit Vorschüttung aus Wasserbausteinen - Einbau einer Treppenanlage aus feuerverzinktem Stahl Diese Arbeiten sind zwingend vor Beginn der Abbrucharbeiten an der vorhandenen Kanalbrücke Ems durchzuführen.
+Lot title [DEU]: Vorbereitungsmaßnahme Kanalbrücke Ems - bei DEK km 78,806N; Herstellen von 4 Horizontalbrunnen, Drainagen und Auflastfiltern
+
+Lot description [DEU]:
+Im Zuge der Ausbaumaßnahmen des westdeutschen Kanalnetzes ist zum sicheren Bau des Doppeltroges Kanalbrücke Ems bei DEK-km 78,806N eine Umfahrungsstrecke gebaut worden. Diese Umfahrungsstrecke quert den Fluss Ems bei DEK-km 78,806N und befindet sich nördlich der Ems im Regierungsbezirk Steinfurt und südlich der Ems im Regierungsbezirk der Stadt Münster. Das Querungsbauwerk besteht aus einem 60m langen Stahltrog über die Ems und zwei an die Brückenwiderlager anschließenden Betontrögen. Im Rahmen dieser Ausschreibung sollen zusätzliche Sicherungsmaßnahmen an dem im Jahr 2015/16-2021 erstellten Querungsbauwerk in Form von Horizontalbrunnen, Drainagen und Auflastfiltern an den Böschungskegeln Richtung Ems durchgeführt werden, um diese für den Lastfall ausgefallene Kanaldichtung zu ertüchtigen. Dabei fallen je Quadrant mit unterschiedlichen Böschungssituationen folgende wesentliche Leistungen an: - Herstellen von Baustraßen und Zufahrten - teilweise Aufnahme der vorhandenen Böschungsbefestigung einschließlich Treppenanlage - Erstellung einer geböschten Baugrube/Arbeitsebene mit Einkornbeton als Sicherung - Horizontalbohrung bis rd. 12,5m einschl. Herstellung von Horizontalbrunnen aus Schlitz-brückenfilterrohren DN 150 mit Klebefilterummantelung - Verlegung von Drainagen im Zuge der Verfüllung - Verlegen von Geotextil und Filtern - Stellen von Gabionen, Schütten von Auflastfiltern und Erstellen von Erosionssicherungen - Durchführen von Entlastungsbohrungen in vorhandenen Winkelstützwänden mit Vorschüttung aus Wasserbausteinen - Einbau einer Treppenanlage aus feuerverzinktem Stahl Diese Arbeiten sind zwingend vor Beginn der Abbrucharbeiten an der vorhandenen Kanalbrücke Ems durchzuführen.

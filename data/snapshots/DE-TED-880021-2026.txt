@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880021-2026
+Notice type: can-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Fahrleitungsbauarbeiten – A 59-26 Br-Epp Oberleitung Bf Flehingen
+Notice title [ENG]: Germany – Catenary's construction works – A 59-26 Br-Epp Oberleitung Bf Flehingen
+Procedure title [DEU]: A 59-26 Br-Epp Oberleitung Bf Flehingen
+Buyer [DEU]: Albtal-Verkehrs-Gesellschaft mbH
+Winner [DEU]: SPL Powerlines Germany GmbH
+CPV: 45234160
+Place of performance (NUTS): DE123
+Procedure type: open
+Contract nature: works
+Procedure identifier: a4551f73-2a30-4e95-95f4-cdb4ed1c4a78
+Official language: DEU
+
+Procedure description [DEU]:
+Oberleitungsarbeiten
+Lot title [DEU]: A 59-26 Br-Epp Oberleitung Bf Flehingen
+
+Lot description [DEU]:
+Gründung und Maste ca. 19 St Mehrgleisausleger ca. 9 St Kettenwerk ca. 2.818 m Mastschalter ca. 1 St Steuerkabel ca. 5.350 m Verbinder Erdung oder Rückstromführung ca. 5.000 m

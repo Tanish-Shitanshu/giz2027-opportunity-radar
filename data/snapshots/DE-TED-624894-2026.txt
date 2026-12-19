@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 624894-2026
+Notice type: can-standard
+Publication date: 2026-09-10+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Los 06 Rohbau, Erdarbeiten, Holzbinder, Gerüst; Neubau Sporthalle Artur- Becker- Oberschule
+Notice title [ENG]: Germany – Building construction work – Los 06 Rohbau, Erdarbeiten, Holzbinder, Gerüst; Neubau Sporthalle Artur- Becker- Oberschule
+Procedure title [DEU]: Los 06 Rohbau, Erdarbeiten, Holzbinder, Gerüst; Neubau Sporthalle Artur- Becker- Oberschule
+Buyer [DEU]: Große Kreisstadt Delitzsch, SG 65
+Winner [DEU]: Baugeschäft Ralf Gallasch
+CPV: 45210000, 45112400, 45112420, 45262300, 45262310, 45261420, 45262670, 45312310
+Place of performance (NUTS): DED53
+Procedure type: open
+Contract nature: works
+Total value: 3054153.36 EUR
+Result value: 3054153.36 EUR
+Estimated value: 2991109 EUR
+Procedure identifier: 7157e9d2-7e71-4608-9118-5e2683e559d2
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten ca. 4.136 m3 Erdaushub Baugrube, Fundamente, Leitungsgräben, ca. 2.357 m2 Planum erstellen, Gründungssohle, ca. 525 m3 Verfüllungen Arbeitsräume etc. Betonarbeiten – Ortbeton ca. 146 m3 Ortbeton Streifenfundamente C30/37, ca. 2.250 m2 Bodenplatten C30/37, ca. 648 m2 Außenwände C30/37, ca. 846 m2 Innenwände C30/37, ca. 162 t Betonstahl in verschieden Ausführung. Betonarbeiten – Fertig- und Halbfertigteile ca. 758 m2 Doppeltafelwände innen und außen, C30/37, ca. 1.311 m2 Filigrandecken, C30/37, ca. 22 St. Fertigteilstützen in verschiedenen Abmessungen, C30/37, ca. 65,3 t Bewehrung. Betonarbeiten – Fertigteiltreppen 10 St. Fertigteiltreppen in verschiedenen Ausführungen, 16 St. Fertigteilstützen 28 St. Tribünenfertigteile in verschiedenen Ausführungen, ca. 10 t Bewehrung. Zimmer- und Holzbauarbeiten ca. 297 m3 BSH liefern in verschiedenen Ausführungen und Querschnitten, ca. 1279 m Abbund/Verlegen der verschiedenen BSH-Hölzer für Dachverband, verschieden Stahleinbauteile Metallbauarbeiten ca. 1520 m2 Dachtragschale aus Stahl-Trapezblech. Abdichtungsarbeiten ca. 2.350 m2 2-lagige bituminöse Abdichtung, waagerecht bzw. geneigt, ca. 307 m2 2-lagige bituminöse Abdichtung, senkrecht, ca. 430 m2 Perimeterdämmung. TGA ca. 110 m Grundleitungen in verschiedenen Durchmesser, ca. 90 St Bögen, Abzweige, Reduzierungen, Abläufe etc., ca. 45 m Regenwasserleitungen, ca. 27 St Bögen, Abzweige, Reduzierungen, Abläufe etc. Erdungsanlage Ca. 1.080m Ringerder, Verbindungsleitungen und Fundamenterder in verschiedener Ausführung
+Lot title [DEU]: Los 06 Rohbau- Erdarbeiten- Holzbinder- Gerüst
+
+Lot description [DEU]:
+Erdarbeiten ca. 4.136 m3 Erdaushub Baugrube, Fundamente, Leitungsgräben, ca. 2.357 m2 Planum erstellen, Gründungssohle, ca. 525 m3 Verfüllungen Arbeitsräume etc. Betonarbeiten – Ortbeton ca. 146 m3 Ortbeton Streifenfundamente C30/37, ca. 2.250 m2 Bodenplatten C30/37, ca. 648 m2 Außenwände C30/37, ca. 846 m2 Innenwände C30/37, ca. 162 t Betonstahl in verschieden Ausführung. Betonarbeiten – Fertig- und Halbfertigteile ca. 758 m2 Doppeltafelwände innen und außen, C30/37, ca. 1.311 m2 Filigrandecken, C30/37, ca. 22 St. Fertigteilstützen in verschiedenen Abmessungen, C30/37, ca. 65,3 t Bewehrung. Betonarbeiten – Fertigteiltreppen 10 St. Fertigteiltreppen in verschiedenen Ausführungen, 16 St. Fertigteilstützen 28 St. Tribünenfertigteile in verschiedenen Ausführungen, ca. 10 t Bewehrung. Zimmer- und Holzbauarbeiten ca. 297 m3 BSH liefern in verschiedenen Ausführungen und Querschnitten, ca. 1279 m Abbund/Verlegen der verschiedenen BSH-Hölzer für Dachverband, verschieden Stahleinbauteile Metallbauarbeiten ca. 1520 m2 Dachtragschale aus Stahl-Trapezblech. Abdichtungsarbeiten ca. 2.350 m2 2-lagige bituminöse Abdichtung, waagerecht bzw. geneigt, ca. 307 m2 2-lagige bituminöse Abdichtung, senkrecht, ca. 430 m2 Perimeterdämmung. TGA ca. 110 m Grundleitungen in verschiedenen Durchmesser, ca. 90 St Bögen, Abzweige, Reduzierungen, Abläufe etc., ca. 45 m Regenwasserleitungen, ca. 27 St Bögen, Abzweige, Reduzierungen, Abläufe etc. Erdungsanlage Ca. 1.080m Ringerder, Verbindungsleitungen und Fundamenterder in verschiedener Ausführung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 776485-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Neubau Rettungswache inkl. SZ - Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Neubau Rettungswache inkl. SZ - Dachabdichtungsarbeiten
+Procedure title [DEU]: Neubau Rettungswache inkl. SZ - Dachabdichtungsarbeiten
+Buyer [DEU]: BG Kliniken Ludwigshafen und Tübingen gGmbH
+CPV: 45260000, 45261200, 45261410, 45261420, 45112713
+Place of performance (NUTS): DEB34
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: 6f81a07c-98b0-47e0-b9cf-d68001093dfe
+Official language: DEU
+
+Procedure description [DEU]:
+Das Bauvorhaben umfasst den Neubau eines Gebäudes auf dem Gelände der BG Klinik Ludwigshafen. Der Neubau umfasst eine Physiotherapie-Akademie, den Hörsaal, die Erweiterung des Skills- und Simulationszentrums sowie des Ausbildungszentrums und eine Rettungswache. Der Neubau wird als Konstruktion mit tragenden Stahlbetonelementen (Wände, Stützen, Unterzüge, Stahlbeton- und Spannbetondecken) mit einer WU-Teilunterkellerung, sowie mit Außenfassadenelementen aus Aluminiumtafeln ausgeführt. Der Dachflächen werden als Warmdach mit genutzten und ungenutzten Grün-/Kiesdachflächen sowie Terrassenbelagflächen ausgebildet.
+Lot title [DEU]: Neubau Rettungswache inkl. SZ - Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Die Leistungen im Gewerk umfassen insbesondere die Absperrung und Dämmung, Dachabdichtungsarbeiten, das Gründach, das Kiesdach, bestimmte Einbauten, Klempnerarbeiten (Attikableche und Entwässerung), Leistungen für die Absturzsicherung, sowie Wartungsarbeiten.

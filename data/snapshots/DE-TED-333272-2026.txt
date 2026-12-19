@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 333272-2026
+Notice type: cn-standard
+Publication date: 2026-05-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Tischler, Türen und Zargen - Neubau Erweiterung GS Deichhorst / Waldorfkindergarten
+Notice title [ENG]: Germany – Construction work – Tischler, Türen und Zargen - Neubau Erweiterung GS Deichhorst / Waldorfkindergarten
+Procedure title [DEU]: Tischler, Türen und Zargen - Neubau Erweiterung GS Deichhorst / Waldorfkindergarten
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45000000, 45420000, 45421131
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-24+02:00
+Procedure identifier: ce10d7ba-50f7-48c6-835c-0a39a6e8179a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Deichhorst entsteht als kompakter, dreigeschossiger Neubau im KfW-40-Standard mit Bauteilen im Passivhausstandard. Die tragende Konstruktion besteht überwiegend aus Stahlbeton, das extensiv begrünte Flachdach ist großflächig mit Photovoltaikmodulen belegt. Das zurückspringende Technikgeschoss als Stahlleichtbau auf dem Dach, ist mit Sandwichelementen verkleidet und nimmt die Lüftungstechnik auf. Die Fassade wird als Klinkerfassade mit Pfosten-Riegel-Fenstern aus Holz-Aluminium und farbigen Glaselementen ausgeführt. Im Inneren sind zwei Hauptnutzungsbereiche vorgesehen: ein Kitabereich im Erdgeschoss für 2 Gruppen, mit dazugehörigen Nebenräumen, sowie Mensa, eine Ausgabeküche, Musikraum und ein multifunktional nutzbarer Raum. Im 1. OG sind der Schulbereich mit einem Jahrgangsclustern, sowie Lehrerbüros, Therapieraum und Bibliothek.
+Lot title [DEU]: Tischler, Türen und Zargen - Neubau Erweiterung GS Deichhorst / Waldorfkindergarten
+
+Lot description [DEU]:
+Aufmaß der Rohbauöffnungen Herstellung der Elemente Einbau der Elemente Die zu vergebenden Leistungen umfassen: Aufmaß aller Rohbauöffnungen und anschließende passgenaue Herstellung der Einbauelemente. Lieferung und Einbau aller Innenfenster- sowie Türelemente.

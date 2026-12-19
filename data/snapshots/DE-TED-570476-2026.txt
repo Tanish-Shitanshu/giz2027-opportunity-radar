@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 570476-2026
+Notice type: can-standard
+Publication date: 2026-08-18+02:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Neubau Sporthalle Melle / Elektrotechnische Anlagen
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Neubau Sporthalle Melle / Elektrotechnische Anlagen
+Procedure title [DEU]: Neubau Sporthalle Melle / Elektrotechnische Anlagen
+Buyer [DEU]: Landkreis Osnabrück - Abt. 13.3 Zentrale Vergabestelle
+Winner [DEU]: Schürmann Gebäude + Energie GmbH & Co. KG
+CPV: 45311000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 618843.01 EUR
+Result value: 618843.01 EUR
+Procedure identifier: 1dc88fe3-e8af-446a-8a1f-08f72125fbf1
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Sporthalle Melle / Elektrotechnische Anlagen
+Lot title [DEU]: Neubau Sporthalle Melle / Elektrotechnische Anlagen
+
+Lot description [DEU]:
+Der Landkreis Osnabrück beabsichtigt den Neubau einer 3-Feld-Sporthalle mit Tribüne für bis zu 199 Personen in Melle inklusive zusätzlichem Kursraum und großzügigem Foyer. Bei der Sporthalle Melle handelt es sich um ein Gebäude mit entsprechend teilbarer 3-Feld-Halle mit einer Hallenfläche von rd. 27 x 46 m und vorgesetztem 1- bzw. 2-geschossigem Baukörper. Das Gebäude ist nicht unterkellert. Im Erdgeschoss befinden sich die Hallenebene, die dazugehörigen Umkleide- und Geräteräume sowie das offene Eingangsfoyer, Kursräume und weitere Nebenflächen. Im Obergeschoss sind im Wesentlichen weitere Foyerflächen, Tribüne, Nebenräume und die Technikzentrale untergebracht. Das gesamte Gebäude wird massiv als Stahlbeton- bzw. Stahlbetonskelettbau errichtet, in Kombination aus Ortbeton und Fertigteilen, diese sind zum Teil als Sandwichelement im erdgeschossigen Bereich ausgeführt. Die äußere Fassadengestaltung gliedert sich dadurch in einen massiven geschlossenen Sockel mit Sichtbetonfertigteilen und einer oberen Fassade, welche als vorgehängte Fassade konstruiert ist, bestehend aus verschiedenfarbigen, vertikal angeordneten Keramikelementen. Das Dach der Sporthalle besteht aus einer Spannbetonbinderkonstruktion und einer Tragschale aus Trapezblech. Das Dach wird als extensives Gründach mit PV- Anlagen ausgeführt. Die Binder haben eine Richtlänge von rd. 37m und liegen auf entsprechenden Stahlbetonstützen auf. Die Dachflächen der vorgesetzten Baukörper werden massiv in Stahlbeton ausgeführt, ebenfalls mit einem extensiven Gründach, jedoch ohne PV-Module. Die Gründung des gesamten Gebäudes erfolgt mittels Bohrpfählen (Vollverdrängungspfähle aus Beton zur Baugrundverbesserung) und Pfahlkopfbalken. Die Stahlbetonsohlplatte wird in WU-Konstruktion als freitragende Platte ausgeführt. Der Unterbau wird mit Schottertragschicht, Sauberkeitsschicht und Perimeterdämmung gebildet. Das Gebäude liegt in einem Hochwasserschutzgebiet. Entsprechende Genehmigungen hierzu liegen bereits vor. Maßnahmen zum Hochwasserschutz werden im Wesentlichen mittels angepasster Freianlagenplanung getroffen. Gegenstand dieses Vergabeverfahrens sind die für das Bauvorhaben erforderlichen Elektroinstallationsarbeiten. Mit der Ausführung der Leistung ist voraussichtlich im Februar / März 2027 zu beginnen; die Ausführungsdauer beträgt 230 Werktage.

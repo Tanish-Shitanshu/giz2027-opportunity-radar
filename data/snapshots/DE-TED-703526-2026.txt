@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 703526-2026
+Notice type: cn-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Sanierung Inselbad - Baustufe 2b - Edelstahlbeckenanlage - Springerbecken
+Notice title [ENG]: Germany – Construction work for swimming pool – Sanierung Inselbad - Baustufe 2b - Edelstahlbeckenanlage - Springerbecken
+Procedure title [DEU]: Sanierung Inselbad - Baustufe 2b - Edelstahlbeckenanlage - Springerbecken
+Buyer [DEU]: Stadtwerke Landsberg KU
+CPV: 45212212, 45212000, 45210000
+Place of performance (NUTS): DE21E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-13+01:00
+Procedure identifier: c62f08c3-99ae-4677-a7d7-ee73d61c79b9
+Official language: DEU
+
+Procedure description [DEU]:
+Edelstahlbeckenanlage
+Lot title [DEU]: Sanierung Inselbad - Baustufe 2b - Edelstahlbeckenanlage - Springerbecken
+
+Lot description [DEU]:
+Edelstahlbeckenanlage Springerbecken: Das öffentliche Freibad der Stadt Landsberg am Lech wurde vor ca. 45 Jahren vollständig erneuert und ist seitdem im Wesentlichen unverändert in Betrieb. Das Inselbad besteht aus einem Hauptgebäude mit Keller-, Erd- und Obergeschoss sowie einer Beckenanlage mit 50 m Sportbecken, Wellenbecken, Sprungbecken und Kinderplanschbecken. Zwischen dem Wellenbecken und dem Sprungbecken befinden sich zwei Wasserrutschen aus Gfk. Im Kellergeschoss sind die Badewassertechnik und eine Fernwärmezentrale der Stadtwerke Landsberg untergebracht. Im Erdgeschoss befinden sich die Garderoben, die Umkleiden und die Nasszellen, im Obergeschoss die Freibadgastronomie. Die Erschließung des Kellergeschosses erfolgt über eine (schmale) Wendeltreppe vom Erdgeschoss aus sowie über eine Einbringöffnung am südöstlichen Eck des Gebäudes. Die Becken wurden in Stahlbeton errichtet und keramisch ausgekleidet. Sie verfügen über eine Längs- bzw. Querdurchströmung und eine Überlaufrinne. Grundsätzlich müssen alle im Projekt verbauten Werkstoffe für den Einsatz in einem öffentlichen Schwimmbad tauglich und zugelassen sein. Im Rahmen der Generalsanierung des Inselbades Landsberg am Lech sind unter anderem folgende Baumaßnahmen in den vier geplanten Baustufen vorgesehen: • Baustufe 1 – abgeschlossene Baustufe: Erweiterung des Kellergeschosses für die Badewassertechnik und die Heizzentrale • Baustufe 2a – abgeschlossene Baustufe: • Abbruch der bestehenden Badewassertechnik • Neuerrichtung einer Badewasseraufbereitungsanlage bis Schnittstelle Außenverrohrung • Erneuerung Außenverrohrung zu den Becken • Erneuerung 50 m Becken • Erneuerung Wellenbecken • Neubau Nichtschwimmerbecken • Baustufe 2b: • Erneuerung Sprungbecken • Erneuerung Rutschen Hinweis für diese Ausschreibung: Für diese Ausschreibung wird nur die Edelstahlbeckenanlage – Springerbecken der Baustufe 2b angefragt. • Baustufe 3 – Ausführung noch nicht projektiert: Abbruch des bestehenden Gebäudes Erd- und Obergeschoss, Neubau Infrastrukturgebäude.

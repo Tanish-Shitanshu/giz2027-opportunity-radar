@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 410249-2026
+Notice type: cn-standard
+Publication date: 2026-06-16+02:00
+Notice title [DEU]: Deutschland – Bau von Turnhallen – Sanierung Turnhalle Franz-Marc-Schule Geretsried 302 - Abbruch
+Notice title [ENG]: Germany – Gymnasium construction work – Sanierung Turnhalle Franz-Marc-Schule Geretsried 302 - Abbruch
+Procedure title [DEU]: Sanierung Turnhalle Franz-Marc-Schule Geretsried 302 - Abbruch
+Buyer [DEU]: Landratsamt Bad Tölz - Wolfratshausen
+CPV: 45212222
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-02+02:00
+Procedure identifier: 755c7c22-f78a-4f9c-b042-202b36592aa6
+Official language: DEU
+
+Procedure description [DEU]:
+Franz- Marc- Schule Geretsried – Energetische Sanierung der Einfachturnhalle mit Dusch- und Sanitärräumen von 1974 mit Erneuerung und Erweiterung der kontrollierten Lüftung. Im Wesentlichen sind folgende Leistungen zu erbringen: - Abbruch PVC-Belag, asbesthaltig: 500 m² - Abbruch Bitumenabdichtung/EPS-Dämmung, asbestbelastet: 830 m² - Abbruch Holz- und Alupaneel-Abhangdecken inkl. alte Mineralwolle: 660 m² - Abbruch KS-Mauerwerk: 240 m³ - Abbruch Stahlbeton -Bodenplatte, d=15 cm: 20 m³ - Abbruch Stahlbeton-Fassadenvorsatzschale, d=15 cm: 240 m² - Teilabbruch 1. Schicht, Stahlbeton-Sandwich- Fassadenvorsatzschale, d=6 cm: 225 m² - Abbruch Fenster und Türen: 46 Stück - Rückbau gesamte Haustechnik einer Einfachturnhalle inkl. Umkleiden und Duschräumen (Heizung, Lüftung, Sanitär), pauschal
+Lot title [DEU]: Sanierung Turnhalle Franz-Marc-Schule Geretsried 302 - Abbruch
+
+Lot description [DEU]:
+Franz- Marc- Schule Geretsried – Energetische Sanierung der Einfachturnhalle mit Dusch- und Sanitärräumen von 1974 mit Erneuerung und Erweiterung der kontrollierten Lüftung. Im Wesentlichen sind folgende Leistungen zu erbringen: - Abbruch PVC-Belag, asbesthaltig: 500 m² - Abbruch Bitumenabdichtung/EPS-Dämmung, asbestbelastet: 830 m² - Abbruch Holz- und Alupaneel-Abhangdecken inkl. alte Mineralwolle: 660 m² - Abbruch KS-Mauerwerk: 240 m³ - Abbruch Stahlbeton -Bodenplatte, d=15 cm: 20 m³ - Abbruch Stahlbeton-Fassadenvorsatzschale, d=15 cm: 240 m² - Teilabbruch 1. Schicht, Stahlbeton-Sandwich- Fassadenvorsatzschale, d=6 cm: 225 m² - Abbruch Fenster und Türen: 46 Stück - Rückbau gesamte Haustechnik einer Einfachturnhalle inkl. Umkleiden und Duschräumen (Heizung, Lüftung, Sanitär), pauschal

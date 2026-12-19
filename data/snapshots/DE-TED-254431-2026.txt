@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 254431-2026
+Notice type: cn-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Bau von Trinkwasseraufbereitungsanlagen – Wasserwerksneubau Stade - Teilprojekt 01 - Bautechnik
+Notice title [ENG]: Germany – Drinking-water treatment plant construction work – Wasserwerksneubau Stade - Teilprojekt 01 - Bautechnik
+Procedure title [DEU]: Wasserwerksneubau Stade - Teilprojekt 01 - Bautechnik
+Buyer [DEU]: Stadtwerke Stade GmbH
+CPV: 45252126
+Place of performance (NUTS): DE939
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 50d89eeb-5a19-4f75-a36b-80897fd947e2
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung ist der Neubau des Wasserwerkes Stade Süd. Der Leistungsumfang beinhaltet die Errichtung des Wasserwerksgebäudes als mehrge-schossiger, bereichsweise aufgeteilter Stahlskelett-/Massiv-Bau mit Flachdächern zur Einhausung der separat ausgeschriebenen Maschinentechnik und Gebäudetech-nik. Ausführung des Daches als Trapezblechkonstruktion mit Wärmedämmung, Dachab-dichtung und Gründach inkl. Aufstellungskonstruktion für die separat ausgeschrie-bene PV-Anlage. Die Außenabmessungen des Wasserwerksgebäudes betragen ca. 32 m in der Breite und etwa 25 m in der Tiefe. Es gibt ein Untergeschoss, ein Erdgeschoss und ein Obergeschoss auf mehreren Ebenen. Das Teil-Untergeschoss wird als WU-Kon-struktion ausgebildet. Zur Errichtung des Teil-Untergeschosses sind eine Grundwas-serabsenkung und ein Baugrubenverbau notwendig. Die Baugrube soll als Trä-gerbohlwand ausgeführt werden. Als Fassade und zur Wärmedämmung erhält die Filterhalle oberhalb des Stahlbeton-Sockels eine Verkleidung aus Sandwichpanee-len. Der Betriebsgebäudeteil wird verklinkert. Verlegung diverser Freigefälle- und Druckleitungen bis DN 400, Herstellung eines Abtankplatzes nach AwSV sowie Schächte im Baufeld. Erstellung der erforderlichen Erdarbeiten, Vegetationsarbeiten und Oberflächenarbeiten sowie die Herstellung neuer Pflasterflächen. Alle Leistungen sind gemäß den einschlägigen Normen, Richtlinien und technischen Regelwerken sowie unter Berücksichtigung der geltenden gesetzlichen Vorgaben auszuführen. Die Anlagen sind betriebsfertig zu errichten, fachgerecht zu dokumen-tieren und einschließlich Einweisung des Betriebspersonals zu übergeben.
+Lot title [DEU]: Teilprojekt 01 – Bautechnik
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung ist der Neubau des Wasserwerkes Stade Süd. Der Leistungsumfang beinhaltet die Errichtung des Wasserwerksgebäudes als mehrge-schossiger, bereichsweise aufgeteilter Stahlskelett-/Massiv-Bau mit Flachdächern zur Einhausung der separat ausgeschriebenen Maschinentechnik und Gebäudetech-nik. Ausführung des Daches als Trapezblechkonstruktion mit Wärmedämmung, Dachab-dichtung und Gründach inkl. Aufstellungskonstruktion für die separat ausgeschrie-bene PV-Anlage. Die Außenabmessungen des Wasserwerksgebäudes betragen ca. 32 m in der Breite und etwa 25 m in der Tiefe. Es gibt ein Untergeschoss, ein Erdgeschoss und ein Obergeschoss auf mehreren Ebenen. Das Teil-Untergeschoss wird als WU-Kon-struktion ausgebildet. Zur Errichtung des Teil-Untergeschosses sind eine Grundwas-serabsenkung und ein Baugrubenverbau notwendig. Die Baugrube soll als Trä-gerbohlwand ausgeführt werden. Als Fassade und zur Wärmedämmung erhält die Filterhalle oberhalb des Stahlbeton-Sockels eine Verkleidung aus Sandwichpanee-len. Der Betriebsgebäudeteil wird verklinkert. Verlegung diverser Freigefälle- und Druckleitungen bis DN 400, Herstellung eines Abtankplatzes nach AwSV sowie Schächte im Baufeld. Erstellung der erforderlichen Erdarbeiten, Vegetationsarbeiten und Oberflächenarbeiten sowie die Herstellung neuer Pflasterflächen. Alle Leistungen sind gemäß den einschlägigen Normen, Richtlinien und technischen Regelwerken sowie unter Berücksichtigung der geltenden gesetzlichen Vorgaben auszuführen. Die Anlagen sind betriebsfertig zu errichten, fachgerecht zu dokumen-tieren und einschließlich Einweisung des Betriebspersonals zu übergeben

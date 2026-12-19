@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 454961-2026
+Notice type: cn-standard
+Publication date: 2026-07-02+02:00
+Notice title [DEU]: Deutschland – Bau von Laborgebäuden – Universität Leipzig, Veterinärmedizin, Institut Pathologie, Grundsanierung
+Notice title [ENG]: Germany – Laboratory building construction work – Universität Leipzig, Veterinärmedizin, Institut Pathologie, Grundsanierung
+Procedure title [DEU]: Universität Leipzig, Veterinärmedizin, Institut Pathologie, Grundsanierung
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45214610
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-03+02:00
+Procedure identifier: 9f6458d9-0ce4-466a-a211-33beef65228f
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeisterarbeiten
+Lot title [DEU]: Universität Leipzig, Veterinärmedizin, Institut Pathologie, Grundsanierung
+
+Lot description [DEU]:
+1 psch Baustelleneinrichtung / -beräumung 135 m Bauzaun einrichten/räumen 1 St Sanitärcontainer Damen und Herren 1 psch Schnurgerüste und Einmeßarbeiten 50 m Verkehrssicherung entlang der Baustelle 20 m² Schutz- und Lastverteilungsbelag, Stahlplatten 5 St Stammschutz für Bäume 1.350 m² Baugelände beräumen 700 m2² Vegetationsflächen abräumen 210 m³ Mineralgemischtragschicht ausbauen 500 m² Oberboden profilgerecht abtragen 60 m³ Bodenaushub u. Verfüllung, Leitungsgräben 400 m³ Baugruben profilgerecht ausheben 40 m³ Fundamentgruben profilgerecht ausheben 45 m³ Einbetten/Überschütten Leitrungen 340 m³ Tragschicht aus Mineralgemisch einbauen 95 m³ Hinterfüllung Fundamente, Liefermaterial 10 St Plattendruckversuch durchführen, statisch 190 t Transport und Entsorgung von Bodenaushub, LAGA bis Z 1.2 190 t Transport und Entsorgung von Bodenaushub, LAGA >Z 1.2 bis Z 2 760 t Transport und Entsorgung von Bodenaushub, LAGA >Z 2, DepV DK III 24 t Transport und Entsorgung von Bauschutt, AVV 17 01 0,5 t Transport und Entsorgung von Baumischabfälle, AVV 17 09 04 0,5 t Transport und Entsorgung von Sperrmüll, AVV 20 03 07 60 m² Sauberkeitsschicht C8/10, unter Fundamenten 12 m³ Unterbeton C12/15, unter Fundamenten als Tiefgründung 20 m³ Einzelfundamente C25/30, unbewehrter Beton 10 m³ Einzelfundamente C25/30, Stahlbeton 50 m³ Schalung Einzelfundamente 7 m³ Streifenfundamente C25/30, Stahlbeton 40 m² Schalung Streifenfundamente 6 m³ Fundamentbalken C25/30, Stahlbeton 20 m² Schalung Fundamentbalken 6 m³ Fundamentaufkantungen C25/30, Stahlbeton 35 m² Schalung Fundamentaufkantungen, allseitig Sichtbeton 5 St Köcherfundamente C25/30, inkl. Schalung 4.500 kg Bewehrungs- bzw. Betonstahl einbauen (Stab- u. Mattenstahl) 420 kg Kleineisen-Formteile, Anker- bzw. Fußplatten 1 St Rammschutzanlage auf Streifenfundament, ca. 550x50 cm 5 St Stahlrohrpoller in Köcherfundamente, DM 152x3,2 mm 520 m² Sauberkeitsschichten C16/20, d ca. 10 cm 35 m² Bodenplatte/Unterbeton C25/30, d ca. 15 cm 440 m² Bodenplatten C25/30, d=25-30 cm, Stahlfaserbeton, konstr. bewehrt 440 m² Bodenplatten, Oberfläche glätten 2.500 kg Betonstahlmatten B500A, Bodenplatten 160 m Anschlußfugen mit Dichtband, b/t ca. 1/300 mm 85 m Ausbildung Scheinfuge, b/t ca. 3/80 mm 3 m Bewegungsfugenprofil mit Dollenankern 3 m Bauwerksbewegungsfuge als Systemausführung 6 St Absperrpfosten in Bodenplatte, DM 89x2,9 mm 50 kg Kleineisenteile, Edelstahl V4A 160 m Herstellen Dichtungskehle, b/h ca. 5/5 cm 440 m² Voranstrich Bitumenlösung, Sauberkeitsschichten 440 m² Abdichtung, bituminös, 1-lagig, Sauberkeitsschichten 440 m² Wärmedämmung unter Bodenplatte, d=10 cm, WLG 035 440 m² Trennlage PE-Folie auf Dämmung, d=0,5 mm 90 m² Ausgleichsputz, Zement-Putz, 0-20 mm Dicke 90 m² Vertikale Außenwandabdichtung, Flexible polymere Dickbeschichtung 75m² Perimeterdämmung an Außenwandflächen, d ca. 60 mm 15 m² Perimeterdämmung an Außenwandflächen, d ca. 120 mm 110 m Bauteilanschluss mit Dichtband 90 m² Flächenarmierung Sockel- u. Einbindungsbereich 90 m² Feuchteschutzanstrich auf Armierungsschicht 30 m² Kunstharz-Sockelputz, wasserabweisend 60 m² Anfüllschutz- und Drainelement 30 m² Egalisierungsanstrich, Sockelflächen, wasserabweisend 76 m² Asphalttragschicht aus AC 32 T N als NTA herstellen 76 m² Haftbrücke Bitumenemulsion auf Asphalttragschicht 76 m² Asphaltdeckschicht aus AC 8 D N als NTA herstellen 76 m² Splittüberzug auf Asphaltdeckschicht 20 m Betonbord einbauen, Tiefbord 100x30x10 cm, grau

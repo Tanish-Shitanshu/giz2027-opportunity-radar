@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 263281-2026
+Notice type: cn-standard
+Publication date: 2026-04-17+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Um- und Neubau Rathaus Grefrath - Estricharbeiten
+Notice title [ENG]: Germany – Screed works – Um- und Neubau Rathaus Grefrath - Estricharbeiten
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Estricharbeiten
+Buyer [DEU]: Gemeinde Grefrath
+CPV: 45262320, 45262321
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-18+02:00
+Procedure identifier: fc5c534f-d4bf-4908-86d6-c48432098dda
+Official language: DEU
+
+Procedure description [DEU]:
+Estricharbeiten
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Estricharbeiten
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der bauseitige Rohbau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Leistungen inkl. aller Vor- und Nacharbeiten: - ca. 480 m² Schnell-Zementestrich inkl. Trennlage, Trittschalldämmung und Randstreifen - ca. 1.450 m² Zementestrich inkl. Trennlage, Trittschalldämmung und Randstreifen - ca. 60 m² Zementestrich mit erhöhten Ebenheitsanforderungen auf Treppenpodesten

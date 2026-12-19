@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 251747-2026
+Notice type: cn-standard
+Publication date: 2026-04-14+02:00
+Notice title [DEU]: Deutschland – Bodenverlege- und Bodenbelagsarbeiten – Hebebrandstraße 1 - Sportboden
+Notice title [ENG]: Germany – Floor laying and covering work – Hebebrandstraße 1 - Sportboden
+Procedure title [DEU]: Hebebrandstraße 1 - Sportboden
+Buyer [DEU]: SBH | Schulbau Hamburg
+CPV: 45432100
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 44934000 EUR
+Estimated value: 44934000 EUR
+Tender deadline: 2026-04-22+02:00
+Procedure identifier: b58e7b50-5051-4e2a-9ed9-44ba903d523f
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Hebebrandstr. 1 ist die Neugründung einer 6-zügigen Campusschule geplant. Die Neugründung des Schulstandortes erfordert die Errichtung einer Dreifeldsporthalle. Diese soll auf dem zukünftig entstehenden Baufeld des abzureißenden Gebäudes 05 entstehen. Die Sporthalle wird als Versammlungsstätte geplant und muss den Anforderungen des Denkmalschutzes entsprechen. --------------- Hier: Sportboden --------------- Bei der Sporthalle handelt es sich um eine Dreifeld-Halle mit Schul- und Vereinsnutzung, inkl. Nebenräume. Der Sporthallenbau ist zweigeschossig ausgebildet und erhält eine Tribüne die über zwei Treppen zu erreichen ist. Neben der Haupterschließung der Halle über Eingänge von außen ist der Neubau mittels eines geschlossenen Brückenbauwerks vom Bestandsbau aus zugänglich. Die Sporthalle ist als Versammlungsstätte deklariert. Die Sporthalle ist als Stahlbeton-Massivbau konzipiert und wird flach gegründet. Es ist ein Sportboden gem. LV zu errichten sowie eine Sportbodenheizung für Schwingboden Halle und Geräteräume.
+Lot title [DEU]: Hebebrandstraße 1 - Sportboden
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Hebebrandstr. 1 ist die Neugründung einer 6-zügigen Campusschule geplant. Die Neugründung des Schulstandortes erfordert die Errichtung einer Dreifeldsporthalle. Diese soll auf dem zukünftig entstehenden Baufeld des abzureißenden Gebäudes 05 entstehen. Die Sporthalle wird als Versammlungsstätte geplant und muss den Anforderungen des Denkmalschutzes entsprechen. --------------- Hier: Sportboden --------------- Bei der Sporthalle handelt es sich um eine Dreifeld-Halle mit Schul- und Vereinsnutzung, inkl. Nebenräume. Der Sporthallenbau ist zweigeschossig ausgebildet und erhält eine Tribüne die über zwei Treppen zu erreichen ist. Neben der Haupterschließung der Halle über Eingänge von außen ist der Neubau mittels eines geschlossenen Brückenbauwerks vom Bestandsbau aus zugänglich. Die Sporthalle ist als Versammlungsstätte deklariert. Die Sporthalle ist als Stahlbeton-Massivbau konzipiert und wird flach gegründet. Es ist ein Sportboden gem. LV zu errichten sowie eine Sportbodenheizung für Schwingboden Halle und Geräteräume.

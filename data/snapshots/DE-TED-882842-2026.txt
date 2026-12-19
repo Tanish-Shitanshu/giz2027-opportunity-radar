@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882842-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Schulzentrum Sonnenhügel, Erweiterung zur Oberschule; Tischlerarbeiten - Innentüren
+Notice title [ENG]: Germany – Construction work – Schulzentrum Sonnenhügel, Erweiterung zur Oberschule; Tischlerarbeiten - Innentüren
+Procedure title [DEU]: Schulzentrum Sonnenhügel, Erweiterung zur Oberschule; Tischlerarbeiten - Innentüren
+Buyer [DEU]: Stadt Osnabrück - FD Öffentliche Aufträge
+CPV: 45000000, 44221200, 44221210, 44221211, 44221220, 44221230, 45421141
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: 1c80955d-9caf-42d5-a472-758936e929bd
+Official language: DEU
+
+Procedure description [DEU]:
+Tischlerarbeiten - Innentüren
+Lot title [DEU]: Schulzentrum Sonnenhügel, Erweiterung zur Oberschule; Tischlerarbeiten - Innentüren
+
+Lot description [DEU]:
+Innentürzargen inkl. -türblätter, Systembauwände, WC-Trennwandanlagen

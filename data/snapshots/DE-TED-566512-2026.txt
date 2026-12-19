@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 566512-2026
+Notice type: cn-standard
+Publication date: 2026-08-17+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten_rerl
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten_rerl
+Procedure title [DEU]: Baumeisterarbeiten_rerl
+Buyer [DEU]: Münchner Wohnen GmbH
+CPV: 45000000, 45210000, 45262100
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-25+02:00
+Procedure identifier: ecadafdf-32e7-4719-92e2-939070e76bdb
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeisterarbeiten für Poing WA 2.1 Die Baumeisterarbeiten gliedern sich in folgende Hauptleistungen: Gerüstarbeiten: - Fassadengerüste Haus A ca. 2.300 m² - Fassadengerüste Haus B ca. 2.100 m² - Fassadengerüste Haus C ca. 1.100 m² ca. 5.560 m² Erdarbeiten: - Restaushub Baugrube ca. 3.750 m³ - Grobplanum Sohle ca. 5.000 m² - Grobplanum Sohle ca. 5.000 m² Kanalarbeiten: - Grundleitungen: ca. 52m ELT-Arbeiten: - Fundamenterder ca. 1.150 m Beton- und Stahlbetonarbeiten: - Ortbeton ca. 7.100 m³ - Bewehrung ca. 1.000 t - STB-Fertigteiltreppen ca. 32 St. - STB-Fertigteilstützen ca. 228 St - STB-Fertigteil Balkon- /Laubengangplatten ca. 142 St. - STB-Fertigteil Laubengangdachplatten ca. 63 St. - STB-Fertigteil-Lichtschächte ca. 32 St. Mauerwerksarbeiten: - Mauerarbeiten Haus A ca. 1.100 m² - Mauerarbeiten Haus B ca. 1.000 m² - Mauerarbeiten Haus C ca. 480 m²
+Lot title [DEU]: Baumeisterarbeiten_rerl
+
+Lot description [DEU]:
+Baumeisterarbeiten für Poing WA 2.1 Die Baumeisterarbeiten gliedern sich in folgende Hauptleistungen: Gerüstarbeiten: - Fassadengerüste Haus A ca. 2.300 m² - Fassadengerüste Haus B ca. 2.100 m² - Fassadengerüste Haus C ca. 1.100 m² ca. 5.560 m² Erdarbeiten: - Restaushub Baugrube ca. 3.750 m³ - Grobplanum Sohle ca. 5.000 m² - Grobplanum Sohle ca. 5.000 m² Kanalarbeiten: - Grundleitungen: ca. 52m ELT-Arbeiten: - Fundamenterder ca. 1.150 m Beton- und Stahlbetonarbeiten: - Ortbeton ca. 7.100 m³ - Bewehrung ca. 1.000 t - STB-Fertigteiltreppen ca. 32 St. - STB-Fertigteilstützen ca. 228 St - STB-Fertigteil Balkon- /Laubengangplatten ca. 142 St. - STB-Fertigteil Laubengangdachplatten ca. 63 St. - STB-Fertigteil-Lichtschächte ca. 32 St. Mauerwerksarbeiten: - Mauerarbeiten Haus A ca. 1.100 m² - Mauerarbeiten Haus B ca. 1.000 m² - Mauerarbeiten Haus C ca. 480 m²

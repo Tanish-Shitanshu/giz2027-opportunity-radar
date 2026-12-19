@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 858709-2026
+Notice type: can-standard
+Publication date: 2026-12-10+01:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Erweiterung Waldstadt-GS (27), Los 13.1 - Elektrische Anlagen, Potsdam
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Erweiterung Waldstadt-GS (27), Los 13.1 - Elektrische Anlagen, Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 13.1 - Elektrische Anlagen, Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+Winner [DEU]: eluh Anlagen GmbH
+CPV: 45311000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Total value: 1304756 EUR
+Result value: 1304756 EUR
+Procedure identifier: 80fa3c02-60a2-4f89-b642-ecd63189d92f
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude. Nach Fertigstellung des Neubaus zieht die Schule von dem Bestand in diesen um. Anschließend erfolgt die Sanierung des 3-geschossigen Bestandes mit Teilunterkellerung, welche vorwiegend als Technikfläche genutz wird. Der Bestand umfass eine BGF von ca. 3000 m². Als gesamte Bauszeit vom Neubau über den Bestand bis hin zu den Außenanlagen einschließlich Inbetriebnahme und Mängelbeseitigung werden nach aktuelle Planung ca. 33 Monate veranschlagt.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 13.1 - Elektrische Anlagen, Potsdam
+
+Lot description [DEU]:
+Die Leistung umfasst für die Elektroinstallation der Kostengruppe 440 - Elektrische Anlagen u.a.: - 1 St Sicherheitsbeleuchtungsanlage (1 Zentrale, 1 E30-Unterstation, ca. 190 St Sicherheitsleuchten, ca. 80 Rettungszeichenleuchten) - 1 St HA/HV-Kombination inkl. Wandlermessung, 2 St NSHV, 23 St UV - ca. 1.300 St Schalt- und Schutzgeräte (wie Sicherungslasttrennschalter, Leitungsschutzschalter, Fehlerstromschutzschalter, etc.) - Verlegesysteme teilweise in Funktionserhalt (ca. 14.000 St Sammelhalter, ca. 800 m Installationsrohr, ca. 700 m Kabelrinne mit Formteilen uund Steigleitern, 120 m Unterflurkanal etc.) - ca. 72.000 m Kabel und Leitungen teilweise in Funktionserhalt, verschiedene Verlegearten und Typen - ca. 1.400 Installationsgeräte (Aufputz, Unterputz, Hohlwand) - KNX für Beleuchtungs- und Sonnenschutzsteuerung - ca. 1.300 Leuchten - ca. 30 Mastleuchten - Blitzschutzanlage

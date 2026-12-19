@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 409512-2026
+Notice type: can-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Um- und Neubau Rathaus Grefrath - Gipskarton-Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Um- und Neubau Rathaus Grefrath - Gipskarton-Trockenbauarbeiten
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Gipskarton-Trockenbauarbeiten
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: Johannes Houben GmbH
+CPV: 45324000
+Place of performance (NUTS): DEA1E
+Procedure type: neg-wo-call
+Contract nature: works
+Total value: 249367.95 EUR
+Result value: 249367.95 EUR
+Procedure identifier: e6b42e3e-47af-472c-8f8c-a9b67a779855
+Official language: DEU
+
+Procedure description [DEU]:
+Gipskarton-Trockenbauarbeiten
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Gipskarton-Trockenbauarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der bauseitige Rohbau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Leistungen inkl. aller Vor- und Nacharbeiten: - ca. 290 m² Gipskarton-Trockenbauwände inkl. Türöffnungen EG bis 2. OG - ca. 245 m² Gipskarton-Brandschutzwände inkl. Türöffnungen EG bis 2. OG - ca. 175 m² Zement-Feuchtraumwände und -Vorsatzschalen EG bis 2. OG - ca. 50 m² Gipskarton-Trockenbaudecken - ca. 35 m² Gipskarton- Deckenabkofferung RLT-Kanal - ca. 110 m² Akustik-Deckenkonstruktion Ratssaal inkl. Akustikputz

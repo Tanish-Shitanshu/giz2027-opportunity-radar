@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 328631-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Installation von Lüftungs- und Klimaanlagen – Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 17 - Raumlufttechnische Anlagen (SHL 79-24)
+Notice title [ENG]: Germany – Ventilation and air-conditioning installation work – Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 17 - Raumlufttechnische Anlagen (SHL 79-24)
+Procedure title [DEU]: Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 17 - Raumlufttechnische Anlagen (SHL 79-24)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: Honer Lufttechnik GmbH & Co. KG
+CPV: 45331200
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 252270.69 EUR
+Result value: 252270.69 EUR
+Procedure identifier: abd6cfb2-7a4e-435e-a56c-f2d072adc602
+Official language: DEU
+
+Procedure description [DEU]:
+Los 17 - Raumlufttechnische Anlagen
+Lot title [DEU]: Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 17 - Raumlufttechnische Anlagen
+
+Lot description [DEU]:
+Los 17 - Raumlufttechnische Anlagen: 1x RLT-Anlage 3.500 m³/h ca. 460 m² Luftleitung rechteckig, Stahl, verzinkt ca. 69 m Luftleitung rund, Stahl, verzinkt ca. 156 m² Brandschutzbekleidung mit allg. bauaufsichtl. Prüfzeugnis ca. 23 Volumenstromregelgeräte ca. 16 Brandschutzklappen ca. 10 m² Luftleitung rechteckig, PP ca 116 m Luftleitung rund, PP 2x Split-Raumklimasystem3,4 kW ca. 1.100 kg Form-/Hohlprofilstahlkonstruktion, verzinkt ca. 450 kg C-Profilsiene, Stahl, verzinkt ca. 4x Kernbohrungenin Decken/Wände aus Stahlbeton ca. 7x Durchbrüche ca. 15 m² Korrosionsschutzarbeiten 1x Kraneinsatz für Geräteeinbringung 1x Stahlgerüst (Grundstandzeit ca. 12 Wochen, ca. 3x Umsetzen) ca. 50x Bezeichnungsschild

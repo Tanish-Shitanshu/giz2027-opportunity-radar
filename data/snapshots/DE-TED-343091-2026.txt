@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 343091-2026
+Notice type: cn-standard
+Publication date: 2026-05-19+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Erneuerung EÜ Strecke 4880 km 44,790 in Alpirsbach
+Notice title [ENG]: Germany – Railway construction works – Erneuerung EÜ Strecke 4880 km 44,790 in Alpirsbach
+Procedure title [DEU]: Erneuerung EÜ Strecke 4880 km 44,790 in Alpirsbach
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234100, 45221115
+Place of performance (NUTS): DE12C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-22+02:00
+Procedure identifier: a1025288-350d-4a0b-9515-756e6597404d
+Official language: DEU
+
+Procedure description [DEU]:
+Die Eisenbahnüberführung (EÜ) über die Kinzig wird durch einen Neubau in Verbundbauweise ersetzt. Das Bauwerk liegt bei Streckenkilometer 44,790 auf der eingleisigen, nicht elektrifizierten Strecke 4880 Eutingen im Bereich der Gemeinde Alpirsbach. Der bestehende Überbau ist als genietete Stahlfachwerkbrücke in Form eines Parallelfachwerks mit obenliegender Fahrbahnkonstruktion ausgeführt und als Durchlaufträger über drei Felder konzipiert. Innerhalb dieser Sperrpause (27.08.2027 bis zum 24.10.2027) ist das bestehende Bauwerk vollständig zurückzubauen. Der neue Überbau wird seitlich neben der bestehenden Trasse hergestellt und anschließend in seine Endlage eingeschoben. Nach Abschluss der Arbeiten ist die Strecke wieder betriebsbereit herzustellen. Der Neubau der EÜ erfolgt mit einem Überbau in Verbundbauweise mit zwei Feldern und Stützweiten von jeweils 38,40 m. Die Unterbauten werden in Stahlbeton ausgeführt und bestehen aus zwei Widerlagern sowie einem Mittelpfeiler. Hauptmengen: Rückbau/Abbruch Stahlkonstruktion Überbau und Pfeiler: ca. 170 t Rückbau/Abbruch massive Widerlager und Pfeiler: ca. 690 m3 Erdarbeiten: ca. 5.600 m3 Baugrubenverbau: ca. 400 m2 Beton Unterbauten: ca. 650 m3 Betonstahl Unterbauten: ca. 120 t Verbundüberbau Baustahl: ca. 170 t Verbundüberbau Beton: ca. 325 m3 Verbundüberbau Betonstahl: ca. 70 t Gleisoberbau: ca. 160 m
+Lot title [DEU]: Erneuerung EÜ Strecke 4880 km 44,790 in Alpirsbach
+
+Lot description [DEU]:
+Die Eisenbahnüberführung (EÜ) über die Kinzig wird durch einen Neubau in Verbundbauweise ersetzt. Das Bauwerk liegt bei Streckenkilometer 44,790 auf der eingleisigen, nicht elektrifizierten Strecke 4880 Eutingen im Bereich der Gemeinde Alpirsbach. Der bestehende Überbau ist als genietete Stahlfachwerkbrücke in Form eines Parallelfachwerks mit obenliegender Fahrbahnkonstruktion ausgeführt und als Durchlaufträger über drei Felder konzipiert. Innerhalb dieser Sperrpause (27.08.2027 bis zum 24.10.2027) ist das bestehende Bauwerk vollständig zurückzubauen. Der neue Überbau wird seitlich neben der bestehenden Trasse hergestellt und anschließend in seine Endlage eingeschoben. Nach Abschluss der Arbeiten ist die Strecke wieder betriebsbereit herzustellen. Der Neubau der EÜ erfolgt mit einem Überbau in Verbundbauweise mit zwei Feldern und Stützweiten von jeweils 38,40 m. Die Unterbauten werden in Stahlbeton ausgeführt und bestehen aus zwei Widerlagern sowie einem Mittelpfeiler. Hauptmengen: Rückbau/Abbruch Stahlkonstruktion Überbau und Pfeiler: ca. 170 t Rückbau/Abbruch massive Widerlager und Pfeiler: ca. 690 m3 Erdarbeiten: ca. 5.600 m3 Baugrubenverbau: ca. 400 m2 Beton Unterbauten: ca. 650 m3 Betonstahl Unterbauten: ca. 120 t Verbundüberbau Baustahl: ca. 170 t Verbundüberbau Beton: ca. 325 m3 Verbundüberbau Betonstahl: ca. 70 t Gleisoberbau: ca. 160 m

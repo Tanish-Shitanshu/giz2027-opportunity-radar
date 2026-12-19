@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882581-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Lüftungstechnik für Stadthalle Haiger
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Lüftungstechnik für Stadthalle Haiger
+Procedure title [DEU]: Lüftungstechnik für Stadthalle Haiger
+Buyer [DEU]: Magistrat der Stadt Haiger
+CPV: 45331000
+Place of performance (NUTS): DE722
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-10+01:00
+Procedure identifier: 646b6e3a-9970-4c64-80c7-5390d76bf462
+Official language: DEU
+
+Procedure description [DEU]:
+Lüftungstechnik für Stadthalle Haiger
+Lot title [DEU]: Lüftungstechnik für Stadthalle Haiger
+
+Lot description [DEU]:
+Lüftungstechnik für Stadthalle Haiger

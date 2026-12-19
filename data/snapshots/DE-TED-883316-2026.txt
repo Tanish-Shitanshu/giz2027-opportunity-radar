@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883316-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Neubau Feuerwehrgerätehaus Wicker in Flörsheim am Main, Gewerk Malerarbeiten
+Notice title [ENG]: Germany – Painting work – Neubau Feuerwehrgerätehaus Wicker in Flörsheim am Main, Gewerk Malerarbeiten
+Procedure title [DEU]: Neubau Feuerwehrgerätehaus Wicker in Flörsheim am Main, Gewerk Malerarbeiten
+Buyer [DEU]: Magistrat der Stadt Flörsheim am Main
+Winner [DEU]: Ferdinand Post GmbH
+CPV: 45442100
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 27252.83 EUR
+Result value: 27252.83 EUR
+Procedure identifier: db8bc87a-fed8-4ed7-a81a-f61b9b23b81d
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Neubau eines Feuerwehrgebäudes in Flörsheim-Wicker. Gewerk Malerarbeiten
+Lot title [DEU]: Neubau Feuerwehrgerätehaus Wicker in 65439 Flörsheim am Main, Gewerk Malerarbeiten
+
+Lot description [DEU]:
+Gewerk Malerarbeiten. Weitere Beschreibungen sind den Vergabeunterlagen zu entnehmen.

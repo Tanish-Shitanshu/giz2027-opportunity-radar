@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 95904-2026
+Notice type: can-standard
+Publication date: 2026-02-10+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Landscaping work – Landschaftsbauarbeiten
+Procedure title [DEU]: Landschaftsbauarbeiten
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+Winner [DEU]: Hans Herthneck
+CPV: 45112700
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 363181 EUR
+Result value: 363181 EUR
+Procedure identifier: 2da422f2-0313-4b8d-91e8-9cfab2af4496
+Official language: DEU
+
+Procedure description [DEU]:
+- ca. 60m² Ortbeton - ca. 20m² Betonplatten (Traufstreifen) - ca. 580m2 Betonpflaster - ca. 35m² Prov. Betonpflaster - ca. 375m² Prov. Asphalttragdeckschicht - ca. 25m Kunststoffband - ca. 55m Stahlkanten - ca. 40m Tiefborde - ca. 195m Prov. Tiefborde - ca. 110m³ Rigole - ca. 45m Muldenrinne - ca. 40m Kastenrinne - ca. 25m Fassadenrinne - ca. 2 stk Prov. Straßeneinlauf - ca. 220m Leitungen - ca. 250m Leerrohr - ca. 7stk Kabelzugschacht - ca. 34m² Stahlverblendung Rampe - ca. 55m Handlauf - ca.125m² Stauden- und Gräserflächen - ca. 25m² Gehölzsaum - ca. 1200m² Wiesenflächen Bauzeit: 16.03.- 30.10.2026, Fertigstellungspflege bis 30.09.2027
+Lot title [DEU]: Landschaftsbauarbeiten
+
+Lot description [DEU]:
+- ca. 60m² Ortbeton - ca. 20m² Betonplatten (Traufstreifen) - ca. 580m2 Betonpflaster - ca. 35m² Prov. Betonpflaster - ca. 375m² Prov. Asphalttragdeckschicht - ca. 25m Kunststoffband - ca. 55m Stahlkanten - ca. 40m Tiefborde - ca. 195m Prov. Tiefborde - ca. 110m³ Rigole - ca. 45m Muldenrinne - ca. 40m Kastenrinne - ca. 25m Fassadenrinne - ca. 2 stk Prov. Straßeneinlauf - ca. 220m Leitungen - ca. 250m Leerrohr - ca. 7stk Kabelzugschacht - ca. 34m² Stahlverblendung Rampe - ca. 55m Handlauf - ca.125m² Stauden- und Gräserflächen - ca. 25m² Gehölzsaum - ca. 1200m² Wiesenflächen Bauzeit: 16.03.- 30.10.2026, Fertigstellungspflege bis 30.09.2027

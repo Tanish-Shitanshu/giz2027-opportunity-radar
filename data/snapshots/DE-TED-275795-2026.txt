@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 275795-2026
+Notice type: cn-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Bau von Fernstraßen – A44, ISW_BA_4-1
+Notice title [ENG]: Germany – Trunk road construction work – A44, ISW_BA_4-1
+Procedure title [DEU]: A44, ISW_BA_4-1
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45233124
+Place of performance (NUTS): DE737
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: 757f8db2-d0fa-467d-aaaf-87ba72733755
+Official language: DEU
+
+Procedure description [DEU]:
+A44, ISW_BA_4-1
+Lot title [DEU]: A44, ISW_BA_4-1
+
+Lot description [DEU]:
+Irritationsschutzwände H=4,0m, L(gesamt) = ca. 450m, teilweise auf Bauwerk, teilweise auf Bohr-pfählen gegründet. Wandelemente aus Stahlbeton bzw. aus Acrylglas

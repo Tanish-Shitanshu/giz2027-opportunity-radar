@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 59052-2026
+Notice type: cn-standard
+Publication date: 2026-01-27+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Holz-Akustik Wand- und Deckenbekleidung Aula- und Verwaltungsbereich
+Notice title [ENG]: Germany – Building construction work – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Holz-Akustik Wand- und Deckenbekleidung Aula- und Verwaltungsbereich
+Procedure title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Holz-Akustik Wand- und Deckenbekleidung Aula- und Verwaltungsbereich
+Buyer [DEU]: Landkreis Regen
+CPV: 45210000, 45442100, 45442110
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-03+01:00
+Procedure identifier: f6d3a63a-e46d-4f3c-8c78-d7f7aad86eb5
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudeabmessungen: Hauptgebäude Schule: bestehend aus UG, EG, 1.OG und 2.OG L/B ca. 103 m x 87,5 m, Höhe bis ca. 17 m Nebengebäude Metall: bestehend aus UG L/B ca. 18,5 m x 7,8 m, Höhe bis ca. 5 m Nebengebäude Müll- u. Fahrradunterstelle: bestehend aus EG L/B ca. 17,1 m x 5,2 m, Höhe bis ca. 3,5 m Heizgebäude: bestehend aus 1. UG und 2. UG L/B ca. 16,75 m x 7,0 m, Höhe bis ca. 8,5 m Nebengebäude Holz/Bau: bestehend aus EG L/B ca. 23,15 m x 7,35 m, Höhe bis ca. 5,5 m Baubeschreibung: Rohbau: Untergeschoss, Treppenhauskerne und Zentralbereich/Aula aus Stahlbeton, teilweise Sichtbeton, restliche Außen- und Innenwände in Holzbauweise, Innenwände teilweise aus GKB, Decken in Holz-Beton-Verbunddecken Fassaden: Holzverschalung mit dahinterliegender Wärmedämmung Dachkonstruktion: Flachdach, teilweise begrünt Fenster- und Außentüren: - Metallkonstruktion - Holz-Alu-Konstruktion Sonnenschutz: Raffstore Abgehängte Decken: aus GK-Bauplatten, teilweise als GK-Lochdecken bzw. Holz-Akustikdecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: Zementestrich und Beläge aus Kautschuk, Parkett und Fliesen mit Fußbodenheizung Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: Holz-Akustik Wand- und Deckenbekleidung Aula- und Verwaltungsbereich
+
+Lot description [DEU]:
+Holz-Akustik Wand- und Deckenbekleidung Aula- und Verwaltungsbereich: -547 m³ Deckenbekleidung mit Habis-Leisten im Verwaltungsbereich -476 m³ Deckenbekleidung mit Habis-Leisten in Aula -296 m³ Wandbekleidung mit Habis-Leisten in Aula

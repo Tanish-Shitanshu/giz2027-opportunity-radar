@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 353675-2026
+Notice type: cn-standard
+Publication date: 2026-05-22+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BAU - VOB - LV27.2 Fenster - Außentüren - PR-Fassade - Schule WLD
+Notice title [ENG]: Germany – Construction work – BAU - VOB - LV27.2 Fenster - Außentüren - PR-Fassade - Schule WLD
+Procedure title [DEU]: BAU - VOB - LV27.2 Fenster - Außentüren - PR-Fassade - Schule WLD
+Buyer [DEU]: BBS Bau- und Betriebsservice GmbH
+CPV: 45000000, 45421100
+Place of performance (NUTS): DE126
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: 22927e1b-c22f-4f74-b6bc-ac26d03d568f
+Official language: DEU
+
+Procedure description [DEU]:
+Waldschule - LV27.2 Fenster - Außentüren - PR-Fassade
+Lot title [DEU]: BAU - VOB - LV27.2 Fenster - Außentüren - PR-Fassade - Schule WLD
+
+Lot description [DEU]:
+Baubeschreibung: Für die Waldschule Mannheim-Gartenstadt wird ein 2-geschoßiger Neubau an Stelle des momentanen C-Baus errichtet. Das Gebäude wird in Holzständer-bauweise errichtet und erhält außen eine Holzschalung. Tragende Innenwände bestehen aus Brettsperrholz. Die Bodenplatte aus Stahlbeton erhält unterseitig eine Perimeterdämmung. Die Fundamentierung erfolgt über Streifen-, Einzel-fundamente und Plattengründung. Fenster als Holz-Aluminium-Fensterelemente, z.T. mit Außentüren. Pfosten-Riegel-Fassade in Holz-Aluminium mit Außentüren. Die Waldschule Mannheim-Gartenstadt befindet sich in der Walkürenstraße 7 in 68305 Mannheim. Das Baugrundstück für den Neubau liegt im Norden des Waldschule Gebäude-Ensembles und ist über zwei Baustellenzufahrten von der Karlsternstraße aus zugänglich. Beschreibung der auszuführenden Arbeiten: Fensterelemente: - Holz-Aluminium-Fensterelemente - 3-fach-Wärmeschutz-Verglasung, Uw kleiner gleich 0,8 W/m2K - Festverglasung - Z.T. mit Öffnungsflügel - Z.T. mit Sonnenschutzverglasung - Z.T. mit Vogelschutzglas - Z.T. VSG innen und außen - Z.T. als bodentiefe Fenstertüren - Multiplex-Fensterbänke innen - Aluminium-Fensterbänke außen Pfosten-Riegel-Fassade: - Holz-Aluminium-Fassade - Tragkonstruktion Brettschichtholz - 3-fach-Wärmeschutz-Verglasung, Uw kleiner gleich 0,8 W/m2K - Festverglasung - Z.T. mit Öffnungsflügeln - Z.T. mit Sonnenschutzverglasung - Z.T. mit Vogelschutzglas - Z.T. VSG innen und außen - Integrierte Außentüren Tapetentüren: - 1 x Außentüre mit Wärmeschutzanforderung, als Unterkonstruktion für bauseitige Holz-Verschalung. - 4 x Außentüren ohne Wärmeschutzanforderung, als Unterkonstruktion für bauseitige Holz-Verschalung. Leistungsumfang: 380,00 m² Holz-Aluminium-Fensterelemente 120,00 m Fensterbänke innen Multiplex 120,00 m Fensterbänke außen LM-eloxiert 105,00 m² Holz-Aluminium-Pfosten-Riegel-Fassade mit 2 Außentüren 5 St Tapetentüren, Holz-Bekleidung bauseits Termine Ausführungsbeginn (Bauausführung) 01.09.2026 Fertigstellung 02.10.2026 Zwischentermin/e: Montageplanung bis 17.07.2026

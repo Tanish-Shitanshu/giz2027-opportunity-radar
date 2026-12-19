@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 36281-2026
+Notice type: cn-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Demolition work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Landkreis Schwandorf
+CPV: 45111100, 45112000, 45223220, 45262300, 45262310, 45262522, 45320000, 45410000, 45262100, 45232452
+Place of performance (NUTS): DE239
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: 099b2ed9-07ef-4cea-ba9d-af3659ab140e
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 1.900 cbm Erdaushub, ca. 900 qm Bodenstabilisierung, ca. 215 cbm Ortbeton Bodenplatte, ca. 265 cbm Ortbeton Wände, ca. 200 cbm Ortbeton Decken, ca. 160 qm Innenmauerwerk, ca. 350 qm Innenputz, ca. 1.200 qm Fassadengerüst
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+ca. 1.900 cbm Erdaushub, ca. 900 qm Bodenstabilisierung, ca. 215 cbm Ortbeton Bodenplatte, ca. 265 cbm Ortbeton Wände, ca. 200 cbm Ortbeton Decken, ca. 160 qm Innenmauerwerk, ca. 350 qm Innenputz, ca. 1.200 qm Fassadengerüst

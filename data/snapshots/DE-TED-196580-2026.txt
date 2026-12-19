@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 196580-2026
+Notice type: cn-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten nach ATV DIN 18299, 18300, 18302, 18306, 18331, 18336, 18384, 18322, 18317, 18459
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten nach ATV DIN 18299, 18300, 18302, 18306, 18331, 18336, 18384, 18322, 18317, 18459
+Procedure title [DEU]: Rohbauarbeiten nach ATV DIN 18299, 18300, 18302, 18306, 18331, 18336, 18384, 18322, 18317, 18459
+Buyer [DEU]: Stadt Würzburg
+CPV: 45223220, 45262311, 45000000, 45113000, 45232450, 45262300, 45261420, 45111000
+Place of performance (NUTS): DE263
+Procedure type: open
+Contract nature: works
+Total value: 2036098.55 EUR
+Estimated value: 2036098.55 EUR
+Tender deadline: 2026-04-27+02:00
+Procedure identifier: fd0127f8-ca22-413b-87ae-eaa43367e264
+Official language: DEU
+
+Procedure description [DEU]:
+- 240 qm Oberboden abtragen, laden, fördern - 1276 cbm Boden lösen, laden, fördern - 16 cbm Abbruch Stahlbetonwände - 331 qm Rückbau Asphaltflächen - 101 m Grundleitungen - 278 cbm Stahlbetonfundamente/ -fundamentplatten - 477 cbm Stahlbetonwände - 1752 qm Stahlbeton-Filigrandecken - 278 Stck Isokorb-Stahlbetoneinbauteile - 1854 qm Sichtbetonschalung - 7 Stck. Betontreppenläufe - 796 qm Dämmung
+Lot title [DEU]: Rohbauarbeiten nach ATV DIN 18299, 18300, 18302, 18306, 18331, 18336, 18384, 18322, 18317, 18459
+
+Lot description [DEU]:
+- 240 qm Oberboden abtragen, laden, fördern - 1276 cbm Boden lösen, laden, fördern - 16 cbm Abbruch Stahlbetonwände - 331 qm Rückbau Asphaltflächen - 101 m Grundleitungen - 278 cbm Stahlbetonfundamente/ -fundamentplatten - 477 cbm Stahlbetonwände - 1752 qm Stahlbeton-Filigrandecken - 278 Stck Isokorb-Stahlbetoneinbauteile - 1854 qm Sichtbetonschalung - 7 Stck. Betontreppenläufe - 796 qm Dämmung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 776683-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Hochschule der Sächs. Polizei (FH) Rothenburg - BA 03 Trainingszentrum
+Notice title [ENG]: Germany – Facade work – Hochschule der Sächs. Polizei (FH) Rothenburg - BA 03 Trainingszentrum
+Procedure title [DEU]: Hochschule der Sächs. Polizei (FH) Rothenburg - BA 03 Trainingszentrum
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45443000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-09+01:00
+Procedure identifier: 32b7e92d-aa7e-4a34-890f-8f3cbea26fbf
+Official language: DEU
+
+Procedure description [DEU]:
+KKE 3006_PC-und SB-Fassade
+Lot title [DEU]: Hochschule der Sächs. Polizei (FH) Rothenburg - BA 03 Trainingszentrum
+
+Lot description [DEU]:
+Ausführung von Fassadenbekleidung bestehend aus: technische Bearbeitung, statischer Nachweis, 1.200 m² - vorgehängte Fassadenbekleidung mit Polycarbonatplatten, Dämmung, Unterkonstruktion, 280 m² - Fassadenarbeiten Betonfertigteile Dämmung, Fertigteil-Fassadenplatten aus Stahlbeton, einschichtig, 120 mm, Oberflächenbehandlung Fassadenbekleidung aus Lochblechplatten 230 m² - vorgehängte Fassadenbekleidung mit Lochblechplatten 140 m² - vorgehängte Fassadenbekleidung mit Lochblechplatten als bewegliche Öffnungsflügel, Einzelgröße ca. 1,50 x 3,20 m

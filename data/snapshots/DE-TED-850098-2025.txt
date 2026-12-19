@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 850098-2025
+Notice type: can-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – 008-05/14231-00011-50978_Rohbau
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – 008-05/14231-00011-50978_Rohbau
+Procedure title [DEU]: 008-05/14231-00011-50978_Rohbau
+Buyer [DEU]: Gemeinde Kernen im Remstal
+Winner [DEU]: Hermann Fuchs Bauunternehmung GmbH
+CPV: 45252100
+Place of performance (NUTS): DE116
+Procedure type: open
+Contract nature: works
+Total value: 953561.64 EUR
+Result value: 953561.64 EUR
+Procedure identifier: e0032ef8-4d0f-4320-a333-7035050cf204
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch-, Tief- und Rohbauarbeiten, Ausbauarbeiten, Verkehrswege
+Lot title [DEU]: 008-05/14231-00011-50978_Rohbau
+
+Lot description [DEU]:
+Gewerk 008-05: Kläranlagen Krättenbach, Beibach und Haldenbach in Kernen 71394 - Kernen i. R. Roh-, Tief- und Ausbauarbeiten - Hauptmassen Kurzbezeichnung Anzahl Erdarbeiten für Bauwerke und Gräben 1.285 m3 PP- und PE-Rohre d63 - d200 465 m Stahlbeton 200 m3 Bewehrungsstahl 21 t Beton Fertigteilgebäude 6,64 x 6,07 x 3,65m 1 Stück Stahlbauarbeiten 3,7 to Asphalttrag- und deckschicht 1.035 m2

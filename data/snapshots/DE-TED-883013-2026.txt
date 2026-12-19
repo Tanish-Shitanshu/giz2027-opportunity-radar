@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883013-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – Wohnquartier Albachten Ost in 48163 Münster-Albachten, Neubau von 4 Gebäuden mit 56 Wohneinheiten auf den Baufeldern 1-4 - Kunststofffensterarbeiten
+Notice title [ENG]: Germany – Installation of windows – Wohnquartier Albachten Ost in 48163 Münster-Albachten, Neubau von 4 Gebäuden mit 56 Wohneinheiten auf den Baufeldern 1-4 - Kunststofffensterarbeiten
+Procedure title [DEU]: Wohnquartier Albachten Ost in 48163 Münster-Albachten, Neubau von 4 Gebäuden mit 56 Wohneinheiten auf den Baufeldern 1-4 - Kunststofffensterarbeiten
+Buyer [DEU]: Wohn + Stadtbau Wohnungsunternehmen der Stadt Münster GmbH
+CPV: 45421132, 45421112, 45421130
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: 5efcbfac-c8e8-4d32-a483-a4806de99332
+Official language: DEU
+
+Procedure description [DEU]:
+Kunststofffensterarbeiten gemäß Leistungsverzeichnis
+Lot title [DEU]: Wohnquartier Albachten Ost in 48163 Münster-Albachten, Neubau von 4 Gebäuden mit 56 Wohneinheiten auf den Baufeldern 1-4 - Kunststofffensterarbeiten
+
+Lot description [DEU]:
+siehe Leistungsverzeichnis

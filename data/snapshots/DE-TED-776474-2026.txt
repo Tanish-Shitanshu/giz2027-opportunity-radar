@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 776474-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Umbau und Erweiterung der Liborius Grundschule - Neubau einer Mensa, Am Alten Hellweg 1-13, 33154 SK
+Notice title [ENG]: Germany – Carpentry installation work – Umbau und Erweiterung der Liborius Grundschule - Neubau einer Mensa, Am Alten Hellweg 1-13, 33154 SK
+Procedure title [DEU]: Umbau und Erweiterung der Liborius Grundschule - Neubau einer Mensa, Am Alten Hellweg 1-13, 33154 SK
+Buyer [DEU]: Stadt Salzkotten
+CPV: 45422000
+Place of performance (NUTS): DEA47
+Procedure type: open
+Contract nature: works
+Total value: 89000 EUR
+Estimated value: 89000 EUR
+Tender deadline: 2026-12-14+01:00
+Procedure identifier: 7efafa6e-4860-4750-bfea-d4f1e67eb680
+Official language: DEU
+
+Procedure description [DEU]:
+2 Bauabschnitt Los 2 Zimmererarbeiten
+Lot title [DEU]: Umbau und Erweiterung der Liborius Grundschule - Neubau einer Mensa, Am Alten Hellweg 1-13, 33154 SK
+
+Lot description [DEU]:
+Umbau und Erweiterung der Liborius Grundschule - Neubau einer Mensa, Am Alten Hellweg 1-13, 33154 Salzkotten Die Schule wird als 5 zügige Clusterschule umgebaut, daher werden insgesamt 3 Klassen, eine Mensa und notwendige Rettungswege (Treppenhäuser) angebaut. Die neue Mensa wird nicht nur als Essensraum dienen, sondern auch als sozialer Treffpunkt für die Schüler. Hier können sie in einer angenehmen Atmosphäre ihre Pausen verbringen, sich austauschen und neue Freundschaften schließen. Die Mensa wird mit modernen Küchen- und Essbereichen ausgestattet, die gesunde und abwechslungsreiche Mahlzeiten anbieten. Hauptmassen: KVH 18,5 m³ BSH 16 m³ Abbund 1.290 m Schalung 445 m²

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 14690-2026
+Notice type: can-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Installateurarbeiten und Verlegung von Abwasserleitungen – Um- und Neubau Rathaus Grefrath - Sanitär- und Heizungstechnik
+Notice title [ENG]: Germany – Plumbing and drain-laying work – Um- und Neubau Rathaus Grefrath - Sanitär- und Heizungstechnik
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Sanitär- und Heizungstechnik
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: HVH Hauser & Veckes Haustechnik GmbH
+CPV: 45332000, 45332200, 45332400, 44115200, 44621100
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Total value: 272581 EUR
+Result value: 272581 EUR
+Procedure identifier: a90c2a82-f692-46d2-b02f-8110ae2bedc0
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitär- und Heizungstechnik
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Sanitär- und Heizungstechnik
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Alt-bestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbin-dungsbaus an den bestehenden Altbau an. Der Neubau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Südseite, das Dachtragwerk sowie der vorge-lagerte Balkon werden im Anschluss an die Rohbauarbeiten in Holzbauweise ausgeführt. Nachhaltigkeit und Klimaschutz spielen bei dem Bauvorhaben eine übergeordnete Rolle, so sind beispielsweise die sich auf dem Grundstück befindenden Bestandsbäume während der gesamten Bauzeit besonders zu schützen. Auch das Thema Kreislaufwirtschaft ist von großer Wichtigkeit und soll nach Möglichkeit weitestgehend umgesetzt werden. Es dürfen daher nur zertifizierte Holzprodukte aus nachhaltiger Forstwirtschaft zum Einsatz kommen. Gegenstand der Ausschreibung sind u.a. folgende Leistungen: - Sanitärinstallationsarbeiten in WCs, Küchen und Nebenräumen (insg. 18 Räume) - 291 m Trinkwasser- und 255 m Abwasserleitungen - Lieferung + Einbau von 31 Stck. Sanitärobjekten - Verlegung von 2.354 m Heizungsrohrleitungen - Lieferung + Einbau von 147 Stck. Heizkörpern

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 346164-2026
+Notice type: cn-standard
+Publication date: 2026-05-20+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Tübingen, UNI, Innovationscampus Cyber Valley 2. BA CyVy 2. BA 3.025.2 Estrich u. Hohlraumboden
+Notice title [ENG]: Germany – Screed works – Tübingen, UNI, Innovationscampus Cyber Valley 2. BA CyVy 2. BA 3.025.2 Estrich u. Hohlraumboden
+Procedure title [DEU]: Tübingen, UNI, Innovationscampus Cyber Valley 2. BA CyVy 2. BA 3.025.2 Estrich u. Hohlraumboden
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Tübingen
+CPV: 45262320, 45432100
+Place of performance (NUTS): DE142
+Procedure type: open
+Contract nature: works
+Total value: 853053 EUR
+Estimated value: 853053 EUR
+Tender deadline: 2026-06-23+02:00
+Procedure identifier: defcc361-ad88-498c-866a-ab8329d7b5ce
+Official language: DEU
+
+Procedure description [DEU]:
+CyVy 2. BA 3.025.2 Estrich u. Hohlraumboden
+Lot title [DEU]: CyVy 2. BA 3.025.2 Estrich u. Hohlraumboden
+
+Lot description [DEU]:
+Neubau eines Institutsgebäudes mit Büros, elektrontechnischen und mechatronischen Laboren und Räumen für Unterricht und Lehre. Das Gebäude besitzt ein Untergeschoss und 5 Obergeschosse; NGF-Gesamt: ca. 13.525 m², BGF: ca. 15.312 m², BRI: ca. 70.862 m³ Estrich- und Hohlraumboden -Trittschalldämmschicht EPS 5kN/m2 20-2mm 20MN/m3 0,045W/(mK) ca. 285m² -Trittschalldämmschicht EPS 5kN/m2 30-2mm 20MN/m3 0,045W/(mK) ca. 370m² -Zementestrich Estrich auf Trennschicht C40 F5 D 70mm ca. 465m² -Zementestrich Estrich auf Trennschicht C40 F6 D 70mm Podest ca. 235m² -Schnellzement-Heizestrich Estrich auf Dämmschicht 5kN/m2 C40 F6 D 90mm ca. 285m² -Kunstharzestrich 2K-EP Verbundestrich C40 F7 D 15mm ca. 90m² -Anschlagprofil Stahl niro H 40mm ca.150m; -Anschlagprofil Stahl niro H 70mm ca.70m -Egalisierung > 0,5 bis 1,0 mm Rautiefe ca. 800m²; -Beschichtung Deckversiegelung R 10 ca. 800m² -Imprägnierung Boden Beton PUR-Harz 200g/m2 ca. 5000m² -Trennschicht PE-Folie 2lagig D0,15 ca. 4500m² -Hohlboden Nassestrich Stützfuß-Raster 600/600mm Bau-H 160-200mm Stahlstützen verz verlorene Schalung ca 4988m² -Calciumsulfatfließestrich Estrich auf Trennschicht C30 F6 D 35mm ca. 550m² -Calciumsulfatfließestrich Estrich auf Trennschicht C30 F6 D 45mm ca. 4988m² -Anschluss an gerade Begrenzungen, 4kN PL ca. 1800m -Abstellen des Hohlraumbodens, Konstruktionswechsel ca. 1000m

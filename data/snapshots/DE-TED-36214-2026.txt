@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 36214-2026
+Notice type: cn-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Ertüchtigung der Kläranlage Haag i. OB - Tiefbauarbeiten
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Ertüchtigung der Kläranlage Haag i. OB - Tiefbauarbeiten
+Procedure title [DEU]: Ertüchtigung der Kläranlage Haag i. OB - Tiefbauarbeiten
+Buyer [DEU]: Markt Haag i. OB
+CPV: 45252100
+Place of performance (NUTS): DE21G
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: d507ef87-e249-4861-aa07-6f285bf393bf
+Official language: DEU
+
+Procedure description [DEU]:
+Die Kläranlage Haag i. OB wird durch den Neubau eines dritten Nachklärbeckens mit Rücklaufschlammpumpwerk und Ersatz von vorhandenen Anlagenteilen ertüchtigt.Die Tiefbauarbeiten bestehen im Wesentlichen aus folgenden Leistungen:•ca. 900 m³ Oberboden abtragen•ca. 2200 m³ Rohrgraben herstellen•ca. 2800 m³ Boden Baugrube lösen•ca. 550 m² Trägerbohlverbau•ca. 300 m Abwasserkanäle DN 300 bis DN 600•ca. 450 m³ Stahlbeton•ca. 420 m Druckrohrleitungen DN 150 bis DN 500•ca. 370 m Kabelschutzrohre•ca. 1000 m² Asphalttrag- und -deckschicht
+Lot title [DEU]: Ertüchtigung der Kläranlage Haag i. OB - Tiefbauarbeiten
+
+Lot description [DEU]:
+Die Kläranlage Haag i. OB wird durch den Neubau eines dritten Nachklärbeckens mit Rücklaufschlammpumpwerk und Ersatz von vorhandenen Anlagenteilen ertüchtigt.Die Tiefbauarbeiten bestehen im Wesentlichen aus folgenden Leistungen:•ca. 900 m³ Oberboden abtragen•ca. 2200 m³ Rohrgraben herstellen•ca. 2800 m³ Boden Baugrube lösen•ca. 550 m² Trägerbohlverbau•ca. 300 m Abwasserkanäle DN 300 bis DN 600•ca. 450 m³ Stahlbeton•ca. 420 m Druckrohrleitungen DN 150 bis DN 500•ca. 370 m Kabelschutzrohre•ca. 1000 m² Asphalttrag- und -deckschicht

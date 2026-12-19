@@ -1,0 +1,38 @@
+Source: World Bank procurement notices
+Notice: OP00470930
+Notice type: Contract Award
+Notice date: 24-Sep-2026
+Country: India
+Project: P501071 - Rajasthan Highway Modernization Project (RHMP)
+Bid reference: IN-RSHA-542699-CW-RFB
+Bid description: Development, Operation and Maintenance of Natani Ka Bara-Malakhera-Maujpur section
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P501071-Rajasthan Highway Modernization Project (RHMP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-RSHA-542699-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Development, Upgradation and Maintenance of Natani Ka Bada- Maujpur section of SH -44, from km 0.00 to km 25.0 of SH-44 having total length of 25.700 km under RSHDP-II on EPC mode
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2023/02/03
+Duration of Contract
+550 Day(s)
+Awarded Bidder(s):
+MODI CONSTRUCTION COMPANY (1083944)
+[REDACTED]
+Country: India
+RAJINDER SINGH BHAMBOO INFRA PVT LTD (1129236)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1049595570.00
+Signed Contract price
+INR 1049595570.00

@@ -1,0 +1,29 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884028-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Reinigungs- und Hygienedienste – Brunnenreinigung und Instandhaltung
+Notice title [ENG]: Germany – Cleaning and sanitation services – Brunnenreinigung und Instandhaltung
+Procedure title [DEU]: Brunnenreinigung und Instandhaltung
+Buyer [DEU]: Landeshauptstadt Stuttgart, Haupt- und Personalamt, Abt. Allgemeiner Service, Zentraler Einkauf
+CPV: 90900000, 42912300, 45332000, 45315100, 90911000
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: services
+Tender deadline: 2026-12-22+01:00
+Procedure identifier: 8029c3a1-03cc-4a6d-9505-28dd4f43e904
+Official language: DEU
+
+Procedure description [DEU]:
+Brunnenreinigung und Instandhalung
+Lot title [DEU]: Los 1
+Lot title [DEU]: Position
+
+Lot description [DEU]:
+Los 1: Wasserspiele und Zierbrunnen (Speziallos)
+
+Lot description [DEU]:
+Los 2: Trinkbrunnen - Innenbezirke (Standardlos)
+
+Lot description [DEU]:
+Los 3: Trinkbrunnen - Außenbezirke (Standardlos)

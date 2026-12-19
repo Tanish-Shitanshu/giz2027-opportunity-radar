@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 205220-2026
+Notice type: can-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – H-04 Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – H-04 Rohbauarbeiten
+Procedure title [DEU]: H-04 Rohbauarbeiten
+Buyer [DEU]: Immobilien- und Projektmanagementgesellschaft Sachsen-Anhalt mbH
+Winner [DEU]: Riedel Bau AG
+CPV: 45223220
+Place of performance (NUTS): DEE07
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 62519707-c24a-4f36-97ef-50cb1989c6ca
+Official language: DEU
+
+Procedure description [DEU]:
+Auftragsgegenstand sind Rohbauarbeiten für den Neubau des Landeskri- minalamts Sachsen-Anhalt.
+Lot title [DEU]: H-04 Rohbauarbeiten
+
+Lot description [DEU]:
+Auftragsgegenstand sind Rohbauarbeiten für den Neubau des Landeskri- minalamts Sachsen-Anhalt. Die Rohbauarbeiten für den 6-geschossigen Neubau (inkl. RLT-Zentrale) umfassen: • Eigene Baustelleneinrichtung mit Vorhaltung o Tagesunterkünfte o Kräne für eigene Arbeiten Erdarbeiten o Erdaushub (Erdaushub Baugrube im Bereich Sohle, 30 cm Stärke ca. 7.000 m³) o Baugrube/Arbeitsräume verfüllen (Erdarbeiten Verfüllen Baugruben-Arbeitsräume ca. 15.000 m³) • Tag-Wasserhaltung • Mauerwerksarbeiten o Nichttragende Innenwände KS-Mauerwerk ca. 12.000 m² • Beton- und Stahlbetonarbeiten Bodenplatte, Wände, Stützen, De- cken o Bodenplatten WU-Beton bis d=100 cm ca. 21.000 m² o Außenwände WU-Beton ca. 3.500 m² o Außenwände STB ca. 2.400 m² o Außenbrüstung Beton ca. 500 m² o Außenstützen Beton ca. 13.000 m o Innenwände Ortbeton ca. 15.000 m² o Innenstützen Ortbeton ca. 3.000 m o Innenstützen im Verbund ca. 150 m o Nichttragende Innenwände Ortbeton ca. 2.500 m² o Deckenkonstruktion Stahlbeton ca. 40.000 m² o Dachdecke Stahlbeton ca. 20.000 m² o Betonfertigteiltreppen o Treppenläufe Beton-Fertigteile ca. 100 St. o Treppenpodeste STB ca. 1.000 m² o Elektroeinlegearbeiten o Sichtbetonarbeiten o Durchbruchs- und Kernbohrarbeiten • Abdichtungsarbeiten o Abdichtung erdberührter Bauteile ca. 24.000 m² o Dämmung erdberührter Bauteile o Drainagen • Feinplanum/ Sauberkeitsschicht ca. 22.000 m² • Entwässerungskanalarbeiten o Grundleitungen • Ausbaubegleitender Rohbau mit Schließen von Durchbrüchen, nachträglichen Mauerarbeiten, Kernbohrungen

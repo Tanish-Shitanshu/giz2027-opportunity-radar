@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882466-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bodenbelagsarbeiten – Erweiterung Amplonius-Gymnasium Rheinberg - Bodenbelagsarbeiten Kautschuk
+Notice title [ENG]: Germany – Floor-covering work – Erweiterung Amplonius-Gymnasium Rheinberg - Bodenbelagsarbeiten Kautschuk
+Procedure title [DEU]: Erweiterung Amplonius-Gymnasium Rheinberg - Bodenbelagsarbeiten Kautschuk
+Buyer [DEU]: Stadt Rheinberg - 10.7 Vergabestelle und Beschaffung
+CPV: 45432130
+Place of performance (NUTS): DEA1F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 8e82414f-52f9-4d8c-8c4b-8229c55ce5ef
+Official language: DEU
+
+Procedure description [DEU]:
+Bodenbelagsarbeiten Kautschuk
+Lot title [DEU]: Erweiterung Amplonius-Gymnasium Rheinberg - Bodenbelagsarbeiten Kautschuk
+
+Lot description [DEU]:
+Erweiterung Ampl.-Gymnasium um einen naturwissenschaftlichen Trakt - Bodenbelagsarbeiten Kautschuk 1.890 qm Kautschuk-Bodenbelag 1.125 qm Zulage für Kautschuk-Bodenbelag in Bio-, Chemie-, Physik- u. Vorbereitungsräumen 190 qm Kautschuk-Bodenbelag im Treppenhaus 50 qm Kautschuk-Bodenbelag auf Treppenpodesten 63 Stück Treppenstufen Kautschuk-Bodenbelag Formteile 1.055 m Sockelleisten Die Unterlagen stehen zum Download auf der Homepage der Stadt Rheinberg unter der Rubrik Ausschreibungen zur Verfügung.

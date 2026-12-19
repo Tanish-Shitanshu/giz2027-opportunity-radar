@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 247067-2026
+Notice type: can-standard
+Publication date: 2026-04-10+02:00
+Notice title [DEU]: Deutschland – Elektrotechnikinstallation – Innensanierung, Umbau und Modernisierung der ehem. Grund- und Hauptschule Ottmar-Schönhuth-Schule Wachbach/PV-Anlage
+Notice title [ENG]: Germany – Electrical engineering installation works – Innensanierung, Umbau und Modernisierung der ehem. Grund- und Hauptschule Ottmar-Schönhuth-Schule Wachbach/PV-Anlage
+Procedure title [DEU]: Innensanierung, Umbau und Modernisierung der ehem. Grund- und Hauptschule Ottmar-Schönhuth-Schule Wachbach/PV-Anlage
+Buyer [DEU]: Stadt Bad Mergentheim
+Winner [DEU]: Seynstahl GmbH
+CPV: 45315100
+Place of performance (NUTS): DE11B
+Procedure type: open
+Contract nature: works
+Total value: 75060.73 EUR
+Result value: 75060.73 EUR
+Procedure identifier: 430c9a05-5008-4908-808f-359a7519fa3a
+Official language: DEU
+
+Procedure description [DEU]:
+PV-Anlage
+Lot title [DEU]: Innensanierung, Umbau und Modernisierung der ehem. Grund- und Hauptschule Ottmar-Schönhuth-Schule Wachbach/PV-Anlage
+
+Lot description [DEU]:
+Die Große Kreisstadt Bad Mergentheim plant die Innensanierung, Umbau und Modernisierung der ehem. Grund- u. Hauptschule Wachbach. Im Zuge der Sanierungsmaßnahmen soll die Schule zur Ganztagesschule umstrukturiert und um zwei Ganztagesräume, eine Mensa, eine Mensaküche mit Nebenräumen und eine Schulküche erweitert werden. Das Grundstück liegt am Ortsrand von Wachbach, wird über die Erpfentalstraße durch Wachbach bzw. direkt von der B 290 über die Gemeindeverbindungsstraße erschlossen und grenzt unmittelbar an ein allgemeines Wohngebiet. Das Gebäude samt Grundstück befindet sich vollständig im Eigentum der Auftraggeberin Stadt Bad Mergentheim. BESTAND: In Wachbach wurde in den 1960-iger Jahren die Ottmar-Schönhuth-Schule als Grund- und Hauptschule mit zusammen 10 Klassenzimmern und 5 Fachräumen in Klassenzimmergröße und den entsprechenden Nebenräumen errichtet. Mittlerweile beherbergt das Gebäude nur noch die 1-zügige Grundschule. Diese soll im Zuge der Sanierungsmaßnahmen in einem Gebäudeteil BA I zusammengefasst und zur Ganztagesschule umstrukturiert werden. Das Gebäude wurde in Stahlbeton (Ortbetonbauweise) errichtet, die Dachflächen als Stahlbeton-Hohlkörperdecken ausgebildet. Die Wände sind gemauert, glatt verputzt und weiß gestrichen. Die Geschossdecken sind als Stahlbetonrippendecken ausgebildet und unterseitig überwiegend mit einer abgehängten Holzdecke verkleidet. Über die Jahre wurden zusätzliche Installationen über Kabelkanäle auf Putz verlegt. ENERGETISCHES KONZEPT: Das Gebäude soll nach der Sanierung den geltenden energetischen Mindestanforderungen entsprechen unter Berücksichtigung des Bestandsschutzes. NACHHALTIGKEITSKRITERIEN: Für das Bauvorhaben wird das Programmsystem NBBW (nachhaltiges Bauen in Baden-Württemberg) angewendet und von einem externen Auditor begleitet. Die Beschaffungsmaßnahme umfasst: PV-Anlage mit in Summe 44,8 KW aufgeteilt auf drei Aufstellflächen Montage auf Montagestempeln (ABS UNI MOUNT)

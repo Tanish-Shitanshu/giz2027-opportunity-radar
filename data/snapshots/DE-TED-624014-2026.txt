@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 624014-2026
+Notice type: cn-standard
+Publication date: 2026-09-10+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – H 2026-20 Sanierung und Erweiterung der Realschule Gaggenau, Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – H 2026-20 Sanierung und Erweiterung der Realschule Gaggenau, Rohbauarbeiten
+Procedure title [DEU]: H 2026-20 Sanierung und Erweiterung der Realschule Gaggenau, Rohbauarbeiten
+Buyer [DEU]: Stadt Gaggenau
+CPV: 45223220
+Place of performance (NUTS): DE124
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: 0732f0cd-1ac9-493e-8404-2116ef1a1684
+Official language: DEU
+
+Procedure description [DEU]:
+Leistung Rohbauarbeiten Erweiterung: 27 Stück Brunnengründung 22 m³ Fundamente 145 m³ Bodenplatten teilw. WU 380 m³ Ortbeton 110 m³ Ortbeton Decken 127 m² Betonfertigteilwände 1 Stück Aufzugsunterfahrt Fertigteilelement 1.050 m² Schalung 40 to. Bewehrung 460 m² Abdichtungsarbeiten 636 m² Dämmungsarbeiten 66 m² MW-Arbeiten 480 m³ Erdarbeiten 260 m Entwässerungsgrundleitungen 6 Stück Beton-Fertigschächte 320 m² Abbrucharbeiten Wände/Decken Leistung Rohbauarbeiten Bestand: 16 to. Stahlbauarbeiten 144 m² Brandschutzarbeiten 51 m³ Abbrucharbeiten Wände/Decken 10 m² MW-Arbeiten 1 m³ Ortbeton 62 m² Schalung 8 to. Bewehrung 42 Stück Kernbohrungen Trockenbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Leistung Rohbauarbeiten Erweiterung: 27 Stück Brunnengründung 22 m³ Fundamente 145 m³ Bodenplatten teilw. WU 380 m³ Ortbeton 110 m³ Ortbeton Decken 127 m² Betonfertigteilwände 1 Stück Aufzugsunterfahrt Fertigteilelement 1.050 m² Schalung 40 to. Bewehrung 460 m² Abdichtungsarbeiten 636 m² Dämmungsarbeiten 66 m² MW-Arbeiten 480 m³ Erdarbeiten 260 m Entwässerungsgrundleitungen 6 Stück Beton-Fertigschächte 320 m² Abbrucharbeiten Wände/Decken Leistung Rohbauarbeiten Bestand: 16 to. Stahlbauarbeiten 144 m² Brandschutzarbeiten 51 m³ Abbrucharbeiten Wände/Decken 10 m² MW-Arbeiten 1 m³ Ortbeton 62 m² Schalung 8 to. Bewehrung 42 Stück Kernbohrungen Trockenbauarbeiten

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 29658-2026
+Notice type: cn-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Großer Markt 10 in 19348 Perleberg, Los 30 - Beschallungsanlage Saalgebäudeanlage im Erdgeschoss des Saalgebäudes) (Kopie)
+Notice title [ENG]: Germany – Building construction work – Großer Markt 10 in 19348 Perleberg, Los 30 - Beschallungsanlage Saalgebäudeanlage im Erdgeschoss des Saalgebäudes) (Kopie)
+Procedure title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 30 - Beschallungsanlage Saalgebäudeanlage im Erdgeschoss des Saalgebäudes) (Kopie)
+Buyer [DEU]: BIG Städtebau GmbH - Treuhänderischer Sanierungsträger der Stadt Perleberg
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 58000 EUR
+Estimated value: 58000 EUR
+Tender deadline: 2026-02-03+01:00
+Procedure identifier: 0fa6f715-357f-4a11-af26-a6c1d21b6681
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Baumaßnahme ist der Umbau des Gebäudes am Großen Markt 10 zur Stadtbibliothek und Stadtinformation in 19348 Perleberg. Das geplante Bauvorhaben beinhaltet folgende Baumaßnahmen: - Umbau und Sanierung des denkmalgeschützten vollunterkellerten ehemaligen Wohn- und Geschäftshaus aus verputzen Mauerwerk mit Holzbalkendecken und Holzdachstuhl. inkl. Ausbau des Dachgeschosses (Vorderhaus Großer Markt 10) - Umbau und Sanierung des denkmalgeschützten ehemaligen Speichergebäudes aus unverputzten Ziegelmauerwerk (Saalgebäude auf den hinteren Teil des Grundstücks zur Schuhstraße) - Neubau des zum Teil zweigeschossigen, nicht unterkellerten Verbindungsbau aus Stahlbeton mit Klinkerfassade (Verbindungsbau zwischen Vorderhaus und dem Saalgebäude) Das Gebäudeensemble wird zukünftig als Stadtbibliothek und Stadtinformation genutzt.
+Lot title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 30 - Beschallungsanlage Saalgebäudeanlage im Erdgeschoss des Saalgebäudes) (Kopie)
+
+Lot description [DEU]:
+Leistungen Los 30 - Beschallungsanlage Saalgebäude: Die ausgeschriebene Leistung umfasst die Lieferung, Montage, Installation und Inbetriebnahme der Beschallungsanlage für den multifunktionalen Veranstaltungsraum (Saal). Ziel ist die Realisierung einer hochwertigen Sprachbeschallung mit Unterstützung für musikalische Darbietungen unter Berücksichtigung der raumakustischen Gegebenheiten. Der Leistungsumfang beinhaltet insbesondere: - Planung, Lieferung und fachgerechte Montage der Beschallungskomponenten - Installation und Verkabelung der erforderlichen Signal- und Steuerleitungen - Einrichtung und Programmierung der Systemsteuerung - Inbetriebnahme und messtechnische Einmessung der Anlage - Dokumentation der Anlage einschließlich Bedienungsanleitung - Einweisung des Betreibers in die Bedienung

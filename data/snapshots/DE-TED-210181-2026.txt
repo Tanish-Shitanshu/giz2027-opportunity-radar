@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 210181-2026
+Notice type: can-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Bau von Bürogebäuden – Rohbau - Erweiterung und Sanierung Kreishaus
+Notice title [ENG]: Germany – Office block construction work – Rohbau - Erweiterung und Sanierung Kreishaus
+Procedure title [DEU]: Rohbau - Erweiterung und Sanierung Kreishaus
+Buyer [DEU]: Kreis Herzogtum Lauenburg
+Winner [DEU]: Gollan Bau GmbH
+CPV: 45213150, 45111100, 45223220, 45223500, 45262500, 45262700, 45410000, 45223210, 45262330, 45453000, 45343100
+Place of performance (NUTS): DEF06
+Procedure type: open
+Contract nature: works
+Total value: 839731.02 EUR
+Result value: 839731.02 EUR
+Procedure identifier: a3110af4-251a-4a29-aed7-7d9bfe3b1cad
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung und Sanierung des Kreishauses in Ratzeburg. Erweiterungsbau als Neubau mit 4 Vollgeschossen + Staffelgeschoss und ca. 6.200m² BGF. Davon ca. 1.000m² BGF Tiefgarage. Ausführung in Massivbauweise aus Stahlbeton mit Verblendmauerwerkfassade. Fenster als Holz-Aluminium-Fenster, PR-Fassaden als Aluminiumfassaden. Dächer als Flachdächer mit extensiver Begrünung. Anbindung an Bestand im Bereich der Tiefgaragen und als "Brücken" im 1. und 2. Obergeschoss. Vollsanierung des denkmalgeschützten Bestandsgebäudes aus 1980 mit 2 Untergeschossen, 2-3 Vollgeschossen + Dachgeschoss, ca. 21.350m² BGF. Davon ca. 6.000m² Tiefgarage. Massivbauweise aus Stahlbeton mit Verblendmauerwerksfassade. Fenster und PR-Fassaden aus Aluminium. Holzdachstuhl als Walmdach mit Ziegeleindeckung. Decken-, Wand- und Bodenöffnungen im Bestand herstellen und schließen, Verblendmauerwerk demontieren und ergänzen, Putzarbeiten in Teilbereichen, Abfangungen mit Holz- und Stahlprofilen, Brandschutzverkleidung Stahlträger, Betonsanierung Stützen und Unterzüge, Risssanierung, Reinigung Verblendfassade
+Lot title [DEU]: Rohbau - Erweiterung und Sanierung Kreishaus
+
+Lot description [DEU]:
+Erweiterung und Sanierung des Kreishauses in Ratzeburg. Erweiterungsbau als Neubau mit 4 Vollgeschossen + Staffelgeschoss und ca. 6.200m² BGF. Davon ca. 1.000m² BGF Tiefgarage. Ausführung in Massivbauweise aus Stahlbeton mit Verblendmauerwerkfassade. Fenster als Holz-Aluminium-Fenster, PR-Fassaden als Aluminiumfassaden. Dächer als Flachdächer mit extensiver Begrünung. Anbindung an Bestand im Bereich der Tiefgaragen und als "Brücken" im 1. und 2. Obergeschoss. Vollsanierung des denkmalgeschützten Bestandsgebäudes aus 1980 mit 2 Untergeschossen, 2-3 Vollgeschossen + Dachgeschoss, ca. 21.350m² BGF. Davon ca. 6.000m² Tiefgarage. Massivbauweise aus Stahlbeton mit Verblendmauerwerksfassade. Fenster und PR-Fassaden aus Aluminium. Holzdachstuhl als Walmdach mit Ziegeleindeckung. Decken-, Wand- und Bodenöffnungen im Bestand herstellen und schließen, Verblendmauerwerk demontieren und ergänzen, Putzarbeiten in Teilbereichen, Abfangungen mit Holz- und Stahlprofilen, Brandschutzverkleidung Stahlträger, Betonsanierung Stützen und Unterzüge, Risssanierung, Reinigung Verblendfassade

@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 777333-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten 70-00561-2720-301 - PR1329418-2720-B
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten 70-00561-2720-301 - PR1329418-2720-B
+Procedure title [DEU]: Rohbauarbeiten 70-00561-2720-301 - PR1329418-2720-B
+Buyer [DEU]: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau
+CPV: 45223220, 45262300
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: 1d1499dc-e804-4005-b0a3-8c74395cdc99
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten 70-00561-2720-301
+Lot title [DEU]: Los 301 - BF06 - Rohbau MSSA
+Lot title [DEU]: Los 310 - BF10 - Rohbau INFRA +ZBE
+
+Lot description [DEU]:
+"* Termine zur Durchführung der Hauptleistung auf der Baustelle: Leistungsbeginn 26.03.2027; Leistungsende 30.08.2027 * Einzeltermine: - Fertigstellung Los 1 Rohbau/ Rohbau MSSA-Gebäude im Baufeld 06: bis 18.06.27 - Fertigstellung Los 2 Rohbau/Teil1 - Fundamente Baufeld 01, 02, 03: bis 25.06.27 - Fertigstellung Los 2 Rohbau/Teil2 - Fundamente Rohrbrücke bis 27.08.27 - Vorhaltung Zentrale Baustelleneinrichtung bis 31.12.27 Hinweis: ""Fertigstellung Rohbau"": ausgeschalt, Baugrube verfüllt, 10 Tage Anfangsfestigkeit des Betons erreicht * Beschreibung der Beschaffung: Teillos 1 Rohbau MSSA - Fundamentplatten Stahlbeton ca. 60 m3 - Frischbetonfolie 200 m2 - Wände Halbfertigteile Stahlbeton 400m2 - Decke Halbfertigteile Stahlbeton 200 m2 - Bewehrung ca 35t Hinweis: es müssen beide Lose angeboten werden! Der Bieter der über beide Lose insgesamt das wirtschaftlichste Angebot unterbreitet, erhält für beide Lose den Zuschlag.
+
+Lot description [DEU]:
+"* Termine zur Durchführung der Hauptleistung auf der Baustelle: Leistungsbeginn 26.03.2027; Leistungsende 30.08.2027 * Einzeltermine: - Fertigstellung Los 1 Rohbau/ Rohbau MSSA-Gebäude im Baufeld 06: bis 18.06.27 - Fertigstellung Los 2 Rohbau/Teil1 - Fundamente Baufeld 01, 02, 03: bis 25.06.27 - Fertigstellung Los 2 Rohbau/Teil2 - Fundamente Rohrbrücke bis 27.08.27 - Vorhaltung Zentrale Baustelleneinrichtung bis 31.12.27 Hinweis: ""Fertigstellung Rohbau"": ausgeschalt, Baugrube verfüllt, 10 Tage Anfangsfestigkeit des Betons erreicht Teillos 2 Rohbau INFRA + BE - Baustelleneinrichtung für andere Gewerke - Erarbeiten ca. 550 m³ - Einzelfundamente und Fundamentplatten Stahlbeton ca. 730 m³ - Bewehrung ca. 150t - Spezialtiefbau mit Mikrobohrpfählen Einzellänge bis 10-12m, 18St, d=150 mm - Frischbetonverbundfolie ca. 820 qm; XPS Dämmung 12 cm ca. 1000qm Hinweis: es müssen beide Lose angeboten werden! Der Bieter der über beide Lose insgesamt das wirtschaftlichste Angebot unterbreitet, erhält für beide Lose den Zuschlag.

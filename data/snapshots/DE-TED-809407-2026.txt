@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 809407-2026
+Notice type: cn-standard
+Publication date: 2026-11-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45443000, 45410000, 45320000, 45321000
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-12-22+01:00
+Procedure identifier: 652d0097-c352-41e9-967c-515047f2ad5e
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil-(Wände/ Decken) und Mauerwerkskonstruktion konzipiert. Eine sep. Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang und somit zur Baumaßnahme. Die Werkhalle ist ebenfalls als Ortbeton- und Halbfertigteilkonstruktion (Wände) konzipiert. Die Fassadenbekleidung von Geb. 49N und der Werkhalle wird durch ein Wärmedämmverbundsystem mit Oberputz sowie Sockeldämmung auf Stahlbeton ausgebildet.
+Lot title [DEU]: Außenputz / WDVS
+
+Lot description [DEU]:
+VWR43-300-05.1 Außenputz / WDVS 2.000 m2 WDVS Fassade 2.200 m2 Silikonharzputz 250 m2 Schaumglasplatte als Sockeldämmung 1.900 m2 Oberputz KR 2 150 m2 Oberputz KR 1

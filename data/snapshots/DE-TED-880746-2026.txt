@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880746-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026
+Notice title [ENG]: Germany – Construction work – Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026
+Procedure title [DEU]: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben
+Winner [DEU]: GeHatec Gesellschaft für Haustechnik Berlin mbH
+CPV: 45000000, 45331000, 45320000, 45343000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 3817515.44 EUR
+Result value: 3817515.44 EUR
+Procedure identifier: 105946be-ae9a-4539-b264-c220542fbad0
+Official language: DEU
+
+Procedure description [DEU]:
+Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau Stresemannstraße / Erna-Berger-Straße, 10117 Berlin Raumlufttechnische Anlagen - DIN 18379 - KG 430
+Lot title [DEU]: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026
+
+Lot description [DEU]:
+Raumlufttechnische Anlagen - DIN 18379 - KG 430 Stresemannstraße 128-130, 10117 Berlin, Erweiterungsbau des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit in Berlin, 7- geschossig + Tiefgarage, zwei Gebäudeteile A+B Die Instandhaltungsleistungen sind Bestandteil der Ausschreibung mit einer Laufzeit von vier Jahren. Die Maßnahme umfasst die folgenden Leistungen: • Installation 13 Teilklimaanlagen 130.000 m³/h, Installation 3 Trafoabluftanlagen 13.000 m³/h, Entrauchung TG 20.000 m³/h • Montage Leitungsnetz inkl. Regelungskomponenten, Brandschutzklappen Termine: Beginn spätestens 12 Werktage nach Zugang des Auftragsschreibens. Ende 30.11.2029 Hinweis - BNB-Zertifizierung Für das Gebäude wird eine BNB-Zertifizierung in Gold sowie eine BNB-Zertifizierung in Silber für die Außenanlagen angestrebt. Der Auftragnehmer hat an der erfolgreichen Zertifizierung mitzuwirken. Der Auftragnehmer hat dazu entsprechende Anforderungen hinsichtlich der Abfallarmut, Lärmarmut, Staubarmut sowie die Anforderungen gemäß Bundes-Bodenschutz- und Altlastenverordnung bei der Bauausführung zu beachten. Des Weiteren gelten die in Anlage 01 „Materialanforderungen“ aufgeführten Anforderungen im Qualitätsniveau 5. Der Auftragnehmer hat alle zur Verwendung vorgesehenen Materialien, Produkte, Neben- und Hilfsprodukte sowie Bauelemente hinsichtlich ihrer Inhaltsstoffe bzw. Eigenschaften zu deklarieren. Hierzu ist die Anlage 02 „Deklarationstabellen“ in digitaler Form (Excel-Dateiformat) auszufüllen und die zugehörigen technischen Datenblätter und Sicherheitsdatenblätter gemäß 1907/2006/EG (ebenfalls in digitaler Form) zuzuordnen und beizulegen.

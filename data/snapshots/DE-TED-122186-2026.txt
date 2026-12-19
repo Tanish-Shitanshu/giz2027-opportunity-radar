@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 122186-2026
+Notice type: cn-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Heidelberg, Universitätsklinikum, Sanierung und Nachnutzung Rechtsmedizin / HeiCINN Rohbauarbeiten 2
+Notice title [ENG]: Germany – Structural shell work – Heidelberg, Universitätsklinikum, Sanierung und Nachnutzung Rechtsmedizin / HeiCINN Rohbauarbeiten 2
+Procedure title [DEU]: Heidelberg, Universitätsklinikum, Sanierung und Nachnutzung Rechtsmedizin / HeiCINN Rohbauarbeiten 2
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Heidelberg
+CPV: 45223220
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 3031951.68 EUR
+Estimated value: 3031951.68 EUR
+Tender deadline: 2026-04-07+02:00
+Procedure identifier: 8eeafb09-7eab-4d01-a115-baee55191201
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten 2
+Lot title [DEU]: Rohbauarbeiten 2
+
+Lot description [DEU]:
+Sanierung Stahlbetongebäude, Hochhaus, mit umlaufenden Fluchtbalkonen, quadratischer Grundriss, mit angegliederten Flachbauten, bestehend aus 2 Untergeschossen TG und UG, sowie EG, 1.OG bis 6.OG, Dachgeschoß mit Technikzentrale - Boden lösen, laden, transport., entsorgen: 525 m³ - Füllstoff, Kies-Sand-Gemisch, einbauen: 960 m³ - Arbeitraum verfüllen, Kies-Schotter-Gemisch: 770 m³ - Mauerwerk , KSR, unterschiedliche Ausführungen: 190 m² - Mauerwerk , HLZ, unterschiedliche Ausführungen: 940 m² - Bauzeitliche Unterstützungen, untersch. Ausf.: 45 St - Lastrahmenstützen, unterschiedliche Ausführungen: 75 St - Bewehrungsanschlüsse in untersch. Ausführungen: 6.200 St - STB-Anker in untersch. Ausführungen: 2.500 St - Schalung in unterschiedlichen Ausführungen: 3.000 m² - Ortbeton in unterschiedlichen Ausführungen: 460 m³ - Spritzbeton C25/30, 10 cm: 365 m² - Betonstabstahl, untersch. Durchmesser: 56,5 t - Stahlträger, unterschiedliche Ausführungen: 1.750 kg - Abdichtung Wand W1.1-E, PMBC: 600 m² - Perimeterdämmung XPS, 120 mm: 390 m² - Schnellzementestrich C35 F7, 30 mm: 200 m² - Sägeschnitt Stahlbeton, untersch. Ausf.: 700 m - Kernbohrungen Stahlbeton, untersch. Durchmesser: 1.200 St - Abbruch Stahlbeton, unterschiedliche Bauteile: 55 m³

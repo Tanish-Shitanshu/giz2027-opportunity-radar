@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 126182-2026
+Notice type: can-standard
+Publication date: 2026-02-23+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – BLB NRW D/Wuppertal/Experimentierhalle Physik/VE320 Stahlbetonarbeiten im Innenraum - 065-25-00293
+Notice title [ENG]: Germany – Reinforced-concrete work – BLB NRW D/Wuppertal/Experimentierhalle Physik/VE320 Stahlbetonarbeiten im Innenraum - 065-25-00293
+Procedure title [DEU]: BLB NRW D/Wuppertal/Experimentierhalle Physik/VE320 Stahlbetonarbeiten im Innenraum - 065-25-00293
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Düsseldorf
+Winner [DEU]: Quader GmbH
+CPV: 45262310
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Total value: 587091.36 EUR
+Result value: 587091.36 EUR
+Procedure identifier: c54ca0a4-d46e-4c4f-9b78-95ee49ca7c15
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbetonarbeiten im Innenbereich der Experimentierhalle an der Bergischen Universität Wuppertal (BUW)
+Lot title [DEU]: BLB NRW D/Wuppertal/Experimentierhalle Physik/VE320 Stahlbetonarbeiten im Innenraum - 065-25-00293
+
+Lot description [DEU]:
+Erdarbeiten Verfüllarbeiten Perimeterdämmung Sauberkeitsschicht Dichtbänder/Dehnfugenprofile Stahlbeton-Medienkanal Stahlbetonbodenplatte mit Industriebodenheizung Stahlbetondeckenplatte Fundament für Rastertunnelmikroskop Maurerarbeiten Putzarbeiten Bereich Industriebodenheizung

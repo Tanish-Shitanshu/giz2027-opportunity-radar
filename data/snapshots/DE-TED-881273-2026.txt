@@ -1,0 +1,166 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881273-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Bahnhöfen – Rahmenvertrag Bauliche Instandsetzung (bundesweit) Gruppe 06: Sanitär
+Notice title [ENG]: Germany – Railway station construction work – Rahmenvertrag Bauliche Instandsetzung (bundesweit) Gruppe 06: Sanitär
+Procedure title [DEU]: Rahmenvertrag Bauliche Instandsetzung (bundesweit) Gruppe 06: Sanitär
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+Buyer [DEU]: DB Services GmbH (Bukr 2L)
+Winner [DEU]: InfraX GmbH
+Winner [DEU]: Franz Famulla GmbH
+Winner [DEU]: GWS Wärmesysteme GmbH
+Winner [DEU]: Waterhölter GmbH
+Winner [DEU]: Philipp GmbH & Co. KG - Sanitär- und Heizungsbau
+Winner [DEU]: ORA GmbH
+Winner [DEU]: Frank Schönholz GmbH
+Winner [DEU]: Schwender Service Stuttgart GmbH
+Winner [DEU]: SANDAL Gebäudetechnik - Inh. Abdullah Sandal
+Winner [DEU]: Reuse Haustechnik GmbH
+Winner [DEU]: Magdans + Rutkowski GmbH
+CPV: 45213321, 45210000, 45234100
+Place of performance (NUTS): DE300, DE600, DEF02, DE501, DE944, DE929, DE804, DE80J, DE402, DEE02, DED51, DEG01, DED21, DED45, DEE03, DE254, DE263, DE271, DE212, DE232, DEC01, DE111, DE122, DE144, DE131, DE731, DE712, DEB35, DEB11, DEA53, DEA11, DEA23, DEA54, DEA12
+Procedure type: open
+Contract nature: works
+Total value: 28500000 EUR
+Procedure identifier: 115c224f-21de-4573-a368-3238d6873c81
+Official language: DEU
+
+Procedure description [DEU]:
+Rahmenvertrag Bauliche Instandsetzung (bundesweit) Gruppe 06: Sanitär - Los 1 bis 34 Die InfraGO AG, Geschäftsbereich Personenbahnhöfe und die DB Services GmbH beabsichtigen stellvertretend für verschiedene Gesellschaften der Deutschen Bahn AG einen Rahmenvertrag für Bauliche Instandsetzung Gr. 06 Sanitär Installation auszuschreiben. Die Leistungen werden in einem losweisen EU Offenen Verfahren vergeben. Vorgesehene Vertragslaufzeit zwei Jahre mit einer Verlängerungsoption (ein Jahr). Die Losweise Vergabe ist für 34 Raumlose vorgesehen. Der Auftraggeber behält sich vor, maximal drei Rahmenverträge je Raumlos abschließen. Sanitär Installation: Dazu zählen im Detail Baustelleneinrichtung und Leistungen wie, Heizflächen, Armaturen demontieren / montieren, Flachheizkörper, Radiatoren, Ventile / Verschraubungen, Rohrleitungen und Zubehör ( Kupferrohre bei Sanitär), Ausdehnungsgefäße, Demontage, Rohrleitungen, Isolierarbeiten, Armaturen, Mess- und Zählereinrichtungen, Demontage, Abwasserleitungen, Abläufe, Isolierung Abwasserrohre, Demontage, Waschtische, WC / Urinale, Badewannen / Duschwanne, Armaturen, Trinkwassererwärmung, Bad-, Waschraum-, WC- Ausstattungen, Isolierung . Nähere Informationen zum Leistungsumfang entnehmen Sie bitte dem Leistungsverzeichnis. Die Laufzeit beträgt 2 Jahre zzgl. Verlängerungsoption um 1 Jahr. Die Leistung wird zudem in 34 Raumlose untergliedert. Die Raumlose gliedern sich – wie nachstehend erläutert – nach den Regionalbereichen und den dazu zählenden Unterregionen. • Regionalbereich Nord untergliedert sich in 5 weitere Unterregionen Hamburg, Kiel, Bremen, Osnabrück, Hannover • Regionalbereich Ost untergliedert sich in 4 weitere Unterregionen Schwerin, Neustrelitz, Berlin, Cottbus • Regionalbereich West untergliedert sich in 5 weitere Unterregionen Hagen, Düsseldorf, Köln, Hamm, Duisburg • Regionalbereich Mitte untergliedert sich in 4 weitere Unterregionen Kassel, Frankfurt/M., Mainz, Koblenz • Regionalbereich Südost untergliedert sich in 6 weitere Unterregionen Halle, Leipzig, Erfurt, Dresden, Zwickau, Magdeburg • Regionalbereich Südwest untergliedert sich in 5 weitere Unterregionen Saarbrücken, Stuttgart, Karlsruhe, Ulm, Freiburg • Regionalbereich Süd untergliedert sich in 5 weitere Unterregionen Nürnberg, Würzburg, Augsburg, München, Regensburg Auf eine Einzeldarstellung der 34 Raumlose im Rahmen der Bekanntmachung wird auf Grund der Komplexität an dieser Stelle verzichtet.
+Lot title [DEU]: Los 1 Regionalbereich Nord Unterregion Hamburg
+Lot title [DEU]: Los 2 Regionalbereich Nord Unterregion Kiel
+Lot title [DEU]: Los 3 Regionalbereich Nord Unterregion Bremen
+Lot title [DEU]: Los 4 Regionalbereich Nord Unterregion Osnabrück
+Lot title [DEU]: Los 5 Regionalbereich Nord Unterregion Hannover
+Lot title [DEU]: Los 6 Regionalbereich Ost Unterregion Schwerin
+Lot title [DEU]: Los 7 Regionalbereich Ost Unterregion Neustrelitz
+Lot title [DEU]: Los 8 Regionalbereich Ost Unterregion Berlin
+Lot title [DEU]: Los 9 Regionalbereich Ost Unterregion Cottbus
+Lot title [DEU]: Los 10 Regionalbereich Südost Unterregion Halle
+Lot title [DEU]: Los 11 Regionalbereich Südost Unterregion Leipzig
+Lot title [DEU]: Los 12 Regionalbereich Südost Unterregion Erfurt
+Lot title [DEU]: Los 13 Regionalbereich Südost Unterregion Dresden
+Lot title [DEU]: Los 14 Regionalbereich Südost Unterregion Zwickau
+Lot title [DEU]: Los 15 Regionalbereich Südost Unterregion Magdeburg
+Lot title [DEU]: Los 16 Regionalbereich Süd Unterregion Nürnberg
+Lot title [DEU]: Los 17 Regionalbereich Süd Unterregion Würzburg
+Lot title [DEU]: Los 18 Regionalbereich Süd Unterregion Augsburg
+Lot title [DEU]: Los 19 Regionalbereich Süd Unterregion München
+Lot title [DEU]: Los 20 Regionalbereich Süd Unterregion Regensburg
+Lot title [DEU]: Los 21 Regionalbereich Südwest Unterregion Saarbrücken
+Lot title [DEU]: Los 22 Regionalbereich Südwest Unterregion Stuttgart
+Lot title [DEU]: Los 23 Regionalbereich Südwest Unterregion Karlsruhe
+Lot title [DEU]: Los 24 Regionalbereich Südwest Unterregion Ulm
+Lot title [DEU]: Los 25 Regionalbereich Südwest Unterregion Freiburg
+Lot title [DEU]: Los 26 Regionalbereich Mitte Unterregion Kassel
+Lot title [DEU]: Los 27 Regionalbereich Mitte Unterregion Frankfurt/M.
+Lot title [DEU]: Los 28 Regionalbereich Mitte Unterregion Mainz
+Lot title [DEU]: Los 29 Regionalbereich Mitte Unterregion Koblenz
+Lot title [DEU]: Los 30 Regionalbereich West Unterregion Hagen
+Lot title [DEU]: Los 31 Regionalbereich West Unterregion Düsseldorf
+Lot title [DEU]: Los 32 Regionalbereich West Unterregion Köln
+Lot title [DEU]: Los 33 Regionalbereich West Unterregion Hamm
+Lot title [DEU]: Los 34 Regionalbereich West Unterregion Duisburg
+
+Lot description [DEU]:
+Los 1 Regionalbereich Nord Unterregion Hamburg
+
+Lot description [DEU]:
+Los 2 Regionalbereich Nord Unterregion Kiel
+
+Lot description [DEU]:
+Los 3 Regionalbereich Nord Unterregion Bremen
+
+Lot description [DEU]:
+Los 4 Regionalbereich Nord Unterregion Osnabrück
+
+Lot description [DEU]:
+Los 5 Regionalbereich Nord Unterregion Hannover
+
+Lot description [DEU]:
+Los 6 Regionalbereich Ost Unterregion Schwerin
+
+Lot description [DEU]:
+Los 7 Regionalbereich Ost Unterregion Neustrelitz
+
+Lot description [DEU]:
+Los 8 Regionalbereich Ost Unterregion Berlin
+
+Lot description [DEU]:
+Los 9 Regionalbereich Ost Unterregion Cottbus
+
+Lot description [DEU]:
+Los 10 Regionalbereich Südost Unterregion Halle
+
+Lot description [DEU]:
+Los 11 Regionalbereich Südost Unterregion Leipzig
+
+Lot description [DEU]:
+Los 12 Regionalbereich Südost Unterregion Erfurt
+
+Lot description [DEU]:
+Los 13 Regionalbereich Südost Unterregion Dresden
+
+Lot description [DEU]:
+Los 14 Regionalbereich Südost Unterregion Zwickau
+
+Lot description [DEU]:
+Los 15 Regionalbereich Südost Unterregion Magdeburg
+
+Lot description [DEU]:
+Los 16 Regionalbereich Süd Unterregion Nürnberg
+
+Lot description [DEU]:
+Los 17 Regionalbereich Süd Unterregion Würzburg
+
+Lot description [DEU]:
+Los 18 Regionalbereich Süd Unterregion Augsburg
+
+Lot description [DEU]:
+Los 19 Regionalbereich Süd Unterregion München
+
+Lot description [DEU]:
+Los 20 Regionalbereich Süd Unterregion Regensburg
+
+Lot description [DEU]:
+Los 21 Regionalbereich Südwest Unterregion Saarbrücken
+
+Lot description [DEU]:
+Los 22 Regionalbereich Südwest Unterregion Stuttgart
+
+Lot description [DEU]:
+Los 23 Regionalbereich Südwest Unterregion Karlsruhe
+
+Lot description [DEU]:
+Los 24 Regionalbereich Südwest Unterregion Ulm
+
+Lot description [DEU]:
+Los 25 Regionalbereich Südwest Unterregion Freiburg
+
+Lot description [DEU]:
+Los 26 Regionalbereich Mitte Unterregion Kassel
+
+Lot description [DEU]:
+Los 27 Regionalbereich Mitte Unterregion Frankfurt/M.
+
+Lot description [DEU]:
+Los 28 Regionalbereich Mitte Unterregion Mainz
+
+Lot description [DEU]:
+Los 29 Regionalbereich Mitte Unterregion Koblenz
+
+Lot description [DEU]:
+Los 30 Regionalbereich West Unterregion Hagen
+
+Lot description [DEU]:
+Los 31 Regionalbereich West Unterregion Düsseldorf
+
+Lot description [DEU]:
+Los 32 Regionalbereich West Unterregion Köln
+
+Lot description [DEU]:
+Los 33 Regionalbereich West Unterregion Hamm
+
+Lot description [DEU]:
+Los 34 Regionalbereich West Unterregion Duisburg

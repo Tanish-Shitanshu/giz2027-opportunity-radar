@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 237859-2026
+Notice type: can-standard
+Publication date: 2026-04-08+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – 335 BENSZ - Neubau Schulzentrum Bad Endorf - 335-2120-02 Abbruchmaßnahmen
+Notice title [ENG]: Germany – Demolition work – 335 BENSZ - Neubau Schulzentrum Bad Endorf - 335-2120-02 Abbruchmaßnahmen
+Procedure title [DEU]: 335 BENSZ - Neubau Schulzentrum Bad Endorf - 335-2120-02 Abbruchmaßnahmen
+Buyer [DEU]: Markt Bad Endorf
+Winner [DEU]: Sauer Bau und Projektentwicklung GmbH
+CPV: 45111100
+Place of performance (NUTS): DE21K
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 0426ca4f-a820-40ef-8e04-4aeb528b2218
+Official language: DEU
+
+Procedure description [DEU]:
+335 BENSZ - Neubau Schulzentrum Bad Endorf
+Lot title [DEU]: 335 BENSZ - Neubau Schulzentrum Bad Endorf - 335-2120-02 Abbruchmaßnahmen
+
+Lot description [DEU]:
+1 psch Baustelle einrichten, vorhalten, räumen 200 lfm Bauzaun umsetzen 1.700 m³ Boden lagenweise lösen, aufhalden 800 m² Herstellen Übergabeniveau für Aussenanlagen 1 psch Komplettentkernung und Dekontamination der Gebäude 3.500 m² Dämmung aus KMF ausbauen 2.000 m² verlorene Schalung an Rippendecken abbrechen 7 Stk Asbestsanierung im Schwarzbereich 1 psch Rohbausubstanz Gebäude bis OK KG abbrechen 1.500 m³ Herstellung RC-Material (RC-1 gem. EBV) 1.500 t Verwertung Bauschutt RC-1 1.000 t Entsorgung Bauschutt Z1.1 1.000 t Entsorgung Bauschutt Z1.2 600 t Entsorgung Bauschutt Z2

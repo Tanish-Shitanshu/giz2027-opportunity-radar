@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 492325-2026
+Notice type: cn-standard
+Publication date: 2026-07-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ersatzneubau SÜ Lange Straße, Abbruch- und Neubauarbeiten
+Notice title [ENG]: Germany – Construction work – Ersatzneubau SÜ Lange Straße, Abbruch- und Neubauarbeiten
+Procedure title [DEU]: Ersatzneubau SÜ Lange Straße, Abbruch- und Neubauarbeiten
+Buyer [DEU]: Vergabe und Beschaffungszentrum Dortmund
+CPV: 45000000, 45221100
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: 30680bfc-04c3-41ec-b482-fc9df48fac5a
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau SÜ Lange Straße, Abbruch- und Neubauarbeiten
+Lot title [DEU]: Ersatzneubau SÜ Lange Straße, Abbruch- und Neubauarbeiten
+
+Lot description [DEU]:
+- Ca. 180 t Stahlbrücke herstellen und mittels Vorschubkonstruktion einschieben - Ortbetonarbeiten für Fundamente, Widerlager, Flügelwände, Fertigteilplatten, Fahrbahnplatte aus Ortbeton und Kappen mit ca.1010 m³ Beton und ca. 200 t Bewehrungsstahl - ca. 2150 m³ Bodenaushub und Entsorgung - ca. 2500 m³ Hinterfüllung - ca. 1200 m³ Abbruch von Spannbeton, Stahlbeton und Natursteinmauerwerk - ca. 1000 m² Neuerstellung von Verkehrsflächen.

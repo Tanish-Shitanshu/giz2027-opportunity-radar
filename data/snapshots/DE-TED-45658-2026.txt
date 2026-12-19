@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 45658-2026
+Notice type: cn-standard
+Publication date: 2026-01-21+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen – Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung und Erweiterung
+Notice title [ENG]: Germany – Construction work for buildings relating to leisure, sports, culture, lodging and restaurants – Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung und Erweiterung
+Procedure title [DEU]: Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung und Erweiterung
+Buyer [DEU]: Universitäts- und Hansestadt Greifswald, Der Oberbürgermeister
+CPV: 45212000, 45313100
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-19+01:00
+Procedure identifier: f85ad12a-66f0-4c92-b61a-2514cec72f25
+Official language: DEU
+
+Procedure description [DEU]:
+VE41-1 Aufzugsanlagen
+Lot title [DEU]: Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung und Erweiterung
+
+Lot description [DEU]:
+- Installation eines Personenaufzuges 630 kg in barrierefreier Ausführung, Aufzugsanlage in Seilausführung - Maschine im Schachtkopf - Türen auf den Etagen einseitig (zweiteilige Schiebetür nach EN81 aus Edelstahl) - Türen einseitig rechts öffnend - Bedientableau in behindertengerechter Ausführung mit taktiler Beschriftung - passive Brandfallsteuerung - Vorzugssteuerung mittels Schlüsselschalter - 4 Haltestellen einseitig ( 3 x Seite 1 und 1 x Seite2) - Förderhöhe 8.680 mm, Fördergeschwindigkeit 1,0 m/s - Kabinenschutzausrüstung wiederverwendbar für weitere Transporte mit durchsichtigen mit PVC - Fenster zur Nutzung Bedientableau - Schachtentrauchung (Zentraleinheit mit Rauchansauggerät zur Ansteuerung einer Jalousieklappe 24 V mit stromloser Rückstellung, zertifiziert nach DIN EN 12101-2 für Dach- und Wandeinbau) - Nutzereinweisung und 4-facher Ausführung der Revisionsunterlagen in Papier und auf Datenträgerstick) - Sachverständigenabnahme durch anerkannten Sachverständigen - Installation eines barrierefreien, maschinenraumlosen Lastaufzuges 3.200 kg in einem neu hergestellten Schacht aus Ortbeton, Aufzugsanlage in Seilausführung - getriebeloser frequenzgeregelter Drehstromantrieb, einstellbare computergesteuerte Fahrkurveneinstellung - Schacht mit Führungsschienen und nicht bemerkbares Überfahren von Schienenstößen - Kabinentüren: beidseitig öffnende, vierblättrige Schiebetür nach EN 81 für max. Förderleistung und Fahrkomfort, aus Edelstahl, Türen einseitig rechts öffnend - Schachttüren: beidseitig öffnende, vierblättrige Schiebetür nach DIN 18091 mit bauaufsichtl. Zulassung für feuerbeständige Schächte nach DIN 4102, Material V2A - Schachtausrüstung mit mobiler Leiter aus Aluminium ca. 3 m lang - Schachtentrauchung (Zentraleinheit mit Rauchansauggerät in Verbindung mit einer notstromversorgten Rauchabzugszentrale - Aufzugschacht - Entlüftung Lamelle mit Fixierlaschen und motorischen Antrieb zum Einbau in die Aufzugsschachtdecke - dynamische Brandfallsteuerung - 4 Haltestellen [1 x einseitig (1.OG), 3 x Durchlader (KG, EG, 2.OG)] - Schlüsselschalter im Kabinenbedienpaneel zur Auslösung einer Sonderfahrt - Förderhöhe 9.660 mm, Fördergeschwindigkeit 1,0 m/s - Kabinenschutzausrüstung wiederverwendbar für weitere Transporte mit durchsichtigen mit PVC - Fenster zur Nutzung Bedientableau - Schachtentrauchung (Zentraleinheit mit Rauchansauggerät zur Ansteuereung einer Jalousieklappe 24 V mit stromloser Rückstellung, zertifiziert nach DIN EN 12101-2 für Dach- und Wandeinbau) in Verbindung mit einer notstromversorgten Rauchabzugszentrale - Nutzereinweisung und 4-facher Ausführung der Revisionsunterlagen in Papier und auf Datenträgerstick) - Sachverständigenabnahme durch anerkannten Sachverständigen - Unterbreitung eines Wartungsvertrages für beide Aufzüge (Bedarfsposition) - Unterbreitung eines Angebotes zur Notrufentgegennahme für beide Aufzüge (Bedarfsposition)

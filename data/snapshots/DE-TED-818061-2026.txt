@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 818061-2026
+Notice type: cn-standard
+Publication date: 2026-11-25+01:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen
+Notice title [ENG]: Germany – Railway bridge construction work – Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen
+Procedure title [DEU]: Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221112, 44114210, 45111230, 45112000, 45221115, 45233120, 45234116, 45262310
+Place of performance (NUTS): DE25C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-02+01:00
+Procedure identifier: 2770a1a2-445c-4958-b630-0d30c32bb80c
+Official language: DEU
+
+Procedure description [DEU]:
+Ern EÜ km 127,218 ü.d. Altmühl, Str. 5501 (bei Solnhofen) 75m Stabbogenbrücke einschl. Traggerüst, Tiefgründung (300m Bohrpfähle) und Verschub, ca. 1500m² Baugrubenverbau, 1500m³ Düsenstrahlsohle, Durchpressung DN 400, 200 m Oberbauarbeiten, Baustrassen einschl Querung ü.d.Altmühl, ca. 8000m³ Bodenaushub, 1600m³ Betonarbeiten
+Lot title [DEU]: Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen
+
+Lot description [DEU]:
+Ern EÜ km 127,218 ü.d. Altmühl, Str. 5501 (bei Solnhofen) 75m Stabbogenbrücke einschl. Traggerüst, Tiefgründung (300m Bohrpfähle) und Verschub, ca. 1500m² Baugrubenverbau, 1500m³ Düsenstrahlsohle, Durchpressung DN 400, 200 m Oberbauarbeiten, Baustrassen einschl Querung ü.d.Altmühl, ca. 8000m³ Bodenaushub, 1600m³ Betonarbeiten

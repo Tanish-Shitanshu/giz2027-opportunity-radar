@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 246402-2026
+Notice type: can-standard
+Publication date: 2026-04-10+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Integriertes Notfallzentrum: Los 213 Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Integriertes Notfallzentrum: Los 213 Rohbauarbeiten
+Procedure title [DEU]: Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Integriertes Notfallzentrum: Los 213 Rohbauarbeiten
+Buyer [DEU]: Landkreis Mittweida Krankenhaus gGmbH
+Winner [DEU]: Hoch- und Tiefbau Rochlitz GmbH
+CPV: 45223220
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Total value: 546317.49 EUR
+Result value: 546317.49 EUR
+Procedure identifier: 019b217a-d140-4f68-8646-b8f5de5849c7
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Integriertes Notfallzentrum: Los 213 Rohbauarbeiten
+Lot title [DEU]: Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Integriertes Notfallzentrum: Los 213 Rohbauarbeiten
+
+Lot description [DEU]:
+Die Landkreis Mittweida Krankenhaus gGmbH plant den Ersatzneubau für die INZ auf dem Gelände des Krankenhauses. Dabei sollen für den vorzunehmenden Umbau folgende Leistungen erbracht werden: 10 m3 Abbrucharbeiten Stahlbetonbauteile mit Entsorgung 180 m2 Außenwanddämmung abbrechen, entsorgen 4 St Interimsluftschächte errichten und Rückbau von Bestandsschächten 300 m3 Unterbeton einbringen, teilweise abgetreppt 170 m3 Ortbeton für Bodenplatten und Kanäle, einschl. Schalung und Bewehrung 200 m2 Dämmung im Erdreich unter Bodenplatte und an Außenwänden 650 m2 Schalung Außenwände 270 m2 Ortbeton für Außenwände, D= 25-30cm; C30/37 einschl. Bewehrung 40 m2 Elememtwandtafeln, D= 25cm, C30/37 160 m2 Schalung Stützen, rechteckig, verschiedene Größen 15 m3 Ortbeton Stützen C30/37, verschiedene Größen, einschl. Bewehrung 300 m2 Schalung Innenwände 40 m2 Ortbeton für Innenwände, D= 25cm; C30/37 einschl. Bewehrung 600 m2 Schalung Deckenplatte incl. Randschalung 480 m2 Ortbeton für Deckenplatten, D= 30cm; C30/37 einschl. Bewehrung 75 m2 Ortbeton für Deckenplatten, D= 18cm; C30/37 einschl. Bewehrung 260 m2 Schalung für Attika und Unterzüge 35 m3 Ortbeton für Attika und Unterzüge C30/37, verschiedene Größen, einschl. Bewehrung 265 m2 Abdichtung vertikal W2.1-E einlagig PYE-PV200S5, mit Noppenbahn 145 m2 Perimeterdämmung PS-Hartschaum XPS 0,035 220 m2 Mauerwerk, D=17,5-24cm

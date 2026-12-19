@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 173533-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Erweiterung GS Deichhorst / Waldorfkindergarten - Putzarbeiten
+Notice title [ENG]: Germany – Plastering work – Erweiterung GS Deichhorst / Waldorfkindergarten - Putzarbeiten
+Procedure title [DEU]: Erweiterung GS Deichhorst / Waldorfkindergarten - Putzarbeiten
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45410000, 45000000
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Estimated value: 0.01 EUR
+Tender deadline: 2026-04-28+02:00
+Procedure identifier: 55a80aa4-e79a-4f19-9a76-bc97c1cf3a99
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Deichhorst entsteht als kompakter, dreigeschossiger Neubau im KfW-40-Standard mit Bauteilen im Passivhausstandard. Die tragende Konstruktion besteht überwiegend aus Stahlbeton, das extensiv begrünte Flachdach ist großflächig mit Photovoltaikmodulen belegt. Das zurückspringende Technikgeschoss als Stahlleichtbau auf dem Dach, ist mit Sandwichelementen verkleidet und nimmt die Lüftungstechnik auf. Die Fassade wird als Klinkerfassade mit Pfosten-Riegel-Fenstern aus Holz-Aluminium und farbigen Glaselementen ausgeführt. Im Inneren sind zwei Hauptnutzungsbereiche vorgesehen: ein Kitabereich im Erdgeschoss für 2 Gruppen, mit dazugehörigen Nebenräumen, sowie Mensa, eine Ausgabeküche, Musikraum und ein multifunktional nutzbarer Raum. Im 1. OG sind der Schulbereich mit einem Jahrgangsclustern, sowie Lehrerbüros, Therapieraum und Bibliothek.
+Lot title [DEU]: Erweiterung GS Deichhorst / Waldorfkindergarten - Putzarbeiten
+
+Lot description [DEU]:
+Innenputzarbeiten Kalk Zementputz

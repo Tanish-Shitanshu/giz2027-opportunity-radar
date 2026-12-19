@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 333706-2026
+Notice type: cn-standard
+Publication date: 2026-05-15+02:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B6 OU Neustadt - Teilbauwerke DB-Brücke
+Notice title [ENG]: Germany – Bridge construction work – B6 OU Neustadt - Teilbauwerke DB-Brücke
+Procedure title [DEU]: B6 OU Neustadt - Teilbauwerke DB-Brücke
+Buyer [DEU]: Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäftsbereich Nienburg
+CPV: 45221110
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-18+02:00
+Procedure identifier: 63d18e7a-3809-4c8e-8fab-5246c8089ccc
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau DB-Brücke im Zuge der B6 OU Neustadt
+Lot title [DEU]: B6 OU Neustadt - Teilbauwerke DB-Brücke
+
+Lot description [DEU]:
+Ersatzneubau DB-Brücke im Zuge der B6 OU Neustadt Hauptpositionen, Hauptmassen (ca. Angaben): 24.000 m³ Baugrubenherstellung 45.000 m³ grobkörnigen Boden einbauen 6.500 m² Oberboden liefern 2.500 m Ortbetonpfähle herstellen 7.000 m³ Stahlbeton herstellen 18 Brückenlager einbauen 1.200 t Überbaustahlkonstruktion liefern und einbauen 8.000 m² Korrosionsschutz 2.000 m² Abdichtungsarbeiten 1.400 m² Gußasphalt herstellen 40 m ÜKO"s einbauen 2.800 m² Stahlspundwand herstellen 860 m³ Unterwasserbeton herstellen 300 m Mulde herstellen 4.200 m² HGT augnehmen und entsorgen 7.600 m³ Bodenentsorgung 2.000 m³ SOB Entsorgung 17.000 m³ frostunempfindlichen Boden einbauen 2.500 m² STS herstellen 5.500 m² Asphalttragschicht herstellen 3.000 m² Asphaltbinder herstellen 3.000 m² Splittmastixasphalt herstellen 14 St. Schächte einbauen 1 Absetzbecken herstellen 1 Regenrückhaltebecken herstellen 1.300 m² Pflasterflächen herstellen 700 m Leitungsgräben und Leitungen herstellen 18 OLA Masten einschl. Gründung demontieren 18 OLA Masten neu gründen

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 120589-2026
+Notice type: can-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung und Umbau Schloss -Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Sanierung und Umbau Schloss -Erweiterte Rohbauarbeiten
+Procedure title [DEU]: Sanierung und Umbau Schloss -Erweiterte Rohbauarbeiten
+Buyer [DEU]: Schloss-Stadt Hückeswagen
+Winner [DEU]: Ruhrtal-Bau GmbH
+CPV: 45223220, 45111100, 45112400, 45261420, 45262310, 45262420, 45262522
+Place of performance (NUTS): DEA2A
+Procedure type: open
+Contract nature: works
+Total value: 583058.6 EUR
+Result value: 583058.6 EUR
+Procedure identifier: e579d91c-4e4f-4eef-9f96-fc9894463837
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung sind die erweiterte Rohbauarbeiten für die Sanierung des Schlosses Hückeswagen.
+Lot title [DEU]: Sanierung und Umbau Schloss -Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Erweiterte Rohbauarbeiten Abbrucharbeiten - Leistung: ca. 200 m3 Abbruch und Entsorgung von Mauerwerk und Betonbauteilen Aushubarbeiten - Leistung: ca. 500 m3 Aushub und Entsorgung von Böden Mauerwerksarbeiten - Leistung: ca. 40 m2 Mauerwerk - Leistung: ca. 76 m Träger ausmauern Stahlbetonarbeiten - Leistung: ca. 200 m3 Ortbeton - Leistung: ca. 8 St. Fertigteile Abdichtungsarbeiten gegen Wasser - Leistung: ca. 400 m2 Abdichtungsbahn Baustahlmontagearbeiten für Konstruktionen - Leistung: ca. 4 t Stahlträger

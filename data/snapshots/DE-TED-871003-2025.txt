@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 871003-2025
+Notice type: can-standard
+Publication date: 2025-12-31+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern – VE35_Pfosten-Riegel System_Generalsanierung Grundschule Rain
+Notice title [ENG]: Germany – Installation of doors and windows – VE35_Pfosten-Riegel System_Generalsanierung Grundschule Rain
+Procedure title [DEU]: VE35_Pfosten-Riegel System_Generalsanierung Grundschule Rain
+Buyer [DEU]: Stadt Rain für Schulverband Rain (Grundschule)
+Winner [DEU]: Metallbau Grünleitner
+CPV: 45421130, 45262670
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Total value: 66750.45 EUR
+Result value: 66750.45 EUR
+Procedure identifier: a27f6deb-4f99-4f0f-a935-ce903dd1db71
+Official language: DEU
+
+Procedure description [DEU]:
+VE35 Pfosten-Riegel System
+Lot title [DEU]: VE35_Pfosten-Riegel System_Generalsanierung Grundschule Rain
+
+Lot description [DEU]:
+Liefern und Einbau ein: Pfosten-Riegel System aus Aluminium und Doppelglasfüllung Fläche ca. 40 m2 inkl. 6 x Motorbetriebene Kipp Fenster ca. 74 x 52 cm 3 x Doppelalurahmentüren ca. 2,20 x 2,46 m Einbau zwischen bestehendem Pfosten-Riegel-System und Neubau (Stahlbeton).

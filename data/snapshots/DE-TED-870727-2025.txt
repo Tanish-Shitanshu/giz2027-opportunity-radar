@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 870727-2025
+Notice type: can-standard
+Publication date: 2025-12-31+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Zoll Görlitz-Neubau zur Unterbring. v Zolldienststellen am Standort Görlitz
+Notice title [ENG]: Germany – Plastering work – Zoll Görlitz-Neubau zur Unterbring. v Zolldienststellen am Standort Görlitz
+Procedure title [DEU]: Zoll Görlitz-Neubau zur Unterbring. v Zolldienststellen am Standort Görlitz
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: HFS Hoch-u. Tiefbau GmbH
+CPV: 45410000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Total value: 62753.67 EUR
+Result value: 62753.67 EUR
+Procedure identifier: 98ed4a41-4636-49df-b069-b5d7aee8f660
+Official language: DEU
+
+Procedure description [DEU]:
+KKE 3230 Innenputzarbeiten
+Lot title [DEU]: Zoll Görlitz-Neubau zur Unterbring. v Zolldienststellen am Standort Görlitz
+
+Lot description [DEU]:
+Der Bauherr realisiert unter besonderer Beachtung von Nachhaltigkeitskriterien den Neubau zur Unterbringung von Zolldienststellen am Standort. Dessen hohe Gebäudequalität soll durch eine Zertifizierung nach dem Bewertungssystem Nachhaltiges Bauen für Bundesgebäude (BNB) im SILBER-Standard erreicht werden. Die Umsetzung der Baumaßnahme hält sich an die Grundsätze des aktuell gültigen "Leitfadens Nachhaltiges Bauen" vom Bundesministerium des Inneren, für Bau und Heimat (BMI). 2.050 m² - Innenputz PII auf Wänden, gefilzt 330 m - Innenputz PII in Streifen bis 50 cm 120 m - Innenputz PII an Stürzen bis 30cm 430 m - Abstellung ohne Abschlussprofil 300 m - Abstellung mit Abschlussprofil 250 m - Eckschutzprofil, Stahl, verzinkt für Putzdicke bis 20mm 100 m² - Decken aus Stahlbeton reinigen, schleifen, grundieren, spachteln 100 m² - Deckenanstrich Dispersionssilikat-Innenfarbe

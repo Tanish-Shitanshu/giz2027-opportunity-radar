@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 687257-2026
+Notice type: cn-standard
+Publication date: 2026-10-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Kreis Offenbach - FD Hochbau
+CPV: 45000000
+Place of performance (NUTS): DE71C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-08+02:00
+Procedure identifier: 934c76c5-7981-4ac0-b441-276f8e1c9849
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+- Abbruch und Entsorgung Pflaster und Plattenbeläge 535 m² - Boden lösen, laden, transportieren 740 m³ - Ortbeton Stützen, Wände Decken 1.000 m³ - Betonstabstahl B 500 240 to - Doppel-T-Träger HEM 550 mm S355J0 (10 Stk.) 45 to - Perimeterdämmung XPS Bodenplatte und Fundamente 820 m² - Elektroinstallationsrohr Ortbeton AD 25 - 32 mm 900 m - Trinkwasserversorgungsleitung PE DN 50 48 m - Nahwärmeversorgung Rohr vorgedämmt und flexibel SDR11 224 m - Abwasserentsorgung KG-Rohr DN 110 - 160 PPP-MD 75 m

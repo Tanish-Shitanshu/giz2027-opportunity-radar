@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 416193-2026
+Notice type: can-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Vorgehängte hinterlüftete Fassade
+Notice title [ENG]: Germany – Facade work – Vorgehängte hinterlüftete Fassade
+Procedure title [DEU]: Vorgehängte hinterlüftete Fassade
+Buyer [DEU]: Zweckverband Schulzentrum
+Winner [DEU]: Fassadentechnik Weiser
+CPV: 45443000
+Place of performance (NUTS): DE267
+Procedure type: open
+Contract nature: works
+Total value: 426726.38 EUR
+Result value: 426726.38 EUR
+Procedure identifier: ad225c13-9c40-44f6-81e9-727948674298
+Official language: DEU
+
+Procedure description [DEU]:
+Vorgehängte hinterlüftete Fassade
+Lot title [DEU]: Vorgehängte hinterlüftete Fassade
+
+Lot description [DEU]:
+720 m2_Unterkonstruktion derVHF-Fassade auf Stahl-Kassettenprofile 380 m2_Unterkonstruktion derVHF-Fassade auf auf Stahlbeton-Wände 1100 m2_Fassaden-Bekleidung der VHF-Fassade aus Glattblech-Fassadenprofile mit waagrechter Verlegung, Standard-Deckbreite 700 mm 1,8 mm Pulver-Stückbeschichtung 1 Stück_Abgehängte Metalldecke 2,5-5,0 m2 - Zurückgesetzte Eingänge EG

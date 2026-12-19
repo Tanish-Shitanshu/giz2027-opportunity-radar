@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 693809-2026
+Notice type: cn-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Tief- und Rohbauarbeiten Trogkanal - Kraftwerk Herrenhausen
+Notice title [ENG]: Germany – Construction work – Tief- und Rohbauarbeiten Trogkanal - Kraftwerk Herrenhausen
+Procedure title [DEU]: Tief- und Rohbauarbeiten Trogkanal - Kraftwerk Herrenhausen
+Buyer [DEU]: enercity Netz GmbH
+CPV: 45000000, 45232220, 45112500
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-06+01:00
+Procedure identifier: 9eba9ce6-40c8-4863-98f5-0d82f1a067f7
+Official language: DEU
+
+Procedure description [DEU]:
+Vergabe der Tief- und Rohbauarbeiten zur Herstellung des Trogkanals "Kraftwerk Herrenhausen" im Rahmen der Maßnahme "Elektrische Neuanbindung Umspannwerk Leinhausen" der enercity Netz GmbH.
+Lot title [DEU]: Tief- und Rohbauarbeiten Trogkanal - Kraftwerk Herrenhausen
+
+Lot description [DEU]:
+Art der Beschaffung: Bauleistung gemäß § 1 SektVO. Umfang der Leistung: Die Leistung umfasst insbesondere die Errichtung eines unterirdischen Stahlbeton-Trogkanals einschließlich der hierfür erforderlichen Erd-, Tiefbau-, Verbau-, Gründungs- und Rohbauarbeiten sowie die Herstellung zugehöriger Schächte, Übergangsbauwerke, Durchführungen und weiterer konstruktiver Bauwerke. Anforderungen: Die Bauleistungen werden auf einem in Betrieb befindlichen Gelände der enercity Netz GmbH ausgeführt. Die Ausführung ist mit dem laufenden Standortbetrieb sowie parallel laufenden Gewerken zu koordinieren. Vorhandene Leitungen und Anlagen sind zu berücksichtigen. Weitere Einzelheiten ergeben sich aus den Vergabeunterlagen.

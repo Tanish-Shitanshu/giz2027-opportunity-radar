@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883246-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Stralsunder Werkstätten Sanierung- und Ausbau Werkstatt und Bürogebäude Ziegelstraße 11 Los 13 Tischler Innentüren
+Notice title [ENG]: Germany – Building construction work – Stralsunder Werkstätten Sanierung- und Ausbau Werkstatt und Bürogebäude Ziegelstraße 11 Los 13 Tischler Innentüren
+Procedure title [DEU]: Stralsunder Werkstätten Sanierung- und Ausbau Werkstatt und Bürogebäude Ziegelstraße 11 Los 13 Tischler Innentüren
+Buyer [DEU]: Stralsunder Werkstätten gGmbH
+Winner [DEU]: objekt und raum Ausbausysteme GmbH
+CPV: 45210000
+Place of performance (NUTS): DE80L
+Procedure type: open
+Contract nature: works
+Total value: 183898 EUR
+Result value: 183898 EUR
+Procedure identifier: 56353d0b-ec56-462b-b258-1cdbf6ce2616
+Official language: DEU
+
+Procedure description [DEU]:
+siehe Leistungsbeschreibung
+Lot title [DEU]: Los 13 Tischler Innentüren
+
+Lot description [DEU]:
+Bauleistung gemäß Leistungsverzeichnis

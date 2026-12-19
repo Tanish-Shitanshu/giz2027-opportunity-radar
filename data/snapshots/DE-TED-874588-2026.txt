@@ -1,0 +1,34 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 874588-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Will: KA Merzhausen
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Will: KA Merzhausen
+Procedure title [DEU]: Will: KA Merzhausen
+Buyer [DEU]: Gemeinde Willingshausen
+CPV: 45252100, 45252130, 45252127, 45350000, 45310000, 45330000, 45262310, 45351000, 45311000, 45315600, 45315700, 45331000, 45332400
+Place of performance (NUTS): DE735
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-23+01:00
+Procedure identifier: c44c0980-f861-4164-8995-1063bc4be466
+Official language: DEU
+
+Procedure description [DEU]:
+Vollständige Erneuerung der Abwasserbehandlung der Kläranlage Merzhausen (Gemeinde Willingshausen; EW 2030) in vier Losen.
+Lot title [DEU]: Bauarbeiten
+Lot title [DEU]: Maschinentechnik
+Lot title [DEU]: EMSR-Technik
+Lot title [DEU]: HLS-Technik
+
+Lot description [DEU]:
+Los 1 - Tiefbau- und Rohbauarbeiten: Im Rahmen der grundlegenden Erneuerung der Kläranlage Merzhausen sind sämtliche erforderlichen Tiefbau-, Erd-, Stahlbeton- und Hochbauarbeiten auszuführen. Die Leistungen umfassen insbesondere die Errichtung eines neuen Kombibeckens mit integriertem Pumpenkeller, eines Schlammeindickers, eines Betriebsgebäudes sowie weiterer Schachtbauwerke. Hinzu kommen die Herstellung der erforderlichen Kanal- und Rohrleitungen, Rückbauarbeiten sowie die Erneuerung der Außenanlagen einschließlich Verkehrsflächen und Einfriedung. Die Bauarbeiten erfolgen unter Aufrechterhaltung des bestehenden Kläranlagenbetriebs.
+
+Lot description [DEU]:
+Gegenstand des Loses ist die Lieferung, Montage und Inbetriebnahme der maschinentechnischen Ausrüstung für die Erneuerung der Kläranlage Merzhausen. Die Leistungen umfassen insbesondere die Rechen- und Sandfangtechnik, die Erneuerung der Abwasserpumpen, die maschinentechnische Ausstattung des Kombibeckens einschließlich Belüftung und Nachklärung sowie die Schlammförder- und Schlammbehandlungstechnik. Weiterhin sind die erforderlichen Rohrleitungen, Armaturen und sonstigen maschinentechnischen Komponenten zu installieren.
+
+Lot description [DEU]:
+Gegenstand des Loses ist die Lieferung, Installation und Inbetriebnahme der elektrotechnischen Ausrüstung einschließlich der Mess-, Steuer- und Regelungstechnik für die erneuerte Kläranlage Merzhausen. Die Leistungen umfassen insbesondere die Energieversorgung und -verteilung, die Schalt- und Steuerungsanlagen, die elektrotechnische Anbindung der maschinentechnischen Komponenten sowie die erforderliche Mess-, Steuerungs- und Automatisierungstechnik zur Überwachung und zum Betrieb der Abwasserbehandlungsanlage.
+
+Lot description [DEU]:
+Gegenstand des Loses ist die Herstellung der technischen Gebäudeausrüstung des neu zu errichtenden Betriebsgebäudes der Kläranlage Merzhausen. Die Leistungen umfassen insbesondere die Installation der Heizungs-, Lüftungs- und Sanitärtechnik einschließlich der Wärmepumpenanlage, der Fußbodenheizung sowie der erforderlichen Trinkwasser- und Abwasserinstallationen. Weiterhin sind die für den Betrieb des Gebäudes erforderlichen gebäudetechnischen Anlagen und Einrichtungen herzustellen und in Betrieb zu nehmen.

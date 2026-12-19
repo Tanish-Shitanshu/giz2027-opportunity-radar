@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 769574-2026
+Notice type: can-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – L3089 - Ersatzneubau UF DB Marburg-Nord
+Notice title [ENG]: Germany – Road bridge construction work – L3089 - Ersatzneubau UF DB Marburg-Nord
+Procedure title [DEU]: L3089 - Ersatzneubau UF DB Marburg-Nord
+Buyer [DEU]: Hessen Mobil, Straßen- und Verkehrsmanagement, Marburg
+Winner [DEU]: BiGe Adam Hörnig / Heinrich Lauber
+Winner [DEU]: Adam Hörnig Baugesellschaft mbH & Co. KG
+Winner [DEU]: Heinrich Lauber GmbH & Co.KG
+CPV: 45221111
+Place of performance (NUTS): DE724
+Procedure type: open
+Contract nature: works
+Procedure identifier: e11e6144-ea59-47ee-839b-7d98fbf71ea6
+Official language: DEU
+
+Procedure description [DEU]:
+L 3089 / UF DB Marburg Nord - Ersatzneubau
+Lot title [DEU]: L3089 - Ersatzneubau UF DB Marburg-Nord
+
+Lot description [DEU]:
+ca. 1000 m³ Abbruch Widerlager (Stahlbeton), Neubau einfeldrige schiefwinklige Brücke über 3 elektrifizierte Bahngleise (Brückenfläche = 549 m², Stützweite 37,60 m)

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 89793-2026
+Notice type: can-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Abdichtungsarbeiten gegen Wasser – Abdichtungsarbeiten gegen Wasser Tiefgarage
+Notice title [ENG]: Germany – Waterproofing work – Abdichtungsarbeiten gegen Wasser Tiefgarage
+Procedure title [DEU]: Abdichtungsarbeiten gegen Wasser Tiefgarage
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+Winner [DEU]: a2bau GmbH
+CPV: 45261420
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 2782076.83 EUR
+Result value: 2782076.83 EUR
+Procedure identifier: 9e70f1a0-ac3c-414a-a7b4-573a2900c4f8
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung der Flächenabdichtung auf der Tiefgaragendecke unter Erhalt der denkmalgeschützten Umfassungsmauern in der Parkanlage. - Abbruch Beläge/Stahlbeton/Schutzbeton: ca. 1.150 m3 - Erdaushub: ca. 2.200 m3 - Abbruch asbesthaltige Abdichtung: ca. 5.700 m2 - Stahlbeton: ca. 180 m3 - Abdichtungsflächen (Bitumen/FLK): ca. 5.700 m2 - Fugenband / Los-/Festflanschkonstruktion: ca. 430 lfm - Gussasphaltschutzschicht: ca. 3.500 m2 - Schutzbeton: ca. 1.880 m2 - Wiederverfüllung: ca. 220 m3
+Lot title [DEU]: Abdichtungsarbeiten gegen Wasser Tiefgarage
+
+Lot description [DEU]:
+Erneuerung der Flächenabdichtung auf der Tiefgaragendecke unter Erhalt der denkmalgeschützten Umfassungsmauern in der Parkanlage. - Abbruch Beläge/Stahlbeton/Schutzbeton: ca. 1.150 m3 - Erdaushub: ca. 2.200 m3 - Abbruch asbesthaltige Abdichtung: ca. 5.700 m2 - Stahlbeton: ca. 180 m3 - Abdichtungsflächen (Bitumen/FLK): ca. 5.700 m2 - Fugenband / Los-/Festflanschkonstruktion: ca. 430 lfm - Gussasphaltschutzschicht: ca. 3.500 m2 - Schutzbeton: ca. 1.880 m2 - Wiederverfüllung: ca. 220 m3

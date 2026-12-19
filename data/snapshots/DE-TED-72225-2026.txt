@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 72225-2026
+Notice type: can-standard
+Publication date: 2026-02-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau einer Grenzkontrollstelle am Flughafen Köln/Bonn – Baustelleneinrichtung, Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau einer Grenzkontrollstelle am Flughafen Köln/Bonn – Baustelleneinrichtung, Rohbau
+Procedure title [DEU]: Neubau einer Grenzkontrollstelle am Flughafen Köln/Bonn – Baustelleneinrichtung, Rohbau
+Buyer [DEU]: Flughafen Köln/Bonn GmbH
+Winner [DEU]: Johann Brauckmann Bauausführungen GmbH & Co. KG
+CPV: 45223220, 45262311, 45262310, 45262500, 45320000, 45200000
+Place of performance (NUTS): DEA23
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Result value: 1 EUR
+Procedure identifier: 2019e949-7c14-43f1-b4f4-70f58bcb076d
+Official language: DEU
+
+Procedure description [DEU]:
+Aufgrund von Umstrukturierungen im Bereich Logistik und Betrieb am Flughafen Köln/Bonn ist ein neuer Standort für die Grenzkontrollstelle (nachfolgend GKS) auf dem westlichen Flughafen-Betriebsgelände erforderlich. Die Veterinärstation ist eine Grenzkontrollstelle (GKS), in der durch das Sachgebiet Grenzkontrollstelle des Umwelt- und Verbraucherschutzamtes, Lebensmittelüberwachung und Veterinärdienste der Stadt Köln Tiere und Produkte tierischen Ursprungs, aber auch Lebensmittel pflanzlicher Herkunft vor der Einfuhr in die EU untersucht werden, um die Einschleppung von Tierseuchen oder Gefahren für den Verbraucher zu verhindern. Bei dem Neubau handelt es sich also um ein Warenuntersuchungs- und Verwaltungsgebäude. Gegenstand dieser Ausschreibung sind Baustelleneinrichtung und Rohbau.
+Lot title [DEU]: Neubau einer Grenzkontrollstelle am Flughafen Köln/Bonn – Baustelleneinrichtung, Rohbau
+
+Lot description [DEU]:
+Der geplante Neubau ist nicht unterkellert und besteht aus zwei Vollgeschossen, wobei das Erdgeschoss in Massiv- und das Obergeschoss in Holzbauweise errichtet wird. Die Tragkonstruktion entspricht der Skelettbauweise (Stahlbeton im EG, Holz im OG) mit aussteifenden Stahlbetonwänden. Nichttragende Innenwände werden im EG massiv (Mauerwerk) und im OG in Leichtbauweise (Trockenbau) hergestellt. Die Bodenplatte und die Geschossdecke über dem EG werden aus Stahlbeton, die Decke über dem OG (Flachdach) aus Massivholz hergestellt. Bruttogeschossfläche (BGF): ca. 2.800 m2 Bruttorauminhalt (BRI): ca. 13.290 m3 Nutzfläche (NF): ca. 2.230 m2 Lichte Raumhöhe EG: mind. ca. 2,50m Lichte Raumhöhe OG: mind. ca. 2,50m

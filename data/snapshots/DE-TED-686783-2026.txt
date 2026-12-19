@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 686783-2026
+Notice type: pin-only
+Publication date: 2026-10-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Studentenwohnheime – Studierendenwerk Erlangen-Nürnberg - Modernisierung, energetische Sanierung und Aufstockung eines Studierendenwohnheims
+Notice title [ENG]: Germany – Construction work for halls of residence – Studierendenwerk Erlangen-Nürnberg - Modernisierung, energetische Sanierung und Aufstockung eines Studierendenwohnheims
+Procedure title [DEU]: Studierendenwerk Erlangen-Nürnberg - Modernisierung, energetische Sanierung und Aufstockung eines Studierendenwohnheims
+Buyer [DEU]: Studierendenwerk Erlangen-Nürnberg Anstalt des öffentlichen Rechts
+CPV: 45214700, 45210000, 71300000, 71240000
+Place of performance (NUTS): DE252
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Das Studierendenwerk Erlangen-Nürnberg (im Folgenden: "Auftraggeber") ist eine Anstalt des öffentlichen Rechts und betreibt verschiedene Studierendenwohnheime. Der Auftraggeber möchte sein Studierendenwohnheim in der Sieglitzhofer Str. 21 91054 Erlangen modernisieren, energetisch sanieren und aufstocken. Zur Umsetzung dieses Projekts sucht der Auftraggeber einen Auftragnehmer, der das Projekt ab der Leistungsphase 5 bis zur schlüsselfertigen Übergabe als Generalunternehmer umsetzt. Derzeit wird die Genehmigungsplanung erstellt. Der Auftraggeber plant die Abgabe der Genehmigungsplanung bei der Stadt Erlangen für Mitte September 2026. Der Auftraggeber rechnet mit einer Baugenehmigung bis Ende 2026.

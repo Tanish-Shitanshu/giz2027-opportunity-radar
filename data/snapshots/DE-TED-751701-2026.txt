@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 751701-2026
+Notice type: cn-standard
+Publication date: 2026-10-29+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Excavating and earthmoving work – erweiterte Rohbauarbeiten
+Procedure title [DEU]: erweiterte Rohbauarbeiten
+Buyer [DEU]: SEB - Städtischer Eigenbetrieb Behindertenhilfe
+CPV: 45112000, 45262522, 45262300, 45261420, 45311000, 45330000
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Total value: 1485000 EUR
+Estimated value: 1485000 EUR
+Tender deadline: 2026-11-26+01:00
+Procedure identifier: 01a18176-cbcc-4db5-8c89-9d7110c48635
+Official language: DEU
+
+Procedure description [DEU]:
+erweiterte Rohbauarbeiten
+Lot title [DEU]: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Ausführung von 19 Baukörpern: ca. 3.285,000 m³ Boden lösen, lagern, verfüllen und verdichten ca. 6.732,847 m2 Planum herstellen ca. 65 m2 KS-Mauerwerk ca. 4085 m2 Ortbeton Bodenplatten ca. 75 m3 Ortbeton Streifenfundament ca. 20 m3 Ortbeton Einzelfundament ca. 217 m3 Frostschürze ca. 45 m2 Ortbeton Deckenplatte ca. 1863 m2 Ortbeton Wände ca. 86 m Ortbeton Stütze ca. 5286 m2 Abdichtung ca. 700 m Grundleitungen Elektro ca. 115 m Grundleitungen für Hauseinführung

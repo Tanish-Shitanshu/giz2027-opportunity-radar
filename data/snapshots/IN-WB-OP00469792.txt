@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00469792
+Notice type: Contract Award
+Notice date: 19-Sep-2026
+Country: India
+Project: P175728 - Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Bid reference: IN-AMC-525195-CW-RFP
+Bid description: Rehabilitation of Sewer line for Eastern side of City (Package 4) from Sutarna Karkhana to Naroda Galaxy to Naroda Bethak Naroda Patiya to Krishana Nagar to Viratnagar to Soni Ni Chali to Jashoda Nagar
+Procurement group: CW
+Procurement method: RFP - Request for Proposals
+
+Notice text:
+Contract Award
+Project:P175728-Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Loan/Credit/TF Info:IBRD-94490
+Bid/Contract Reference No:IN-AMC-525195-CW-RFP
+Procurement Method:RFP-Request for Proposals
+Scope of Contract:Rehabilitation of Existing Sewer Lines on Eastern Side of City of Ahmedabad Package 4
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/18
+Duration of Contract
+730 Day(s)
+Awarded Bidder(s):
+GYPSUM STRUCTURAL INDIA PRIVATE LIMITED (342945)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1994163512.00
+Signed Contract price
+INR 2150434667.10
+[REDACTED]

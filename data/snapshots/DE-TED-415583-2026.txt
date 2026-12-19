@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 415583-2026
+Notice type: can-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Heizungs- und sonstige Elektroinstallationen in Gebäuden – VE-402 Heizungsinstallation
+Notice title [ENG]: Germany – Electrical installation work of heating and other electrical building-equipment – VE-402 Heizungsinstallation
+Procedure title [DEU]: VE-402 Heizungsinstallation
+Buyer [DEU]: Stadt Roth
+Winner [DEU]: MANDEL Gebäudetechnik GmbH
+CPV: 45315000, 42512300, 42130000, 44160000, 44115220, 39715210
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Total value: 102421 EUR
+Result value: 102421 EUR
+Procedure identifier: db2e1a63-ab0f-4ad4-b733-7c452f06fb9b
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. Das Gesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände bestehen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtung und einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf:R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau PositionBeschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OKRohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² -Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UK Dach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-402 Heizungsinstallation
+
+Lot description [DEU]:
+-Ca. 400 m Edelstahl Pressrohr mit Fittings und Dämmung-Ca. 40 Absperr- und Regelarmaturen-2 Wärmemengenzähler-1 Heizungsverteiler 2 Abgänge-1 Pufferspeicher 1500 Liter -Druckhaltung mit Gefäß-Ca. 1.500 qm Fussbodenheizung-Ca. 8 Fussbodenheizungsverteiler

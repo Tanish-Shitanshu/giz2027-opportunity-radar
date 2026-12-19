@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 76717-2026
+Notice type: can-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau- und Stahlbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbau- und Stahlbauarbeiten
+Procedure title [DEU]: Rohbau- und Stahlbauarbeiten
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+Winner [DEU]: LEONHARD WEISS GmbH & Co. KG
+CPV: 45223220, 45223210, 45223822, 45223820, 45223500
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 7690388.97 EUR
+Result value: 7690388.97 EUR
+Procedure identifier: 2564f44f-a2c5-40a2-a883-6f9362e02596
+Official language: DEU
+
+Procedure description [DEU]:
+- Grundstücksgröße ca. 1.488,75m² - Nutzfläche ca. 8.261,32 m² (nach DIN 277) - Gebäude mit 2 Untergeschossen und 6 Obergeschossen - ca. 27.700,0 m² Schalungsarbeiten - ca. 1.000,0 m² WU-Ortbeton - ca. 17.220,0 m² Normaler Ortbeton - ca. 2.200,0 m² Frischbetonverbundsystem - ca. 1.800,0 m² Wärmedämmarbeiten - ca. 2.100,0 Tonnen Stahlbauarbeiten inkl. Fachwerkkonstruktion - 18 Stück Betonfertigteile und Halbfertigteile (Treppenläufe/Treppenanlagen)
+Lot title [DEU]: Rohbau- und Stahlbauarbeiten
+
+Lot description [DEU]:
+- Grundstücksgröße ca. 1.488,75m² - Nutzfläche ca. 8.261,32 m² (nach DIN 277) - Gebäude mit 2 Untergeschossen und 6 Obergeschossen - ca. 27.700,0 m² Schalungsarbeiten - ca. 1.000,0 m² WU-Ortbeton - ca. 17.220,0 m² Normaler Ortbeton - ca. 2.200,0 m² Frischbetonverbundsystem - ca. 1.800,0 m² Wärmedämmarbeiten - ca. 2.100,0 Tonnen Stahlbauarbeiten inkl. Fachwerkkonstruktion - 18 Stück Betonfertigteile und Halbfertigteile (Treppenläufe/Treppenanlagen)

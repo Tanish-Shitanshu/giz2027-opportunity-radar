@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 5537-2026
+Notice type: can-standard
+Publication date: 2026-01-07+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbahndepots – TZH-BAII.2b - 411-01: Erweiterter Rohbau
+Notice title [ENG]: Germany – Tramway depot construction work – TZH-BAII.2b - 411-01: Erweiterter Rohbau
+Procedure title [DEU]: TZH-BAII.2b - 411-01: Erweiterter Rohbau
+Buyer [DEU]: Leipziger Verkehrsbetriebe (LVB) GmbH, Bereich Einkauf und Logistik
+Winner [DEU]: BG Otto Heil GmbH & Co. KG und EUROVIA Verkehrsbau GmbH; c/o Otto Heil GmbH & Co. KG
+CPV: 45234127, 45200000, 45234116, 45232452, 45111240
+Place of performance (NUTS): DED51
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: fa15ae0f-6371-4662-be2f-b4040f87a883
+Official language: DEU
+
+Procedure description [DEU]:
+411-01: Erweiterter Rohbau
+Lot title [DEU]: TZH-BAII.2b - 411-01: Erweiterter Rohbau
+
+Lot description [DEU]:
+Der zweite zu realisierende Bauabschnitt am Standort Heiterblick (BA II.2b) umfasst mit den Modulen 2, 4 und 5 den Neubau der Betriebswerkstatt (BW), den Neubau des Hauptlagers (HL) innerhalb der Infrastrukturwerkstatt (IW), den Umbau des Sozialgebäudes (SO), die Komplettierung der zugehörigen Gleisinfrastruktur und Außenanlagen.  Die Vergabeeinheit 411-01 umfasst die wesentlichen Teilleistungen innerhalb der Betriebswerksstatt: - 3200 m² Gerüstbau (Fassadengerüst, 3KN/m², Höhe bis 10m) - 30000 m³ Erdarbeiten (Baugrube erstellen, Tiefe bis 6m, inkl. Wasserhaltung) - 1700 m² Verbauarbeiten (Berliner Verbau, teilweise rückverankert, Profillänge bis 11 m, 1 Gleisquerung) - 1800 m³ Baugrubenrückverfüllung (Flüssigboden, Verlegung diverser Mediensysteme umlaufend um das Gebäude) - 3500 m² Baustraßen und Baufeldstabilisierung - 1000 m² Maurerarbeiten (Innenwände, KS 175) - 6800 m² Stahlbetonbodenplatte (Dicke 1,3m bis 1,8m, bewehrungsoptimierte Bauweise unter Verwendung genormter Sollrissfugenprofile, inkl. Verlegung von Medienleitungen innerhalb und unterhalb der Bodenplatte, Bauteilaktivierung in teilbereichen) - 3300 m² Ortbeton (Innen- und Außenwände) - 2500 m² Elementwände (Innen- und Außenwände) - 2500 m² Vollfertigteile (Innen- und Außenwände) - 1700 lfm Fertigteilstützen (Innen und Außen) - 5100 m² Element- bzw. Halbfertigteildecken - 2600 t Bewehrung - 5200 m² Holzdachkonstruktion (Brettschichtholzbinder (h=80cm) und -dachpfetten (h=36cm), Brettsperrholzdecke, Dachdurchführungen und Regenfallrohre) - 5200 m² extensives Gründach (Abdichtung, Wärmedämmung, Retensionsschicht, Seilsicherungssystem) - 86 St Lichtbänder und Flachdachkuppeln (Länge bis 5m, Breite bis 1,70m) - 500 t Stahlbauarbeiten (Stützen, Bühnen, Kranbahnen) - 600m Gleis aus Schienen auf Einzelstützpunkten und Stahleinzelstützen (einschließlich Befestigungssystemen, Fugenverguss, Gleisentwässerung) - Technische Bearbeitung (Werk- und Montageplanungen)

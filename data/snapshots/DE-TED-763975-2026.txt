@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 763975-2026
+Notice type: cn-standard
+Publication date: 2026-11-04+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – JPHS_2101_Erweiterung Schulgebäude-3.013
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – JPHS_2101_Erweiterung Schulgebäude-3.013
+Procedure title [DEU]: JPHS_2101_Erweiterung Schulgebäude-3.013
+Buyer [DEU]: Landkreis Tuttlingen
+CPV: 45111000
+Place of performance (NUTS): DE137
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-09+01:00
+Procedure identifier: 018a5cab-4324-415c-9d5c-89337d76cab3
+Official language: DEU
+
+Procedure description [DEU]:
+Kurze Beschreibung Erd- und Tiefbauarbeiten Aushub Fundamente 435,50 m3 Entwässerungsarbeiten und Kanalisation Außenkanalisation Erdaushub für Rohrgräben, versch. Tiefen 654,00 m3 Revisionsschacht mit geschlossenem Gerinne 6,00 St Fernwärmeleitung Wärmepumpe Fernwärmeleitung Heizung DN 80 660,00 m Abbrucharbeiten Abbruch Stahlbetonwand 24,00 m2 Abbruch Stahlbetonattika 108,00 m Korrosionsschutz Innen/Außen 320,00 m Mikropfahlgründung Mikropfahl herstellen, 90° / 45° 742,00 m Wände und Stützen Innenwände Stahlbeton 280,00 m2 Außenwand Stahlbeton 42,00 m2 Perimeterdämmung Außenwand 320,00 m2 Bewehrung, Stahlteile, Einbauteile Bewehrungsanschluss 6.240,00 St Betonstabstahl 23.500,00 kg Einbauteile in Ortbeton 550,00 St
+Lot title [DEU]: JPHS_2101_Erweiterung Schulgebäude-3.013
+
+Lot description [DEU]:
+Siehe Kurze Beschreibung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 132152-2026
+Notice type: cn-standard
+Publication date: 2026-02-25+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten - rit
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten - rit
+Procedure title [DEU]: Baumeisterarbeiten - rit
+Buyer [DEU]: Münchner Wohnen GmbH
+CPV: 45000000, 45223220, 45262311, 45262520, 45262522
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-27+01:00
+Procedure identifier: 69d101c9-ddc6-4ac7-9a0e-73e04dca6850
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeisterarbeiten für den Neubau an der Mars- und Klarastraße
+Lot title [DEU]: Baumeisterarbeiten - rit
+
+Lot description [DEU]:
+Baumeisterarbeiten für den Neubau an der Mars- und Klarastraße Erläuterung: In München, Stadtteil Neuhausen entsteht zwischen der Marsstraße 76 und der Klarastraße 11 der Neubau von 3 Wohngebäuden mit Tiefgarage. Die 3 Wohngebäude werden in Geschoßbauweise errichtet und schließen jeweils an die benachbarte Blockrandbebauung an der Mars- und Klarastraße an. Der Rohbau wird in Stahlbeton sowie Porenbeton- Mauerwerk errichtet. Wohnungstrennwände, Stützen, Deckenplatten und Außenwände in den erdberührenden Bereichen werden in Stahlbeton ausgeführt, Außenwände ab dem 1.OG werden mit Porenbetonsteinen errichtet. Das Erstellen der Baugrube und die Bohrpfahlgründung wird vor Baubeginn durch eine Erdbaufirma ausgeführt. Der Aushub für die Bodenplatten und Fundamente ist vom Auftragnehmer Rohbau zu erstellen. Vorbereitende Maßnahmen Baustelleneinrichtung 1 psch. Kran, Ausleger mind. 45 m 2 St. Container-Schutztunnel für Fußgänger 24 m Gerüstbauarbeiten 3.670 m2 Erdarbeiten Aushub für Fundamentvertiefungen/Baugrube herstellen 1.760 m³ Kies liefern u. einbauen in Teilbereichen 1.200 m³ Betonarbeiten Sauberkeitsschicht C16/20, d=10 cm 1.200 m2 Ortbeton Fundamente und Bodenplatte, UG/TG 770 m³ Ortbeton Wände UG bis 4.OG 1.090 m³ Ortbeton Decke über UG bis 4.OG 1.620 m³ Stützen, Wandpfeiler, Unterzüge 174 m³ Balkone und Vordächer als Fertigteile 57 St. Treppenlauf als Fertigteil 36 St. Betonstahlmatte B500A+Beton Stabstahl B500A 550 t Wärmedämmung außen und Abdichtungsarbeiten Perimeterdämmung, WLG 040, d=100 mm 105 m2 Kerndämmung, WLS 040, d= 50 – 120 mm 1.120 m2 Bitumendickbeschichtung 350 m2 Beschichtung OS 5b 450 m2 Innendämmung Wände und Decken Holzwolle-Mehrschicht Dämmplatte d=10 cm 825 m2 Holzwolle-Mehrschicht Dämmplatte d=6 cm 55 m2 Mauerwerksarbeiten Außenwände: Porenbeton-Planstein, 17,5 – 40 cm 2.330 m2 Innenwände: Kalksandstein, 11,5 cm 295 m2 Rollladenkästen Rollladenkästen 161 St. Der Beginn der Ausführung erfolgt zwischen dem 08.06.26 und dem 03.08.26. Der genaue Ausführungsbeginn (Gesamtausführungsbeginn) wird dem Auftragnehmer durch den Auftraggeber in Textform mitgeteilt, wobei zwischen dem Zugang dieser Mitteilung und dem mitgeteilten Ausführungsbeginn mindestens zwölf Werktage liegen. Der Auftragnehmer hat den Beginn der Ausführung dem Auftraggeber schriftlich im Voraus anzuzeigen.

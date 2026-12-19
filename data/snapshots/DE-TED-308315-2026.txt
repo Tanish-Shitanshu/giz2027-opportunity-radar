@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 308315-2026
+Notice type: can-standard
+Publication date: 2026-05-05+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – LB016 Holzbauarbeiten I Walter-Erbe-Realschule Tübingen
+Notice title [ENG]: Germany – Woodwork – LB016 Holzbauarbeiten I Walter-Erbe-Realschule Tübingen
+Procedure title [DEU]: LB016 Holzbauarbeiten I Walter-Erbe-Realschule Tübingen
+Buyer [DEU]: Universitätsstadt Tübingen - Zentrale Vergabestelle
+Winner [DEU]: Staiger & Schneider GmbH&Co.KG
+CPV: 45422100, 45421000, 45422000
+Place of performance (NUTS): DE142
+Procedure type: open
+Contract nature: works
+Total value: 431984.72 EUR
+Result value: 431984.72 EUR
+Procedure identifier: 4808e581-8673-4116-bb98-8776c6eeed05
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmer- und Holzbauarbeiten
+Lot title [DEU]: LB016 Holzbauarbeiten I Walter-Erbe-Realschule Tübingen
+
+Lot description [DEU]:
+" Baustelleneinrichtung 1 psch. Einrichten der Baustelle 1 psch. Baufristenplan 1 psch. Erstellen Detailstatik. Liefern von Bauholz ca. 2,50 m3 Bauholz Fichte/ Tanne C24, ca. 1,00 m3 KVH Fichte/ Tanne C24 , ca. 9,00 m3 BSH Fichte/ Tanne. Abbinden, Aufstellen/ Verlegen diverse Holzbauteile mit unterschiedlichen Abmessungen. Wandelemente ca. 300lfm Untermörtelung Schwellen ca. 200m2 Außenwand nichttragend aus Holzrahmenbau F30 ca. 200m2 Außenwände aus Holzrahmenbaukonstruktion F30 ca. 520 m2 Innenwände taus Holzrahmenbaukonstruktion F30 Zulagen Aussparungen Zulagen Türöffnungen. Dach/ Deckenelemente ca. 710 m2 BSH-Massivholzdecke d=22cm Zulagen Deckendurchbrüche ca. 60 m2 Holzbalkendecke Zulagen Aussparungen. Verbindungs- und Befestigungsmittel diverse Holzschrauben, Bolzanker, Winkelverbinder, Balkenträger, Zuganker, Scherplatten, Zugplatten. Profilstahl und Einbauteile diverse Stahlplatte, Lastplatten, Auswechselungen, Haltewinkel. Schalungen, Lattungen und Verkleidungen und diverse Wärmedämmungen Abdichtungen und Dachentwässerungen ca. 750 m2 Behelfsabdichtung als Dampfsperrbahn prov. Dachabläufe und Regenfallrohre "

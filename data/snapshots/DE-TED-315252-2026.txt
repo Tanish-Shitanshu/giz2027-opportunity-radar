@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 315252-2026
+Notice type: cn-standard
+Publication date: 2026-05-07+02:00
+Notice title [DEU]: Deutschland – Bau von Feuerwachen – VG - Neubau FwGH Salmtal - Erd-, Mauer-, Beton- und Stahlbetonarbeiten
+Notice title [ENG]: Germany – Fire station construction work – VG - Neubau FwGH Salmtal - Erd-, Mauer-, Beton- und Stahlbetonarbeiten
+Procedure title [DEU]: VG - Neubau FwGH Salmtal - Erd-, Mauer-, Beton- und Stahlbetonarbeiten
+Buyer [DEU]: Verbandsgemeinde Wittlich-Land
+CPV: 45216121
+Place of performance (NUTS): DEB22
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: 23252cdc-a23d-46f5-909a-5659cb541d61
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Mauer-, Beton- und Stahlbetonarbeiten
+Lot title [DEU]: VG - Neubau FwGH Salmtal - Erd-, Mauer-, Beton- und Stahlbetonarbeiten
+
+Lot description [DEU]:
+ca. 270,00 lfdm Rohrleitungen ca. 1.485,00 m² Betonfußböden ca. 23,00 m³ Stahlbetonstützen ca. 265,00 m² Stützenschalung ca. 29,00m³ Stahlbeton Unterzüge/Abfangungen ca. 225,00 m² Schalung Unterzüge/Abfanungen ca. 290,00 m² Stahlbetondecke ca. 112,00 m² Massivwände ca. 4,4 to Betonstabstahl a. 45,00 to Baustahlgewebematten ca. 1.060,00 m² Mauerwerk

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 734300-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Fundamentierungsarbeiten – Klimawandelgerechte Transformation des DDR-Typenhauses Körnerstraße 9-10 in 99099 Erfurt. Los 06_Spezialtiefbau / Großbohrpfähle
+Notice title [ENG]: Germany – Foundation work – Klimawandelgerechte Transformation des DDR-Typenhauses Körnerstraße 9-10 in 99099 Erfurt. Los 06_Spezialtiefbau / Großbohrpfähle
+Procedure title [DEU]: Klimawandelgerechte Transformation des DDR-Typenhauses Körnerstraße 9-10 in 99099 Erfurt. Los 06_Spezialtiefbau / Großbohrpfähle
+Buyer [DEU]: KoWo - Kommunale Wohnungsgesellschaft mbH Erfurt
+CPV: 45262210, 45000000, 45200000
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-20+01:00
+Procedure identifier: 0e71ea97-a524-4e9d-90fd-b070c631b0e2
+Official language: DEU
+
+Procedure description [DEU]:
+Allgemeine Angaben zur Baustelle: Die 11-geschossige Wohnscheibe Körnerstraße 9-10 ist Bestandteil des Modellvorhabens zur Weiterentwicklung der Städebauförderung Erfurt Südost. Die Wohnscheibe liegt in exponierter Lage am Kammweg und ist dadurch im Stadtbild weithin sichtbar. Die Großwohnsiedlung Herrenberg ist in den 1970er Jahren entstanden, das Objekt Körnerstraße wurde Anfang der 1980er Jahre errichtet. Durch die Herstellung einer Gebäudefuge zwischen der Körnerstraße 9 und 10 wird die massive Wirkung des Gebäudes aufgelöst. Der Haupteingang des Gebäudes erfolgt über einen dreigeschossigen Neubau innerhalb der Gebäudefuge. Die Erschließung der sanierten Wohnungen erfolgt über vorgesetzte Laubengänge. Die Körnerstraße 10 erhält einen Anbau für Tagespflegeeinrichtungen und Seniorenresidenz. Der Auftrag umfasst die prüffähige Werkstatt- und Montageplanung auf Grundlage der bauseitigen Tragwerksplanung sowie die Herstellung bewehrter Ortbeton-Großbohrpfähle im verrohrten Kelly-Verfahren. Eingeschlossen sind Baustelleneinrichtung, Vermessung, erforderliche Erdarbeiten zur Herstellung und Wiederherrichtung der Arbeitsflächen und Baustraßen sowie Abtransport und fachgerechte Entsorgung des Bohrguts. Hinzu kommen die Kampfmitteluntersuchung der Bohrpfahlstandorte einschließlich Freigabedokumentation sowie die Lieferung und Integration von Geothermie-Spiralkollektoren in die Pfähle, einschließlich Druckprüfung und dokumentierter Übergabe an das Folgegewerk. Zum Leistungsumfang gehören ferner Beweissicherung, Betonüberwachung, Pfahlintegritätsprüfungen sowie die vollständigen Dokumentations-, Prüf-, Entsorgungs- und Revisionsnachweise. Die Ausführung erfolgt unter beengten Platzverhältnissen und in Abstimmung mit den parallel tätigen Gewerken sowie dem vorgegebenen Bauablauf. Einzelheiten zu Art und Umfang der Leistungen sowie den technischen Anforderungen ergeben sich aus dem Leistungsverzeichnis „24-241 L06 Spezialtiefbau / Großbohrpfähle“ einschließlich der zugehörigen Anlagen.
+Lot title [DEU]: Spezialtiefbau / Großbohrpfähle
+
+Lot description [DEU]:
+Grobmengen: Baustelleneinrichtung inkl. Herstellen Bohraufstellebene 1 pauschal Beweissicherung in allen benutzten Bereichen 1 pauschal Kampfmitteluntersuchung in allen Bohrbereichen 1 pauschal Bohrgutbeseitigung = BM-F3 u BG-F3 nach EBV / 170504 90 m³ Bohrgutbeseitigung > BM-F3 u BG-F3 nach EBV / 170504 114 m³ Bohrgutbeseitigung Z0 / DK 0 / 170504 86 m³ Bohrgutbeseitigung bis Z1.2 / DK 1 / 170504 200 m³ Bohrgutbeseitigung bis Z2 / DK 1 / 170504 95 m³ Ortbeton-Bohrpfahl DN 600 / Länge 5 m 14 Stück Ortbeton-Bohrpfahl DN 600 / Länge 6 m 3 Stück Ortbeton-Bohrpfahl DN 600 / Länge 7 m 11 Stück Ortbeton-Bohrpfahl DN 600 / Länge 8 m 22 Stück Ortbeton-Bohrpfahl DN 600 / Länge 10 m 26 Stück Ortbeton-Bohrpfahl DN 600 / Länge 11 m 14 Stück Ortbeton-Bohrpfahl DN 600 / Länge 12,5 m 31 Stück Ortbeton-Bohrpfahl DN 600 / Länge 13,5 m 21 Stück Ortbeton-Bohrpfahl DN 600 / Länge 15,5 m 5 Stück Ortbeton-Bohrpfahl DN 600 / Länge 16,5 m 23 Stück Ortbeton-Bohrpfahl DN 600 / Länge 20 m 4 Stück Ortbeton-Bohrpfahl DN 600 / Länge 23,5 m 2 Stück Ortbeton-Bohrpfahl DN 600 / Länge 30 m 2 Stück Mehrpreis je 1 m Mehrlänge 50 m Zulage Leerbohrungen 250 m Zulage Pfahlbewehrung 50.000 kg Low – Strain Integritätsprüfungen 56 Stück Spiralkollektor d=25 für Bohrpfahl 15 m 112 Stück Spiralkollektor d=25 für Bohrpfahl 30 m 10 Stück Druckprüfung 122 Stück

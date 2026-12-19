@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 836244-2026
+Notice type: cn-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Schloss Neu-Augustusburg Weißenfels - Durchführung der denkmalgerechten Sanierung südlicher Westflügel und Südflügel, sowie der Außenanlagen - Los 310.2 Rohbau Bauphase 4.1 Bauabschnitte A bis B
+Notice title [ENG]: Germany – Structural shell work – Schloss Neu-Augustusburg Weißenfels - Durchführung der denkmalgerechten Sanierung südlicher Westflügel und Südflügel, sowie der Außenanlagen - Los 310.2 Rohbau Bauphase 4.1 Bauabschnitte A bis B
+Procedure title [DEU]: Schloss Neu-Augustusburg Weißenfels - Durchführung der denkmalgerechten Sanierung südlicher Westflügel und Südflügel, sowie der Außenanlagen - Los 310.2 Rohbau Bauphase 4.1 Bauabschnitte A bis B
+Buyer [DEU]: Stadt Weißenfels
+CPV: 45223220
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-13+01:00
+Procedure identifier: 0c9a16cd-6904-44a5-bb83-86c9490b5a8a
+Official language: DEU
+
+Procedure description [DEU]:
+Beim Schloss Neu-Augustusburg handelt es sich um einen 3-geschossigen, unterkellerten Mauerwerksbau aus Naturstein mit nicht ausgebautem Dachgeschoss. Die Decken über dem Keller- und Erdgeschoss sind Sandstein- Gewölbedecken, die Decken über dem 1. und 2. Obergeschoss sind Holzbalkendecken. Die Lastabtragung der Decken erfolgt über die Außenwände und die Mittelwand (im Kellergeschoss über massive Gewölbepfeiler). Die Erschließung des Gebäudes erfolgt bisher über das Haupttreppenhaus im Schnittpunkt zwischen Südflügel und Westflügel, sowie über eine historische Wendeltreppe. Aufgrund des baulichen Zustands sind der Südflügel und südl. Westflügel des Schlosses aktuell nicht nutzbar und mussten bereits bautechnisch ertüchtigt bzw. gesichert werden. In diesem Zusammenhang wurden bereits statische Ertüchtigungs- und Sicherungsmaßnahmen an der Bausubstanz durchgeführt. Zudem wurde der komplette Dachstuhl inklusive Dacheindeckung bereits erneuert. Unabhängig der bisher geleisteten Sanierungsmaßnahmen sind umfangreiche Instandsetzungsarbeiten aufgrund der zu verzeichnenden Schadensbilder in Decken, Gewölben, Wänden, Fundamenten und Dach zwingend erforderlich. Mit der Sanierung des Schlosses sind umfassende Sanierungsmaßnahmen der Fassade und der Innenräume, also auch wichtige statisch-konstruktive Ertüchtigungsmaßnahmen, verbunden. Ein weiteres primäres Ziel der Sanierung ist die Sicherstellung einer barrierefreien Nutzung.
+Lot title [DEU]: Schloss Neu-Augustusburg Weißenfels - Durchführung der denkmalgerechten Sanierung südlicher Westflügel und Südflügel, sowie der Außenanlagen - Los 310.2 Rohbau Bauphase 4.1 Bauabschnitte A bis B
+
+Lot description [DEU]:
+- ca. 150 cbm Rückbau Natursteinmauerwerk Wände - ca. 110 cbm Abbruch + Entsorgung Mauerwerk aus Mauerziegel - ca. 250 qm Holzfachwerk Flurwände abbrechen + zur Wiederverwendung auf dem Schlossinnenhof lagern - ca. 830 qm Ausfachung Holzfachwerk Mauerziegel abbrechen + entsorgen - ca. 700 qm Holzbalkendecken abbrechen + entsorgen - ca. 190 qm Innenwand aus Mauerwerk HLzB SFK 6/12 in unterschiedlichen Stärken herstellen - ca. 112 cbm Vormauerung Nischen Hlz SFK12 - ca. 60 qm Schachtwand Ortbeton für Aufzug 2.OG herstellen - ca. 90 qm Innenwand Ortbeton herstellen - ca. 55 qm Deckenplatte Ortbeton Aufzug / seitlich Aufzug herstellen - ca. 52 m Stütze Ortbeton herstellen - ca. 110 qm Deckenplatte Ortbeton herstellen - ca. 47 cbm Balken Ortbeton herstellen - ca. 22,0 cbm Unterzug Ortbeton herstellen - ca. 5 qm Treppenpodestplatte Ortbeton für Decke über UG bzw. herstellen - ca. 5 qm Treppenlauf herstellen Ortbeton UG-1.OG herstellen - ca. 30,5 to Betonstab- und Mattenstahl für Deckenplatten, Wände, Treppenläufe, Podeste, Unterzüge, Balken - ca. 935 qm neue Ziegeldecken herstellen

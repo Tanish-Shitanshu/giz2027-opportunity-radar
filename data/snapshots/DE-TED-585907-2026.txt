@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 585907-2026
+Notice type: cn-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau d. Bauwerks Hauptstraße Los 1
+Notice title [ENG]: Germany – Construction work – Neubau d. Bauwerks Hauptstraße Los 1
+Procedure title [DEU]: Neubau d. Bauwerks Hauptstraße Los 1
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA14
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-02+02:00
+Procedure identifier: 005ef7a7-d6f7-4f1d-a683-b9f17a9169a6
+Official language: DEU
+
+Procedure description [DEU]:
+Als vorgezogene Maßnahme zum Ausbau der Tank- und Rastanlage Geismühle an der BAB 57 wird das Brückenbauwerk "Hauptstraße" durch einen Ersatzneubau ersetzt. Die Herstellung des Ersatzneubaus ist Gegenstand dieses Vertrages. Nach Fertigstellung des neuen Bauwerks verbleibt das Bestandsbauwerk zunächst weiterhin in Nutzung. Erst im Zuge der späteren Ausbauarbeiten der T+R Geismühle wird das Bestandsbauwerk zurückgebaut. Anschließend wird der Verkehr auf den zuvor errichteten Ersatzneubau umgelegt und dieser dauerhaft in Betrieb genommen.
+Lot title [DEU]: Neubau d. Bauwerks Hauptstraße Los 1
+
+Lot description [DEU]:
+Die im ausgeschriebenen Arbeiten enthalten folgende Hauptleistungen: Straßenbau: ca. 295 m2 Asphalttragschicht aus AC 32 T S ca. 295 m2 Asphaltbinderschicht aus SMA 22 B S ca. 295 m2 Asphaltdeckschicht aus MA 5 S ca. 295 m2 Asphaltdeckschicht aus PA 8 Bauwerk Bewehrten Beton herstellen Betonstahl einbauen Spannstahl einbauen Schalung für Bauwerk herstellen Asphalt-Schutzschicht auf Bauwerk herstellen Stahlgeländer herstellen

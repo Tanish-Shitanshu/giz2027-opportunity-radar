@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 140122-2026
+Notice type: cn-standard
+Publication date: 2026-02-27+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen – Innentüren / Regionalbad Anbau
+Notice title [ENG]: Germany – Installation of doors – Innentüren / Regionalbad Anbau
+Procedure title [DEU]: Innentüren / Regionalbad Anbau
+Buyer [DEU]: Zweckverband Regionalbad Bingen-Ingelheim
+CPV: 45421131, 44221210, 44221230, 44521110, 44221200
+Place of performance (NUTS): DEB3J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-31+02:00
+Procedure identifier: 1c0ebf86-99bb-4232-9e51-49a0f33b022d
+Official language: DEU
+
+Procedure description [DEU]:
+Lieferung und Montage von insgesamt 10 Innentüren im Erdgeschoss. Es kommen sowohl Drehtüren als auch Schiebetüren zur Ausführung. Alle Türen werden in einer Umfassungszarge aus Aluminium eingebaut. Alle entsprechenden Wände bestehen aus Stahlbeton. Eine der Glastüren muss als Ganzglas-Rahmentür mit Rauchschutzanforderungen ausgeführt werden.
+Lot title [DEU]: Innentüren / Regionalbad Anbau
+
+Lot description [DEU]:
+Hauptmassen aus den Ausschreibungsunterlagen Ganzglas-Drehtür mit Aluminium-Umfassungszarge 1-fach gefälzt: 3 Stück Vollkunststoff-Drehtür mit Aluminium-Umfassungszarge 1-fach gefälzt: 1 Stück Vollkunststoff-Schiebetür mit Aluminium-Umfassungszarge ohne Falz: 5 Stück Ganzglas-Rahmentür mit Rauchschutzanforderungen: 1 Stück

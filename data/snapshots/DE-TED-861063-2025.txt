@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 861063-2025
+Notice type: can-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Gesamtsanierung Stadthalle Görlitz | Los 6.3 - Bauhauptleistungen Bestandsgebäude | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Notice title [ENG]: Germany – Building construction work – Gesamtsanierung Stadthalle Görlitz | Los 6.3 - Bauhauptleistungen Bestandsgebäude | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Procedure title [DEU]: Gesamtsanierung Stadthalle Görlitz | Los 6.3 - Bauhauptleistungen Bestandsgebäude | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Buyer [DEU]: Stadtverwaltung Görlitz
+Winner [DEU]: HFS Hoch-und Tiefbau GmbH
+CPV: 45210000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Total value: 1174931 EUR
+Result value: 1174931 EUR
+Procedure identifier: 01997a4a-deac-44d6-9499-c954ccc18f5f
+Official language: DEU
+
+Procedure description [DEU]:
+Gesamtsanierung Stadthalle Görlitz | Los 6.3 - Bauhauptleistungen Bestandsgebäude | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU
+Lot title [DEU]: Gesamtsanierung Stadthalle | Los 6.3 - Bauhauptleistungen Bestandsgebäude
+
+Lot description [DEU]:
+1 psch - Baustelleneinrichtung; 150 m – Absturzsicherung; 50 m² - Abdeckung Deckenöffnungen; 95 h – Schneeberäumung im Baustellenbereich; 80 h – Grasmahd; 200 m² - Staubdichtes Schützen von Einbauteilen und Einrichtungsgegenständen; 135 m² - Schutzabdeckung Tür-, Tor- und Fensteröffnungen; 100 m³ - Erdaushub; 1.350 m² - Gründungsplanum für Bodenplatte; 100 m³ - Entsorgung Boden, DepV DK III; 238 m – Abwasserkanal PVC-U; 234 Stck – Böge, Übergangs- und Reduzierstücke, Abzweige, Muffen; 238 m – Dichtheitsprüfung; 238 m – Rohrmakierung; 35 Stck – Einmessen und Justieren der Grundleitungsanschlüsse; 1 Stck – Übergabedokumentation; 2 Stck – Rückstaupumpanlage; 6 Stck – Verlängerungsstück DN 400; 5 Stck – Finor/Bodenablauf, Grundkörper DN 100; 6 Stck - Kernbohrungen für Grundleitungen; 200 m² - Abbruch Stahlbetonhohldielen; 24,35 m – Stahlträger in Decken ausbauen, L bis 7,0 m; 5,5 m³ - Betonschacht aus Stahlbeton ausbauen und verfüllen; 4 Stck – Stahlträgerunterkonstruktion, HEB 180 für Umbau Treppen; 2 Stck – Temporäre Sicherung Treppenstufen; 4 Stck – HEB 140, Stahlunterkonstruktion zur Sicherung Treppe; 5,80 m – Stahlunterzug HEB 200; 16 m³ - Innenwände Ziegel abbrechen, d bis 40 cm; 4,25 m³ - Innenwände Ziegel abbrechen, d bis 30 cm; 8 m² - Podeste StB, C25/30, mit Schalung; 2 Stck – Massivtreppe, 20 Steigungen mit Zwischenpodest und Antritt, abbrechen; 22 m² - Treppen StB, C 25/30, d = 20 cm, mit Schalung; 4 Stck – Stahlunterzug, 2x I 120 mm, ausbauen; 168,45 m³ - Wand- und Türöffnungen herstellen, d = 15 – 75 cm; 489 Stck – Kernbohrungen in Mauerwerk, d =24 bis 95 cm, Durchm. 100 bis 400 mm; 23 Stck – Stahlunterzug, HEA 100 bis 180, L 0,80 bis 2,51 m; 146 Stck – Betonsturz, d 15 bis 95 cm, Einzellänge 0,99 bis 2,59 m; 22 Stck – Ziegel-Flachsturz für IW; 129 Stck – KS-Flachsturz, d = 11,5 bis 24 cm, LW 0,885 bis 1,76 m; 7,75 m³ - Beimauerwerk herstellen; 106,5 m – Türanschlag aufmauern, d 11,5 bis 24 cm; 180 m - Türleibung aufmauern, d = 30 bis 95 cm; 75,5 m³ - Wand- und Türöffnungen vermauern; 9,9 m³ - Mauerwerk für Ausmauerungen und Kleinflächen; 276,5 m² - Innenwände, KS-Mauerwerk, d = 11,5 cm; 277m² - Innenwände, KS-Mauerwerk, d = 17,5 cm; 565 m² - Innenwände, KS-Mauerwerk, d = 24 cm; 285 m – Mauersperrbahn in Wand, einlagig; 34 Stck – Deckenauflagertasche in Ziegelmauerwerk, 50 x 20 x 25 cm; 314 m – Deckenauflager in Ziegelmauerwerk, b bis 20 cm; 593 m – Schlitze herstellen/vermauern; 130 Stck – Einbauteile aus Eisen entfernen, bis 0,1 m²; 85 m – Sanitärleitungen, PVC/Stahl, demontieren; 60 m – Abwasserleitungen, PVC/Guss, demontieren; 1 Stck – Ortbetonsturz, d = 96 cm, LB 2,80 m, C 20/25; 1 Stck – Ortbetonsturz, d = 40 cm, LB 2,20 m, C 20/25; 8 Stck – Rückbau Deckensegmente/Einzelfertigteile aus Leichtbeton, 1,85 x 1,40 x 0,10 m; 34 Stck – Kernbohrungen, Decke, D 100 bis 150 mm; 13 m³ - Aufmauerung Attika; 1.425 m² - Sauberkeitsschicht, C 12/15, d = 5 cm; 1.395 m² - Bodenplatte, C 25/30, WU, XC2/WF, d = 25 – 30 cm; 30 m² - Unterbeton, 15 cm stark, C 20/25; 125 m² - Ausgleichsbeton, C 16/20, mit Gefälle; 150 m² - Ausgleichsbeton, C 16/20, d = 10 cm; 70 m² - Betondecke StB, C 25/30, d = 22 cm; 85 Stck – Deckenaussparung; 280 m² - Deckenabschnitt, StB, C 25/30, d = 16 - 25 cm; 25 m² - Betondecke StB, C 25/30, d = 20 cm; 212 Stck – Kernbohrugen, Decke, d 18 bis 25 cm, Durchm. 100 bis 400 mm; 6 Stck – Türportalrahmen aus StB, LÖ bis 5,5 m²; 22 Stck – Hochhängung/Traverse U100; 120 Stck – Gewindestangen, Edelstahl; 500 kg – Kleineisenteile; 29,5 t – Betonstabstahl; 20 t - Betonstahlmatten

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 80480-2026
+Notice type: cn-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Amt Stralendorf - Neubau Erweiterungsbau II gymnasiales Schulzentrum in 19073 Stralendorf - Los 2 erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Amt Stralendorf - Neubau Erweiterungsbau II gymnasiales Schulzentrum in 19073 Stralendorf - Los 2 erweiterter Rohbau
+Procedure title [DEU]: Amt Stralendorf - Neubau Erweiterungsbau II gymnasiales Schulzentrum in 19073 Stralendorf - Los 2 erweiterter Rohbau
+Buyer [DEU]: Amt Stralendorf - Der Amtsvorsteher
+CPV: 45223220
+Place of performance (NUTS): DE80O
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-06+01:00
+Procedure identifier: 1aedf09f-9ab4-4f1e-b5bb-57d3b10f5793
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Erweiterungsbau II gymnasiales Schulzentrum in 19073 Stralendorf - Los 2 erweiterter Rohbau
+Lot title [DEU]: Amt Stralendorf - Neubau Erweiterungsbau II gymnasiales Schulzentrum in 19073 Stralendorf - Los 2 erweiterter Rohbau
+
+Lot description [DEU]:
+ca. 2.490 m2 Baugrube ausheben und Grobplanum herstellen ca. 584 m2 Sohlplatte d= 50 cm C 35/45 ca. 549 m2 Sohlplatte d= 50 cm C 25/30 ca. 215 m Kalksandstein liefern und einbauen ca. 948 m2 Kalksandstein-Hintermauerwerk liefern und herstellen ca. 165m KSU Schale - 240 mm ca. 1.580 m2 Kalksandstein-Mauerwerk d= 24,0 cm ca. 1.669 m2 Verblendschalenmauerwerk 20 cm ca. 1.521 m2 Kerndämmung ohne Luftschicht ca. 362 m2 Stahlbeton-Wände ca. 2.675 m2 Stahlbetondecke ca. 985 m2 Abdichtung Stahlbetonsohle EG ca. 2.644 m2 Fassadengerüst

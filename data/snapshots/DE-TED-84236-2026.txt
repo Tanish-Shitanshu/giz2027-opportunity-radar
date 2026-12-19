@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 84236-2026
+Notice type: can-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – EMG-2025 - Fensterarbeiten Metall - ExPost 2.0
+Notice title [ENG]: Germany – Metalworking – EMG-2025 - Fensterarbeiten Metall - ExPost 2.0
+Procedure title [DEU]: EMG-2025 - Fensterarbeiten Metall - ExPost 2.0
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+Winner [DEU]: Gassert GmbH
+CPV: 45262670, 44221100
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 137943.08 EUR
+Result value: 137943.08 EUR
+Procedure identifier: 9004d922-29b3-4ff2-82b7-896004605284
+Official language: DEU
+
+Procedure description [DEU]:
+Der Main-Taunus-Kreis beabsichtigt einen Neubau als Mensa- und Betreuungseinrichtung der Marxheimer Grundschule zu errichten. Der gesamte Neubau orientiert sich an den vormaligen Bestandshöhen und Kubaturen und fügt sich in den Dorf-Charakter, der umliegenden historischen Umgebung der Marxheimer Altstadt ein. Die vier neuen Satteldachgebäude werden mit einem eingeschossigen Flachdachgebäude als Erdgeschoss und mit einem Untergeschoss und Tiefhöfen miteinander verbunden. Der Neubau wird in Hybridbauweise aus Massiv- und Holzbauteilen erstellt. Gebäudeklasse: 3 (Sonderbau). Geschosse: 1,5 Vollgeschosse, unterkellert. Bauweise: Stahlbeton, KS-Mauerwerk und Holzrahmenbau. Abmessung B x L x H: 25,36 m x 35,74 m x 9,12 m (Firsthöhe).
+Lot title [DEU]: EMG-2025 - Fensterarbeiten Metall - ExPost 2.0
+
+Lot description [DEU]:
+Die geplanten Baumaßnahmen für das Gewerk Außentüren Stahl, VHF Metall werden in einem Zug ausgeführt. Im Einzelnen sind folgende Arbeiten zu verrichten: - Stahl Türen ca. 40 m² - VHF Alufassade ca. 22 m²

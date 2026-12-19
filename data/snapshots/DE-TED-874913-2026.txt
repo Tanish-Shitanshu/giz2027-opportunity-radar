@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 874913-2026
+Notice type: can-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Los 19 Innenputz REG HET
+Notice title [ENG]: Germany – Plastering work – Los 19 Innenputz REG HET
+Procedure title [DEU]: Los 19 Innenputz REG HET
+Buyer [DEU]: Landkreis Mansfeld-Südharz
+Winner [DEU]: KNR Baugesellschaft mbH
+CPV: 45410000
+Place of performance (NUTS): DEE0A
+Procedure type: open
+Contract nature: works
+Procedure identifier: d6df0eaa-bcd6-4815-a95f-b2ac648819a6
+Official language: DEU
+
+Procedure description [DEU]:
+Los 19 Innenputzarbeiten
+Lot title [DEU]: Los 19 Innenputz REG HET
+
+Lot description [DEU]:
+Angaben zur Baustelle Die Baustelle befindet sich am südlichen Ortsrand der Stadt Sangerhausen, in südlicher Richtung angrenzend an ein paar Gewerbeeinheiten. In westlicher und nordöstlicher Richtung grenzen Wohngebiete, in nordwestlicher Richtung grenzen Kinder- bzw. Schuleinrichtungen an die Baustelle an. Die Zufahrt zur Baustelle erfolgt über die Wilhelm-Koenen-Straße und wird ab dem Baufeld mittels einer geschotterten Baustraße realisiert. Neubau Inmitten dreier Plattenbauten entsteht ein Neubau in L-Form. Das Gebäude ist ein nicht unterkellerter, teilweise zweigeschossiger Bau, mit Flachdächern und einem Technikgeschoss/ Staffelgeschoss. Die Außenabmessungen betragen ca. 55 x 60 x 8 bzw. 11 m. Der nördliche Teil des Gebäudes, welcher zukünftig eine Rettungswache beherbergen soll, besteht aus einer Fahrzeughalle, mit 6 Einfahrtstoren für Rettungsfahrzeuge und einem angegliederten Sozial- und Verwaltungstrakt. Der westliche Teil des Gebäude beinhaltet die Beherbergung eines medizinischen Versorgungszentrums. Grobmengen: Gründungsarbeiten 70 m³ Auffüllung 2.630 m² Geotextil 2.090 m² Gründungssohle verbessern 6.280 t Kies liefern, verteilen 240 m³ Boden gelagert, einbauen 315 m Grundleitungen 430 m² Schalung 110 m³ Streifenfundament 540 m² Abdichtung Streifenfundament 610 m² Perimeterdämmung Streifenfundament 2.130 m² Sauberkeitsschicht 710 m³ Bodenplatte 400 m² Wärmedämmung 575 m² Perimeterdämmung unter Bodenplatte Beton- und Stahlbetonarbeiten 905 m Deckenrandschalung 3.175 m² El. Deckenplatten Halbfertigteil 885 m³ Ortbeton/ Aufbeton 400 m² Spannbetondecke 700 m² Schalung Unterzüge/ Stützen 485 m Stahlbeton Unterzüge/ Stützen 2 St Treppenanlagen aus Stahlbeton 1 St Aufzugschacht aus Stahlbeton 70 t Mattenstahl 85 t Stabstahl 50 m Iso-Körbe Maurerarbeiten 1.210 m Horizontalsperre 1.545 m² KS-Mauerwerk Außen 353 m³ Gebäudetrennfuge Miwo 1.400 m Gleitlager 400 m KS-U Schale 2.160 m² KS-Mauerwerk Innen

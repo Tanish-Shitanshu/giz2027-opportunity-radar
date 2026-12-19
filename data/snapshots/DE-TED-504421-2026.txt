@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 504421-2026
+Notice type: can-standard
+Publication date: 2026-07-21+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau Kreiskrankenhaus Alsfeld, Rohbauarbeiten, KKA
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau Kreiskrankenhaus Alsfeld, Rohbauarbeiten, KKA
+Procedure title [DEU]: Neubau Kreiskrankenhaus Alsfeld, Rohbauarbeiten, KKA
+Buyer [DEU]: Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH
+Winner [DEU]: Jöst Bauunternehmen GmbH
+CPV: 45215100, 45223220
+Place of performance (NUTS): DE725
+Procedure type: open
+Contract nature: works
+Procedure identifier: b3dac0c1-b058-4b11-8fbe-7d76a0f8aae3
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Kreiskrankenhaus Alsfeld, Rohbauarbeiten, KKA
+Lot title [DEU]: Neubau Kreiskrankenhaus Alsfeld, Rohbauarbeiten, KKA
+
+Lot description [DEU]:
+Die nachfolgend beschriebene Baumaßnahme stellt einen Krankenhaus Neubau als Ersatzneubau für das im Bestand befindliche, perspektivisch abzubrechende Kreiskrankenhaus Alsfeld dar. Der geplante Neubau ist ein Krankenhaus der Grundversorgung. Der Neubaukörper stellt sich als viergeschossiger Quader dar, dessen Obergeschosse zum Erdgeschoss versetzt sind. Im Überhang befindet sich der Haupteingang. Die notwendigen Technikzentralen werden eingerückt als untergeordnete Bauteile auf der Dachfläche des Baukörpers angeordnet. Konstruktion Der Neubau Kreiskrankenhaus Alsfeld wird in konventioneller Bauweise als Stahlbeton Skelett mit Flachdecken und tragenden Stahlbetonstützen und aussteifenden Kernen (Treppenhäuser) hergestellt. Im Bereich der Wirtschaftshofs im UG sind Stahlverbundträger vorgesehen, um einen stützenfreien Raum für An- und Ablieferverkehre mit LKW zu erhalten. Die Gründung erfolgt als Flachgründung und mit Einzelfundamenten.

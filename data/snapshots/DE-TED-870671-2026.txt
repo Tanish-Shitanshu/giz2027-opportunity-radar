@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 870671-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – BMP Überbauerneuerung BW 29 und BW 30 A95
+Notice title [ENG]: Germany – Construction work for bridges – BMP Überbauerneuerung BW 29 und BW 30 A95
+Procedure title [DEU]: BMP Überbauerneuerung BW 29 und BW 30 A95
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südbayern
+CPV: 45221100, 45233100, 45221111, 45233110, 45233130
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: bdab6858-0928-4b1e-b754-9a8fcae60ec7
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung BW 29_Brücke A 95 über FW Kapellenweg und BW 30_Brücke A 95 über GVS Attenhausen-Bachhausen
+Lot title [DEU]: BMP Überbauerneuerung BW 29 und BW 30 A95
+
+Lot description [DEU]:
+Überbauerneuerungen Brücke BW 29 und BW 30 auf A95 Abbrucharbeiten Überbau Erneuerung Stahlbeton/Fertigteile Überbau

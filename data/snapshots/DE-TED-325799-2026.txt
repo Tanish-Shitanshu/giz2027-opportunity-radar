@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 325799-2026
+Notice type: cn-standard
+Publication date: 2026-05-12+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+Notice title [ENG]: Germany – Structural shell work – Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+Procedure title [DEU]: Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+Buyer [DEU]: Universitäts- und Hansestadt Greifswald, Der Oberbürgermeister
+CPV: 45223220
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-11+02:00
+Procedure identifier: cb6b0469-b3a9-42cb-b4c5-6a671b84d10e
+Official language: DEU
+
+Procedure description [DEU]:
+VE03-2 - Erweiterte Rohbauarbeiten Altbau
+Lot title [DEU]: Generalsanierung Theater Vorpommern - Spielstätte Greifswald / Instandsetzung und Erweiterung
+
+Lot description [DEU]:
+Wesentliche Leistungen: VE03-2 - Erweiterte Rohbauarbeiten Altbau - ca. 10 m3 Unterfangung Beton abbrechen - ca. 8 m 3 Einzelfundament Stahlbeton abbrechen - ca. 65 m2 Bodenplatte Stahlbeton abbrechen - ca. 35 m3 Decke Mauerziegel abbrechen - ca. 332 Stck Durchbrüche herstellen stemmen Mauerwerk - ca. 70 m3 Aushub im Außenbereich - Boden Graben lösen verfüllen verdichten - ca. 72 m3 Aushub im Gebäudeinnern - Boden lösen laden transportieren - ca. 110 m3 Arbeitsraum verfüllen verdichten - ca. 80 m2 Schalung Wände / Attika - ca. 115 m2 Schalung Decken - ca. 20 m3 Ortbeton Bodenplatte Stahlbeton - ca. 130 m2 Ortbeton Deckenplatten - ca. 190 m2 Mauerwerk Schachtwand KS - ca. 175 m2 Mauerwerk Innenwand KS - ca. 33 Stck Verschluss Wandöffnungen / Nischen - ca. 14 t Bewehrung Betonstabstahl - ca. 330 m Sturzträger Wandöffnungen - Doppel-T-Träger - ca. 310 m Weitspannträger für abgehängte Decken / Wände - ca. 200 m2 Abdichtungsarbeiten Wand- und Bodenfläche

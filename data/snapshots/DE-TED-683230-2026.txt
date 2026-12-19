@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 683230-2026
+Notice type: cn-standard
+Publication date: 2026-10-05+02:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – 7. Gesamtschule, Bockmühle - Baureifmachung/Bodensanierung
+Notice title [ENG]: Germany – Excavating and earthmoving work – 7. Gesamtschule, Bockmühle - Baureifmachung/Bodensanierung
+Procedure title [DEU]: 7. Gesamtschule, Bockmühle - Baureifmachung/Bodensanierung
+Buyer [DEU]: Stadt Wuppertal
+CPV: 45112000, 45112200, 45111100
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-13+02:00
+Procedure identifier: 41594818-04b4-4d94-971d-72ede61ad3c1
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch-, Aushub- und Entsorgungsarbeiten im Rahmen der Baureifmachung für den Neubau der 7. Gesamtschule
+Lot title [DEU]: 7. Gesamtschule, Bockmühle - Bodensanierung
+
+Lot description [DEU]:
+- Baustelleneinrichtung - Baubegleitende Kampfmittelberäumung Baufeld und Kampfmittelfreimessung - Erschütterungsmonitoring für Tiefenabbruch-, Rückbau- und Erdarbeiten - Stelcon-Platten abbrechen und entsorgen – ca. 750m² - Betonsteinpflaster abbrechen und entsorgen- ca. 1.750 m² - Betonplatten abbrechen und entsorgen – ca. 6.250 m² - Asphalt abbrechen und entsorgen – ca. 500 m² - Aushub von Auffüllungen (Schlacke, Bauschutt, Boden etc.) und Entsorgung – ca. 12.500 m³ - Bodenaushub Schluff (BM-0*) und Entsorgung – ca. 3.500 m³ - Altbebauung (Fundamente und sonstige Einbauten aus Beton, Stahlbeton, Ziegelmauerwerk etc.) abbrechen und entsorgen – ca. 1.800 m³ - Rückbau Vertikalbrunnen mit horizontalen Stollen und Verfüllung – ca. 60 m³ - Bodeneinbau als Füllboden aus BM0 Material – ca. 12.500 m³ - Entsorgung Bauschutt/Beton – Stahlbeton RC1 – ca. 3.000 to - Entsorgung Bauschutt/Beton – Stahlbeton RC2 – ca. 2.000 to - Entsorgung Bauschutt/Beton – Stahlbeton RC3 – ca. 1.000 to - Entsorgung Bauschutt/Beton – Stahlbeton DK0 – ca. 500 to - Entsorgung Bauschutt/Ziegelmauerwerk RC1 – ca. 1.000 to - Entsorgung Schluff BM-F0* - ca. 6.500 to - Entsorgung Auffüllung (Bauschutt, Schlacken, Aschen) BM-F3 – ca. 5.000 to - Entsorgung Auffüllung (Bauschutt, Schlacken, Aschen) DK0 – ca. 5.000 to - Entsorgung Auffüllung (Bauschutt, Schlacken, Aschen) DK1 – ca. 7.000 to - Entsorgung Auffüllung (visuell Asbest-Zement-Bruchstücke) DK1 – ca. 100 to - Zulage Entsorgung Auffüllung (Bauschutt, Schlacken, Aschen) DK2 – ca. 5.000 to - Zulage Entsorgung Auffüllung (Bauschutt, Schlacken, Aschen) DK3 – ca. 500 to - Entsorgung Asphalt bituminös – ca. 130 to - Entsorgung Asphalt teerstämmig – ca. 50 to

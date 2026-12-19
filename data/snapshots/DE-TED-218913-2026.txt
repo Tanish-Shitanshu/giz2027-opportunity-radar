@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 218913-2026
+Notice type: cn-standard
+Publication date: 2026-03-31+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten (VE03) - Zentrum Rosengarten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten (VE03) - Zentrum Rosengarten
+Procedure title [DEU]: Rohbauarbeiten (VE03) - Zentrum Rosengarten
+Buyer [DEU]: Gemeinde Rosengarten
+CPV: 45223220
+Place of performance (NUTS): DE11A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-30+02:00
+Procedure identifier: c9c95630-d802-4be5-9899-97d5418b2a0e
+Official language: DEU
+
+Procedure description [DEU]:
+Massivgebäude 3 geschossig. Grundfläche 745 m². BGF 2.292m². BRI 9.587 m³. Gründung Bodenplatte in WU-Ortbeton. UG AW als Stb-Fertigteil-Hohlwände WU-Stb-Wand u. IW Stahlbeton und Mauerwerk. EG u. OG AW Stahlbeton Ortbeton u. IW Stahlbeton
+Lot title [DEU]: Rohbauarbeiten (VE03) - Zentrum Rosengarten
+
+Lot description [DEU]:
+Rohbauarbeiten

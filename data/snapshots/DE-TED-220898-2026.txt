@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 220898-2026
+Notice type: cn-standard
+Publication date: 2026-03-31+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 2000-6 Erweiterung VG Heidelberg - Rohbau
+Notice title [ENG]: Germany – Structural shell work – 2000-6 Erweiterung VG Heidelberg - Rohbau
+Procedure title [DEU]: 2000-6 Erweiterung VG Heidelberg - Rohbau
+Buyer [DEU]: Eigenbetrieb Bau, Vermögen und Informationstechnik Rhein-Neckar-Kreis
+CPV: 45223220
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-04+02:00
+Procedure identifier: 1352278d-6d75-4a87-a044-733ddff47786
+Official language: DEU
+
+Procedure description [DEU]:
+2000-6 Erweiterung VG Heidelberg - Rohbau
+Lot title [DEU]: 2000-6 Erweiterung VG Heidelberg - Rohbau
+
+Lot description [DEU]:
+VE 01.2_LV 2.1 - Gewerk Rohbauarbeiten (Fortsetzung und Fertigstellung) Fortsetzung Rohbauarbeiten eines Neu- und Erweiterungsverwaltungsgebäude mit 4 Geschossen (Erdgeschoss + drei Obergeschosse) auf bestehender Tiefgarage, in Stahlbeton-Skelettbauweise (BRI = ca. 11.770 m³), hiervon ab einschl. Decke über 2. OG, BRI-Anteil ca. 2.915 m³ Beton-Sägearbeiten / Rückbauarbeiten von bestehenden Bausubstanz während angrenzendem Büro-Betrieb / Nutzung, ca. 25 m³ Herstellen von Stahlträger-Unterzügen während angrenzendem Büro-Betrieb / Nutzung, ca. 400 kg Stahlstützen: ca. 37 lfm Tauschen und Ertüchtigen von bestehenden Stahlbeton-Tragwerk während angrenzendem Büro-Betrieb / Nutzung, ca. 10 m³ Herstellen eines Stahlbeton-Tragrostes auf der bestehenden Tiefgaragendecke, ca. 10 m³ Treppenhauskern mit Aufzugsschacht und Schachtgrube über 5 Geschosse, BRI-Anteil = ca. 12 m³ Wände und Stützen in Sichtbetonklasse SB3 Stahlbeton-Decken teilweise als Hohlkörper-Decken 1 von 7 Stück Verbindungsbrücken/ -decken in Ortbeton hin zu Bestandsgebäude mit laufendem Bürobetrieb, BRI-Anteil = ca. 38 m³ 1 Stück Verbindungsgang mit Rampenanlage in Ortbeton hin zum Bestand mit laufendem Bürobetrieb im Erdgeschoss auf bestehenden Tiefgaragendecken, ca. 190 m³ Betonfertigteil-Balkone im Erdgeschoss, ca. 115 m²

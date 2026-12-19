@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 577492-2026
+Notice type: cn-standard
+Publication date: 2026-08-20+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Grundschule Burgschule Linden - Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Grundschule Burgschule Linden - Holzbauarbeiten
+Procedure title [DEU]: Grundschule Burgschule Linden - Holzbauarbeiten
+Buyer [DEU]: Landkreis Gießen - Der Kreisausschuss -
+CPV: 45422000, 44221100, 45212190, 45262100, 45262670
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-23+02:00
+Procedure identifier: 044cfdf3-2bf0-4df3-ab38-d13ecd6f7ea7
+Official language: DEU
+
+Procedure description [DEU]:
+Der Landkreis Gießen plant auf dem Gelände der Grundschule Burgschule in der Burgstraße 5, 35440 Linden, Flur 1, Flurstück 83/6, einen Ersatzneubau für die Ganztagsbetreuung. Die Stadt Linden, mit einer Einwohnerzahl von ca. 13.500 liegt im Osten des Landkreises Gießen. Die Burgschule ist im Schnitt eine dreizügige Grundschule mit aktuell 310 Schüler*innen. Derzeit gehen ca. 150 Kinder in die Ganztagsbetreuung, Tendenz steigend. Der geplante zweigeschossige Neubau wird als kompakter Baukörper im nordwestlichen Bereich des Schulgrundstücks errichtet. Der Haupteingang des Neubaus ist nach Norden ausgerichtet und orientiert sich zum bestehenden Schulgebäude. Die Anlieferung der Küche erfolgt direkt über die Burgstraße. So wird eine getrennte Erschließung der verschiedenen Funktionsbereiche sichergestellt. Die Versorgung und Entsorgung der Küche erfolgt somit unabhängig vom Schulbetrieb.
+Lot title [DEU]: Grundschule Burgschule Linden - Holzbauarbeiten
+
+Lot description [DEU]:
+Der Ersatzneubau der Burgschule Linden ist als Schule (HBO §2 Abs. 9 Nr. 12, Sonderbau) und Gebäudeklasse 3 zu bewerten. Er wird als 2-geschossiger Hybridbau (Stahlbetonskelett und -Decken mit Außenwänden in Holz, in Passivhausstandard) errichtet. Im Zuge dieses Gewerks sollen - 720 m2 Holzständerwände mit Mineralwolleausdämmung - 720 m2 Holzleistenschalung mit UK - 100m2 Pfosten-Riegel-Fassade - 100m2 Holz-Aluminum-Fenster und Türen - 100m2 Aluminium-Lamellen-Raffstores hergestellt werden.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 37383-2026
+Notice type: cn-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Ersatzneubau Regionale Schule Ducherow
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Ersatzneubau Regionale Schule Ducherow
+Procedure title [DEU]: Ersatzneubau Regionale Schule Ducherow
+Buyer [DEU]: Amt Anklam-Land
+CPV: 45214000
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 2300000 EUR
+Estimated value: 2300000 EUR
+Tender deadline: 2026-02-19+01:00
+Procedure identifier: d9451da6-fdb5-4b66-8553-6f84d052c54d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung, Wasserhaltung, Erdarbeiten, Grundleitungen, Hauseinführungen, Erdung/Blitzschutz, Beton/ Stahlbetonarbeiten, Schalung, Bewehrung, Dämmung, Mauerarbeiten, Abdichtungen

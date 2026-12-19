@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 857972-2026
+Notice type: cn-standard
+Publication date: 2026-12-10+01:00
+Notice title [DEU]: Deutschland – Bauliche Anlagen – Erd- und Rohbauarbeiten - Neubau Feuer- und Rettungswache 3
+Notice title [ENG]: Germany – Structural works – Erd- und Rohbauarbeiten - Neubau Feuer- und Rettungswache 3
+Procedure title [DEU]: Erd- und Rohbauarbeiten - Neubau Feuer- und Rettungswache 3
+Buyer [DEU]: Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement
+CPV: 45223200, 45223220, 45262310
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 36f2a2bd-ef37-41db-adc5-ea518936c478
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten
+Lot title [DEU]: Erd- und Rohbauarbeiten - Neubau Feuer- und Rettungswache 3
+
+Lot description [DEU]:
+- Behälter Stahlbeton f. Fettabscheider NS 4, Pumpstation und Probenahme 1 St - Leichtflüssigkeitsabscheider NS 15 1 St - Grundleitung DN 100/110 (Regenwasser, Abwasser, Abwasser fett und öl/benz. haltiges Wasser) 550 m - Blitzschutzanlage 1 St - Füllsand liefern 3000 m3 - Schottertragschicht, kapillarbrechende Schicht 30 cm 3900 m2 - Bodenplatte, C30/37, XC2, d= 30 bis 120 cm, Ortbeton (Feuerwache) 2500 m2 - Bodenplatte, C30/37, XC2, d= 30 bis 120 cm, Ortbeton (Logistiklager) 1050 m2 - Stb.-Innenwand, Ortbeton, d= 20 bis 40 cm, h= max. 7,00 m, SB1 (Feuerwache) 2200 m2 - Stb.-Außenwand, Ortbeton, d= 25 bis 30 cm h= max. 7,00 m, SB1 innen (Feuerwache) 2420 m2 - Stb.-Außenwand, Ortbeton, d= 25 bis 30 cm h= max. 10,00 m (Logistiklager) 600 m2 - Deckenplatte, d= 16 bis 30 cm, Flachdecke, Ortbeton, max. 10,00 m 5750 m2 - Fertigteilträger Stb., SB1, L bis ca. 17m 15 St - Fertigteilstützen Stb., SB1, L bis ca. 12m 23 St - Trapezprofil-Dach,Stahl,d = 1,50, 160/250, verzinkt 810 m2 - Dampfsperre, Kaltselbstklebende (Trapezprofil-Dach) als Notabdichtung 810 m2 - Dampfsperre, Schweißbahnen,variabel, verklebt verlegt (Beton) 2650 m2

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 695710-2026
+Notice type: cn-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Bau von Parkhäusern – BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E+P2, Systemparkhaus
+Notice title [ENG]: Germany – Car park building construction work – BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E+P2, Systemparkhaus
+Procedure title [DEU]: BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E+P2, Systemparkhaus
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Köln
+CPV: 45213312, 45223000
+Place of performance (NUTS): DEA23
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: 9222a1bb-e283-48ed-929e-9db4e5bc9fbb
+Official language: DEU
+
+Procedure description [DEU]:
+Systemparkhaus
+Lot title [DEU]: BLB NRW Köln / Technische Hochschule Köln, Campus Deutz, Neubau Gebäude E+P2, Systemparkhaus
+
+Lot description [DEU]:
+Das Bauvorhaben Parkhaus P2 wird nach Abschluss der Rohbauarbeiten für das Kellergeschoss und der zwei Treppenhäuser übergeben. Das Systemparkhaus wird auf einem bereits fertiggestellten Kellergeschoss und zwischen zwei Treppenhäusern aus Stahlbeton errichtet. Der Rohbau wird nach Vergabe des Leistung Systemparkhaus statisch an das Parkhaussystem angepasst. Die Abmessungen ändern sich dadurch nicht. Das vorliegende Leistungsprogramm erfasst für das Parkhaus P2 folgende Leistungen: Erstellen eines funktionsfähigen barrierefreien Splitlevel-Parkhauses auf einer Grundfläche von ca. 1850m2 in Stahlskelettbauweise (offene Großgarage) mit 12 Parkebenen und mind. 350 PKW-Stellplätzen (12 barrierefreie Stellplätze). Einschließlich extensiver Dachbegrünung, Berücksichtigung der bauseits an die Stahlkonstruktion zu montierende Betonfertigteil-Fassade und der Fassadenbegrünung in Pflanzkübeln auf Höhe der Decken über Ebene 00/01 und der Attika.

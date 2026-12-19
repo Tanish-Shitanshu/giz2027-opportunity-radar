@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 343147-2026
+Notice type: can-standard
+Publication date: 2026-05-20+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Umbau und Erweiterung der Grundschule Fleestedt - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Umbau und Erweiterung der Grundschule Fleestedt - Rohbauarbeiten
+Procedure title [DEU]: Umbau und Erweiterung der Grundschule Fleestedt - Rohbauarbeiten
+Buyer [DEU]: Landkreis Harburg - Zentrale Vergabestelle für die Gemeinde Seevetal
+Winner [DEU]: GLH Projekt GmbH
+CPV: 45223220
+Place of performance (NUTS): DE933
+Procedure type: open
+Contract nature: works
+Total value: 659745.47 EUR
+Result value: 659745.47 EUR
+Procedure identifier: c7721fdf-766a-4c20-9853-6d0b8156d37d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Umbau und Erweiterung der Grundschule Fleestedt - Rohbauarbeiten
+
+Lot description [DEU]:
+Werkplanung Stahlbetonarbeiten 1135 m2 Sohlplatte 125 m3 Streifenfundamente 295 m2 Stahlbetonwände 85 m2 Deckenschalung Ortbeton als Aufbeton auf Holzbalkendecke 93 t Betonstahl 815 m2 Verblendmauerwerk

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00483361
+Notice type: Contract Award
+Notice date: 24-Nov-2026
+Country: India
+Project: P168310 - State of Maharashtra's Agribusiness and Rural Transformation Project
+Bid reference: IN-PCMU-SMART-488274-CW-DIR
+Bid description: Design, Supply, Erection, Installation, Testing & commissioning of grain silo system of total capacity 10,000 MT (4 X 2500 MT) on EPC basis at Latur MIDC, Latur, Taluka Latur, District Latur, Maharashtra State
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P168310-State of Maharashtra's Agribusiness and Rural Transformation Project
+Loan/Credit/TF Info:IBRD-90310
+Bid/Contract Reference No:IN-PCMU-SMART-488274-CW-DIR
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Design, Supply, Erection, Installation, Testing and commissioning of grain silo system of total capacity 10,000 MT (4 X 2500 MT) at Latur MIDC, Plot No. E-18, District Latur,Maharashtra State.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/08/11
+Duration of Contract
+12 Month(s)
+Awarded Bidder(s):
+STAR CONSTRUCTION COMPANY (1000080)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 165342736.40
+Signed Contract price
+INR 176909677.10
+[REDACTED]

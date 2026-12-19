@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 873300-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Städtische Klinikum "St. Georg" Leipzig
+CPV: 45223220, 45223500, 45262500, 45332300
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-25+01:00
+Procedure identifier: 87571b54-89fc-472c-84f0-26834b9668b7
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung eines Multifunktionsgebäudes (Rettungszentrum Nord) u. dessen Verkehrserschließung. Städtisches Klinikum "St. Georg" Leipzig Delitzscher Straße 141, 04129 Leipzig Das Städt. Klinikum "St. Georg" Leipzig beabsichtigt am Standort Eutritzsch zur Verbesserung der medizinischen Versorgung ein Multifiktionsbebäude (RZN) zu errichten. Das Baufeld befindet sich im nördlichen Teil des Klinikums.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Bauvorhaben: Neubau Rettungszentrum Nord Städt. Klinikum "St. Georg" Leipzig Delitzscher Straße 141, 04129 Leipzig Los: 312 Rohbau Das Städt. Klinikum "St. Georg" Leipzig beabsichtigt die Errichtung eines Multifunktionsgebäude und dessen Verkehrserschließung am Standort Eutritzsch. Das Baufeld befindet sich im nördlichen Teil des Klinikums. Bestandteile der ausgeschriebenen Leistungen sind unter anderem: (Alle Angaben sind ca. Angaben): - Grundleitungen 345 m - Boden für Streifenfundamente lösen, fördern, seitlich lagern 330 m³ - Schottertragschicht, Schichtdicken 30 - 80 cm einbauen 2.250 m³ - Schalung Streifenfundament tlw. abgetreppt H 1-1,5 m 1.500 m² - Elementdeckenpl. Fertigteil D 5cm 21.850 m² - Wandschalungen für Stb.-Wände 3.700 m² - Ortbeton Streifenfundamente 1.100 m³ - Ortbeton Bodenplatte 3.265 m² - Ortbeton für Außenwände 1.200 m² - Ortbeton Deckenpl. waagerecht Stahlbeton 4.500 m³ - Elementwandtafel als Halbfertigteilwand 6.200 m² - Regelbinder als Halbfertigteil 212 Stck - Betonstabstahl in verschiedenen Qualitäten und Abmessungen 1.500 to - Ortbetonstützen 75 Stck - Fertigteilstützen 161 Stck - Mauerwerk KS 560 m² Alle Bauteile verstehen sich inkl. den im LV beschriebenen Dienstleistungen.

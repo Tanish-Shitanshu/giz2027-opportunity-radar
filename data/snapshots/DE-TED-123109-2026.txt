@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 123109-2026
+Notice type: cn-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Generalsanierung der Dreifachsporthalle Weißenburg
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Generalsanierung der Dreifachsporthalle Weißenburg
+Procedure title [DEU]: Generalsanierung der Dreifachsporthalle Weißenburg
+Buyer [DEU]: Landkreis Weißenburg-Gunzenhausen
+CPV: 45110000, 45111000, 45111100, 45212225, 45210000, 45212000
+Place of performance (NUTS): DE25C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-09+01:00
+Procedure identifier: 0125dd33-a609-4419-a892-12495e123813
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Baumaßnahme ist die Generalsanierung der bestehenden Dreifachsporthalle aus dem Baujahr 1985 einschließlich erforderlicher Abbrucharbeiten, Teilneubauten und der vollständigen Erneuerung der technischen Gebäudeausrüstung. Ziel der Maßnahme ist die Herstellung eines zeitgemäßen, sicheren und barrierefreien Sporthallenbetriebs unter Einhaltung der geltenden öffentlich-rechtlichen Vorschriften, insbesondere in Bezug auf Brandschutz, Barrierefreiheit und energetische Anforderungen gemäß Gebäudeenergiegesetz (GEG). Die Maßnahme erfolgt überwiegend im Bestand unter Integration der vorhandenen Gebäudestrukturen, wobei konstruktive Eingriffe auf das erforderliche Maß beschränkt werden. Der Übergang zum angrenzenden Gymnasium wird in die Baumaßnahme mit integriert. Die Baumaßnahme wird in einem Bauabschnitt durchgeführt.
+Lot title [DEU]: Abbruch- und Rückbauarbeiten
+
+Lot description [DEU]:
+rd. 1.100 m³ Mauerwerk u. Stahlbeton (Nebengebäude) und Dach/-dämmung rd. 740 m² rd. 1.060 m² Hallendachabdichtung, Wärmedämmung, Trapezblech rd. 2.500 m² Bodenbeläge wie Sportboden, PVC, Linoleum, Fliesen, Naturstein, Estrich Sanitärgegenstände, Einbauten, Sportgeräte, Aufzugskabine, Leuchten etc.

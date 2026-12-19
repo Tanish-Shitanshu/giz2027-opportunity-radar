@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00459952
+Notice type: Contract Award
+Notice date: 31-Jul-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-469555-CW-RFB
+Bid description: Ukai - Gabion work near T.R.C. left side Protection bund of Ukai Dam Ta.Songadh Dist.Tapi.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-469555-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Gabion work near T.R.C. left side protection bund of Ukai Dam, Ta. Songadh, Dist. Tapi.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/11/21
+Duration of Contract
+6 Month(s)
+Awarded Bidder(s):
+MESARS HARSIDHDHI BUILDERS (1111612)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 22831422.64
+Signed Contract price
+INR 22831422.64
+[REDACTED]

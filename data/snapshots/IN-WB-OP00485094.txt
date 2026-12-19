@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00485094
+Notice type: Invitation for Bids
+Notice date: 02-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569562-CW-RFB
+Bid description: Channelization of Ganvi Khad filled with debris from baily bridge to upstream up to HPSEBL Residential colony RD 100.00 to 450.00Mtr of 22.50MW Ganvi Power House Division HPSEBL Jeori during flash flood on dated 13.08.2025 and 14.08.2025.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-12-02T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+NOT FOR PUBLISHING
+(Channelization of Ganvi Khad RD 100 to 450)

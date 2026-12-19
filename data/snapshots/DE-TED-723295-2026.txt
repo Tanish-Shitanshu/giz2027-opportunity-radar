@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 723295-2026
+Notice type: cn-standard
+Publication date: 2026-10-20+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Staatliches Gymnasium Schrobenhausen Generalsanierung mit Ersatzneubau Pausenhalle - 3. Bauabschnitt - Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Staatliches Gymnasium Schrobenhausen Generalsanierung mit Ersatzneubau Pausenhalle - 3. Bauabschnitt - Baumeisterarbeiten
+Procedure title [DEU]: Staatliches Gymnasium Schrobenhausen Generalsanierung mit Ersatzneubau Pausenhalle - 3. Bauabschnitt - Baumeisterarbeiten
+Buyer [DEU]: Landkreis Neuburg-Schrobenhausen
+CPV: 45223220, 45112000, 45262520, 45262300, 45262310
+Place of performance (NUTS): DE21I
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-17+01:00
+Procedure identifier: dce03ec4-eb1b-4b62-8727-39fa347235b1
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch und statische Ertüchtigung im Bestandsgebäude mit Betonbohrungen, Betonschnitten, Einbau von ca. 15 Stahlträgern - Stahlbetonarbeiten inkl. Schalungsarbeiten von ca. 900m³ Ortbeton - Herstellen von ca. 100 Aussparungen bis Bauteildicke 300mm - Mauerwerksarbeiten für Innen- und Außenwände von ca. 450m² inkl. 150m² Grundputz - Stahlbetonfertigteile als Eingangsportal mit 5 Stk Stützen und 4 Stück Deckenplatten - Stocken von ca. 100m² Betonoberflächen inkl. Schutzmaßnahmen
+Lot title [DEU]: Staatliches Gymnasium Schrobenhausen Generalsanierung mit Ersatzneubau Pausenhalle - 3. Bauabschnitt - Baumeister
+
+Lot description [DEU]:
+- Abbruch und statische Ertüchtigung im Bestandsgebäude mit Betonbohrungen, Betonschnitten, Einbau von ca. 15 Stahlträgern - Stahlbetonarbeiten inkl. Schalungsarbeiten von ca. 900m³ Ortbeton - Herstellen von ca. 100 Aussparungen bis Bauteildicke 300mm - Mauerwerksarbeiten für Innen- und Außenwände von ca. 450m² inkl. 150m² Grundputz - Stahlbetonfertigteile als Eingangsportal mit 5 Stk Stützen und 4 Stück Deckenplatten - Stocken von ca. 100m² Betonoberflächen inkl. Schutzmaßnahmen

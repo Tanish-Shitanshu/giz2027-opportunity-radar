@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 406757-2026
+Notice type: can-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Erschließungsarbeiten – Tiefbau- und GaLa-Arbeiten
+Notice title [ENG]: Germany – Site-development work – Tiefbau- und GaLa-Arbeiten
+Procedure title [DEU]: Tiefbau- und GaLa-Arbeiten
+Buyer [DEU]: Regionalverband Saarbrücken
+Winner [DEU]: Kempf 2 GmbH
+CPV: 45111291, 45232410, 45233222, 45111100, 71421000, 45220000
+Place of performance (NUTS): DEC01
+Procedure type: open
+Contract nature: works
+Procedure identifier: fa2ae9f3-b377-49bf-96f2-84f6ae18911d
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbau- und GaLa-Arbeiten im Rahmen der Sanierung und Teilersatzneubau der Marie-Curie-Schule BBZ Völklingen
+Lot title [DEU]: Tiefbau- und GaLa-Arbeiten
+
+Lot description [DEU]:
+Für das Projekt "Sanierung und Ersatzneubau Marie-Curie-Schule BBZ Völklingen" werden GaLa-Bauarbeiten vergeben. Die Leistung umfasst im Wesentlichen folgende Arbeiten: Gesamte beplante Fläche ca 2.700 m² Stahlbetonwände abbrechen ca 80 m³ Aushub ungebundener Oberbau ca 2200 m³ Aushubmassen entsorgen BM-F0/ BM-F0*/ BM-F3 ca 7000 t Frostschutzschicht ca 800 m³ Schottertragschicht ca 510 m³ Sitzstufenanlage Stufentiefe 100 cm ca 180 m Sitzstufenanlage Stufentiefe 40 cm 70 m Beton-Blockstufen ca 320 m Platzflächen: Betonpflaster ca 2000 m² Gehwege: Betonpflaster ca 700 m² Erdaushub Anschlusskanäle und Schachtbaugruben ca 600 m³ HS-R-Rohr DN/OD 160 ca 350 m Steinfreier Sand ca 1000 m³ Entwässerungsrinne DN 150 ca 230 m Steinfreier Sand ca 600 m³ Fertigteilstützwände ca 500 m² Zulage zu Fertigteilstützwände, Strukturmatrize ca 400 m² Betonstahl ca 15000 kg Ortbeton ca 100 m³ Geländer ca 100 m

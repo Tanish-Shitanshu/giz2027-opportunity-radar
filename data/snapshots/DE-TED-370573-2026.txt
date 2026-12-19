@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 370573-2026
+Notice type: cn-standard
+Publication date: 2026-05-29+02:00
+Notice title [DEU]: Deutschland – Mauerwerksarbeiten – HD, SW, Geb. 2010-2030, Mensa, Brandschutz Erdarbeiten, Mauerwerksarbeiten, Stahlbetonarbeiten (Trafo)
+Notice title [ENG]: Germany – Masonry work – HD, SW, Geb. 2010-2030, Mensa, Brandschutz Erdarbeiten, Mauerwerksarbeiten, Stahlbetonarbeiten (Trafo)
+Procedure title [DEU]: HD, SW, Geb. 2010-2030, Mensa, Brandschutz Erdarbeiten, Mauerwerksarbeiten, Stahlbetonarbeiten (Trafo)
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Heidelberg
+CPV: 45262522
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 544082.52 EUR
+Estimated value: 544082.52 EUR
+Tender deadline: 2026-07-06+02:00
+Procedure identifier: c31f207a-ffa1-4583-bf45-6e7bbac0cbcb
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten, Mauerwerksarbeiten, Stahlbetonarbeiten (Trafo)
+Lot title [DEU]: Erdarbeiten, Mauerwerksarbeiten, Stahlbetonarbeiten (Trafo)
+
+Lot description [DEU]:
+Umbaumaßnahme Marstallhof Zeughausmensa Baustelleneinrichtung, Vorhaltung, ca. 25 Wo Kelleraußenwand Stahlbeton abbrechen, ca. 35 m³ Heizkanaldeckel (Decke Stahlbeton) rückbauen, ca. 280 m² Bodenaushub Baugrube lösen und fördern, ca. 190 m³ Bauwerke/Schächte verfüllen mit Flüssigboden, ca. 355 m³ Arbeitsraum/Keller verfüllen und verdichten, ca. 465 m³ Entsorgung Erdaushub, ca. 342 t Ortbeton Bodenplatte Stahlbeton, ca. 17 m³ Ortbeton Außenwand Stahlbeton (Sichtbeton SB3), ca. 21 m³ Schalung Außenwand (Sichtbeton SB3), ca. 187 m² Mauerwerk Außenwand (Sichtmauerwerk KS), ca. 18 m² Ortbeton Deckenplatte Stahlbeton, ca. 14 m³ Betonstabstahl B500A (Boden, Wand, Decke), ca. 19 t

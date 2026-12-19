@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 124238-2026
+Notice type: cn-standard
+Publication date: 2026-02-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 03 - Rohbau ab EG
+Notice title [ENG]: Germany – Structural shell work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 03 - Rohbau ab EG
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 03 - Rohbau ab EG
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45223220
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-23+01:00
+Procedure identifier: 2f98c5d4-69ad-46cd-9130-43ef19aedfa3
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 03 - Rohbau ab EG
+
+Lot description [DEU]:
+Die ausgeschriebene Leistung umfasst Rohbauarbeiten ab Oberkante Bodenplatte. Grobmengen: - Baustelleneinrichtung & Gerüstbau: Umfassende Einrichtung für die Eigenleistung sowie Stellung von ca. 1.000 m² Fassadengerüst (Lastklasse 3, W09), inklusive 2 Treppentürmen und einem Bauaufzug. - Abbruch- & Rückbauarbeiten: Fachgerechter Rückbau von ca. 140 m² WDVS und 50 m² Argeton-Fassade sowie die präzise Herstellung von 15 m² Wandöffnungen in bestehendem Stahlbeton. - Stahlbetonbau: Errichtung von ca. 550 m² Wänden, 250 lfm Stützen (innen/außen), 1.400 m² Halbfertigteildecken, 4 Treppenläufen sowie ca. 100m Attika. - Mauerwerk & Bauabdichtung: Erstellung von ca. 280 m² Brüstungsmauerwerk, Ausführung von 190m² Gebäudetrennfuge sowie fachgerechte Sockelabdichtung und Perimeterdämmung (je ca. 140 m²). - Technik: Installation der notwendigen Blitzschutz- und Erdungsanlagen.

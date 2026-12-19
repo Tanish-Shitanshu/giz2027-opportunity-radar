@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 781278-2026
+Notice type: cn-standard
+Publication date: 2026-11-10+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW Münster / Fachhochschule Münster Standort Steinfurt / 360 Rohbauarbeiten ENB C / 060-26-00303
+Notice title [ENG]: Germany – Structural shell work – BLB NRW Münster / Fachhochschule Münster Standort Steinfurt / 360 Rohbauarbeiten ENB C / 060-26-00303
+Procedure title [DEU]: BLB NRW Münster / Fachhochschule Münster Standort Steinfurt / 360 Rohbauarbeiten ENB C / 060-26-00303
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Münster
+CPV: 45223220
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-10+01:00
+Procedure identifier: 1e500e68-15ab-45ea-9a6d-8886b77ab7fa
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: BLB NRW Münster / Fachhochschule Münster Standort Steinfurt / 360 Rohbauarbeiten ENB C / 060-26-00303
+
+Lot description [DEU]:
+Erweiterte Rohbauarbeiten für den Ersatzneubau C der FH Münster. Im Wesentlichen bestehend aus: Erdarbeiten (ohne Baugrubenerstellung), Betonarbeiten (Ortbeton + Halb- und Vollfertigteile) und Holzbau (BSH-Binder Oberlichter).

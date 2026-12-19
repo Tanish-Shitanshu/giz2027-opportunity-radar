@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 92329-2026
+Notice type: cn-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain: Heizung - Sanitär
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain: Heizung - Sanitär
+Procedure title [DEU]: Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain: Heizung - Sanitär
+Buyer [DEU]: Gemeinde Bayerisch Gmain
+CPV: 45331000, 45332400
+Place of performance (NUTS): DE215
+Procedure type: open
+Contract nature: works
+Total value: 760000 EUR
+Estimated value: 760000 EUR
+Tender deadline: 2026-03-13+01:00
+Procedure identifier: 8c3bac6b-5d54-4f68-9e62-1a48ddd55788
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain
+Lot title [DEU]: Sanierung Bürgerhaus und Integration Rathaus Bayerisch Gmain: Heizung - Sanitär
+
+Lot description [DEU]:
+Das Haus des Gastes in Bayerisch Gmain ist ein zentrales Gebäude für kulturelle und touristische Nutzungen in der Gemeinde. Es beherbergt derzeit eine Gastronomie im Untergeschoss, einen Veranstaltungssaal im Obergeschoss sowie eine Touristeninformation. Im Zuge der umfassenden Sanierung und Erweiterung wird das Gebäude modernisiert und an aktuelle funktionale, energetische und technische Anforderungen angepasst. Neben einer energetischen Sanierung, die eine Verbesserung der Gebäudehülle und der technischen Anlagen zur Steigerung der Energieeffizienz umfasst, wird die gesamte Haustechnik erneuert. Die Modernisierung beinhaltet insbesondere die Heizungs-, Lüftungs-, Sanitär- und Elektroinstallationen, um den heutigen Standards gerecht zu werden. Ein wesentlicher Bestandteil der Maßnahme ist die barrierefreie Gestaltung des Gebäudes. Schwellenlose Zugänge, der Einbau von Aufzügen sowie barrierefreie Sanitäranlagen ermöglichen künftig eine uneingeschränkte Nutzung für alle Besucher. Zudem wird der südliche Gebäudeteil abgebrochen, um das Rathaus der Gemeinde Bayerisch Gmain in das Gebäude zu integrieren. Darüber hinaus entstehen moderne Räumlichkeiten für die Touristeninformation, eine öffentliche Bücherei sowie zusätzliche Flächen für die Sparkasse. Die bestehende Gastronomie wird saniert und durch die Verlagerung eines Trafos um neue Flächen erweitert. Zusätzlich wird eine Tiefgarage mit 23 Stellplätzen errichtet, um die Parkplatzsituation zu verbessern. Der Veranstaltungssaal wird umfassend saniert und umstrukturiert, sodass eine flexible Nutzung für verschiedene Veranstaltungen ermöglicht wird. Das Untergeschoss der Erweiterung wird in Stahlbeton errichtet, während die Geschosse ab der Decke über dem Kellergeschoss in Mauerwerksbauweise ausgeführt werden. Vor dem Abbruch des südlichen Gebäudeteils wird die Gastronomie autark geschaltet, um während der Bauzeit weiterhin in Betrieb zu bleiben. Durch diese Maßnahmen entsteht ein modernes, energieeffizientes und barrierefreies Gebäude, das den gestiegenen Anforderungen an Funktionalität, Komfort und Nachhaltigkeit gerecht wird und langfristig als zentrales Begegnungs- und Veranstaltungszentrum der Gemeinde Bayerisch Gmain dient.

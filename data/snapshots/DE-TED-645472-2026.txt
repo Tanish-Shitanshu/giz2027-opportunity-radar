@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 645472-2026
+Notice type: cn-standard
+Publication date: 2026-09-18+02:00
+Notice title [DEU]: Deutschland – Installation von Lüftungs- und Klimaanlagen – Erweiterung Grundschulcampus Wildau - Los 37 - Lüftungstechnik
+Notice title [ENG]: Germany – Ventilation and air-conditioning installation work – Erweiterung Grundschulcampus Wildau - Los 37 - Lüftungstechnik
+Procedure title [DEU]: Erweiterung Grundschulcampus Wildau - Los 37 - Lüftungstechnik
+Buyer [DEU]: Stadt Wildau
+CPV: 45331200, 45331210
+Place of performance (NUTS): DE406
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-23+02:00
+Procedure identifier: 983436e8-eb99-495f-b615-bdf608abcfec
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Wildau beabsichtigt an dem Standort der Grundschule Wildau und der KiTa Wirbelwind in der Fichtestr. 90, 15745 Wildau, einen neuen Grundschulcampus zu errichten. Dazu werden die Höfe zu einem Schulgelände zusammengefasst und Gebäude teilweise abgerissen. Das bestehende Schulgebäude wird mit einem neuen Anbau und angeschlossener Sporthalle erweitert, der zu erhaltene Bestand im Nordwesten wird teilweise saniert. Der Schulhof wird nach Abriss der alten Gebäude und dem Neubau großräumig neugestaltet. Der Neubau der Grundschule stellt den Hauptbaukörper dar, der sich entlang der Käthe-Kollwitz-Straße im Süden erstreckt. Gleich im Anschluss folgt auf gleicher Front (Ostseite) der Giebel der Sporthalle mit unterlagerter Mensa und Austeilküche. An der westlichen Seite schließt der Neubau an das Bestandsgebäude an. Die Sporthalle befindet sich im 1. Obergeschoss oberhalb von Mensa und Küche; sie besteht aus einer Drei-Feld-Sporthalle, Nebenfunktionsflächen und einer Galerie im 2. Obergeschoss. Grundschule und Sporthalle sind nicht unterkellert. Die tragenden Bauteile bestehen aus Stahlbeton und aus KS-Mauerwerk. Die Gründung ist eine Stahlbetonfundamentplatte mit Frostschürzen aus Betonstreifenfundamenten. Gebäudekenndaten: Anzahl der Vollgeschosse: Grundschule: 4 Sporthalle mit Mensa: 3 Bruttorauminhalt: Grundschule: 32.275 m³ Sporthalle mit Mensa: 29.931 m³ Bruttogrundfläche: Grundschule: 8.035 m² Sporthalle mit Mensa: 5.610 m² Höhe Attika über Gelände: Grundschule: bis ca. 16.3m Sporthalle mit Mensa: bis ca. 14.7m Maximale Gebäudeabmessung Grundschule und Sporthalle: L x B: ca. 128,00m x 50,3 m Baurechtliche Einordnung: Gebäudeklasse 5, Sonderbau
+Lot title [DEU]: Erweiterung Grundschulcampus Wildau - Los 37 - Lüftungstechnik
+
+Lot description [DEU]:
+Los 14 - Lüftungstechnik Inhalt der Ausschreibung ist die Herstellung und Inbetriebnahme der Lüftungsanlagen / Lüftungstechnik für den Neubau der Grundschule und Sporthalle. Leistungsumfang: Betriebstechnik: - 6 St. Zentralgeräte - 63 St. Brüstungsgeräte - Schullüftungsgerät - 55 St. Digitales Raumbediengerät - 3 St. Radial-Rohrventilator - 1 St. Bediengerät für die Raumregelung - Installation Kanäle / Leitungen / Brandschutzklappen / Regelkomponenten Elektronische Regelkomponenten: - 21 St. Zonenmodul für die Raumreglung, Installationsgehäuse - 16 St. Präsenzmelder - 7 St. Luftqualitätsfühler für Kanaleinbau - 8 St. Kombinationsfühler Temperatur und Feuchte - 1 St. Bedieneinheit mit Farb-Touchdisplay - ca. 2.310m ModBus Kabel 2x2x1 qmm - ca. 1.450m Modbus Flachbandkabel, 6-adrig mit RJ12 Stecker - ca. 1.550m Fernmeldeleitung J-H(St)H Bd 2x2x0,8 mm Brandschutzklappensteuerung -Installation - 1 St. Schaltkasten Repeater - ca. 870m AS-i Flachkabel Schaltschrank: - 3 St. Wandschrank 500-500 Küchenlüftungsdecke zu den Ausführungszeiten: - Erstellung und Übergabe Werk- und Montageplanung: 10.02.2027 bis 09.03.2027 - Ausführung / Montage Baustelle: 08.04.2027 bis 27.10.2028

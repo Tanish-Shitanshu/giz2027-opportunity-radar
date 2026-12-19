@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 364475-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Installation von Schaltanlagen – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: MSR-Technik
+Notice title [ENG]: Germany – Switching station installation work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: MSR-Technik
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: MSR-Technik
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45315700
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: dd6d01bc-091e-4acd-bf88-bc473d82baf2
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: MSR-Technik
+
+Lot description [DEU]:
+Die Gebäudeautomation des Erweiterungsbaus am Marie-Curie-Gymnasium wird vollständig in das bestehende GA-Netzwerk des Schulstandortes integriert. Zur Sicherstellung der Systemkompatibilität, Peer-to-Peer-Kommunikation sowie eines einheitlichen Bedien- und Störmeldemanagements ist das Fabrikat Kieback&Peter mit dem Automationssystem DDC4000 verbindlich einzusetzen. Die Einbindung erfolgt in die bereits vorhandene Neutrino-GLT des Landkreis Oberhavel. Grobmassen: - MSR : 1 Stck. Automationsstation - 45 Stck. Programmierung digitaler Ein- und Ausgänge - 87 Stck. Programmierung analoger Ein- und Ausgänge - 75 Stck. Programmierung digitaler Ein- und Ausgänge kommunikativ - 140 Stck. Programmierung analoger Ein- und Ausgänge kommunikativ - 24 Stck. Anschluß Raumregler - 56 Stck. Anschluß an Kleinststellantrieb - 1.500 m Fernmeldeleitung J-(ST) 2,4,6,10 x2x0.8 - 1.300 m Mantelleitung NYM-J 3,4,5 x1,5 ; 5x2,5 - 1 Stck. Anschluß an Bestand

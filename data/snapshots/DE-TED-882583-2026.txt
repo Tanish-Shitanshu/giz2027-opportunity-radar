@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882583-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Lindenauschule, 1. BA Neubau / Erweiterung zur 8-zügigen IGS - Heizung
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Lindenauschule, 1. BA Neubau / Erweiterung zur 8-zügigen IGS - Heizung
+Procedure title [DEU]: Lindenauschule, 1. BA Neubau / Erweiterung zur 8-zügigen IGS - Heizung
+Buyer [DEU]: Hanau Immobilien- und Baumangement, Eigenbetrieb der Stadt Hanau
+CPV: 45331000
+Place of performance (NUTS): DE719
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-02+01:00
+Procedure identifier: 18d6ed21-d208-4830-9b28-6e14a1313626
+Official language: DEU
+
+Procedure description [DEU]:
+Die IGS Lindenau in Hanau ist eine schulformübergreifende (integrierte) Gesamtschule mit gymnasialer Oberstufe. Sie befindet sich in Randgebiet des Hanauer Stadtteils Großauheim in der Rue de Conflans 4. Auf dem Schulgrundstück ist die Schule bisher in fünf Baukörper verortet. Die IGS Lindenau soll zur achtzügigen schulformübergreifenden Gesamtschule mit einer vierzügigen gymnasialen Oberstufe erweitert werden. Um den erforderlichen Raumbedarf zu decken, soll ein weiterer Baukörper als freistehender 3-geschossiger Erweiterungsbau errichtet werden. Der Hauptzugang ist den bestehenden Gebäuden zugewandt. Bestandteil dieser Ausschreibung sind die Heizungsinstallationsarbeiten. - Heizverteiler mit zwei Heizgruppen 1 Stück; - Verrohrung Heizung einschließlich Verbindungsstücke und Dämmung ca. 770 m; - Pumpen / Mischer 2 Stück; - Verrohrung RLT einschließlich Verbindungsstücke und Dämmung ca. 195 m; - Pumpen / Mischer 2 Stück; - Anbindung an Fernwärmestation des Versorgers ca. 220 KW 1 Stück; - Pumpen / Mischer 2 Stück; - Heizkörper 151 Stück; - Heizrohr für Heizkörperanbindung im Fußbodenaufbau ca. 950 m.
+Lot title [DEU]: Lindenauschule, 1. BA Neubau / Erweiterung zur 8-zügigen IGS - Heizung
+
+Lot description [DEU]:
+Bestandteil dieser Ausschreibung sind die Heizungsinstallationsarbeiten. - Heizverteiler mit zwei Heizgruppen 1 Stück; - Verrohrung Heizung einschließlich Verbindungsstücke und Dämmung ca. 770 m; - Pumpen / Mischer 2 Stück; - Verrohrung RLT einschließlich Verbindungsstücke und Dämmung ca. 195 m; - Pumpen / Mischer 2 Stück; - Anbindung an Fernwärmestation des Versorgers ca. 220 KW 1 Stück; - Pumpen / Mischer 2 Stück; - Heizkörper 151 Stück; - Heizrohr für Heizkörperanbindung im Fußbodenaufbau ca. 950 m.

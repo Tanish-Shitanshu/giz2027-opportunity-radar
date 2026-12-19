@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 256455-2026
+Notice type: cn-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau der Realschule Rühen - Erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau der Realschule Rühen - Erweiterter Rohbau
+Procedure title [DEU]: Neubau der Realschule Rühen - Erweiterter Rohbau
+Buyer [DEU]: Landkreis Gifhorn
+CPV: 45223220, 45113000
+Place of performance (NUTS): DE914
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-19+02:00
+Procedure identifier: 3973346e-3891-4a97-8077-fa9bd0ad792b
+Official language: DEU
+
+Procedure description [DEU]:
+KGR 300: - ca. 3.200 m² Oberboden abtragen - ca. 2.800 m³ Boden Baugrube ausheben und entsorgen - ca. 150 m³ Stb.-Streifenfundamente inkl. Schalung - ca. 10 m³ Stb.-Einzelfundamente inkl. Schalung - ca. 2.300 m² Stb.-Bodenplatte inkl. Schalung - ca. 4.570 m² Stb.-Deckenplatten inkl. Schalung - ca. 670 m² Stb.-Wände inkl. Schalung - ca. 40 Stück Stb.-Stützen inkl. Schalung - 6 Stück Fertigteiltreppenläufe - ca. 460 Tonnen Bewehrungsstahl - ca. 3.000 m² Mauerwerkswände - ca. 230 m² Abdichtungsarbeiten an Außenwand KGR 200+400: - ca. 285 m Grundleitungen für Wasseranschlüsse - ca. 170 m vorgedämmtes Nahwärmrohr - 1 Stück Trinkwasserhauseinführung - 2 Stück Heizungshauseinführung - 8 Stück Elektrohauseinführungen - ca. 780 m Kabelschutzrohre für ELT - ca. 470 m Rohrgräben für Medienleitungen HLS - ca. 180 m Rohrgräben für Medienleitungen ELT - Die Ausführung erfolgt bis ca. 1,0 m vor das Gebäude.
+Lot title [DEU]: Erweiterter Rohbau
+
+Lot description [DEU]:
+KGR 300: - ca. 3.200 m² Oberboden abtragen - ca. 2.800 m³ Boden Baugrube ausheben und entsorgen - ca. 150 m³ Stb.-Streifenfundamente inkl. Schalung - ca. 10 m³ Stb.-Einzelfundamente inkl. Schalung - ca. 2.300 m² Stb.-Bodenplatte inkl. Schalung - ca. 4.570 m² Stb.-Deckenplatten inkl. Schalung - ca. 670 m² Stb.-Wände inkl. Schalung - ca. 40 Stück Stb.-Stützen inkl. Schalung - 6 Stück Fertigteiltreppenläufe - ca. 460 Tonnen Bewehrungsstahl - ca. 3.000 m² Mauerwerkswände - ca. 230 m² Abdichtungsarbeiten an Außenwand KGR 200+400: - ca. 285 m Grundleitungen für Wasseranschlüsse - ca. 170 m vorgedämmtes Nahwärmrohr - 1 Stück Trinkwasserhauseinführung - 2 Stück Heizungshauseinführung - 8 Stück Elektrohauseinführungen - ca. 780 m Kabelschutzrohre für ELT - ca. 470 m Rohrgräben für Medienleitungen HLS - ca. 180 m Rohrgräben für Medienleitungen ELT - Die Ausführung erfolgt bis ca. 1,0 m vor das Gebäude.

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882434-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Vitalzentrum an der Fuhneaue
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Vitalzentrum an der Fuhneaue
+Procedure title [DEU]: Vitalzentrum an der Fuhneaue
+Buyer [DEU]: Stadt Bitterfeld-Wolfen
+CPV: 45200000
+Place of performance (NUTS): DEE05
+Procedure type: open
+Contract nature: works
+Procedure identifier: 7fc21bb7-42bc-4f52-ac81-20db86f3610b
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbau-Erdbau-Rohbau
+Lot title [DEU]: Vitalzentrum an der Fuhneaue
+
+Lot description [DEU]:
+- Baugrubenaushub Gebäude und Hebeanlage ca. 5.620 m³ - Aushub für Leitungsgräben, Schächte, Rigole und Zisterne einschließlich Suchschachtung ca. 1.690 m³ - Abfuhr und Entsorgung von Bodenaushub ca. 3.100 m³ - Verfüllung, Hinterfüllung und Rohrbettung mit Boden bzw. Sand-Kies-Gemisch ca. 4.280 m³ - Verfüllung mit selbstverdichtendem Flüssigboden ca. 460 m³ - Schotterpolster und Unterbau aus Schroppen ca. 700 m³ - Trägerbohlenverbau der Baugrube, einschließlich Rückbau ca. 100 m² - Leitungsgraben- und Gleitschienenverbau ca. 1.115 m² - Wasserhaltung, offen bzw. geschlossen 600 Betriebsstunden / 21 Tage - Schmutzwasser-Grundleitungen und -Kanäle, DN 110-200 ca. 600 m - Dauerhafte Regenwasserleitungen, DN 110-315 ca. 150 m - PE-Leitungen der Hebeanlage, d 90-200 ca. 35 m - Schmutz- und Regenwasserschächte einschließlich Reinigungs- und Rigolenschächten 19 Stück - Kabelschächte DN 800 10 Stück - Schmutzwasserhebeanlage als Doppelpumpwerk 1 Anlagemit 2 Behältern - Rohrrigole, Versickerrohr DN 300 ca. 30 m - Regenwasserspeicher als Zweibehälteranlage 1 Anlage mit 2 Behältern, - Betonsauberkeitsschichten unter Gebäuden, Frostschürzen, Tauchbecken und Leitungsgräben ca. 1.250 m² - Betonfundamente, Frostschürzen und Tiefergründung ca. 60 m³ - Stahlbetonboden- und Fundamentplatten, d = 25-35 cm ca. 1.000 m² - Stahlbetonwände einschließlich Behälterwänden, Attiken und Wandpfeiler ca. 1.410 m² - Stahlbetondecken, überwiegend als Halbfertigteildecken mit Aufbeton ca. 1.330 m² - Betonstahl einschließlich Betonstahlmatten ca. 130 t - Kalksandsteinmauerwerk einschließlich Vormauerschalen und Sitzbanksockel ca. 815 m² - Bauwerksabdichtung PMBC und Perimeterdämmung XPS, d = 180 mm jeweils ca. 590 m²

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884323-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – AKK, passive Schutzeinricht. Rampen
+Notice title [ENG]: Germany – Construction work – AKK, passive Schutzeinricht. Rampen
+Procedure title [DEU]: AKK, passive Schutzeinricht. Rampen
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA12
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 3282463e-8737-4cc7-aa26-469863e11832
+Official language: DEU
+
+Procedure description [DEU]:
+A 3, AK Kaiserberg (A40), AKK, passive Schutzeinricht. Rampen Herstellen von passiven Schutzeinrichtungen
+Lot title [DEU]: AKK, passive Schutzeinricht. Rampen
+
+Lot description [DEU]:
+AKK, passive Schutzeinricht. Rampen ca. 1,00 Psch Vorankündigung erstellen bzw. fortschreiben ca. 1,00 Psch Zuarbeit zum SiGe-Plan ca. 1,00 Psch SiGe-Plan fortschreiben ca. 1,00 Psch Unterlage für spät. Arb. erstellen ca. 2,00 St Bauablaufplan erst. u. ggf. anpass. ca. 1,00 Psch Bauablaufkoordination ca. 50,00 St Probenkörper herstellen , 15x15x15 cm ca. 1,00 Psch Baustelle einrichten 2027 ca. 91,00 d Baustelle vorhalten 2027 ca. 1,00 Psch Baustelle räumen 2027 ca. 1,00 Psch Baustelle einrichten 2028 ca. 152,00 d Baustelle vorhalten 2028 ca. 1,00 Psch Baustelle räumen 2028 ca. 1,00 Psch Streckenband a Systemzeichnung ca. 1,00 Psch Ausführungszeichnungen herstellen ca. 1,00 Psch Bestandsunterlagen liefern ca. 495,00 m3 Boden lösen u. verwerten, BM/BG-0 bis BM/BG-F0 ca. 424,00 m2 Planum herstellen ca. 122,00 m3 FSS herstell.,0/32 Naturgest., BM/BG-0 bis BM/BG-F0 ca. 424,00 m2 Beton f. Sauberkeitsschicht herst.C12/15 ,d=mind. 10cm ca. 403,00 m Streifenfundament 100/80 cm herstellen ca. 179,00 m pass. SE a. Beton herstell., H2, W1, ASI C, VI 1- rechts ca. 113,00 m pass. SE a. Beton herstell., H2, W1, ASI C, VI 1 - links ca. 74,00 m pass. SE a. Beton herstell., H2, W2, ASI C, VI 1 - links ca. 1,00 St ÜE - H2, W1, ASI C, VI 1 auf H2, W2, ASI C, VI 2 ca. 1,00 St ÜE - H2, W2, ASI C, VI 2 auf H2, W2, ASI C, VI 1 ca. 3,00 St ÜK - H2, W1, ASI C, VI 1 auf H1, W4, VI 6, A ca. 1,00 St ÜK - H1, W4, VI 6, A auf N2, W3, A ca.2,00 St ÜK - H1, W4, VI 6, A auf H2, W4, VI 4, A ca. 4,00 St ÜK - H2, W4, VI 4, A auf H2, W4, VI 5, A ca. 1,00 St ÜK - N2, W4, VI 5. A auf H1, W4, VI 6, A ca. 4,00 St ÜK - H2, W4, VI 5, A, BW auf H2, W4, VI 4, A ca. 2,00 St ÜK - H4b, W4, VI 9, B, BW auf H2, W4, VI 7, A ca. 1,00 St ÜK - H2, W4, VI 4, A auf H2, W4, VI 4, A ca. 1,00 St ÜK - H4b, W4, VI 9, B, BW auf H2, W4, VI 4, A ca. 1,00 St ÜK - H2, W4, VI 6, A auf H2, W4, VI 4, A ca. 619,00 m H1, W4, VI 6, A ca. 709,00 m H2, W4, VI 4, A ca. 209,00 m H2, W4, VI 5, A, BW ca. 141,00 m H4b, W7, VI 7, A ca. 52,00 St Passtücke ca. 3,00 St AEK - Anfangskonstruktion N2, W3, A ca. 1,00 St AEK - Anfangskonstruktion H1, W4, VI 6, A ca. 3,00 St AEK - Endkonstruktion N2, W3, A ca. 1,00 St AEK - Endkonstruktion H2, W4, VI 4, A ca. 1,00 St AEK - Endkonstruktion H2, W4, VI 4, A ca. 40,00 St Aufsatzleitpfosten rechtsseitig ca. 40,00 St Aufsatzleitpfosten linksseitig ca. 20,00 St Schutzplankenreflektoren, rund ca. 20,00 St Schutzplankenreflektoren, für BSW rechteckig ca. 1,00 m3 n. gef. Abfall entsorgen - Eisen und Stahl ca. 1,00 m3 n. gef. Abfall entsorgen - Beton ca. 400,00 m3 n. gef. Abfall entsorgen - Boden

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 497230-2026
+Notice type: can-standard
+Publication date: 2026-07-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 304 erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 304 erweiterter Rohbau
+Procedure title [DEU]: Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 304 erweiterter Rohbau
+Buyer [DEU]: Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock
+Winner [DEU]: ARGE Rohbau_Volkstheater Rostock SBS Shala Bau GmbH / Adamietz sp z.o.o.
+CPV: 45223220, 45112500, 45262310, 45262522, 45320000
+Place of performance (NUTS): DE803
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 30007935.03 EUR
+Result value: 30007935.03 EUR
+Estimated value: 166770000 EUR
+Procedure identifier: 156b8999-4215-4374-93b9-df4c09240326
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Baufeld zwischen "Lange Straße", "Am Kanonsberg" und dem Parkplatz "Am Bussebart" in Rostock lässt der Auftraggeber den Neubau des Volkstheaters Rostock errichten. Der Standort des geplanten Theaters befindet sich innerhalb des historischen Stadtkerns nahe der ehemaligen Stadtmauer / Kröpeliner Tor. Benachbart liegt das städtebaulich markante „Haus der Schifffahrt“, das im Jahr 1962 fertiggestellt worden ist. Der Theater-Neubau ist als Stahlbetonbau geplant; teilweise kommen aber auch Stahl- und Verbundträger/-stützen zur Ausführung. Der Lastabtrag erfolgt teilweise über wandartige Träger und Flachdecken in Ortbeton. Der Theater-Neubau ist als 4-Sparten-Theater mit einem Großen Saal (ca. 650 Sitzplätze), einer Raumbühne (ca. 200 Sitzplätze) sowie zwei großen und zwei kleinen Probebühnen konzipiert. Darüber hinaus werden im Theater-Neubau noch Räumlichkeiten für öffentliche Gastronomie in den Ebenen E3 und E7 angeboten. Das Theater verfügt über drei Untergeschosse; in der untersten Ebene (E-3) wird eine öffentliche Tiefgarage mit ca. 100 Kfz-Stellplätzen vorgesehen. Die Zu- und Ausfahrtsrampe ist auf der Nordseite zum Parkplatz "Am Bussebart" angeordnet. Auch die Ver- und Entsorgungsanfahrt liegt auf der Nordseite des Theater-Neubaus.
+Lot title [DEU]: Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 304 erweiterter Rohbau
+
+Lot description [DEU]:
+Die ausgeschriebenen Bauleistungen umfassen die Rohbauarbeiten zur Errichtung des Volkstheaters als Massivbauweise in Ortbeton, Halbfertigteilen und/oder Betonfertigteilen, Mauerwerksbau, Stahlkonstruktionen, Abdichtungsarbeiten, Entwässerungskanalarbeiten und der Baugrubenverfüllung mit den folgenden Hauptmerkmalen: • 3 Untergeschosse (Referenzhöhe Lange Straße) • 8 Obergeschosse (Referenzhöhe Lange Straße) • 33.500 m² Bruttogrundfläche (BGF-R) • 180.620 m³ Bruttorauminhalt (BRI) • Gründung als Flachgründung in Ortbetonbauweise als betontechnologische WU-Konstruktion mit Frischbetonverbundfolie • Untergeschosse in Ortbetonbauweise als betontechnologische WU-Konstruktion • 24.200 m² Decken als monolithische Deckenkonstruktionen, Halbfertigteilen, Federdecken und Stahlverbundkonstruktionen • Treppenläufe als Fertigteilkonstruktionen • 46.000 m² Außen- und Innenwände als Ortbetonkonstruktionen (wandartige Träger) • Unterzüge als Stahlbetonkonstruktionen und Stahlbau • 4.600 t Bewehrungsstahl einbauen • 1.100 t Profilstahl einbauen • Betonarbeiten für Technikzentralen • Notabdichtungen der Dachdecken • Entwässerungskanalarbeiten • Regenwasserkanalarbeiten • Dränagearbeiten • Baugrubenverfüllung • 150 m³ Wasserbecken für Grauwassernutzung • 120 m³ Regenrückhaltebecken Die AG erwartet Planungsleistungen, die der Optimierung der Bauabläufe sowie der Sicherung des Risiko- und Störungsmanagements dienen und die Ausführungsarten technisch und unter Gesichtspunkten der Nachhaltigkeit optimieren. Weitere Projektinformationen können den Vergabeunterlagen, insbesondere der Ausführungsbeschreibung der Tragwerksplanung entnommen werden. Im Rahmen des Verhandlungsverfahrens werden die Bieter Gelegenheit erhalten, Optimierungsvorschläge gegenüber der im Leistungsverzeichnis vorgesehenen Ausführung zu unterbreiten. Die AG wird die von den Bietern eingereichten Optimierungsvorschläge in technischer und wirtschaftlicher Hinsicht prüfen. Kommt ein Optimierungsvorschlag nach dieser Prüfung zur Realisierung in Betracht, wird die AG dessen Berücksichtigung im Vergabeverfahren ermöglichen. Dies soll dadurch erfolgen, dass sie die betroffenen Leistungen im Leistungsverzeichnis (teil-)funktional ausgestaltet, so dass unterschiedliche Ausführungsvarianten angeboten werden können.

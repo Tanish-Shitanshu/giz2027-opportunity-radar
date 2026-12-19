@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 526693-2026
+Notice type: cn-standard
+Publication date: 2026-07-30+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Errichtung eines Aufzugs zur Herstellung der Barrierefreiheit, Sicherung des 2. baulichen Rettungsweges und Erweiterung durch einen Ersatzneubau des Ernst-Abbe-Gymnasiums, Wartburgallee 60 in 99817 Eisenach
+Notice title [ENG]: Germany – Structural shell work – Errichtung eines Aufzugs zur Herstellung der Barrierefreiheit, Sicherung des 2. baulichen Rettungsweges und Erweiterung durch einen Ersatzneubau des Ernst-Abbe-Gymnasiums, Wartburgallee 60 in 99817 Eisenach
+Procedure title [DEU]: Errichtung eines Aufzugs zur Herstellung der Barrierefreiheit, Sicherung des 2. baulichen Rettungsweges und Erweiterung durch einen Ersatzneubau des Ernst-Abbe-Gymnasiums, Wartburgallee 60 in 99817 Eisenach
+Buyer [DEU]: Stadtverwaltung Eisenach
+CPV: 45223220
+Place of performance (NUTS): DEG0R
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-10+02:00
+Procedure identifier: 72dee810-6d09-457a-8937-6e49944b8a71
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Eisenach beabsichtigt die Erweiterung des Ernst-Abbe-Gymnasiums am Standort Wartburgallee 60 durch einen massiven Erweiterungsneubau. Der Neubau wird parallel zur Grimmelgasse errichtet und schließt zweiseitig an die bestehende Sporthalle an. Das Gebäude hat folgende Hauptmaße: Länge: 55 m, Breite: 23 m, Höhe: 14 m, Anzahl der Geschosse: 3.Die Gründung erfolgt über Bohrpfähle, auf denen ein Tragrost aus Stahlbeton liegt. Die Baugrube wird mit einem Trägerbohlwandverbau gesichert. Die Konstruktion besteht hauptsächlich aus Stahlbeton, die Decken- und Wandbauteile werden in Ortbeton ausgeführt, ebenso der neue Aufzugsschacht. Treppenläufe und Podeste werden aus Fertigteilen bzw. Halbfertigteilen aus Stahlbeton hergestellt. Das Dach wird als Flachdach aus einer Stahlbetondecke mit umlaufender Attika ausgeführt.
+Lot title [DEU]: 2. BA Neubau Erweiterungsbau - Los 01: Rohbauarbeiten
+
+Lot description [DEU]:
+- 1 Stück Baustelleneinrichtung mit stationärem Baukran, 50 m Ausleger- 3.000 m³ Bodenaushub mit Abfuhr- 46 Stück Bohrpfähle, 88 cm, Länge Pfahl bis 14 m- 245 m² Trägerbohlwandverbau- 940 m² Trägerrost aus Stahlbetonbalken- 940 m² Fundamentplatte- 870 m² Außenwände aus Stahlbeton- 600 m² Innenwände aus Stahlbeton- 2.800 m² Stahlbetondecken, Ortbeton- 2.200 m² Innenwände Mauerwerk, KS und PP- 22 Stück Treppenläufe aus Stahlbeton als Fertigteil- 800 m Entwässerungsleitungen- 300 m Rohrgräben

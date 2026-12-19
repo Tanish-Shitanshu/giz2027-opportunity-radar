@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 770013-2026
+Notice type: can-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Fundamentaushub – 0039 - Rottal-Inn Kliniken KU Eggenfelden - Neubau OP-/Intensivabteilung - Baumeisterarbeiten
+Notice title [ENG]: Germany – Basement excavation work – 0039 - Rottal-Inn Kliniken KU Eggenfelden - Neubau OP-/Intensivabteilung - Baumeisterarbeiten
+Procedure title [DEU]: 0039 - Rottal-Inn Kliniken KU Eggenfelden - Neubau OP-/Intensivabteilung - Baumeisterarbeiten
+Buyer [DEU]: Rottal-Inn Kliniken KU
+Winner [DEU]: Andreas Bauer GmbH
+CPV: 45112420
+Place of performance (NUTS): DE22A
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 3b88b5e0-ecf2-495f-8b73-d7f483ff4cbd
+Official language: DEU
+
+Procedure description [DEU]:
+0039 - Rottal-Inn Kliniken KU Eggenfelden - Neubau OP- und Intensivabteilung - Baumeisterarbeiten
+Lot title [DEU]: 0039 - Rottal-Inn Kliniken KU Eggenfelden - Neubau OP-/Intensivabteilung - Baumeisterarbeiten
+
+Lot description [DEU]:
+Erdarbeiten – Restaushub, ca. 1.500 m3 Kanalbauarbeiten, ca. 170 m Abdichtung und Perimeterdämmung, ca. 3.600 m2 Verfüllung Baugrubenwinkel, ca. 1.400 m3 Betonbau-Ortbeton, ca. 5.800 m3 Bewehrungsstahl ca. 800 to Gerüstbauarbeiten ca. 3.800 m2 Mauerwerk KS-Trennwände, ca. 1.950 m2

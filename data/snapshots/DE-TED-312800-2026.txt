@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 312800-2026
+Notice type: can-standard
+Publication date: 2026-05-07+02:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Um- und Neubau Rathaus Grefrath - Stahlbetonfertigteil-Sitzbankelemente
+Notice title [ENG]: Germany – Concrete work – Um- und Neubau Rathaus Grefrath - Stahlbetonfertigteil-Sitzbankelemente
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Stahlbetonfertigteil-Sitzbankelemente
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: Ruhrtal-Bau GmbH
+CPV: 45262300, 44114200, 45262500, 45262511
+Place of performance (NUTS): DEA1E
+Procedure type: neg-wo-call
+Contract nature: works
+Total value: 81492.94 EUR
+Result value: 81492.94 EUR
+Procedure identifier: ea1ca73f-3aed-40fb-879b-c11995bfc931
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der bauseitige Rohbau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Leistungen: Lieferung und Montage von Stahlbetonfertigteil-Sitzbankelementen bestehend aus insg. 28 Stck. Einzelelementen (L-Steinsockel/Winkelstützen) à 12 Typen an Südfassade EG inkl. Perimeterdämmung, Dämmstoffstreifen, Befestigungsmaterial und Abdichtung der Bauteilfugen.
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Stahlbetonfertigteil-Sitzbankelemente
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der bauseitige Rohbau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind folgende Leistungen: Lieferung und Montage von Stahlbetonfertigteil-Sitzbankelementen bestehend aus insg. 28 Stck. Einzelelementen (L-Steinsockel/Winkelstützen) à 12 Typen an Südfassade EG inkl. Perimeterdämmung, Dämmstoffstreifen, Befestigungsmaterial und Abdichtung der Bauteilfugen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 699209-2026
+Notice type: cn-standard
+Publication date: 2026-10-09+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – KVP L361n Anschluss Talbrücke und Regenrückhaltebecken
+Notice title [ENG]: Germany – Road construction works – KVP L361n Anschluss Talbrücke und Regenrückhaltebecken
+Procedure title [DEU]: KVP L361n Anschluss Talbrücke und Regenrückhaltebecken
+Buyer [DEU]: Landesbetrieb Straßenbau NRW - Regionalniederlassung Ville-Eifel
+CPV: 45233120, 45233130
+Place of performance (NUTS): DEA27
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-10+01:00
+Procedure identifier: 06cd1fd7-aaff-4eb6-9642-77b84f99bb52
+Official language: DEU
+
+Procedure description [DEU]:
+L 361n Neubau KVP + Sanierung Fahrbahn L 361 Abs 1,7
+Lot title [DEU]: KVP L361n Anschluss Talbrücke und Regenrückhaltebecken
+
+Lot description [DEU]:
+Neubau KVP: - ca. 266 m3 Oberboden abtragen, - ca. 2.150 m3 Boden lösen, - ca. 650 m3 Boden einbauen, - ca. 400 m3 Oberboden andecken, - ca. 380 t Schotterrasen-Gemisch einbauen, - ca. 350 m Sickerrohrleitungen verlegen, - ca. 140 m Anschlussleitungen DN 150 herstellen, - ca. 400 m Entwässerungsleitungen aus Kunststoff herstellen, - ca. 50 m Entwässerungsleitungen aus Stahlbeton herstellen, - ca. 11 St Schächte herstellen, - ca. 15 St Straßenabläufe herstellen, - ca. 860 m3 Asphaltbefestigung aufnehmen/fräsen, - ca. 80 m3 Pechhaltige Befestigung aufnehmen und entsorgen, - ca. 2.000 m3 Schicht ohne Bindemittel aufnehmen, - ca. 5.000 t Frostschutzmaterial einbauen, - ca. 1.560 t Asphalttragschicht aus AC 32 T S herstellen, - ca. 325 t Asphalttragschicht aus AC 22 T L herstellen, - ca. 850 t Asphaltbinderschicht aus AC 16 B S SG, - ca. 200 t Asphaltdeckschicht aus SMA 8 herstellen, - ca. 150 t Gussasphaltdeckschicht aus MA 11 S herstellen, - ca. 85 t Asphaltdeckschicht aus AC 8 D S herstellen, - ca. 200 m Randeinfassung in Ortbetonbauweise herstellen, L 361 Fahrbahnsanierung: - ca. 9.400 m2 Asphaltdeck- und Binderschicht abfräsen - ca. 600 m2 Pechhaltige Befestigung abfräsen und entsorgen - ca. 375 t Asphalttragschicht AC 32 TS einbauen, - ca. 9.000 m2 Asphaltbinder AC 16 BS SG einbauen - ca. 9.300 m2 Splittmastixasphalt 8 S einbauen - ca. 2.550 m2 Asphaltdeckschicht Rad-/Gehweg abfräsen - ca. 15 St Wurzelschäden des Rad-/Gehweges sanieren, - ca. 2.550 m2 Asphalttragdeckschicht AC 16 TD herstellen,

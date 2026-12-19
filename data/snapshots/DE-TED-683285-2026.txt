@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 683285-2026
+Notice type: pin-only
+Publication date: 2026-10-05+02:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Lieferung und Montage einer Deckenstrahlheizung inkl. Wärmepumpen, LED-Beleuchtung für die Sporthalle Campus Niederpleis
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Lieferung und Montage einer Deckenstrahlheizung inkl. Wärmepumpen, LED-Beleuchtung für die Sporthalle Campus Niederpleis
+Procedure title [DEU]: Lieferung und Montage einer Deckenstrahlheizung inkl. Wärmepumpen, LED-Beleuchtung für die Sporthalle Campus Niederpleis
+Buyer [DEU]: Stadt Sankt Augustin
+CPV: 45331000
+Place of performance (NUTS): DEA2C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Es ist beabsichtigt, die 6-fach Sporthalle im Campus Niederpleis in Sankt Augustin mit einer Deckenstrahlheizung als geschlossene ballwurfsichere Stahlpaneldecke Modul 100 auszustatten. Die 6 Stahlpaneldeckenfelder werden zwischen die Unterzügen in einer Lage Unterkante Decke von 5cm oberhalb der Unterkante Unterzüge montiert. In die Decke wird die dimmbare LED-Beleuchtung, welche an die jeweilige Nutzung in Stufen angepasst werden soll, integriert. Für die Beheizung werden auf dem Umkleidedach zwei Wärmepumpen aufgestellt, wobei je 3 Deckenfelder (= eine Dreifachhalle) an einer Wärmepumpe über einen Regelkreis angeschlossen werden. Für die Bauzeit sind die 6 Wochen Sommerferien 2027 vorgesehen. Da es sich um einzelne Deckenfelder handelt, wird davon ausgegangen, dass mehrere Bautrupps die Arbeiten gleichzeitig an verschiedenen Deckenfeldern ausführen, damit die Ausfallzeit der Hallennutzung auf die Sommerferien begrenzt ist. Es steht aber die angegebene Ausführungszeit von 10 Wochen zur Verfügung. Die Ballwurfsicherheit der Decke ist als gesamtheitlicher Prüfnachweise zu belegen, wobei die Übereinstimmung der Ausführung zu bestätigen ist. Die erforderliche Beleuchtungsstärke ist anhand von Lichtberechnungen nachzuweisen. Die Leitungsverlegung der Elektroversorgung der Wärmepumpen ist Bestandteil des Leistungsumfanges. Zur Ausführung kommen: Ca. 2426 qm ballwurfsichere Stahlpaneldecke Modul 100 verteilt auf 6 Deckenfelder Ca. 120 ballwurfsichere systemgebundene dimmbare LED Leuchten Dali Steuerung 2 Wärmepumpen mit je 80 kW Heizen/Kühlen Weitspannträger zwischen den Unterzügen Verrohrung zwischen Wärmepumpen und Übergabestelle Deckenstrahlheizung Diverse Elektroleitungen

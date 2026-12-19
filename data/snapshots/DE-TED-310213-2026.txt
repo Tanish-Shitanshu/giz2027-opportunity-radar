@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 310213-2026
+Notice type: can-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Straßenpflaster- und Asphaltarbeiten – 14EU/26 TUFA - Außenanlagen
+Notice title [ENG]: Germany – Paving and asphalting works – 14EU/26 TUFA - Außenanlagen
+Procedure title [DEU]: 14EU/26 TUFA - Außenanlagen
+Buyer [DEU]: Stadt Trier
+Winner [DEU]: Ga-La-Bau Friedrich GmbH&CO.KG
+CPV: 45233222, 44163110, 45112700, 45221250, 45232450, 45232451, 45232452, 45232453, 45247112
+Place of performance (NUTS): DEB21
+Procedure type: open
+Contract nature: works
+Total value: 214900 EUR
+Result value: 214900 EUR
+Procedure identifier: c31ff2ec-62fd-43f1-bff0-ff15604f8666
+Official language: DEU
+
+Procedure description [DEU]:
+40 m³ Mauerwerk und Stahlbeton abbrechen 130 m³ Aushub 125 m³ Aufnehmen / Wiedereinbau, Schottertragschicht 10 m³ Stahlbeton Fundamente herstellen 30 m Stützwand aus Beton Stützwinkeln herstellen 80 m² Abdichtung, Bitumenbahn 45 m Abwasserkanal Polypropylen DN 100 – 200, 40 m Entwässerungsrinne und Einläufe 170 m Tiefbordsteine aus Beton 50 m Blockstufen aus Beton 750 m² Betonsteinpflaster 110 m² Rasenpflaster mit Rasenansaat 150 m² Retensionsmulde 40 St Fassadenrankpflanzen 130 St Unterpflanzung 170 St Rankpflanzen, Stauden und Gräser pflanzen
+Lot title [DEU]: 14EU/26 TUFA - Außenanlagen
+
+Lot description [DEU]:
+40 m³ Mauerwerk und Stahlbeton abbrechen 130 m³ Aushub 125 m³ Aufnehmen / Wiedereinbau, Schottertragschicht 10 m³ Stahlbeton Fundamente herstellen 30 m Stützwand aus Beton Stützwinkeln herstellen 80 m² Abdichtung, Bitumenbahn 45 m Abwasserkanal Polypropylen DN 100 – 200, 40 m Entwässerungsrinne und Einläufe 170 m Tiefbordsteine aus Beton 50 m Blockstufen aus Beton 750 m² Betonsteinpflaster 110 m² Rasenpflaster mit Rasenansaat 150 m² Retensionsmulde 40 St Fassadenrankpflanzen 130 St Unterpflanzung 170 St Rankpflanzen, Stauden und Gräser pflanzen

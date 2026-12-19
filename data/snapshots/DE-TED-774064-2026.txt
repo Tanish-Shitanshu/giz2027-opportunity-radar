@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 774064-2026
+Notice type: cn-standard
+Publication date: 2026-11-06+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Erweiterter Rohbau
+Notice title [ENG]: Germany – Building construction work – Erweiterter Rohbau
+Procedure title [DEU]: Erweiterter Rohbau
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Neubrandenburg
+CPV: 45210000
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-10+01:00
+Procedure identifier: 8e9f2c51-8df2-4d3f-a508-d0c99098160a
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung Rohbau für Dienst- und Nebengebäude, einschl. Büro-, WC/Sanitäranlagen und Schuttcontainer, Flächenbefestigungen, Schutzmaßnahmen, sowie Erdarbeiten, Betonarbeiten, Dämmung, WU-Abdichtung, Schalung, Maurerarbeiten, Verlegung Grundleitungen Abwasser etc., diverse Hauseinführungen, Baustrom, Bauwasser, Bauabwasser
+Lot title [DEU]: Erweiterter Rohbau
+
+Lot description [DEU]:
+Baustelleneinrichtung Rohbau für Dienst- und Nebengebäude, einschl. Büro-, WC/Sanitäranlagen und Schuttcontainer, Flächenbefestigungen, Schutzmaßnahmen, sowie Erdarbeiten, Betonarbeiten, Dämmung, WU-Abdichtung, Schalung, Maurerarbeiten, Verlegung Grundleitungen Abwasser etc., diverse Hauseinführungen, Baustrom, Bauwasser, Bauabwasser

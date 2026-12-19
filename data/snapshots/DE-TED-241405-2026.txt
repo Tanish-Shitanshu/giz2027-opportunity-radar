@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 241405-2026
+Notice type: can-standard
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – Neubau Historisches Rathaus Gronau - Dachdeckungsarbeiten
+Notice title [ENG]: Germany – Roof-covering work – Neubau Historisches Rathaus Gronau - Dachdeckungsarbeiten
+Procedure title [DEU]: Neubau Historisches Rathaus Gronau - Dachdeckungsarbeiten
+Buyer [DEU]: Stadt Gronau (Westf.)
+Winner [DEU]: HUKE & Co. GmbH
+CPV: 45261210, 45112713, 45261300, 45261320, 45261410, 45321000
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 431809.15 EUR
+Result value: 431809.15 EUR
+Estimated value: 0.01 EUR
+Procedure identifier: 875bec59-6a31-49bc-b07f-7d89d61e56a3
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäude Außenwände Die Tragkonstruktion der Gebäudeteile wird als Stahlbetonskelettbau mit Klinkervorsatzschale erstellt. Der Außenwandaufbau erfolgt mehrschichtig in Abfolge Stahlbeton, Dicke gemäß statischer Erfordernis, Dämmmaterial gemäß Anforderungen der EnEV und Vormauerschale in Ziegelmauerwerk. Profilierungen erfolgen durch Vor- oder Rücksprünge im Ziegelverband und als vorgefertigte eingefärbte Sichtbetonelemente in Sandsteinoptik oder ggf. aus Naturstein. Die Innenseiten der Außenwände erhalten einen Gipsputz. Die Fenster des Gebäudes werden teilweise als Elementfenster mit Fest- und Flügelelementen und als Alu-Pfostenriegelkonstruktion mit Wärmeschutzverglasung ausgeführt. Der Sonnenschutz auf der Ost-, West- und Südseite des Gebäudes erfolgt in Teilbereichen mit mittels außenliegender, verdeckt angeordneter Aluminiumraffstores, bzw. mit Folierungen. Die nach Norden orientierten Räume erhalten einen innenliegenden Blendschutz. Innenwände Tragende Innenwände werden gemäß statischer Erfordernis in Stahlbeton erstellt mit einem Gipsputz belegt und gestrichen. Nichttragende Trennwände zwischen den Büroräumen werden als doppelt beplanktes Gipskartonständerwerk ausgeführt. Die Innentüren sollen als raumhohe Holztürelemente mit den jeweils erforderlichen Brandschutz- und Schallschutzanforderungen ausgeführt werden. Die Gebäude A - D werden jeweils durch Wände in Bauart Brandwand voneinander getrennt. Die Geländer der Treppenhäuser werden in Stahlkonstruktionen erstellt, die Handläufe in Holz unter Berücksichtigung der Anforderungen der Unfallkasse. Decken Die Geschossdecken sind als Flachdecken mit einer inneren Stützenreihe, unterzugsfrei aus Flexibilitätsgründen vorgesehen, Dicke gemäß statischer Erfordernis. Die Decken in den Büroräumen werden als schallabsorbierende Heizdecken mit Deckenrandfries ausgeführt. Sonstige Abhangdecken sind entweder mit einer glatten oder gelochten GK-Oberfläche je nach raumakustischen Anforderungen vorgesehen. Der Fußbodenaufbau besteht aus einer Ausgleichsschicht gemäß Anforderung der DIN 18353, Trittschalldämmung, Estrich und dem Belag, Teilbereiche erhalten ein Fußboden-Heizungssystem. Im Erdgeschoss ist größtenteils ein Belag aus Natursteinplatten vorgesehen, der Sozialraum soll ggf. mit einem Holzparkett ausgelegt werden. In den Büroräumen soll ein noch zu bemusternder Teppichboden oder ein PVC- Belag verlegt werden. Alle übrigen Räume erhalten Böden gemäß der jeweiligen spezifischen Anforderung, z. B. Fliesen. Dächer Die Tragkonstruktion der unterschiedlich geneigten Satteldächer besteht aus einer Stahlträger- Konstruktion gemäß Tragwerksplanung mit dem wärmedämmtechnisch erforderlichen Schichtaufbau und einer Eindeckung mit Tonflachziegeln. Alle geneigten Dachflächen sollen großflächig mit PVPaneelen zum Eigenstromverbrauch belegt werden. Die Entwässerung erfolgt über außenliegende Dachrinnen und Regenfallrohre. Flachdächer werden bituminös abgedichtet und mit extensiver Begrünung ausgestattet.
+Lot title [DEU]: Neubau Historisches Rathaus Gronau - Dachdeckungsarbeiten
+
+Lot description [DEU]:
+Lieferung und Einbau von - ca. 1.340 m² Dachdeckung - ca. 1.340 m² Wärmedämmung - ca. 222 m Fallrohre - ca. 187 m Regenrinnen - ca. 104 m² Flachdach mit Dachbegrünung Ausführungsfristen: Gewerk Dachdecker (Arbeitstage = AT = Montag bis Freitag) Dauer: AT 480 Beginn: ca. 08.06.2026 Ende: ca. 30.09.2027

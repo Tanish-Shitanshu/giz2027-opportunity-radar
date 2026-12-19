@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 187759-2026
+Notice type: cn-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Neubau eines Studentenwohnheimes mit KITA in Regensburg - CANDIS Academia - Kellertrennwände
+Notice title [ENG]: Germany – Building construction work – Neubau eines Studentenwohnheimes mit KITA in Regensburg - CANDIS Academia - Kellertrennwände
+Procedure title [DEU]: Neubau eines Studentenwohnheimes mit KITA in Regensburg - CANDIS Academia - Kellertrennwände
+Buyer [DEU]: Ferdinand Schmack jun. GmbH
+CPV: 45210000, 45211000, 45211200
+Place of performance (NUTS): DE232
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-27+01:00
+Procedure identifier: 1f3ddecd-86c6-42a2-b386-22184c86691a
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines sechsstöckigen geförderten Studentenwohnheimes mit 220 Appartements und viergruppiger Kindertagesstätte im EG, sowie einem UG mit Stellplätzen, Technik- und Kellerräumen - öffentliche Ausschreibung des Gewerks Kellertrennwände inkl. Fahrradparkern
+Lot title [DEU]: Neubau eines Studentenwohnheimes mit KITA in Regensburg - CANDIS Academia - Kellertrennwände
+
+Lot description [DEU]:
+Ausführung von Kellertrennwänden und Fahrradabstellanlagen im Untergeschoss Lieferung und Montage feuerverzinkter Stahl-Gittertrennwandsysteme, Höhe ca. 2,00 m, Maschenweite 50/200 mm Wandanschlüsse an Stahlbeton sowie Trennwandanschlüsse Schiebe- und Anschlagtüren im System Türen mit Zylinderschloss bzw. Vorrichtung für Vorhängeschloss Übersteigschutz ca. 80 cm Lieferung und Aufstellung feuerverzinkter Fahrradständer (verschiedene Breiten) inkl. Reihenverbindungen

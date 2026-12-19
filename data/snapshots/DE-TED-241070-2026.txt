@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 241070-2026
+Notice type: cn-standard
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 96 - Akustikpaneele PET-Filzoberfläche
+Notice title [ENG]: Germany – Building construction work – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 96 - Akustikpaneele PET-Filzoberfläche
+Procedure title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 96 - Akustikpaneele PET-Filzoberfläche
+Buyer [DEU]: Wohnungsbaugesellschaft der Stadt Wittenberge mbH
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 35000 EUR
+Estimated value: 35000 EUR
+Tender deadline: 2026-05-11+02:00
+Procedure identifier: 8bfd6a89-f918-490a-a89e-4e34a87cb8a2
+Official language: DEU
+
+Procedure description [DEU]:
+Im Auftrag der Wohnungsbaugesellschaft der Stadt Wittenberge mbH erfolgt die vollständige Sanierung des Bahnhofsempfangsgebäudes in Wittenberge. Das denkmalgeschützte Bahnhofsgebäude (Einzeldenkmal) befindet sich auf dem Bahnhofsvorplatz (Salomon-Herz-Platz) der Stadt Wittenberge. Östlich des Gebäudes schließen der Hausbahnsteig und der Gleiskörper der Bahn an. Die Brutto - Grundfläche (BGF) des Gebäudes beträgt 7.564 m² Das Gebäude gliedert sich nach Errichtungszeit und Nutzung in vier Bauteile: - BT A: dreigeschossiger Mauerwerksbau von 1846, Keller mit Außenwänden aus Feldstein- und Zwischenwänden aus Ziegelmauerwerk, Geschossdecke über KG tlw. als Ziegelkappendecken, tlw. später massiv, obere Geschossdecken Holzbalken mit Fehlboden, flaches Drempelgeschoss mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT A leerstehend - BT B1 und B2: zweigeschossiger Mauerwerksbau als Erweiterung 1873, Keller mit Ziegelmauerwerk, Geschossdecke über KG als Ziegelkappendecken, tlw. später massiv, obere Geschossdecke Holzbalken mit Fehlboden, Kriechdach mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT B1 mit zweigeschossigem Saal, BT B2 in Nutzung (Büro- und Funktionsräume Deutsche Bahn) - BT C: eingeschossiger Mauerwerksbau als Erweiterung 1924, Teilunterkellerung, Außenwände in Ortbeton, Decken über KG: Stahlsteindecken zwischen Trägern Gebäudeabmessungen insgesamt (größte Ausdehnung) Gebäudebreite: ca. 112 m Gebäudetiefe: ca. 25 m Gebäudehöhe: ca. 17m
+Lot title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 96 - Akustikpaneele PET-Filzoberfläche
+
+Lot description [DEU]:
+Die in diesem Leistungsverzeichnis beschriebenen Leistungen umfassen die Lieferung und Montage von Akustikpaneelen mit filzartiger Oberfläche aus PET in verschiedenen Farben einschl. Unterkonstruktion: - ca. 75 m² an Decken - ca. 185 m² an Wänden Gesonderte Anfahrten entsprechend des Bauablaufs zur zeitlich gestaffelten Ausführung der Arbeiten sind in die Kalkulation einzurechnen. Die Ausführung erfolgt im laufenden Betrieb des Bürogebäudes und erfordert Schutz- und Reinigungsmaßnahmen. Die Montagezeiten sind darauf abzustellen.

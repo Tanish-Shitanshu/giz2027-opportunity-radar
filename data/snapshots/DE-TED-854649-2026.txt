@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854649-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Ersatzneubau Kita St. Afra, Markt Mering - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Ersatzneubau Kita St. Afra, Markt Mering - Rohbauarbeiten
+Procedure title [DEU]: Ersatzneubau Kita St. Afra, Markt Mering - Rohbauarbeiten
+Buyer [DEU]: Markt Mering
+CPV: 45223220
+Place of performance (NUTS): DE275
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: fbc5c286-b269-40be-a1d4-475cd92fb51a
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau Kita St. Afra (5-Gruppen), Markt Mering
+Lot title [DEU]: Ersatzneubau Kita St. Afra, Markt Mering - Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten: Herstellen eines Neubaus mit tragende Konstruktion aus Stahlbetonwänden und Stahlbetondeckenplatten. Das Gebäude wird flächig gegründet und ist nicht unterkellert. Erdgeschoss + 1. Obergeschoss in Massivbauweise, Dachgeschoss in Holzbauweise als Staffelgeschoss in dem lediglich das Treppenhaus in Stahlbeton ausgeführt wird. •Aushubarbeiten Grundleitungen, ca. 300 lfm. •Aushub Streifenfundamente ca. 400 m³ •Bodenplatte ca. 700 m² •Stahlbetonwände Innen & Außen ca. 1350 m² Ansichtsfläche •Stahlbeton Decken ca. 1040 m² •Mauerwerksarbeiten ca. 40 m²

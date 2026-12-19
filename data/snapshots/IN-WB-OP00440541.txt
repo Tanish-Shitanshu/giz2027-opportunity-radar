@@ -1,0 +1,39 @@
+Source: World Bank procurement notices
+Notice: OP00440541
+Notice type: Contract Award
+Notice date: 23-Apr-2026
+Country: India
+Project: P505190 - Bihar Water Security and Irrigation Modernization Project
+Bid reference: IN-BIHAR/WRD/BWSIMP/WORKS/25-26/WKMC/P1
+Bid description: Rehabilitation and Modernization of Western Kosi Main Canal from km. 0.00 to km. 18.29 (India Portion) of Wester Kosi Irrigation Scheme under Bihar Water Security and Irrigation Modernization Project (BWSIMP)- (Package-1)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P505190-Bihar Water Security and Irrigation Modernization Project
+Loan/Credit/TF Info:IBRD-98780
+Bid/Contract Reference No:IN-BIHAR/WRD/BWSIMP/WORKS/25-26/WKMC/P1
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Rehabilitation and Modernization of Western Kosi Main Canal from KM 0.00 to KM 18.29 (India Portion) of Western Kosi Irrigation Scheme under Bihar Water Security and Irrigation Modernization Project
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/04/08
+Duration of Contract
+24 Month(s)
+Awarded Bidder(s):
+AMR INDIA LIMITED (870411)
+[REDACTED]
+Country: India
+BROADWAY LINKS PRIVATE LIMITED (1056263)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 2652413856.32
+Signed Contract price
+INR 2652413856.32
+[REDACTED]

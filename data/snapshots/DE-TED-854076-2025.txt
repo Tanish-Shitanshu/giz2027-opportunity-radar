@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854076-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bau von Parkhäusern – Parkhaus 70-00291-2270-01 - PR1132571-2270-B
+Notice title [ENG]: Germany – Car park building construction work – Parkhaus 70-00291-2270-01 - PR1132571-2270-B
+Procedure title [DEU]: Parkhaus 70-00291-2270-01 - PR1132571-2270-B
+Buyer [DEU]: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau
+CPV: 45213312
+Place of performance (NUTS): DE21H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-20+01:00
+Procedure identifier: 2792618d-5929-4edd-a52e-7e7c01170953
+Official language: DEU
+
+Procedure description [DEU]:
+Parkhaus 70-00291-2270-01
+Lot title [DEU]: Parkhaus 70-00291-2270-01
+
+Lot description [DEU]:
+"* Termine zur Durchführung der Hauptleistung auf der Baustelle: Leistungsbeginn 04.05.2026; Leistungsende 30.10.2026 * Einzeltermine: Werk-/Ausführungsplanung: Gründung / Bodenverbesserung - 30.04.2026 | Fundamente / Bodenplatte - 29.05.2026 | Tragwerk - 30.06.2026 Ausführungstermine: Rohbau incl. Notabdichtung - 30.09.2026 | Fassade / Dach - 30.10.2026 | Abnahme / Mängelbeseitigung - 30.11.2026 | Übergabe Dokumentation - 30.11.2026 | Probebetrieb / Inbetriebnahme - 11.12.2026 | Vorlage TÜV / SV-Prüfungen - 11.12.2026 | Übergabe - 19.12.2026 * Beschreibung der Beschaffung: Errichtung Parkhaus als GÜ-Leistung mittels funktionaler Leistungsbeschreibung. Aufgrund der städtebaulichen Rahmenbedingungen ergibt sich ein länglicher Baukörper mit den Abmessungen 54,17m x 32,84m. Vorgesehen sind 6 Ebenen im Split-Level-Prinzip, bei dem jeweils 2 versetzte Ebenen ein Vollgeschoß bilden. Insgesamt werden zunächst 199 Stellplätze auf 6 Etagen nachgewiesen. Eine Dachfläche ist für dafür nicht vorgesehen. Das Gebäude ist für eine spätere Erweiterung auf bis zu 10 Ebenen konzipiert. Die statische und konstruktive Auslegung der ausgeschriebenen Baumaßnahme stellt sicher, dass die spätere Aufstockung ohne grundlegende Eingriffe möglich ist. Die Ebenen 9 und 10 stellen in diesem Fall die Dachfläche der unteren Ebenen dar, wo eine PV-Anlage nachgerüstet wird. Die natürliche Belüftung erfolgt über eine Fassadenstruktur im Verhältnis 1:2 - ein Drittel der Fassadenflächen bleibt offen, zwei Drittel werden mit vertikaler Begrünung gestaltet. Das Konstruktionsraster basiert auf einem Achsmaß von 2,50m. Die notwendige Spannweite von ca. 16,00m für beidseitige Senkrechtparker mit Fahrgasse wird dabei eingehalten. Die Position der Stützen dient zugleich als Orientierungshilfe, da sich die Markierungen der Stellplätze an ihnen ausrichten. Die Tragstruktur wird sichtbar errichtet, sodass die Stützen aus Stahl oder Stahlbeton und die Stahlbetondecken nicht ergänzend noch verkleidet bzw beschichtet werden müssen. Die nichttragenden Innenwände werden als Industrie-Sichtmauerwerk geplant. " "Der Errichter (AN/Subunternehmer, muss als Installationsunternehmen bei den Stadtwerken München gelistet sein oder einen Gasteintrag besitzen. TAB SWM: https://www.swm-infrastruktur.de/strom/netzanschluss/te chnische-mindestanforderungen" | "Nebenangebote sind unter Berücksichfigung der Angaben im FB 226 grundsätzlich zulässig,auch ohne Hauptangebot. Zu beachten ist jedoch wie folgt für Nebenangebote ohne Hauptangebot: Für Nebenangebote ohne Hauptangebot ist die veröﬀentlichte LV-Struktur mit allen Pos. und deren Nummerierung zwingend zu übernehmen. Die Vergleichbarkeit der Angebote ist sonst nicht gegeben und eine Wertung dann nicht möglich."

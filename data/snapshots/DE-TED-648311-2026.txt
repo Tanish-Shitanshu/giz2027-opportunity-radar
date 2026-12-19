@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 648311-2026
+Notice type: can-standard
+Publication date: 2026-09-21+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Bürgerhaus Burg Stargard - LOS 3, Rohbau Altbau
+Notice title [ENG]: Germany – Building construction work – Bürgerhaus Burg Stargard - LOS 3, Rohbau Altbau
+Procedure title [DEU]: Bürgerhaus Burg Stargard - LOS 3, Rohbau Altbau
+Buyer [DEU]: Vergabestelle Amt Stargarder Land
+Winner [DEU]: BU Reckert
+CPV: 45210000
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Total value: 766800.32 EUR
+Result value: 766800.32 EUR
+Procedure identifier: 804222eb-5977-4c39-814c-923233287692
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Burg Stargard beabsichtigt die Errichtung eines im Zentrum der Stadt gelegenen Bürgerhauses unter Einbeziehung des denkmalgeschützten ehemaligen Wohnhauses Marktstr. 7 an der nordöstlichen Begrenzung des Marktplatzes. Auf dem Grundstück Marktstr. 5 soll ein nicht unterkellerter 2- geschossiger Neubau mit ausgebautem Dachgeschoss und Ratssaal im Erdgeschoss errichtet werden. Notwendiges Treppenhaus und barrierefreier Aufzug sind dem Neubau zugeordnet. Über ein großzügiges Foyer im Erdgeschoss und Brückenübergängen in den darüber liegenden Geschossen erfolgt die Anbindung an den Bestandsbau Marktstr. 7. Ein Anbau im rückwärtigen Bereich der Marktstr. 7 wurde aufgrund irreparabler Schädigung bereits zurück gebaut werden und wird durch einen Neubau für die Sanitärbereiche ersetzt. Die Ausschreibung beinhaltet alle für die Sanierung des Altbaus Marktstraße 7 erforderlichen Arbeiten wie: Erdbau-, Stahlbeton-, Maurer-, Zimmerer-, Stahlbau- und Putzarbeiten. Bauzeit: Baubeginn: Juni 2024 Gesamtfertigstellung der Leistung: Juni 2026
+Lot title [DEU]: Los 3 - Rohbau Altbau
+
+Lot description [DEU]:
+Die Stadt Burg Stargard beabsichtigt die Errichtung eines im Zentrum der Stadt gelegenen Bürgerhauses unter Einbeziehung des denkmalgeschützten ehemaligen Wohnhauses Marktstr. 7 an der nordöstlichen Begrenzung des Marktplatzes. Die Errichtung des 2-geschossigen Gebäudes als Fachwerkbau geht auf das Jahr 1715 zurück, seine erhaltene Gestalt beruht auf umfangreichen Umbauten um 1818. Auf dem Grundstück Marktstr. 5 soll ein nicht unterkellerter 2- geschossiger Neubau mit ausgebautem Dachgeschoss und Ratssaal im Erdgeschoss errichtet werden. Notwendiges Treppenhaus und barrierefreier Aufzug sind dem Neubau zugeordnet. Über ein großzügiges Foyer im Erdgeschoss und Brückenübergängen in den darüber liegenden Geschossen erfolgt die Anbindung an den Bestand Marktstr. 7. Ein Anbau im rückwärtigen Bereich der Marktstr. 7 wurde aufgrund irreparabler Schädigung bereits zurück gebaut und wird durch einen Neubau für die Sanitärbereiche ersetzt. Grundlage der vorliegenden Ausschreibung sind die Rohbauleistungen für den denkmalgeschützten Altbestand der Markstraße 7, zuzüglich der Zimmererarbeiten für den Dachstuhl des Neubaus Markstraße 5 und des rückwärtigen Sanitäranbaus Marktstraße 7. Die Rüstung wird bauseits gestellt.

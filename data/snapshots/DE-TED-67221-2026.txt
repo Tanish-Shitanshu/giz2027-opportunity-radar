@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 67221-2026
+Notice type: can-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Bau von Feuerwachen – Holzbau Feuerwehr Birk
+Notice title [ENG]: Germany – Fire station construction work – Holzbau Feuerwehr Birk
+Procedure title [DEU]: Holzbau Feuerwehr Birk
+Buyer [DEU]: Zentrale Vergabestelle Stadt Lohmar
+Winner [DEU]: Grossmann Bau GmbH & Co. KG Birgit Schaffitz
+CPV: 45216121, 45223210, 45324000, 45422000, 45422100
+Place of performance (NUTS): DEA2C
+Procedure type: open
+Contract nature: works
+Total value: 783410.98 EUR
+Result value: 783410.98 EUR
+Procedure identifier: 5b52f201-7128-4a6c-bbdb-dd8db4ad8d69
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmerer/Holzbauarbeiten
+Lot title [DEU]: Holzbau Feuerwehr Birk
+
+Lot description [DEU]:
+Die Stadt Lohmar beabsichtigt den Bau des Feuerwehrgerätehauses in der "Zur neuen Schule 10", Lohmar-Birk Das Gebäude ist L-förmig konstruiert und besteht aus einer Fahrzeughalle und einem Sozialtrakt. Das Tragwerk des Gebäudes ist in Hybridbauweise geplant, welches zum Teil in Stahlbeton- zum Teil als Holzbau ausgeführt wird. übergeordnete Leistungsmengen: Baustelleneinrichtung 500 m2 Holzständerwände 100 m2 Holzständerwand in REI 30 20 m3 Tragende Wandkonstruktion KVH/ Bauschnittholz 1300 m2 Brettschichtholzdecken 6 St Brettschichtholzbinder 0,28 x 1,52 x 15,4 ca. 600 kg Kleineisenteile ca. 160 m Stahlträger IPE/HEM/RRO/QRO in diversen Abmessungen 650 m2 Außenwandbekleidung als Stülpschalung einschließlich Unterkonstruktion 170 m2 Brandschutzbekleidungen in F30

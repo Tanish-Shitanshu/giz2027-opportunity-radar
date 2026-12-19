@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00434852
+Notice type: Contract Award
+Notice date: 26-Mar-2026
+Country: India
+Project: P158522 - Tamil Nadu Irrigated Agriculture Modernization Project
+Bid reference: 02/TNIAMP/PWD/MDPU/CIVIL WORKS/ 2021- 22
+Bid description: Modernisation of Conference Hall in the First floor of MDPU office in the PWD Campus Chepauk, chennai-5. (CIVIL WORKS)
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P158522-Tamil Nadu Irrigated Agriculture Modernization Project
+Loan/Credit/TF Info:IBRD-87970
+Bid/Contract Reference No:02/TNIAMP/PWD/MDPU/CIVIL WORKS/ 2021- 22
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Modernisation of Conference Hall in the First floor of MDPU office in the PWD Campus Chepauk, chennai-5. (CIVIL WORKS)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/04/05
+Duration of Contract
+1.5 Month(s)
+Awarded Bidder(s):
+SKB CONSTRUCTION (497745)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 2263696.00
+Evaluated Bid Price
+INR 2263696.00
+Signed Contract price
+INR 2263696.00
+[REDACTED]

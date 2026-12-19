@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 144966-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Gemeinde Zolling
+CPV: 45262310, 45262100, 45214100
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-02+02:00
+Procedure identifier: d518651c-a34f-4ebd-9e84-05439f2c0828
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstbauarbeiten ca. 420 m² Fundamenterder Erdleitung ca. 200 m, Ringerder ca. 300 m Grundleitungen unter der Bodenplatte ca. 130 m Stahlbeton Bodenplatte ca. 200 m³ Stahlbeton Wände, Decken ca. 52 m³ Perimeterdämmung unter der Bodenplatte ca. 630 m² Stahlbeton Fertigteil-Treppen 3 Stck Betonstahl 26.000 kg
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Gerüstbauarbeiten ca. 420 m² Fundamenterder Erdleitung ca. 200 m, Ringerder ca. 300 m Grundleitungen unter der Bodenplatte ca. 130 m Stahlbeton Bodenplatte ca. 200 m³ Stahlbeton Wände, Decken ca. 52 m³ Perimeterdämmung unter der Bodenplatte ca. 630 m² Stahlbeton Fertigteil-Treppen 3 Stck Betonstahl 26.000 kg

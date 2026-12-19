@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 177636-2026
+Notice type: cn-standard
+Publication date: 2026-03-13+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: WC-Trennwände
+Notice title [ENG]: Germany – Building construction work – Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: WC-Trennwände
+Procedure title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: WC-Trennwände
+Buyer [DEU]: Landkreis Regen
+CPV: 45210000, 45214000, 45421141
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-16+02:00
+Procedure identifier: 584a127e-56b4-4c81-9abd-f4785b238b30
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudeabmessungen: Hauptgebäude Schule: bestehend aus UG, EG, 1.OG und 2.OG L/B ca. 103 m x 87,5 m, Höhe bis ca. 17 m Nebengebäude Metall: bestehend aus UG L/B ca. 18,5 m x 7,8 m, Höhe bis ca. 5 m Nebengebäude Müll- u. Fahrradunterstelle: bestehend aus EG L/B ca. 17,1 m x 5,2 m, Höhe bis ca. 3,5 m Heizgebäude: bestehend aus 1. UG und 2. UG L/B ca. 16,75 m x 7,0 m, Höhe bis ca. 8,5 m Nebengebäude Holz/Bau: bestehend aus EG L/B ca. 23,15 m x 7,35 m, Höhe bis ca. 5,5 m Baubeschreibung: Rohbau: Untergeschoss, Treppenhauskerne und Zentralbereich/Aula aus Stahlbeton, teilweise Sichtbeton, restliche Außen- und Innenwände in Holzbauweise, Innenwände teilweise aus GKB, Decken in Holz-Beton-Verbunddecken Fassaden: Holzverschalung mit dahinterliegender Wärmedämmung Dachkonstruktion: Flachdach, teilweise begrünt Fenster- und Außentüren: - Metallkonstruktion - Holz-Alu-Konstruktion Sonnenschutz: Raffstore Abgehängte Decken: aus GK-Bauplatten, teilweise als GK-Lochdecken bzw. Holz-Akustikdecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: Zementestrich und Beläge aus Kautschuk, Parkett und Fliesen mit Fußbodenheizung Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Ersatzneubau der Staatlichen Berufsschule in Regen mit FOS: WC-Trennwände
+
+Lot description [DEU]:
+WC-Trennwände aus Vollkernplatten: 4 Stück 3-Kabinenanlage 4 Stück 2-Kabinenanlage mit Seitenwand 2 Stück 2-Kabinenanlage 9 Stück Schamwand

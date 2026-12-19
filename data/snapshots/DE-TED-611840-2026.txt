@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 611840-2026
+Notice type: cn-standard
+Publication date: 2026-09-04+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Innenputzarbeiten zur Sanierung des Hallen- und Freibades in 30982 Pattensen
+Notice title [ENG]: Germany – Plastering work – Innenputzarbeiten zur Sanierung des Hallen- und Freibades in 30982 Pattensen
+Procedure title [DEU]: Innenputzarbeiten zur Sanierung des Hallen- und Freibades in 30982 Pattensen
+Buyer [DEU]: Stadt Pattensen
+CPV: 45410000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-08+02:00
+Procedure identifier: 87e278af-4002-4cec-9abc-14cc84157f4a
+Official language: DEU
+
+Procedure description [DEU]:
+Im Rahmen der Sanierung des beschriebenen Hallen- und Freibades in Pattensen sollen Innenputzarbeiten durchgeführt werden.
+Lot title [DEU]: Innenputzarbeiten zur Sanierung des Hallen- und Freibades in 30982 Pattensen
+
+Lot description [DEU]:
+Dieses Leistungsverzeichnis deckt im Rahmen des genannten Bauvorhabens die notwendigen Arbeiten im Gewerk Innenputzarbeiten ab und beinhaltet die Leistungen Innenwandputz auf vorhandene Wandfliesen, auf Stahlbeton und auf Mauerwerk

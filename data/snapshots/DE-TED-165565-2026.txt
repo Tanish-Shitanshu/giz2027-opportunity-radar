@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 165565-2026
+Notice type: can-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau-, Verbau, Erdarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbau-, Verbau, Erdarbeiten
+Procedure title [DEU]: Rohbau-, Verbau, Erdarbeiten
+Buyer [DEU]: Ministerium für Finanzen und Digitalisierung Mecklenburg-Vorpommern
+Winner [DEU]: Paul Althans GmbH & Co KG
+CPV: 45223220, 45112500
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Total value: 763887.42 EUR
+Result value: 763887.42 EUR
+Procedure identifier: e004b187-5368-460c-9bdd-515c25d2c7e7
+Official language: DEU
+
+Procedure description [DEU]:
+2 psch Kranstandorte herrichten, 260 m² Verbau unverrohrtes Bohrverfahren, Trägerbohlwand, 1.300 m³ Baugrubenaushub UG 275 m³ Baugruben-, Fundamentaushub EG, 200 m³ Glaschaumschotter, 210 m GL, 110 m³ wu-Bodenplatte d=35cm, 225 m² wu-Ortbeton-Außenwand, 145 m² Beton-Innenwände UG, 320 m² Beton-Geschossdecke UG, d bis 40cm, 272 m² Bodenplatte EG, d bis 40cm, ...
+Lot title [DEU]: Rohbau-, Verbau, Erdarbeiten
+
+Lot description [DEU]:
+2 psch Kranstandorte herrichten, 260 m² Verbau unverrohrtes Bohrverfahren, Trägerbohlwand, 1.300 m³ Baugrubenaushub UG 275 m³ Baugruben-, Fundamentaushub EG, 200 m³ Glaschaumschotter, 210 m GL, 110 m³ wu-Bodenplatte d=35cm, 225 m² wu-Ortbeton-Außenwand, 145 m² Beton-Innenwände UG, 320 m² Beton-Geschossdecke UG, d bis 40cm, 272 m² Bodenplatte EG, d bis 40cm, ...

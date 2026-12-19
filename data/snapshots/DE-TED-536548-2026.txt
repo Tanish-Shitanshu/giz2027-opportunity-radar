@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 536548-2026
+Notice type: cn-standard
+Publication date: 2026-08-03+02:00
+Notice title [DEU]: Deutschland – Wärmedämmarbeiten – Los 009 Fassadenarbeiten WDVS mit Klinker, Neubau Sporthalle Artur-Becker OS
+Notice title [ENG]: Germany – Thermal insulation work – Los 009 Fassadenarbeiten WDVS mit Klinker, Neubau Sporthalle Artur-Becker OS
+Procedure title [DEU]: Los 009 Fassadenarbeiten WDVS mit Klinker, Neubau Sporthalle Artur-Becker OS
+Buyer [DEU]: Große Kreisstadt Delitzsch, SG 65
+CPV: 45321000, 45443000, 45410000
+Place of performance (NUTS): DED53
+Procedure type: open
+Contract nature: works
+Total value: 198000 EUR
+Estimated value: 198000 EUR
+Tender deadline: 2026-09-03+02:00
+Procedure identifier: f6f591aa-e904-4583-95d1-f05d5fe2f746
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 275 m2 Vorarbeiten, prüfen und reinigen Untergrund aus Stahlbeton, ca. 275 m2 Ausgleichsputz als Kalk-Zement-Putz ca. 275 m2 WVDS mit Dämmschicht Steinwolle, Höhe b. 3,5m, Armierungsschicht, Klinker DF im Wilden Verband ca. 275 m2 Gerüste
+Lot title [DEU]: Los 009 Fassadenarbeiten WDVS mit Klinker
+
+Lot description [DEU]:
+ca. 275 m2 Vorarbeiten, prüfen und reinigen Untergrund aus Stahlbeton, ca. 275 m2 Ausgleichsputz als Kalk-Zement-Putz ca. 275 m2 WVDS mit Dämmschicht Steinwolle, Höhe b. 3,5m, Armierungsschicht, Klinker DF im Wilden Verband ca. 275 m2 Gerüste

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 867025-2026
+Notice type: cn-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Ganztag Bonifatiusschule Dachdeckerarbeiten
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Ganztag Bonifatiusschule Dachdeckerarbeiten
+Procedure title [DEU]: Ganztag Bonifatiusschule Dachdeckerarbeiten
+Buyer [DEU]: Vergabestelle der Stadt Fulda
+CPV: 45260000
+Place of performance (NUTS): DE732
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: 0e61f554-7371-4a0b-8d8e-7f69b8a34c9d
+Official language: DEU
+
+Procedure description [DEU]:
+Dachdecker- Dachbegrünungsarbeiten
+Lot title [DEU]: Ganztag Bonifatiusschule Dachdeckerarbeiten
+
+Lot description [DEU]:
+Dach- und Begrünungsarbeiten - Bonifatiusschule Fulda Gegenstand der Ausschreibung sind die Dachdeckungs- und Begrünungsarbeiten für den Neubau der Bonifatiusschule in Fulda. Der Neubau ersetzt die Bestandsgebäude C und D, diese wurden bereits abgebrochen. Er wird in Massivbauweise (Stahlbeton) als zweige-schossiger, längsgerichteter Riegel errichtet und bildet künftig den Gebäudeteil C als Ausbau zur Ganztagsschule mit Mensa (Gebäudeklasse 3). Das Gebäude ist als nicht unterkellerter, teilweise in die Hanglage eingebundener Massivbau mit Flachdach ausgebildet. Die Dachflä-chen werden als Warmdächer mit Gefälledämmung und Kunststoffabdichtung ausgeführt und erhalten eine extensive bzw. intensive Begrünung. Die Leistungen umfassen unter anderem die Herstellung der Dachaufbauten einschließlich Dämmung und Abdichtung, Dachbegrünun-gen, PV-Unterkonstruktion, Dachentwässerung, Dachausstieg und Dachgeländer sowie die Abdichtung der Bodenplatte einschließlich der erforderlichen Anschlüsse. Dachabdichtung FPO, 1,8 mm, Dachflächen und Vordächer ca. 723 m² EPS-Grunddämmung 100 mm und EPS-Gefälledämmung, 1,5 %, jeweils ca. 705 m² Attika-/Wanddämmung EPS ca. 67 m² Attikaoberseitendämmung XPS ca. 158 m Intensive Dachbegrünung Nebendach ca. 115 m² Extensive Dachbegrünung Hauptdach ca. 442 m² Drän- und Speicherelemente inkl. Filterschicht ca. 618 m² Kiesflächen auf den Dachflächen ca. 146 m² Kies- und Sicherheitsstreifen ca. 220 m Unterkonstruktionen für PV-Anlage 45 Stk. Dachabläufe DN 100 5 Stk. Notüberläufe DN 100 Hauptdach 4 Stk. Regenwasserfallrohr DN 100 ca. 20 m Regenwasserleitung DN 70 ca. 5 m Innendachrinne Aluminium Vordächer ca. 9 m Notabläufe Vordächer 2 Stk. Dachausstieg mit Scherentreppe 1 Stk. Dachgeländer, selbsttragend und klappbar ca. 137 m Abdichtung Bodenplatte, einlagig Bitumen ca. 575 m² Abdichtung an aufgehenden Bauteilen ca. 180 m

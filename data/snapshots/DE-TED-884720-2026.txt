@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884720-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Zimmererarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Zimmererarbeiten
+Procedure title [DEU]: Zimmererarbeiten
+Buyer [DEU]: Land Berlin, vertreten durch das Bezirksamt Treptow-Köpenick von Berlin
+CPV: 45422000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 268907.56 EUR
+Estimated value: 268907.56 EUR
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 9086629d-4cfa-469b-9ed0-3b8633d2ab92
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch und Neuerrichtung des Dachstuhles (ca. 1.100m²) des denkmalgeschützten Gebäudes mit den wesentlichen Leistungen: - Abbruch Dachflächen aus Ziegel und Metall - Rückbau und Entsorgung der belasteten Dachholzkonstruktion - Ertüchtigung der letzten Decke mit Stahlanlaschungen - Errichtung einer Stahlstützkonstruktion auf der Decke - Neuerrichtung des Dachstuhles
+Lot title [DEU]: Zimmererarbeiten
+
+Lot description [DEU]:
+Abbruch und Neuerrichtung des Dachstuhles (ca. 1.100m²) des denkmalgeschützten Gebäudes mit den wesentlichen Leistungen: - Abbruch Dachflächen aus Ziegel und Metall - Rückbau und Entsorgung der belasteten Dachholzkonstruktion - Ertüchtigung der letzten Decke mit Stahlanlaschungen - Errichtung einer Stahlstützkonstruktion auf der Decke - Neuerrichtung des Dachstuhles

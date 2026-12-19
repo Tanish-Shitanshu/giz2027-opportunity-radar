@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00417624
+Notice type: Contract Award
+Notice date: 23-Dec-2025
+Country: India
+Project: P510002 - Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Bid reference: IN-PWRD, ASSAM-493452-CW-RFB
+Bid description: Upgradation and 4-year maintenance of Corridor-2 (Thongikro – Moulkang - Simtuilong – Semkhor – Maibang - Gunjung - Jorai – Longkuk Section in Dima Hasao District): Semkhor (Km. 30/700) to Near Maibang (Km 54/476) under ADRHARDP, Package Length=23.546 km
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P510002-Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-PWRD, ASSAM-493452-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation and 4-year maintenance of Corridor-2: Semkhor (Km. 30/700) to Near Maibang (Km 54/476) (Package Length – 23.546 Km) under ADRHARDP, Package No: CE/EAP/ ADRHARDP/Corr-2/Pkg2
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/10/27
+Duration of Contract
+30 Month(s)
+Awarded Bidder(s):
+SHREE GAUTAM CONSTRUCTION CO. (585581)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1106041384.00
+Signed Contract price
+INR 1152473713.00
+[REDACTED]

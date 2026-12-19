@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 808379-2026
+Notice type: cn-standard
+Publication date: 2026-11-20+01:00
+Notice title [DEU]: Deutschland – Montage und Errichtung von Fertigkonstruktionen – Lieferung, Montage und Inbetriebnahme von einer Photovoltaikanlage im Rahmen der Erweiterung des Ganztagsangebotes an der Selzerbachschule in 61184 Karben
+Notice title [ENG]: Germany – Assembly and erection of prefabricated structures – Lieferung, Montage und Inbetriebnahme von einer Photovoltaikanlage im Rahmen der Erweiterung des Ganztagsangebotes an der Selzerbachschule in 61184 Karben
+Procedure title [DEU]: Lieferung, Montage und Inbetriebnahme von einer Photovoltaikanlage im Rahmen der Erweiterung des Ganztagsangebotes an der Selzerbachschule in 61184 Karben
+Buyer [DEU]: Wetteraukreis - Zentrale Vergabestelle
+CPV: 45223800
+Place of performance (NUTS): DE71E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 7daab1cb-f32f-40d1-b630-f31b9dc9e038
+Official language: DEU
+
+Procedure description [DEU]:
+Lieferung, Montage und Inbetriebnahme von einer Photovoltaikanlage im Rahmen der Erweiterung des Ganztagsangebotes an der Selzerbachschule in 61184 Karben.
+Lot title [DEU]: Lieferung, Montage und Inbetriebnahme von einer Photovoltaikanlage im Rahmen der Erweiterung des Ganztagsangebotes an der Selzerbachschule in 61184 Karben
+
+Lot description [DEU]:
+Allgemeine Bau-Beschreibung Hier: Gewerk PV Anlage Im Zuge des Ausbaus der Ganztagsbetreuung, entsteht im süd-westlichen Bereich des Grundstücks ein zweigeschossiger, nicht-unterkellerter Erweiterungsbau. Der Neubau wird nicht an die Bestandsgebäude der Selzerbachschule angebaut. Der Altbau, das Hauptgebäude und der Neubau werden lediglich durch die bestehende und neu ergänzte Überdachung miteinander verbunden. Im Erdgeschoss sind ein Mensabereich mit Lager, eine Kochküche mit Lager, Spülküche und Essensausgabe, ein Putzmittelraum sowie Sanitäranlagen für die Schüler und Lehrer vorgesehen. Zudem werden ein Bewirtschaftungsraum und Technikflächen berücksichtigt. Neben den vier Betreuungsräumen im Obergeschoss, wird ein Büro für die Betreuungskräfte eingeplant, sowie Lager und Technikflächen. Der Nebenraum des Kunstraumes dient zur Arbeitsvorbereitung. Das Staffelgeschoss dient als reine Technik- und Lagerfläche und enthält keine Aufenthaltsräume. Die Arbeiten werden bei laufendem Schulbetrieb durchgeführt. Die Außenwände des Gebäudes werden in Massivbauweise, aus Kalksandstein und Stahlbeton, errichtet und mit einem Wärmedämmverbundsystem versehen. Die Dicke der Wärmedämmung beträgt 20 cm. Die Dachkonstruktion wird als Flachdach / Retentionsdach geplant mit einer extensiven Begrünung und die Geschossdecken werden in Stahlbeton errichtet. Der Sommerliche Wärmeschutz wird über elektrisch betriebene Außenjalousien gewährleistet. Gegenstand dieses Leistungsverzeichnisses ist die Ausführung der PV Anlage. Gewerke-Beschreibung: 93 St. PV-Module à 450 Wp 2 St. Wechselrichter à 20 kW 300 m Solarkabel 60 m Netzanschlussleitung 60 m Potentialausgleichsleitung PV-Monitoring- und Managementsystem inkl. Großdisplay Überspannungsschutz DC-/AC-seitig Anlagenleistung: ca. 41,85 kWp Ausführungsfrist: Bauzeit: KW 9-13/2027 Weitere Einzelheiten entnehmen Sie bitte aus den Vergabeunterlagen oder aus der Bekanntmachung.

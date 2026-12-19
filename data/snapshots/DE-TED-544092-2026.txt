@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 544092-2026
+Notice type: can-standard
+Publication date: 2026-08-06+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen – Neubau Grundschule Nord - Kinder Campus - Stahltüren
+Notice title [ENG]: Germany – Installation of doors – Neubau Grundschule Nord - Kinder Campus - Stahltüren
+Procedure title [DEU]: Neubau Grundschule Nord - Kinder Campus - Stahltüren
+Buyer [DEU]: Stadt Traunreut
+Winner [DEU]: PROBAT Bau AG
+CPV: 45421131
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Total value: 100925.2 EUR
+Result value: 100925.2 EUR
+Procedure identifier: fee1bb48-a4a2-44f2-be5d-26c4b6a0c823
+Official language: DEU
+
+Procedure description [DEU]:
+Das Schulgebäude formuliert einen räumlichen Abschluss des Baugrundstücks nach Norden während es sich nach Süden hin mit einer einladenden Geste öffnet. Durch die geschichtete und ruhig liegende Architektur des Schulgebäudes und der Sporthalle entsteht ein Rücken zum Hang hin und formt einen großzügigen Außenraum mit Spiel- und Sportflächen. Eine einfache Grundrissstruktur im Inneren ermöglicht eine gute Orientierung. Die Eingangshalle dient als Verteilerzone. Sie ist mit dem Speisesaal zusammenschaltbar. Die große Eingangstreppe dient als zentrales, kommunikatives Element/Forum (Sitzelement bei Aufführungen). Der Ganztagesbereich mit eigenem Außenhof im Erdgeschoß bildet den Übergang zur angegliederten Sporthalle mit Umkleidebereichen im UG. Das Sporthallenfoyer bietet über einen eigenen Zugangshof einen separaten Außenzugang für die Abendnutzung. Klassenräume/Regelklassen in den Obergeschossen bilden am Kopf des Gebäudes Raumeinheiten mit inneren kommunikativen Flächen. Fachklassen sind in der Mitte des Gebäudes angeordnet. Eingeschnittene Höfe sorgen für eine gute Belichtung und Belüftung der Kernzone. Die Bibliothek bildet die zentrale gemeinsame Lernmitte. Frei angeordnete Flure bieten Flächen für offene Kommunikations- und Lernmöglichkeiten. Das statische Grundkonzept ist ein Stahlbetonskelettbau mit Stützen und Flachdecken. Treppenhauskerne sind aussteifend. Die Außen- und Innenwände sind größtenteils nichttragend (hohe Flexibilität) und als Holz-Pfosten-Riegel-Konstruktion bzw. holzbekleidete Trockenbaukonstruktionen konstruiert. Die außenliegenden, komplett umlaufenden Fluchtbalkone sind als Isokorb-Konstruktion (Stahlbeton) angedacht, aus Brandschutzgründen wird der 1.+2. Fluchtweg darüber außen geführt. Die Untergeschoßebene tritt unter dem 2-geschossigen Teil gegenüber dem EG zurück (Trog). Es sind folgende Leistungen zu erbringen: - Erstellen von Stahltüren mit ausgemörtelten Blockzargen
+Lot title [DEU]: Neubau Grundschule Nord - Kinder Campus - Stahltüren
+
+Lot description [DEU]:
+Es sind folgende Leistungen zu erbringen: - Erstellen von Stahltüren mit ausgemörtelten Blockzargen

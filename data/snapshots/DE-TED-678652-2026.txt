@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 678652-2026
+Notice type: cn-standard
+Publication date: 2026-10-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – B 112, OU Frankfurt (Oder), 3. VA
+Notice title [ENG]: Germany – Construction work – B 112, OU Frankfurt (Oder), 3. VA
+Procedure title [DEU]: B 112, OU Frankfurt (Oder), 3. VA
+Buyer [DEU]: Landesbetrieb Straßenwesen Brandenburg Dienststätte Eberswalde
+CPV: 45000000
+Place of performance (NUTS): DE409
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-03+01:00
+Procedure identifier: 9c0964e6-8228-4d1c-b124-cf0b2ef0a19a
+Official language: DEU
+
+Procedure description [DEU]:
+Überführung des Verbindungswegs Schönfließ
+Lot title [DEU]: B 112, OU Frankfurt (Oder), 3. VA
+
+Lot description [DEU]:
+1 Psch. Standsicherheitsnachweis 1 Psch. Ausführunszeichnungen 1300 m³ Baugrube herstellen 1700 m³ Stahlbeton herstellen, versch. Festigkeitsklassen 110 t Betonstahl einbauen 88 m² Natursteinverblendung herstellen 26 m Rohrgeländer Herstellen 112 m Füllstabgeländer herstellen 115 m² Anti-Graffiti-Beschichtung herstellen 290 m² Bauwerksabdichtung 1-lagig herstellen 26 m Böschungstreppe herstellen

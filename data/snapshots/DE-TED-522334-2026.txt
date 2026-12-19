@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 522334-2026
+Notice type: cn-standard
+Publication date: 2026-07-28+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KA, PH, Sporthalle, Ersatzneubau Rohbau-, Beton-, Erd- und Entwässerungskanalarbeiten DIN 18300, 18303, 18306, 18308, 18330, 18331, 18336
+Notice title [ENG]: Germany – Construction work – KA, PH, Sporthalle, Ersatzneubau Rohbau-, Beton-, Erd- und Entwässerungskanalarbeiten DIN 18300, 18303, 18306, 18308, 18330, 18331, 18336
+Procedure title [DEU]: KA, PH, Sporthalle, Ersatzneubau Rohbau-, Beton-, Erd- und Entwässerungskanalarbeiten DIN 18300, 18303, 18306, 18308, 18330, 18331, 18336
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Karlsruhe
+CPV: 45000000
+Place of performance (NUTS): DE122
+Procedure type: open
+Contract nature: works
+Total value: 3325208.48 EUR
+Estimated value: 3325208.48 EUR
+Tender deadline: 2026-08-31+02:00
+Procedure identifier: 8658435f-f5fd-4508-ba12-640caa1288b3
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau-, Beton-, Erd- und Entwässerungskanalarbeiten DIN 18300, 18303, 18306, 18308, 18330, 18331, 18336
+Lot title [DEU]: Rohbau-, Beton-, Erd- und Entwässerungskanalarbeiten DIN 18300, 18303, 18306, 18308, 18330, 18331, 18336
+
+Lot description [DEU]:
+Erdarbeiten: - ca. 375 m3 Auffüllungen lösen lagern - ca. 3.000 m3 Baugrube lösen lagern Verbauarbeiten - ca. 250 m2 Berliner Verbau Mauerarbeiten - ca. 145 m2 Kalksandstein Mauerwerk Stahlbetonarbeiten: - ca. 650 m3 Ortbeton Bodenplatte - ca. 3.000 m2 Stahlbetonwände, davon 1.650 m2 in Sichtbeton SB2 - ca. 1.700 m2 Ortbeton Deckenplatte - ca. 650 m2 Filigrandeckenplatte - ca. 15 m3 Ortbeton Stützen - ca. 14 Fertigteiltreppenläufe - ca. 270 t Baustahl - ca. 2.000 m2 Wärmedämmungen PS Hartschaum - ca. 630 m2 bituminöse Abdichtung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 634978-2026
+Notice type: cn-standard
+Publication date: 2026-09-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – GaLaBauarbeiten
+Notice title [ENG]: Germany – Construction work – GaLaBauarbeiten
+Procedure title [DEU]: GaLaBauarbeiten
+Buyer [DEU]: Freie Waldorfschule Weilheim
+CPV: 45000000, 45112700, 45112500, 45236230, 45233222
+Place of performance (NUTS): DE21N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-15+02:00
+Procedure identifier: fcbd0c59-0257-4235-b1dc-e46a8df60ccb
+Official language: DEU
+
+Procedure description [DEU]:
+Die Freie Waldorfschule Weilheim, gemeinnützige Genossenschaft eG, baut ein Schulgebäude für 13 Klassen, mit Verwaltung und diversen Fachräumen sowie einer Küche und Mehrzweckräumen. Es handelt sich um einen zweigeschossigen Holzbau in Massivholzbauweise auf einer Bodenplatte aus Stahlbeton. Der Neubau ist nicht unterkellert. Lage und Erschließung: Das Baugrundstück mit einer Gesamtfläche von 14.348m2 befindet sich am Narbonner Ring / Am Hardt auf dem Flurgrundstück Nr. 2297/1 in der Gemarkung Weilheim i. Obb. Gebäudekennzahlen: NRF=3.045m2, BGF=3.793m2, BRI=17.235m3. Geschossigkeit: Zwei Geschosse. Bauart: Sonderbau Schule. Gebäudeklasse: drei. Galabau: Der Leistungsumfang umfasst den Aushub von 825 m³ Boden, die Modellierung von 1.560 m³ Gelände sowie die Herstellung einer 5.380 m² großen Planie. Weiterhin werden 2.000 m² wassergebundene Decken inklusive Tragschichten sowie 1.240 m² Schotterrasen einschließlich Tragschichten angelegt. Die Erstellung von 275 m² Asphaltflächen inklusive Anschlüssen an den Bestand und 200 m² Pflasterflächen mit Granitzeiler-Einfassung gehört ebenfalls zum Leistungsumfang. Darüber hinaus werden zwei gepflasterte Rampen mit seitlichen Sichtbeton-Streifenfundamenten hergestellt sowie 26 vorgesetzte Treppen aus Beton-Doppelstufen an sämtlichen (Flucht-)Türen im Erdgeschoss gesetzt. Für die Auflage von Gitterrost-Podesten an den Eingängen werden 10 m³ Sichtbeton-Streifenfundamente erstellt. Ergänzend werden Sickermulden mit einem Volumen von 440 m³ auf einer Fläche von 1.500 m² angelegt sowie 180 m offene Dreizeiler-Rinnen hergestellt. Die Außenanlagen umfassen zudem das Pflanzen von 27 Bäumen, die Ansaat von 1.500 m² Grünflächen und den Einbau einer Beton-Zisterne mit 11.000 Litern Fassungsvermögen (ca. 30 m³). Weiterhin werden 59 bauseitig vorhandene Beton-Formsteine sowie 11 Stück 55 cm hohe L-Steine gesetzt. Zusätzlich werden 230 m Noppenbahn einschließlich Sockelstein, 135 m² Traufstreifen mit 230 m Holzbretteinfassung, 7 Solarleuchten, 15 Findlinge sowie 12 Tonnen Wasserbausteine eingebaut.
+Lot title [DEU]: GaLaBauarbeiten
+
+Lot description [DEU]:
+Der Leistungsumfang umfasst den Aushub von 825 m³ Boden, die Modellierung von 1.560 m³ Gelände sowie die Herstellung einer 5.380 m² großen Planie. Weiterhin werden 2.000 m² wassergebundene Decken inklusive Tragschichten sowie 1.240 m² Schotterrasen einschließlich Tragschichten angelegt. Die Erstellung von 275 m² Asphaltflächen inklusive Anschlüssen an den Bestand und 200 m² Pflasterflächen mit Granitzeiler-Einfassung gehört ebenfalls zum Leistungsumfang. Darüber hinaus werden zwei gepflasterte Rampen mit seitlichen Sichtbeton-Streifenfundamenten hergestellt sowie 26 vorgesetzte Treppen aus Beton-Doppelstufen an sämtlichen (Flucht-)Türen im Erdgeschoss gesetzt. Für die Auflage von Gitterrost-Podesten an den Eingängen werden 10 m³ Sichtbeton-Streifenfundamente erstellt. Ergänzend werden Sickermulden mit einem Volumen von 440 m³ auf einer Fläche von 1.500 m² angelegt sowie 180 m offene Dreizeiler-Rinnen hergestellt. Die Außenanlagen umfassen zudem das Pflanzen von 27 Bäumen, die Ansaat von 1.500 m² Grünflächen und den Einbau einer Beton-Zisterne mit 11.000 Litern Fassungsvermögen (ca. 30 m³). Weiterhin werden 59 bauseitig vorhandene Beton-Formsteine sowie 11 Stück 55 cm hohe L-Steine gesetzt. Zusätzlich werden 230 m Noppenbahn einschließlich Sockelstein, 135 m² Traufstreifen mit 230 m Holzbretteinfassung, 7 Solarleuchten, 15 Findlinge sowie 12 Tonnen Wasserbausteine eingebaut.

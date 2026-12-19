@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 587495-2026
+Notice type: can-standard
+Publication date: 2026-08-26+02:00
+Notice title [DEU]: Deutschland – Sonstige Baufertigstellungsarbeiten – Mineralwerkstoff - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Other building completion work – Mineralwerkstoff - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Mineralwerkstoff - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+Winner [DEU]: Hasenkopf Industrie Manufaktur GmbH
+CPV: 45450000, 19522000, 24327400
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Total value: 29853.91 EUR
+Result value: 29853.91 EUR
+Procedure identifier: ff53d456-6eb1-45e9-8cb5-3852bc4b90bb
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Mineralwerkstoff - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer ist für eine Wärmebank entlang der Glasfassade des Schwimmbades die Sitzbankauflage mit vorderer Abkantung und hinterer Aufkantung aus Mineralwerkstoff (Vollmaterial) in fugenloser Optik herzustellen und einzubauen.

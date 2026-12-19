@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 317270-2026
+Notice type: can-standard
+Publication date: 2026-05-08+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Gymnasium im Schloss - Neubau Entlastungsbau II - Holz-Aluminium-Fenster
+Notice title [ENG]: Germany – Woodwork – Gymnasium im Schloss - Neubau Entlastungsbau II - Holz-Aluminium-Fenster
+Procedure title [DEU]: Gymnasium im Schloss - Neubau Entlastungsbau II - Holz-Aluminium-Fenster
+Buyer [DEU]: Stadt Wolfenbüttel
+Winner [DEU]: Seufert-Niklaus GmbH
+CPV: 45422100
+Place of performance (NUTS): DE91B
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: fe5a6bc7-fb91-4a96-8de9-1b2eb0c336d2
+Official language: DEU
+
+Procedure description [DEU]:
+Gymnasium im Schloss - Neubau Entlastungsbau II - Holz-Aluminium-Fenster
+Lot title [DEU]: Gymnasium im Schloss - Neubau Entlastungsbau II - Holz-Aluminium-Fenster
+
+Lot description [DEU]:
+Kurztext für die Veröffentlichung: Die Stadt Wolfenbüttel plant einen Erweiterungsbau an das bestehende Gymnasium im Schloss, Schlossplatz 13, in Wolfenbüttel. Es handelt sich um einen Erweiterungsbau mit tragenden Elementen aus Stahlbeton, mit Innen- und Außenwänden aus Holztafelwänden und Decken als Holzverbunddecken, in der Sanitärmittelzone mit Stahlbetonkern. Folgende Leistungen sollen ausgeführt werden: Herstellung und Montage von vorgefertigten Holztafelbau-Außenwänden Herstellung und Montage von vorgefertigten Holztragelementen der Holzverbunddecken Herstellung und Montage von vorgefertigter Holzbauattika und Sheddach

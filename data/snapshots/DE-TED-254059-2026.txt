@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 254059-2026
+Notice type: can-standard
+Publication date: 2026-04-14+02:00
+Notice title [DEU]: Deutschland – Verblendmauerwerk – Denksteinweg 17 - Verblendmauerwerk
+Notice title [ENG]: Germany – Facing brickwork – Denksteinweg 17 - Verblendmauerwerk
+Procedure title [DEU]: Denksteinweg 17 - Verblendmauerwerk
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: GLH Projekt GmbH
+CPV: 45262521, 45262520
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 229343 EUR
+Result value: 229343 EUR
+Estimated value: 6640000 EUR
+Procedure identifier: 74eadd3d-1cf4-49e6-aad9-1f32e8d4188b
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Holzdach (Halle) und Verblendmauerwerksfassade ausgeführt. --------------- Hier: Verblendmauerwerk --------------- Verblendmauerwerk: Ausführung von Verblendmauerwerk mit Kerndämmung: - Dämmung Mineralwolle d 16cm WLS 032: ca. 800 qm - Verblendmauerwerk: Klinker Format NF ca. 920 qm Die Mauerwerksschale wird über Auskragungen und Fensteröffnungen mit Fertigkteilstürzen befestigt an Konsolen abgefangen: - Fensteröffnungen ca. 20 Stk mit ca. 350m2 - Fertigteilstürze mit Stahlbetonkern und Klinkerverkleidung ca. 170 m - Konsolen Edelstahl ca. 160 Stk
+Lot title [DEU]: Denksteinweg 17 - Verblendmauerwerk
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Holzdach (Halle) und Verblendmauerwerksfassade ausgeführt. --------------- Hier: Verblendmauerwerk --------------- Verblendmauerwerk: Ausführung von Verblendmauerwerk mit Kerndämmung: - Dämmung Mineralwolle d 16cm WLS 032: ca. 800 qm - Verblendmauerwerk: Klinker Format NF ca. 920 qm Die Mauerwerksschale wird über Auskragungen und Fensteröffnungen mit Fertigkteilstürzen befestigt an Konsolen abgefangen: - Fensteröffnungen ca. 20 Stk mit ca. 350m2 - Fertigteilstürze mit Stahlbetonkern und Klinkerverkleidung ca. 170 m - Konsolen Edelstahl ca. 160 Stk

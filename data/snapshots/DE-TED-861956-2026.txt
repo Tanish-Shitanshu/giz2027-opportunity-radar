@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 861956-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau der Christian-Wolfrum-Grundschule mit Einfachturnhalle - Rohbau- und Zimmererarbeiten
+Notice title [ENG]: Germany – Construction work – Neubau der Christian-Wolfrum-Grundschule mit Einfachturnhalle - Rohbau- und Zimmererarbeiten
+Procedure title [DEU]: Neubau der Christian-Wolfrum-Grundschule mit Einfachturnhalle - Rohbau- und Zimmererarbeiten
+Buyer [DEU]: Stadt Hof
+CPV: 45000000, 45223220, 45422000
+Place of performance (NUTS): DE244
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 758cc01a-cebe-4152-b34b-42d15ef508ee
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Hof plant den Neubau der Christian-Wolfrum-Grundschule mit Einfachturnhalle. Im geplanten Neubau sind vier Lernhäuser einschließlich Werk- und Fachräumen sowie Räumlichkeiten für die offene Ganztagesbetreuung und Verwaltung vorgesehen. Der Neubau wird überwiegend in Holz-Hybridbauweise errichtet. Die Bodenplatte, die Decke über dem Erdgeschoss im Bereich der Turnhalle, die Treppenhäuser, Aufzugsschächte und die Brandwand werden in Massivbauweise hergestellt. Der Gebäudekomplex gliedert sich in den Schultrakt, den dazwischenliegenden OGTS-Bereich und die abschließende Turnhalle im östlichen Bereich. Die Einfachturnhalle wird als zweigeschossiger Baukörper ausgebildet. Im Erdgeschoss befinden sich überdachte Parkplätze und Räumlichkeiten für die Haustechnik. Die Einfachturnhalle befindet sich im 1. Obergeschoss. Die Christian-Wolfrum-Grundschule wird als dreigeschossiger Baukörper mit einem zusätzlichen vierten Teilgeschoss für Technikaufstellflächen errichtet.
+Lot title [DEU]: Neubau der Christian-Wolfrum-Grundschule mit Einfachturnhalle - Rohbau- & Zimmererarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung, Entwässerungsarbeiten, Erdaushub ca. 3.064 m³ (für Rigolen, Entwässerungsleitungen, Drainage, unter Bodenplatten usw.), Entwässerungsleitungen ca. 1.060 m Entwässerungsleitungen, ca. 14 Regenwasserkontrollschächte, 1 Fettabscheider, ca. 7 Kabelzugschächte, ca. 179 m³ Ortbeton für Fundamente, ca. 685 m³ Beton für Bodenplatten Stahlbeton, ca. 207 m³ Beton für Wände aus Stahlbeton, ca. 1.855 m² Schalung Wände, ca. 14 St. Stahlbetonfertigtreppenlauf, ca. 18 St. Stützen Fertigteil, ca. 2.500 m² Brettsperrholz-Wandflächen, ca. 4.080 m² Brettsperrholz-Deckenfläche, ca. 2.460 m² Brettsperrholz-Dachfläche, ca. 630 m Stahlbetonverbundträger.

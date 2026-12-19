@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 3578-2026
+Notice type: can-standard
+Publication date: 2026-01-06+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 304 - Erweiterter Rohbau (BT 3+4)
+Notice title [ENG]: Germany – Structural shell work – Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 304 - Erweiterter Rohbau (BT 3+4)
+Procedure title [DEU]: Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 304 - Erweiterter Rohbau (BT 3+4)
+Buyer [DEU]: Landkreis Ludwigslust-Parchim - Der Landrat
+Winner [DEU]: OST BAU Osterburger Straßen-, Tief- u. Hochbau GmbH
+CPV: 45223220, 45000000
+Place of performance (NUTS): DE80O
+Procedure type: open
+Contract nature: works
+Procedure identifier: ae84a2ec-4104-45d3-8287-82fae15408ff
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 304 - Erweiterter Rohbau (BT 3+4)
+Lot title [DEU]: Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 304 - Erweiterter Rohbau (BT 3+4)
+
+Lot description [DEU]:
+Die Planung des Feuerwehr-Service-Zentrums erfolgt in Neustadt-Glewe. Durch den Landkreis Ludwigslust-Parchim wird ab Dezember 2025 der Rohbau für die Bauteile 3 (Atemschutzübungen) und 4 (Verbindungsgang) erstellt. Leistungsinhalt des Loses sind die ergänzenden Erdarbeiten für Auf-/Anfüllung der Baugrube und des Baukörpers, die Stahlbetonarbeiten für Gründung, Wände, Decken (Stahl- und Spannbeton) und Fertigteile, die Abdichtungsarbeiten und die Mauerwerksarbeiten für Innen- und Außenwände. Erdarbeiten: - ca. 2100 m3 Bodenverfüllung Stahlbetonarbeiten - ca. 950m3 Stahlbeton für Gründungssohle - ca. 300m3 Stahlbeton für Außenwände - ca. 150m3 Stahlbeton für Innenwände - ca. 700m3 Stahlbeton für Decken - ca. 1800m2 Spannbetondecken - Fertigteile für Treppenläufe und Podeste Abdichtungsarbeiten - ca. 1800m2 Innenabdichtung Mauerwerksarbeiten - ca. 4700m2 Innenwände - ca. 2000m2 Außenwände

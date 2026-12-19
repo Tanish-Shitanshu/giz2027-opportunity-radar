@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00428212
+Notice type: Contract Award
+Notice date: 23-Feb-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KULLU-492085-CW-RFQ
+Bid description: Const. of Secondary WHS Tank for Gravity Scheme  under APO IDP unit Shamshi, Banjar & Naggar for the FY 2025-26.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P165129-Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal Pradesh
+Loan/Credit/TF Info:IBRD-90410
+Bid/Contract Reference No:IN-DPO, KULLU-492085-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Job No. 13/SMS: Construction of secondary storage Tank MGI at Khoda Age Ward No. 4. GP Bhalan-I under APO Shamshi during 2025-26
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/19
+Duration of Contract
+90 Day(s)
+Awarded Bidder(s):
+M/S ASHAPURI PVT. LTD. (1063046)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 289462.65
+Evaluated Bid Price
+INR 289462.65
+Signed Contract price
+INR 289462.65
+[REDACTED]

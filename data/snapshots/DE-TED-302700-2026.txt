@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 302700-2026
+Notice type: can-standard
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Große Neu-, Um- und Erweiterungsbauten, Neubau eines Labor- und Verwaltungsgebäude für das Landesamt für Verbraucherschutz Halle - KKE 305 - Erd- und Rohbauarbeiten (SHL 391-25)
+Notice title [ENG]: Germany – Structural shell work – Große Neu-, Um- und Erweiterungsbauten, Neubau eines Labor- und Verwaltungsgebäude für das Landesamt für Verbraucherschutz Halle - KKE 305 - Erd- und Rohbauarbeiten (SHL 391-25)
+Procedure title [DEU]: Große Neu-, Um- und Erweiterungsbauten, Neubau eines Labor- und Verwaltungsgebäude für das Landesamt für Verbraucherschutz Halle - KKE 305 - Erd- und Rohbauarbeiten (SHL 391-25)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: HTI Hoch,- Tief- und Industriebau GmbH
+CPV: 45223220
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Total value: 7507342.58 EUR
+Result value: 7507342.58 EUR
+Procedure identifier: 9f62b0ea-152b-4daa-985b-0b140ea1ddaf
+Official language: DEU
+
+Procedure description [DEU]:
+KKE 305 - Erd- und Rohbauarbeiten
+Lot title [DEU]: Große Neu-, Um- und Erweiterungsbauten, Neubau eines Labor- und Verwaltungsgebäude für das Landesamt für Verbraucherschutz Halle - KKE 305 - Erd- und Rohbauarbeiten (SHL 391-25)
+
+Lot description [DEU]:
+Stahlbetonbau für den Neubau eines Labor- und Bürogebäudes als 4-geschossiger Baukörper mit Teilunterkellerung BGF 16.030 m² BRI 71.393 m³ UK Bodenplatte Untergeschoß: - 4,01 m OK Attika Ebene 03: +19,76 m auszuführende Arbeiten: • allgemeine BE und BE für eigene Leistungen • Erdarbeiten zur Baugrubenerstellung, ca. 11.500 m3 • Baugrundverbesserung mittels CSV-Säulen, ca. 12.150 m • Stahlbetonarbeiten Ortbeton für Wände, Stützen, Decken, Bodenplatten u. Fundamente, Gesamtvolumen ca. 6.175 m3 • Stahlbetonarbeiten mit Fertig- und Halbfertigteilelementen für Wände, Stützen u. Unter- bzw. Überzüge, Gesamtvolumen ca. 2.545 m3 • Ausbildung Untergeschoß als WU-Konstruktion mit Frischbetonverbundfolie • nichttragende Innenwände als Kalksandsteinmauerwerk, ca. 1.040 m2 • Einlegearbeiten Elektro, Fördertechnik, Grundleitungen

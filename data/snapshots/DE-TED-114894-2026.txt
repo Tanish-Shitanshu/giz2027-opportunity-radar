@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 114894-2026
+Notice type: cn-standard
+Publication date: 2026-02-18+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Neubau Kinderhaus Hohenlinden - Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Neubau Kinderhaus Hohenlinden - Trockenbauarbeiten
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Trockenbauarbeiten
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+CPV: 45324000, 45421131, 45421146, 45421141
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-25+01:00
+Procedure identifier: 2232dbde-5451-47d9-a273-b99b12f8b784
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in vorgefertigter Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Trockenbau-Leistungen zur Erstellung des Gesamtgebäudes in Holzbauweise. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Montagewände ca. 250m2 Vorsatzschalen ca. 830m2 Direktbekleidungen ca. 670m2 GK-Unterdecken ca. 360m2 Akustik-UHD Holzwolle-Platte ca. 350m2 Akustik-UHD Holzpaneel ca. 135m2 Raster-UHD MW-Kassetten ca. 80m2 Innentüren mit Stahlzargen 11 St.
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Trockenbauarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in vorgefertigter Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Trockenbau-Leistungen zur Erstellung des Gesamtgebäudes in Holzbauweise. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Montagewände ca. 250m2 Vorsatzschalen ca. 830m2 Direktbekleidungen ca. 670m2 GK-Unterdecken ca. 360m2 Akustik-UHD Holzwolle-Platte ca. 350m2 Akustik-UHD Holzpaneel ca. 135m2 Raster-UHD MW-Kassetten ca. 80m2 Innentüren mit Stahlzargen 11 St.

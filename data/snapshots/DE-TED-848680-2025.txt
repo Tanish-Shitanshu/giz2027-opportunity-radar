@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 848680-2025
+Notice type: can-standard
+Publication date: 2025-12-19+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Los 25 - Löschwasserbehälter 200 m³, Grundschule Niedercunnersdorf
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Los 25 - Löschwasserbehälter 200 m³, Grundschule Niedercunnersdorf
+Procedure title [DEU]: Los 25 - Löschwasserbehälter 200 m³, Grundschule Niedercunnersdorf
+Buyer [DEU]: Gemeinde Kottmar
+Winner [DEU]: STL Bau Löbau GmbH & Co. KG
+CPV: 45200000, 45000000
+Place of performance (NUTS): DED2D
+Procedure type: open
+Contract nature: works
+Total value: 232927 EUR
+Result value: 232927 EUR
+Procedure identifier: 0199e78e-3823-4210-953b-87a44b3f09c7
+Official language: DEU
+
+Procedure description [DEU]:
+Los 25 - Löschwasserbehälter 200 m³, Grundschule Niedercunnersdorf
+Lot title [DEU]: Los 25 - Löschwasserzisterne, Grundschule Niedercunnersdorf
+
+Lot description [DEU]:
+Liefern und Einbauen eines Löschwasserspeichers 200m³ aus Stahlbeton als gereihte modulare Anlage, einschl. der zugehörigen Auftriebssicherung, Werkplanung, Statik und Kranstellung; Einbau sowie Rückbau von ca. 258m² Baugrubenverbau, Ausbauen und Entsorgen von ca. 690m³ Baugrubenaushub; Liefern und Einbauen von ca. 147m² Gründungspolster; Hinter- und Überfüllen des Behälters mit ca. 350m³ Liefermaterial; Ausbauen und Entsorgen von ca. 75m² Asphaltfläche und von ca. 25m Betonbordsteinen; Liefern und Einbauen von ca. 4m² Betonpflaster und ca.3m² Natursteinpflaster einschl. Unterbau und Einfassung; Ausbauen und Entsorgen sowie Liefern und Einbauen von ca. 145m² Oberboden mit Raseneinsaat; Herstellen und wieder Verfüllen von ca. 75m Kabelgraben für Leitungsumverlegungen; Verkehrssicherung entlang der Baustelle; Baustelleneinrichtung; zugehörige Sicherungs-, Rückbau-, Abbruch- sowie Nebenarbeiten;

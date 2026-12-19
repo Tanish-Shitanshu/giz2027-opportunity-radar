@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 838588-2026
+Notice type: can-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Berlin / Stahlbeton- und Mauerwerksarbeiten
+Notice title [ENG]: Germany – Structural shell work – Berlin / Stahlbeton- und Mauerwerksarbeiten
+Procedure title [DEU]: Berlin / Stahlbeton- und Mauerwerksarbeiten
+Buyer [DEU]: BG BAU - Berufsgenossenschaft der Bauwirtschaft
+Winner [DEU]: Seka AG
+CPV: 45223220, 45262310, 45262522, 45111100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 670193 EUR
+Result value: 670193 EUR
+Procedure identifier: bbc395ec-2566-47ce-9b7e-e292d129e22f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Hauptverwaltung der BG BAU wird umgebaut und modernisiert. Gegenstand der Bauleistung sind die erweiterten Rohbauarbeiten im Altbau.
+Lot title [DEU]: Stahlbeton- und Mauerwerksarbeiten (Altbau)
+
+Lot description [DEU]:
+Die Hauptverwaltung der BG BAU wird umgebaut und modernisiert. Der Umfang der Arbeiten erstreckte sich in einer ersten übergeordneten Bauphase auf die Entkernungs- und Sanierungsarbeiten in den Bauteilen (BT) "Altbau - AB" (Hausnummer 29-30), "Neubau - NB" (Hausnummer 28) und "Gartenhaus - GH" (im Innenhof). Die Baumaßnahmen in der ersten Bauphase werden seit April 2025 und noch bis zum 4. Quartal 2026 durchgeführt. Gegenstand der Bauleistungen sind Stahlbeton- und Mauerwerksarbeiten im Bauteil "Altbau" (Untergeschoss bis 5. Obergeschoss): — Beton- und Stahlbetonarbeiten (Beton-, Bewehrungs- und Schalungsarbeiten), — Mauerarbeiten (Durchbrüche herstellen, horizontale Durchbrüche für TGA, Wandöffnungen nachträglich schließen oder verkleinern), — Stahlbauarbeiten (im UG Träger und Stützen bzw. EG bis 5. OG Stahlträger), — Abbrucharbeiten (Beton, Stahlsteindecken, Mauerwerk). Ausführungszeiten (gem. dem zum Zeitpunkt der Veröffentlichung dieser Bekanntmachung geltenden Bauzeitenplan): 1. Kalenderwoche 2027 bis 21. Kalenderwoche 2027. Dies entspricht der Angabe zur Laufzeit unter Nr. 5.1.3.

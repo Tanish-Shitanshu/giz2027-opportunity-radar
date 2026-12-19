@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 675696-2026
+Notice type: cn-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – SCS-ERT-BAII-Bauhauptarbeiten AB
+Notice title [ENG]: Germany – Construction work – SCS-ERT-BAII-Bauhauptarbeiten AB
+Procedure title [DEU]: SCS-ERT-BAII-Bauhauptarbeiten AB
+Buyer [DEU]: Stadt Augsburg
+CPV: 45000000, 45111100, 45247110, 45262670
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-02+01:00
+Procedure identifier: 4ed79fcb-7a05-46dc-a12c-01962ebd2d30
+Official language: DEU
+
+Procedure description [DEU]:
+-Erdarbeiten im Sockelbereich für neue Dämmung -Rohbauarbeiten für Sanierungsarbeiten an Bestandsbauten -Kanalarbeiten-/sanierung -Instandsetzung Stahlbeton Bestandsdecken -Innen- und Außenwände Mauerwerk ca. 55 cbm -Perimeterdämmung ca. 210 qm -Stahlbauarbeiten, Stahlträger über neuen Türöffnungen ca. 30 lfm
+Lot title [DEU]: SCS-ERT-BAII-Bauhauptarbeiten AB
+
+Lot description [DEU]:
+-Erdarbeiten im Sockelbereich für neue Dämmung -Rohbauarbeiten für Sanierungsarbeiten an Bestandsbauten -Kanalarbeiten-/sanierung -Instandsetzung Stahlbeton Bestandsdecken -Innen- und Außenwände Mauerwerk ca. 55 cbm -Perimeterdämmung ca. 210 qm -Stahlbauarbeiten, Stahlträger über neuen Türöffnungen ca. 30 lfm

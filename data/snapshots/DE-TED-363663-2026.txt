@@ -1,0 +1,27 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 363663-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – Erneuerung Ringbrücke über Ernst-Reuter-Allee
+Notice title [ENG]: Germany – Road bridge construction work – Erneuerung Ringbrücke über Ernst-Reuter-Allee
+Procedure title [DEU]: Erneuerung Ringbrücke über Ernst-Reuter-Allee
+Buyer [DEU]: Landeshauptstadt Magdeburg
+CPV: 45221111, 34920000, 45111000, 45112000, 45113000, 45211360, 45221250, 45223210, 45233224, 45262212, 45262310, 45262680, 45311200, 71240000, 71300000
+Place of performance (NUTS): DEE03
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 24700000 EUR
+Estimated value: 24700000 EUR
+Procedure identifier: e6a39771-db28-4827-a132-b19c135dc94a
+Official language: DEU
+
+Procedure description [DEU]:
+Die Landeshauptstadt Magdeburg beabsichtigt die Erneuerung der Ringbrücke über die Ernst-Reuter-Allee mit einem Teilbauwerk je Fahrtrichtung. Gegenstand der Ausschreibung ist die erforderliche Planung sowie der Bau der Brücke. Die Einzelheiten bitten wir der reduzierten Fassung der Funktionalen Leistungsbeschreibung (GP.A.06.E/GU.A.06.E) zu entnehmen. Im Zuge der Maßnahme ist zudem der Abbruch der restlichen Bestands-Widerlager und -Pfeiler einschließlich der ordnungsgemäßen Entsorgung und Verwertung der anfallenden Abbruchmaterialien Bestandteil der Leistung. Der abzuschließende Vertrag beinhaltet als erste Vertragsphase die Validierung und Planung und als sich anschließende zweite, optional zu beauftragende Vertragsphase die Fortsetzung der Planung und die Ausführung.
+Lot title [DEU]: VP 1 - Partner Planung
+Lot title [DEU]: VP 2 - Partner Bau
+
+Lot description [DEU]:
+Die Landeshauptstadt Magdeburg beabsichtigt die Erneuerung der Ringbrücke über die Ernst-Reuter-Allee mit einem Teilbauwerk je Fahrtrichtung. Gegenstand der Ausschreibung ist die erforderliche Planung sowie der Bau der Brücke. Die Einzelheiten bitten wir der reduzierten Fassung der Funktionalen Leistungsbeschreibung (GP.A.06.E/GU.A.06.E) zu entnehmen. Im Zuge der Maßnahme ist zudem der Abbruch der restlichen Bestands-Widerlager und -Pfeiler einschließlich der ordnungsgemäßen Entsorgung und Verwertung der anfallenden Abbruchmaterialien Bestandteil der Leistung. Der abzuschließende Vertrag beinhaltet als erste Vertragsphase die Validierung und Planung und als sich anschließende zweite, optional zu beauftragende Vertragsphase die Fortsetzung der Planung und die Ausführung. Gegenstand des Vergabepakets 1 (VP 1) sind die Leistungen des Partners Planung.
+
+Lot description [DEU]:
+Die Landeshauptstadt Magdeburg beabsichtigt die Erneuerung der Ringbrücke über die Ernst-Reuter-Allee mit einem Teilbauwerk je Fahrtrichtung. Gegenstand der Ausschreibung ist die erforderliche Planung sowie der Bau der Brücke. Die Einzelheiten bitten wir der reduzierten Fassung der Funktionalen Leistungsbeschreibung (GP.A.06.E/GU.A.06.E) zu entnehmen. Im Zuge der Maßnahme ist zudem der Abbruch der restlichen Bestands-Widerlager und -Pfeiler einschließlich der ordnungsgemäßen Entsorgung und Verwertung der anfallenden Abbruchmaterialien Bestandteil der Leistung. Der abzuschließende Vertrag beinhaltet als erste Vertragsphase die Validierung und Planung und als sich anschließende zweite, optional zu beauftragende Vertragsphase die Fortsetzung der Planung und die Ausführung. Gegenstand des Vergabepakets 2 (VP 2) sind die Leistungen des Partners Bau.

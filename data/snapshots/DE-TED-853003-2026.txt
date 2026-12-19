@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 853003-2026
+Notice type: pin-only
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fernstraßen und Straßen – B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße
+Notice title [ENG]: Germany – Construction work for highways, roads – B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße
+Procedure title [DEU]: B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr, Referat 43 - Region Nord
+CPV: 45233100
+Place of performance (NUTS): DEG07
+Contract nature: works
+Total value: 48150000 EUR
+Estimated value: 48150000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+81.000 m2 Oberbodenabtrag 400.000 m3 Boden lösen und einbauen 12,500 to Bindemittel 380.000 m3 Bodenverbesserung 100.000 m2 Geotextil 47.000 m3 Frostschutzschicht 72.000 m2 Asphaltoberbau

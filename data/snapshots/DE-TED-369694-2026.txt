@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 369694-2026
+Notice type: can-standard
+Publication date: 2026-05-29+02:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Allgemeine Elektroarbeiten Schweizerhaus SH
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Allgemeine Elektroarbeiten Schweizerhaus SH
+Procedure title [DEU]: Allgemeine Elektroarbeiten Schweizerhaus SH
+Buyer [DEU]: Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg
+Winner [DEU]: Elektro Beckhoff GmbH
+CPV: 45311000, 45311200, 45315100, 45317000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Total value: 276303.47 EUR
+Result value: 276303.47 EUR
+Procedure identifier: 80a31f65-d809-447d-a71c-8fce4713b9a3
+Official language: DEU
+
+Procedure description [DEU]:
+Komplettinstallation Stark- und Schwachstrom im Neubau Schweizer Haus
+Lot title [DEU]: Allgemeine Elektroarbeiten Schweizerhaus SH
+
+Lot description [DEU]:
+Komplettinstallation Stark- und Schwachstrom im Neubau Schweizer Haus, ca. 300 m2 Nutzfläche, inkl. EMA und Blitzschutz. Neubau, EG mit Sichtbetonwänden aus Dämm- und Stahlbeton, OG in Leichtbauweise aus Holz, Nutzung als Museums-/ Buchladen.

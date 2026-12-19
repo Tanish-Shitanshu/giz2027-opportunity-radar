@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 453754-2026
+Notice type: can-standard
+Publication date: 2026-07-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 37_STF-RZD: Stadtteilfeuerwehr Reitzendorf- Neubau Gerätehaus - Los 06 Fassade
+Notice title [ENG]: Germany – Construction work – 37_STF-RZD: Stadtteilfeuerwehr Reitzendorf- Neubau Gerätehaus - Los 06 Fassade
+Procedure title [DEU]: 37_STF-RZD: Stadtteilfeuerwehr Reitzendorf- Neubau Gerätehaus - Los 06 Fassade
+Buyer [DEU]: Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Zentrales Vergabebüro
+Winner [DEU]: Schornstein- und Feuerungsbau Lutz Güttler GmbH
+CPV: 45000000, 45216121
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 272488.13 EUR
+Result value: 272488.13 EUR
+Procedure identifier: 801acfa8-4a7e-4443-b607-e3678397c391
+Official language: DEU
+
+Procedure description [DEU]:
+Los 06 Fassade
+Lot title [DEU]: 37_STF-RZD: Stadtteilfeuerwehr Reitzendorf- Neubau Gerätehaus - Los 06 Fassade
+
+Lot description [DEU]:
+Baustelleneinrichtung, Fassadenstatik; 120m Querschnittsabdichtungen und Z-Sperren, 110m² Perimeterdämmung XPS, ca.660m² Mineralwolle-Kerndämmung; ca. 740m² Verblendmauerwerk mit Lochmauerwerk und 2 Arten von reliefiertem Mauerwerk, ca. 20m² Verblendmauerwerk auf geneigter Stahlbeton-Schachtwand; 15 Betonfertigteilstürze mit Riemchenbekleidung über Wandöffnungen, 3 Betonfertigteilstürze mit Riemchenbekleidung als Gesimse, Betonfertigteile als Attikaabdeckung, Betonfertigteil als Sockelelement; Konsolen für Fertigteilstürze und Vormauerschale, Seilsystem für Fassadenbegrünung; Dämmkonsolen für Befestigung von Fassadenleuchten; Bauzeitlicher Witterungsschutz und Reinigung der Fassade nach Fertigstellung. +++ weitere Fristen siehe Weitere Besondere Vertragsbedingungen als Ergänzung zum Formblatt 214 - Pkt. 10.1 +++ +++ Folgende Unterlagen sind auf gesondertes Verlangen der Vergabestelle vorzulegen: - Urkalkulation Inhalt der Urkalkulation: Diese ist mindestens gemäß dem Inhalt nach Formblatt 223 - Aufgliederung der Einheitspreise von ALLEN Positionen zu erstellen, d. h.: LV-Position; Kurzbezeichnung; Menge; Mengeneinheit; Zeitansatz; Teilkosten einschl. Zusätze in Euro je Mengeneinheit (Löhne, Stoffe, Geräte, Sonstiges); angebotener Einheitspreis (Summe aus Löhne, Stoffe, Geräte, Sonstiges). +++

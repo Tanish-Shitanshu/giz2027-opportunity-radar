@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 814090-2026
+Notice type: cn-standard
+Publication date: 2026-11-23+01:00
+Notice title [DEU]: Deutschland – Bau von Fernstraßen – A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW
+Notice title [ENG]: Germany – Trunk road construction work – A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW
+Procedure title [DEU]: A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45233124
+Place of performance (NUTS): DEF0D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-13+01:00
+Procedure identifier: 8401eada-89e2-493b-b3a2-332bf339a834
+Official language: DEU
+
+Procedure description [DEU]:
+A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW
+Lot title [DEU]: A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW
+
+Lot description [DEU]:
+Spannbetonplattenbalken mit getrennten Überbauten über L 83 und DB-Strecke 1043 und Stützwand, Gesamtlänge 371 m, Breite zw. d. Geländern 31,10 m, kleinste lichte Höhe 4.735 m, gelagerte Konstruktion mit semi-integraler Ausbildung der Pfeilerachsen 50 und 60, Gründung auf Großbohrpfählen, teils wasserdichte Baugrubenverbauten Brücke: 18.700 m³ Stahlbeton, 3.600 t Betonstahl, 360 t Spannstahl Stützwand: 1.500 m³ Stahlbeton, 160 t Betonstahl Erdarbeiten: 15.800 m³ Baugrubenaushub, 14.000 m³ Oberbodenabtrag, 12.500 m³ Boden lösen und zwischenlagern Tiefgründungen: 4.800 m Ortbetonbohrpfähle DU 1,20 m, 550 t Betonstahl Brückenbelag/ Abdichtung: ca. 9.000 m³ Brückenfläche

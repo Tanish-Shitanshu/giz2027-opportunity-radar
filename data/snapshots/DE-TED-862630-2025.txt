@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862630-2025
+Notice type: can-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Neubau Verkehrsleitzentrale und Umbau FIT, Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Neubau Verkehrsleitzentrale und Umbau FIT, Erd- und Rohbauarbeiten
+Procedure title [DEU]: Neubau Verkehrsleitzentrale und Umbau FIT, Erd- und Rohbauarbeiten
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südwest
+Winner [DEU]: Gottlob Rommel Bauunternehmung GmbH & Co. KG
+CPV: 45210000
+Place of performance (NUTS): DE115
+Procedure type: open
+Contract nature: works
+Procedure identifier: 909a2eb2-83d9-40e3-a404-28308a074b2e
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Verkehrsleitzentrale und Umbau FIT, Erd- und Rohbauarbeiten
+Lot title [DEU]: Neubau Verkehrsleitzentrale und Umbau FIT, Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau ca. 55,20 x 20,75 m - Untergeschoss und drei Vollegeschosse 1.000 m³ Aushub zwischenlagern 1.300 m³ Aushub entsorgen 116 t Betonstahl 3.000 m² Schalung herstellen Außenwände und tragende Innenwände in Ortbeton herstellen

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 423921-2026
+Notice type: cn-standard
+Publication date: 2026-06-19+02:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – Baumeisterarbeiten TBW Sued
+Notice title [ENG]: Germany – Siteworks – Baumeisterarbeiten TBW Sued
+Procedure title [DEU]: Baumeisterarbeiten TBW Sued
+Buyer [DEU]: Staatliches Bauamt München 2
+CPV: 45113000, 45320000, 45223500, 42414150
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-22+02:00
+Procedure identifier: eac61050-8179-45dc-a96c-1a86b6cbf0b8
+Official language: DEU
+
+Procedure description [DEU]:
+KUM INK Ziems1, 22019 San. Ziemssenbau BE 1 Stück Turmdrehkran 1 Stück Abdichtung 685 m² Schnellzementestrich Estrich 310 m2 Doppelboden 70 m2 Wandanstrich 830 m2 Deckenanstrich 390 m2 Bodenbeschichtung 380 m2 Ortbeton 665 m³ Schalung 2080 m² Bewehrung 95 t Bohrpfähle 14 Stück
+Lot title [DEU]: Baumeisterarbeiten TBW Sued
+
+Lot description [DEU]:
+KUM INK Ziems1, 22019 San. Ziemssenbau BE 1 Stück Turmdrehkran 1 Stück Abdichtung 685 m² Schnellzementestrich Estrich 310 m2 Doppelboden 70 m2 Wandanstrich 830 m2 Deckenanstrich 390 m2 Bodenbeschichtung 380 m2 Ortbeton 665 m³ Schalung 2080 m² Bewehrung 95 t Bohrpfähle 14 Stück

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 675209-2026
+Notice type: can-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – TUD WIL Willersbau, Gesamtsanierung
+Notice title [ENG]: Germany – Structural shell work – TUD WIL Willersbau, Gesamtsanierung
+Procedure title [DEU]: TUD WIL Willersbau, Gesamtsanierung
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: Bauunternehmung Hartmann Hoch-, Tief-und Ingenieurbau GmbH
+CPV: 45223220, 45262310, 45262500, 45111100, 45320000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 61773.68 EUR
+Result value: 61773.68 EUR
+Procedure identifier: 8ac21dac-af5d-4656-ab2a-cb31088e4845
+Official language: DEU
+
+Procedure description [DEU]:
+Nachlaufende Rohbauarbeiten
+Lot title [DEU]: TUD WIL Willersbau, Gesamtsanierung
+
+Lot description [DEU]:
+65m² Staubschutz oder Schutzwand herstellen und räumen 47 St Abdecken Deckenöffnungen 67 St Öffnungen, Durchbrüche, Wandschlitze 20m² Putz Innenwand abbrechen 50m Fuge Mauerwerk auskratzen 1,5m³ Innenwand Mauerziegel abbrechen 25m Schlitz herstellen Mauerwerk 10St Teilabbruch / Durchbruch Heraklithhohlkörperdecke herstellen ca. 20 x 30 cm 15m Trennschnitt Terrazzo/ Terrazzoplattenbelag mit Verlegemörtel Dickschi 4m² Bodenbelag Betonwerkstein D 40-45mm abbrechen von Hand 2,5m Kernbohrungen Decke 30St Nachträglicher Bewehrungsanschluss 20m Ortbeton Aufkantung Stahlbeton 25kg Bewehrung Betonstabstahl 15m² Mauerwerk Innenwand, Kleinflächen 20m Abgleichen Mauerwerk, Brüstungen u.dgl. 150kg Liefern und Einbau Flachstahlprofile, Kleineisenteilen und Kurzträger 110m Schlitz schließen Mörtel 10m² Öffnungen ausmauern, Nischen schließen mit MW 20m Montageschienen liefern und einbauen 10m Korrodierte Bewehrung freilegen, entrosten, Korrosionsschutz 5m² Putz an Decken und Heraklithplatten abbrechen 10m Beton abtragen, Bewehrung freilegen, entrosten, Korrosionsschutz, Fugen 30m Riss aufweiten und verfüllen 5St Vernadeln VA Anker 10m Bauteilfuge abdichten, Risse schließen 5,5t Bauschutt mineralisch, Beton, Verwertung zuführen 2,600m² Epoxy-Estrich in Kleinstmengen liefern und einbauen 1,400m² Schnell-Estrich in Kleinstmengen liefern und einbauen 80m Schutz von Kabeltrassen und Brüstungskanälen, Armierungsgewebe u. -mörtel 20m² Haftbrücke 20m² Putz Innenwand abbrechen und neu verputzen 20m Spritzbewurf und Innenputz, Leibungen 50St Innendämmung von Außenwänden, 40mm, Kleinflächen ergänzen 20St Dämmung von flankierenden Wänden und Deckenstreifen, 20mm 10m Dämmung von Stürzen - unterseitig 80St Anarbeiten Innendämmung an Elt-Dosen und Trassen, Heizleitungen etc. 60St Armierung und Oberputz Innendämung (Calcium-Silikatplatten)

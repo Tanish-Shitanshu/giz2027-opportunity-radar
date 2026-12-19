@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 747483-2026
+Notice type: can-standard
+Publication date: 2026-10-28+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A57 BA1 Erhaltungsentwurf NDL-Goch-FRS (Los3)
+Notice title [ENG]: Germany – Construction work – A57 BA1 Erhaltungsentwurf NDL-Goch-FRS (Los3)
+Procedure title [DEU]: A57 BA1 Erhaltungsentwurf NDL-Goch-FRS (Los3)
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+Winner [DEU]: Saferoad Restraint Systems GmbH
+CPV: 45000000, 45233124, 34928320, 45233280
+Place of performance (NUTS): DEA1B
+Procedure type: open
+Contract nature: works
+Procedure identifier: 5326cabb-ead1-4211-be91-a47a5b6d9fc0
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau von Fahrzeugrückhaltesystemen
+Lot title [DEU]: A57 BA1 Erhaltungsentwurf NDL-Goch-FRS (Los3)
+
+Lot description [DEU]:
+ca. 6.370 m System ESP abbauen ca. 5.080 m System Super Rail doppelt abbauen ca. 790 m System Super Rail abbauen ca. 200 m System DDSP abbauen ca. 430 m System Super Rail BW abbauen ca. 270 m System EDSP BW abbauen ca. 150 m System EDSP abbauen ca. 10.510m System Super Rail Eco H2-W4-A herstellen ca. 9.220m System Eco Safe H1-W4-A herstellen ca. 350 m System Super Rail H2-W4-A herstellen ca. 460 m System Super Rail BW H2-W4-B herstellen ca. 110 m System Super Rail Eco HS H2-W2-B herstellen ca. 52 m System Super Rail Eco doppelt H2-W4-B herstellen ca. 300 m System Super Rail Eco BW H2-W4-A herstellen ca. 60 m System Super Rail Eco HS BW H2-W2-B herstellen ca. 70 m AEK herstellen ca. 65 St ÜK/ÜE herstellen ca. 55 m³ RAL-Streifenfundamente aus Stahlbeton für FRS herstellen

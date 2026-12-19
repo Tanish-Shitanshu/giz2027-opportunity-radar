@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 853058-2026
+Notice type: cn-standard
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Erweiterter Rohbau
+Procedure title [DEU]: Erweiterter Rohbau
+Buyer [DEU]: Land Berlin, vertreten durch das Bezirksamt Treptow-Köpenick von Berlin
+CPV: 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 941176.47 EUR
+Estimated value: 941176.47 EUR
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: d3b9c1a4-2b6d-477a-b331-bc829d94703b
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbeton, Mauerwerks- und Putzarbeiten im Denkmalgeschützten Gebäude - Erneuerung der Sohlen - Abdichtungsarbeiten - Herstellen und schließen von Mauerwerksdurchbrüchen auch mit Stahlträgerabfangung - Ertüchtigungsmaßnahmen am Bestandsmauerwerk innen und den Giebelwänden - Erneuerung des Stahlbetongesimses - Innenputzarbeiten ca. 1.400m² Erstellung eines Neubaus als Erschließungsanbau des bestehenden Altbaus - ca. 660m² hochgedämmtes einschaliges Mauerwerk - ca. 600m² Innenmauerwerk - ca. 600m² Stahlbetondecken - Lieferung und Einbau von Fertigteiltreppenläufen - ca. 1.400m² Kalkzementleichtputzinnenflächen - Herstellung Aufzugsschacht
+Lot title [DEU]: Erweiterter Rohbau
+
+Lot description [DEU]:
+Stahlbeton, Mauerwerks- und Putzarbeiten im Denkmalgeschützten Gebäude - Erneuerung der Sohlen - Abdichtungsarbeiten - Herstellen und schließen von Mauerwerksdurchbrüchen auch mit Stahlträgerabfangung - Ertüchtigungsmaßnahmen am Bestandsmauerwerk innen und den Giebelwänden - Erneuerung des Stahlbetongesimses - Innenputzarbeiten ca. 1.400m² Erstellung eines Neubaus als Erschließungsanbau des bestehenden Altbaus - ca. 660m² hochgedämmtes einschaliges Mauerwerk - ca. 600m² Innenmauerwerk - ca. 600m² Stahlbetondecken - Lieferung und Einbau von Fertigteiltreppenläufen - ca. 1.400m² Kalkzementleichtputzinnenflächen - Herstellung Aufzugsschacht

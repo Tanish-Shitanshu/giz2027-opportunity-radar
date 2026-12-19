@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00454858
+Notice type: Contract Award
+Notice date: 30-Jun-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNSHORE-520952-CW-RFB
+Bid description: Construction of International Bird Centre at Marakkanam, Villupuram District, Tamil Nadu.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600; IBRD-98610
+Bid/Contract Reference No:IN-TNSHORE-520952-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of International Bird Centre at Marakkanam, Villupuram District, Tamil Nadu
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/28
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+CMK PROJECTS (P) LTD. (1103260)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 425840388.96
+Signed Contract price
+INR 425840388.96
+[REDACTED]

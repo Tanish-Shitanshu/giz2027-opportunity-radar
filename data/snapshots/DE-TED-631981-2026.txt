@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 631981-2026
+Notice type: cn-standard
+Publication date: 2026-09-14+02:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - VE 41 - Technische Gebäudsausrüstung KG 410 - 430
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - VE 41 - Technische Gebäudsausrüstung KG 410 - 430
+Procedure title [DEU]: Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - VE 41 - Technische Gebäudsausrüstung KG 410 - 430
+Buyer [DEU]: ProPotsdam GmbH
+CPV: 45331000, 45232460, 45330000, 45331210, 45332000, 45332400
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-21+02:00
+Procedure identifier: 6fd29001-3c71-4aff-ab0e-20dfceaaeff8
+Official language: DEU
+
+Procedure description [DEU]:
+Rote Kaserne West WA8 - Technische Gebäudsausrüstung KG 410 - 430 Bei der Baumaßnahme handelt es sich um den Neubau von 4 viergeschossigen Gebäuden für studentisches Wohnen einschließlich vier Gewerbeeinheiten in den Erdgeschossen der Gebäude A und B entlang der Georg-Hermann-Allee. Gebäude D ist nördlich an der Planstraße D gelegen, Gebäude C im südlichen Teil. Die dritten Obergeschosse von Gebäude C und D sind als Staffelgeschoss ausgebildet, Gebäude A und B haben vier Vollgeschosse. Die Dächer sind als Flachdach mit Extensivbegrünung ausgebildet. Die Gebäude werden als Holzbau errichtet. Kellergeschosse, sowie Flurwände und Flurdecken im EG, sowie die Wände und Decken der Gewerberäume in Gebäude A und B und des Gemeinschaftsraums in Gebäude C werden in Stahlbeton ausgeführt. Treppenhäuser werden ebenfalls in Stahlbeton ausgeführt. Die Eingänge zu den Wohngebäuden liegen hofseitig. Die Gebäude sind freistehend. Gebäude A und B sind vollunterkellert, Gebäude C und D sind teilunterkellert.
+Lot title [DEU]: Neubau von vier Gebäuden für studentisches Wohnen, Rote Kaserne West WA8, Georg-Hermann-Alle 105 14469 Potsdam - VE 41 - Technische Gebäudsausrüstung KG 410 - 430
+
+Lot description [DEU]:
+Technische Gebäudsausrüstung KG 410 - 430

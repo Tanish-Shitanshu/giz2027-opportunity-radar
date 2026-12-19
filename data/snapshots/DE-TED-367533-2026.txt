@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 367533-2026
+Notice type: cn-standard
+Publication date: 2026-05-29+02:00
+Notice title [DEU]: Deutschland – Blitzschutzarbeiten – Neubau Feuerwehrgerätehaus Mitte - Blitzschutzarbeiten
+Notice title [ENG]: Germany – Lightning-protection works – Neubau Feuerwehrgerätehaus Mitte - Blitzschutzarbeiten
+Procedure title [DEU]: Neubau Feuerwehrgerätehaus Mitte - Blitzschutzarbeiten
+Buyer [DEU]: Gemeinde Hüllhorst über Kreis Minden-Lübbecke
+CPV: 45312310, 45312311
+Place of performance (NUTS): DEA46
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-29+02:00
+Procedure identifier: 1ab4cbfa-f723-4869-8a45-12b2d48c8675
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudedaten Bauwerk und Konstruktion Tragwerk / Konstruktion Raumbildende Bauteile Komplettierung Finish Haustechnik Technische Einrichtungen Bezugshöhen Baugrundstück
+Lot title [DEU]: Neubau Feuerwehrgerätehaus Mitte - Blitzschutzarbeiten
+
+Lot description [DEU]:
+Gebäudedaten Gebäudehöhe: ca. 7,50 m über OKFF Geschosse: 2 Geschosse, wobei das Untergeschoss teileingegraben ist Brutto-Grundfläche: ca. 2.165 m² Brutto-Rauminhalt: ca. 8.735 m³ Abmessungen: ca. 45,30 m x 31,20 m Bauwerk und Konstruktion Unterbau / Gründung Baufeld: Vormals landwirtschaftliche Fläche mit Abgrabungen und Mieten nach archäologischen Untersuchungen Baugrund: siehe Bodengutachten Gründung: Plattengründung mit zum Teil Einzelfundamenten und Frostschürzen Sohle: Stahlbeton-Bodenplatte 30 cm Tragwerk / Konstruktion Tragkonstruktion: Massivbauweise aus Stahlbeton- und Mauerwerkswänden mit Stahlbetondecken, Dach der Fahrzeughalle als Holzkonstruktion Raumbildende Bauteile Außenwände: Stahlbeton- und Mauerwerkswände mit Wärmedämmung und Holzbekleidung Innenwände: Stahlbeton-, Mauerwerks- und Trockenbauwände Decken: Stahlbetondecke Dach: UG-Dach der Nutzräume als wärmegedämmte, z.T. begrünte und z.T. begehbare Stahlbetondecke, EG-Dach der Nutzräume als wärmegedämmte, begrünte Stahlbetondecke, Dach der Fahrzeughalle in Holzbauweise, wärmegedämmte mit PV-Anlage Komplettierung Fenster: Isolierverglasung, wärmegedämmte Aluminiumprofile Türen: Stahl-, Aluminium- und Vollspantüren, teilweise mit Brandschutzanforderungen Decken: Sichtbetondecken mit z.T. abgehängten GK-Decken, Fahrzeughalle mit Holzdecke Boden: schwimmender Estrich, Fahrzeughalle mit Rüttelboden Finish Außenflächen: Fassadenbekleidung mit Thermoholzlamellen, Sockelbereiche als WDVS Innenflächen: Putz gestrichen Fußböden: Aufenthaltsbereiche mit Linoleum, sonstige Nutzbereiche mit Fliesenbelag, Fahrzeughalle mit Rüttelboden Haustechnik Heizung: Wärmeversorgung über ein Luft-Wasser-Wärmepumpe, Fahrzeughalle mit Deckenstrahlplatten, Nutzräume mit Fußbodenheizung Lüftung: Zu- und Abluft mittels Zentralgerät für verschiedene Nutzräume, Fahrzeughalle mit passiver Lüftung und Abgasabsaugung, Waschhalle mit Abluftführung Kühlung: Einsatz- und Besprechungsräume mit Umluftkühlung Sanitär: WC-Anlagen, Waschräume, Waschhalle Elektro: Niederspannung, Netzspannung 400V, Beleuchtung Technische Einrichtungen Elektro: Hausanschluss, Kompr., NSHV-Raum, Sicherheitsbeleuchtung, BMA Aufzug: seilbetriebener Personenaufzug Bezugshöhen Erdgeschoss OKFFB: ±0,00 m entspricht +122,22 m NHN Baugrundstück Störfälle und Unfälle sind unverzüglich anzuzeigen, damit sofort die entsprechenden Maßnahmen eingeleitet werden können, um den Schaden einzugrenzen. Der AN haftet für jeden in dieser Beziehung schuldhaft verursachten Schaden. Dem Bieter wird empfohlen, sich vor Angebotsabgabe und Auftragsannahme über die örtlichen Gegebenheiten zu informieren, um spätere Unstimmigkeiten und Nachforderungen aufgrund unzureichender.

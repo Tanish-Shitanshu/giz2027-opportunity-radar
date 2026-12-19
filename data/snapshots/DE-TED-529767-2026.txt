@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 529767-2026
+Notice type: cn-standard
+Publication date: 2026-07-31+02:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Baugrubenverfüllung - Neubau Zusammenlegung Müllstationen
+Notice title [ENG]: Germany – Excavating and earthmoving work – Baugrubenverfüllung - Neubau Zusammenlegung Müllstationen
+Procedure title [DEU]: Baugrubenverfüllung - Neubau Zusammenlegung Müllstationen
+Buyer [DEU]: Universitätsklinikum Düsseldorf
+CPV: 45112000, 45112100, 45112400, 45112500
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-31+02:00
+Procedure identifier: 7ca104c5-ef13-4375-918e-16d51af0c932
+Official language: DEU
+
+Procedure description [DEU]:
+Das Universitätsklinikum Düsseldorf plant den Bau einer zentralen Abfallsammelstelle, diese wird an der Stelle des heute bestehenden Gebäudes 18.15 errichtet werden. Die Zentrale Abfallsammelstelle (kurz ZAS) besteht aus einem rechteckigen Baukörper mit einer Kantenlänge von 56 x 56,50 m, welcher von einer Lochblechfassade allseitig eingefasst wird. Der Baukörper unterteilt sich in einen nach oben offenem Innenhof, um den ein L-förmiger zweigeschossiger Einbau angeordnet ist. Das Bauwerk wird in Stahlbeton Massivbauweise errichtet, das Tragwerk des teilüberdachten Hofes wird in Stahlbauweise errichtet. Die Erschließung für Fahrzeuge erfolgt über großes Ein- und Ausfahrtstore, die Erschließung für Personen erfolgt über ein, im zweigeschossigen Einbau verorteten Treppenkern mit Hydraulikaufzug. Das Bauwerk wird im Untergrund von Kanälen gekreuzt (ein Medientunnel und ein Kanal für den automatischen Warentransport), sowie auf einer in Teilen abgebrochene Bunkeranlage errichtet. Hieraus resultiert eine komplexe Gründungssituation über ein System aus Stützen, wandartigen Trägern und Bodenplatten. Das Gebäude erhält im UG einen Anschluss an den Kanal für automatischen Warentransport, sowie einen Entladungsbahnhof im EG. Alle tragenden Wände werden in Stahlbeton ausgeführt, nichttragende Innenwände werden aus 24er Porenbeton, Innenwände in Sanitärbereichen in Leichtbauweise errichtet.
+Lot title [DEU]: Baugrubenverfüllung - Neubau Zusammenlegung Müllstationen
+
+Lot description [DEU]:
+In diesem LV werden Erdauffüllungen ausgeschrieben. Auffüllungen am Rohbau, Leitungsverfüllungen, sowie provisorische Schotterstraßen und Fluchtwege an einem Neubau erstellen. BGF: 3.650,00 m² BRI: 26.850,00 m³ - ca. 900 m² Planum - ca. 150 m³ Boden einbauen - ca. 800 m³ Boden liefern und einbauen - ca. 15 m³ Leitungen einsanden - ca. 110 m³ Schottertragschicht - ca. 50 m² Asphaltflächen

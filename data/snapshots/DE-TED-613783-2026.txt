@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 613783-2026
+Notice type: can-standard
+Publication date: 2026-09-07+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Junges Wohnen am Waidesgrund - Gewerk Fenster- und Zimmererarbeiten
+Notice title [ENG]: Germany – Building construction work – Junges Wohnen am Waidesgrund - Gewerk Fenster- und Zimmererarbeiten
+Procedure title [DEU]: Junges Wohnen am Waidesgrund - Gewerk Fenster- und Zimmererarbeiten
+Buyer [DEU]: Klinikum Fulda gAG
+Winner [DEU]: Baumgarten GmbH
+CPV: 45210000, 45422000
+Place of performance (NUTS): DE732
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Result value: 1 EUR
+Procedure identifier: 94aff137-ffb1-4a25-a85e-5c3f24e6922c
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem vorliegenden Bauvorhaben handelt es sich um den Neubau einer Wohnanlage für Studierende und Auszubildende, bestehend aus 3 Wohngebäuden und gemeinsamer Tiefgarage. Die Baustelle befindet sich im Baugebiet am Waidesgrund (Baufeld 6), [REDACTED]Lübke Straße 36037 Fulda. Insgesamt wird Wohnraum für 173 Studierende und Auszubildende geschaffen. Die Tiefgarage wird von der Kopfseite Haus C über eine kurze Rampe erschlossen.
+Lot title [DEU]: Fenster- und Zimmererarbeiten
+
+Lot description [DEU]:
+Gegenstand dieses Loses sind die Werk-, Liefer- und Montageleistungen für vorgefertigte, nichttragende Fassadenmodule in Holzrahmenbauweise für die Obergeschosse 1. bis 3. Obergeschoss des Bauvorhabens. Inklusive der Fensterarbeiten (Einbau in Mauerwerk) Erdgeschoss sowie der Stirnseitenfenstern (Einbau in Stahlbeton). Die Fassadenmodule sind als funktionsfähige, werkseitig vorgefertigte Einheiten einschließlich der zugehörigen Fenster, Sonnenschutzeinrichtungen, äußeren Fensterbänke, ngen, Absturzsicherungen bzw. absturzsichernden Verglasungen, luftdichten Element-Ebenen, äußeren wasserführenden Ebenen, Befestigungen, Anschluss- und Dichtmittel sowie aller erforderlichen Nebenleistungen zu liefern und zu montieren. Die Fassadenmodule schließen im unteren Bereich an den gesondert herzustellenden EG-Fassadenaufbau aus WDVS und Klinkerriemchen an. Im oberen Bereich erfolgt der Anschluss an Attika bzw. Dachrand.

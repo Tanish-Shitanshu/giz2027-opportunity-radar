@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884785-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Grundhafte Sanierung der Zimmerstraße
+Notice title [ENG]: Germany – Road construction works – Grundhafte Sanierung der Zimmerstraße
+Procedure title [DEU]: Grundhafte Sanierung der Zimmerstraße
+Buyer [DEU]: Stadt Langen
+CPV: 45233120, 45233252, 45233253, 45233162, 45111000, 45112500, 45213315, 45233222
+Place of performance (NUTS): DE71C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 1f5cee8e-56b6-4cd2-9873-a9082589463f
+Official language: DEU
+
+Procedure description [DEU]:
+Ausbau der Zimmerstraße vom KP Südliche Ringstraße bis zum KP Bahnstraße. Im Zuge der Maßnahme sollen die Fahrbahn und die Nebenanlagen RStO-konform erneuert werden. Des Weiteren werden die Haltestellen und Übergänge barrierefrei ausgeführt.
+Lot title [DEU]: Grundhafte Sanierung der Zimmerstraße
+
+Lot description [DEU]:
+Die Stadt Langen plant den Ausbau der Zimmerstraße vom KP Südliche Ringstraße bis zum KP Bahnstraße. Im Zuge der Maßnahme sollen die Fahrbahn und die Nebenanlagen RStO-konform erneuert werden. Des Weiteren werden die Haltestellen und Übergänge barrierefrei ausgeführt. Betroffen sind die folgenden Knotenpunkte bzw. Streckenabschnitte: * Zimmerstraße (Baulänge rd. 430 m) * KP Zimmerstraße/ Wolfsgartenstraße * KP Zimmerstraße/ Jahnstraße Sowie im Zuge der Erneuerung von Ver-/Entsorgungsleitungen KP Zimmerstraße/ Südliche Ringstraße (außerhalb des städtischen Baufeldes jeweils ca. 70 m) Bahnstraße zw. Zimmerstraße und KP Heinrichstraße (ca. 80 m)

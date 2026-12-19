@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 860126-2026
+Notice type: cn-standard
+Publication date: 2026-12-10+01:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Roof insulation work – Dachabdichtungsarbeiten
+Procedure title [DEU]: Dachabdichtungsarbeiten
+Buyer [DEU]: Herzzentrum Dresden GmbH
+CPV: 45261410, 45261300, 45113000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-29+01:00
+Procedure identifier: f0ea734a-8530-4979-8e59-067fe37a694c
+Official language: DEU
+
+Procedure description [DEU]:
+Dachabdichtungs- und dämmarbeiten, auf Stahlbeton- und Trapezblechdächern - ca. 8576 m2 Warmdach, ca. 520 m2 Kompaktdach, ca. 4.000 m2 Retentionsaufbau + Kiesdach
+Lot title [DEU]: Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Dachabdichtungs- und dämmarbeiten, auf Stahlbeton- und Trapezblechdächern - ca. 8576 m2 Warmdach, ca. 520 m2 Kompaktdach, ca. 4.000 m2 Retentionsaufbau + Kiesdach

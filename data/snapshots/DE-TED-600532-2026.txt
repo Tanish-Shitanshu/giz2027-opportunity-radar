@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 600532-2026
+Notice type: can-standard
+Publication date: 2026-09-01+02:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – GI - Wiederaufbau Ufermauer Steinweg - Stolberg
+Notice title [ENG]: Germany – Excavating and earthmoving work – GI - Wiederaufbau Ufermauer Steinweg - Stolberg
+Procedure title [DEU]: GI - Wiederaufbau Ufermauer Steinweg - Stolberg
+Buyer [DEU]: Wasserverband Eifel-Rur - Zentrale Vergabestelle -
+Winner [DEU]: Geschw. Balter Bauunternehmung GmbH
+CPV: 45112000, 45112700, 45262310, 45262650
+Place of performance (NUTS): DEA26
+Procedure type: open
+Contract nature: works
+Procedure identifier: d832538c-ad2f-4099-a21a-93965da3e247
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistung: Wiederaufbau Ufermauern Stolberg - Wiederaufbau Ufermauer Steinweg
+Lot title [DEU]: GI - Wiederaufbau Ufermauer Steinweg - Stolberg
+
+Lot description [DEU]:
+Ca. 1.100 cbm Erdarbeiten; ca. 100 qm Pflasterarbeiten; ca. 110 cbm Stahlbeton, ca. 90 qm Verblendarbeiten

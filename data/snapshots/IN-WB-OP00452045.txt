@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00452045
+Notice type: Contract Award
+Notice date: 18-Jun-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - JALPAIGURI-446410-CW-RFB
+Bid description: AllinOnebidforDrilling,Installation andMaintenance of 6 Nos. Solar power Operated150 mm dia.PVC Rigbored Tube Well including supply of allmaterialsatMouza-Sanyasikata indifferentpin point in thedistrictof Jalpaiguri under DPMU, Jalpaiguri, WBADMI Project
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - JALPAIGURI-446410-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Drilling, Installation and Maintenance of 9 Nos. Solar power Operated150 mm dia.PVC Rig bored Tube Well including supply of all materials at Mouza-Sanyasikata, Block- Rajganj in different points PH-II
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/02/06
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+BOSE ENTERPRISE (770209)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 8490185.00
+Signed Contract price
+INR 8490185.00
+[REDACTED]

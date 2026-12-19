@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884743-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Garten- und Landschaftsbau
+Notice title [ENG]: Germany – Landscaping work – Garten- und Landschaftsbau
+Procedure title [DEU]: Garten- und Landschaftsbau
+Buyer [DEU]: Immobilienmanagement der Wissenschaftsstadt Darmstadt (IDA)
+CPV: 45112700
+Place of performance (NUTS): DE711
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 534987e5-4075-4a71-94c4-fc8b84cb506a
+Official language: DEU
+
+Procedure description [DEU]:
+Herstellen der Aussenanlagen sowie restliche Tiefbauarbeiten.
+Lot title [DEU]: Garten- und Landschaftsbau
+
+Lot description [DEU]:
+Siehe Vergabeunterlagen.

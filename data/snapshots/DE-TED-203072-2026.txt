@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 203072-2026
+Notice type: can-standard
+Publication date: 2026-03-24+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Technologieförderung Münster GmbH
+CPV: 45223220
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Procedure identifier: 8f902252-2e03-4bb7-9beb-e3a009c6432b
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau: Kooperative Forschungsinfrastruktur für die Batteriezellindustrie -Rohbauarbeiten-
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+- Baustelleneinrichtung: Baustrom, -wasser, -beleuchtung - Erdarbeiten: Hinterfüllen von Arbeitsräumen ca. 230 m3; prov. Schottertragschicht (d=20cm)ca. 230 m2 - Grundleitungen (DN110-200) inkl. Verfüllen: insgesamt ca. 350 m - Verlegung SW (ca. 45m) und RW (ca. 90m), Kanalbauarbeiten - FBVS (horizontal ca. 350 m2, vertikal ca. 83 m2) inkl. Rohrdurchführungen - Sauberkeitsschicht: ca. 785 m2 - StB. Bodenplatten: insgesamt ca. 400 m3 - Einzelfundamente/Fundamentbalken: insgesamt ca. 36,5 m3 - Wände Ortbeton: ca. 375 m3 - StB. Fertigteil AW: ca. 210 m3 - Filigran Doppelwand AW (d=0,25m) ca. 155 m2 - StB. Stützen: 56 St. - Unterzüge versch. Maße: insgesamt ca. 155 m - Decken Ortbeton: insgesamt ca. 665 m3 - Treppenläufe 9-13 Stg., Betonfertigteil: 12 St. - Betonstahl Bewehrung Ortbeton: 225 t - Betonstahl Bewehrung Fertigteile: 34t - Mauerwerkswände KS-Planstein: insgesamt ca. 90 m3

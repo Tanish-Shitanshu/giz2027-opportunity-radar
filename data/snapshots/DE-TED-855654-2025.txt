@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 855654-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Installation von Zentralheizungen – GAZ - Los 18 (Mietheizung)
+Notice title [ENG]: Germany – Central-heating installation work – GAZ - Los 18 (Mietheizung)
+Procedure title [DEU]: GAZ - Los 18 (Mietheizung)
+Buyer [DEU]: Landkreis Vorpommern-Greifswald, Der Landrat
+Winner [DEU]: HEATRA Schmitz & Bollwerk eGbR
+CPV: 45331100, 39715000, 39715200, 45000000, 45331000
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 11638 EUR
+Result value: 11638 EUR
+Procedure identifier: 3d658b85-0acf-4dcc-90db-e2d2541cf1d3
+Official language: DEU
+
+Procedure description [DEU]:
+Auf- und Abbau, Vorhaltung und Betreiben einer gesamten Bauheizung insbesondere inkl. - jeglichem für den Betrieb notwendigem Zubehör sowie Öltank (min. 1.000 l), Warmluftschläuche inkl. Formteile und Muffen (Durchmesser 500mm, min. 100 m), Thermostate, - Einweisung des Baustellenpersonals in die Anlage für Kontrolltätigkeiten und zur Behebung von Störungen, - Unterhalt und Betrieb einschl. Verbrauchsstoffe/ jedoch ohne Energieträger (Abrechnung nach ges. Position) u. - Anschluss der Warmluftschläuche an Fensteröffnung inkl. erforderlichen Materials wie OSB. Gebrauchsüberlassung: 16 Wochen im Rahmen der Errichtung des Neubaus des Gefahrenabwehrzentrums des Landkreis Vorpommern-Greifswald am Standort Greifswald. (Details s. Leistungsbeschreibung).
+Lot title [DEU]: GAZ - Los 18 (Mietheizung)
+
+Lot description [DEU]:
+Es wird ein 3-geschossiges, rechteckiges Gebäude aus Stahlbeton errichtet. Das EG und das 1.OG erhalten eine kerngedämmte Fassade mit Verblendmauerwerk, das 2.OG erhält eine hinterlüftete Metallfassade. Das 2.OG kragt auf der Nordseite um ca. 2,5m aus. Das Dach besteht aus einem Flachdach auf dem Haustechnikgeräte verortet sind und einem Satteldach mit geringer Neigung unter 5 Grad. Beide Dächer sind mit PV-Modulen belegt und erhalten eine extensive Dachbegrünung. - BGF: ca. 4.550 qm - Gebäudeabmessung: ca. 62,5 m x 24,0 m

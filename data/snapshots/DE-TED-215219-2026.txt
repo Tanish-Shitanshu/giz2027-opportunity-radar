@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 215219-2026
+Notice type: cn-standard
+Publication date: 2026-03-30+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterte Rohbauarbeiten, Focke-Museum Bremen
+Notice title [ENG]: Germany – Structural shell work – Erweiterte Rohbauarbeiten, Focke-Museum Bremen
+Procedure title [DEU]: Erweiterte Rohbauarbeiten, Focke-Museum Bremen
+Buyer [DEU]: Immobilien Bremen - Eigenbetrieb der Stadtgemeinde Bremen
+CPV: 45223220
+Place of performance (NUTS): DE501
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-27+02:00
+Procedure identifier: 19eb65d5-d3e9-4210-8752-37cad11bfd77
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: Erweiterte Rohbauarbeiten, Focke-Museum Bremen
+
+Lot description [DEU]:
+620 m² Staubschutzwände aus Holzwerkstoffen 600 m² Bodenschutz mit OSB Platten 400 m² Metall-Glas-Fassaden abbrechen 145 m² Sonnenschutzanlagen abbrechen 95 m² WDVS abbbrechen 65 m² Abhangdecke mit KMF abbrechen 450 m² Pflasterflächen abbrechen 400 m³ Boden ausheben und entsorgen 45 m³ Stahlbeton für Fundamente 125 m³ Stahlbeton für Sohle 750 m² Perimeterdämmung 650 m² Abklebung mit Bitumenbahn 60 m² Kalkzementputz 22 m Asbestzement-Fensterbänke ausbauen Anputzarbeiten an Fensterbänken Großteil der Leistungen sind bis Anfang Oktober 2026 zu erbringen.

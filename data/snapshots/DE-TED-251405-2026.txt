@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 251405-2026
+Notice type: can-standard
+Publication date: 2026-04-14+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – 25E0758 (LBB NL KO) Schloß Koblenz / Gesamtsanierung des KFSKO / Zimmerarbeiten NZ
+Notice title [ENG]: Germany – Carpentry installation work – 25E0758 (LBB NL KO) Schloß Koblenz / Gesamtsanierung des KFSKO / Zimmerarbeiten NZ
+Procedure title [DEU]: 25E0758 (LBB NL KO) Schloß Koblenz / Gesamtsanierung des KFSKO / Zimmerarbeiten NZ
+Buyer [DEU]: Bundesanstalt für Immobilienaufgaben vertreten durch das Amt für Bundesbau vertreten durch den Landesbetrieb Liegenschafts- und Baubetreuung Niederlassung Koblenz
+Winner [DEU]: Denkmalbau GmbH Ettersburg
+CPV: 45422000, 45422100, 45000000
+Place of performance (NUTS): DEB11
+Procedure type: open
+Contract nature: works
+Total value: 1524443.9 EUR
+Result value: 1524443.9 EUR
+Procedure identifier: 7962308b-a0a0-427e-8aa0-b7ac24e0b6ac
+Official language: DEU
+
+Procedure description [DEU]:
+25E0758 (LBB NL KO) Schloß Koblenz / Gesamtsanierung des KFSKO / Zimmerarbeiten NZ
+Lot title [DEU]: 25E0758 (LBB NL KO) Schloß Koblenz / Gesamtsanierung des KFSKO / Zimmerarbeiten NZ
+
+Lot description [DEU]:
+Es handelt sich um Zimmermannsarbeiten am Dachstuhl des Nordzirkels des Schloss Koblenz. Dabei soll auch der vorhandene Naturschiefer, sowie die Dachabdichtung zurückgebaut werden. Die Schalung sowie der Großteil der Dachstohlkonstruktion werden erneuert.

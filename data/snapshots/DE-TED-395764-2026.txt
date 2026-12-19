@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 395764-2026
+Notice type: can-standard
+Publication date: 2026-06-10+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – VST SCHÖNEBECK-Frohse Erneuerung Personenüberführung
+Notice title [ENG]: Germany – Railway construction works – VST SCHÖNEBECK-Frohse Erneuerung Personenüberführung
+Procedure title [DEU]: VST SCHÖNEBECK-Frohse Erneuerung Personenüberführung
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+Winner [DEU]: OST BAU; Osterburger Straßen-, Tief - Hochbau GmbH
+CPV: 45234100
+Place of performance (NUTS): DEE0C
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 1cd5af2a-1109-4e9a-870c-9d8141b4042f
+Official language: DEU
+
+Procedure description [DEU]:
+Personenüberführung 1) 76 t Rückbau Stahlkonstruktion Personenüberführung 2) 20 m³ Beton Fundamentabbruch 3) 300m² Rückbau Asbestbetonplatten 4) 26 t Stahlüberbauten, 23 t Stützentürme aus Stahl für Überbau, 27 t Stahl Treppenläufe 5) 1400 m² Korrosionsschutz 6) 330 m³ Stahlbetonarbeiten 7) 270 m² Baugrubenverbauten 8) 520 m³ Baugrubenaushub 9) 320 m³ Baugrubenverfüllung 10) Ausstattung gemäß Katalog DB InfraGo AG Bahnsteig 11) 25 m bauzeitlicher Verbau für Schotterhalterung 12) 340 m³ Bodenaushub 13) 230 m² Rückbau Betonpflaster 14) 17 m Winkelstützelemente Stahlbeton 15) 330 m³ Baugrubenverfüllung 16) 200 m² Pflasterarbeiten 17) Kabeltiefbau- und Entwässerungsarbeiten im Bahnsteigbereich 18) Ausstattung gemäß Katalog DB InfraGo AG Tk-Kabelarbeiten 19) 3.100 m Kabelarbeiten Kupfer einschließlich Lieferung und Rückbau vorh. Kabel 20) 6.000 m Kabelarbeiten LWL einschließlich Lieferung und Rückbau vorh. Kabel
+Lot title [DEU]: VST SCHÖNEBECK-Frohse Erneuerung Personenüberführung
+
+Lot description [DEU]:
+Personenüberführung 1) 76 t Rückbau Stahlkonstruktion Personenüberführung 2) 20 m³ Beton Fundamentabbruch 3) 300m² Rückbau Asbestbetonplatten 4) 26 t Stahlüberbauten, 23 t Stützentürme aus Stahl für Überbau, 27 t Stahl Treppenläufe 5) 1400 m² Korrosionsschutz 6) 330 m³ Stahlbetonarbeiten 7) 270 m² Baugrubenverbauten 8) 520 m³ Baugrubenaushub 9) 320 m³ Baugrubenverfüllung 10) Ausstattung gemäß Katalog DB InfraGo AG Bahnsteig 11) 25 m bauzeitlicher Verbau für Schotterhalterung 12) 340 m³ Bodenaushub 13) 230 m² Rückbau Betonpflaster 14) 17 m Winkelstützelemente Stahlbeton 15) 330 m³ Baugrubenverfüllung 16) 200 m² Pflasterarbeiten 17) Kabeltiefbau- und Entwässerungsarbeiten im Bahnsteigbereich 18) Ausstattung gemäß Katalog DB InfraGo AG Tk-Kabelarbeiten 19) 3.100 m Kabelarbeiten Kupfer einschließlich Lieferung und Rückbau vorh. Kabel 20) 6.000 m Kabelarbeiten LWL einschließlich Lieferung und Rückbau vorh. Kabel

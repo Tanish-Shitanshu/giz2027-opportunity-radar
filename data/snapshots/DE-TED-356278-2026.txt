@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 356278-2026
+Notice type: cn-standard
+Publication date: 2026-05-26+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Baumeisterarbeiten - Erdarbeiten, Entwässerungsarbeiten, Gründung, Stahlbeton- und Maurerarbeiten, Abdichtungs- und Dämmarbeiten, Gerüstarbeiten
+Notice title [ENG]: Germany – Building construction work – Baumeisterarbeiten - Erdarbeiten, Entwässerungsarbeiten, Gründung, Stahlbeton- und Maurerarbeiten, Abdichtungs- und Dämmarbeiten, Gerüstarbeiten
+Procedure title [DEU]: Baumeisterarbeiten - Erdarbeiten, Entwässerungsarbeiten, Gründung, Stahlbeton- und Maurerarbeiten, Abdichtungs- und Dämmarbeiten, Gerüstarbeiten
+Buyer [DEU]: Schulverband Memmingerberg
+CPV: 45210000
+Place of performance (NUTS): DE27C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-23+02:00
+Procedure identifier: badd8714-633b-42ae-a0b9-0daad03895e4
+Official language: DEU
+
+Procedure description [DEU]:
+Die bestehende viergeschossige Grund- und Mittelschule in Memmingerberg wird durch einen dreigeschossigen Neubau vergrößert. Der Leistungsumfang umfasst sämtliche Erd- und Gründungsarbeiten, Entwässerungs- und Kanalarbeiten sowie die ...
+Lot title [DEU]: Baumeisterarbeiten - Erdarbeiten, Entwässerungsarbeiten, Gründung, Stahlbeton- und Maurerarbeiten, Abdichtungs- und Dämmarbeiten, Gerüstarbeiten
+
+Lot description [DEU]:
+Die bestehende viergeschossige Grund- und Mittelschule in Memmingerberg wird durch einen dreigeschossigen Neubau vergrößert. Der Leistungsumfang umfasst sämtliche Erd- und Gründungsarbeiten, Entwässerungs- und Kanalarbeiten sowie die ...

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 202206-2026
+Notice type: can-standard
+Publication date: 2026-03-24+01:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – LB021 Flachdacharbeiten I Sanierung und Erweiterung der Musikschule Tübingen
+Notice title [ENG]: Germany – Roof insulation work – LB021 Flachdacharbeiten I Sanierung und Erweiterung der Musikschule Tübingen
+Procedure title [DEU]: LB021 Flachdacharbeiten I Sanierung und Erweiterung der Musikschule Tübingen
+Buyer [DEU]: Universitätsstadt Tübingen - Zentrale Vergabestelle
+Winner [DEU]: FB Montageservice e.k.
+CPV: 45261410, 45261000, 45261400
+Place of performance (NUTS): DE142
+Procedure type: open
+Contract nature: works
+Total value: 72998.98 EUR
+Result value: 72998.98 EUR
+Procedure identifier: a350951b-85ce-4ef0-b8dd-7526fb41cf56
+Official language: DEU
+
+Procedure description [DEU]:
+Gefälledach EPS mit bitum. Abdichtung, ext. Dachbegrünung, Kiesauflast, Auflastgehaltenes Sicherungsgeländer, Dachausstieg, Dachabläufe, PV Grundrahmen
+Lot title [DEU]: LB021 Flachdacharbeiten I Sanierung und Erweiterung der Musikschule Tübingen
+
+Lot description [DEU]:
+Ca. 180 m2 Gefälledach EPS mit bitum. Abdichtung, ca. 98 m2ext. Dachbegrünung, ca. 72 m2 Kiesauflast, ca. 60 m2 OSB/BFU Schalung,ca. 47 m Auflastgehaltene Sicherungsgeländer, 1 Dachausstieg, 7 Dachabläufe, 66 PV Grundrahmen

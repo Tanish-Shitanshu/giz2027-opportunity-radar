@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 144928-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Rohbauarbeiten - Marien Hospital Papenburg-Aschendorf
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Rohbauarbeiten - Marien Hospital Papenburg-Aschendorf
+Procedure title [DEU]: Rohbauarbeiten - Marien Hospital Papenburg-Aschendorf
+Buyer [DEU]: Marien Hospital Papenburg Aschendorf gGmbH
+CPV: 45215100, 45113000, 45112000, 45262520, 45262310
+Place of performance (NUTS): DE949
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-08+02:00
+Procedure identifier: 019c9aa9-ff8e-4b9e-8488-9f6f8529bae7
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten - Marien Hospital Papenburg-Aschendorf
+Lot title [DEU]: Rohbauarbeiten - Marien Hospital Papenburg-Aschendorf
+
+Lot description [DEU]:
+Die ausgeschriebenen Leistungen umfassen die Ausführung der Rohbauarbeiten für den 2. Bauabschnitt der Neustrukturierung des Marien Hospital Papenburg-Aschendorf. Der Leistungsumfang beinhaltet sämtliche Beton‑, Stahlbeton‑, Mauerwerks‑ und zugehörige Nebenarbeiten einschließlich Baustelleneinrichtung, Abbruch‑ und Erdarbeiten im erforderlichen Umfang sowie die Koordination mit angrenzenden Gewerken. Die Arbeiten sind gemäß den technischen Spezifikationen, den Vorgaben der VOB sowie den beigefügten Plänen und dem Leistungsverzeichnis auszuführen.

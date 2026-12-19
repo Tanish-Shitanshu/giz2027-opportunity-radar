@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 162567-2026
+Notice type: cn-standard
+Publication date: 2026-03-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau einer 3-Feld-Sporthalle in 66606 St.Wendel - Ausführung von Rohbauarbeiten nach VOB -
+Notice title [ENG]: Germany – Structural shell work – Neubau einer 3-Feld-Sporthalle in 66606 St.Wendel - Ausführung von Rohbauarbeiten nach VOB -
+Procedure title [DEU]: Neubau einer 3-Feld-Sporthalle in 66606 St.Wendel - Ausführung von Rohbauarbeiten nach VOB -
+Buyer [DEU]: Kreisstadt St. Wendel - Stadtbauamt -
+CPV: 45223220
+Place of performance (NUTS): DEC06
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-15+02:00
+Procedure identifier: c21e7252-c7ee-454a-b0a0-8fbd94c6bb13
+Official language: DEU
+
+Procedure description [DEU]:
+- Ausführung von Rohbauarbeiten nach VOB -
+Lot title [DEU]: Neubau einer 3-Feld-Sporthalle in 66606 St.Wendel - Ausführung von Rohbauarbeiten nach VOB -
+
+Lot description [DEU]:
+Ausführung von Rohbauarbeiten nach VOB

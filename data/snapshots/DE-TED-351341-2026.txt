@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 351341-2026
+Notice type: cn-standard
+Publication date: 2026-05-22+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Neubau Carl-Orff-Schule und Medienzentrum - Gebäudehülle
+Notice title [ENG]: Germany – Carpentry installation work – Neubau Carl-Orff-Schule und Medienzentrum - Gebäudehülle
+Procedure title [DEU]: Neubau Carl-Orff-Schule und Medienzentrum - Gebäudehülle
+Buyer [DEU]: Landkreis Emsland
+CPV: 45422000, 45214200, 45260000, 45421100
+Place of performance (NUTS): DE949
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-23+02:00
+Procedure identifier: ec3c9580-521c-443d-a700-7093fd009a72
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Holzbauarbeiten
+Lot title [DEU]: Neubau Carl-Orff-Schule und Medienzentrum - Gebäudehülle
+
+Lot description [DEU]:
+Der Neubau der Carl-Orff-Schule und Medienzentrums soll als ein möglichst kompaktes Gebäude über zwei Geschosse als Holz-Hybridbau erstellt werden. Die Gründung erfolgt als Flachgründung auf einer Stahlbeton- Bodenplatte. Die beiden Treppenhauskerne sowie der Aufzugsschacht werden ebenfalls in Stahlbeton ausgeführt. Die sonstigen Wände werden weitestgehend in Holzrahmen- bzw. Holzmassivbauweise erstellt. Dabei ermöglicht die Konstruktionsweise einen höchst flexiblen und umnutzungsfähigen Innenausbau mit leichten Trennwänden. Die Decke über EG wird aus schalltechnischen Gründen als Holz-Beton-Verbunddecke ausgeführt, über dem OG bleibt die Balkenlage der Holzbinderdecke in weiten Teilen sichtbar. Die Lagerung der Decken erfolgt punktuell durch Stützen sowie stellenweise tragende Massivholzwände aus Brettsperrholz. Erweiterte Holzbauarbeiten Gebäudeeckdaten: Brutto-Grundfläche nach DIN 277: 2.993 m2 Netto-Raumflächen nach DIN 277: 2.653 m2 Umbauter Raum gem. DIN 277: 13.252 m3 Fassadenfläche ca. 1887 m2 Dachfläche Die in diesem Verfahren vorgesehenen Ver­pflichtungen dienen der Umsetzung eines Neubau­vorhabens, für das eine Förderung über das Programm "Klima­freundlicher Neubau - Kommunen" (498, 499) des Bundes­inisteriums für Wohnen, Stadt­entwicklung und Bau­wesen (BMWSB) bei der KfW beantragt ist. Der Auftrag tritt hinsichtlich der Liefer- und Leistungs­pflichten zur Umsetzung erst und nur insoweit in Kraft, wenn und soweit die KfW den Antrag auf Förderung aus dem Produkt 498, 499 bewilligt und die Förderung gegenüber der antrag­stellenden Vertrags­partei zugesagt hat (auf­schiebende Bedingung). Ein Mustervertrag mit entsprechender Regelung ist den Vergabeunterlagen beigefügt.

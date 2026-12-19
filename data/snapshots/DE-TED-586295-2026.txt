@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 586295-2026
+Notice type: can-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 05 - Fassadenarbeiten
+Notice title [ENG]: Germany – Facade work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 05 - Fassadenarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 05 - Fassadenarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+Winner [DEU]: Bayram Baukonstruktion Berlin GmbH
+CPV: 45443000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Total value: 78843 EUR
+Result value: 78843 EUR
+Procedure identifier: ed9c5248-38f4-4681-8ff1-49bd10f46719
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 05 - Fassadenarbeiten
+
+Lot description [DEU]:
+Kurzbeschreibung/Grobmengen der ausgeschriebenen Leistungen dieses Loses: Die Kernleistungen umfassen ca. 540 m² Wärmedämm-Verbundsystem (WDVS) inklusive aller Anschlüsse, ca. 78 m Edelstahl-Sockelblech sowie ca. 70 m² Flächenbearbeitung am Baubestand.

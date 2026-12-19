@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 843436-2026
+Notice type: pin-only
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Blitzschutzarbeiten – Neubau MDS mit Stadtteilhaus
+Notice title [ENG]: Germany – Lightning-protection works – Neubau MDS mit Stadtteilhaus
+Procedure title [DEU]: Neubau MDS mit Stadtteilhaus
+Buyer [DEU]: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle
+CPV: 45312310
+Place of performance (NUTS): DE945
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Blitzschutz- und Erdungsarbeiten nach ATV DIN 18384 VOB Teil C

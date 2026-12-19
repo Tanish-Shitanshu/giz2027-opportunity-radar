@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 117818-2026
+Notice type: cn-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – Errichtung der Anschlussstelle B81 mit Anbindung an das Industrie- und Gewerbegebiet Osterweddingen im Bereich B-Plan 7, 1. Änderung
+Notice title [ENG]: Germany – Road bridge construction work – Errichtung der Anschlussstelle B81 mit Anbindung an das Industrie- und Gewerbegebiet Osterweddingen im Bereich B-Plan 7, 1. Änderung
+Procedure title [DEU]: Errichtung der Anschlussstelle B81 mit Anbindung an das Industrie- und Gewerbegebiet Osterweddingen im Bereich B-Plan 7, 1. Änderung
+Buyer [DEU]: Gemeinde Sülzetal
+CPV: 45221111, 45220000, 45233144
+Place of performance (NUTS): DEE07
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-23+01:00
+Procedure identifier: d57cc065-f272-4873-b0f0-b5916d25c022
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung der Anschlussstelle B81 mit Anbindung an das Industrie- und Gewerbegebiet Osterweddingen im Bereich B-Plan 7, 1. Änderung
+Lot title [DEU]: Errichtung der Anschlussstelle B81 mit Anbindung an das Industrie- und Gewerbegebiet Osterweddingen im Bereich B-Plan 7, 1. Änderung
+
+Lot description [DEU]:
+Die ausgeschriebene Leistung umfasst den Neubau eines Überführungsbauwerkes als Teil einer vorgesehenen Anschlussstelle an die Bundesstraße B81. Das Bauvorhaben befindet sich im Landkreis Börde, Bundesland Sachsen-Anhalt, auf dem Gebiet der Gemeinde Sülzetal. Die Gemeinde Sülzetal liegt inmitten der fruchtbaren Magdeburger Börde und schließt direkt an das Gebiet des Landeshauptstadt Magdeburg in südwestl. Richtung an. Das Plangebiet der Gemeinde Sülzetal wird straßenseitig durch die Bundesautobahn A14 und den beiden Bundesstraßen B81 und B246a erschlossen. Mit der Anschlussstelle an die B81 soll das geplante "Industrie- und Gewerbegebiet Eulenberg" und das "Industriegebiet Osterweddingen" an die B81 über Rampen an die Richtungsfahrbahn Magdeburg und Halberstadt angebunden werden. Die Strecke erhält die Bezeichnung "Bielefelder Straße". Parallel zur Bielefelder Straße wird ein begleitender Radweg angeordnet und ebenfalls über die B81 geführt. Die vorhandene 4-Feldbrücke befindet sich zwischen Langenweddingen im Süden und Siedlung Baumschule im Norden und überführt einen Wirtschaftsweg über die B81, die je Richtungsfahrbahn zweistreifig ausgebaut ist. Das Brückenbauwerk ist eine vierfeldrige Spannbetonfertigteilkonstruktion mit Orthbetonergänzung und wurde 1980 errichtet. Neben den beiden Fahrbahnen der B81 wird noch ein parallel zur B81 verlaufender Wirtschaftsweg auf der Westseite überspannt. Die Einzelstützweiten betragen 14,58m - 2x13,00m - 10,60m (West-Ost). Der Brückenneubau ist als zweifeldriger, sechsstegiger Plattenbalken in Spannbetonfertigteilbauweise für den Überbau mit einer Breite zwischen den Geländern von 17,05m vorgesehen. Die Gesamtstützweite liegt bei 40,00m. Offene Gewässer sind am Standort nicht vorhanden. Das Umfeld beidseitig der B81 ist vorwiegend landwirtschaftlich genutzt. Nach derzeitigem Kenntnisstand werden vom Bauvorhaben weder Landschafts- noch Naturschutzgebiete berührt. Ein Trinkwasserschutzgebiet wird durch das Bauvorhaben nicht tangiert, ebenso sind keine Belange des Denkmalschutzes betroffen. Das Baugebiet liegt nicht in einer Kampfmittelverdachtszone, es sind keine archäologischen Kulturdenkmale bekannt. Der Brückenneubau soll als Teil der gesamten Baumaßnahme vorgezogen erfolgen. Um eine Überschneidung von Bauleistungen zu vermeiden, wird für den Neubau der Brücke und dem Streckenbau für die Anschlussstelle eine Leistungsgrenze definiert.

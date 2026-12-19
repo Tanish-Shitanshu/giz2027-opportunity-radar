@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 748561-2026
+Notice type: pin-only
+Publication date: 2026-10-28+01:00
+Notice title [DEU]: Deutschland – Bau von Brücken – Grunderneuerung der Straßenbahninfrastruktur im Zuge der Linie 5 SK im Saalekreis, Bau von Brücken
+Notice title [ENG]: Germany – Bridge construction work – Grunderneuerung der Straßenbahninfrastruktur im Zuge der Linie 5 SK im Saalekreis, Bau von Brücken
+Procedure title [DEU]: Grunderneuerung der Straßenbahninfrastruktur im Zuge der Linie 5 SK im Saalekreis, Bau von Brücken
+Buyer [DEU]: Hallesche Verkehrs-AG
+CPV: 45221110, 45112500
+Place of performance (NUTS): DEE0B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau BW07 über das Saaleflutgelände bei Schkopau, Saaleflutbrücke Ersatzneubau BW08 über die Saale bei Schkopau, Saalestrombrücke

@@ -1,0 +1,34 @@
+Source: World Bank procurement notices
+Notice: OP00453448
+Notice type: Contract Award
+Notice date: 24-Jun-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU BIRBHUM-439827-CW-DIR
+Bid description: Construction of threshing floor at BAKKRANATH PRODUCER COMPANY LTD under Birbhum district FY 2024-25under ASS-Agriculture Activity, WBADMIP   through Direct Contracting Method to BAKKRANATH PRODUCER COMPANYLTD
+Procurement group: CW
+Procurement method: DIR - Direct Selection
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU BIRBHUM-439827-CW-DIR
+Procurement Method:DIR-Direct Selection
+Scope of Contract:Work order for Construction of Threshing Floor at Haridaspur mouza under ASS-Agriculture Activity(Comp C1), under DPMU Birbhum,WBADMIP during Fy 2024-25 through Direct Contracting Method.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/12/04
+Duration of Contract
+15 Day(s)
+Awarded Bidder(s):
+BAKKRANATH PRODUCER COMPANY LIMITED (881520)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 87181.00
+Evaluated Bid Price
+INR 87181.00
+Signed Contract price
+INR 87181.00

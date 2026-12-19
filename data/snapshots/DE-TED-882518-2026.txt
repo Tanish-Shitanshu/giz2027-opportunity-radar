@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882518-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Zimmererarbeiten
+Notice title [ENG]: Germany – Building construction work – Zimmererarbeiten
+Procedure title [DEU]: Zimmererarbeiten
+Buyer [DEU]: Diakoniewerk Wilhelmshof e.V.
+Winner [DEU]: PAMPELBAU GMBH
+CPV: 45210000
+Place of performance (NUTS): DEE0D
+Procedure type: open
+Contract nature: works
+Total value: 158735.09 EUR
+Result value: 158735.09 EUR
+Procedure identifier: 01a0fbb1-74f8-4e2a-9f33-b4d8b0b49741
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmererarbeiten
+Lot title [DEU]: Zimmererarbeiten
+
+Lot description [DEU]:
+62 m³ Bauschnittholz liefern, 17 m³ Brettschichtholz liefern, 4.700 m Abbund und Aufstellen, 900 m Windrispenband, 620 Stk Verankerung Fußpfette in Stahlbetondecke

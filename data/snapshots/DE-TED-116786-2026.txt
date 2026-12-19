@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 116786-2026
+Notice type: cn-standard
+Publication date: 2026-02-18+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Erweiterung der Gaußschule von G8 zu G9 - Abbrucharbeiten
+Notice title [ENG]: Germany – Demolition work – Erweiterung der Gaußschule von G8 zu G9 - Abbrucharbeiten
+Procedure title [DEU]: Erweiterung der Gaußschule von G8 zu G9 - Abbrucharbeiten
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+CPV: 45111100
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-24+01:00
+Procedure identifier: 34810ae8-ea71-4240-86c3-06b8c214818a
+Official language: DEU
+
+Procedure description [DEU]:
+Abbrucharbeiten
+Lot title [DEU]: Erweiterung der Gaußschule von G8 zu G9 - Abbrucharbeiten
+
+Lot description [DEU]:
+Die ausgeschriebene Leistung umfasst im Wesentlichen: Baustelleneinrichtung für die eigenen Leistungen Demontage und Entsorgung schadstoffbelasteter Bauteile, Asbest, KMF, Altholz Abbruch und Demontage des Innenausbaus ca. 4 t Ausbau und Entsorgung Asbesthaltiger Abfall ca. 4 t Ausbau und Entsorgung Mineralwolle alt ca. 18 t Ausbau und Entsorgung asbesthaltige Dachabdichtung ca. 67 t Ausbau und Entsorgung Altholz Kategorie IV diverse Demontage von Einbauten in Außenanlagen ca. 1.030 m3 Abbruch und Entsorgung von Mauerwerk und Stahlbeton ca. 1.020 m2 Abbruch Dachabdichtung, Dämmung und Dachkonstruktion ca. 480 m2 Abbruch abgehängte Decken der Turnhalle

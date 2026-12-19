@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 536757-2026
+Notice type: cn-standard
+Publication date: 2026-08-03+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A565/A61,Behelfsumfahrung und Abbruch Bestandsbauwerk
+Notice title [ENG]: Germany – Construction work – A565/A61,Behelfsumfahrung und Abbruch Bestandsbauwerk
+Procedure title [DEU]: A565/A61,Behelfsumfahrung und Abbruch Bestandsbauwerk
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45221110
+Place of performance (NUTS): DEA2C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-02+02:00
+Procedure identifier: 1239eac3-272a-4048-b965-d24da3a41e5b
+Official language: DEU
+
+Procedure description [DEU]:
+Die ausgeschriebenen Leistungen umfassen die Herstellung der Behelfsumfahrung einschließlich der Behelfsbrücke SS80 (BW-Nr.: 5408 504) und den Abbruch des Überbaus sowie den Abbruch der drei Pfeiler des Bestandsbauwerks (BW-Nr.: 5408 509).
+Lot title [DEU]: A565/A61,Behelfsumfahrung und Abbruch Bestandsbauwerk
+
+Lot description [DEU]:
+ca. 3910 m² Baugrubenverbau (Spundwand) ca. 575 m³ Baugrubenaushub ca. 9.500 m³ Erdmaterial für Rampen (Lieferung und Einbau) einschl. Material für Überschüttung ca. 80,5 m Behelfsbrücke (wird vom AG zur Verfügung gestellt) ca. 318 to Transport Stahl (Behelfsbrücke SS80_Brücken-Bauteile) ca. 155 to Transport Stahl (Behelfsbrücke SS80_Vorbauschnabel) ca. 26 to Transport Stahl (Behelfsbrücke SS80_Rollenbatterien) ca. 150 m³ Stahlbeton Ortbeton ca. 215 m² Schalung ca. 25 to Betonstahl ca 1250 m³ Abbruch / Rückbau Beton ca. 6200 m3 Erdarbeiten mit Fahrbahndeckenaufbruch ca. 150 m Rohrleitungen DN 300 verlegen ca. 850 m3 Frostschutzschicht 0/32 ca. 1640 m2 Asphalttragschicht aus AC 22 T S ca. 1600 m2 Asphaltbinderschicht aus SMA 16 B S ca. 1600 m2 Asphaltdeckschicht aus SMA 8 S ca. 1240 m Schutzeinrichtungen abbauen ca. 1122 m Schutzeinrichtungen herstellen ca. 6 St Übergangskonstruktionen abbauen ca. 13 St Übergangskonstruktionen herstellen ca. 2 St Anpralldämpfer abbauen ca. 2 St Anpralldämpfer herstellen

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881389-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neugestaltung der Rheinallee in Boppard
+Notice title [ENG]: Germany – Construction work – Neugestaltung der Rheinallee in Boppard
+Procedure title [DEU]: Neugestaltung der Rheinallee in Boppard
+Buyer [DEU]: Stadt Boppard
+Winner [DEU]: Böwingloh & Helfbernd GmbH
+CPV: 45000000, 45221250
+Place of performance (NUTS): DEB1D
+Procedure type: open
+Contract nature: works
+Total value: 3093189.56 EUR
+Result value: 3093189.56 EUR
+Estimated value: 3037934.73 EUR
+Procedure identifier: bf5b01d5-f822-4f1e-b453-9ac35cdf929c
+Official language: DEU
+
+Procedure description [DEU]:
+Bestandteil dieser Ausschreibung ist die Sanierung der Rheinuferwand in den Sanierungsabschnitten SA 1 bis SA 4, im Vorfeld der Neugestaltung der Rheinuferanlage, im Bereich der Rheinallee in Boppard zwischen der Christengasse im Westen und der Burgstraße im Osten. Sowie die Ertüchtigung der Fußvorlage an der Uferböschung im Bereich der Georg-Francke-Anlagen.
+Lot title [DEU]: Neugestaltung der Rheinallee in Boppard - Los 08 - Spezialtiefbau SBS BA2 (Neubau Kaimauer, Kopfbalken Bereich Fraubachauslass und Sanierung Kaimauer West, Kopfbalken)
+
+Lot description [DEU]:
+Los 08 - Spezialtiefbau SBS BA2 (Neubau Kaimauer, Kopfbalken Bereich Fraubachauslass und Sanierung Kaimauer West, Kopfbalken) - Arbeitsebene herstellen - 1.600 m² - Standgerüst herstellen - 875 m² - Auflockerungsbohrungen, Gesamtbohrlänge - 400 m - Spundbohlen einbringen - 320 m² - Mauerabdeckplatten abnehmen, wiederherstellen - 330 m - Mauerwerk aufnehmen - 300 m³ - Niederdruckhohlrauminjektion - 900 m² - Herstellung Pfahl / Rückverankerung, L4-5 m - 799 St - Mauerwerk herstellen - 175 m³ - Drainagebohrungen herstellen - 155 St - Verfugung Trockenspritzverfahren - 900 m² - Kopfbalken Stahlbeton herstellen - 310 m - Steinsatz / Fußsicherung herstellen - 250 m² - Steinwurf Böschungssicherung herstellen - 700 m² - Fundamente herstellen - 50 m³ - Neubau Ufermauer - StB-Wand - 60 m³

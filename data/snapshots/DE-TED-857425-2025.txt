@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 857425-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Bau von Fachhochschulen – Totalunternehmerleistung - Hochschulgebäude
+Notice title [ENG]: Germany – Polytechnic construction work – Totalunternehmerleistung - Hochschulgebäude
+Procedure title [DEU]: Totalunternehmerleistung - Hochschulgebäude
+Buyer [DEU]: Staatliches Bauamt Regensburg
+Winner [DEU]: Josef Rädlinger Bauunternehmen GmbH
+CPV: 45214410
+Place of performance (NUTS): DE232
+Procedure type: restricted
+Contract nature: works
+Total value: 8123107.3 EUR
+Result value: 8123107.3 EUR
+Procedure identifier: b0ccd7a9-c79f-4da0-a9a3-e4e7a63017f4
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines dreigeschossigen Hochschulgebäudes - Dreigeschossiges Verwaltungsgebäude (E+2), nicht unterkellert - Maße L/B/H = ca. 29 x 29 x 14 m zzgl. Fluchttreppenturm - Hybridbauweise mit Tragwerk aus Stahlbeton, Außenwände in Holzbauweise, - vorgelagerte Balkon als Wartungswege in Stahlbau - außenliegender Treppenturm als Rettungsweg mit Anschluss an alle Geschoße - Gründach mit PV-Anlage - Lüftungstechnik in außenliegender Dachzentrale mit Verkleidung - Fenster und Glasfassaden als Holz/Alu-Konstruktion - Fassadenverkleidung Holzschalung - Außenanlagen mit gepflasterten Wegen und Vorplatz mit Sitzstufenanlage - Feuerwehrzufahrt, asphaltiert 1. Stufe - Teilnahmewettbewerb: Auswahlkriterien und Wichtungen für die Wertung der Teilnahmeanträge gemäß Wertungsmatrix 2. Stufe - Angebotsphase: Zuschlagskriterium bei der Angebotswertung gemäß Preis
+Lot title [DEU]: Totalunternehmerleistung - Hochschulgebäude
+
+Lot description [DEU]:
+Neubau eines dreigeschossigen Hochschulgebäudes - Dreigeschossiges Verwaltungsgebäude (E+2), nicht unterkellert - Maße L/B/H = ca. 29 x 29 x 14 m zzgl. Fluchttreppenturm - Hybridbauweise mit Tragwerk aus Stahlbeton, Außenwände in Holzbauweise, - vorgelagerte Balkon als Wartungswege in Stahlbau - außenliegender Treppenturm als Rettungsweg mit Anschluss an alle Geschoße - Gründach mit PV-Anlage - Lüftungstechnik in außenliegender Dachzentrale mit Verkleidung - Fenster und Glasfassaden als Holz/Alu-Konstruktion - Fassadenverkleidung Holzschalung - Außenanlagen mit gepflasterten Wegen und Vorplatz mit Sitzstufenanlage - Feuerwehrzufahrt, asphaltiert 1. Stufe - Teilnahmewettbewerb: Auswahlkriterien und Wichtungen für die Wertung der Teilnahmeanträge gemäß Wertungsmatrix 2. Stufe - Angebotsphase: Zuschlagskriterium bei der Angebotswertung gemäß Preis

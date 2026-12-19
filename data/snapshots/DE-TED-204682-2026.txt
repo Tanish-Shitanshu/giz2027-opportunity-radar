@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 204682-2026
+Notice type: can-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – M0129 Umgestaltung der Römer Straße und Pariser Straße 25BO0026 Abbruch Tiefgarage und Neugestaltung Römer Straße
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – M0129 Umgestaltung der Römer Straße und Pariser Straße 25BO0026 Abbruch Tiefgarage und Neugestaltung Römer Straße
+Procedure title [DEU]: M0129 Umgestaltung der Römer Straße und Pariser Straße 25BO0026 Abbruch Tiefgarage und Neugestaltung Römer Straße
+Buyer [DEU]: Stadt Würzburg
+Winner [DEU]: CK Abbruch & Erdbau GmbH
+CPV: 45110000, 45111212, 45112000, 45112210, 45113000, 45232440, 45232452, 45233120, 45233260, 45233290, 45262100, 45262212, 45262660
+Place of performance (NUTS): DE263
+Procedure type: open
+Contract nature: works
+Total value: 2024852 EUR
+Result value: 2024852 EUR
+Estimated value: 7142770.45 EUR
+Procedure identifier: 06d03e9d-82b3-4067-8f98-2a196c8da02f
+Official language: DEU
+
+Procedure description [DEU]:
+Bei den Tiefgaragen Römer Straße und Pariser Straße handelt es sich um eingeschossige, unterirdische Tiefgaragen aus Stahlbeton, welche Mitte der 70er Jahre erbaut wurden. Da sich die Tiefgaragen in einem schlechten Zustand befinden wird ein Rückbau unerlässlich. Aufgrund des baulichen Zustandes ist das Befahren der Verkehrsfläche nur für Straßenfahrzeuge bis 3,5 to Gesamtgewicht zulässig. Für Feuerwehrfahrzeuge besteht eine Ausnahmegenehmigung. Die Gesamtmaßnahme besteht aus dem Rückbau der Oberflächen mit anschließendem Abbruch der Tiefgaragen, Verfüllung der Baugruben und Neugestaltung der Verkehrsund Nebenflächen sowie der Zufahrtsbereiche. Aufgrund der angespannten Parkplatzsituation hat man sich dazu entschieden den Rückbau der beiden Tiefgaragen zu entzerren und nacheinander auszuführen. Es wird im ersten Schritt die Römer Straße und im Anschluss die Pariser Straße umgesetzt. Die Tiefgarage Römer Straße befindet sich direkt unter den Verkehrsflächen unter der Römer Straße (Straßen, Parkplatz, Wegund Grünflächen), die Zufahrt ist ausschließlich über den Straßburger Ring möglich. Bauleistung - 1.400 m3 Schicht aus frostunempfindlichem Material herstellen, aufnehmen und verwerten - 2.550 qm Asphalt fräsen - 2.800 m3 Baugrube herstellen - 100 qm Trägerbohlwand bzw. Verbau bis 4,00 m Tiefe herstellen - 1.200 m3 Betonbauteile abbrechen - 890 qm Betonbauteile abbrechen - 1.000 qm asbesthaltige Faserzementplatten zurückbauen und entsorgen - 96 qm Mauerwerk für Abwasserbauwerk aus Kanalklinkern herstellen - 4.900 m3 Baustoff liefern und in Baugrube einbauen - 1.000 m Randeinfassungen aus Bord-, Einfassungs- und Pflasterstreifen herstellen - 900 qm Betonpflaster / Plattenbelag aus Beton herstellen - 2.300 am Asphaltoberbau herstellen - 18 Stück Pflanzgruben 300/400 cm herstellen
+Lot title [DEU]: Abbruch Tiefgarage und Neugestaltung Römer Straße
+
+Lot description [DEU]:
+Bauleistung - 1.400 m3 Schicht aus frostunempfindlichem Material herstellen, aufnehmen und verwerten - 2.550 qm Asphalt fräsen - 2.800 m3 Baugrube herstellen - 100 qm Trägerbohlwand bzw. Verbau bis 4,00 m Tiefe herstellen - 1.200 m3 Betonbauteile abbrechen - 890 qm Betonbauteile abbrechen - 1.000 qm asbesthaltige Faserzementplatten zurückbauen und entsorgen - 96 qm Mauerwerk für Abwasserbauwerk aus Kanalklinkern herstellen - 4.900 m3 Baustoff liefern und in Baugrube einbauen - 1.000 m Randeinfassungen aus Bord-, Einfassungs- und Pflasterstreifen herstellen - 900 qm Betonpflaster / Plattenbelag aus Beton herstellen - 2.300 am Asphaltoberbau herstellen - 18 Stück Pflanzgruben 300/400 cm herstellen

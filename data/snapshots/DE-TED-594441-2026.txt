@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 594441-2026
+Notice type: cn-standard
+Publication date: 2026-08-28+02:00
+Notice title [DEU]: Deutschland – Zusammenbau von Metallkonstruktionen – VWR43_Erweiterung Jugendmaßregelvollzug - Stahlbauarbeiten
+Notice title [ENG]: Germany – Assembly of metal structures – VWR43_Erweiterung Jugendmaßregelvollzug - Stahlbauarbeiten
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug - Stahlbauarbeiten
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45223100, 45262400
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-31+02:00
+Procedure identifier: eadb1757-3171-4ff7-920a-3cad5fa556e4
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Gegenstand der vorliegenden EU-weiten Ausschreibung ist das Fachlos Stahlbauarbeiten. Die Erweiterung ist mit einem 2-geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil- (Wände/Decken) und Mauerwerkskonstruktion konzipiert. Eine separate Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang. Die vorliegende Ausschreibung betrifft das Fachlos Stahlbauarbeiten (Herstellung, Lieferung, Korrosionsschutz und Montage der Stahl- und Metallbaukonstruktionen für Haus 49N und die Werkhalle, insbesondere der einbruchhemmenden Einhausung und Seilnetzkonstruktion der Freiterrasse). Die maßgeblichen Hauptmengen sind der nachfolgenden Beschreibung der Beschaffung zu entnehmen (Leistungsverzeichnis VWR43-300-07).
+Lot title [DEU]: Stahlbauarbeiten
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung sind die Stahlbauarbeiten für die o. g. Baumaßnahme (Herstellung, Lieferung, Korrosionsschutz und Montage der Stahl- und Metallbaukonstruktionen). Die Arbeiten umfassen insbesondere die einbruchhemmende Einhausung und Seilnetzkonstruktion (Widerstandsklasse RC3) der Freiterrasse, Handläufe, Revisionstüren, Verkleidungen, einen Lichtschacht, Schachtabdeckungen sowie ein Trapezblechdach an Haus 49N und der Werkhalle. Die wesentlichen Leistungspositionen gemäß Leistungsverzeichnis VWR43-300-07 sind: ca. 40 m² Ausbruchssicherung/Einhausung der Freiterrasse (einbruchhemmend, Widerstandsklasse RC3 nach DIN EN 1627). ca. 62 m² Seilnetzkonstruktion der Freiterrasse (Widerstandsklasse RC3). ca. 25 m Edelstahlhandlauf. 6 Stück Schachtabdeckungen. ca. 18 m² Trapezblechdach inkl. Unterkonstruktion. Hinzu kommen Revisionstüren, Verkleidungen und ein Lichtschacht sowie die technische Bearbeitung/Montageplanung und der statische Nachweis. Hinsichtlich der Einzelheiten wird auf das Leistungsverzeichnis Bezug genommen.

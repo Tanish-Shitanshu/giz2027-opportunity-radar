@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 250724-2026
+Notice type: can-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – A72, Neubau, BA 5.2_Neubau von Lärmschutzwänden (LSW)
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – A72, Neubau, BA 5.2_Neubau von Lärmschutzwänden (LSW)
+Procedure title [DEU]: A72, Neubau, BA 5.2_Neubau von Lärmschutzwänden (LSW)
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Ost
+Winner [DEU]: FASA AG
+CPV: 45221000, 45233124
+Place of performance (NUTS): DED52
+Procedure type: open
+Contract nature: works
+Total value: 1099374.97 EUR
+Result value: 1099374.97 EUR
+Estimated value: 1565066.58 EUR
+Procedure identifier: 37dfa674-9be7-4bce-b035-b89f65e7a7ee
+Official language: DEU
+
+Procedure description [DEU]:
+A 72, Neubau, BA 5.2, (B 95 Rötha - AK A 38)_Neubau von Lärmschutzwänden (LSW)
+Lot title [DEU]: A72, Neubau, BA 5.2_Neubau von Lärmschutzwänden (LSW)
+
+Lot description [DEU]:
+Grobmengen: -Baugrube herstellen, Material lagern: 350m³ -Boden einbauen, gelagerten: 310m³ -Grobkies/Grobschotter liefern, einbauen: 135m³ -Bohrpfähle DU 100 cm: 5m -Bohrpfähle DU 75 cm: 475m -Beton, Stahlbeton (Sauberkeitsschicht, Fundamente: 30m3 -Betonstahl B500B: 65t -Köcherausbildung: 124St -Pfosten mit Korrosionsschutz, UPE 160, UPE 200, HEM 180, HEB 200, HEB 220, HEA 220, Sonderpfosten (L = 3 bis 5 m): 129St -Sockelelemente Stahlbetonfertigteile: 390m² -Wandelemente Aluminium, einseitig hochabsorbierend, mit Korrosionsschutz: 1.080m² -Wandelemente Stahlbeton, einseitig hochabsorbierend, durchgefärbt: 1.405m² -Servicetüren: 3St -Böschungstreppen: 30m -Natursteinpflaster herstellen: 45m² -Betonbord setzen: 55m BW 65L1A: Pfosten, Sockel und Ausfachung sind bereits hergestellt und lagern auf Baustelle

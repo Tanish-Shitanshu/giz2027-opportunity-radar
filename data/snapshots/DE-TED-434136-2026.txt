@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 434136-2026
+Notice type: cn-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Bau von Kirchen – Sanierung der Kirche St. Vitus Karthaus-Prüll Regensburg
+Notice title [ENG]: Germany – Church construction work – Sanierung der Kirche St. Vitus Karthaus-Prüll Regensburg
+Procedure title [DEU]: Sanierung der Kirche St. Vitus Karthaus-Prüll Regensburg
+Buyer [DEU]: Staatliches Bauamt Regensburg
+CPV: 45212361, 45210000, 45422000, 45261211
+Place of performance (NUTS): DE232
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-04+02:00
+Procedure identifier: d683c46c-eaa2-45f0-9709-fbb1f9e91da1
+Official language: DEU
+
+Procedure description [DEU]:
+26E Zimmerer und Dachdeckerarbeiten Baustelleneinrichtung (einschl. Kran), Schutz- und Sicherungsmaßnahmen Rückbaumaßnahmen Entfernen von Schutt und Reinigen des Dachstuhls Instandsetzung der Konstruktionshölzer und Gesims Holzschutz Ausdecken des gesamten Dachbereichs Einbau neue Lattung Aufbringen neue Eindeckung Anbringen Dachrinne, -bleche, Nockenbleche, Schneefang, Blitzschutz Aussteifung durch Schalung und Stahlverband in der Sparrenlage Entsorgung
+Lot title [DEU]: Sanierung der Kirche St. Vitus Karthaus-Prüll Regensburg
+
+Lot description [DEU]:
+26E Zimmerer und Dachdeckerarbeiten Baustelleneinrichtung (einschl. Kran), Schutz- und Sicherungsmaßnahmen Rückbaumaßnahmen Entfernen von Schutt und Reinigen des Dachstuhls Instandsetzung der Konstruktionshölzer und Gesims Holzschutz Ausdecken des gesamten Dachbereichs Einbau neue Lattung Aufbringen neue Eindeckung Anbringen Dachrinne, -bleche, Nockenbleche, Schneefang, Blitzschutz Aussteifung durch Schalung und Stahlverband in der Sparrenlage Entsorgung

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 280447-2026
+Notice type: can-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Schüchtermann-Klinik, Neubau Kardiologie, Lüftung
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Schüchtermann-Klinik, Neubau Kardiologie, Lüftung
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Lüftung
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: Gering Kälte-Klima GmbH
+CPV: 45331000, 45331200, 45331210
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 930752.22 EUR
+Result value: 930752.22 EUR
+Procedure identifier: 819f370e-0b08-47d1-be33-28b32ee385f1
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage verbaut. Zwischen den Fenstern sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Lüftung
+
+Lot description [DEU]:
+Der Neubau der Schüchtermann Klinik wird über mehrere zentrale RLT-Anlagen im Untergeschoss mit Zu- und Abluft versorgt. Es ist eine Anlage für das Untergeschoss mit einer nachgeschalteten Zone für ein Labor, eine Anlage für den Inter-Medic-Care sowie Intensivbereich und eine Anlage für die Bettenzimmer der Normalpflege geplant. Zu- und Abluftgerät sind übereinander aufgebaut. Die Fortluft wird über die Fassade nach außen geführt. Die Außenluft wird über Dach angesaugt. Zu- und Abluft werden über Steigeschächte in die darüber liegenden Etagen geführt. Hier werden sie in der Abhangdecke verteilt. Für alle Räume wird eine konstante Luftmenge eingestellt. Dazu gehören im Wesentlichen folgende Leistungen: - 3 RLT-Anlagen + 1 Zone insgesamt ca. 30.000 m³/h - ca. 3.500 m² Lüftungskanal - ca. 1.800 m Wickelfalzrohr - ca. 400 Volumenstromregler - ca. 150 Brandschutzklappen - ca. 650 Luftdurchlässe

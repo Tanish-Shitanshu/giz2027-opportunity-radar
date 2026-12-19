@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 85377-2026
+Notice type: cn-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Dreifachsporthalle Elsa-Brändström-Realschule - Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau Dreifachsporthalle Elsa-Brändström-Realschule - Rohbau
+Procedure title [DEU]: Neubau Dreifachsporthalle Elsa-Brändström-Realschule - Rohbau
+Buyer [DEU]: Stadt Rheine
+CPV: 45223220
+Place of performance (NUTS): DEA37
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-17+01:00
+Procedure identifier: 8ff2c09e-3210-4e26-9a51-d2e849277faa
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau
+Lot title [DEU]: Neubau Dreifachsporthalle Elsa-Brändström-Realschule - Rohbau
+
+Lot description [DEU]:
+Die Sporthalle hat einen rechteckigen Grundriss mit runden Gebäudeecken. Im Erdgeschoss sind die Umkleiden geplant und im 1.OG befindet sich das Sportfeld. Die Ausschreibung umfasst die gesamten Mauer- und Stahlbetonarbeiten. Es sind sowohl Ortbeton als auch Fertigteile auszuführen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 774596-2026
+Notice type: cn-standard
+Publication date: 2026-11-06+01:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – GS Nord - Dachdeckung, Dachbegrünung
+Notice title [ENG]: Germany – Roof-covering work – GS Nord - Dachdeckung, Dachbegrünung
+Procedure title [DEU]: GS Nord - Dachdeckung, Dachbegrünung
+Buyer [DEU]: Stadt Kassel Immobilien GmbH & Co. KG
+CPV: 45261210, 45112713
+Place of performance (NUTS): DE731
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: fdc2f5cd-ef28-4f14-a041-da3ddd6d6090
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um ein neu zu errichtendes Schulgebäude aus einzeln ablesbaren Baukörpern mit Zuordnung verschiedener Funktionen, welche durch ein gemeinsames Zentrum verbunden sind. Das Gebäude ist baurechtlich der Gebäudeklasse 5 zuzuordnen. Die Tragkonstruktion des zwei- bis viergeschossigen Gebäudes mit Teilunterkellerung ist aus Stahlbeton geplant. In den oberirdischen Geschossen werden die Außenwandkonstruktionen aus geschlossenen Stahlbetonwandscheiben und Pfeilern aufgebaut, zwischen denen die Fenster, Türen und Pfostenriegelelemente aus Holz bzw. aus Aluminium angeordnet sind. Die Dächer sind als Retentions-Flachdächer mit 0% Gefälle geplant. Die Pausenhofdächer erhalten intensive Begrünung, Wegeflächen und aufgeweitete Aufenthaltsflächen mit Sitzgelegenheiten. Die Dächer der Bauteile A,B,C und D werden als Solargründächer mit Extensivbegrünung und Auflast-PV-Aufständerungen ausgebildet. Die Dachfläche von BT E wird aus Brandschutzgründen bekiest.
+Lot title [DEU]: GS Nord - Dachdeckung, Dachbegrünung
+
+Lot description [DEU]:
+Ausführliche Beschreibung des Auftrags/Gewerks/Loses EU 5.1* max. 4.000 Zeichen - 6.850 m² Flachdachabdichtung mit - - Dampfsperre aus Elastomerbitumen-Schweißbahn - - ca. 4.600 m² Wärmedämmung WLG 035 PS-Hartschaum d 270 mm - - ca. 2.230 m² Wärmedämmung WLG 024 PUR-PIR d 160 mm - - Flachdachabdichtung Kunststoffbahn FPO-BV-V D 2 mm - Inkl. Wandanschlüssen, Durchdringungsanschlüssen etc. - Ca. 750 m Attika-Randabschluss inkl. Attikabohle und Unterstützungskeile - 46 Stk Flachdach-Entwässerungsabläufe für Freispiegelentwässerung - 4 Stk Flachdachausstiege wärmegedämmt m. Scherentreppe, 2,0x1,0 m - 8 Stk Flachdachfenster mit NRWG 1,20 x 1,20 m, durchsturzsicher - 3 Stk Flachdachfenster, Isolierverglasung, 1,50 x 1,50 m - 740 m Sicherheitsgeländer (Seitenschutz an Attika - 21 Stk Anschlagpunkte f. Seilsicherung - Ca. 6420 m² Dachbegrünung - Trennlage - Trenn-Schutz- u. Speichervlies Kunststofffaser - Wasser-Retentionsboxen, PP-Kunststoff-Profilplatten - Filter- u. Kapillarvlies PES/PA-Recyclingfasern - Ca. 1.635 Stk Drän- u. Wasserspeierelemente HDPE_Recycling-Kunststoff-Profilplatten - Ca. 97 m³ Vegetationstragschicht Blähton-Lava-Bimsgemisch - Ca. 200 m³ Vegetationstragschicht Instensivbegrünung - Ca. 360 m³ Vegetationstragschicht Extensivbegrünung - Ca. 1.100 m² Sicherheitsstreifen u. Auflast Kiesschüttung - Ca. 1.990 m Kiesleiste - Ca. 44 Stk Kontrollschächte für Dacheinläufe - Ca. 500 m² Betonpflasterdecke - Ca. 220 m² Betonplattenbelag - Ca. 250 m Plattenstreifen - 3 Stk Eingangsmatten Gummiprofil Nylonbürsten - Ca. 1000 Stk Auflastgehaltene Solaraufständerung - Baum- und Staudenbepflanzung auf Pausenhof- und Innenhofdächern - Ca. 3.600 m² Ansaat Dachbegrünung Saatgut für Solargründach - Ca. 530 m² Ansaat Blumenmischung - Elektronisches Dichtheitsprüfsystem mit: - Ca. 6.850 m² elektr. leitfähige Detektionsschicht - 18 Stk Anschluss- u. Kontaktplatten - 1.200 m Mess- u. Anschlussleitungen - Potentialausgleich u. Systemverbindungen - Flachdach-Monitoring-System mit: - 38 Stk Funkbasierte Sensoren in Sondergröße inkl. Einbauzubehör - Funk-Gateway / Datenübertragungseinheit - Antennen- u. Empfangseinrichtung Der AG behält sich vor, die Kostengruppen 200 und 400 teilweise oder ganz an einen städtischen Versorger als Auftraggeber zu übertragen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 194787-2026
+Notice type: can-standard
+Publication date: 2026-03-20+01:00
+Notice title [DEU]: Deutschland – Bodenbelagsarbeiten – ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Bodenbelagsarbeiten
+Notice title [ENG]: Germany – Floor-covering work – ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Bodenbelagsarbeiten
+Procedure title [DEU]: ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Bodenbelagsarbeiten
+Buyer [DEU]: Kommunalbetriebe Neustadt GmbH
+Winner [DEU]: KNS GmbH
+CPV: 45432130
+Place of performance (NUTS): DE247
+Procedure type: open
+Contract nature: works
+Procedure identifier: d65a0271-f50a-4d9a-929e-9b6250b77ae5
+Official language: DEU
+
+Procedure description [DEU]:
+Bodenbelagsarbeiten
+Lot title [DEU]: ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Bodenbelagsarbeiten
+
+Lot description [DEU]:
+- 4-geschossige Gebäude teilunterkellert , L-förmigen Grundriss - beide Gebäudeteile mit Schenkellängen von 31,70 m und 30,615 m, laufen in einem stumpfen Winkel zusammen - im Schnittpunkt der Gebäudeachsen befindet sich das Treppenhaus mit Aufzug - asymmetrisches Satteldach, Oberkante des Firstes liegt ca 14,00 m über Geländeoberkante - vertikale Erschließung der Wohnungen in den Obergeschossen über angeordnete Laubengänge - Errichtung in Massivbauweise (KS-Mauerwerk) - Geschoss-,Loggien und Laubengangdecken als Filigrandecken in Stahlbeton - eine Gebäudehälfte ist unterkellert, Kelleraußenwände als Stahlbeton-Halbfertigteile, tragende Wände als Kalksandstein, Abdichtung des Kellergeschosses gegen drückendes Wasser, Lastfall W 2.1-E - Gründung über einer elastisch gebetteten WU-Stahlbetonbodenplatte, Stärke 50 cm auf Schottertragschicht

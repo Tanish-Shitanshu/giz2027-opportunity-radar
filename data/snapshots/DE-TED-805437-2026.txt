@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 805437-2026
+Notice type: cn-standard
+Publication date: 2026-11-19+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Justizvollzugsanstalt, Zellen- und Verwaltungsgebäude, General- u. Brandschutzsanierung, 1. BA Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Justizvollzugsanstalt, Zellen- und Verwaltungsgebäude, General- u. Brandschutzsanierung, 1. BA Rohbauarbeiten
+Procedure title [DEU]: Justizvollzugsanstalt, Zellen- und Verwaltungsgebäude, General- u. Brandschutzsanierung, 1. BA Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Heilbronn
+CPV: 45223220
+Place of performance (NUTS): DE117
+Procedure type: open
+Contract nature: works
+Total value: 681125.61 EUR
+Estimated value: 681125.61 EUR
+Tender deadline: 2027-01-15+01:00
+Procedure identifier: 22f7be3f-66e6-40a7-8f60-239de0d08d54
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Rückbau von 4-geschössigem Treppenhaus mit Betondecken ca. 70m², Mauerwerk 30m³, Gittern und Geländern, Neubau von Treppenhaus in Stahlbeton mit Wandschalungen ca. 500 qm, Deckenschalungen ca. 60 qm, Arbeiten im Bestandsgebäude über 3 Etagen ca. 105 cbm Decken, diverse Stahlbetonkonstruktionen ca. 70 cbm, diverse Leichtbetonwände ca. 39 cbm, Abfangungen Stahl einbauen ca. 3,5 to, Betondecken in Kleinflächen ca. 12 qm, Vormauerschalen ca. 350 qm, Bruchsteinmauerwerk ergänzen an Bestand ca. 20 qm, Herstellen einer Sohlplatte im Gebäude ca. 310 qm, Kernbohrungen Stahlbeton/Mauerwerk ca. 500 Stk Zur Ausführung der Leistungen sind die Anforderungen der Gemeinsamen Verwaltungsvorschrift Fremdpersonenüberprüfung vom 25.07.2017 (GABl. 2017, Seite 453) zu erfüllen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 701655-2026
+Notice type: cn-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – Gerüstbauarbeiten
+Notice title [ENG]: Germany – Scaffolding work – Gerüstbauarbeiten
+Procedure title [DEU]: Gerüstbauarbeiten
+Buyer [DEU]: Mittelschulverband Wartenberg
+CPV: 45262100
+Place of performance (NUTS): DE21A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-09+01:00
+Procedure identifier: 8ef5a254-45e4-4d8d-94e4-025731813a7f
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung Mensa: an Stahlbetonaußenwänden für Anbringung von Plattenfassaden durch Fremdgewerke, Ausbau zum Dachfanggerüst für Dacharbeiten durch Fremdgewerke. Liefern, Aufbauen und Abbauen von Fassaden- und Raumgerüst im Innenbereich an Stahlbeton Innen- und Außenwänden für die Bearbeitung der Dachuntersicht sowie der Wandflächen durch Fremdgewerke. Gerüstumbauten für die Erstellung und Fertigstellung von verschiedenen Anbauten durch Fremdgewerke. Gerüstüberbrückungen für Eingänge und Anbauten. Erweiterung Schule: Freistehendes Gerüst für Erstellung eines Holzbaus durch Fremdgewerk. Ausbau des Gerüstes zu einem vollständigen Fassadengerüst mit Dachfanggerüst für die Bearbeitung der Fassaden- und Dachflächen durch Fremdgewerke. Fassadengerüst an Bestandsfassade liefern, aufbauen und abbauen für Erstellung von Fassadenöffnungen durch Fremdgewerke.
+Lot title [DEU]: Gerüstbauarbeiten
+
+Lot description [DEU]:
+Erweiterung Mensa: an Stahlbetonaußenwänden für Anbringung von Plattenfassaden durch Fremdgewerke, Ausbau zum Dachfanggerüst für Dacharbeiten durch Fremdgewerke. Liefern, Aufbauen und Abbauen von Fassaden- und Raumgerüst im Innenbereich an Stahlbeton Innen- und Außenwänden für die Bearbeitung der Dachuntersicht sowie der Wandflächen durch Fremdgewerke. Gerüstumbauten für die Erstellung und Fertigstellung von verschiedenen Anbauten durch Fremdgewerke. Gerüstüberbrückungen für Eingänge und Anbauten. Erweiterung Schule: Freistehendes Gerüst für Erstellung eines Holzbaus durch Fremdgewerk. Ausbau des Gerüstes zu einem vollständigen Fassadengerüst mit Dachfanggerüst für die Bearbeitung der Fassaden- und Dachflächen durch Fremdgewerke. Fassadengerüst an Bestandsfassade liefern, aufbauen und abbauen für Erstellung von Fassadenöffnungen durch Fremdgewerke.

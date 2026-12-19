@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 546906-2026
+Notice type: can-standard
+Publication date: 2026-08-06+02:00
+Notice title [DEU]: Deutschland – Elektrotechnikinstallation – Instandsetzung Tiefgarage Augustinerplatz Elektrotechnik
+Notice title [ENG]: Germany – Electrical engineering installation works – Instandsetzung Tiefgarage Augustinerplatz Elektrotechnik
+Procedure title [DEU]: Instandsetzung Tiefgarage Augustinerplatz Elektrotechnik
+Buyer [DEU]: Stadtwerke Konstanz GmbH
+Winner [DEU]: Elektro Zepf
+CPV: 45315100
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Procedure identifier: d7cad57a-73de-4e1a-901e-8c8c59b736bb
+Official language: DEU
+
+Procedure description [DEU]:
+Elektrotechnik
+Lot title [DEU]: Instandsetzung Tiefgarage Augustinerplatz Elektrotechnik
+
+Lot description [DEU]:
+Die Stadtwerke Konstanz GmbH beabsichtigt die Tiefgarage Augustinerplatz in Konstanz instand zu setzen. Die Tiefgarage dient als öffentliche Garage. Zur Durchführung des Bauvorhabens sind umfangreiche Instandsetzungsarbeiten erforderlich. Bauwerksdaten: Anzahl Parkebenen: 4 Vollgeschosse (Ebene A - H) Anzahl Stellplätze: 288 Nutzfläche: ca. 8000 m² (inkl. Zufahrt) Baujahr: 1989-1992 Konstruktion: Stahlbeton Umfang/Art der Instandsetzungsarbeiten: - Komplette neu Montage der Haustechnik - Starkstromanlagen - Fernmelde- und Informationstechnische Anlagen

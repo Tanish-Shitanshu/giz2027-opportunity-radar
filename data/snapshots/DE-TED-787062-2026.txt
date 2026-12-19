@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 787062-2026
+Notice type: cn-standard
+Publication date: 2026-11-12+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Erweiterung Grundschulcampus Wildau - Los 10 - Pfosten-Riegel-Fassade
+Notice title [ENG]: Germany – Metalworking – Erweiterung Grundschulcampus Wildau - Los 10 - Pfosten-Riegel-Fassade
+Procedure title [DEU]: Erweiterung Grundschulcampus Wildau - Los 10 - Pfosten-Riegel-Fassade
+Buyer [DEU]: Stadt Wildau
+CPV: 45262670, 45421110
+Place of performance (NUTS): DE406
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-23+01:00
+Procedure identifier: a9c76036-4093-47de-8742-6f9bb362bda8
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Wildau beabsichtigt an dem Standort der Grundschule Wildau und der KiTa Wirbelwind in der Fichtestr. 90, 15745 Wildau, einen neuen Grundschulcampus zu errichten. Dazu werden die Höfe zu einem Schulgelände zusammengefasst und Gebäude teilweise abgerissen. Das bestehende Schulgebäude wird mit einem neuen Anbau und angeschlossener Sporthalle erweitert, der zu erhaltene Bestand im Nordwesten wird teilweise saniert. Der Schulhof wird nach Abriss der alten Gebäude und dem Neubau großräumig neugestaltet. Der Neubau der Grundschule stellt den Hauptbaukörper dar, der sich entlang der Käthe-Kollwitz-Straße im Süden erstreckt. Gleich im Anschluss folgt auf gleicher Front (Ostseite) der Giebel der Sporthalle mit unterlagerter Mensa und Austeilküche. An der westlichen Seite schließt der Neubau an das Bestandsgebäude an. Die Sporthalle befindet sich im 1. Obergeschoss oberhalb von Mensa und Küche; sie besteht aus einer Drei-Feld-Sporthalle, Nebenfunktionsflächen und einer Galerie im 2. Obergeschoss. Grundschule und Sporthalle sind nicht unterkellert. Die tragenden Bauteile bestehen aus Stahlbeton und aus KS-Mauerwerk. Die Gründung ist eine Stahlbetonfundamentplatte mit Frostschürzen aus Betonstreifenfundamenten. Gebäudekenndaten: Anzahl der Vollgeschosse: Grundschule: 4 Sporthalle mit Mensa: 3 Bruttorauminhalt: Grundschule: 32.275 m³ Sporthalle mit Mensa: 29.931 m³ Bruttogrundfläche: Grundschule: 8.035 m² Sporthalle mit Mensa: 5.610 m² Höhe Attika über Gelände: Grundschule: bis ca. 16.3m Sporthalle mit Mensa: bis ca. 14.7m Maximale Gebäudeabmessung Grundschule und Sporthalle: L x B: ca. 128,00m x 50,3 m Baurechtliche Einordnung: Gebäudeklasse 5, Sonderbau
+Lot title [DEU]: Erweiterung Grundschulcampus Wildau - Los 10 - Pfosten-Riegel-Fassade
+
+Lot description [DEU]:
+Los 10 - Pfosten-Riegel-Fassade Bereich Grundschule: - 8 St. Alu-Fassaden-Element - 1 St. Alu-Fassaden-Element mit außenliegenden Sonnenschutz Bereich Sporthalle: - 9 St. Alu-Fassaden-Element Sonnenschutz: - 1 St. Raffstore mit Motor, 435cm/230cm Steuerung: - Sonnenschutzsteuerung - Wetterstation - Motorsteuergerät - RWA-Modulzentrale - 8 St. RWA-Bedienstellen - 3 St. BMZ-Anschalt-Modul - 8 St. Optischer Rauchmelder VdS - 2 St. RWA-Kompakt-Zentrale CSC1 2,5A zu den Ausführungszeiten: - Erstellung und Übergabe Werk- und Montageplanung / Aufmaß: 15.02.2027 bis 26.02.2027 - Ausführung / Montage Baustelle: 05.04.2027 bis 09.07.2027

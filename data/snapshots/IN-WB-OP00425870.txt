@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00425870
+Notice type: Contract Award
+Notice date: 10-Feb-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - NP-497835-CW-RFB
+Bid description: Procurement of Plantation and allied activities (Works)  for 6 Nos different WUAs by following proper guidelines under Horticulture Programme “Orchard/Other Plantation” for Kharif season, 2025-26 in the district of North 24 Pgs
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - NP-497835-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Technical Evaluation
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/31
+Duration of Contract
+7 Day(s)
+Awarded Bidder(s):
+UNIQUE CONSTRUCTION (1052405)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 430078.00
+Signed Contract price
+INR 430078.00
+[REDACTED]

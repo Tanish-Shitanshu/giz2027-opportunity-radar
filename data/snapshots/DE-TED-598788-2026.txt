@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 598788-2026
+Notice type: cn-standard
+Publication date: 2026-08-31+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau NSHV nach Brandschaden im OPZ – Los 330 Elektroanlagen
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau NSHV nach Brandschaden im OPZ – Los 330 Elektroanlagen
+Procedure title [DEU]: Neubau NSHV nach Brandschaden im OPZ – Los 330 Elektroanlagen
+Buyer [DEU]: Universitätsklinikum Leipzig AöR
+CPV: 45215100, 45311200
+Place of performance (NUTS): DED51
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 0fc48ce2-d75c-461e-a42a-46c54b1cff50
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau der Niederspannungshauptverteilung nach Brandschaden im Operativen Zentrum (OPZ)
+Lot title [DEU]: Neubau Niederspannungshauptverteilung nach Brandschaden im OPZ – Los 330 Elektroanlagen
+
+Lot description [DEU]:
+Das Universitätsklinikum Leipzig beabsichtigt, den Neubau der Niederspannungshauptverteilung nach Brandschaden im Operativen Zentrum, Gebäudenummer 4241 (OPZ). Bei dem OPZ des Universitätsklinikums Leipzig (UKL) handelt es sich um ein Bestandsgebäude, mit einer massiven Stahlbeton-Skelett-Konstruktion und aussteifenden Erschließungskernen. Das OPZ unterteilt sich in zwei Teile Turm A und Turm B, über die die Etagen mittels Treppenhaus, Besucher- sowie Bettenaufzüge erschlossen werden. Im EG sind diese beiden Bereiche über die Mall verbunden, die als überdachter Lichthof bis in die zweite Etage reicht. Im EG und 1.OG sind die beiden Bereiche zudem über die Stationen bzw. OPs und deren Flure miteinander verbunden, jedoch nicht allgemein zugänglich. Die beiden Untergeschosse sowie das 5. Obergeschoss dienen vornehmlich der technischen Versorgung des Klinikgebäudes. In den oberirdischen Geschossen (Erdgeschoss bis 4. Obergeschoss) findet der eigentliche Klinikbetrieb mit Stationen und Verwaltung statt. Das operative Zentrum stellt das Herzstück des UKLs dar. Hier befinden sich im EG vorwiegend die zentrale Notfallaufnahme, die Ambulanz, die Neurochirurgie sowie die Radiologie und Verwaltungsbereiche. Im 1.OG befinden sich sowohl die Intensivstationen, OP-Trakt A und B als auch die Urologie. In den darüberliegenden Geschossen befinden sich die angegliederten Bettenstationen. Im Jahr 2016 kam es auf Grund eines Fehlers auf einer Stromschiene zwischen NSHV AV Nord und NSHV-SV Nord zu einem Brandereignis im Schaltanlagenraum. Die Anlage wurde danach so weit instandgesetzt, dass diese weiter betrieben werden kann, muss aber nach nun vollends erneuert werden. Hier ausgeschrieben wird das Los 330 – Elektroanlagen. Parallel werden andere Gewerke, wie beispielsweise Raumgerüst, Baustelleneinrichtung, Heizung, Sanitär, Lüftung, Gebäudeautomation, Brandmeldeanlage, Rohbau, Trockenbau, Baureinigung, Kernbohrarbeiten, Stahltüren/Brandschutztor, Stahlbau, Maler, Bodenbelag, Fliesenbelag sowie Doppelboden ausgeschrieben und gebunden. Die Einzelheiten zu der ausgeschriebenen Leistung und ihren Teilmaßnahmen, insbesondere auch zum Leistungszeitraum, den Anforderungen an die Baustelleneinrichtung und den Materialtransport sowie an das Personal und die Arbeitszeiten sind dem Leistungsverzeichnis sowie der Projektbeschreibung zu entnehmen.

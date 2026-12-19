@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884461-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen – Neubau Hallenbad Oppenheim - Holz- und Kunststofftüren
+Notice title [ENG]: Germany – Installation of doors – Neubau Hallenbad Oppenheim - Holz- und Kunststofftüren
+Procedure title [DEU]: Neubau Hallenbad Oppenheim - Holz- und Kunststofftüren
+Buyer [DEU]: Verbandsgemeinde Rhein-Selz
+CPV: 45421131
+Place of performance (NUTS): DEB3J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-15+01:00
+Procedure identifier: cd0aff50-58f2-4707-878d-5fc90a2eea26
+Official language: DEU
+
+Procedure description [DEU]:
+Holz- u. Kunststofftüren - 2 Stück 1-flg. Nassraumtüren als HPL-Kunststofftür mit Aluminium-Umfassungszarge - 2 Stück 1-flg. Nassraumtüren als HPL-Kunststofftür mit Aluminium-Blockzarge - 2 Stück 1-flg. Feuchtraumtüren als HPL-Kunststofftür mit Aluminium-Umfassungszarge - 1 Stück 1-flg. Feuchtraumtür als HPL-Kunststofftür mit Aluminium-Blockzarge - 3 Stück 1-flg. HPL-Kunststofftür mit Aluminium-Blockzarge RC 1 N
+Lot title [DEU]: Holz- und Kunststofftüren
+
+Lot description [DEU]:
+Holz- u. Kunststofftüren - 2 Stück 1-flg. Nassraumtüren als HPL-Kunststofftür mit Aluminium-Umfassungszarge - 2 Stück 1-flg. Nassraumtüren als HPL-Kunststofftür mit Aluminium-Blockzarge - 2 Stück 1-flg. Feuchtraumtüren als HPL-Kunststofftür mit Aluminium-Umfassungszarge - 1 Stück 1-flg. Feuchtraumtür als HPL-Kunststofftür mit Aluminium-Blockzarge - 3 Stück 1-flg. HPL-Kunststofftür mit Aluminium-Blockzarge RC 1 N

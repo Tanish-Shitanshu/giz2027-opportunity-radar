@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00428030
+Notice type: Contract Award
+Notice date: 22-Feb-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KULLU-492089-CW-RFQ
+Bid description: Renovation of Old Community  Tanks Secondary under APO IDP unit Shamshi, Banjar & Naggar for the FY 2025-26
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P165129-Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal Pradesh
+Loan/Credit/TF Info:IBRD-90410
+Bid/Contract Reference No:IN-DPO, KULLU-492089-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Job No. 170/SMS - Renovation of Water Storage Tank at Shankargarh Ward No.4 GP Jia under APO Shamshi for the year 2025-26.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/09/10
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+JAI BIR NATH, CONST. PVT. LTD. (951809)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 201922.05
+Evaluated Bid Price
+INR 201922.05
+Signed Contract price
+INR 201922.05
+[REDACTED]

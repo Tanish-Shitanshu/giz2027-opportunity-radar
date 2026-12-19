@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883209-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Glückstadt, Fortunabad, Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Glückstadt, Fortunabad, Rohbauarbeiten
+Procedure title [DEU]: Glückstadt, Fortunabad, Rohbauarbeiten
+Buyer [DEU]: Stadtwerke Glückstadt GmbH
+CPV: 45000000, 45223220, 45210000, 45223200, 45223000
+Place of performance (NUTS): DEF0E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: 74ecc524-301b-437e-934a-e616a1a173a3
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadtwerke Glückstadt und die Stadt Glückstadt planen die umfassende Sanierung sowie die funktionale und gestalterische Modernisierung des Fortunabades in Glückstadt. Ziel der Maßnahme ist die nachhaltige Attraktivierung des Freibades, die vollständige technische Erneuerung der bestehenden Anlagen sowie die Herstellung einer barrierefreien und zukunftsfähigen Gesamtanlage. Die hier vorgelegte Ausschreibung umfasst die Leistung der Rohbauarbeiten. Siehe Vergabeunterlagen / Leistungsverzeichnis.
+Lot title [DEU]: Glückstadt, Fortunabad, Rohbauarbeiten
+
+Lot description [DEU]:
+Die hier vorgelegte Ausschreibung umfasst die Leistung der Rohbauarbeiten. Siehe Vergabeunterlagen / Leistungsverzeichnis.

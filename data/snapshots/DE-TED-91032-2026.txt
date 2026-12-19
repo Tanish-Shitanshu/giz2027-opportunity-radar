@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 91032-2026
+Notice type: cn-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Umbau Vst Leuna Werke Süd
+Notice title [ENG]: Germany – Railway construction works – Umbau Vst Leuna Werke Süd
+Procedure title [DEU]: Umbau Vst Leuna Werke Süd
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+CPV: 45234100
+Place of performance (NUTS): DEE0B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-23+01:00
+Procedure identifier: 1d72ca9a-8e3c-40cc-990f-6acb65c929ba
+Official language: DEU
+
+Procedure description [DEU]:
+Hauptmassen: alle Mengen ca. Angaben  Bahnsteigkante BSK 51 und Fertigteilfundamente 350 m  Flächenbefestigungen mit Betonwerksteinplatten, BLS, Betonsteinpflaster 1.100 m2  Bahnsteigbeschilderung statisch, unbeleuchtet  Herstellung Geländer als Absperrungen 10 m  Wetterschutzhaus Vanda Kategorie 6, 3-feldrig 2 Stück  Bahnsteigentwässerung mit Kastenrinnen, Grundleitungen DN 200 PP  Erneuerung Bahnsteigbeleuchtung mit Mastleuchten, Neubau Elektroverteilungen  Mastsicherung OLA und Erdungsanschlüsse  Montage DSA+ an Einzelmasten  Instandsetzung Zugangstreppen, Einbau Blockstufen 180 m  Treppenlauf Stahlbeton 70 m3  Einbau Fahrradschieberinnen, Kehrrinen, doppelte Handläufe  Transport und Entsorgung nicht gefährlicher Boden 5.035 t  Transport und Entsorgung nicht gefährlicher Beton 932 t  Transport und Entsorgung nicht gefährlicher Bauschutt 70 t
+Lot title [DEU]: Umbau Vst Leuna Werke Süd
+
+Lot description [DEU]:
+Hauptmassen: alle Mengen ca. Angaben  Bahnsteigkante BSK 51 und Fertigteilfundamente 350 m  Flächenbefestigungen mit Betonwerksteinplatten, BLS, Betonsteinpflaster 1.100 m2  Bahnsteigbeschilderung statisch, unbeleuchtet  Herstellung Geländer als Absperrungen 10 m  Wetterschutzhaus Vanda Kategorie 6, 3-feldrig 2 Stück  Bahnsteigentwässerung mit Kastenrinnen, Grundleitungen DN 200 PP  Erneuerung Bahnsteigbeleuchtung mit Mastleuchten, Neubau Elektroverteilungen  Mastsicherung OLA und Erdungsanschlüsse  Montage DSA+ an Einzelmasten  Instandsetzung Zugangstreppen, Einbau Blockstufen 180 m  Treppenlauf Stahlbeton 70 m3  Einbau Fahrradschieberinnen, Kehrrinen, doppelte Handläufe  Transport und Entsorgung nicht gefährlicher Boden 5.035 t  Transport und Entsorgung nicht gefährlicher Beton 932 t  Transport und Entsorgung nicht gefährlicher Bauschutt 70 t

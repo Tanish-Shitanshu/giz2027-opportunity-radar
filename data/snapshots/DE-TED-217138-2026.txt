@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 217138-2026
+Notice type: can-standard
+Publication date: 2026-03-30+02:00
+Notice title [DEU]: Deutschland – Industrieschornsteine – Aufhebung_Energieverwertung Schwaben gKU, Schornsteinanlage, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Notice title [ENG]: Germany – Industrial chimneys – Aufhebung_Energieverwertung Schwaben gKU, Schornsteinanlage, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Procedure title [DEU]: Aufhebung_Energieverwertung Schwaben gKU, Schornsteinanlage, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Buyer [DEU]: Kommunale Energieverwertung Schwaben gKU
+CPV: 45262610
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Procedure identifier: 5d389137-88d0-4a06-90e1-b386b85db17f
+Official language: DEU
+
+Procedure description [DEU]:
+Baubeschreibung: Das geplante Gebäude besteht aus Hallen für die Klärschlamm-Upcycling-Anlage und einem Verwaltungsgebäude. Die Halle ist ein L-förmiger Baukörper mit einer Gesamtlänge 60,00 m und einer Breite von 40,10 m. Die Halle ist Erdgeschossig. Der nördliche Hallenteil, in dem die Anlieferung untergebracht ist, ist teilweise unterkellert. Die Firsthöhe des Pultdaches liegt bei ca. 11,12 m. Die Lange Seite der Halle hat eine Pultdachhöhe von ca. 16,20 m. Im Süd-westlichen Hallenteil befindet sich eine Pelletheizung. Die Halle wird in Stahlbeton-Skelettbauweise mit Dachtragwerk aus Holzbindern mit Sandwichpaneel ausgeführt. Die gesamte Bruttogrundfläche der Halle beträgt 1.642 m². Im Südwesten der Halle befindet sich das Verwaltungsgebäude, das durch eine Brandwand abgetrennt erstellt wird. Das Verwaltungsgebäude besteht aus einem Erdgeschoss und einem Obergeschoss. Es hat eine Länge von 15,19 m und eine Breite von 9,89 m. Das gesamte Gebäude wird in massiver Bauart aus Stahlbeton errichtet. Das Dach wird als Flachdach mit Attika und Bitumenabdichtung erstellt. Das oberste Geschoss, in dem Aufenthaltsräume möglich sind, liegt im Mittel 3,21 m über der Geländeoberfläche. Das Verwaltungsgebäude besteht aus einer Nutzungseinheit. Die Bruttogrundfläche des Verwaltungsgebäudes beträgt 151 m² Höhe 7,00m. Das Leistungsverzeichnis sowie der Terminplan werden ergänzend in Bezug genommen.
+Lot title [DEU]: Aufhebung_Energieverwertung Schwaben gKU, Schornsteinanlage, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+
+Lot description [DEU]:
+Lieferung und Montage von freistehenden Abgasanlagen (Stahlschornsteinen) für eine Klärschlamm-Upcycling-Anlage in Buchloe. Gegenstand der Ausschreibung ist die Errichtung von drei freistehenden Stahlschornsteinen mit einer Höhe von jeweils ca. 22 m zur Ableitung von zwei verschiedenen Prozessabgasen und einer Pelletkesselanlage. Die Leistungen umfassen die vollständige Lieferung, Montage einschließlich Kranleistungen, Transport, statische Berechnung sowie Nebenleistungen wie behördliche Abstimmungen, Verkehrs-sicherungsmaßnahmen, Abstimmung mit dem Bezirksschornsteinfeger und Erstellung der technischen Dokumentation. Die Ausführung erfolgt gemäß den geltenden technischen Regelwerken und unter Berücksichtigung der betriebsspezifischen Anforderungen (u. a. unterschiedliche Temperatur- und Volumenstrombereiche der Anlagen). Terminvorgaben: Ausführungsbeginn: KW 29 2026 Fertigstellung: KW 43 2026 Das Leistungsverzeichnis wird ergänzend in Bezug genommen.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 12932-2026
+Notice type: cn-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Abbruch- und Demontagearbeiten
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Abbruch- und Demontagearbeiten
+Procedure title [DEU]: Abbruch- und Demontagearbeiten
+Buyer [DEU]: Stadt Göttingen
+CPV: 45111000, 45111100, 45453100, 45262660, 45262690
+Place of performance (NUTS): DE91C
+Procedure type: open
+Contract nature: works
+Total value: 176222 EUR
+Estimated value: 176222 EUR
+Tender deadline: 2026-02-17+01:00
+Procedure identifier: a94c0847-c8bc-467d-bc85-7343d44c545b
+Official language: DEU
+
+Procedure description [DEU]:
+##Energetische Sanierung der Alttrakte (2 Sanierungsabschnitte) der Regenbogenschule, Harrenacker 1, 37079 Göttingen # Schadstoffsanierung: #- Ca. 503 m² Abbruch Rasterdecken gem. TRGS 521 #- Ca. 121 m² Abbruch Gipskartonplatte gem. TRGS 519 #- Ca. 220 m² Abbruch Asbestzement-Fassadenplatte #- Ca. 46 m² Abbruch Putz- und Spachtelmasse gem. TRGS 519 #- Ca. 16 t Entsorgung Asbestabfälle #- Ca. 2,5 t Entsorgung KMF Abfälle # Abbrucharbeiten: #- Diverse Durchbrüche/Kernbohrungen in Stahlbeton und Holzdecken #- Ca. 5 m³ Abbruch Mauerwerk #- Türen abbrechen #- Einbauteile, Vordächer abbrechen #- Ca. 420 m² PVC Bodenbelag einschl. Sockel abbrechen
+Lot title [DEU]: Abbruch- und Demontagearbeiten
+
+Lot description [DEU]:
+##Energetische Sanierung der Alttrakte (2 Sanierungsabschnitte) der Regenbogenschule, Harrenacker 1, 37079 Göttingen Die Auftraggeberin lässt die zweigeschossiegen Bestandsgebäude mit Unterkellerung der Regenbogenschule auf dem Grundstück Harrenacker 1 in 37079 Göttingen - Elliehausen sanieren. Das Grundstück befindet sich etwa 6 km westlich des Stadtkerns Göttingen. Im Osten grenzt das Grundstück an die Diedershäuser Straße, im Norden an die Straße Harrenacker. Eine Zufahrt zum benachbarten Sportplatz grenzt das Schulgrundstück nach Westen ab. Der Gebäudebestand der Regenbogenschule aus den 60er und 70er Jahren besteht aus zwei Ostwest orientierten parallelen 2-geschossigen Gebäuderiegeln in Massivbauweise mit Satteldach. In den 1970er Jahren wurde westlich auf dem Schulgelände eine 3-fach Sporthalle sowie im Süden ein Hausmeisterbungalow errichtet. Der Umbau des Sporthallendachs zum Satteldach, sowie die Ergänzung eines Umkleide- u. Sanitärgebäudes für den benachbarten Sportplatz erfolgte in den 1980er Jahren. Darüber hinaus wurde der Nordriegel an der Nordseite durch einen eingeschossigen Anbau ergänzt. Die Maßnahmen des 2. Bauabschnitts bezogen auf die Gebäuderiegel Süd und Nord gliedern sich auf in die folgenden Punkte: #- Energetische Sanierungsmaßnahmen Gebäudehülle #- Energetische Maßnahmen TGA und bauliche Umsetzung #- Umbaumaßnahmen Verwaltung Nordriegel #- Konstruktive Erweiterungsmaßnahmen: #- Innenräumliche Sanierungsmaßnahmen: #- Schadstoffsanierung #- Ertüchtigung Brandschutz Anschlussmöglichkeit für Wasser (Unterflurhydrant) befindet sich im Bereich der Zuwegung zum benachbarten Vereinshaus an der westlichen Grundstücksgrenze. Die Anschlussmöglichkeit für Strom befindet sich am Bestandsbau Südriegel. Die Arbeiten werden während des Schulbetriebes bei laufender Nutzung der Bestandsgebäude durchgeführt. ##wesentliche Ausführungsarbeiten sind: # Schadstoffsanierung: #- Ca. 503 m² Abbruch Rasterdecken gem. TRGS 521 #- Ca. 121 m² Abbruch Gipskartonplatte gem. TRGS 519 #- Ca. 220 m² Abbruch Asbestzement-Fassadenplatte #- Ca. 46 m² Abbruch Putz- und Spachtelmasse gem. TRGS 519 #- Ca. 16 t Entsorgung Asbestabfälle #- Ca. 2,5 t Entsorgung KMF Abfälle # Abbrucharbeiten: #- Diverse Durchbrüche/Kernbohrungen in Stahlbeton und Holzdecken #- Ca. 5 m³ Abbruch Mauerwerk #- Türen abbrechen #- Einbauteile, Vordächer abbrechen #- Ca. 420 m² PVC Bodenbelag einschl. Sockel abbrechen

@@ -1,0 +1,17 @@
+Source: World Bank procurement notices
+Notice: OP00481127
+Notice type: Invitation for Bids
+Notice date: 12-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-567300-CW-RFB
+Bid description: HPPCL Sainj Hydro Electric Plant:Emergency Mobilization of earth moving machinery for the clearing of the blocked river channel
+Deployment of 01 no of 1.3 Cum capacity Excavator CAT-323 .
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-12T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+(Not for publishing)
+Deployment of chain mounted excavator 1.3 cum capacity (CAT-323 D3) for dredging and removal of silt/boulders from the TRT outfall area of Sainj HEP. (i/c diesel and operator.)

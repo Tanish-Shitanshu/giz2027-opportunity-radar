@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 435246-2026
+Notice type: cn-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Trockenbauarbeiten Decken
+Notice title [ENG]: Germany – Plasterboard works – Trockenbauarbeiten Decken
+Procedure title [DEU]: Trockenbauarbeiten Decken
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45324000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 59dbb798-b1f3-4527-b991-c987cdacf784
+Official language: DEU
+
+Procedure description [DEU]:
+Schul- und Sportcampus Lerchenauer Straße, Neubau, Lerchenauer Feld; Gewerk: Trockenbauarbeiten, Decken; Los 1: Gymnasium; Los 2: Quartierhaus und Grundschule
+Lot title [DEU]: Trockenbauarbeiten - Decken Gymnasium
+Lot title [DEU]: Trockenbauarbeiten - Decken Quartiershaus und Grundschule
+
+Lot description [DEU]:
+Los 1 Gymnasium: Werk- und Montageplanung, statische Berechnung je 1 St. Abhangdecke innen, Gipsplatte Typ A, 1-lagig, D=12,5 mm, F0, Q3 ca. 270 m2 Abhangdecke innen, zementgeb. Bauplatte C2, 1-lagig, D=12,5mm, F0, Q3 ca. 180 m2 Abhangdecke innen, Gipsplatte Typ H2, 1-lagig, D=12,5 mm, F0, Q3 ca. 1.150 m2 Abhangdecke innen, Gipsplatte Typ DF, 2-lagig, D=20 mm, F90, Q3 ca. 255 m2 Sturzausbildung innen, B 0,4 bis 0,8 m, Gipsplatte Typ DF, 2-lagig, D=20mm, F90, Q3 ca. 83 m Abhangdecke außen, Gipsfaserpl. GM-FH1, 1-lagig, D=12,5mm, F0, Q3 ca. 270 m2 Holzfaserdämmplatte an Stahlbeton-Decke, λ: max. 0,038 W/mK, D=240 mm ca. 235 m2 Holzfaserdämmplatte an Stahlbeton-Decke, λ: max. 0,038 W/mK, D=80 mm ca. 35 m2 Holzfaserdämmplatte an Stahlbeton-Sturz, λ: max. 0,038 W/mK, D=240 mm ca. 40 m2 Mineralwolledämmplatte an Stahlbeton-Decke, glasvlieskaschiert, D=60 mm ca. 380 m2 Offenzellige Metall-Abhangdecke, lichte Weite Zellen ca. 6x6 cm, F0, pulverbeschichtet ca. 380 m2 Randhochzug von vorgenannter offenzelliger Metall-Abhangdecke ca. 150 m Akustik-Deckenbaffel, Stahlblech gelocht, pulverbeschichtet, mit Mineralwoll-Einlage - davon H=300 mm, L=400 mm, weiß ca. 32 St - davon H=300 mm, L=1.400 und 1.800 mm, in weiß und 2 NCS-Farbtönen ca. 4.564 St Deckenlift mit Sitztuch/Gurt zur Selbstbed., an Aluminiumtraversen für Raum mit ca. 4,3x3,3 m 1 St Textile Brandschutzvorhänge EI90, für Rohbauöffnung ca. 2,5x2,4 m (BxH) 2 St
+
+Lot description [DEU]:
+Los 2 Quartierhaus und Grundschule: Werk- und Montageplanung 1 St. Abhangdecke innen, Gipsplatte Typ A, 1-lagig, D=12,5 mm, F0, Q3 ca. 165 m2 Abhangdecke innen, zementgeb. Bauplatte C2, 1-lagig, D=12,5mm, F0, Q3 ca. 195 m2 Abhangdecke innen, Gipsplatte Typ H2, 1-lagig, D=12,5 mm, F0, Q3 ca. 410 m2 Abhangdecke innen, Gipslochplatte 10/23R, 1-lagig, D=12,5 mm, F0, Q3 ca. 170 m2 Abhangdecke innen, Gipslochplatte 12/25Q, 1-lagig, D=12,5 mm, F0, Q3, Feuchtraum ca. 440 m2 Abhangdecke innen, Gipsplatte Typ DF, 2-lagig, D=20 mm, F90, Q3 ca. 9 m2 Sturzausbildung innen, B 0,4 bis 0,8 m, Gipsplatte Typ DF, 2-lagig, D=20mm, F90, Q3 ca. 3 m Abhangdecke außen, Gipsfaserpl. GM-FH1, 1-lagig, D=12,5mm, F0, Q3 ca. 60 m2 Holzfaserdämmplatte an Stahlbeton-Decke, λ: max. 0,038 W/mK, D=200 mm ca. 60 m2 Holzfaserdämmplatte an Stahlbeton-Decke, λ: max. 0,038 W/mK, D=100 mm ca. 12 m2 Holzfaserdämmplatte an Stahlbeton-Sturz, λ: max. 0,038 W/mK, D=60 mm ca. 12 m2 Deckensegel Glaswolle mit aufgesprühter Farbbeschichtung, nichtbrennbar, 1,2x1,8 m 27 St. Deckensegel Glaswolle mit aufgesprühter Farbbeschichtung, nichtbrennbar, 1,1x1,1 m 412 St. Deckenabsorber aus Schaumstoff schwerentflammbar, direkt befestigt an StB-Decke ca. 470 m2 Abhangdecke innen, Langfeldkassetten Lochblech Rg 2,5-16% verz. pulverbeschichtet ca. 170 m2

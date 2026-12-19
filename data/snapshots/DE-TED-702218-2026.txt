@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 702218-2026
+Notice type: pin-only
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Kanalisationsarbeiten – Kanalsanierung WSZ II _ Meindorf _ Geschlossene Bauweise
+Notice title [ENG]: Germany – Sewerage work – Kanalsanierung WSZ II _ Meindorf _ Geschlossene Bauweise
+Procedure title [DEU]: Kanalsanierung WSZ II _ Meindorf _ Geschlossene Bauweise
+Buyer [DEU]: Stadt Sankt Augustin
+CPV: 45232410
+Place of performance (NUTS): DEA2C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Kanalsanierung in geschlossener Bauweise mittels grabenloser Verfahren. Das Projekt umfasst die Sanierung von ca.75 m Hauptkanal, 7 Schächten und 13 Anschlusskanälen.

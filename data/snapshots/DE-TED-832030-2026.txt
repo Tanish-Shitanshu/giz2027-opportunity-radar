@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 832030-2026
+Notice type: pin-only
+Publication date: 2026-12-01+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Rahmenvereinbarung zur Untergrund-/Dammverbesserung mit dem Fräs-Misch-Injektionsverfahren
+Notice title [ENG]: Germany – Railway construction works – Rahmenvereinbarung zur Untergrund-/Dammverbesserung mit dem Fräs-Misch-Injektionsverfahren
+Procedure title [DEU]: Rahmenvereinbarung zur Untergrund-/Dammverbesserung mit dem Fräs-Misch-Injektionsverfahren
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234100
+Place of performance (NUTS): DE300
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Rahmenvereinbarung zur Untergrund-/Dammverbesserung mit dem Fräs-Misch-Injektionsverfahren (FMI-Verfahren)

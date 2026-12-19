@@ -1,0 +1,30 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 347982-2026
+Notice type: cn-standard
+Publication date: 2026-05-21+02:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Bk Flieden-Gemünden – Ersatzneubau von 3 EÜ: 1x WIB-Brücke und 2x Halbrahmenbauwerke
+Notice title [ENG]: Germany – Railway bridge construction work – Bk Flieden-Gemünden – Ersatzneubau von 3 EÜ: 1x WIB-Brücke und 2x Halbrahmenbauwerke
+Procedure title [DEU]: Bk Flieden-Gemünden – Ersatzneubau von 3 EÜ: 1x WIB-Brücke und 2x Halbrahmenbauwerke
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221112
+Place of performance (NUTS): DE719
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-22+02:00
+Procedure identifier: 5807aa07-88bd-411e-b57e-9b0cb615565e
+Official language: DEU
+
+Procedure description [DEU]:
+Im Rahmen des Projekts Baukorridor Flieden-Gemünden umfasst dieses Vergabepaket die Erneuerung von drei Eisenbahnüberführungen (EÜ) in drei Losen auf den Strecken 3826 und 3825. Los 1 auf der Strecke 3826 bei km 4,030 in Schlüchtern sieht den Neubau einer tiefgegründeten EÜ mit WIB-Überbau (Walzträger in Beton) und einer Brückenfläche von ca. 122,96 m² über die Landesstraße L 3292 vor. Die Baumaßnahme umfasst den Rückbau bestehender Unterbauten sowie einer Hilfsbrücke. Auf der Strecke 3825 erfolgt die Realisierung zweier Halbrahmenbauwerke in Ortbetonbauweise. Los 2 EÜ Bach Kautzer Wasser in Flieden bei Bahn km 4,293 beinhaltet einen flach gegründeten Stahlbeton-Halbrahmen (Brückenfläche ca. 103,5 m²) sowie den Ersatzneubau einer unmittelbar angrenzenden Wirtschaftswegüberführung (Brückenfläche ca. 10,8 m²), wobei der unterführte Bachlauf während der Bauzeit verrohrt wird. Los 3 umfasst den 1:1-Ersatzneubau der EÜ Hartbergstraße (Brückenfläche ca. 95 m²) in der Gemeinde Obersinn [Bahn km 36,264]. Hierbei werden auf den neuen Randkappen beidseitig Lärmschutzwände mit einer Mindesthöhe von 3,00 m über Schienenoberkante unmittelbar in das Bauwerk integriert.
+Lot title [DEU]: Los 1 - EÜ L3292 (WIB) E-T-3
+Lot title [DEU]: Los 2 - EÜ E-T-4 / DL E-T-4a
+Lot title [DEU]: Los 3 - EÜ E-T-14
+
+Lot description [DEU]:
+Los 1 - EÜ L3292 (WIB) E-T-3
+
+Lot description [DEU]:
+Los 2 - EÜ E-T-4 / DL E-T-4a
+
+Lot description [DEU]:
+Los 3 - EÜ E-T-14

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 699101-2026
+Notice type: cn-standard
+Publication date: 2026-10-09+02:00
+Notice title [DEU]: Deutschland – Bau von Entwässerungskanälen – Entwaesserungskanalarbeiten
+Notice title [ENG]: Germany – Drainage canal construction work – Entwaesserungskanalarbeiten
+Procedure title [DEU]: Entwaesserungskanalarbeiten
+Buyer [DEU]: Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung, SG Bau
+CPV: 45247112, 45232450
+Place of performance (NUTS): DE252
+Procedure type: open
+Contract nature: works
+Total value: 244995.64 EUR
+Estimated value: 244995.64 EUR
+Tender deadline: 2026-11-10+01:00
+Procedure identifier: b8529348-4e95-4eca-8177-5194c8a7b7fd
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 270 m Abwasserkanäle DN160 / 200 / 315 PP / 300 Guss ca. 3 St Kontrollschächte aus Stahlbeton DN1000 ca. 1 St Kontrollschacht aus Stahlbeton DN1500 135 m² Fassaden- und Fundamentabdichtung inkl. der erf. Erdarbeiten
+Lot title [DEU]: Entwaesserungskanalarbeiten
+
+Lot description [DEU]:
+ca. 270 m Abwasserkanäle DN160 / 200 / 315 PP / 300 Guss ca. 3 St Kontrollschächte aus Stahlbeton DN1000 ca. 1 St Kontrollschacht aus Stahlbeton DN1500 135 m² Fassaden- und Fundamentabdichtung inkl. der erf. Erdarbeiten

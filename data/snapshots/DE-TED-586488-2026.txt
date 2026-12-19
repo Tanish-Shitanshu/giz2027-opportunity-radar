@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 586488-2026
+Notice type: can-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – Ertüchtigung Forstwegunterführung BW451d
+Notice title [ENG]: Germany – Motorway construction works – Ertüchtigung Forstwegunterführung BW451d
+Procedure title [DEU]: Ertüchtigung Forstwegunterführung BW451d
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Nordbayern
+Winner [DEU]: LEONHARD WEISS GmbH & Co. KG
+CPV: 45233110, 45233124, 45221000
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Procedure identifier: f161ec54-e4eb-4819-99d4-d8e59fe7b591
+Official language: DEU
+
+Procedure description [DEU]:
+Ertüchtigung Forstwegunterführung BW451d
+Lot title [DEU]: Ertüchtigung Forstwegunterführung BW451d
+
+Lot description [DEU]:
+Ertüchtigung der Gewölbebrücke BW451d durch Einbau einer neuen Innenschale, sowie neuer Stützwände (Lichte Weiten: 8,50 m /8,00 m, Breite einschl. Kappen zwischen d. Gel.: 65,80 m): - Erdbau/Baugrubenaushub: 1000 m³ - Einbau/Hinterfüllung: 650 m³ - Stahlbeton 1330 m³ - Betonstahl 185 to - Abbruch Beton 25 m³

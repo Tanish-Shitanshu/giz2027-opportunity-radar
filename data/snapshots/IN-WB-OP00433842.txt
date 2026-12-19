@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00433842
+Notice type: Invitation for Bids
+Notice date: 20-Mar-2026
+Country: India
+Project: P170811 - Punjab Municipal Services Improvement Project
+Bid reference: IN-LMC-540280-CW-RFB
+Bid description: raising capacity of Sindhwan Branch from RD 0 to 8000 including reconstruction / remodeling of Head Regulator for providing additional Water Supply to MC Ludhiana.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-03-20T00:00:00Z
+Contact organization: Ludhiana Municipal Corporation
+
+Notice text:
+Tender of Head Regulator Sindhwan Canal

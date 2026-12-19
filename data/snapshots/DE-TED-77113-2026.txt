@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 77113-2026
+Notice type: cn-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Neubau einer Einfachturnhalle mit Freisportanlagen an der Grundschule Mietraching
+Notice title [ENG]: Germany – Building construction work – Neubau einer Einfachturnhalle mit Freisportanlagen an der Grundschule Mietraching
+Procedure title [DEU]: Neubau einer Einfachturnhalle mit Freisportanlagen an der Grundschule Mietraching
+Buyer [DEU]: Große Kreisstadt Deggendorf
+CPV: 45210000, 45443000
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-12+01:00
+Procedure identifier: dfb02ff6-42a7-4126-aa0b-092a3df0630a
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudebeschreibung:Zwei bestehende rechteckige Baukörper mit einem Zwischenbau verbunden, sowie best. Erweiterungsbau als Anbau bei einem Gebäudeflügel. Neubau einer Turnhalle mit einem Verbindungsbau zum best. Erweiterungsbau siehe beiliegenden Lageplan bzw. Baustelleneinrichtungsplan. Neubau Allwetterplatz mit Weitsprunggrube, Sanierung Laufbahn und Rasenspielfeld.Gebäudeabmessungen:Gesamt: L/B ca. 57,20 x 16,80 mVerbindungsbau Turnhalle zum best. Erweiterungsbau (1-geschossig, Flachdach) zum Erweiterungsbau: L/B ca. 16,60 x 16,80 mTurnhalle (2-geschossig, Satteldach):L/B ca. 33,80 m x 16,80 mAnbau/ Garage (1-geschossig, Flachdach: L/B ca. 6,80 m x 16,80 mNeubau Allwetterplatz mit Weitsprunggrube: L/B ca. 28 m x 20 mSanierung Laufbahn: L/B ca. 50 m x 3 mSanierung Rasenspielfeld:L/B ca. 70 m x 40 mHöhe : bis ca. 7,50mBauart Neubau Turnhalle:Massivbau aus Stahlbeton. Bodenplatte und Decken aus Stahlbeton. Tragende Wände und Stützenaus Stahlbeton. Nichttragende Innenwände aus Trockenbau. Außentreppe aus Stahlkonstruktion.Fassaden:- Faserzementverkleidung mit dahinterliegender Wärmedämmung- senkrechte Holzverkleidung mit dahinterliegender WärmedämmungDachkonstruktion:- Flachdach mit Gefälledämmung und Foliendachabdichtung- Satteldach mit Aufdachdämmung und MetalldeckungFenster- und Außentüren: Holz-Pfosten-Riegelkonstruktion mit Einsatzfenster aus Holz-AluSonnenschutz: Raffstore - Verbindungsbau: Abgehängte Decken: GK-Platten, teilweise GK-Akustikdecken- Turnhalle: ballwurfsichere AbhangdeckeWandverkleidungen Turnhalle innen: PrallwandverkleidungInnentüren: Stahlzargen mit Holztürblatt bzw. Alu-Glas-KonstruktionenBodenbeläge:- Verbindungsbau: Zementestrich und Beläge aus Fliesenmit Fußbodenheizung- Turnhalle: Zementestrich und Schwingboden mit Belag aus KautschukBefestigte Freiflächen: Asphaltbelag, Betonpflaster, Sitzstufen aus SichtbetonFreisportanlagen:Allwetterplatz mit Weitsprunggrube:Randeinfassung aus Betonkantensteinen, Asphaltschicht, KunststoffbelagSanierung Laufbahn: Erneuerung Kunststoffbelag, Erneuerung Einfassung aus BetonkantensteinenSanierung Rasenspielfläche: Erneuerung Oberbodenlockerung, Rasenansaat neuZaun: Einzäunung Schulgebäude und Freisportanlagen mit Maschendrahtzaun
+Lot title [DEU]: Metallbauarbeiten 1, Fenster/Türelemente
+
+Lot description [DEU]:
+Gewerkebeschreibung Metallbauarbeiten:-Ca. 160 m² Alu P-R Fassade-2 Stück Aluminium- Außentürelemente -1 Stück Rauschschutzelement Aluminium-1 Stück Brandschutzelement Aluminium-18 Stück Leichtmetallraffstores

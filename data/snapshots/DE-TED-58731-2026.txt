@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 58731-2026
+Notice type: cn-standard
+Publication date: 2026-01-27+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – Hochstraßensystem Ludwigshafen, Helmut-Kohl-Allee (HKA), Vergabepaket 03.11.01 HKA Nord, Bauzeitliche Verkehrsführung, Umbau Bauwerke 104 (108) und 110/122
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – Hochstraßensystem Ludwigshafen, Helmut-Kohl-Allee (HKA), Vergabepaket 03.11.01 HKA Nord, Bauzeitliche Verkehrsführung, Umbau Bauwerke 104 (108) und 110/122
+Procedure title [DEU]: Hochstraßensystem Ludwigshafen, Helmut-Kohl-Allee (HKA), Vergabepaket 03.11.01 HKA Nord, Bauzeitliche Verkehrsführung, Umbau Bauwerke 104 (108) und 110/122
+Buyer [DEU]: Bauprojektgesellschaft Ludwigshafen mbH (BPG)
+CPV: 45221000
+Place of performance (NUTS): DEB34
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-03+01:00
+Procedure identifier: 4f693ef7-c762-4ab8-9050-bf6a34e75b5d
+Official language: DEU
+
+Procedure description [DEU]:
+Hochstraßensystem, Helmut-Kohl-Allee (HKA), Bereich Nord Beschreibung (BT-24) Vergabepaket 3.11.1 -HKA Nord, Bauzeitliche Verkehrsführung, Umbau Bauwerke 104 (108) und 110/122 Gegenstand der Leistung ist der Umbau der Bauwerke 104 (108) und 110/122 zur Herstellung einer provisorischen Fahrbahn, welche im Gegenverkehr über den vorhandenen Brückenzug betrieben werden soll. Der Umbau umfasst: BW 104 (108): Rückschnitt der Kappen zur Herstellung einer Fahrbahnbreite von 6,00m BW 110/122: Rückbau der Mittelkappen, Herstellung einer Überleitverbindung (Stahlbetonkonstruktion) von Bauwerk 110 zu Bauwerk 122. Hierzu sind lokale Betonabbrucharbeiten, Gerüstarbeiten, Abdichtungsarbeiten, Belagsarbeiten und lokale Betoninstandsetzungen vorgesehen.
+Lot title [DEU]: Hochstraßensystem Ludwigshafen, Helmut-Kohl-Allee (HKA), Vergabepaket 03.11.01 HKA Nord, Bauzeitliche Verkehrsführung, Umbau Bauwerke 104 (108) und 110/122
+
+Lot description [DEU]:
+Im Rahmen der Erneuerung der Hochstraße Nord B 44 wird zur Herstellung einer bauzeitlichen Verkehrsführung der Umbau von mehreren Brücken erforderlich. BW 104(108): Hier wird ein Kappenrückschnitt ausgeführt um die Fahrbahnbreite von 6,00m mit Begegnungsverkehr umzusetzen. BW 110/122: Hier werden die Mittelkappen rückgebaut und durch eine Überleitkonstruktion ersetzt, so dass eine Verkehrsführung über die Längsfuge der Brücken möglich wird. Bei den Brücken handelt sich um Spannbetonbauwerke (Hohlkästen) mit Quer- und Längsvorspannung. Die Kappen beim Kappenrückschnitt wie auch die Überleitkonstruktion ist mit dem Überbau zu verankern. Voraussichtliche Mengen: - Abbruch und Entsorgung von Stahlbeton ca. 70m³ - Neubau Stahlbetonkonstruktion 65m³ - Bewehrungsarbeiten 13t - Verankerungen unterschiedlicher Art 1000 Stck - Abdichtungsarbeiten 260m2 - Entsorgungsleistungen diverser Rückbaustoffe - Lokale Betoninstandsetzungsarbeiten - Planungsleistungen / Spanngliedortung

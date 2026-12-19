@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 853187-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Holzbauarbeiten, Grundschule, 2. BA
+Notice title [ENG]: Germany – Woodwork – Holzbauarbeiten, Grundschule, 2. BA
+Procedure title [DEU]: Holzbauarbeiten, Grundschule, 2. BA
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45422100, 45443000, 45214220, 45452000, 45000000, 45421130, 45421131, 45421132, 45212190, 45262670, 45321000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-23+01:00
+Procedure identifier: e36de6f9-2cf2-43c5-a660-7ffa0b46333e
+Official language: DEU
+
+Procedure description [DEU]:
+Schulcampus Freiham Nord, Neubau; Gewerk: Holzbauarbeiten, Grundschule, 2. Bauabschnitt
+Lot title [DEU]: Holzbauarbeiten, Grundschule, 2. BA
+
+Lot description [DEU]:
+- Holzrahmenbau – Außenwände ca. 4.335 m2 - Fensterelemente, Türelemente in den Holzrahmenbau-Außenwänden - Vorsatzschale, Bekleidung Innenseite der Holzrahmenbau-Außenwände, ca. 1.150 m2 - Fluchtbalkonkonstruktion, horizontal umlaufend, Gitterroste, Holzkonstruktion vertikal ca. 770 m - Fassadenbekleidung, vertikale Schalung aus gespundeten Brettern, ca. 2.950 m2 - Absturzsicherungselemente Fluchtbalkonkonstruktion, Stahl ca. 355 Stück - Rankhilfe Fluchtbalkonkonstruktion, Stahl ca. 56 Stück - Sonnenschutz Markise als Senkrecht – Zip – Markise ca. 161 Stück - Vorgehängte Fassade aus Putzträgerplatten mit Putzaufbau ca. 1.000 m2 - Seilsicherungssystem, horizontal, Attika Außenseite ca. 280 m - Sockeldämmsystem mit Schaumglasplatten ca. 250 m2

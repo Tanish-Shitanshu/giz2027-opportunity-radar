@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 714035-2026
+Notice type: can-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Bau von Grundschulen – Neubau einer zweizügigen Grundschule mit Hort und Einfeldsporthalle Los 020_1 Erweiterter Rohbau_Bauabschnitt 2
+Notice title [ENG]: Germany – Primary school construction work – Neubau einer zweizügigen Grundschule mit Hort und Einfeldsporthalle Los 020_1 Erweiterter Rohbau_Bauabschnitt 2
+Procedure title [DEU]: Neubau einer zweizügigen Grundschule mit Hort und Einfeldsporthalle Los 020_1 Erweiterter Rohbau_Bauabschnitt 2
+Buyer [DEU]: Gemeinde Neukirchen im Erzgebirge
+Winner [DEU]: SP Bau GmbH
+CPV: 45214210, 45223220
+Place of performance (NUTS): DED42
+Procedure type: open
+Contract nature: works
+Total value: 2999886.82 EUR
+Result value: 2999886.82 EUR
+Procedure identifier: 0197ca70-8bb8-4e49-9ad6-8b2f4538a184
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer zweizügigen Grundschule mit Hort und Einfeldsporthalle Los 020_1 Erweiterter Rohbau_Bauabschnitt 2
+Lot title [DEU]: Los 020_1 Erweiterter Rohbau_BA2
+
+Lot description [DEU]:
+Tiefbau: Entwässerungsarbeiten Regenwasser und Schmutzwasser mit ca. 600 m³ Erdarbeiten und ca. 210 m Leitungsverlegung Wasserhaltung, Vorgezogene Leistungen Freianlagen: Ca. 19 m Fertigteil-Winkelstützwände in unterschiedlichen Höhen, Gerüstarbeiten: Ca. 3650 m² Fassadengerüste, LK 4, für Fassaden- und Dacharbeiten, 8 Monate Vorhaltung Rohbau Sporthalle: Erdarbeiten: ca. 330 m³ Bodenaushub, Gründungspolster Betonarbeiten (Ortbeton): ca. 770 m² Bodenplatte, ca. 55 m³ Streifenfundamente, ca. 250 m³ Stb-Außenwände, ca. 45 m³ Stb-Innenwände, ca. 67 m³ Stb-Deckenplatte, inkl. Schalung und Bewehrung, Einbauteile (Leerrohrsystem), Abdichtungsarbeiten; Rohbau Schule G4, Mensa, Hort: Erdarbeiten: ca. 2500 m³ Bodenaushub, Gründungspolster Betonarbeiten (Ortbeton): ca. 1360 m² Bodenplatte, ca. 192 m³ Einzel- und Streifenfundamente, ca. 175 m³ Stb-Außenwände, ca. 121 m³ Stb-Innenwände, ca. 264 m³ Stb-Deckenplatte, inkl. Schalung und Bewehrung, Einbauteile + Leerrohrsystem, Abdichtungsarbeiten; Ca. 15 m zweischaliges Schornsteinsystem Zimmerer und Holzbau: Dachkonstruktion Sporthalle als versetztes Pultdach in unterschiedlichen Konstruktionen, 6 St. Paralleldachbinder aus Brettschichtholz, HxBxL 1,20x0,25x16,9 m, ca. 800 m² Dachschalung, Ca. 285 m² Dampfsperre und Dämmung auf Betondach Ca. 50 m² Gesimskasten-Sichtschalung Dachkonstruktion Schule G4, Mensa, Hort als Sattel-, Zelt- oder Pultdach, ca. 117 m³ Brettschicht- und Bauschnittholz liefern, abbinden, aufstellen; ca. 2500 m² Dachschalung ca. 1200 m² Dachbodendämmung, ca. 455 m² Gesimskasten-Sichtschalung, Dachdichtungs- und Dachklempnerarbeiten: Sporthalle: ca. 100 m² Dachabdichtung mit Kiesbelag, ca. 540 m² Metalldeckung mit Leisten-Klick-System, ca. 320 m² Doppelstehfalzdeckung, Regenentwässerung; Schule, Mensa, Hort: ca. 2400 m² Doppelstehfalzdeckung, Regenentwässerung, Inkl. Grundleitungen und Erdungsanlage

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 857080-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Städtebauförderung - Förderung des Sozialen Zusammenhalts - Stadtarchiv Magdeburg, 2. Bauabschnitt, Mittagstraße 16, Magdeburg 30-ZV-0181/26, Los 306 Rohbau Kellersanierung
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Städtebauförderung - Förderung des Sozialen Zusammenhalts - Stadtarchiv Magdeburg, 2. Bauabschnitt, Mittagstraße 16, Magdeburg 30-ZV-0181/26, Los 306 Rohbau Kellersanierung
+Procedure title [DEU]: Städtebauförderung - Förderung des Sozialen Zusammenhalts - Stadtarchiv Magdeburg, 2. Bauabschnitt, Mittagstraße 16, Magdeburg 30-ZV-0181/26, Los 306 Rohbau Kellersanierung
+Buyer [DEU]: Landeshauptstadt Magdeburg, Die Oberbürgermeisterin
+CPV: 45111000, 45112200, 45223220, 45262210, 45262311, 45262520
+Place of performance (NUTS): DEE03
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: e0ddcc23-eace-4a44-9c74-0f53ab5a7ca3
+Official language: DEU
+
+Procedure description [DEU]:
+306 Rohbau Kellersanierung In Magdeburg, in der Mittagstraße 16 wird das Stadtarchiv saniert und erweitert. Erweiterung des Stadtarchivs sowie Sanierung Bestandsgebäude Leistungsumfang: - Ca. 1900 qm Putz abschlagen - Ca. 80 cbm Innenwände abbrechen - Ca. 13 cbm Außenwand abbrechen - Ca. 75 qm Betonsanierung an Bestandsdecken und Unterzügen (Bewehrung freilegen, entrosten, Spritzbetonauftrag) - Ca. 450 m Mikropfähle bohren und einbauen - Ca. 14 cbm Pfahlkopfbalkenfundament herstellen und schalen - Ca. 5 cbm Stützenummantelung für Sonderlösung Achse B/8 - Ca. 1280 qm Ortbeton Bodenplatte d=15 cm konstr. Bewehrt - Ca. 12,00 t Betonstab- und Mattenstahl Bodenplatte - Ca. 4,00 t Betonstabstahl für Pfahlbalken und Stützenummantelung - Ca. 510 m Fenster-, Tür-, Decken- und Sützenträger entrosten, Korrosionsschutzanstrich und Brandschutzputz F90-A - Ca. 1324 qm Brandschutzputz F90-A an Decke - Ca. 28 St. Stahlrahmenkonstruktion für Ertüchtigung Stahlbestandsstützen im Bereich der Sandsteinpfeiler - Ca. 2 St. Stahlkonstruktion Sonderlösung Stahlbestandsstützen Achse 8/B - Ca. 70 qm Ziegeldecken 16+6cm liefern und verlegen - Ca. 1,0t Zulage Bewehrung Deckenrand Ziegeldecken - Ca. 1,0t Zulage Bewehrung Aufbeton Ziegeldecken - Ca. 1160 qm Fugen ausräumen und neu verfugen Natursteinmauerwerk - Ca. 9 St. Kunststofflichtschacht
+Lot title [DEU]: In Magdeburg, in der Mittagstraße 16 wird das Stadtarchiv saniert und erweitert.
+
+Lot description [DEU]:
+Leistungsumfang: - Ca. 1900 qm Putz abschlagen - Ca. 80 cbm Innenwände abbrechen - Ca. 13 cbm Außenwand abbrechen - Ca. 75 qm Betonsanierung an Bestandsdecken und Unterzügen (Bewehrung freilegen, entrosten, Spritzbetonauftrag) - Ca. 450 m Mikropfähle bohren und einbauen - Ca. 14 cbm Pfahlkopfbalkenfundament herstellen und schalen - Ca. 5 cbm Stützenummantelung für Sonderlösung Achse B/8 - Ca. 1280 qm Ortbeton Bodenplatte d=15 cm konstr. Bewehrt - Ca. 12,00 t Betonstab- und Mattenstahl Bodenplatte - Ca. 4,00 t Betonstabstahl für Pfahlbalken und Stützenummantelung - Ca. 510 m Fenster-, Tür-, Decken- und Sützenträger entrosten, Korrosionsschutzanstrich und Brandschutzputz F90-A - Ca. 1324 qm Brandschutzputz F90-A an Decke - Ca. 28 St. Stahlrahmenkonstruktion für Ertüchtigung Stahlbestandsstützen im Bereich der Sandsteinpfeiler - Ca. 2 St. Stahlkonstruktion Sonderlösung Stahlbestandsstützen Achse 8/B - Ca. 70 qm Ziegeldecken 16+6cm liefern und verlegen - Ca. 1,0t Zulage Bewehrung Deckenrand Ziegeldecken - Ca. 1,0t Zulage Bewehrung Aufbeton Ziegeldecken - Ca. 1160 qm Fugen ausräumen und neu verfugen Natursteinmauerwerk - Ca. 9 St. Kunststofflichtschacht

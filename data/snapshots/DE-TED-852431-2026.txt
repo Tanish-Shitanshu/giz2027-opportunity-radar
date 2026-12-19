@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 852431-2026
+Notice type: pin-only
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ausschreibungsinformation gem. VOB/ A §12 Öffentliche Ausschreibung für Elektroinstallation | Stark- und Schwachstromanlagen
+Notice title [ENG]: Germany – Construction work – Ausschreibungsinformation gem. VOB/ A §12 Öffentliche Ausschreibung für Elektroinstallation | Stark- und Schwachstromanlagen
+Procedure title [DEU]: Ausschreibungsinformation gem. VOB/ A §12 Öffentliche Ausschreibung für Elektroinstallation | Stark- und Schwachstromanlagen
+Buyer [DEU]: Zentrale Vergabestelle
+CPV: 45000000
+Place of performance (NUTS): DE115
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau und Modernisierung des Gebäudes Asperger Straße 51 in Markgröningen

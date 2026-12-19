@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 174113-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Gelderner Bau Gesellschaft mbH
+CPV: 45214000, 45210000, 45223220, 45223500
+Place of performance (NUTS): DEA1B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-15+02:00
+Procedure identifier: 51648576-470a-471a-9f46-bf216ec433ce
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für den Neubau des Friedrich-Spee-Gymnasiums in 47608 Geldern.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung, Erdarbeiten, Entwässerungskanalarbeiten, Bohrarbeiten, Spezialtiefbauarbeiten, Stahlbetonarbeiten, Stahlbauarbeiten, Abdichtungs- und Dämmarbeiten; Erdbau: - Tragschichten, Planum, Aushub und Entsorgung Spezialtiefbau, inkl. Kampfmittelsondierung: - ca. 285 Bohrpfähle, Durchmesser 60 / 90 cm, Gesamtlänge ca. 2.560 m; Betonarbeiten, u.a.: - Pfahlkopf-/Zerrbalken, 460 m³ - Fundamentplatten, ca. 450 m² - Bodenplatten, ca. 3.400 m² - Ortbetonwände, ca. 3.200 m² - Ortbetondecken, ca. 1.250 m² - Spannbeton-Hohlkörperdecken, ca. 8.750 m² - Fertigteilstützen, ca. 390 Stück - Fertigteilbalken, ca. 2.300 m - Fertigteiltreppen, ca. 17 Treppenläufe und -podeste - Bewehrungsstahl, ca. 460 t - Traggerüste für besondere Bauzustände Stahlbau: - Stahlwangen Treppenanlage Forum, ca. 2 t - Einbauteile für Folgegewerke Abdichtungs- und Dämmarbeiten: - ca. 550 m² bituminöse Abdichtung, PMBC - ca. 3.500 m² Perimeterdämmung horizontal und vertikal Tiefbau / Entwässerungskanalarbeiten: - ca. 600 m Grundleitungen unterhalb des Gebäudes inkl. der Erdarbeiten

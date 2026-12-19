@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 842720-2026
+Notice type: can-standard
+Publication date: 2026-12-03+01:00
+Notice title [DEU]: Deutschland – Bodenverlege- und Bodenbelagsarbeiten – Neubau Kinderhaus Hohenlinden - Bodenbelags- und Parkettarbeiten
+Notice title [ENG]: Germany – Floor laying and covering work – Neubau Kinderhaus Hohenlinden - Bodenbelags- und Parkettarbeiten
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Bodenbelags- und Parkettarbeiten
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: Raum + Ausstattung Schenk GmbH
+CPV: 45432100, 45432113, 44112230
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 72416 EUR
+Result value: 72416 EUR
+Procedure identifier: 5909e085-cb3f-4f25-b045-083c8283cf71
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in vorgefertigter Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Bodenbelags- und Parkettarbeiten im Zuge der Erstellung des Gesamtgebäudes. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Bodenbelag Linoleum ca. 650 m2 Parkett Hochkantlamelle ca. 500m2 Reinlaufmatten Tufting-Velours ca. 15 m2
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Bodenbelags- und Parkettarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in vorgefertigter Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Bodenbelags- und Parkettarbeiten im Zuge der Erstellung des Gesamtgebäudes. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Bodenbelag Linoleum ca. 650 m2 Parkett Hochkantlamelle ca. 500m2 Reinlaufmatten Tufting-Velours ca. 15 m2

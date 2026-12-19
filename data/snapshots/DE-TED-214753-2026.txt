@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 214753-2026
+Notice type: cn-standard
+Publication date: 2026-03-30+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 06 - Fenster und Außentüren
+Notice title [ENG]: Germany – Installation of doors and windows – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 06 - Fenster und Außentüren
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 06 - Fenster und Außentüren
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45421130
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-27+02:00
+Procedure identifier: 57db6e91-55fb-416e-858a-541a597a41ae
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 06 - Fenster und Außentüren
+
+Lot description [DEU]:
+Kurzbeschreibung/Grobmengen der ausgeschriebenen Leistungen dieses Loses: - Alu-Fensterelemente (54 Stk.): Thermisch getrennte Profile inkl. Verglasung und Montage. - PR-Fassade (1 Stk.): Pfosten-Riegel-Glaskonstruktion aus Aluminium. - Raffstore (27 Stk.): Motorisierter Alu-Sonnenschutz mit Führungsschienen. - Holzverkleidung innen: Laibungs-, Sturz- und Brüstungsverkleidung

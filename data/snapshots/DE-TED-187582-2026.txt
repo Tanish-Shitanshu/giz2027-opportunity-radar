@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 187582-2026
+Notice type: cn-standard
+Publication date: 2026-03-18+01:00
+Notice title [DEU]: Deutschland – Betonreparaturarbeiten – Instandsetzung (Betonsanierung) der Tiefgarage der HWK Frankfurt (Oder) - Region Ostbrandenburg
+Notice title [ENG]: Germany – Concrete repair work – Instandsetzung (Betonsanierung) der Tiefgarage der HWK Frankfurt (Oder) - Region Ostbrandenburg
+Procedure title [DEU]: Instandsetzung (Betonsanierung) der Tiefgarage der HWK Frankfurt (Oder) - Region Ostbrandenburg
+Buyer [DEU]: Handwerkskammer Frankfurt (Oder) - Region Ostbrandenburg
+CPV: 45262330, 45262300, 45112360, 45210000, 45233150, 45233100, 63712700
+Place of performance (NUTS): DE403
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-16+02:00
+Procedure identifier: 35b4978b-c9a8-4cb8-b31f-ed8a7f97d2cb
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Frankfurt (Oder) Region Ostbrandenburg - nachfolgende HWK FFO - ist Eigentümerin eines mehrgeschossigen Gebäudes in der Spiekerstraße 11 in 15230 Frankfurt (Oder), in dessen Untergeschoss sich eine Tiefgarage befindet. Aufgeteilt in zwei Lose (Los 1: Beton-Instandsetzung, Los 2: Verkehrsführung) und unterstützt durch Fördermittel der Investitionsbank des Landes Brandenburg (ILB) aus dem Infrastruktur-Förderprogramm Gemeinschaftsaufgabe "Verbesserung der regionalen Wirtschaftsstruktur" (GRW-I) sollen mit diesem Verfahren Instandsetzungsarbeiten (Betonsanierung) in der Tiefgarage vergeben werden.
+Lot title [DEU]: Beton-Instandsetzung
+Lot title [DEU]: Verkehrslenkung
+
+Lot description [DEU]:
+Das Gebäude wurde Ende der 1990-er Jahre in Stahlbeton-Bauweise errichtet. Die Tiefgarage, deren Zufahrt über eine zweispurige Rampe über die Spiekerstraße 9 erfolgt, weist eine Fläche von ca. 1.900 m² auf und verfügt über 79 PKW- Stellplätze. Die Sanierungsmaßnahmen umfassen Leistungen zur Chlorid- Instandsetzung der aufgehenden Bauteile und der Rissbereiche in der Fahrbahnplatte, kleinteilige Betoninstandsetzung und die Applikation von Oberflächenschutzsystemen. Mit den Bauleistungen beider Lose soll unmittelbar nach Zuschlagserteilung - spätestens jedoch am 01.06.2026 - begonnen werden. Geplantes Bauzeitende (abnahmereife Fertigstellung) ist der 31.05.2027. Weitere Einzelheiten entnehmen Sie bitte den Vergabeunterlagen und dort insbesondere den Leistungsverzeichnissen (P23_043-260216_HWK FFO_Leistungsverzeichnis_Los Beton-Instandsetzung.pdf. und P23_043-260216_HWK FFO_Leistungsverzeichnis_Los Verkehrsführung.pdf) und den dazugehörigen Anlagen.

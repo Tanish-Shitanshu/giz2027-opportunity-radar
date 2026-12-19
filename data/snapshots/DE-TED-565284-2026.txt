@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 565284-2026
+Notice type: cn-standard
+Publication date: 2026-08-14+02:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Neubau und Erweiterung der FGTS am Schulstandort St.Wendel/Niederkirchen-Ausführung von Erd-,Mauer-und Betonarbeiten nach VOB-
+Notice title [ENG]: Germany – Concrete work – Neubau und Erweiterung der FGTS am Schulstandort St.Wendel/Niederkirchen-Ausführung von Erd-,Mauer-und Betonarbeiten nach VOB-
+Procedure title [DEU]: Neubau und Erweiterung der FGTS am Schulstandort St.Wendel/Niederkirchen-Ausführung von Erd-,Mauer-und Betonarbeiten nach VOB-
+Buyer [DEU]: Kreisstadt St. Wendel - Amt 75 Hochbau und Gebäudemanagement -
+CPV: 45262300
+Place of performance (NUTS): DEC06
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-22+02:00
+Procedure identifier: b0adb7bd-d071-4f4d-b0cc-888a1644603f
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung von Erd-,Mauer-und Betonarbeiten nach VOB
+Lot title [DEU]: Neubau und Erweiterung der FGTS am Schulstandort St.Wendel/Niederkirchen-Ausführung von Erd-,Mauer-und Betonarbeiten nach VOB-
+
+Lot description [DEU]:
+siehe Leistungsverzeichnis

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 42154-2026
+Notice type: cn-standard
+Publication date: 2026-01-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 312-1 Baumeisterarbeiten
+Notice title [ENG]: Germany – Construction work – 312-1 Baumeisterarbeiten
+Procedure title [DEU]: 312-1 Baumeisterarbeiten
+Buyer [DEU]: Stadt Geretsried
+CPV: 45000000, 45214220, 45100000, 45320000, 44160000, 45260000
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-23+01:00
+Procedure identifier: fe42db56-ae49-4ed0-90ca-31045a477377
+Official language: DEU
+
+Procedure description [DEU]:
+ASMS Erweiterung der Mittelschule GeretsriedBaumeisterarbeitenUmfang:Boden Baugrube lösen ca. 1.025 m3,Boden einbauen verdichten ca. 2.555 m3,Frostschutzschicht einbauen verdichten ca. 560 m3, Fassadengerüst ca. 4.250 m2,Mauerwerk Brüstung ca. 300 m2,Mauerwerk Schachtwand ca. 120 m2, Mauerwerk Innenwand ca. 220 m2, Perimeterdämmung Bodenplatte XPS ca. 1.720 m2, Kellerlichtschacht Betonfertigteil 10 Stück,Ortbeton Streifenfundament Stahlbeton ca. 43 m3,Ortbeton Bodenplatte ca. 890 m3, Ortbeton Wände ca. 530 m3,Ortbeton Wände Sichtbeton ca. 890 m3,Ortbeton Attika ca. 120 m3, Ortbeton Deckenplatte ca. 1.890 m3 Ortbeton Unterzug/Balken/Sturz ca. 150 m3, Ortbeton Kragplatte Balkone/Vordächer Sichtbeton ca. 255 m3 Treppenlauf Betonfertigteil 18 Stück, Kerndämmung Mineralwolle ca. 610 m2 Betonstabstahl ca. 440 t Betonstahlmatte ca. 295 t Bewehrungs-Rückbiegeelement ca. 370 m, Anschlusskorb wärmegedämmt ca. 480 m,Fugenblech Arbeitsfuge ca. 265 m, Ankerschiene Stahl ca. 645 m Abfangung Träger HEA ca. 4,25 t Abbruch Fundamente/Wände/Decken ca. 28 m3Abdichtung Wand ca. 990 m2Perimeterdämmung XPS ca. 530 m2Putzglattstrich Fenstereinbau ca. 760 m Kanalrohr PP ca. 120 m
+Lot title [DEU]: 312-1 Baumeisterarbeiten
+
+Lot description [DEU]:
+Erweiterungsbau der Adalbert-Stifter-Mittelschule GeretsriedBaumeisterarbeitenUmfang:Boden Baugrube lösen ca. 1.025 m3,Boden einbauen verdichten ca. 2.555 m3,Frostschutzschicht einbauen verdichten ca. 560 m3, Fassadengerüst ca. 4.250 m2,Mauerwerk Brüstung ca. 300 m2,Mauerwerk Schachtwand ca. 120 m2, Mauerwerk Innenwand ca. 220 m2, Perimeterdämmung Bodenplatte XPS ca. 1.720 m2, Kellerlichtschacht Betonfertigteil 10 Stück,Ortbeton Streifenfundament Stahlbeton ca. 43 m3,Ortbeton Bodenplatte ca. 890 m3, Ortbeton Wände ca. 530 m3,Ortbeton Wände Sichtbeton ca. 890 m3,Ortbeton Attika ca. 120 m3, Ortbeton Deckenplatte ca. 1.890 m3 Ortbeton Unterzug/Balken/Sturz ca. 150 m3, Ortbeton Kragplatte Balkone/Vordächer Sichtbeton ca. 255 m3 Treppenlauf Betonfertigteil 18 Stück, Kerndämmung Mineralwolle ca. 610 m2 Betonstabstahl ca. 440 t Betonstahlmatte ca. 295 t Bewehrungs-Rückbiegeelement ca. 370 m, Anschlusskorb wärmegedämmt ca. 480 m,Fugenblech Arbeitsfuge ca. 265 m, Ankerschiene Stahl ca. 645 m Abfangung Träger HEA ca. 4,25 t Abbruch Fundamente/Wände/Decken ca. 28 m3Abdichtung Wand ca. 990 m2Perimeterdämmung XPS ca. 530 m2Putzglattstrich Fenstereinbau ca. 760 m Kanalrohr PP ca. 120 m

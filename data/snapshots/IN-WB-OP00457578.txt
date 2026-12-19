@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00457578
+Notice type: Contract Award
+Notice date: 18-Jul-2026
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: IN-R&B, J&K, PIU-1-465698-CW-RFB
+Bid description: Construction of 1x25.0m Plate Girder Steel Bridge with Approaches at Wahidina (Balance portion).
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P154990-Jhelum and Tawi Flood Recovery Project
+Loan/Credit/TF Info:IDA-56950
+Bid/Contract Reference No:IN-R&B, J&K, PIU-1-465698-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:CONSTRUCTION OF 1X25m plate girder steel bridge with approaches at Wahidina (balance portion)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/03/08
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+KHANDAY INFRASTRUCTURE PRIVATE LIMITED (458975)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 26701851.00
+Signed Contract price
+INR 26701851.00
+[REDACTED]

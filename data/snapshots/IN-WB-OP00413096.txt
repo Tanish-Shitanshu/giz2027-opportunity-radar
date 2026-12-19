@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00413096
+Notice type: Invitation for Bids
+Notice date: 13-Jan-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-PUNJAB WRD-517525-CW-RFB
+Bid description: Rehabilitation, Improvement, and Basic Facilities at Maili Dam, District Hoshiarpur, Punjab under Dam Rehabilitation and Improvement Project (DRIP).
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-01-19T00:00:00Z
+Contact organization: Punjab Water Resources Division
+
+Notice text:
+Maili Dam Last date and time for receipt of bids.

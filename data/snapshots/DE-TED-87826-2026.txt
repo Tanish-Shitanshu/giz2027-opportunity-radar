@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 87826-2026
+Notice type: can-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Ausbau Klärwerk Rosental Los B06 - Bauarbeiten / Ausbau
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Ausbau Klärwerk Rosental Los B06 - Bauarbeiten / Ausbau
+Procedure title [DEU]: Ausbau Klärwerk Rosental Los B06 - Bauarbeiten / Ausbau
+Buyer [DEU]: Kommunale Wasserwerke Leipzig GmbH
+Winner [DEU]: LEONHARD WEISS GmbH & Co. KG
+CPV: 45252100, 45252000, 45200000
+Place of performance (NUTS): DED52
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 25d7182d-28b4-4b53-8f61-6c9a8848e146
+Official language: DEU
+
+Procedure description [DEU]:
+Ausbau Klärwerk Rosental Los B06 - Bauarbeiten / Ausbau
+Lot title [DEU]: Ausbau Klärwerk Rosental Los B06 - Bauarbeiten / Ausbau
+
+Lot description [DEU]:
+Im Rahmen der Vergabeeinheit sind durch den AN im Wesentlichen die erforderlichen baulichen Leistungen für die Erstellung der Biologie E, der Verdichterstation 3, der Zentralen Dosierstation, des Mischwasserstaukanals, des Ablaufschachtes, des Separationsschachtes, der Medienbrücke, des Anbaus an das Zwischenhebewerk/Verteilerbauwerk sowie für die Umbauarbeiten diverser Bestandsschächte zu erbringen. Des Weiteren sind die Großrohrleitungen Kleinrohrleitungen zu den neu zu erstellenden Anlagenteilen in verbauten Rohrgräben einzubringen. Mit dem Abschluss der Arbeiten sind die Verkehrsflächen herzustellen. Der Leistungsumfang des AN konzentriert sich im Wesentlichen auf die Baufelder der genannten Bereiche. Die Fäll- und Rodungsarbeiten im gesamten Baufeld, die Baufeldfreilegung im Bereich der neu zu erstellenden Verdichterstation 3 sowie die Erstellung der Baugrube für die Biologie E ist in den vorgezogenen Maßnahmen bereits erfolgt. Die Maßnahme umfasst insbesondere Leistungen des: -Beton- und Stahlbetonbaus, mit ca. 20.000 m³ herzustellenden Ortbetons. -Bodenersatzes, mit ca. 10.000 m³ auszutauschenden Bodenvolumens. -Der Herstellung von Treppen, Stahlrohr- und Sicherheitsgeländer, sowie Stahl- und GFK-Gitterrosten. -Lasten- und Serviceaufzüge sowie Krananlagen.

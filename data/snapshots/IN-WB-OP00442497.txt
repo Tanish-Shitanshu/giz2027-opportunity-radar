@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00442497
+Notice type: Contract Award
+Notice date: 02-May-2026
+Country: India
+Project: P174593 - Assam Integrated River Basin Management Program
+Bid reference: FREMAA_CW8_ANNEX BUILDING
+Bid description: Construction of Annex Building of Assam Water Centre under Assam Integrated River Basin Management Program (AIRBMP) Project
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P174593-Assam Integrated River Basin Management Program
+Loan/Credit/TF Info:IBRD-94870
+Bid/Contract Reference No:FREMAA_CW8_ANNEX BUILDING
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of Annex Building under AIRBMP Adjacent to New ASDMA Headquarters
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/23
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+GAUTAM CONSTRUCTION COMPANY LIMITED (1054078)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 959921903.65
+Signed Contract price
+INR 959921903.65

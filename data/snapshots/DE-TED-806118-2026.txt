@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 806118-2026
+Notice type: cn-standard
+Publication date: 2026-11-19+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Universität Stuttgart; Abwärmenutzung Höchstleistungsrechenzentrum (HLRS) III und HLRS Bestand Versorgungskanal West, Tief- und Rohbauarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Universität Stuttgart; Abwärmenutzung Höchstleistungsrechenzentrum (HLRS) III und HLRS Bestand Versorgungskanal West, Tief- und Rohbauarbeiten
+Procedure title [DEU]: Universität Stuttgart; Abwärmenutzung Höchstleistungsrechenzentrum (HLRS) III und HLRS Bestand Versorgungskanal West, Tief- und Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45200000, 44115100
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 5030040.07 EUR
+Estimated value: 5030040.07 EUR
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: 917e867d-78cd-48de-99a6-71790c365f31
+Official language: DEU
+
+Procedure description [DEU]:
+Versorgungskanal West, Tief- und Rohbauarbeiten
+Lot title [DEU]: Versorgungskanal West, Tief- und Rohbauarbeiten
+
+Lot description [DEU]:
+Auf dem Campus der Universität Stuttgart baut das Land Baden-Württemberg, vertreten durch das Universitätsbauamt Stuttgart und Hohenheim, aktuell einen Neubau für das Höchstleistungsrechenzentrum sowie eine Abwärmezentrale. Für die Versorgung des neuen Rechenzentrums mit Strom und zur Nutzung der Abwärme ist der Bau eines unterirdischen begehbaren Versorgungskanals in mehreren Abschnitten erforderlich. Bestandteil dieser Ausschreibung ist der Bau des vierten und letzten Abschnitts, der sogenannte Abschnitt "West". Dieser Abschnitt umfasst eine Länge von 300 m (lichte Breite 2,40 m, lichte Höhe 2,30 m). Die erforderliche Baugrube wird hauptsächlich mittels Trägerbohlverbau und nur in geringem Umfang geböscht hergestellt. Für die Baufeldfreimachung sind Ver- und Entsorgungsleitungen umzuverlegen. Die Leistungen des AN umfassen die kompletten Tief- und Straßenbauarbeiten, Rohrlege- und Kanalisationsarbeiten, Erdarbeiten, Spezialtiefbauarbeiten, Stahlbetonarbeiten und Abdichtungsarbeiten. Massen: • Oberbodenabtrag ca. 3.800 m² • Baustellenverkehrsflächen herstellen ca. 3.400 m² • Provisorische Fahrbahnverlegung Asphalt ca. 1.400 m² • Baugrubenaushub Versorgungskanal ca. 9.200 m³ • Grabenaushub Ver- und Entsorgungsleitungen ca. 1.100 m³ • Bodenaufbereitung und Wiedereinbau ca. 2.500 m³ • Lieferung und Einbau Fremdmaterial ca. 3.500 m³ • Entsorgung Boden ca. 7.800 m³ • Trägerbohlwand ca. 2.700 m² (Bohrtiefe max. ca. 11 m, Bohrlänge ca. 1.750 m, Durchmesser 750mm, Stahlträger, Ausfachung aus Holzbohlen, Dicke 12 cm, tlw. Spritzbeton) • Stahlbetonarbeiten ca. 1.300 m³ Ortbeton (R-Beton), ca. 250 to Baustahl • Frischbetonverbundsystem ca. 3.100 m² • Ring- und Fundamenterder ca. 1.900 m • Sicherheitsdrainage mit Filterkies ca. 180 m • Mischwasserkanal Stahlbeton DN 500 ca. 110 m, Schächte ca. 6 St • Trinkwasserversorgungsleitung DN 100 PE ca. 65 m • Wiederherstellung Verkehrsflächen Asphalt ca. 1.000 m² • Wiederherstellung Verkehrsflächen Pflaster ca. 400 m²

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 621749-2026
+Notice type: cn-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – 2. BA Erweiterung Kläranlage Friedersdorf - Los 1 Bautechnik
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – 2. BA Erweiterung Kläranlage Friedersdorf - Los 1 Bautechnik
+Procedure title [DEU]: 2. BA Erweiterung Kläranlage Friedersdorf - Los 1 Bautechnik
+Buyer [DEU]: Märkischer Abwasser- und Wasserzweckverband (MAWV)
+CPV: 45200000, 45252100, 45252140, 45232420, 45232421, 45252122, 45252127
+Place of performance (NUTS): DE406
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-16+02:00
+Procedure identifier: 2a49e070-18e5-4ab1-8073-f436539fef0a
+Official language: DEU
+
+Procedure description [DEU]:
+Der Vorhabensträger (AG) ist der Märkische Abwasser- und Wasserzweckverband (MAWV). Der Verband sichert die Abwasserver- und entsorgung von 20 Gemeinden südöstlich von Berlin. Das Gebiet teilt sich in ein nördliches und ein südliches Verbandsgebiet. Die Kläranlagen Friedersdorf (nördliches Teilgebiet) und Alt-Schadow (südliches Teilgebiet) des MAWV werden von der Dahme-Nuthe Wasser-, Abwasserbetriebsgesellschaft mbH (DNWAB) betrieben und gewartet. Im Rahmen des hier vorliegenden Projektes wird die Kläranlage Friedersdorf um eine Schlammbehandlung sowie ein Maschinenhaus erweitert. Die Ausbaustufe 2.000 EW bleibt bestehen. Hauptmaßnahmen des Projektes sind: - Neubau Zulaufstrecke mit Messschacht, Druckunterbrecherschacht, Ablaufschacht, Pumpwerk - Neubau Maschinenhaus mit Rechenraum, Technikraum, EMSR-Raum, Betriebsraum, Sanitärraum und vorgelagerter Containerfläche - Neubau Schlammbehandlung mit Eindicker, Zentratspeicher, Pumpwerk - Neubau Fällmittelstation mit Tanktasse - Rückbau Fertigteilgarage In der vorliegenden Ausschreibung wird das LOS 1- BE, Straßen-/ Leitungs-/ Ingenieur-/ Ausbaugewerke ausgeschrieben. Weitere Details entnehmen Sie bitte der Ausschreibung beigefügten Baubeschreibung.
+Lot title [DEU]: 2. BA Erweiterung Kläranlage Friedersdorf - Los 1 Bautechnik
+
+Lot description [DEU]:
+- Baustraße 3.000 m2 - Schalung 2.000 m2 - Schalung Polygonal 700 m2 - Ortbeton 1.400 m3 - Erdaushub 4.300 m3 - Schlosserarbeiten 6.000 kg - Verkehrsflächen Asphalt/Beton 1.600 m2 - Rohrleitungen Wasser/Kabel erdverlegt 750 m - Armaturen 22 St - Pumpwerke komplett (GFK-Schacht inkl. Pumpen Rohrleitungen etc.) 2 St - Grundwasserabsenkung geschlossen in Brunnengesamtmeter 20 m - Verbau 800 m2

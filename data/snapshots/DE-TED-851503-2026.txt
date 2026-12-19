@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851503-2026
+Notice type: cn-standard
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau eines Bauhofs der Stadtwerke Grünstadt - Los 10 - Garten- und Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Construction work – Neubau eines Bauhofs der Stadtwerke Grünstadt - Los 10 - Garten- und Landschaftsbauarbeiten
+Procedure title [DEU]: Neubau eines Bauhofs der Stadtwerke Grünstadt - Los 10 - Garten- und Landschaftsbauarbeiten
+Buyer [DEU]: Entsorgungs- und Servicebetrieb Grünstadt AöR
+CPV: 45000000, 45112712
+Place of performance (NUTS): DEB3C
+Procedure type: open
+Contract nature: works
+Total value: 1783787 EUR
+Estimated value: 1783787 EUR
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 64e5b69a-8473-40ae-b595-ed11ea5ad017
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Bauhofs der Stadtwerke Grünstadt
+Lot title [DEU]: Neubau eines Bauhofs der Stadtwerke Grünstadt - Los 10 - Garten- und Landschaftsbauarbeiten
+
+Lot description [DEU]:
+Los 10 - Garten- und Landschaftsbauarbeiten Oberfläche: - ca. 3110 m³ Erdaushub - ca. 1970 m³ Frostschutzschicht einbauen - ca. 3660 m² Asphalttrag-, Asphaltbinder und Asphaltdeckschicht einbauen - ca. 220 m² Pflaster in Parkflächen einbauen - ca. 340 m Hochbordsteine versetzen - ca. 90 m Hohlbordrinne - 1 St. Waschplatz herstellen (ca. 27 m³ Stahlbeton) - ca. 24 m³ Stahlbeton einbauen für verschiedene Fundamente - ca. 200 m Kastenrinne DN 150 einbauen - ca. 340 m Doppelstabmattenzaun stellen Kanalisation: - ca. 550 m³ Erdaushub - ca. 90 m PVC-U DN 200 Schmutzwasserkanal verlegen - ca. 230 m PVC-U DN 300 Regenwasserkanal verlegen - ca. 10 Stahlbetonschächte DN 1000 einbauen

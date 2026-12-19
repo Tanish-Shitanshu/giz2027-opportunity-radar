@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 753164-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – V19a Schlosserarbeiten, Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Notice title [ENG]: Germany – Metalworking – V19a Schlosserarbeiten, Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Procedure title [DEU]: V19a Schlosserarbeiten, Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Buyer [DEU]: Kommunale Energieverwertung Schwaben gKU
+CPV: 45262670, 45223100, 45223210
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-30+01:00
+Procedure identifier: a89a5218-4533-4d8c-b687-a963183cdcaa
+Official language: DEU
+
+Procedure description [DEU]:
+Das geplante Gebäude besteht aus Hallen für die Klärschlamm-Upcycling-Anlage und einem Verwaltungsgebäude. Die Halle ist ein L-förmiger Baukörper mit einer Gesamtlänge ca. 60 m und einer Breite von ca, 40 m. Die Halle ist Erdgeschossig. Der nördliche Hallenteil, in dem die Anlieferung untergebracht ist, ist teilweise unterkellert. Die Halle wird in Stahlbeton-Skelettbauweise mit Dachtragwerk aus Holzbindern mit Sandwichpaneel ausgeführt. Die gesamte Bruttogrundfläche der Halle beträgt 1.642 m². Im Südwesten der Halle befindet sich das Verwaltungsgebäude, das durch eine Brandwand abgetrennt erstellt wird. Das Verwaltungsgebäude besteht aus einem Erdgeschoss und einem Obergeschoss. Es hat eine Länge von ca. 15 m und eine Breite von ca. 9,9 m. Das gesamte Gebäude wird in massiver Bauart aus Stahlbeton errichtet. Das Dach wird als Flachdach mit Attika und Bitumenabdichtung erstellt. Das Verwaltungsgebäude besteht aus einer Nutzungseinheit. Die Bruttogrundfläche des Verwaltungsgebäudes beträgt ca. 151 m², Höhe 7,00m. Das Leistungsverzeichnis sowie der Ausführungsterminplan werden ergänzend in Bezug genommen.
+Lot title [DEU]: V19a Schlosserarbeiten, Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+
+Lot description [DEU]:
+Schlosserarbeiten Produktion (Schwerpunkte): - Baustelleneinrichtung - Stahltreppen - Geländer - Stahlkonstruktion Stahlbühne - Stahlkonstruktion Rückkühler - Technische Bearbeitung Terminvorgaben: Schlosserarbeiten Halle: Beginn: 11.01.2027; Fertigstellung: 12.02.2027. Schlosserarbeiten Aufgabebunker nach Anlagenmontage: Beginn: 22.03.27; Fertigstellung: 20.04.27. Im Übrigen werden die Vergabe- und Vertragsunterlagen in Bezug genommen.

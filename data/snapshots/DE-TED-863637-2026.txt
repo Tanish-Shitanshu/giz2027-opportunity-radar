@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 863637-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Bau von Polizeirevieren – Rohbauarbeiten
+Notice title [ENG]: Germany – Police station construction work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+CPV: 45216111, 45223220
+Place of performance (NUTS): DEG01
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: ca75cb7c-efd6-4974-a423-7b93abf4fc01
+Official language: DEU
+
+Procedure description [DEU]:
+TLKA - ZTVB - Errichtung der Zentralstelle für Trocknung und Verwahrung von Betäubungsmittelreservaten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Leistungsumfang / Grobmengen: 1 St Hauptverteiler 1 St Zählerschrank 2 St Baustromverteiler Baubeleuchtung 1.400 m Kabel unterschiedlicher Querschnitte 1 St Zählerstandrohr 1 St Bauwasserverteiler 80 m Bauwasserleitung DN 32 / DN 25 1 St Anschluss Sanitärcontainer 20 m HT-Rohr Schmutzwasser Sanitärcontainer 700 m2 Wetterschutzwände 5 St Bautüren 954 m3 Boden lösen, Transport zum Zwischenlager, verwerten 1 St BE Rammgerät 9 t Stahlspundbohlen 120 m2 Stahlspundbohle Doppelbohle einbringen 854 m2 40 cm Schottertragschicht 235 St Rüttelstopverdichtungen t = max 3,50 m 3.750 m3 Zugabematerial (Kies Splitt) 734 m2 Bodenplatte C25/30 WU D 35 cm 155 m3 Ortbeton Außenwand C25/30 D 20 cm 192 m3 Ortbeton Innenwand C25/30 D 173 m3 Ortbeton Decken C25/30 D25 cm 25 m Ringbalken C25/30 30/30 cm 82 m Unter-/Überzug C25/30 D 20 cm 15 m3 Attika C25/C30 D 20 cm 3 St Fertigteiltreppenläufe 70,5 t Betonstabstahl B500A 24 t Betonstahlmatten B500A 82 St Aussparungen für Leitungsführung 1,5-4,4 m 58 St Wandaussparungen 310 m Ringerder30x 3,5 V4A 550 m Erdungsleitung Rd 10V4A 500 St Klemm-/Schraub-/Schweißverbinden 108 m2 Abdichtung Außenwand PMBC D 4mm 2-schichtig Spachtelverf 108 m2 Perimeterdämmung PS-Hartschaum 250 m2 Mauerwerk Außenwand KS-R P SFK20 RDK2,0 D 30cm Dünnbettm. Weitere Nachweise: Nachweise B-II-Baustelle (Überwachungsklasse 2 nach DIN 1045-3) mit Eigenüberwachung, Fremdüberwachung, Qualifikation von Personal und Prüfstelle

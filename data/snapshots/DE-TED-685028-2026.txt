@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 685028-2026
+Notice type: cn-standard
+Publication date: 2026-10-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A38_Strecken- und Ingenieurbau
+Notice title [ENG]: Germany – Construction work – A38_Strecken- und Ingenieurbau
+Procedure title [DEU]: A38_Strecken- und Ingenieurbau
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Ost
+CPV: 45000000, 45233110, 45110000
+Place of performance (NUTS): DEE0B
+Procedure type: open
+Contract nature: works
+Total value: 29969083 EUR
+Estimated value: 29969083 EUR
+Tender deadline: 2026-11-05+01:00
+Procedure identifier: 0d877519-470e-47b3-84da-334776773ec7
+Official language: DEU
+
+Procedure description [DEU]:
+Fahrbahnerneuerung A38 RF Göttingen Betr.- km 158+727 bis 168+275; inkl. 8 Überführungsbauwerke, 7 A-Bauwerke, davon ein überschüttetes Bauwerk. Die Erneuerung der Fahrbahn erfolgt grundhaft in Betonbauweise.
+Lot title [DEU]: A38_Strecken- und Ingenieurbau
+
+Lot description [DEU]:
+Fahrbahnerneuerung auf der A38 der Richtungsfahrbahn (RF) Göttingen (Gö): Streckenbereich von Betr.- km 158+727 bis 168+275 ein. Innerhalb der Baustrecke befinden sich die Anschlussstellen (AS) Merseburg Nord und Merseburg Süd, welche abwechselnd unter Verkehr gehalten werden. Zwischen den beiden AS liegt die PWC-Anlage Geiseltal. Innerhalb der Baustrecke befinden sich acht Überführungsbauwerke (Ü-Bauwerk), sieben Bauwerke im Zuge der Bundesautobahn (A-Bauwerk), davon ein überschüttetes Bauwerk. Die Erneuerung der Fahrbahn erfolgt grundhaft in Betonbauweise. Die Bauwerksvorfelder werden in Asphaltbauweise erneuert. An der AS Merseburg Süd werden die Rampen erneuert. An den A-Bauwerken werden Erneuerungsmaßnahmen und an den Ü-Bauwerken Instandsetzungsarbeiten durchgeführt. Außerdem befinden sich drei Verkehrszeichenkragarme im Baufeld, wovon zwei Rückzubauen und gegen Bodenbeschilderung auszutauschen sind. Rückbau vorhandener Betonoberbau 107.000 m² Rückbau vorhandener Asphaltoberbau 15.530 m² Rückbau Deck- und Schutzschicht einschl. Abdichtung auf Bauwerken 1.450 m² Rückbau Asphaltdeck- und binderschicht für Deckenerneuerung 4.850 m² Rückbau Fahrzeugrückhaltesysteme 11.985 m Rückbau Großbeschilderung - Kragarm 2 St Rückbau Großbeschilderung - Seitenaufsteller 6 St Fahrbahnerneuerung aus Beton auf ATSuB und Frostschutzschicht 105.000 m² Asphaltoberbau mit Gussasphaltdeckschicht 4.750 m² Erneuerung Fahrbahnbelag Asphalt einschl. Abdichtung auf Bauwerken 1.450 m² Erneuerung Asphaltdeck- und Binderschicht 4.850 m² Qualifizierte Bodenverbesserung mit hydraulischen Bindemitteln herstellen 143.700 m² Bordrinnen aus monolithischem Ortbeton herstellen 3.600 m Rückbau von Notrufsäulenstandorten 6 Stück Verkehrsfreigabemarkierung 4.220 m Dauermarkierung 17.600 m Neubau Großbeschilderung als Seitenaufsteller 24 St. Sanierungsarbeiten an Brückenbauwerken 12 Stück

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 630971-2026
+Notice type: cn-standard
+Publication date: 2026-09-14+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Stadthaus Paderborn, Sanierung BT A-C; Roh- und Tiefbauarbeiten an Bestandsgebäuden (PIZ)
+Notice title [ENG]: Germany – Structural shell work – Stadthaus Paderborn, Sanierung BT A-C; Roh- und Tiefbauarbeiten an Bestandsgebäuden (PIZ)
+Procedure title [DEU]: Stadthaus Paderborn, Sanierung BT A-C; Roh- und Tiefbauarbeiten an Bestandsgebäuden (PIZ)
+Buyer [DEU]: Stadt Paderborn
+CPV: 45223220, 45262311, 45110000
+Place of performance (NUTS): DEA47
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: 9527ed01-a88d-4f87-bab1-62dc21a462e6
+Official language: DEU
+
+Procedure description [DEU]:
+Im Rahmen der Sanierung des Stadthauses Paderborn sind Abbruch-, Erd-, Abdichtungs- und Rohbauarbeiten im Bereich des Plateaus, der Freitreppen- und Rampenanlage sowie des Paderinformationszentrums (PiZ) auszuführen. Der Leistungsumfang umfasst insbesondere den Abbruch und Rückbau bestehender Beton-, Stahlbeton-, Mauerwerks- und Belagsflächen einschließlich fachgerechter Entsorgung, Erdarbeiten mit Aushub, Abfuhr und Wiederverfüllung, Abdichtungsarbeiten an erdberührten Bauteilen sowie die Herstellung von Stahlbetonbauteilen, Bodenplatten, Unterfangungen, Freitreppen, Rampen- und Anschlussbereichen. Die Arbeiten erfolgen in innerstädtischer Lage bei stark eingeschränkten Baustelleneinrichtungs-, Lager- und Transportmöglichkeiten. Die Leistungen sind unter laufendem Baustellenbetrieb und in Abstimmung mit weiteren am Bau beteiligten Gewerken auszuführen. Besondere Anforderungen bestehen hinsichtlich Baustellenlogistik sowie Lärm-, Staub- und Erschütterungsschutz.
+Lot title [DEU]: Stadthaus Paderborn, Sanierung BT A-C; Roh- und Tiefbauarbeiten an Bestandsgebäuden (PIZ)
+
+Lot description [DEU]:
+Im Rahmen der Sanierung des Stadthauses Paderborn sind Abbruch-, Erd-, Abdichtungs- und Rohbauarbeiten im Bereich des Plateaus, der Freitreppen- und Rampenanlage sowie des Paderinformationszentrums (PiZ) auszuführen. Der Leistungsumfang umfasst insbesondere den Abbruch und Rückbau bestehender Beton-, Stahlbeton-, Mauerwerks- und Belagsflächen einschließlich fachgerechter Entsorgung, Erdarbeiten mit Aushub, Abfuhr und Wiederverfüllung, Abdichtungsarbeiten an erdberührten Bauteilen sowie die Herstellung von Stahlbetonbauteilen, Bodenplatten, Unterfangungen, Freitreppen, Rampen- und Anschlussbereichen. Die Arbeiten erfolgen in innerstädtischer Lage bei stark eingeschränkten Baustelleneinrichtungs-, Lager- und Transportmöglichkeiten. Die Leistungen sind unter laufendem Baustellenbetrieb und in Abstimmung mit weiteren am Bau beteiligten Gewerken auszuführen. Besondere Anforderungen bestehen hinsichtlich Baustellenlogistik sowie Lärm-, Staub- und Erschütterungsschutz. Die vollständige Leistungsbeschreibung einschließlich Mengen, technischen Anforderungen und Ausführungsbedingungen ist den Vergabeunterlagen zu entnehmen. Mengengerüst: ca. 190 m³ Abbruch von Beton- und Stahlbetonbauteilen ca. 47 m² Rückbau von Natursteinplatten ca. 30 t Bau- und Abbruchabfälle/Bodenmaterial zur Entsorgung ca. 60 m² Bauwerksabdichtung ca. 130 m² Reinigung vorhandener Natursteinflächen ca. 550 m³ Bodenlieferung und profilgerechter Einbau ca. 165 m³ Frostschutzschicht ca. 150 m² Planum ca. 130 m² Sauberkeitsschicht und ca. 130 m² Perimeterdämmung ca. 32,5 m³ Stahlbeton für die Bodenplatte des PiZ ca. 1,1 t Betonstahl ca. 140 m³ unbewehrter Ortbeton für abschnittsweise Unterfangungen der Freitreppenanlage ca. 10 m² Schalungsarbeiten zzgl. weiterer Schalungs- und Betonarbeiten ca. 6,5 m Winkelstützelemente

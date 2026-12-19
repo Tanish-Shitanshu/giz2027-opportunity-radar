@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 6894-2026
+Notice type: can-standard
+Publication date: 2026-01-07+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neugestaltung der Rheinallee in Boppard
+Notice title [ENG]: Germany – Construction work – Neugestaltung der Rheinallee in Boppard
+Procedure title [DEU]: Neugestaltung der Rheinallee in Boppard
+Buyer [DEU]: Stadt Boppard
+Winner [DEU]: Böwingloh & Helfbernd GmbH
+CPV: 45000000, 45221250
+Place of performance (NUTS): DEB1D
+Procedure type: open
+Contract nature: works
+Total value: 2871463.76 EUR
+Result value: 2871463.76 EUR
+Estimated value: 2472819 EUR
+Procedure identifier: 8366e3ef-ade1-4193-8e1c-ea2b90fbae8b
+Official language: DEU
+
+Procedure description [DEU]:
+Bestandteil dieser Ausschreibung ist die Sanierung der Rheinuferwand in den Sanierungsabschnitten SA 1 bis SA 4, im Vorfeld der Neugestaltung der Rheinuferanlage, im Bereich der Rheinallee in Boppard zwischen der Christengasse im Westen und der Burgstraße im Osten. Sowie die Ertüchtigung der Fußvorlage an der Uferböschung im Bereich der Georg-Francke-Anlagen.
+Lot title [DEU]: Los 02 - Spezialtiefbauarbeiten BA 1
+
+Lot description [DEU]:
+Los 02 - Spezialtiefbauarbeiten (Sanierung Kaimauer Ost) - Arbeitsebene herstellen - ca. 960 m² - Standgerüst herstellen - ca. 1.160 m² - Mauerabdeckplatten abnehmen, wiederherstellen - ca. 400 m - Mauerwerk aufnehmen - ca. 400 m³ - Niederdruckhohlrauminjektion - ca. 970 m² - Herstellung Pfahl / Rückverankerung, L4-5 m - 806 St - Mauerwerk herstellen - ca. 195 m³ - Drainagebohrungen herstellen - ca. 180 St - Verfugung Trockenspritzverfahren - ca. 1.100 m² - Kopfbalken Stahlbeton herstellen - ca. 315 m - Blockstufen setzen - ca. 95 m - Steinsatz / Fußsicherung herstellen - ca. 250 m² - Steinwurf Böschungssicherung herstellen - ca. 800 m² - StB-Fundamente herstellen - ca. 100 m³ - Neubau Ufermauer - StB-Wand - ca. 145 m³

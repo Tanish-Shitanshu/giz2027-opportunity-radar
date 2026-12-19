@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 5455-2026
+Notice type: can-standard
+Publication date: 2026-01-06+01:00
+Notice title [DEU]: Deutschland – Sanitäre Anlagen – Denksteinweg 17 - Sanitär
+Notice title [ENG]: Germany – Sanitary works – Denksteinweg 17 - Sanitär
+Procedure title [DEU]: Denksteinweg 17 - Sanitär
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: Horst Poburski Wasser- und Abwasser-Technik GmbH
+CPV: 45232460
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 125962 EUR
+Result value: 125962 EUR
+Estimated value: 6640000 EUR
+Procedure identifier: efb83102-c55c-4b56-acad-ffaab5105dcd
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Trapezblechdach (Halle) und Verblendmauerwerksfassade ausgeführt. Das Hauptdach wird als Warmdach (EPS Dämmung mit 2 lagig Bitumenbahn) mit Gefälle ausgeführt und mit einem Gründach mit PV-Moduln belegt. Das Technikdach und die Dachterrasse sind ebenfalls mit einem Warmdach hier mit einer Gefälldämmung ausgeführt. --------------- Hier: Sanitär --------------- KG 411 Schmutzwasserleitungen KG 412 Trinkwasserleitungen KG 412 Wärmedämmung KG 412 Sanitärobjekte KG 419 Sonstiges
+Lot title [DEU]: Denksteinweg 17 - Sanitär
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Trapezblechdach (Halle) und Verblendmauerwerksfassade ausgeführt. Das Hauptdach wird als Warmdach (EPS Dämmung mit 2 lagig Bitumenbahn) mit Gefälle ausgeführt und mit einem Gründach mit PV-Moduln belegt. Das Technikdach und die Dachterrasse sind ebenfalls mit einem Warmdach hier mit einer Gefälldämmung ausgeführt. --------------- Hier: Sanitär --------------- KG 411 Schmutzwasserleitungen KG 412 Trinkwasserleitungen KG 412 Wärmedämmung KG 412 Sanitärobjekte KG 419 Sonstiges

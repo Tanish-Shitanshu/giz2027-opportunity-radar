@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 694509-2026
+Notice type: cn-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Bau von Deichen – HWSB Elbdeich rechts MD-Cracau km 40,4 - 42,1 1.BA von 42,1 - 41,2 Kampfmittelerkundung, Erd-, Tief-, Ingenieur-, Straßen- und Spezialbau
+Notice title [ENG]: Germany – Dyke construction work – HWSB Elbdeich rechts MD-Cracau km 40,4 - 42,1 1.BA von 42,1 - 41,2 Kampfmittelerkundung, Erd-, Tief-, Ingenieur-, Straßen- und Spezialbau
+Procedure title [DEU]: HWSB Elbdeich rechts MD-Cracau km 40,4 - 42,1 1.BA von 42,1 - 41,2 Kampfmittelerkundung, Erd-, Tief-, Ingenieur-, Straßen- und Spezialbau
+Buyer [DEU]: Landesbetrieb für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt
+CPV: 45247230
+Place of performance (NUTS): DEE03
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-14+02:00
+Procedure identifier: ce2da6d5-dcb9-40bb-afe3-a8f6fb6fc4f3
+Official language: DEU
+
+Procedure description [DEU]:
+An der Elbe in Magdeburg-Cracau soll der rechtsseitige Deich auf einer Länge von ca. 1.025 m instandgesetzt werden. Der Deichausbau umfasst die Deicherhöhung und das Anlegen eines durchgängigen Kontrollwegs. Hierfür wird entlang der gesamten Länge eine Spundwand in den Deichkörper eingebracht, wobei der Deichkörper abgetragen wird, um Platz für den Kontrollweg zu schaffen. Vor Beginn des Deichausbaus sind u.a. bauvorbereitende und baugleitende Kampfmittelräumung durchzuführen.
+Lot title [DEU]: HWSB Elbdeich rechts MD-Cracau km 40,4 - 42,1 1.BA von 42,1 - 41,2 Kampfmittelerkundung, Erd-, Tief-, Ingenieur-, Straßen- und Spezialbau
+
+Lot description [DEU]:
+An der Elbe in Magdeburg-Cracau soll der rechtsseitige Deich auf einer Länge von ca. 1.025 m instandgesetzt werden. Der Deichausbau umfasst die Deicherhöhung und das Anlegen eines durchgängigen Kontrollwegs. Hierfür wird entlang der gesamten Länge eine Spundwand in den Deichkörper eingebracht, wobei der Deichkörper abgetragen wird, um Platz für den Kontrollweg zu schaffen. Vor Beginn des Deichausbaus sind u.a. bauvorbereitende und baugleitende Kampfmittelräumung durchzuführen. Vorhandene Wegebefestigung aus Asphalt inkl. Unterbau aufnehmen und Entsorgen ca. 2.640 m²; Asphalttrag- und deckschicht je ca. 4.350 m²; Asphalttragdeckschicht ca. 1.250 m²; Stahlspundwand liefern und im Pressverfahren einbringen 12.400 m²; Stahlbeton herstellen 830 m³; Abtrag Altdeich 4.610 m³; baubegleitende Kampfmittelsondierung im gesamten Baufeld inkl. Bergung 15 Wo.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884124-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Militärgebäude und -einrichtungen – Trockenbauarbeiten Teil 1 - Rückprallschutz
+Notice title [ENG]: Germany – Construction work for military buildings and installations – Trockenbauarbeiten Teil 1 - Rückprallschutz
+Procedure title [DEU]: Trockenbauarbeiten Teil 1 - Rückprallschutz
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+Winner [DEU]: Innenausbau Gabriel
+CPV: 45216200
+Place of performance (NUTS): DEG02
+Procedure type: neg-wo-call
+Contract nature: works
+Total value: 629886.71 EUR
+Result value: 629886.71 EUR
+Procedure identifier: 436b1f56-b5bf-4c61-8e83-8070fb5fdffe
+Official language: DEU
+
+Procedure description [DEU]:
+. - ca. 319 m² Verkleidung aus Gummifaserplatten an Unterkonstruktion von Betonwänden D=43 mm, Plattengröße 1000 x 500 mm - ca. 365 m² Verkleidung mit Gummifaserplatten D= 70 mm an Unterkonstruktion von Betonwänden sowie an Flächen von Unterzügen montieren - ca. 78 m² Gummifaserplatten D=43 mm an vorh. Weitspannträgerkonstruktion montieren - ca. 700 m² Herstellung der Unterkonstruktion für die für die Wand- und Deckenbekleidungen aus PE-Leisten
+Lot title [DEU]: Trockenbauarbeiten Teil 1 - Rückprallschutz
+
+Lot description [DEU]:
+. - ca. 319 m² Verkleidung aus Gummifaserplatten an Unterkonstruktion von Betonwänden D=43 mm, Plattengröße 1000 x 500 mm - ca. 365 m² Verkleidung mit Gummifaserplatten D= 70 mm an Unterkonstruktion von Betonwänden sowie an Flächen von Unterzügen montieren - ca. 78 m² Gummifaserplatten D=43 mm an vorh. Weitspannträgerkonstruktion montieren - ca. 700 m² Herstellung der Unterkonstruktion für die für die Wand- und Deckenbekleidungen aus PE-Leisten

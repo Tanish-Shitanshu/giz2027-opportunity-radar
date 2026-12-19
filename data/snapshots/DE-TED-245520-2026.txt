@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 245520-2026
+Notice type: cn-standard
+Publication date: 2026-04-10+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Neubau Kriminalpolizeidirektion und Polizeirevier Calw Dachabdichtungsarbeiten, Klempnerarbeiten; DIN 18338, 18339
+Notice title [ENG]: Germany – Roof insulation work – Neubau Kriminalpolizeidirektion und Polizeirevier Calw Dachabdichtungsarbeiten, Klempnerarbeiten; DIN 18338, 18339
+Procedure title [DEU]: Neubau Kriminalpolizeidirektion und Polizeirevier Calw Dachabdichtungsarbeiten, Klempnerarbeiten; DIN 18338, 18339
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Pforzheim
+CPV: 45261410
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Total value: 1720000 EUR
+Estimated value: 1720000 EUR
+Tender deadline: 2026-05-04+02:00
+Procedure identifier: 1c3676fa-84de-4e44-a5ad-1dee6878ad95
+Official language: DEU
+
+Procedure description [DEU]:
+Dachabdichtungsarbeiten, Klempnerarbeiten; DIN 18338, 18339
+Lot title [DEU]: Dachabdichtungsarbeiten, Klempnerarbeiten; DIN 18338, 18339
+
+Lot description [DEU]:
+Die Leistung umfasst die gesamten Abdichtungsarbeiten der Dachflächen des Neubaus "Kriminalpolizeidirektion und Polizeirevier" in Calw. Die Dachdämmung erfolgt mit Schaumglas in Heißbitumen. Des Weiteren sind folgende Arbeiten Bestandteil der Leistung: Dachaufbauten mit extensiver Begrünung, Dachentwässerungselemente mit Fallleitungen, Oberlichter (inkl. NRWG und Rauchabzug), Blecharbeiten (bsp. Attikaabdeckungen), Seilsicherungssysteme, Dämmung und Außenwandbekleidungen der Technikausführungsbauwerke. Das LV beinhaltet folgende übergeordnete Maßnahmen / Massen: Dachflächen (Holz und Stahlbeton) bituminös abgedichtet, mit Schaumglas gedämmt: ca. 2200m² Dachflächen (Stahlbeton) bituminös abgedichtet, ungedämmt: ca. 1300m² Dachflächen mit extensiver Begrünung: ca. 2300m² Attikaabdeckung HG (Alu, pulverbeschichtet, mehrfach gekantet, 2-teilig, Abwicklungslängen 650mm bis ca. 1450mm): ca. 360lfm Attikaabdeckung NG und Carports (Alu, pulverbeschichtet, mehrfach gekantet, 1-teilig, Abwicklungslängen 500 bis ca. 660mm): ca. 450lfm Fallleitungen DN70 Edelstahl: ca. 130m Fallleitungen DN100 Edelstahl: ca. 320m Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 295846-2026
+Notice type: can-standard
+Publication date: 2026-04-29+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – EMB-Arbeiten - Neubau Anne-Frank-Schule Saarlouis
+Notice title [ENG]: Germany – Construction work – EMB-Arbeiten - Neubau Anne-Frank-Schule Saarlouis
+Procedure title [DEU]: EMB-Arbeiten - Neubau Anne-Frank-Schule Saarlouis
+Buyer [DEU]: Landkreis Saarlouis
+Winner [DEU]: Z-Bau Bauunternehmung GmbH
+CPV: 45000000
+Place of performance (NUTS): DEC04
+Procedure type: open
+Contract nature: works
+Procedure identifier: 43da6298-7ab7-4af7-8873-ec9a1b58bcf3
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Gelände des Landkreises Saarlouis - In den Fliesen soll ein Neubau für die "Förderschule Lernen - Anne-Frank-Schule" entstehen. Bei den ausgeschriebenen Arbeiten handelt es sich um die Erd-, Mauer- und Betonarbeiten für den Neubau.
+Lot title [DEU]: EMB-Arbeiten - Neubau Anne-Frank-Schule Saarlouis
+
+Lot description [DEU]:
+Das Gebäude gliedert sich in 2 längegerichtete Bauteile an einer zentralen Erschließungstreppe und die beidseitig daran angegliederten Bauteile umfassen in ihrer Höhenentwicklung 3 Vollgeschosse. Abmessungen: Längsrichtung ca. 70,5m, Querrichtung ca. 37 m Gründung des Gebäudes erfolgt über Zerrbalken auf bereits erstellten Bohrpfählen Primärtragwerk aus Stahlbeton, überwiegend in Ortbetonbauweise Flachdach Geschoss- und Dachdecken als Stahlbeton-Flachdecken ausgeführt, zum Teil als Spanndecken Außenwände und tragende Innenwände überwiegend als Mauerwerks-Wände Weitere Einzelheiten können dem LV entnommen werden.

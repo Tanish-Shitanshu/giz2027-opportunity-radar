@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884754-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Lüftungsanlage
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Lüftungsanlage
+Procedure title [DEU]: Lüftungsanlage
+Buyer [DEU]: Wissenschaftsstadt Darmstadt, Der Magistrat, Immobilienmanagement Darmstadt
+CPV: 45331000
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-10+01:00
+Procedure identifier: f66b556f-e9d1-41b5-b756-be59d30f3433
+Official language: DEU
+
+Procedure description [DEU]:
+Lüftungsanlagen
+Lot title [DEU]: Lüftungsanlage
+
+Lot description [DEU]:
+Lüftungsanlagen

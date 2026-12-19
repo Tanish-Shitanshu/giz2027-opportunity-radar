@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 759596-2026
+Notice type: can-standard
+Publication date: 2026-11-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – TÜ-_-010 / LRZ.1020.001 -TUB - Neubau Luftrettungszentrum - Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – TÜ-_-010 / LRZ.1020.001 -TUB - Neubau Luftrettungszentrum - Rohbauarbeiten
+Procedure title [DEU]: TÜ-_-010 / LRZ.1020.001 -TUB - Neubau Luftrettungszentrum - Rohbauarbeiten
+Buyer [DEU]: BG Kliniken Ludwigshafen und Tübingen gGmbH
+Winner [DEU]: Gottlob Brodbeck GmbH & Co. KG
+CPV: 45000000, 45262310, 45223500, 45223210, 45261420, 45312310, 45442200
+Place of performance (NUTS): DE142
+Procedure type: open
+Contract nature: works
+Total value: 2509620.68 EUR
+Result value: 2509620.68 EUR
+Procedure identifier: 5f890454-414c-4920-8316-3c689d41750a
+Official language: DEU
+
+Procedure description [DEU]:
+Im Zuge der Neuordnung der Luftrettung in Baden-Württemberg wird der Standort des Rettungshubschraubers Christoph 41 dauerhaft von Leonberg an die BG Klinik Tübingen verlegt. Daher soll auf dem Grundstück der BG Klinik Tübingen ein Luftrettungszentrum zur Stationierung des Rettungshubschraubers mit Flugbetriebsfläche, Hangar, Betankungsanlage, Mannschafts- und Sozialräumen der Besatzung und weiterer üblicher Infrastruktureinrichtungen einer Rettungshubschrauber-Station installiert werden. Die BG Klinik Tübingen wird bei der Errichtung des Luftrettungszentrums durch den Kostenträger DGUV unterstützt. Das Luftrettungszentrum wird als vom Erdboden erhöhte Konstruktion im südöstlichen Bereich des Grundstücks der BG Klinik Tübingen errichtet. Die Plattformhöhe beträgt ca. 16m über Gelände. Als vorbereitende Maßnahmen sind Arbeiten zur Anpassung und Neuerstellung verkehrstechnischer und ingenieurbaulicher Anlagen notwendig. Die Neubaumaßnahmen umfassen die Hubschrauberplattform mit Vorflugfläche und einen Hangar mit Betankungsanlage.
+Lot title [DEU]: TÜ-_-010 / LRZ.1020.001 -TUB - Neubau Luftrettungszentrum - Rohbauarbeiten
+
+Lot description [DEU]:
+Stahlbetonarbeiten, Wände ca. 2.365m² Stahlbetonarbeiten, Stützen 30*30cm ca. 49m Stahlbetonarbeiten, Über- Unterzüge 30*30 - 30*100 ca. 175m² Stahlbetonarbeiten, Decken ca. 750m² Fertigteile Treppenläufe und Podeste Gründung, Pfahlkopfplatten 470m³, Einzelfundamente 105m³, Koppelplatte 350m² Stahlverbundstützen Durchm. 508mm - 813mm Länge ca. 215m Kammerbetonträger als Halbfertigteil B/H 300*900 Länge ca. 210m Korrosionsschutz C3-hoch für Stahlverbundstützen und Träger ca. 670m² Stahlbeton-Verbunddecke ca. 650m² Stahlbetonestrich ca. 285m² Blitzschutzarbeiten außen ca. 550m Fundamenterder ca. 950m Einlegearbeiten Elektro ca. 420 m Schutzrohre und Einbaudosen Einbauteile Aufzugsanlage Abdichtungsarbeiten außen Bitumendickbeschichtung ca. 530m² Bitumenschweißbahnen ca. 330m² Unterdeckendämmung Trägerrost ca. 900m² Estricharbeiten ca. 180m²

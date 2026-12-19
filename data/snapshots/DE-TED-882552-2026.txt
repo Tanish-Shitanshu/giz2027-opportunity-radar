@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882552-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Arbeiten in Verbindung mit Starkstromleitungen – HD, Uni, Neubau Life-inspired Engineering Molecular Systems (LEMS), 1. BA Starkstromanlagen - Eigenstromversorgung und Niederspannungsschaltanlagen
+Notice title [ENG]: Germany – Ancillary works for electricity power lines – HD, Uni, Neubau Life-inspired Engineering Molecular Systems (LEMS), 1. BA Starkstromanlagen - Eigenstromversorgung und Niederspannungsschaltanlagen
+Procedure title [DEU]: HD, Uni, Neubau Life-inspired Engineering Molecular Systems (LEMS), 1. BA Starkstromanlagen - Eigenstromversorgung und Niederspannungsschaltanlagen
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Heidelberg
+CPV: 45232200
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 1876114.52 EUR
+Estimated value: 1876114.52 EUR
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 9a210c2c-c38b-4061-b21a-a3d3d3ce4ea3
+Official language: DEU
+
+Procedure description [DEU]:
+Starkstromanlagen - Eigenstromversorgung und Niederspannungsschaltanlagen
+Lot title [DEU]: Starkstromanlagen - Eigenstromversorgung und Niederspannungsschaltanlagen
+
+Lot description [DEU]:
+Neubau des Forschungs- und Laborgebäudes LEMS (Baufeld INF 219) für die Universität Heidelberg. Gewerk: Starkstromanlagen - Eigenstromversorgung und Niederspannungsschaltanlagen Umfang der Hauptleistungen: Mittelspannung (MS): • 8 St. MS-Schaltfelder (20/24 kV, 20 kA, 630 A, IAC AFL, LSC2) • 1 St. Druckentlastungsklappe • 9 St. Universalschutzrelais SIPROTEC 7SX82 (Diff.-/gerichtetem ÜZ-Schutz, inkl. Austausch 2 Bestandsgeräte) • Ca. 640 m MS-Einleiterkabel (12/20 kV) inklusive Anschlüssen und Netzeinbindung Transformation & Steuerung: • 2 St. Gießharztransformatoren (je 800 kVA, 20/0,4 kV) • 1 St. Steuerbatterieanlage (60 V DC) inklusive Lade- und Überwachungseinrichtungen Niederspannungshauptverteilungen (NSHV): • 1 St. NSHV AV (400 V, 14 Schaltfelder) • 1 St. NSHV SV (400 V, 9 Schaltfelder) • 35 St. NH-Abgangsleisten inklusive Energieerfassung • Ca. 420 m Niederspannungskabel (Trafo-NSHV und AV-SV) Notstromversorgung (NEA): • 1 St. Diesel-Notstromaggregat (910 kVA / 728 kW) mit Automatiksteuerung und 2-stufiger Schwingungsentkopplung • 1 St. Anschlussverteiler für mobile NEA (1.600 A) • Ca. 610 m flexible Generator-Einleiterleitungen • Ca. 220 m LWL-Kabel Peripherie NEA: • Kraftstoffanlage mit 2.000-l-Tagestank und 5.000-l-Vorratstank inklusive Förder- und Sicherheitstechnik • Zu- und Abluftanlage inklusive Schalldämpfern und Motorklappen • Wärmegedämmte Abgasanlage (DN 300) mit Schalldämpfung und Abgasnachbehandlung sowie Führung über Dach Trassen, Bautechnik & Baustelle: • Ca. 490 m Kabelrinnen, Kabelleitern und Steigtrassen inklusive Befestigung • Ca. 245 m² Doppelboden in Technikräumen inklusive Unterkonstruktion und Anlagenrahmen • Fahrbare Arbeitsbühnen und Gerüste • 2 St. Baucontainer Engineering & Service: • Schutz- und Netzberechnungen • Parametrierung, Inbetriebnahme, Funktionsprüfungen und Black-Building-Test • Dokumentation und Betreibereinweisung • 40 Wochen Betriebsführung für MS- und NSHV-Anlagen • 4 Wochen Probebetrieb inklusive Tests Ergänzend ist die Vergabe von 'Instandhaltungsleistungen' Gegenstand des Verfahrens.

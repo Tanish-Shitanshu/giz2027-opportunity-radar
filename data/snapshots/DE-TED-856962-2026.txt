@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856962-2026
+Notice type: can-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Metallbauarbeiten
+Notice title [ENG]: Germany – Metalworking – Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Metallbauarbeiten
+Procedure title [DEU]: Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Metallbauarbeiten
+Buyer [DEU]: Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -
+Winner [DEU]: Rolladen-Sauter GmbH
+CPV: 45262670, 45421100, 45443000
+Place of performance (NUTS): DE718
+Procedure type: open
+Contract nature: works
+Procedure identifier: 77331eb0-2cd8-4109-8a06-395b37f2f85a
+Official language: DEU
+
+Procedure description [DEU]:
+Metallbauarbeiten
+Lot title [DEU]: Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Metallbauarbeiten
+
+Lot description [DEU]:
+Die Stadt Bad Homburg v. d. Höhe plant den Neubau eines Feuerwehrhauses in Bad Homburg - Ober-Erlenbach, Vilbeler Straße 38, 61352 Bad Homburg vor der Höhe. ALLGEMEINE KONSTRUKTIONSBESCHREIBUNG Das geplante Gebäude gliedert sich in drei zusammenhängende Gebäudeteile. - einem zweigeschossigen Riegel, - einem eingeschossigen Verbindungsbau, - Fahrzeughalle mit zweigeschossigem Technikbereich. Das Gebäude ist in Massivbauweise geplant. Tragende und aussteifende Bauteile werden in Stahlbeton und Mauerwerk ausgeführt. Nichttragende Innenwände sind als Leichtbauwände geplant. Die Geschossdecken und die Decken über dem Obergeschoss (Dach) des Riegels, des Verbindungsbaus und der Technikspange in der Fahrzeughalle sind Stahlbetondecken. Das Dach der Fahrzeughalle wird als Holzkonstruktion ausgeführt. Gegründet wird das Gebäude über eine elastisch gebettete Stahlbetonfundamentplatte auf einem entsprechend vorbereiteten tragfähigen Baugrund. Bei den Dachkonstruktionen handelt es sich um Flachdächer, die als Warmdächer mit einer oberseitigen extensiven Begrünung ausgeführt werden. VERTIKALE ERSCHLIEßUNG, AUFZÜGE und HEBEZEUGE Die vertikale Erschließung vom Erdgeschoss bis in das 1. Obergeschoss erfolgt über einen Erschließungstreppenraum im Bereich der Gebäudeachse E12-H13 im südlichen Bereich des Riegelgebäudes. In der zweigeschossigen Technikspange im hinteren Teil der Fahrzeughalle steht eine weitere Erschließungstreppe zur Verfügung. Wesentlicher Leistungsumfang: - ca. 60 m² Aluminiumfenster - ca. 50 m² Aluminium Pfosten-Riegel-Konstruktion - ca. 65 m² Alumin-Rahmen-Türsysteme - ca. 17 St. Stahlblechtüren - 4 St. Industriesektionaltore.

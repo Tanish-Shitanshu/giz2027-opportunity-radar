@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 26869-2026
+Notice type: cn-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – GNUE LSA: Martin-Luther-Universität Halle-Wittenberg und Universitätsklinikum Halle (UKH), Umbau und Sanierung Magdeburger Straße 16, 2. BA - Ingenieurbauwerke (SHL 565-25)
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – GNUE LSA: Martin-Luther-Universität Halle-Wittenberg und Universitätsklinikum Halle (UKH), Umbau und Sanierung Magdeburger Straße 16, 2. BA - Ingenieurbauwerke (SHL 565-25)
+Procedure title [DEU]: GNUE LSA: Martin-Luther-Universität Halle-Wittenberg und Universitätsklinikum Halle (UKH), Umbau und Sanierung Magdeburger Straße 16, 2. BA - Ingenieurbauwerke (SHL 565-25)
+Buyer [DEU]: Amt für Immobilien- und Baumanagement (AIB), vormals Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+CPV: 45221250
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-17+01:00
+Procedure identifier: d4cb3ea3-be77-46a9-9823-09c8b1591733
+Official language: DEU
+
+Procedure description [DEU]:
+Ingenieurbauwerke
+Lot title [DEU]: GNUE LSA: Martin-Luther-Universität Halle-Wittenberg und Universitätsklinikum Halle (UKH), Umbau und Sanierung Magdeburger Straße 16, 2. BA - Ingenieurbauwerke (SHL 565-25)
+
+Lot description [DEU]:
+Bodenabtrag und Entsorgung 750m³ 130 m Entwässerungsleitung DN 100 (PP) 200 m Entwässerungsleitung DN 150 (PP) 100 m Entwässerungsleitung DN 200 (PP) 60 m Entwässerungsleitung DN 250 (PP, Stzg) 10 Stk Abwasserschacht DN 400 (PP) 8 Stk Abwasserschacht DN 600 (PP) 7 Stk Abwasserschacht DN 1000 (B) 2 Stk Hebeanlagen mit Schacht DN 1000 1 Stk Rückbau Bunkerstück ca. 3x3x3m, Wanddicke ca. 50cm Stahlbeton, Restbunkeranlage vermauern und abdichten 2 Stk Kollektorgang abbrechen je Stk ca. 10m (Mauerwerk d=24 cm, lichte Höhe ca.2m, lichte Breite ca. 1m) 7 Stk Abbruch Abwasserschacht DN 1000 tlw. Beton bzw, Mauerwerk 75 m Abbruch Abwasserleitung bis DN 250 125 m² Pflasterbefestigung verschiedene Abmessungen (Mosaik bis Großpflaster) aufnahmen, lagern, wiedereinbauen

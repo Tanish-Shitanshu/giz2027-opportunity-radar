@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 202284-2026
+Notice type: cn-standard
+Publication date: 2026-03-24+01:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – VE-403 Lüftungsinstallation
+Notice title [ENG]: Germany – Ventilation installation work – VE-403 Lüftungsinstallation
+Procedure title [DEU]: VE-403 Lüftungsinstallation
+Buyer [DEU]: Stadt Roth
+CPV: 45331210, 45331000, 42512300, 42520000
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-22+02:00
+Procedure identifier: cf9597ef-d080-4c23-b744-408524fd0eb9
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. Das Gesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände bestehen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtung und einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf: R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau Position Beschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² - Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UK Dach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-403 Lüftungsinstallation
+
+Lot description [DEU]:
+-3 Lüftungsgeäte Kompakt Innenaufstellung-1 Lüftungsgerät für die Küche als Deckengerät-Ca. 1.100 m² Blechkanäle und Formstücke-Ca. 400 m Wickelfalzrohr und Fittings-Ca 28 Stück variable Volumenstromregler-Ca. 50 Stück konstante Volumenstromregler-Ca. 60 Deckendrallauslässe-Ca. 20 Gitter-Weitwurfdüsenkombiantionsgitter-Ca. 25 Stück Schalldämfer eckig-Ca. 50 Schalldämpfer rund-Ca. 27 motorische Brandschutzklappen

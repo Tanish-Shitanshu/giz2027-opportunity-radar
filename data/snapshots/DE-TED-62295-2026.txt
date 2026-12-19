@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 62295-2026
+Notice type: can-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Erdbewegungsarbeiten – Erdbau Rohbau und BE 70-00002-2480-302 - PR1083047-2480-B
+Notice title [ENG]: Germany – Earthmoving work – Erdbau Rohbau und BE 70-00002-2480-302 - PR1083047-2480-B
+Procedure title [DEU]: Erdbau Rohbau und BE 70-00002-2480-302 - PR1083047-2480-B
+Buyer [DEU]: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau
+Winner [DEU]: Konzept Bau Obermaßfeld GmbH
+CPV: 45112500
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Procedure identifier: 88bc3e1c-c57c-4f97-bde9-817b614731cf
+Official language: DEU
+
+Procedure description [DEU]:
+Aushub- und Erdbewegunsarbeiten, Rohbauarbeiten, Baustelleineinrichtung
+Lot title [DEU]: Erdbau Rohbau und BE 70-00002-2480-302
+
+Lot description [DEU]:
+Auführung von Baustelleneinrichtungsarbeiten bestehend aus: 2 Container und mobile WC-Box, 400m3 Baustelleneinrichtungsfläche, Verkehrszeichen und Schilder Erdarbeiten bestehend aus: ca. 550m3 Baugrubenaushub, inkl 330m3 Wiederverfüllung Arbeitsraum ca. 360m3 Gründungsposter, ca. 75m Kabelleitungstiefbau, ca. 75m Entwässerungskanalarbeiten Rohbauarbeiten für ein Technikum: ca. 260m2 Sauberkeitsschicht, ca. 18m3 WU-Bodenplatte aus Stahlbeton inkl. Schalung, ca. 13m3 Maschinen-Anlagen-Bodenplatte aus Stahlbeton inkl. Schalung, ca. 55m3 Maschinen-Anlagen-Einzelfundamente aus Stahlbeton inkl. Schalung, ca. 200m2 Halbfertigteil-Betonwände, ca. 15m2 Halbfertigteil-Betondecke, Öffnungen und Aussparungen in Betonbauteilen, ca. 100m2 Abdichtungsarbeiten Frischbetonverbundfolie, ca. 40m2 Bitumen-Dickbeschichtung, ca. 100m2 Perimeterdämmung, Winterbaumaßnahmen

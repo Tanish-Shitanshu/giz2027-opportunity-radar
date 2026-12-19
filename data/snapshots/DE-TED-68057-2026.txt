@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 68057-2026
+Notice type: cn-standard
+Publication date: 2026-01-30+01:00
+Notice title [DEU]: Deutschland – Bau von Werkstätten – Kläranlage Ingelheim, Neubau Werkstatt- und Sozialgebäude, Erweiterter Roh- und Ausbau (Baulos)
+Notice title [ENG]: Germany – Workshops construction work – Kläranlage Ingelheim, Neubau Werkstatt- und Sozialgebäude, Erweiterter Roh- und Ausbau (Baulos)
+Procedure title [DEU]: Kläranlage Ingelheim, Neubau Werkstatt- und Sozialgebäude, Erweiterter Roh- und Ausbau (Baulos)
+Buyer [DEU]: Abwasserzweckverband "Untere Selz"
+CPV: 45213252, 45223200, 45000000, 45210000
+Place of performance (NUTS): DEB3J
+Procedure type: open
+Contract nature: works
+Total value: 10791000 EUR
+Estimated value: 10791000 EUR
+Tender deadline: 2026-03-10+01:00
+Procedure identifier: 09640f1e-c04e-461a-a8a0-acdda2b6bf49
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Gelände der Kläranlage Untere Selz in Ingelheim (Flurstücke 60 und 135/3, Flurnummer 10, Gemarkungsnummer 073583, Gemarkung Nieder-Ingelheim) ist aktuell ein Betriebsgebäude vorhanden, in dem sich ein Labor, mehrere Sanitär- und Umkleideräume, Büroräume, ein Aufenthaltsraum und die Leitwarte befindet. Südlich des Betriebsgebäudes gibt es zudem eine Schlosserwerkstatt mit separatem Schweißarbeitsplatz und einem kleinen Gefahrenstofflager. Da die Fläche der aktuellen Gebäude nicht mehr ausreicht und diese teilweise sanierungsbedürftig sind, soll ein neues Werkstatt- und Sozialgebäude errichtet werden. Durch die Umlagerung von verschiedenen Arbeitsplätzen in den Neubau kann das vorhandene Betriebsgebäude so teilweise umgenutzt werden. Dort entsteht dann beispielsweise mehr Platz für Büroräume und die Leitwarte. Das vorhandene Werkstattgebäude kann mit der Errichtung des neuen Werkstatt- und Sozialgebäudes teilweise zurückgebaut werden, um die dortige Verkehrsfläche zu vergrößern. Mit der Vergrößerung der Verkehrsfläche kann die externe Anlieferung von Abwasser vereinfacht werden, da mehr Fläche zum Rangieren zur Verfügung steht.
+Lot title [DEU]: Roh- und Ausbauarbeiten
+
+Lot description [DEU]:
+2- geschossiges Werkstatt- und Sozialgebäude insgesamt ca. 2.518 m² Stahlbeton-Menge: ca. 2.195 m³ Entwässerungssysteme Bodenaushub: ca. 3.160 m³ Stahl-Menge: insgesamt ca. 290 t Fenster: Anzahl 58 Ver- und Entsorgungsleitungen (Schmutz- und Regenwasser): Länge gesamt ca. 750 m Türen und Tore: Anzahl 50 Dach mit extensiver Begrünung: Fläche insgesamt ca. 1.260 m² HPL-Vorhang-/Klinker-Fassade: insgesamt ca. 1.280 m² Leichtbauständerwand: ca. 170 m² Bodenbeläge: Linoleum: ca. 360 m² Fliesen: ca. 660 m² Naturstein: ca. 100 m² Industriefußboden: ca. 690 m²

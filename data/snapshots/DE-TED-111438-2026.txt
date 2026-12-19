@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 111438-2026
+Notice type: cn-standard
+Publication date: 2026-02-17+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau
+Notice title [ENG]: Germany – Structural shell work – Rohbau
+Procedure title [DEU]: Rohbau
+Buyer [DEU]: Sprinkenhof GmbH
+CPV: 45223220
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-30+02:00
+Procedure identifier: 15f5f662-906c-436d-9bbc-6b34758096d3
+Official language: DEU
+
+Procedure description [DEU]:
+Beschreibung der Leistung: Das Demonstrationszentrum für Sektorkopplung wird als Forschungsgebäude konzipiert, das Labor- und Büroflächen vereint. Das Baugrundstück ist Teil des Forschungscampus am Schleusengraben. Baurechtlich ist der B-Plan Bergedorf 104 /Curslack 19 verbindlich. Das 3-geschossige Gebäude wird giebelständig zwischen der Straße Am Schleusengraben und dem Schleusengraben an der südlichen Grundstückgrenze angeordnet. Im nördlichen Grundstücksbereich sind die Stellplätze verortet. Der Neubau ist als Stahlbetonbau geplant. Die Gründung erfolgt mittels Pfahlgründung. Die Bruttogrundfläche (BGF) beträgt ca. 2.660 m², der Bruttorauminhalt (BRI) ca. 12.500 m³. ________________________________________________________________________________________________ Wesentliche Arbeiten: 1.050 m³ Erdstoff ausheben und entsorgen 500 m³ Kiessand liefern und einbauen 170 lfm offene Wasserhaltung 485 m³ StB_WU C30/37 für Bodenplatte 130 m³ StB C30/37 für Fundamentbalken und Streifenfundamente 336 m² druckfeste Dämmung auf Bodenplatte 1.325 m² Stahlbeton-Außenwände, Ortbeton, d= 25-30 cm, C30/37 2.000 m² Stahlbeton-Innenwände, Ortbeton, d=25-30 cm, C30/37 25 m³ StB für Attika auf Dachdecke 8 Stück Treppenlauf als Fertigteil 11 bzw. 12 Steigungen, Breite 1,40 m 27 m² StB-Podestplatten aus Ortbeton 2.500 m² StB für Decken d=28-36 cm 120 m² Fertigteil-Platten mit Aufkantung als Vordach 380 t Bewehrungsstahl 270 m² Perimeterdämmung an Außenwänden und Fundamenten 190 m² S senkreche Abdichtung an AW-Sockel 1.000 m² Abdichtung auf Bodenplatten
+Lot title [DEU]: Rohbau
+
+Lot description [DEU]:
+Beschreibung der Leistung: Das Demonstrationszentrum für Sektorkopplung wird als Forschungsgebäude konzipiert, das Labor- und Büroflächen vereint. Das Baugrundstück ist Teil des Forschungscampus am Schleusengraben. Baurechtlich ist der B-Plan Bergedorf 104 /Curslack 19 verbindlich. Das 3-geschossige Gebäude wird giebelständig zwischen der Straße Am Schleusengraben und dem Schleusengraben an der südlichen Grundstückgrenze angeordnet. Im nördlichen Grundstücksbereich sind die Stellplätze verortet. Der Neubau ist als Stahlbetonbau geplant. Die Gründung erfolgt mittels Pfahlgründung. Die Bruttogrundfläche (BGF) beträgt ca. 2.660 m², der Bruttorauminhalt (BRI) ca. 12.500 m³. ________________________________________________________________________________________________ Wesentliche Arbeiten: 1.050 m³ Erdstoff ausheben und entsorgen 500 m³ Kiessand liefern und einbauen 170 lfm offene Wasserhaltung 485 m³ StB_WU C30/37 für Bodenplatte 130 m³ StB C30/37 für Fundamentbalken und Streifenfundamente 336 m² druckfeste Dämmung auf Bodenplatte 1.325 m² Stahlbeton-Außenwände, Ortbeton, d= 25-30 cm, C30/37 2.000 m² Stahlbeton-Innenwände, Ortbeton, d=25-30 cm, C30/37 25 m³ StB für Attika auf Dachdecke 8 Stück Treppenlauf als Fertigteil 11 bzw. 12 Steigungen, Breite 1,40 m 27 m² StB-Podestplatten aus Ortbeton 2.500 m² StB für Decken d=28-36 cm 120 m² Fertigteil-Platten mit Aufkantung als Vordach 380 t Bewehrungsstahl 270 m² Perimeterdämmung an Außenwänden und Fundamenten 190 m² S senkreche Abdichtung an AW-Sockel 1.000 m² Abdichtung auf Bodenplatten

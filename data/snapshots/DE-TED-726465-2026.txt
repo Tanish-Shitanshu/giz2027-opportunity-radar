@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 726465-2026
+Notice type: cn-standard
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Tischlerarbeiten, Fassadenarbeiten
+Notice title [ENG]: Germany – Facade work – Tischlerarbeiten, Fassadenarbeiten
+Procedure title [DEU]: Tischlerarbeiten, Fassadenarbeiten
+Buyer [DEU]: Landkreis Kassel - Der Kreisausschuss -
+CPV: 45443000, 45321000, 45422000, 45262650, 45421143
+Place of performance (NUTS): DE734
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: ffc04fac-319f-431a-ba13-966e3b94a98f
+Official language: DEU
+
+Procedure description [DEU]:
+Vorgehängte, hinterlüftete Holzfassade auf Holzunterkonstruktion, Keil-Stülp-Schalung, Leistenschalung senkrecht und 5° schrägverlaufend Keil-Stülp-Schalung ca. 233m², Senkrechte Leistenschalung ca. 341m², schrägverlaufende Leistenschalung ca. 235m², Vorgehängte hinterlüftete Holzfassaden insgesamt ca. 810m², Wärmedämmung Mineralwolle 20cm , ca. 810m², Raffstoren ca. 260m², HPL-Fassade ca. 12m²
+Lot title [DEU]: Tischlerarbeiten, Fassadenarbeiten
+
+Lot description [DEU]:
+Vorgehängte hinterlüftete Holzfassaden ca. 810m²; Raffstoren ca. 260m²; HPL-Fassade ca. 12m²

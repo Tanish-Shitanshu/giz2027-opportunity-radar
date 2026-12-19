@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 70966-2026
+Notice type: cn-standard
+Publication date: 2026-01-30+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Baugrubenverbau Erdbau Abbruch II
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Baugrubenverbau Erdbau Abbruch II
+Procedure title [DEU]: Baugrubenverbau Erdbau Abbruch II
+Buyer [DEU]: Staatliches Bauamt Nürnberg
+CPV: 45111000
+Place of performance (NUTS): DE252
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-03+01:00
+Procedure identifier: 46351411-c5e7-4b3c-b68b-94cdeaec0081
+Official language: DEU
+
+Procedure description [DEU]:
+6.000m³ Einbau Bodenmaterial / Schottertragschicht 22.000m³ Aushub und Entsorgung Bodenmaterial 4.850m² Planum 3.100m Ortbeton-Bohrpfahl (Durchmesser 88cm, Verbau) 1.000m³ Abbruch Stahlbeton (z.B. Fundamente, Bodenplatten) Brunnenanlage zur Wasserhaltung (4 Brunnen)
+Lot title [DEU]: Baugrubenverbau Erdbau Abbruch II
+
+Lot description [DEU]:
+6.000m³ Einbau Bodenmaterial / Schottertragschicht 22.000m³ Aushub und Entsorgung Bodenmaterial 4.850m² Planum 3.100m Ortbeton-Bohrpfahl (Durchmesser 88cm, Verbau) 1.000m³ Abbruch Stahlbeton (z.B. Fundamente, Bodenplatten) Brunnenanlage zur Wasserhaltung (4 Brunnen)

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 871690-2026
+Notice type: can-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bau von Fußgängerbrücken – Ersatzneubau Pliensaubrücke in Esslingen am Neckar, Abbruch und Neubau
+Notice title [ENG]: Germany – Footbridge construction work – Ersatzneubau Pliensaubrücke in Esslingen am Neckar, Abbruch und Neubau
+Procedure title [DEU]: Ersatzneubau Pliensaubrücke in Esslingen am Neckar, Abbruch und Neubau
+Buyer [DEU]: Stadt Esslingen am Neckar, Tiefbauamt, Baurechtsamt, Vergabestelle
+Winner [DEU]: Schmees & Lühn Holz- und Stahlingenieurbau GmbH & Co. KG
+CPV: 45221113, 45111100, 45221115, 45223210, 45112200, 45112500
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Procedure identifier: 43fa6044-95eb-4a46-aa89-ef814688887e
+Official language: DEU
+
+Procedure description [DEU]:
+Brückenbauarbeiten, Abbrucharbeiten, Erdbauarbeiten
+Lot title [DEU]: Ersatzneubau Pliensaubrücke in Esslingen am Neckar, Abbruch und Neubau
+
+Lot description [DEU]:
+Abbruch-, Demontage- und Trenn-Arbeiten an und über einer Bundesschifffahrtsstraße unter Einsatzschwimmender Geräte und Hebezeuge mit landseitiger Unterstützung. Besondere Einschränkungen aus komplizierterHerstellungsgeschichte der Bestandskonstruktion. - Tiefgründungen mit Großbohrpfählen, die ins Grundwassereingreifen. - Fertigung einer geometrisch und statisch komplizierten, ca. 70 m langen Fußgängerbrücke inkl.Treppenturm und ca. 100 m langer Zugangsrampe als integrale Stahlkonstruktion. - Statisch-konstruktiver Anschlusssowie Gründung der neuen Brücke an bzw. in direkter Nähe zu Bestandsbauwerken inkl. dortige Anpassungen. -Transport und Montage großer vorgefertigter Stahlteile über / vom Wasser aus mittels schwimmender Geräte undHebezeuge unter Berücksichtigung statisch relevanter Bauzustände und der Belange der Bundeswasserstraße sowieder benachbarten Bahnanlagen der DB. - Integration von Leitungsarbeiten der Stadtwerke Esslingen in den Bauablauf.Die Brücke dient der Überführung von Gas- und Wasser-Versorgungsleitungen. - Bodenabtrag, Bodenabfuhr über denWasserweg und Entsorgung - Bodenauftrag einschließlich Stützwand aus bewehrter Erde Hauptmassen - Bestands-Überbau als Verbundträger (geleichtert ohne Kappen, Asphalt, Schutzbeton, Geländer...), ca. 620 to - AbbruchBestandswiderlager und Bohrpfahlwand, ca. 900 m³ - Großbohrpfähle d=60/90 cm, ca. 360 m - Ortbeton, ca. 250 m³ -Betonstahl, ca. 70 to - Stahlkonstruktion, ca. 420 to - Korrosionsschutz-Beschichtungen, ca. 2600 m² -Dünnschichtbelag, ca. 1100 m² - Edelstahl-Seilnetzgeländer, ca. 360 m - LED-Handlaufbeleuchtung, ca. 360 m -Verkleidung der Untersicht, ca. 360 m² - Bodenabtrag, ca. 7.500 m³ - Bodenentsorgung, ca. 6.000 m³ - Bodenauftrag, ca.1.500 m³ - Stützwand aus bewehrter Erde, ca. 600 m³

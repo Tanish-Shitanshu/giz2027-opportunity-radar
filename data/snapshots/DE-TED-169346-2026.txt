@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 169346-2026
+Notice type: cn-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau/ Abbruch Rohbau
+Notice title [ENG]: Germany – Structural shell work – Rohbau/ Abbruch Rohbau
+Procedure title [DEU]: Rohbau/ Abbruch Rohbau
+Buyer [DEU]: Rennbahn Hoppegarten GmbH & Co. KG
+CPV: 45223220
+Procedure type: restricted
+Contract nature: works
+Total value: 2280000 EUR
+Estimated value: 2280000 EUR
+Procedure identifier: 5344be07-c940-4c81-9ac5-796a7c19249c
+Official language: DEU
+
+Procedure description [DEU]:
+Ausgeschrieben werden Rohbauarbeiten einschließlich Abbruch- und Rückbauleistungen im Bestand im Rahmen der Zuwendungsmaßnahme Rennbahn Hoppegarten - Haupttribüne am Standort Goetheallee 1, 15366 Hoppegarten.
+Lot title [DEU]: Rohbau/ Abbruch Rohbau
+
+Lot description [DEU]:
+Gegenstand der Vergabe sind Bauleistungen im Rahmen der Zuwendungsmaßnahme Rennbahn Hoppegarten - Haupttribüne am Standort Goetheallee 1, 15366 Hoppegarten. Die Maßnahme umfasst die bauliche Instandsetzung, Anpassung und teilweise Erneuerung der bestehenden Haupttribüne. Die Arbeiten erfolgen überwiegend im Bestand und in Abstimmung mit parallel ausgeführten Gewerken. Das Gewerk Rohbau umfasst Abbruch- und Rückbauleistungen an bestehenden Rohbau- und Bauteilstrukturen. Hierzu zählen insbesondere der Abbruch von Mauerwerks-, Beton- und Stahlbetonbauteilen, Decken, Wänden, Treppen sowie Fundamenten in verschiedenen Bereichen des Gebäudes. Art und Umfang der Leistungen ergeben sich aus dem Leistungsverzeichnis und den zugehörigen Vergabeunterlagen.

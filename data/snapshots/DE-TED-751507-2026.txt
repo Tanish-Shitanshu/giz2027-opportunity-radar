@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 751507-2026
+Notice type: cn-standard
+Publication date: 2026-10-29+01:00
+Notice title [DEU]: Deutschland – Anstrich- und Verglasungsarbeiten – Malerarbeiten, Tonspachtelung
+Notice title [ENG]: Germany – Painting and glazing work – Malerarbeiten, Tonspachtelung
+Procedure title [DEU]: Malerarbeiten, Tonspachtelung
+Buyer [DEU]: Gemeinde Fridolfing
+CPV: 45440000
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-02+01:00
+Procedure identifier: abb7d000-67e2-4b19-affb-dbe9333a20d9
+Official language: DEU
+
+Procedure description [DEU]:
+Anstrich Dreischichtplatte: 1.395m² Anstrich GK-Platte: 392m² Tonspachtelung Stohbau/Stahlbeton: 1360m²
+Lot title [DEU]: Malerarbeiten, Tonspachtelung
+
+Lot description [DEU]:
+Anstrich Dreischichtplatte: 1.395m² Anstrich GK-Platte: 392m² Tonspachtelung Stohbau/Stahlbeton: 1360m²

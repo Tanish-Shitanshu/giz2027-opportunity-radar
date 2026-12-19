@@ -1,0 +1,32 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 276276-2026
+Notice type: cn-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ertüchtigung Kläranlage Arnstorf LOS 1, 2 , 3
+Notice title [ENG]: Germany – Construction work – Ertüchtigung Kläranlage Arnstorf LOS 1, 2 , 3
+Procedure title [DEU]: Ertüchtigung Kläranlage Arnstorf LOS 1, 2 , 3
+Buyer [DEU]: Markt Arnstorf
+CPV: 45000000
+Place of performance (NUTS): DE22A
+Procedure type: open
+Contract nature: works
+Total value: 12950000 EUR
+Estimated value: 12950000 EUR
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: 90df7040-24bc-41bb-86dc-deccacf5cc5e
+Official language: DEU
+
+Procedure description [DEU]:
+Ertüchtigung Kläranlage Arnstorf LOS 1, 2 , 3
+Lot title [DEU]: LOS1Bauarbeiten
+Lot title [DEU]: LOS2Maschinentechnik
+Lot title [DEU]: LOS 3 Elektrotechnik
+
+Lot description [DEU]:
+LOS1Bauarbeitensiehe auch Ergänzung Mindestanforderungen an Nebenangebotesiehe auch Ergänzung Zuschlagskriterien und ZuschlagskriterienZertifizierung gemäß DVGW Arbeitsblatt GW 301 (Wasser) mit ZertifizierungsumfangPE und PVC (nur Los 1)Vollendung: Einzelfristen für LOS 1 14 Lagerfläche inkl. Rohrleitungen 09.10.2026Grobmassen:Im Folgenden wird eine grobe Übersicht über die ausgeschriebenen Arbeiten gegeben:Rückbau / AbbruchTiefliegend Gründungsteile verbleiben im Erdreich und werden überschüttet.Asphalt: 160 m³Stahlbeton 400 m³Rohre, Leitungen ausbauen 800 mZaunanlagen und Stahlbauteile 13 toVerbau/BaugrubenSpundwandverbau: ca. 3.500 m²Anker: ca. 2.450 lfmErdarbeiten•Erdarbeiten Bauwerke ca. 22.000 m³•Leitungsgräben ca. 5.200 m³Belebungsbecken (Belebung 1-3)•Stahlbeton- und Betonarbeiten ca. 1.400 m³Nachklärbecken 1 und 2 (NKB 1+2)•Stahlbeton- und Betonarbeiten ca. 1.300 m³Betriebsgebäude•Stahlbeton- und Betonarbeiten ca. 250 m³•Mauerwerk ca. 740 m²•Putzarbeiten ca. 1.400 m²•Estricharbeiten ca. 350 m²•Malerarbeiten ca. 1.050 m²•Fliesenarbeiten ca. 360 m²•Dachdeckerarbeiten ca. 410 m²•(Innen-)Ausbau (Heizung, Fenster, Türen)Gebläsestation•Stahlbeton- und Betonarbeiten ca. 150 m³•Mauerwerk ca. 60 m²•Putzarbeiten ca. 300 m²•Estricharbeiten ca. 100 m²•Malerarbeiten ca. 300 m²•Fliesenarbeiten ca. 360 m²•Dachdeckerarbeiten ca. 90 m²•Ausbau (Fenster, Türen)Kleinbauwerke •Messschacht•Bodenplatte für Fällmittelstation •Zulaufhebewerk Sanierung/UmbauLagerfläche / Lagerhalle•Stahlbeton- und Betonarbeiten 150 m³•Stahlbau + Stahlfassade 380 m²•Dach 450 m²Kanäle / Leitungen / SchächteKabelleerrohre PP DN50-DN100 4.000 mLuftleitung DN200 V4A ca. 45 mFreispiegelkanal PP Da 110-300 ca. 750 mTrink- / Brauchwasser PE100 Da 32 - Da 125 600 mDruckleitungen PE 100 DN 63-560 1.500 mKabelzugschächte 2,0 x1,0 x 1,2 Meter 15 StückAbwasserschächte DN 1000 T bis 3m 20 Stück
+
+Lot description [DEU]:
+LOS2Maschinentechnik,Ermittlung der Folgekosten,siehe auch Ergänzung Mindestanforderungen an Nebenangebote,siehe auch Ergänzung Zuschlagskriterien und Zuschlagskriterien,Vollendung: Einzelfristen für LOS 2: 2.01 Schlammentwässerung 19.10.2026,Auszuführende Leistungen:Diese Ausschreibung beinhaltet die maschinentechnische Ausrüstung für Umbauten an bestehenden Bauwerken sowie Neubauten von Anlagenteilen, im Wesentlichen:-Schlammentwässerung als Containeranlage mittels Schneckenpresse, 5m³/h, inkl. EMSR-Technik-3 x Kreiselpumpe Abwasser 38 l/s / 12,5 mWs-2 x Rechen-/Sandfang Kompaktanlage und 1 x Sandwäscher, 65 l/s, inkl. EMSR-Technik-Fäkalannahmestation 100m³/h-Belüftungssystem für Belebungsbecken ca. 1100 Nm³/h-3 x Tauchmotorrührwerk für Belebungsbecken-3 x Rezirkulationspumpen für Belebungsbecken-3 x Gebläse für Belebungsbecken 575 Nm³/h-3 x Rücklaufschlammpumpe, Q=28,3 l/s; H=4,80 mWs-Exzenterschneckenpumpe, 6m³/h-Exzenterschneckenpumpe, 1500l/h-Exzenterschneckenpumpe, 60l/h-Wandventilatoren bis DN 350-2 x Nachklärbecken-Rundräumer mit Zwangsantrieb und Rinnenreinigungsanlage-2 x Ablaufgerinne aus Edelstahl für Nachklärbecken, ca. 47 lfm-Kreiselpumpe Schwimmschlamm, Q=5 l/s; H=5,00 mWs-3 x Kreiselpumpe KEW, Q=2 l/s; H=5,00mWS-Kreiselpumpe Brauchwasser, Q=6,5 l/s; H=3,5 mWs-Inlinepumpe Brauchwasser, Q=6,5 l/s; H=60,0 mWs-Brunnenpumpe Brauchwasser, Q=5,0 l/s; H=66,0 mWs-Fällmittelanlage inkl. Dosiertechnik, Nutzvolumen 30m³-Magnetisch-Induktive-Durchflussmessgeräte DN 50 bis DN 300-Edelstahl-Rohleitungsbau mit Armaturen bis DN 500-Diverse Metallbauarbeiten
+
+Lot description [DEU]:
+LOS 3 Elektrotechniksiehe auch Ergänzung Mindestanforderungen an Nebenangebotesiehe auch Ergänzung Zuschlagskriterien und Zuschlagskriterien3. LOS 3 - Mess-, steuer- und elektrotechnische Ausrüstung BA13.1Elektrotechnische Ausrüstung bestehend aus einer Niederspannungshauptverteilung im neuen Betriebsgebäude mit 14 Schaltschrankfeldern, Kompensationsanlage und einem Serverschrank. Installiert auf einem bauseitigen Doppelboden. Des Weiteren eine Unterverteilung in der Gebläse Station mit 12 Schaltschrankfeldern, installiert auf 200mm Blechsockel.3.2SPS-Steuerungen und HMI-Panels zur Automatisierung und Visualisierung der Antriebe und Verbraucher3.3Anbindung der SPS-Steuerungen und Kompaktanlagen über Ethernet, Schnittstellenabstimmung inkl. Visualisierung im Prozessleitsystem.3.4Elektroinstallation im Betriebsgebäude, Gebläse Station, den einzelnen Bauwerken und der Außenanlage.3.5Messtechnische Anlagen für die Prozessautomatisierung und Protokollierung3.6Prozessleitsystem für die Schaltwarte zur Bedienung, Beobachtung und Protokollierung der Antriebe, Verbraucher und Messwerte. Einrichtung eines Betriebstagebuches mit Dabay-Schnittstelle.3.7Prozessleitsystem mit Server-Client Architektur, USV gepuffert, Tablet-PC mit Web-Client zur Fernsteuerung und Überwachung.3.8Installation einer Unterverteilung für die Elektroinstallation im bestehenden Betriebsgebäude der Kläranlage3.9Elektrotechnische Ausrüstung im Gebäude der Schlammentwässerung, welches eine Containerhalle miteinschließt.3.10Lieferung, Installation und Inbetriebnahme einer Netzersatzanlage im Container mit 400kVA.

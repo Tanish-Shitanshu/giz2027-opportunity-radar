@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 674305-2026
+Notice type: cn-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – Erschließung GE Oberhalb der Bahn Gerstungen 2.BA - Los 5 - Umbau "Schwarzer Tunnel" - Anbindung an das vorgelagerte Netz
+Notice title [ENG]: Germany – Canal construction – Erschließung GE Oberhalb der Bahn Gerstungen 2.BA - Los 5 - Umbau "Schwarzer Tunnel" - Anbindung an das vorgelagerte Netz
+Procedure title [DEU]: Erschließung GE Oberhalb der Bahn Gerstungen 2.BA - Los 5 - Umbau "Schwarzer Tunnel" - Anbindung an das vorgelagerte Netz
+Buyer [DEU]: Gemeindeverwaltung Gerstungen
+CPV: 45247110, 45112000, 45232400
+Place of performance (NUTS): DEG0R
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-07+02:00
+Procedure identifier: 538703da-cd29-4e07-a899-bb96d6d6036b
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Kanalbauarbeiten
+Lot title [DEU]: Erschließung des Gewerbegebietes Oberhalb der Bahn 2.BA
+
+Lot description [DEU]:
+Einbau und Verlegung SW+RW-Kanal im Bereich vorhandener Tunnel auf Tunnelsohle - ca. 920m2 KDB, Drainmatte - ca. 100 m3 Ausgleichsschicht aus Zementestrich - ca. 162 m RW-Kanal DN 800 GFK auf Stahlunterkonstruktion - ca. 162 m SW-Kanal DN 300 GFK auf Stahlunterkonstruktion - ca. 1200 m3 Hohlraumverfüllung mit Dämmer abschnittsweise - ca. 6 m3 Abmauerung aus Klinkermauerwerk Verlegung SW+RW-Kanal außerhalb Tunnel im Kanalgraben - ca. 50m RW-Kanal DN 800 GFK - ca. 50 m SW-Kanal DN 250 PP - ca. 1 Stk Schachtbauwerk SW+RW mit Auskleidung aus Ortbeton C25/30 - ca. 140 m2 Zuwegung Asphaltbauweise AC16TD

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882905-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterte Elektronik (3B)
+Notice title [ENG]: Germany – Electrical fitting work – RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterte Elektronik (3B)
+Procedure title [DEU]: RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterte Elektronik (3B)
+Buyer [DEU]: Deutsche Rentenversicherung Braunschweig-Hannover
+CPV: 45311200
+Place of performance (NUTS): DE928
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 5175d6b6-1785-41c7-abe4-8f8247661482
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Elektronik
+Lot title [DEU]: RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterte Elektronik (3B)
+
+Lot description [DEU]:
+RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterte Elektronik (3B)

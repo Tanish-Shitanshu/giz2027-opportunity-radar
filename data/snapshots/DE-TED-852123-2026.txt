@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 852123-2026
+Notice type: cn-standard
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Kanal- und Vortriebsarbeiten, Alte Bahnhofstraße
+Notice title [ENG]: Germany – Construction work – Kanal- und Vortriebsarbeiten, Alte Bahnhofstraße
+Procedure title [DEU]: Kanal- und Vortriebsarbeiten, Alte Bahnhofstraße
+Buyer [DEU]: Stadt Bochum, Referat Zentrale Vergabestelle
+CPV: 45000000, 45112000, 45112100, 45112400, 45232400, 45232411, 45232451, 45232452, 45232453, 45247110, 45262212, 45262310, 45233120, 45233200
+Place of performance (NUTS): DEA51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-19+01:00
+Procedure identifier: 7c734ea4-0506-4026-b3c7-05a56b98d02c
+Official language: DEU
+
+Procedure description [DEU]:
+Alte Bahnhofstraße - Kanal- und Vortriebsarbeiten -
+Lot title [DEU]: Kanal- und Vortriebsarbeiten, Alte Bahnhofstraße
+
+Lot description [DEU]:
+Kanalstrecken 22 m PVC-U-Rohr DN/OD 630 10 m PVC-U-Rohr DN/OD 630 16 m Stahlbeton-Vortriebsrohr DN 300 515 m Stahlbeton-Vortriebsrohr DN 1.800, davon ca. 135 m Kurvenfahrt (R = 160 m) 9 m Stahlbetonrohr DN 1.200 180 m PP-Rohre DN 200 (Hausanschlüsse bohren) Entwässerungsschächte und Bodenaushub 2 Stück Ortbetonschächte, Tiefen von rd. 5,0 m und 9,38 m 3 Stück Stülpschächte, Tiefen von rd. 5,89 m, 7,08 m und 9,10 m 3 Stück Standardschächte, Tiefen rd. 5,06 m, 2,70 m und 2,80 m 495 cbm Bodenaushub aus verbauten Gräben 1310 cbm aus Vortriebsstrecken DN 1.800 2060 cbm aus Großbaugruben Straßenwiederherstellungsbau 345 qm Betonpflasterriegel 50 qm Betonpflaster 50 qm Betonverbundpflaster 45 qm Kleinpflaster 40 qm Asphaltarbeiten

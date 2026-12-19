@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 775356-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Ersatzneubau Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Holz-, Dachabdichtungs- und Gerüstarbeiten
+Notice title [ENG]: Germany – Building construction work – Ersatzneubau Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Holz-, Dachabdichtungs- und Gerüstarbeiten
+Procedure title [DEU]: Ersatzneubau Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Holz-, Dachabdichtungs- und Gerüstarbeiten
+Buyer [DEU]: Stadt Arnsberg
+CPV: 45210000, 45261410, 45262100, 45261214, 45261300, 45422000, 45261420
+Place of performance (NUTS): DEA57
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-10+01:00
+Procedure identifier: 9928a4f1-a434-48e4-b85b-fde2a59f19c6
+Official language: DEU
+
+Procedure description [DEU]:
+Holz-, Dachabdichtungs- und Gerüstarbeiten: ca. 19 St. BSH-Binder GL24c L= bis ca. 15,92 m ca. 42 St. Stütze/Balken GL24c L=bis ca. 5,10 m ca. 41 St. Sützen/Balken C24 L= bis ca. 28,72 m ca. 91 m Schwelle Bauschnittholz C24 ca. 803 m² Brettsperrholz-Kastenelement/ ca. 393 m2 Brettsperrholzdecke ca. 1.235 m² Holzrahmenbau-Außenwand-Dämmebene ca. 305 m² Holzrahmenbau-Innenwand-Dämmebene ca. 45 m² massive Brettsperrholz-Innenwand ca. 1.310 m² Fassadenbekleidung Boden-Deckel-Schalung ca. 830 m² Abdichtung Bodenplatte ca. 1.380 m² 1. Abdichtungsbahn d=ca. 3,5mm ca. 1.380 m² 2. Abdichtungsbahn als Oberlage, DO/E1 KTP S5 (heiß verklebt)d=ca. 5,2mm ca. 1.204 m² EPS-Dämmung / ca. 9 m² XPS-Dämmung ca. 4 St. Flachdachfester 1,00x1,00m / RWA-Fenster 1,50x1,50m ca. 106 m Regenfallrohr ca. 192 m Flachdachgeländer ca. 1.870 m² Fassadengerüst LK 4 W09, inkl. ca. 30 Wochen Gebrauchsüberlassung ca. 4 St. Treppentürme inkl. ca. 30 Wochen Gebrauchsüberlassung ca. 1 St. Rollgerüst inkl. ca. 30 Wochen Gebrauchsüberlassung
+Lot title [DEU]: Ersatzneubau Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Holz-, Dachabdichtungs- und Gerüstarbeiten
+
+Lot description [DEU]:
+Holz-, Dachabdichtungs- und Gerüstarbeiten: ca. 19 St. BSH-Binder GL24c L= bis ca. 15,92 m ca. 42 St. Stütze/Balken GL24c L=bis ca. 5,10 m ca. 41 St. Sützen/Balken C24 L= bis ca. 28,72 m ca. 91 m Schwelle Bauschnittholz C24 ca. 803 m² Brettsperrholz-Kastenelement/ ca. 393 m2 Brettsperrholzdecke ca. 1.235 m² Holzrahmenbau-Außenwand-Dämmebene ca. 305 m² Holzrahmenbau-Innenwand-Dämmebene ca. 45 m² massive Brettsperrholz-Innenwand ca. 1.310 m² Fassadenbekleidung Boden-Deckel-Schalung ca. 830 m² Abdichtung Bodenplatte ca. 1.380 m² 1. Abdichtungsbahn d=ca. 3,5mm ca. 1.380 m² 2. Abdichtungsbahn als Oberlage, DO/E1 KTP S5 (heiß verklebt)d=ca. 5,2mm ca. 1.204 m² EPS-Dämmung / ca. 9 m² XPS-Dämmung ca. 4 St. Flachdachfester 1,00x1,00m / RWA-Fenster 1,50x1,50m ca. 106 m Regenfallrohr ca. 192 m Flachdachgeländer ca. 1.870 m² Fassadengerüst LK 4 W09, inkl. ca. 30 Wochen Gebrauchsüberlassung ca. 4 St. Treppentürme inkl. ca. 30 Wochen Gebrauchsüberlassung ca. 1 St. Rollgerüst inkl. ca. 30 Wochen Gebrauchsüberlassung

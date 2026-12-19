@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 730596-2026
+Notice type: cn-standard
+Publication date: 2026-10-22+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Innenputzarbeiten
+Notice title [ENG]: Germany – Plastering work – Innenputzarbeiten
+Procedure title [DEU]: Innenputzarbeiten
+Buyer [DEU]: Der Kreisausschuss, Hochbau- und Liegenschaftsamt
+CPV: 45410000, 45321000
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-19+01:00
+Procedure identifier: 064c76b8-f16e-4eb7-b78b-59ae15638b96
+Official language: DEU
+
+Procedure description [DEU]:
+Innenputzarbeiten für die Erweiterung der Paul-Maar-Schule in Flörsheim am Main Im viergeschossigen Neubau (3 Vollgeschosse und 1 Staffelgeschoss mit Technikraum ) befinden sich überwiegend Klassen- und Gruppenräume, eine Aufbereitungsküche, eine Mensa, eine Bibliothek sowie die üblichen Nebenräume wie Toiletten, Lager, Geräteräume sowie Putzmittelräume.
+Lot title [DEU]: Innenputzarbeiten
+
+Lot description [DEU]:
+Innenputzarbeiten an Wänden im EG bis DG Untergrund: Neubau aus Mauerwerk und Stahlbeton Kleinflächen mit Wärmedämmverbundsystem im Innenraum

@@ -1,0 +1,37 @@
+Source: World Bank procurement notices
+Notice: OP00446610
+Notice type: Contract Award
+Notice date: 22-May-2026
+Country: India
+Project: P169111 - Second National Ganga River Basin Project
+Bid reference: IN-NMCG-525224-CW-RFB
+Bid description: Begusarai STP and Sewerage Scheme
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P169111-Second National Ganga River Basin Project
+Loan/Credit/TF Info:IBRD-91360
+Bid/Contract Reference No:IN-NMCG-525224-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Begusarai STP and Sewerage Scheme
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2019/12/31
+Duration of Contract
+17 Year(s)
+Awarded Bidder(s):
+KEVADIYA CONSTRUCTION PRIVATE LIMITED (419038)
+[REDACTED]
+Country: India
+TOSHIBA WATER SOLUTIONS PRIVATE LIMITED (459497)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 2368551949.60
+Signed Contract price
+INR 2368551949.60

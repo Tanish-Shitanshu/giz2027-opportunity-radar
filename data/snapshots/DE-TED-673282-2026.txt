@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 673282-2026
+Notice type: pin-only
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Generalsanierung SPFZ Forchheim Elektroinstallationen
+Notice title [ENG]: Germany – Electrical fitting work – Generalsanierung SPFZ Forchheim Elektroinstallationen
+Procedure title [DEU]: Generalsanierung SPFZ Forchheim Elektroinstallationen
+Buyer [DEU]: Landratsamt Forchheim
+CPV: 45311200, 45315600, 31625200, 35710000
+Place of performance (NUTS): DE248
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Elektroinstallation: Die ausgeschriebenen Leistungen umfassen unter anderem: • Niederspannungsinstallationen • Energieverteilungen und Unterverteilungen • Kabel- und Leitungsanlagen • Installationssysteme und Brüstungskanäle • Beleuchtungsanlagen einschließlich LED-Leuchten • Sicherheitsbeleuchtung • Brandmeldeanlagen / Feuerwehrperipherie • Elektroakustische Anlagen (ELA), soweit vorgesehen • Daten- und Kommunikationsinstallationen • Anschluss und Integration technischer Anlagen • Prüfungen gemäß den geltenden Normen und Vorschriften • Dokumentation der ausgeführten Anlagen Die Ausführung hat entsprechend den anerkannten Regeln der Technik, den gültigen DIN-/VDE-Vorschriften sowie den Vorgaben der Planung und Ausschreibung zu erfolgen.

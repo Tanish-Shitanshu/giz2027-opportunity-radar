@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 785572-2026
+Notice type: cn-standard
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Innenputzarbeiten
+Notice title [ENG]: Germany – Plastering work – Innenputzarbeiten
+Procedure title [DEU]: Innenputzarbeiten
+Buyer [DEU]: Herzzentrum Dresden GmbH
+CPV: 45410000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-15+01:00
+Procedure identifier: a2a15ad9-6266-4956-baa5-4852357998ff
+Official language: DEU
+
+Procedure description [DEU]:
+Leistungsbereiche nach STLB 023 - Putz- und Stuckarbeiten ca. 23.500 m² Wandputzflächen, davon: ca. 14.400 m² Gips-Kalkputz auf Stahlbeton- und Kalksandsteinwänden ca. 9.100 m² Kalk-Zementputz ca. 2.100 m Laibungen
+Lot title [DEU]: Innenputzarbeiten
+
+Lot description [DEU]:
+Leistungsbereiche nach STLB 023 - Putz- und Stuckarbeiten ca. 23.500 m² Wandputzflächen, davon: ca. 14.400 m² Gips-Kalkputz auf Stahlbeton- und Kalksandsteinwänden ca. 9.100 m² Kalk-Zementputz ca. 2.100 m Laibungen

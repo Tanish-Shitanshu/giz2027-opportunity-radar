@@ -1,0 +1,20 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 309883-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Teilnahmewettbewerb: Erweiterung der Infiltrationswasseraufbereitung Wasserwerk Hohe Ward - bautechnische Ausführung
+Notice title [ENG]: Germany – Building construction work – Teilnahmewettbewerb: Erweiterung der Infiltrationswasseraufbereitung Wasserwerk Hohe Ward - bautechnische Ausführung
+Procedure title [DEU]: Teilnahmewettbewerb: Erweiterung der Infiltrationswasseraufbereitung Wasserwerk Hohe Ward - bautechnische Ausführung
+Buyer [DEU]: Stadtnetze Münster GmbH
+CPV: 45210000
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: f71ae6cc-7ff4-4f31-8613-ade3f22068a2
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem geplanten Gebäude handelt es sich um ein freistehendes eingeschossiges Gebäude mit den Außenabmessungen L x B von rd. 51,15 m x 25,4 m ohne Unterkellerung. Das Gebäude dient der Unterbringung der verfahrens- und elektrotechnischen Anlagen der Wasseraufbereitung, sowie der erforderlichen Betriebsmittellagerung und -dosierung. Im Gebäude sind mehrere Wasserbehälter aus Stahlbeton integriert. Auf dem Dach soll eine Photovoltaikanlage installiert werden. Im nördlichen Grundstücksbereich hinter dem Aufbereitungsgebäude sind Anlagen zur Spülwasseraufbereitung (SWA) geplant. Diese bestehen aus 2 Absetzbecken, 1 Schlammeindicker sowie einem kleinen zusätzlichen Technikgebäude (BGF = rd. 25m2) zur Unterbringung der erforderlichen Dosieranlage der SWA und elektrotechnischen Anlagen.
+Lot title [DEU]: Teilnahmewettbewerb: Erweiterung der Infiltrationswasseraufbereitung Wasserwerk Hohe Ward - bautechnische Ausführung
+
+Lot description [DEU]:
+Der Auftraggeber beabsichtigt die bauliche Erweiterung und Erneuerung des Wasserwerks Hohe Ward. Das vorliegende Los umfasst die bautechnische Ausführung einschließlich ausgewählter Leistungen der technischen Gebäudeausrüstung. Der Leistungsumfang dieses Loses erstreckt sich auf die Kostengruppe KG 300 - Bauwerk - Baukonstruktion gem. DIN 276, sowie die Installation der sanitären Anlagen (Kostengruppe 410) und die Errichtung einer Photovoltaikanlage (KG 440) auf dem Betriebsgebäude. Im Rahmen der baulichen Leistungen sind ferner die drei Becken der Spülwasseraufbereitung - ohne technische Ausrüstung - sowie das zugehörige Technikgebäude und das Fundament einer Siloanlage herzustellen. Nicht Bestandteil der Ausschreibung sind: - Die nutzungsspezifischen, verfahrenstechnischen und elektrotechnischen Anlagen des Wasserwerks - Die erdverlegten Rohrleitungen und weiteren Tiefbaumaßnahmen außerhalb des Baufeldes Diese Leistungen werden vom Auftraggeber einem anderen Los vergeben und ausgeführt. Die Arbeiten finden in Teilen parallel statt. Vor Beginn der Bauausführung sind im Baufeld Maßnahmen zur Verbesserung der Baugrundverhältnisse vorgesehen. Diese erfolgen gesondert im Vorfeld der Hauptbaumaßnahme und sind daher nicht Teil der Ausschreibung.

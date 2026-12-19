@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 376962-2026
+Notice type: can-standard
+Publication date: 2026-06-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulgebäude – Erweiterung Carl-von-Linde-Gymnasium - Zimmererarbeiten
+Notice title [ENG]: Germany – Construction work for school buildings – Erweiterung Carl-von-Linde-Gymnasium - Zimmererarbeiten
+Procedure title [DEU]: Erweiterung Carl-von-Linde-Gymnasium - Zimmererarbeiten
+Buyer [DEU]: Stadt Kempten (Allgäu)
+Winner [DEU]: Holzbau Driendl GmbH & Co. KG
+CPV: 45214200, 45422000, 45261100, 44112400
+Place of performance (NUTS): DE273
+Procedure type: open
+Contract nature: works
+Total value: 162371.87 EUR
+Result value: 162371.87 EUR
+Procedure identifier: 9a5473f3-c5ad-4dfb-a60a-a126e188dc2b
+Official language: DEU
+
+Procedure description [DEU]:
+Satteldach: Aufrichten und Abbinden Bauholz Dachstuhl: ca. 41 m³, Wärmedämmung Zelluloseflocken d=20cm ca. ca. 761 m², Dachfläche (Unterdeckbahnen/ Schalungen/ Trennlagen) ca. 849 m², Dachschrägeninnenbekleidung OSB ca. 693 m²
+Lot title [DEU]: Erweiterung Carl-von-Linde-Gymnasium - Zimmererarbeiten
+
+Lot description [DEU]:
+Satteldach: Aufrichten und Abbinden Bauholz Dachstuhl: ca. 41 m³, Wärmedämmung Zelluloseflocken d=20cm ca. ca. 761 m², Dachfläche (Unterdeckbahnen/ Schalungen/ Trennlagen) ca. 849 m², Dachschrägeninnenbekleidung OSB ca. 693 m²

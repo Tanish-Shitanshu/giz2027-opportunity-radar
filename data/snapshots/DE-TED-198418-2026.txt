@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 198418-2026
+Notice type: cn-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-05 Außentüren, Alu-Glas-Fassaden
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-05 Außentüren, Alu-Glas-Fassaden
+Procedure title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-05 Außentüren, Alu-Glas-Fassaden
+Buyer [DEU]: Burgenlandkreis
+CPV: 45421100
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 323932.2 EUR
+Estimated value: 323932.2 EUR
+Tender deadline: 2026-04-28+02:00
+Procedure identifier: 412ce9c3-99b9-4dcb-9657-84f4da48acc3
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis als Bauherr beabsichtigt die Errichtung eines neuen Schulcampus auf dem Areal „ Stadtquartier Schönburger Straße “, bestehend aus Schulgebäude und 3 - Felder - Sporthalle. Das ebenfalls auf dem Gelände geplante Zentrum für das Berufsvorbereitende Jahr ( BVJ ) ist nicht Gegenstand dieser Ausschreibung. Das Baufeld für den geplanten Campusneubau befindet sich östlich des Naumburger Zentrums im Geltungsbereich eines rechtsgültigen Bebauungsplanes ( B - Plan Nr . 62 “ Stadtquartier Schönburger Straße" ). Die ehemalige Bebauung sowie die Oberflächenbeläge wurden bereits zurückgebaut. Das Schulgrundstück selbst liegt an der südlich verlaufenden Schönburger Straße sowie an der östlich verlaufenden, im Zuge des B- Plan- Verfahrens neu geplanten und errichteten Dr. - Wilhelm- Kniest- Straße zwischen der Schönburger Straße und der Grochlitzer Straße an. Zum Campus gehört noch das Grundstück mit der Flurstücksnummer 692. Das Straßenquartier zwischen Schönburger- , Rosa-Luxemburg und Grochlitzer Straße ist gekennzeichnet durch eine weitgehend homogen wirkende Bebauung durch meist dreigeschossige Wohngebäude. Das Grundstück ist weitgehend eben und umfasst eine Fläche von 25.196m2. Die baulichen Anlagen des neuen Schulcampus werden auf drei Gebäudebereiche verteilt . In der Angebotsaufforderung sind die Gebäudeteile des Bauvorhabens wie folgt bezeichnet: Teilobjekt A Schulgebäude Das Gebäude, d as die Schulräume der Förderschule, d er Sekundarschule und Teile des BVJ beherbergt, bildet als größte Baumasse das Zentrum der Anlage und ist selbst in drei „ Gebäudekuben“ gegliedert, höhenmäßig gestaffelt zwischen zwei und vier Obergeschossen. D ie drei Baukörperbereiche sind jeweils um einen Innenhofkern gegliedert. Die Gebäude werden in Massivbauweise mit tragenden Wänden und Stützen aus Stahlbeton sowie Stahlbetondecken mit Flachdach errichtet. Die Gründung erfolgt auf Stahlbetonbodenplatten . Der mittlere Gebäudeteil ( A 1) ist unterkellert, d ie nördlichen und südlichen Gebäudeteile ( A2 und A3 ) sind nicht unterkellert. Teilobjekt B Sporthalle Die Drei -Feld-Sporthalle ist im Anschluss an das Schulgebäude nördlich angeordnet . An dem großen Hallenraum mit DIN- Maßen ( 4 5 x 2 7 m ) schließt sich an der südlichen Längsseite ein zweigeschossiger Funktionstrakt an. Die Gebäudegründung für den Sozialtrakt erfolgt als Plattengründung mit bewehrten Stahlbeton- Bodenplatten, die Halle wird mit Einzelfundamenten und Fundamentstreifen unter den Außenwänden gegründet. Die tragenden Wände, Stützen sowie die Geschossdecken im Sozialtrakt werden in Stahlbetonbauweise errichtet. Das Hallendach wird mit Leimholzbindern und einer Tragschale aus Stahltrapezblech ausgebildet. Werkstattgebäude des BVJ (Bauteil C) nicht Gegenstand dieser Ausschreibung
+Lot title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-05 Außentüren, Alu-Glas-Fassaden
+
+Lot description [DEU]:
+Teilobjekt A Schule - ca. 125 m² Pfosten- Riegel- Fassaden aus Aluminium, wärmegedämmt - 20 Stk. Einsatzelemente Fenster und 6 St Außentüren - 2 Stk. Außentürelemente mit 2 Einzeltüren und Seitenteil, Größe ca. 11 m² - 2 Stk. Außentürelemente mit 1 Einzeltür und Seitenteil, Größe ca. 6,5 m² - 5 Stk. Außentürelemente, Größe bis 3 m2 - ca. 100 m² selbsttragendes Alu-Glasdach mit Öffnungselement als Rauchabzug Teilobjekt B: Sporthalle - ca. 32 m² Pfosten- Riegel- Fassaden aus Aluminium, wärmegedämmt - 2 Stk. Einsatzelemente Fenster (motorisch betrieben) und 2 Stk. Außentüren - 1 Stk. Außentürelement, 2-flüglig - ca. 3 m² Pfeilerbekleidung aus gekantetem Aluminiumblech

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884780-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Förderanlagen 1 nach Aufzugsrichtlinie
+Notice title [ENG]: Germany – Construction work – Förderanlagen 1 nach Aufzugsrichtlinie
+Procedure title [DEU]: Förderanlagen 1 nach Aufzugsrichtlinie
+Buyer [DEU]: Stadt Augsburg
+Winner [DEU]: Brobeil Aufzüge GmbH & Co. KG
+CPV: 45000000, 42417000
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Total value: 1164943 EUR
+Result value: 1164943 EUR
+Procedure identifier: 86c79758-25a3-4895-9094-ad3c78a3c01f
+Official language: DEU
+
+Procedure description [DEU]:
+-2 Stk. Personenaufzüge Seil o. MR, v= 1,6 m/s, 1x Evakuierungsaufzug, DIN EN 81­20/50 (EN ISO 8100­1/2) -1 Stk Personen­-/Lastenaufzug für Kulissentransport, Q= 5 t, Hydraulik, mit Sondertüren und Brandschutzvorhängen, DIN EN 81­ 20/50 (EN ISO 8100­1/2) ­- 4 Stk. Personenaufzüge Seil o. MR, v= 1 m/s, DIN EN 81­20/50 (EN ISO 8100­1/2), Q= 1x 630 kg, 3x 1.800 kg
+Lot title [DEU]: Förderanlagen 1 nach Aufzugsrichtlinie
+
+Lot description [DEU]:
+-2 Stk. Personenaufzüge Seil o. MR, v= 1,6 m/s, 1x Evakuierungsaufzug, DIN EN 81­20/50 (EN ISO 8100­1/2) -1 Stk Personen­-/Lastenaufzug für Kulissentransport, Q= 5 t, Hydraulik, mit Sondertüren und Brandschutzvorhängen, DIN EN 81­ 20/50 (EN ISO 8100­1/2) ­- 4 Stk. Personenaufzüge Seil o. MR, v= 1 m/s, DIN EN 81­20/50 (EN ISO 8100­1/2), Q= 1x 630 kg, 3x 1.800 kg

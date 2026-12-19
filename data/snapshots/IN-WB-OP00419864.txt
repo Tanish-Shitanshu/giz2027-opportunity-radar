@@ -1,0 +1,34 @@
+Source: World Bank procurement notices
+Notice: OP00419864
+Notice type: Contract Award
+Notice date: 08-Jan-2026
+Country: India
+Project: P178418 - Tripura Rural Economic Growth and Service Delivery Project
+Bid reference: IN-SSA-518274-CW-RFQ
+Bid description: Renovation of PIU Nodal Officer Office
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P178418-Tripura Rural Economic Growth and Service Delivery Project
+Loan/Credit/TF Info:IBRD-95680
+Bid/Contract Reference No:IN-SSA-518274-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Renovation of PIU Nodal Officers' Room
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/10/30
+Duration of Contract
+30 Day(s)
+Awarded Bidder(s):
+B & B ENTERPRISE (1050558)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 480540.00
+Evaluated Bid Price
+INR 480540.00
+Signed Contract price
+INR 480540.00

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 364870-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Umbau und Sanierung Grundschule Süd Altötting ARC_LV01_Abbrucharbeiten
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Umbau und Sanierung Grundschule Süd Altötting ARC_LV01_Abbrucharbeiten
+Procedure title [DEU]: Umbau und Sanierung Grundschule Süd Altötting ARC_LV01_Abbrucharbeiten
+Buyer [DEU]: Stadt Altötting
+CPV: 45110000, 45000000
+Place of performance (NUTS): DE214
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-24+02:00
+Procedure identifier: b3af3aa5-d68d-4802-affd-34c1bb360bbc
+Official language: DEU
+
+Procedure description [DEU]:
+- Schutzeinrichtungen wie z.B. 1.500 m² Folienabschottung, Unterdruckgeräte 5.000 und 10.000 m³/h, Personen- und Materialschleusen - Schadstoffentfernung: ca. 25 m² asbesthaltige Faserzementplatten, 200 m² KMF-Dämmung flächig, ca. 264 m² als Deckenauflage und ca. 1.270 m an Leitungen, ca. 543 m² asbesthaltige Wandbeschichtungen, ca. 868 m² asbesthaltige Bodenaufbauten, ca. 1.587 m² asbesthaltige Trockenbauwände, ca. 743 m² mit PCP behandelte Holzkonstruktionen, Ausbau und Zerlegen von ca. 85 Stück Heizkörper mit asbesthaltigen Dichtungen - Abbrucharbeiten: Elektro- und Sanitärinstallationen, ca. 1.417 m² Flachdachaufbauten, ca. 214 m² Vordachkonstruktion, ca. 1.644 m² Leichtbau-Decken, ca. 2.054 m² Schalung Rippendecke, ca. 17 m³ Stahlbeton-Treppen, ca. 14 m² Stahlbeton-Decken, ca. 1.347 m² Fußbodenaufbau, 1.320 m² GK-Trockenputz, 120 m³ Innenwände, 63 Stück Fensterelemente, ca. 93 m³ Außenwände, ca. 820 m² WDVS und ca. 215 m² Fassadenbekleidungen
+Lot title [DEU]: Sanierung und Umbau Grundschule Süd Altötting LV_01_Abbrucharbeiten
+
+Lot description [DEU]:
+- Schutzeinrichtungen wie z.B. 1.500 m² Folienabschottung, Unterdruckgeräte 5.000 und 10.000 m³/h, Personen- und Materialschleusen - Schadstoffentfernung: ca. 25 m² asbesthaltige Faserzementplatten, 200 m² KMF-Dämmung flächig, ca. 264 m² als Deckenauflage und ca. 1.270 m an Leitungen, ca. 543 m² asbesthaltige Wandbeschichtungen, ca. 868 m² asbesthaltige Bodenaufbauten, ca. 1.587 m² asbesthaltige Trockenbauwände, ca. 743 m² mit PCP behandelte Holzkonstruktionen, Ausbau und Zerlegen von ca. 85 Stück Heizkörper mit asbesthaltigen Dichtungen - Abbrucharbeiten: Elektro- und Sanitärinstallationen, ca. 1.417 m² Flachdachaufbauten, ca. 214 m² Vordachkonstruktion, ca. 1.644 m² Leichtbau-Decken, ca. 2.054 m² Schalung Rippendecke, ca. 17 m³ Stahlbeton-Treppen, ca. 14 m² Stahlbeton-Decken, ca. 1.347 m² Fußbodenaufbau, 1.320 m² GK-Trockenputz, 120 m³ Innenwände, 63 Stück Fensterelemente, ca. 93 m³ Außenwände, ca. 820 m² WDVS und ca. 215 m² Fassadenbekleidungen

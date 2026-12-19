@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 519729-2026
+Notice type: cn-standard
+Publication date: 2026-07-28+02:00
+Notice title [DEU]: Deutschland – Kanalisationsarbeiten – Freigefälleleitung Grasbruchweg
+Notice title [ENG]: Germany – Sewerage work – Freigefälleleitung Grasbruchweg
+Procedure title [DEU]: Freigefälleleitung Grasbruchweg
+Buyer [DEU]: Stadt Burgwedel
+CPV: 45232410, 45231110, 45112000, 45111100, 45262660
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 1358425 EUR
+Estimated value: 1358425 EUR
+Tender deadline: 2026-08-03+02:00
+Procedure identifier: b1000000-c0de-4000-a000-00d461762794
+Official language: DEU
+
+Procedure description [DEU]:
+In Fuhrberg erfolgt die Entwässerung von circa 80 % der Haushalte durch das Pumpwerk PW16 "Grasbruchweg". Von diesem Pumpwerk wird das Abwasser über den bestehenden Schmutzwasserkanal DN 200 zum bereits vorhandenen Klärwerk geleitet. Zur zusätzlichen Sicherheit bei Zulaufspitzen des ankommenden Wassers wird der bestehende Schmutzwasserkanal DN 200 durch größere Freigefälleleitungen mit den Nennweiten DN 400 und DN 1200 ersetzt. Das hier ausgeschriebene Los 2 der Gesamtmaßnahme umfasst die Neuverlegung der ge planten Freigefälleleitung vom Pumpwerk 16 im Grasbruchweg bis zum Pumpwerk Fuhrberg. Das Vorhaben ist als erdverlegte Leitung aus Stahlbeton (SB) und Polypropylen (PP) in offener Bauweise geplant. Die Trassenlänge beträgt ca. 590 m einschließlich Schächten sowie ca. 50 m Hausanschlussleitungen. Darüber hinaus gehören der Rückbau und die fachgerechte Entsorgung der bestehenden Asbestzementleitungen, die fachgerechte An bindung des Bestands Hausanschlüsse an den neuen Kanal, die Herstellung des Anschlus ses im Bereich des Pumpwerks 16 sowie die Einrichtung und der spätere Rückbau der erforderlichen Provisorien zum Leistungsumfang. Zusätzlich umfasst das Los die Wiederherstellung der Straße nach der Kanalverlegung und dem Rückbau der Asbestzementleitung. Leistungsumfang: ca. 3.200 m³ Erdarbeiten nach ATV DIN 18300 ca. 2.000,00 m² Verbauarbeiten nach ATV DIN 18303 ca. Wasserhaltungsarbeiten nach ATV DIN 18305 ca. 1.500 m² Verkehrswegebauarbeiten ca. 500 m Entwässerungskanalarbeiten nach ATV DIN 18306 ca. 620 m Abbruch- und Rückbauarbeiten ca. 550 t Entsorgung von Boden ca. 26 m³ Lieferung und Einbau Schieberschacht
+Lot title [DEU]: Freigefälleleitung Grasbruchweg
+
+Lot description [DEU]:
+In Fuhrberg erfolgt die Entwässerung von circa 80 % der Haushalte durch das Pumpwerk PW16 "Grasbruchweg". Von diesem Pumpwerk wird das Abwasser über den bestehenden Schmutzwasserkanal DN 200 zum bereits vorhandenen Klärwerk geleitet. Zur zusätzlichen Sicherheit bei Zulaufspitzen des ankommenden Wassers wird der bestehende Schmutzwasserkanal DN 200 durch größere Freigefälleleitungen mit den Nennweiten DN 400 und DN 1200 ersetzt. Das hier ausgeschriebene Los 2 der Gesamtmaßnahme umfasst die Neuverlegung der ge planten Freigefälleleitung vom Pumpwerk 16 im Grasbruchweg bis zum Pumpwerk Fuhrberg. Das Vorhaben ist als erdverlegte Leitung aus Stahlbeton (SB) und Polypropylen (PP) in offener Bauweise geplant. Die Trassenlänge beträgt ca. 590 m einschließlich Schächten sowie ca. 50 m Hausanschlussleitungen. Darüber hinaus gehören der Rückbau und die fachgerechte Entsorgung der bestehenden Asbestzementleitungen, die fachgerechte An bindung des Bestands Hausanschlüsse an den neuen Kanal, die Herstellung des Anschlus ses im Bereich des Pumpwerks 16 sowie die Einrichtung und der spätere Rückbau der erforderlichen Provisorien zum Leistungsumfang. Zusätzlich umfasst das Los die Wiederherstellung der Straße nach der Kanalverlegung und dem Rückbau der Asbestzementleitung. Leistungsumfang: ca. 3.200 m³ Erdarbeiten nach ATV DIN 18300 ca. 2.000,00 m² Verbauarbeiten nach ATV DIN 18303 ca. Wasserhaltungsarbeiten nach ATV DIN 18305 ca. 1.500 m² Verkehrswegebauarbeiten ca. 500 m Entwässerungskanalarbeiten nach ATV DIN 18306 ca. 620 m Abbruch- und Rückbauarbeiten ca. 550 t Entsorgung von Boden ca. 26 m³ Lieferung und Einbau Schieberschacht

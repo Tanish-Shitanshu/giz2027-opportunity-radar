@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880458-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Gerüstbau
+Notice title [ENG]: Germany – Scaffolding work – Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Gerüstbau
+Procedure title [DEU]: Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Gerüstbau
+Buyer [DEU]: Stadt Wuppertal
+Winner [DEU]: H.v.K. Hilmer Gerüstbau GmbH
+CPV: 45262100, 45262120
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Total value: 75536.36 EUR
+Result value: 75536.36 EUR
+Procedure identifier: bc523bbe-9bf6-4f11-adaf-fa0ac34df5c6
+Official language: DEU
+
+Procedure description [DEU]:
+TH DBW, Neubau Umkleidegebäude, Gerüstbau
+Lot title [DEU]: Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Gerüstbau
+
+Lot description [DEU]:
+TH DBW, Neubau Umkleidegebäude, Gerüstbau

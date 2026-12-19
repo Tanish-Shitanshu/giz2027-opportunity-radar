@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 712315-2026
+Notice type: can-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Holzbau-Wiederholung
+Notice title [ENG]: Germany – Woodwork – Holzbau-Wiederholung
+Procedure title [DEU]: Holzbau-Wiederholung
+Buyer [DEU]: ringberlin Halle 2 Projektgesellschaft GmbH
+Winner [DEU]: Green Structures Holzbau GmbH
+CPV: 45422100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Result value: 0.01 EUR
+Estimated value: 0.01 EUR
+Procedure identifier: b1000000-c0de-4000-a000-00d462083263
+Official language: DEU
+
+Procedure description [DEU]:
+Die ausgeschriebenen Arbeiten umfassen die Holzbauleistungen im Neubaubereich über Decke 1. OG aus Stahlbeton. Die Wände werden als Holztafelwände (Fertigteile), die Decken als CLT Deckenkonstruktion, teilweise mit Rippen ausgebildet. Die Bekleidung der Holztafelwände erfolgt mit Gipsfaserplatten innen- und außenseitig. Die Decken liegen zusätzlich auf Stützen und Unterzügen aus Furnierschichtholz bzw-Brettholz auf.
+Lot title [DEU]: Holzbau-Wiederholung
+
+Lot description [DEU]:
+Die ausgeschriebenen Arbeiten umfassen die Holzbauleistungen im Neubaubereich über Decke 1.OG aus Stahlbeton. Die Wände werden als Holztafelwände (Fertigteile), die Decken als CLT Deckenkonstruktion, teilweise mit Rippen ausgebildet. Die Bekleidung der Holztafelwände erfolgt mit Gipsfaserplatten innen- und außenseitig. Die Decken liegen zusätzlich auf Stützen und Unterzügen aus Furnierschichtholz bzwBrettholz auf. Bei der Ausführung sind statische Vorgaben aus frei gegebenen Positionsplänen der Ausführungsstatik sowie eingepflegter eigener Werks- und Montageplanung in die Ausführungsplanung zu berücksichtigen. In der Ausführungsplanung sowie der Ausführung der Holzbauarbeiten sind wämeschutzund schallschutztechnische Anforderungen berücksichtigt. Flächen zum zwischenzeitlichen Aufstellen der Baustelleneinrichtung sowie zur Nutzung als Zwischenlagerplatz für anfallendes Material sind gemäß Baustelleneinrichtungsplan vorhanden. Wasser-, Strom- und Abwasseranschlüsse werden durch die gesonderte Vergabe der Zentralen Baustelleneinrichtung bereitgestellt. Folgende Hauptleistungen vom 2.-4.OG sind auszuführen: - Werks- und Montageplanung sowie Abbundplanung für sämtliche Holzbauteile - Herstellung, Lieferung und Montage der Holztafelwände einschl. Beplankungen - Herstellung, Lieferung und Montage der Stützen, Haupt- und Nebenträger aus Furnierschichtbzw. Brettschichtholz - Herstellung, Lieferung und Montage der CLT Decken mit und ohne Rippen einschl. Rückverankerung an Stahlbetonbauteile.

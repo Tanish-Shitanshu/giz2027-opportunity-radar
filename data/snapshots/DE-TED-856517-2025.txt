@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856517-2025
+Notice type: cn-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbau / Erdarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbau / Erdarbeiten
+Procedure title [DEU]: Rohbau / Erdarbeiten
+Buyer [DEU]: Evangelische Kirche von Westfalen Das Landeskirchenamt
+CPV: 45223220, 45112000, 45223500, 45262310, 45262300, 45262500
+Place of performance (NUTS): DEA46
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-19+01:00
+Procedure identifier: 019b2b5e-724e-4d25-836b-54aab973e58a
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau / Erdarbeiten
+Lot title [DEU]: Rohbauarbeiten
+Lot title [DEU]: Erdarbeiten
+
+Lot description [DEU]:
+Anforderung an nachhaltige Materialgewinnung für Betonbauteile (mind. 30% Recyclingbeton) Ca. 280 lfdm Bauzaun Ca. 200 m3 Erdaushub Ca. 220 lfdm Grundleitungen Ca. 250 m3 Magerbeton Ca. 1.200 m2 Dämmung unter der Sohle und am Sockel Ca. 1.550 m2 Frischbetonverbundfolie Ca. 530 m3 WU-Stahlbetonsohle Ca. 410 m3 Stahlbetonwände Ca. 670 m2 Stahlbetondecken Ca. 150 to Bewehrungsstahl Ca. 470 lfdm Leerrohrinstallationen in Betonwänden 6 Spannbetonbinder l=27,7 m Ca. 116 lfdm Stahlbeton-Attikafertigteil Ca. 162 m2 KS-Mauerwerk
+
+Lot description [DEU]:
+Anforderung an nachhaltige Materialgewinnung für Beton- und Schottertragschicht (mind. 30% Recyclingbeton + Schotter) Baustelleneinrichtung Ca. 48 lfdm Winkelstützwände h=160-180 cm Ca. 5.000 m3 Erdaushub Ca. 800 m3 Schotter-Tragschicht Ca. 165 m3 Magerbeton

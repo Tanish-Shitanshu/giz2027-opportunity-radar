@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 166455-2026
+Notice type: cn-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Stahlbetonkonstruktionen – Balkonarbeiten, Tessiner Weg 2-6, 8-8A, Winkelriedstr. 16-19, 13407 Berlin
+Notice title [ENG]: Germany – Reinforced-concrete structures – Balkonarbeiten, Tessiner Weg 2-6, 8-8A, Winkelriedstr. 16-19, 13407 Berlin
+Procedure title [DEU]: Balkonarbeiten, Tessiner Weg 2-6, 8-8A, Winkelriedstr. 16-19, 13407 Berlin
+Buyer [DEU]: GESOBAU AG
+CPV: 45223500
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-13+02:00
+Procedure identifier: 02e2fa05-7ed4-4c04-aa45-2d7ea1981ebe
+Official language: DEU
+
+Procedure description [DEU]:
+Die Wohnhäuser Winkelriedstraße 16-19 und Tessiner Weg 2-6, 8-8A sind Teil einer Wohnanlage und wurden zwischen 1958 und 1964 als Mauerwerksbauten errichtet, sie bestehen durchweg aus einem Kellergeschoss, überwiegend vier Wohngeschossen und den im Jahr 2025 fertiggestellten Dachaufstockungen.
+Lot title [DEU]: Balkonarbeiten, Tessiner Weg 2-6, 8-8A, Winkelriedstr. 16-19
+
+Lot description [DEU]:
+Die GESOBAU AG beabsichtigt in den Wohnhäusern Winkelriedstraße 16-19 und Tessiner Weg 2-6, 8-8Adie Erneuerung von 76 Balkonen sowie die Instandsetzung von 16 Balkonen / Loggien, einschl. der dafür nötigen Fassadenreparaturen. Leistungen Balkonarbeiten: - Baustelleneinrichtung - Rodungen - Gerüstbau - Rückbau - Balkonneubau - Instandsetzung Balkone - Fassadenarbeiten

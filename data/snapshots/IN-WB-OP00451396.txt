@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00451396
+Notice type: Contract Award
+Notice date: 16-Jun-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-KERALA SPMU-299676-CW-RFB
+Bid description: DRIP II- Parappar Dam, Thenmala -Painting of radial gate, Fabrication and erection of Additional Stiffners on the radial gates, Fabrication and Erection of Trashrack at Ottakkal weir for RB, LB Canals;  Stop log for emergency gate at Dam Top; Spiral Ladde
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-KERALA SPMU-299676-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Painting of radial gate, Fabrication and erection of Additional Stiffners on the radial gates, Fabrication and Erection of Trashrack at Ottakkal weir for RB, LB Canals Stop log for emergency gate
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/06/14
+Duration of Contract
+12 Month(s)
+Awarded Bidder(s):
+G R INDUSTRIES (1021643)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 10454233.00
+Signed Contract price
+INR 10454233.00

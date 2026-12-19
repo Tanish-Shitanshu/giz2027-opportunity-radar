@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 573829-2026
+Notice type: cn-standard
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Abwasserbeseitigungsanlagen – Anschluss der Kläranlage Trier-Ehrang an das Hauptklärwerk Trier
+Notice title [ENG]: Germany – Sewage work – Anschluss der Kläranlage Trier-Ehrang an das Hauptklärwerk Trier
+Procedure title [DEU]: Anschluss der Kläranlage Trier-Ehrang an das Hauptklärwerk Trier
+Buyer [DEU]: SWT Anstalt des öffentlichen Rechts der Stadt Trier (SWT-AöR)
+CPV: 45232420
+Place of performance (NUTS): DEB21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-17+02:00
+Procedure identifier: 7b252f14-28b8-4599-91fa-8abaf00b63bd
+Official language: DEU
+
+Procedure description [DEU]:
+VE06: Umbauarbeiten Kläranlage Ehrang Tief- und Ingenieurbau
+Lot title [DEU]: Umbauarbeiten Kläranlage Ehrang, Tief- und Ingenieurbau
+
+Lot description [DEU]:
+Aushub für Gräben und Bauwerke: ca. 2.200 m3 PE Rohre SDR 11, DN/OD 400: ca. 36 m PE Rohre SDR 11, DN/OD 250: ca. 32 m PE Rohre SDR 17, DN/OD 400: ca. 15 m PE Rohre SDR 17, DN/OD 140: ca. 10 m PE Rohre SDR 17, DN/OD 90: ca. 55 m PE Rohre SDR 17, DN/OD 40: ca. 70 m PVC Schutzrohr AD 160 und 110: ca. 440 m Überschnittene Bohrpfahlwand DN900: ca. 760 m Bohrung ca. 640 m Beton/Stahlbeton Stahlbeton Bauwerke: ca. 270 m3 Schalung Bauwerke: ca. 1.000 m2 Stahlbetonfertigteilschächte: 2 St einschl. der zugehörigen Nebenleistungen

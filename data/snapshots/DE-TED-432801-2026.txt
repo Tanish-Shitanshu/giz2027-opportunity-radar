@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 432801-2026
+Notice type: pin-only
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – 2. S-Bahn-Stammstrecke München – VE2316HU - Bauabschnitt MüHbf tief, U9, UG NEG
+Notice title [ENG]: Germany – Reinforced-concrete work – 2. S-Bahn-Stammstrecke München – VE2316HU - Bauabschnitt MüHbf tief, U9, UG NEG
+Procedure title [DEU]: 2. S-Bahn-Stammstrecke München – VE2316HU - Bauabschnitt MüHbf tief, U9, UG NEG
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+CPV: 45262310, 45112500, 45221250, 45262212, 45262426
+Place of performance (NUTS): DE212
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Herstellung des Rohbaus der Untergeschosse Neubau Empfangsgebäude (NEG), Vorhaltemaßnahme U9 (VHM U9) Flügel Nord & Süd, Zugangsbauwerk U1/U2, Sperrengeschoss Nord und Süd - Hauptbaumaßnahme

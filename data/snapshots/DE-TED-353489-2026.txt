@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 353489-2026
+Notice type: cn-standard
+Publication date: 2026-05-22+02:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Lüftungs- und Kältetechnische Anlagen
+Notice title [ENG]: Germany – Ventilation installation work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Lüftungs- und Kältetechnische Anlagen
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Lüftungs- und Kältetechnische Anlagen
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45331210
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-26+02:00
+Procedure identifier: 49c78a93-52e3-4729-9193-8143bfbbba33
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Lüftungs- und Kältetechnische Anlagen
+
+Lot description [DEU]:
+Für den Schulerweiterungsbau in Hohen Neuendorf ist eine zentrale Lüftungsanlage mit Wärmerückgewinnung zur Be- und Entlüftung der Unterrichtsräume vorgesehen. Die Anlage wird CO2- und präsenzabhängig geregelt und gewährleistet die erforderliche Innenraumluftqualität gemäß DIN EN 16798-1. Zusätzlich erhält die Lehrküche eine separate Küchenabluftanlage. Die WC-Bereiche werden mechanisch entlüftet. Die Ausführung erfolgt unter Berücksichtigung der Anforderungen an Schall-, Brand- und Wärmeschutz. Für den Serverraum im Untergeschoss ist eine Mono-Split-Kälteanlage mit 5 kW Leistung vorgesehen. Grobmassen: Lüftung: - 1 Stck. Lüftungsgerät mit Wärmerückgewinnung mit 12.000 m³/h Luftvolumenstrom - 1 Stck. Küchen-Abluftgerät Luftvolumenstrom 1.600 m³/h - 1 Stck. Dachventilator Luftvolumenstrom 1.000 m³/h - 280 m² Kanalnetz - 270 m² Kanalformstücke - 50 m² Kanal fettdicht - 200 m Wickelfalzrohr DN 80-315 - 21 Stck Schalldämper DN315 - 12 Stck. Abluftventile - 200 m Textile Zuluftleitungen - 12 Stck. Abluftgitter - 4 Stck. Küchenablufthauben je 320 m3/h. Kälte: - 1 Mono-Splitanlage 5 KW

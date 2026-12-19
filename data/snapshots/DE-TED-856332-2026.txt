@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856332-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Installation von elektrischen Leitungen – V26b Emissionsmessung (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Notice title [ENG]: Germany – Electrical installation work – V26b Emissionsmessung (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Procedure title [DEU]: V26b Emissionsmessung (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Buyer [DEU]: Kommunale Energieverwertung Schwaben gKU
+CPV: 45310000
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-11+01:00
+Procedure identifier: 02c35e9e-09fd-4e78-b199-4f0f5fc1b775
+Official language: DEU
+
+Procedure description [DEU]:
+Das geplante Gebäude besteht aus Hallen für die Klärschlamm-Upcycling-Anlage und einem Verwaltungsgebäude. Die Halle ist ein L-förmiger Baukörper mit einer Gesamtlänge ca. 60 m und einer Breite von ca, 40 m. Die Halle ist Erdgeschossig. Der nördliche Hallenteil, in dem die Anlieferung untergebracht ist, ist teilweise unterkellert. Die Halle wird in Stahlbeton-Skelettbauweise mit Dachtragwerk aus Holzbindern mit Sandwichpaneel ausgeführt. Die gesamte Bruttogrundfläche der Halle beträgt 1.642 m². Im Südwesten der Halle befindet sich das Verwaltungsgebäude, das durch eine Brandwand abgetrennt erstellt wird. Das Verwaltungsgebäude besteht aus einem Erdgeschoss und einem Obergeschoss. Es hat eine Länge von ca. 15 m und eine Breite von ca. 9,9 m. Das gesamte Gebäude wird in massiver Bauart aus Stahlbeton errichtet. Das Dach wird als Flachdach mit Attika und Bitumenabdichtung erstellt. Das Verwaltungsgebäude besteht aus einer Nutzungseinheit. Die Bruttogrundfläche des Verwaltungsgebäudes beträgt ca. 151 m², Höhe 7,00m. Das Leistungsverzeichnis sowie der Ausführungsterminplan werden ergänzend in Bezug genommen.
+Lot title [DEU]: V26b Emissionsmessung (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+
+Lot description [DEU]:
+Emissionsmessung (Schwerpunkte): Lieferung, Montage, Parametrierung und Inbetriebnahme einer kontinuierlichen Emissionsmesseinrichtung (AMS) nach 17. BImSchV an der Pyrolyseanlage. Dazu gehören: - beheizte extraktive Probenahme mit ca. 40 m beheizter Messgasleitung - Analysenschrank für NO, CO, CO2, H2O, O2 und Gesamt-C (FID) - In-situ-Staubmessung - Messung von Abgastemperatur und Abgasdruck - Gasflaschenschrank mit Entspannungsstationen - eignungsgeprüftes Emissionsauswertesystem - Inbetriebnahme, Einrichtung QAL3, Einweisung und Dokumentation Terminvorgaben: Beginn: 01.06.2027; Fertigstellung: 30.11.2027 Im Übrigen werden die Vergabe- und Vertragsunterlagen in Bezug gneommen.

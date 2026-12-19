@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00419493
+Notice type: Invitation for Bids
+Notice date: 07-Jan-2026
+Country: India
+Project: P170811 - Punjab Municipal Services Improvement Project
+Bid reference: IN-LMC-524056-CW-RFB
+Bid description: Modernisation of 1R Disty of Sidhwan Canal to provide water to MC Ludhiana .
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-01-09T00:00:00Z
+Contact organization: Ludhiana Municipal Corporation
+
+Notice text:
+Regarding tender notice.

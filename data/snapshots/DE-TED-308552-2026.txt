@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 308552-2026
+Notice type: can-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – GAZ - Los 23 (Maler- und Putzarbeiten)
+Notice title [ENG]: Germany – Painting work – GAZ - Los 23 (Maler- und Putzarbeiten)
+Procedure title [DEU]: GAZ - Los 23 (Maler- und Putzarbeiten)
+Buyer [DEU]: Landkreis Vorpommern-Greifswald - Der Landrat
+Winner [DEU]: Löcknitzer Maler GmbH
+CPV: 45442100, 45000000, 45400000, 45410000
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 268477.37 EUR
+Result value: 268477.37 EUR
+Procedure identifier: c184840b-e439-4c9b-856b-aae50286a521
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung von Maler- und Putzarbeiten im Rahmen der Errichtung des Neubaus des Gefahrenabwehrzentrums des Landkreis Vorpommern-Greifswald am Standort Greifswald. (Details s. Leistungsbeschreibung).
+Lot title [DEU]: GAZ - Los 23 (Maler- und Putzarbeiten)
+
+Lot description [DEU]:
+Es wird ein 3-geschossiges, rechteckiges Gebäude aus Stahlbeton errichtet. Das EG und das 1.OG erhalten eine kerngedämmte Fassade mit Verblendmauerwerk, das 2.OG erhält eine hinterlüftete Metallfassade. Das 2.OG kragt auf der Nordseite um ca. 2,5m aus. Das Dach besteht aus einem Flachdach auf dem Haustechnikgeräte verortet sind und einem Satteldach mit geringer Neigung unter 5 Grad. Beide Dächer sind mit PV-Modulen belegt und erhalten eine extensive Dachbegrünung. - BGF: ca. 4.550 qm - Gebäudeabmessung: ca. 62,5 m x 24,0 m

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 761369-2026
+Notice type: can-standard
+Publication date: 2026-11-03+01:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – BLB NRW BB/Aachen/AC_N_ BW DoKa San. Abwasseranlagen n.LAK/Erneuerung Kanal, 1.BA, RÜB & Kanal - 080-26-00548
+Notice title [ENG]: Germany – Canal construction – BLB NRW BB/Aachen/AC_N_ BW DoKa San. Abwasseranlagen n.LAK/Erneuerung Kanal, 1.BA, RÜB & Kanal - 080-26-00548
+Procedure title [DEU]: BLB NRW BB/Aachen/AC_N_ BW DoKa San. Abwasseranlagen n.LAK/Erneuerung Kanal, 1.BA, RÜB & Kanal - 080-26-00548
+Buyer [DEU]: Bau- und Liegenschaftbetrieb NRW Bundesbau
+Winner [DEU]: Blandfort Bau GmbH & Co. KG
+CPV: 45247110
+Place of performance (NUTS): DEA2D
+Procedure type: open
+Contract nature: works
+Total value: 2106339.12 EUR
+Result value: 2106339.12 EUR
+Procedure identifier: f7c5d0ea-0e92-4892-85be-778c15f7ccde
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines RÜB sowie Neubau zugehöriger MW-Kanäle im 1. BA
+Lot title [DEU]: BLB NRW BB/Aachen/AC_N_ BW DoKa San. Abwasseranlagen n.LAK/Erneuerung Kanal, 1.BA, RÜB & Kanal - 080-26-00548
+
+Lot description [DEU]:
+6.250 m Bohrlochsondierung Kampfmittel Kanalbau: 3.520 m3 Kanalgraben 86 m Kanal DN1200 B 135 m Kanal DN 1000 B 60 m Kanal DN 500 B 145 m Kanal =< DN/OD 315 PP 17 Schachtbauwerke TV-Inspektion und Dichtigkeitsprüfungen 1.900 m2 Pflasterarbeiten Regenüberlaufbecken: offenes RÜB aus Stahlbeton mit Abmessungen ca. 35 x 13 x 5 m 2.200 m3 Aushub 725 m3 Stahlbeton 1 Stk schlüsselfertiges Betriebshaus dazugehörige Metall- und Schlosserarbeiten elektrotechnische Ausstattung Leerrohr- und Trinkwasseranbindung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 826410-2026
+Notice type: cn-standard
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Abbruch-, Erdbau- und Verbauarbeiten
+Notice title [ENG]: Germany – Demolition work – Abbruch-, Erdbau- und Verbauarbeiten
+Procedure title [DEU]: Abbruch-, Erdbau- und Verbauarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45111100, 45112000, 45262212
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-02+01:00
+Procedure identifier: 3ed10896-ebfa-4af3-9b19-773b1ff1aef8
+Official language: DEU
+
+Procedure description [DEU]:
+Grundschule An der Schäferwiese, Umbau und Erweiterung; VE: Abbruch-, Erdbau und Verbauarbeiten
+Lot title [DEU]: Abbruch-, Erdbau- und Verbauarbeiten
+
+Lot description [DEU]:
+- Abbruch Flachheizkörper Stahl bis BL 1,0 m BH 0,6 m 6 St - Separierung und Entsorgung Bodenbeläge alle Gebäudeteile 175 m2 - Estrich auf Trennlage separieren 200 m2 - Separierung und Entsorgung Bodenaufbau Turnhalle 418 m2 - Nassräume/ WC abbrechen 6 St - Rückbau Dacheindeckung Turnhalle 460 m2 - Rückbau Fassaden Turnhalle 180 m2 - Abbruch Decke über EG 90 m3 - Abbruch Stützen und Wände EG 65 m3 - Abbruch Stützen und Wände KG 30 m3 - Bauschutt Z1.1 nach LVGBT 200 t - Bauschutt Z1.2 nach LVGBT 300 t - Bauschutt Z2 nach LVGBT 100 t - DK 0 – Material 100 t - Träger, Pos. TBW 1 - HEB 400, L = 7,70 m, mit Lockerungsbohrung 12 St - Träger, Pos. TBW 2 - HEB 400, L = 9,80 m, mit Lockerungsbohrung 17 St - Bohrung Bohrpfahl Durchm. 750mm T 10-12m Boden Drehbohrung 323,7 m - Ortbeton Bohrpfahl Stahlbeton C25/30 XC3 XF1 Durchm. 750mm T 10-12m L 10-12m 323,7 m - Bohrung Bohrpfahl Durchm. 500mm T 6-8m Boden Drehbohrung 383,4 m - Bewehrungskorb Bohrpfahl B500 42 t - Leichtprofil Pos. BW2 S275JRC einbringen T 6-7m, mit Lockerungsbohrung 192 m2 - Auffüllung lösen, Gelände lagern Homogenbereich A Oberboden/Auffüllungen T bis 0,8 m 1830 m3 - Elastischer Sportflächenbelag m. Asphaltunterbau, d=2+7 cm, separiert ausbauen 300 m2 - Aufffüllen, verdichten Unebenheiten Verbaubereich Liefermaterial 300 m3 - Boden Baugrube lösen, Gelände lagern Homogenber. B4 Grenzbereich zu B3 4000 m3 - Mehrpreis Abfahren, ext. Zwischenlager Homogenbereich B4 Grenzbereich zu B3 4000 m3 - Mehrpreis für Aushub Boden Homogenbereich B1 bei BK 6/ 7 1000 m3 - Entsorgen/ Verwerten Material Homogenbereich O1 Z0 von Baustelle 500 t - Entsorgen/ Verwerten Material Homogenbereich O1 Z0 von extern. Zwischenlager 8000 t - Entsorgen/ Verwerten Material Homogenbereich O1 Z1.1 von extern. Zwischenlager 1000 t - Entsorgen/ Verwerten Material Homogenbereich O1 Z1.2 von extern. Zwischenlager 400 t

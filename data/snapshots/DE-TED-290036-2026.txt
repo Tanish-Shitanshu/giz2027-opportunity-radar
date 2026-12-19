@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 290036-2026
+Notice type: can-standard
+Publication date: 2026-04-28+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Erw. IGS Stadthagen - Holz-Hybridbau, Rohbau & Holzfassadenarbeiten - Erweiterungsbau
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Erw. IGS Stadthagen - Holz-Hybridbau, Rohbau & Holzfassadenarbeiten - Erweiterungsbau
+Procedure title [DEU]: Erw. IGS Stadthagen - Holz-Hybridbau, Rohbau & Holzfassadenarbeiten - Erweiterungsbau
+Buyer [DEU]: Landkreis Schaumburg - Vergabestelle
+Winner [DEU]: Becker & Sohn GmbH
+CPV: 45200000, 45223220, 45262300, 45262310, 45321000, 45421000, 45421100, 45422000, 45422100, 45443000
+Place of performance (NUTS): DE928
+Procedure type: open
+Contract nature: works
+Total value: 2457042.64 EUR
+Result value: 2457042.64 EUR
+Procedure identifier: bc6ec3c7-ada0-4b0f-9abe-88251c46bdb7
+Official language: DEU
+
+Procedure description [DEU]:
+Im Rahmen der Erweiterung der IGS Schaumburg in Stadthagen werden Rohbau, Holzbau, Stahlbeton- und Holzfassadenarbeiten ausgeschrieben.
+Lot title [DEU]: Erw. IGS Stadthagen - Holz-Hybridbau, Rohbau & Holzfassadenarbeiten - Erweiterungsbau
+
+Lot description [DEU]:
+Informationen zum Umfang der Arbeiten können dem Leistungsverzeichnis entnommen werden.

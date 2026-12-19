@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00481327
+Notice type: Contract Award
+Notice date: 13-Nov-2026
+Country: India
+Project: P179337 - Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Bid reference: IN-AHIDMS-537466-CW-RFB
+Bid description: Repair and renovation work under ASSIST project for (i) GNM School of Nursing, SMCH, Silchar, Assam (ii) B.Sc. Nursing College, Silchar, Assam (iii) GNM Training Centre, Karimganj Civil Hospital, Sribhumi, Assam
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179337-Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Loan/Credit/TF Info:IBRD-95700
+Bid/Contract Reference No:IN-AHIDMS-537466-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Repair and renovation work under ASSIST project for (i) GNM School of Nursing, SMCH, Silchar, Assam (ii) B.Sc. Nursing College, Silchar, Assam (iii) GNM Training Centre, Karimganj CH, Sribhumi, Assam.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/05
+Duration of Contract
+24 Month(s)
+Awarded Bidder(s):
+N BHATTACHARJEE & ASSOCIATES (1088734)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 834766620.31
+Signed Contract price
+INR 834766620.31
+[REDACTED]

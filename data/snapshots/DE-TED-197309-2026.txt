@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 197309-2026
+Notice type: can-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Geschwister-Scholl-Gymnasium in Röthenbach a. d. Pegnitz - Neubau Klassentrakt - Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Geschwister-Scholl-Gymnasium in Röthenbach a. d. Pegnitz - Neubau Klassentrakt - Baumeisterarbeiten
+Procedure title [DEU]: Geschwister-Scholl-Gymnasium in Röthenbach a. d. Pegnitz - Neubau Klassentrakt - Baumeisterarbeiten
+Buyer [DEU]: Landratsamt Nürnberger Land
+Winner [DEU]: GS Schenk Bauunternehmung GmbH
+CPV: 45223220
+Place of performance (NUTS): DE259
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: b91e6cb5-afe9-492d-83a5-a91ef9ea8dc6
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Schulgebäude in Ortbetonbauweise fünf Geschosse: UG, EG, 1.+2.+3.OG Maximale Außenabmessungen: ca. 82 m x 58 m Grundfläche: ca. 3.250 m² Gebäudehöhe über GOK: ca. 18,00 m Erdaushub ca. 12.000m³ Volumen Ortbeton: ca. 6.500 m³ Vorgespannte Halb-FT-Decken: ca 6.400 m² Baustahl: ca. 800 to Perimeterdämmung: ca. 650 m³ Betoneinlegearbeiten: lLeerverrohrung ca. 5.000lfm Entwässerungskanalarbeiten diverse Schächte und Grundleitungen
+Lot title [DEU]: Geschwister-Scholl-Gymnasium in Röthenbach a. d. Pegnitz - Neubau Klassentrakt - Baumeisterarbeiten
+
+Lot description [DEU]:
+Neubau Schulgebäude in Ortbetonbauweise fünf Geschosse: UG, EG, 1.+2.+3.OG Maximale Außenabmessungen: ca. 82 m x 58 m Grundfläche: ca. 3.250 m² Gebäudehöhe über GOK: ca. 18,00 m Erdaushub ca. 12.000m³ Volumen Ortbeton: ca. 6.500 m³ Vorgespannte Halb-FT-Decken: ca 6.400 m² Baustahl: ca. 800 to Perimeterdämmung: ca. 650 m³ Betoneinlegearbeiten: lLeerverrohrung ca. 5.000lfm Entwässerungskanalarbeiten diverse Schächte und Grundleitungen

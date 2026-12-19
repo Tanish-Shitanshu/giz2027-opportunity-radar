@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884290-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Generalsanierung der Turnhalle der Grundschule Kirchheimbolanden - Baustelleneinrichtung
+Notice title [ENG]: Germany – Construction work – Generalsanierung der Turnhalle der Grundschule Kirchheimbolanden - Baustelleneinrichtung
+Procedure title [DEU]: Generalsanierung der Turnhalle der Grundschule Kirchheimbolanden - Baustelleneinrichtung
+Buyer [DEU]: Verbandsgemeinde Kirchheimbolanden
+CPV: 45000000, 45113000
+Place of performance (NUTS): DEB3D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 89b2b697-0448-4d23-917e-5110ae057762
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Gebäude handelt es sich um die Turnhalle der Grundschule in Kirchheimbolanden. Die bestehende Turnhalle wurde in den 1970er Jahren erbaut und soll umfassend saniert und energetisch ertüchtigt werden. Das eingeschossige Gebäude (ca. 46,50 m x 36m ) besteht aus einer Dreifeldsporthalle und einem Nebenraumtrakt, es befindet sich auf der Gesamtliegenschaft der Grundschule. Das Gebäude ist in Massivbauweise errichtet. Die tragende Struktur der Halle besteht aus einer sichtbaren Betonskelettkonstruktion. Geplant ist, das Gebäude zu entkernen, alle Oberflächen zu erneuern sowie notwendige statische und energetische Ertüchtigungen vorzunehmen.Hierzu gehören u.a. Schadstoff- und Betonsanierung sowie statische Ersatzmaßnahmen in Bereichen der räumlichen Umstrukturierung. Zusätzlich wird die Gebäudehülle vollständig energetisch ertüchtigt, um den KfW 55-Standard zu erreichen. Die Kubatur wird in den ursprünglichen Zustand zurückgeführt, das später ergänzte flach geneigte Walmdach wird entfernt, das ursprüngliche Flachdach saniert und als gedämmtes Bitumendach sichtbar erhalten. Das Hallendach erhält zusätzlich eine PV-Anlage.
+Lot title [DEU]: Generalsanierung der Turnhalle der Grundschule Kirchheimbolanden - Baustelleneinrichtung
+
+Lot description [DEU]:
+Baustelleneinrichtung für die Sanierung der Turnhalle: Aufstellen eines Bauzauns, Gesamtlänge ca. 300m mit einer Vorhaltung von 65 Wochen Lieferung und Einrichten von 4 Baustellencontainern Mit einer Vorhaltung von 65 Wochen 4 Hinweisschilder, 200m provisorische Fahrbahnmarkierungen und 17m Absperrbaken.

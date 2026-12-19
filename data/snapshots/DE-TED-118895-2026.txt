@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 118895-2026
+Notice type: can-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung und Modernisierung der Herberzhäuser, Am Marktplatz 1 und 5, 47829 Krefeld - Erd-, Tief- und Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Sanierung und Modernisierung der Herberzhäuser, Am Marktplatz 1 und 5, 47829 Krefeld - Erd-, Tief- und Rohbauarbeiten
+Procedure title [DEU]: Sanierung und Modernisierung der Herberzhäuser, Am Marktplatz 1 und 5, 47829 Krefeld - Erd-, Tief- und Rohbauarbeiten
+Buyer [DEU]: Stadt Krefeld - Zentrales Gebäudemanagement
+Winner [DEU]: WS GmbH Bau & Handel
+CPV: 45223220
+Place of performance (NUTS): DEA14
+Procedure type: open
+Contract nature: works
+Total value: 504466.14 EUR
+Result value: 504466.14 EUR
+Procedure identifier: 036c9141-ef7e-418a-8aab-ad0f1ce78d32
+Official language: DEU
+
+Procedure description [DEU]:
+Erstellen der konstruktiven Grundstruktur der Gebäude für die Erweiterungsbauten zweier denkmalgeschützter Gebäudeteile eines Ensembles. Die Leistungen umfasst die erforderlichen Erd-, Tief- und Rohbauarbeiten, sowie die Entwässerung- und Kanalarbeiten, Beton- und Stahlbetonarbeiten, Maurerarbeiten und Zimmerarbeiten.
+Lot title [DEU]: Sanierung und Modernisierung der Herberzhäuser, Am Marktplatz 1 und 5, 47829 Krefeld - Erd-, Tief- und Rohbauarbeiten
+
+Lot description [DEU]:
+1. Erdarbeiten und Entwässerung - Erdarbeiten inklusive vorbereitender Arbeiten, Bodenarbeiten, Wegebau und Baugruben. - Entsorgung im Rahmen der Erdarbeiten. - Entwässerungskanalarbeiten nach DIN 18306 für beide Häuser. 2. Betonarbeiten der Gründungen/Neubau (Aufzüge u.) Anbau - Betonarbeiten einschließlich Schalung - Herstellung und Schließung von Durchbrüchen in neuem Stahlbeton. - Bewehrungsarbeiten. 3. Mauerarbeiten-Neubau (Aufzüge u.) Anbau - Mauerarbeiten für Neubauten und im Bestand. - Herstellung und Schließung von Durchbrüchen in neuem Mauerwerk. 4. Holzbauarbeiten - Holzbauarbeiten einschließlich Baustelleneinrichtung. - Montage von tragenden Holzbauteilen - Einsatz von Schutznetzen zur Arbeitssicherung. 5. Abdichtungsarbeiten - Abdichtungsarbeiten an Neubau und Bestand - Abdichtung historischer Bauteile, z. B. Waschküche. - Dachabdichtungen.

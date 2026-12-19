@@ -1,0 +1,39 @@
+Source: World Bank procurement notices
+Notice: OP00470311
+Notice type: Contract Award
+Notice date: 22-Sep-2026
+Country: India
+Project: P501071 - Rajasthan Highway Modernization Project (RHMP)
+Bid reference: IN-RSHA-542700-CW-RFB
+Bid description: Development, upgragation and Maintenance  of Mathania-Tinwari-Dechu and Jodhpur-Tinwari on EPC Mode
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P501071-Rajasthan Highway Modernization Project (RHMP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-RSHA-542700-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation, Development and Maintenance of Mathania-Tiwari-DechuSection of SH-61B, from km 0+000 to km 80+000 connecting SH-61 toNH-125 having length 80.573 Km and Jodhpur - Tiwari section of SH-95
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2023/02/08
+Duration of Contract
+550 Day(s)
+Awarded Bidder(s):
+GAWAR CONSTRUCTION LIMITED (379587)
+[REDACTED]
+Country: India
+MUNDAN CONSTRUCTION COMPANY (1128354)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 3175100000.00
+Signed Contract price
+INR 3175100000.00
+[REDACTED]

@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 661487-2026
+Notice type: pin-only
+Publication date: 2026-09-25+02:00
+Notice title [DEU]: Deutschland – Installation von Kesseln – Erneuerung einer Heizzentrale, Kesselanlage
+Notice title [ENG]: Germany – Boiler installation work – Erneuerung einer Heizzentrale, Kesselanlage
+Procedure title [DEU]: Erneuerung einer Heizzentrale, Kesselanlage
+Buyer [DEU]: Stadt Sankt Augustin
+CPV: 45331110
+Place of performance (NUTS): DEA2C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die bestehende Doppelkessel Kesselanlage mit hydraulischer Weiche im Gebäude B der Fritz-Bauer-Gesamtschule Menden in 53757 Sankt Augustin soll aus Betriebssicherheitsgründen durch eine 2erBrennwertkaskade mit Systemtrennung über einen Wärmeaustauscher bis zu dem Verteiler/Sammler erneuert werden. Einschl. der Erneuerung des Kompressors gesteuertem MAG. Die erforderlichen Arbeiten sollen bei laufendem Betrieb in zwei aufeinander folgenden Abschnitten erfolgen. Die Demontage Kessel 1, die Montage einer neuen 2er-Brennwertkesselkaskade (1200 KW) sowie die Kesselkreisverrohrung, die Installation einer Umwälzpumpe, eines Wärmeaustauschers und die Verrohrung bis zum Anschluss des Verteilers/Sammler und des Kompressors gesteuertes Ausdehnungsgefäßes. Zum Abschluss Demontage Kessel 2 mit hydraulischer Weiche.

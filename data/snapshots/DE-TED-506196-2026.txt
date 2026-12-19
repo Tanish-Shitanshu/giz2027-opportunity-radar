@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 506196-2026
+Notice type: can-standard
+Publication date: 2026-07-22+02:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Neubau Wohngebäude und Kinderhaus; Gewerk: Heizungsarbeiten
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Neubau Wohngebäude und Kinderhaus; Gewerk: Heizungsarbeiten
+Procedure title [DEU]: Neubau Wohngebäude und Kinderhaus; Gewerk: Heizungsarbeiten
+Buyer [DEU]: Wohnbau Pfullingen
+Winner [DEU]: Klima- und Sanitärbau GmbH, Erich Kurz
+CPV: 45331000
+Place of performance (NUTS): DE141
+Procedure type: open
+Contract nature: works
+Procedure identifier: c2ff1a5b-e8b9-4f57-a01c-a97fc75f966b
+Official language: DEU
+
+Procedure description [DEU]:
+Heizungsarbeiten
+Lot title [DEU]: Neubau Wohngebäude und Kinderhaus; Gewerk: Heizungsarbeiten
+
+Lot description [DEU]:
+Der Neubau in der Großen Heerstraße in Pfullingen umfasst 40 Wohnungen sowie eine dreigruppige Kindertageseinrichtung. Auf einem massiven Erdge- schoss in Stahlbeton entstehen vier unterschiedlich hohe Wohngebäude in Massiv-Holzbauweise. Die Architektur setzt auf einfache, effiziente Grundrisse, übereinanderliegende Modulbäder und eine klare konstruktive Struktur. Die hinterlüfteten Holzfassaden erhalten eine Lasur, welche zur innenhofzuge- wandten Seite eine stärkere Farbgebung erhält. Ein aufgeständerter Lauben- gang erschließt alle Wohnungen und bietet durch Öffnungen und Begrünung Erschließungsfläche und Aufenthaltsfläche zugleich. Die Kindertageseinrich- tung im Erdgeschoss verfügt über einen geschützten Außenbereich zum 3/8 Kanal. Das Projekt verbindet funktionale, nachhaltige Holzbauweise mit einer klaren architektonischen Haltung und einem starken Fokus auf gemeinschaftli- che Räume und natürliche Materialien. Für das Gewerk Heizungsarbeiten fallen folgende Leistungen an: - 2 Luft-Wasser-Wärmepumpen - Erdleitungen zur Verbindung der Außen- und Inneneinheiten - 2 Pufferspeicher - Automatische Nachspeise- und Entgasungsanlage - 2 Frischwasserstationen - Ausdehnungsgefäße - Heizungsverteilung - Steig- und Verbindungsleitungen - Fußbodenheizung

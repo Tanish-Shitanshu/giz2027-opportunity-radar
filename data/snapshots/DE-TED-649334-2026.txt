@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 649334-2026
+Notice type: cn-standard
+Publication date: 2026-09-21+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – KKE3340 Malerarbeiten Bad 15
+Notice title [ENG]: Germany – Construction work for swimming pool – KKE3340 Malerarbeiten Bad 15
+Procedure title [DEU]: KKE3340 Malerarbeiten Bad 15
+Buyer [DEU]: Berliner Bäder-Betriebe AöR
+CPV: 45212212
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-20+02:00
+Procedure identifier: 9737955e-8d83-4773-9d67-21035146b159
+Official language: DEU
+
+Procedure description [DEU]:
+Malerarbeiten Wellenbad am Spreewaldplatz Wienerstr. 59 H 10999 Berlin
+Lot title [DEU]: KKE3340 Malerarbeiten Bad 15
+
+Lot description [DEU]:
+Anstrich von: a) Wand- und Deckenflächen - GK = 500 m2 - Stahlbeton / Kalkzementputz = 17.500 m2 b) Fußbodenflächen - Zementestrich = 1.545 m2 c) Bestandskabelrinnen - 460 lfdm D) Lüftungskanäle, rechteckig ca. 1,20 xx 050 und rund d = ca. 35 cm - 425 m2

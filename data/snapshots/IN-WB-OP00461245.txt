@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00461245
+Notice type: Contract Award
+Notice date: 07-Aug-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-294291-CW-RFB
+Bid description: Construction of Quality Control Unit Faciliating With Latest Equipments at Ukai Ta.Songadh Dist.Tapi
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-294291-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of New Laboratory Building at Ukai, Taluka Songadh, District Tapi  II Attempt.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/10/29
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+MESARS JAYSHREE NYU CHAMUNDA CONSRUCTION COMPANY (1111613)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 35171345.91
+Signed Contract price
+INR 35171345.91

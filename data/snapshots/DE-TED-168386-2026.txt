@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 168386-2026
+Notice type: can-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Bauwerk 7
+Notice title [ENG]: Germany – Construction work – Neubau Bauwerk 7
+Procedure title [DEU]: Neubau Bauwerk 7
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+Winner [DEU]: Amand Bau NRW GmbH & Co. KG
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA12
+Procedure type: open
+Contract nature: works
+Procedure identifier: 772e715a-3c09-4a8c-ba4a-b1f2d23f0fde
+Official language: DEU
+
+Procedure description [DEU]:
+A 3, AK Kaiserberg (A40), Neubau Bauwerk 7 Die ausgeschriebenen Leistungen dieses Loses umfassen den Neubau des Brückenbauwerks BW 7 (Rampenbauwerk (Überführung Rampe G über Rampe F und H) von Essen kommend in FR Arnheim BW-Nr.4506-838), sowie die Erdbauarbeiten für den Anschluss der Rampen E und G an die Bundesautobahn 3.
+Lot title [DEU]: Neubau Bauwerk 7
+
+Lot description [DEU]:
+Neubau Bauwerk 7 Menge Art der Leistung Herstellung Neubau Bauwerk 7 (Ing.-Bau) Erdbauarbeiten ca. 420 m3 Oberboden abtragen ca.4.360 m3 Baugrubenaushub Homogenbereiche Lös-A (inkl. Damm-Abgrabung) ca. 8.130 m3 Bauwerkshinterfüllung und Herstellung Böschung ca. 275 m3 Baustoﬀ für Bodenaustausch proﬁlgerecht einbauen Entwässerungsarbeiten ca. 415 m2 Dränschicht an erdberührten Flächen von Bauwerken herstellen ca. 50 m Grundrohr für Dränschicht herstellen Schalung- und Betonierarbeiten ca. 310 m2 Herstellung Beton für Sauberkeitsschicht für die Fundamente der Widerlager/ Flügelwände/ Stützwand A 10 und Pfeiler A 20 ca. 1.930 m2 Herstellung Schalung für Fundamente, Widerlager/ Flügelwände/ Stützwände, Pfeiler, Überbau inkl. Quer- und Endquerträger, Kappen und Lagersockel.Schalungsart und Schalungsverlauf nach Unterlagen des AG ca. 205 to Herstellung Betonstahl B500B für Fundamente, Widerlager/ Flügelwände/ Stützwände, Pfeiler, Überbau inkl. Quer- und Endquerträger, Kappen und Lagersockel. ca. 6 to Herstellung Spannstahl 1570/1770 für Überbau. ca. 1.321 m3 Hestellung bewehrten Beton für Fundamente, Widerlager/ Flügelwände/ Stützwände Pfeiler, Überbau inkl. Quer- und Endquerträger, Kappen und Lagersockel. Betonsorte inkl. Expositionsklasse nach Unterlagen des AG. Herstellung Lager, Üko, Geländer 6 St Kalottenlager inkl. Ankerplatte und Lagerteil nach Unterlagen des AG einbauen 24 m Wasserundurchlässige Übergangskonstruktion aus Stahl einbauen ca. 180 m Geschweißtes Stahlgeländer nach Unterlagen des AG einbauen. Abdichtungs- und Asphaltarbeiten ca. 345m2 Betonoberfläche (Fahrbahnplatte) vorbereiten, versiegeln und abdichten ca. 275 m2 Schutzlage unter Kappen herstellen ca. 220 m2 Asphaltschutzschicht (d=3,5 cm, MA 11 S) nach Unterlagen des AG herstellen ca. 220 m2 Asphaltdeckschicht (d=3,5 cm, SMA 8 S) nach Unterlagen des AG herstellen Anschluss Rampen E & G an BAB 3 (Erdbau) ca. 400 m3 Oberboden abtragen ca. 250 m3 Boden bzw. Fels aus Abtragsbereichen profilgerecht lösen, laden und nach Wahl des AN verwerten ca. 1.800 m2 Planum herstellen nach Unterlagen des AG. ca. 1.800 m2 Bodenverbesserung durchführen ca. 7.300 m3 Geeigneten Baustoff liefern, profilgerecht einbauen und verdichten. Boden für den Einbau im Kernbereich der Dammschüttung gemäß Unterlagen des AG. ca. 3.930 m3 Geeigneten Baustoff liefern, profilgerecht einbauen und verdichten. Boden für den Einbau im Böschungsbereich der Dammschüttung gemäß Unterlagen des AG. ca. 120 m Mulde nach Unterlagen des AG herstellen. ca. 675 m2 Geotextil als Trenn- und Filterschicht verlegen ca. 625 m Faschinenstrang, verlegen und mit Pflöcken bündig vernageln ca. 360 m3 Oberboden liefern und profilgerecht andecken ca. 180 m2 Nassansaat mit RSM Regio herstellen

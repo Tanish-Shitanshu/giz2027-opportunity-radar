@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 615339-2026
+Notice type: cn-standard
+Publication date: 2026-09-07+02:00
+Notice title [DEU]: Deutschland – Bau von Hochbehältern für Trinkwasser – Neubau des Hochbehälters Welschneudorf mit Verbindungsleitungen in der Verbandsgemeinde Montabaur
+Notice title [ENG]: Germany – Construction work of elevated tanks for drinking water – Neubau des Hochbehälters Welschneudorf mit Verbindungsleitungen in der Verbandsgemeinde Montabaur
+Procedure title [DEU]: Neubau des Hochbehälters Welschneudorf mit Verbindungsleitungen in der Verbandsgemeinde Montabaur
+Buyer [DEU]: Verbandsgemeindeverwaltung Montabaur
+CPV: 45232154
+Place of performance (NUTS): DEB1B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-09+02:00
+Procedure identifier: ead6eef7-a7c1-4f79-8e28-7e3fea489e19
+Official language: DEU
+
+Procedure description [DEU]:
+Hochbehälter: Baugelände herstellen 5.400 m² Schalung herstellen 2.600 m² Betonstabstahl 125 to Muffendruckrohre GJS div. Größen verlegen 315 m
+Lot title [DEU]: Neubau des Hochbehälters Welschneudorf mit Verbindungsleitungen in der Verbandsgemeinde Montabaur
+
+Lot description [DEU]:
+Hochbehälter: Baugelände herstellen 5.400 m² Schalung herstellen 2.600 m² Betonstabstahl 125 to Muffendruckrohre GJS div. Größen verlegen 315 m

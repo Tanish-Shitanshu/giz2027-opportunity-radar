@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 718673-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – Nürnberg, Regensburger Straße 104 - 106, 390-Gerüstbau
+Notice title [ENG]: Germany – Scaffolding work – Nürnberg, Regensburger Straße 104 - 106, 390-Gerüstbau
+Procedure title [DEU]: Nürnberg, Regensburger Straße 104 - 106, 390-Gerüstbau
+Buyer [DEU]: Bundesagentur für Arbeit, BA-SH GB9
+CPV: 45262100
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: 92ac4514-6886-40b2-9aa1-b7d6f7f2411d
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstbau
+Lot title [DEU]: Nürnberg, Regensburger Straße 104 - 106, 390-Gerüstbau
+
+Lot description [DEU]:
+Die Leistung umfasst Lieferung, Auf- und Abbau sowie Vorhaltung der Gerüste im Innenbereich des Bauteils VII und den Turmdrehkran der Baustelle nach den Planunterlagen, insbesondere: • Fassadengerüste innen Typ C (rd. 50 m) und Typ E im zweigeschossigen Bereich (rd. 869 m²) in Lastklasse 3 mit zugehöriger Vorhaltung, Treppenturm im Gerüst Typ C • Arbeitsplattform als Stützgerüst Typ D (rd. 442 m², Belag +7 m) mit Gitterträgern, Auflagerriegeln und Wandkonsolen einschließlich Vorhaltung • Arbeits- und Traggerüste im Innenbereich, Konsolen, Seitenschutz am Emporenrand, Rollgerüste und Treppenturm Arbeitsgerüst innen • Turmdrehkran (Ausladung 40-45 m, Übergabe auf den Dachflächen): Antransport, Montage, Demontage, Abtransport und Vorhaltung ohne Kranführer (rund 8 Monate); Kranführer auf Abruf (350 Stunden) • Mobilkran für das Versetzen der Auflagerrahmen der Lichtbänder (ein Einsatz, 16 Einsatzstunden, mit Schwenkbereichsbegrenzung) • Winterbaumaßnahmen, Bauunterbrechungen aufgrund besonderer Ereignisse, Stundenlohnarbeiten, Dokumentation und statischer Nachweis der Gerüstkonstruktion Das Leistungsverzeichnis umfasst 52 Positionen in einem Leistungsbereich (Gerüstbauarbeiten) mit den Abschnitten Baustelleneinrichtung, Gerüst Innenbereich nach Typen, Gerüste generell, Baukran (Turmdrehkran mit Kranführer auf Abruf, Mobilkran), Winterbaumaßnahmen, Stundenlohnarbeiten sowie Dokumentation und Nachweise; Wertung und Zuschlag erfolgen auf das gesamte Leistungsverzeichnis, es wird nicht in Lose aufgeteilt. Alle Positionen sind Grundpositionen mit festen Mengen. Wartungsleistungen sind nicht Bestandteil des Leistungsverzeichnisses.

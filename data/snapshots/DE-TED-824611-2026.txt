@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 824611-2026
+Notice type: cn-standard
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – BLB NRW BB/Aachen/AC LöKa Neubau U-geb. III u. V/KKE 21 - RLT - 080-26-00753
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – BLB NRW BB/Aachen/AC LöKa Neubau U-geb. III u. V/KKE 21 - RLT - 080-26-00753
+Procedure title [DEU]: BLB NRW BB/Aachen/AC LöKa Neubau U-geb. III u. V/KKE 21 - RLT - 080-26-00753
+Buyer [DEU]: Bau- und Liegenschaftbetrieb NRW Bundesbau
+CPV: 45331000
+Place of performance (NUTS): DEA2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-11+01:00
+Procedure identifier: 370bea44-23b7-48be-a3fc-246046e80027
+Official language: DEU
+
+Procedure description [DEU]:
+Bei der Baumaßnahme handelt es sich um Neubauten von zwei Unterkunftsgebäuden in der Löwensteinkaserne in Aachen. Sie gehört zu den Liegenschaften, die der BLB NRW NL Bundesbau für die BImA betreut und bearbeitet. Die Baukörper sind langgezogene, nicht unterkellerte dreigeschossige Riegel. Als oberer Abschluss wird ein Satteldach mit einer Neigung von 30° aufgesetzt. Im Dachraum werden Lüftungsleitungen verlegt, ansonsten bleibt das Geschoss ungenutzt. Die Gebäude werden in Massivbauweise errichtet. Der Dachstuhl wird aus einer Zimmermannskonstruktion aufgesetzt und mit Dachsteinen eingedeckt. Die Außenwände werden aus Stahlbeton hergestellt. Sie erhalten ein Wärmedämmverbundsystem. Die Fassade wird im Bereich des Erdgeschosses mit Klinkerriemchen verkleidet . Die restliche Fläche wird mit Scheibenputz versehen.
+Lot title [DEU]: BLB NRW BB/Aachen/AC LöKa Neubau U-geb. III u. V/KKE 21 - RLT - 080-26-00753
+
+Lot description [DEU]:
+RLT

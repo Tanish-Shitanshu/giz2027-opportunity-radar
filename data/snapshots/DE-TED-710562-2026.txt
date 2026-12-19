@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 710562-2026
+Notice type: cn-standard
+Publication date: 2026-10-14+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Rohbauarbeiten - Vergabe 2736/2026
+Notice title [ENG]: Germany – Construction work – Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Rohbauarbeiten - Vergabe 2736/2026
+Procedure title [DEU]: Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Rohbauarbeiten - Vergabe 2736/2026
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben
+CPV: 45000000, 45223220, 45111100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-20+01:00
+Procedure identifier: 3c854c40-0163-4ffc-9bda-0d95505920c4
+Official language: DEU
+
+Procedure description [DEU]:
+Bundesanstalt für Immobilienaufgaben, Fasanenstraße 87, 10623 Berlin Grundsanierung des BImA - Dienstsitzes 06757- 07 BT ABD Innensanierung + BT A Fassaden Rohbauarbeiten - DIN 18331 - BT D - VE 300.04
+Lot title [DEU]: Bundesanstalt für Immobilienaufgaben - Grundsanierung des BImA - Dienstsitzes - Rohbauarbeiten - Vergabe 2736/2026
+
+Lot description [DEU]:
+VE 300.04 Rohbauarbeiten BT D DIN 18331 - ca. 620 m² Abbruch und Herstellung von Stahlbeton-Deckenplatten - ca. 310 m² Herstellung von Stahlbeton-Sohlplatten - Herstellung von Öffnungen, Stürzen aus Formstahl in unterschiedlichen Abmessungen einschließlich Sturzauflagern (ca. 40-50 St.) - ca. 430 m² Herstellung von Mauerwerkswänden aus Ziegelmauerwerk, Wanddicken 11,5- 24 cm - ca. 30 St. ausmauern und Verschließen von Öffnungen im Bestandsmauerwerk in unterschiedlichen Größen - ca. 300 St. Kernbohrungen und Durchbrüche in Mauerwerk und Stahlbeton in unterschiedlichen Größen Termine: Beginn der Ausführung Januar 2027 Fertigstellung August 2027

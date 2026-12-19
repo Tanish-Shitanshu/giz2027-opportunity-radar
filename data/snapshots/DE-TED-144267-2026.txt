@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 144267-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Hort Oberlößnitz -Aufzug
+Notice title [ENG]: Germany – Construction work – Neubau Hort Oberlößnitz -Aufzug
+Procedure title [DEU]: Neubau Hort Oberlößnitz -Aufzug
+Buyer [DEU]: Große Kreisstadt Radebeul
+CPV: 45000000
+Place of performance (NUTS): DED2E
+Procedure type: open
+Contract nature: works
+Total value: 55000 EUR
+Estimated value: 55000 EUR
+Tender deadline: 2026-04-02+02:00
+Procedure identifier: 0ca75075-ed95-47c1-a81b-5c7ea025f1a8
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Hort Oberlößnitz - Neubau Aufzugsanlage
+Lot title [DEU]: Neubau Hort Oberlößnitz -Aufzug
+
+Lot description [DEU]:
+Kurzbeschreibung Leistung Art der Anlage: Frequenzgeregelter, getriebeloser Seil-Personenaufzug ohne Triebwerksraum mit permaneterregter Synchronmaschine. Tragfähigkeit: 630 kg bzw. 8 Personen Geschwindigkeit: 1,00 m/s Fahrtenzahl: 180 F/h Förderhöhe: 3,87m Anzahl Haltestellen: 2 Anzahl Türen: 2, keine Durchladung Kabine : Breite 1100 mm Tiefe : 1400 mm Höhe : 2150mm i.L. Türen: Breite : 900 mm Höhe : 2100 mm Schachtmaße: Breite : 1650 mm Tiefe : 1850 mm Schachtkopf: Höhe: 3020 mm Schachtgrube: Höhe: 1100 mm keine betretbaren Räume unter dem Schacht. Schachtausführung: Stahlbeton Der Aufzug wird komplett mit allen dazu gehörenden Komponenten im Schacht ohne Aufzugsmaschinenraum montiert. Mehrpreis für Behindertengerechte Zusatzausstattung, Mauerumfassungszarge; Lüftungsgitter, Schlüsseltresor, Wartungsarbeiten, Servicevertrag

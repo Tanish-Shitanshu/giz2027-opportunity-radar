@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 355475-2026
+Notice type: pin-only
+Publication date: 2026-05-26+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Stahlkonstruktionen – Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+Notice title [ENG]: Germany – Structural steelworks – Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+Procedure title [DEU]: Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+Buyer [DEU]: Gemeinde Estenfeld
+CPV: 45223210, 45000000, 45422000
+Place of performance (NUTS): DE26C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbauarbeiten BA 2

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 215220-2026
+Notice type: can-standard
+Publication date: 2026-03-30+02:00
+Notice title [DEU]: Deutschland – Bau von Hochbehältern für Trinkwasser – Wasserversorgung Markt Zeitlofs - Rohbauarbeiten WW-HB Detter
+Notice title [ENG]: Germany – Construction work of elevated tanks for drinking water – Wasserversorgung Markt Zeitlofs - Rohbauarbeiten WW-HB Detter
+Procedure title [DEU]: Wasserversorgung Markt Zeitlofs - Rohbauarbeiten WW-HB Detter
+Buyer [DEU]: Gemeinde Nüdlingen
+Winner [DEU]: Josef Bindrum & Sohn GmbH
+CPV: 45232154, 45112000, 45223500
+Place of performance (NUTS): DE265
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Result value: 0.01 EUR
+Procedure identifier: f47867c3-66a5-4c1b-a935-07e7713af58e
+Official language: DEU
+
+Procedure description [DEU]:
+Die Baumaßnahme umfasst die Errichtung eines neuen Wasserwerks mit zwei Wasserkammern und Bediengebäude zur nachhaltigen Sicherstellung der Trinkwasserversorgung für die Ortschaften Detter und Weißenbach. Das Projekt ersetzt die bestehenden Anlagen und verbessert die Versorgungssicherheit, Wasserqualität und Löschwasserbereitstellung im Versorgungsgebiet. Das neue Wasserwerk wird nördlich des Ortsteils Detter in einem Waldgebiet errichtet. Das neue Wasserwerk wird in monolithischer Bauweise aus wasserundurchlässigem Stahlbeton (WU-Beton) errichtet. Es besteht aus zwei Wasserkammern und einem Bediengebäude mit entsprechenden Räumlichkeiten und Aufbereitungstechnik.
+Lot title [DEU]: Wasserversorgung Markt Zeitlofs - Rohbauarbeiten WW-HB Detter
+
+Lot description [DEU]:
+Die Baumaßnahme umfasst die Errichtung eines neuen Wasserwerks mit zwei Wasserkammern und Bediengebäude zur nachhaltigen Sicherstellung der Trinkwasserversorgung für die Ortschaften Detter und Weißenbach. Das Projekt ersetzt die bestehenden Anlagen und verbessert die Versorgungssicherheit, Wasserqualität und Löschwasserbereitstellung im Versorgungsgebiet. Das neue Wasserwerk wird nördlich des Ortsteils Detter in einem Waldgebiet errichtet. Das neue Wasserwerk wird in monolithischer Bauweise aus wasserundurchlässigem Stahlbeton (WU-Beton) errichtet. Es besteht aus zwei Wasserkammern und einem Bediengebäude mit entsprechenden Räumlichkeiten und Aufbereitungstechnik.

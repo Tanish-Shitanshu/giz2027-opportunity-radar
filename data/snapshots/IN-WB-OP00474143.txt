@@ -1,0 +1,19 @@
+Source: World Bank procurement notices
+Notice: OP00474143
+Notice type: Invitation for Bids
+Notice date: 09-Oct-2026
+Country: India
+Project: P168633 - Kerala Solid Waste Management Project
+Bid reference: IN-ULB PGT PAT-571163-CW-RFB
+Bid description: Upgradation of RRF: Infrastructure development at Pattambi Municipality, Palakkad District, Kerala State, India
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-11-06T00:00:00Z
+Contact organization: ULB PGT PATTAMBI
+
+Notice text:
+-
+“Infrastructure Development. Upgradation of RRF Infrastructure development. General civil work of Pattambi Municipality in Palakkad District, Kerala State”       .   etenders.kerala.gov.in   .
+Tender No: 3/PTB/KSWMP/26  ; Tender ID: 2026_LSGD_876034_1
+()
+,

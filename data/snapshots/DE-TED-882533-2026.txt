@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882533-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – Hubboden
+Notice title [ENG]: Germany – Construction work for swimming pool – Hubboden
+Procedure title [DEU]: Hubboden
+Buyer [DEU]: Hubboden
+CPV: 45212212, 51511100
+Place of performance (NUTS): DE922
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: 5bbfa020-7723-4cde-a0c3-8e396cc1ff16
+Official language: DEU
+
+Procedure description [DEU]:
+Der BH, die Stadtwerke EVB Huntetal Freizeit GmbH, beabsichtig auf dem Gelände des aktuellen Freibades ein neues Allwetterbad zu errichten. Das neue Bad erhält innerhalb des Hallenbades einen Teilhubboden innerhalb des Schwimmerbeckens samt mitlaufender Schürze sowie einen vollflächigen Hubboden samt mitlaufender Abtreppung im Lehrschwimmbecken. Als Material für die Belege ist Polypropylen vorgesehen. Ein GFK-Belag wird nicht anerkannt.
+Lot title [DEU]: Hubboden
+
+Lot description [DEU]:
+1 Hubboden 10,00x10,00m (Wassertiefe bis 2m bei einer Grundbeckentiefe von 3,09m) inkl. einer 10m breiten mitfahrenden, im Hubboden integrierte, Treppenanlage. 1 Teilhubboden 13,00m x 15,00m im Schwimmerbecken inkl. Schleppschürze.

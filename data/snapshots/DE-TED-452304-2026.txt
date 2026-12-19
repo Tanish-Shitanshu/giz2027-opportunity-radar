@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 452304-2026
+Notice type: cn-standard
+Publication date: 2026-07-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum | 107-20-348 Baumeisterarbeiten + Fertignasszellen BA 2
+Notice title [ENG]: Germany – Construction work – Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum | 107-20-348 Baumeisterarbeiten + Fertignasszellen BA 2
+Procedure title [DEU]: Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum | 107-20-348 Baumeisterarbeiten + Fertignasszellen BA 2
+Buyer [DEU]: Bauherrengemeinschaft Stadt Cham / Bürgerspitalstiftung Cham, Marktplatz 2, 93413 Cham
+CPV: 45000000
+Place of performance (NUTS): DE235
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-18+02:00
+Procedure identifier: 5a619d20-c652-4533-b652-83e73a0d885d
+Official language: DEU
+
+Procedure description [DEU]:
+1. Lage: Baumaßnahme liegt im nordwestlichen Stadtzentrum der Kreisstadt 93413 Cham 2. Maßnahme: Im ehemaligen Klostergarten der Redemptoristen wird ein Seniorenwohnheim in zwei Bauabschnitten realisiert. Hier handelt es sich um den 2. Bauabschnitt, der erste ist bereits in Betrieb 3. Kanalumverlegung: Ein vorhandener städtischer Kanal kreuzt das Baufeld und muss als erstes umverlegt werden 4. Bauvolumina: - 2 Baukörper bestehend aus eingeschossigen Verwaltungs- und viergeschossigen Bettentrakt - Bruttogeschossfläche (BGF) ca. 2.900 m2 - Bruttorauminhalt (BRI) ca. 9.200 m3 - Baukörper in konventioneller Stahlbeton- und Ziegelhybridbauweise 5. Besonderheiten: - Gebäude schließen direkt an den fünfgeschossigen Bauabschnitt 1 an - Baugrubensicherung von BA1 mittels Spritzbetonwand - Sanitärräume im Bettentrakt als sog. Fertignaßzellen. Werden taktweise je Geschoss eingehoben. - sehr beengtes Baufeld, Zufahrt über angrenzenden Stadtpark nicht möglich - Baustelle ist zu Dokumentationszwecken kameraüberwacht - Trennung der Abrechnung in zwei Auftraggeber (Mehraufwand Rechnungsstellung)
+Lot title [DEU]: Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum | 107-20-348 Baumeisterarbeiten + Fertignasszellen BA 2
+
+Lot description [DEU]:
+1. Lage: Baumaßnahme liegt im nordwestlichen Stadtzentrum der Kreisstadt 93413 Cham 2. Maßnahme: Im ehemaligen Klostergarten der Redemptoristen wird ein Seniorenwohnheim in zwei Bauabschnitten realisiert. Hier handelt es sich um den 2. Bauabschnitt, der erste ist bereits in Betrieb 3. Kanalumverlegung: Ein vorhandener städtischer Kanal kreuzt das Baufeld und muss als erstes umverlegt werden 4. Bauvolumina: - 2 Baukörper bestehend aus eingeschossigen Verwaltungs- und viergeschossigen Bettentrakt - Bruttogeschossfläche (BGF) ca. 2.900 m2 - Bruttorauminhalt (BRI) ca. 9.200 m3 - Baukörper in konventioneller Stahlbeton- und Ziegelhybridbauweise 5. Besonderheiten: - Gebäude schließen direkt an den fünfgeschossigen Bauabschnitt 1 an - Baugrubensicherung von BA1 mittels Spritzbetonwand - Sanitärräume im Bettentrakt als sog. Fertignaßzellen. Werden taktweise je Geschoss eingehoben. - sehr beengtes Baufeld, Zufahrt über angrenzenden Stadtpark nicht möglich - Baustelle ist zu Dokumentationszwecken kameraüberwacht - Trennung der Abrechnung in zwei Auftraggeber (Mehraufwand Rechnungsstellung)

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 278302-2026
+Notice type: cn-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Kindertagesstätte Schneegarten in Donauwörth, Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Kindertagesstätte Schneegarten in Donauwörth, Baumeisterarbeiten
+Procedure title [DEU]: Neubau Kindertagesstätte Schneegarten in Donauwörth, Baumeisterarbeiten
+Buyer [DEU]: Große Kreisstadt Donauwörth
+CPV: 45223220, 45221250, 45111000
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-27+02:00
+Procedure identifier: aa38eff1-8c83-4743-b538-636866039b86
+Official language: DEU
+
+Procedure description [DEU]:
+Umfang der Leistungen: Baustelleneinrichtung über die gesamte Bauzeit ca. 270m Bauzaun, 2 Baubürocontainer, 1 Sanitärcontainer für die Objektüberwachung, 2 Sanitärcontainer für das Baustellenpersonal inkl Vorhaltung über ca. 100 Wochen, 1 Bautafel Erdarbeiten ca. 1.745m³ als maschineller Aushub für Gebäude und Stützwände, Baugrubenhinterfüllung ca. 2.240m³ Drainagearbeiten ca. 250m Stahlbetonarbeiten ca. 350m³ WU-Beton für KG inkl. Schalung, ca. 340m³ Ortbeton für Wände EG - 2.OG inkl. Schalung, ca. 435m³ Ortbeton für Decken, Decke über KG bis Decke über 2.OG Ortbetontreppenläufe inkl. Podeste ca. 8m³, Fertigteiltreppenläufe ca. 6 Stk., ca. 170m³ Ortbeton mit SB3-Anforderung für Stützwände in der Freianlage inkl. Abdichtungsarbeiten, teils Farbbeton Bewehrungsstahl ca. 210to als Stabstahl in unterschiedlichen Durchmessern Weiterverwertung / Entsorgung Aushubmaterial ca. 3.150to
+Lot title [DEU]: Neubau Kindertagesstätte Schneegarten in Donauwörth, Baumeisterarbeiten
+
+Lot description [DEU]:
+Elektroarbeiten Baustromverteiler 160A mit Krananschluss Ringerder (ca. 380m) und Fundamenterder (ca. 300m) Kabelgraben und Leerrohr (ca. 100m) Wanddurchführung in Beton als Dichtpackung (ca. 10 Stück) Leerrohrverlegung in Beton (ca. 900m) Leerrohrverlegung in Beton auf Rohdecke (ca. 1000m) Einbaugehäuse 68mm Durchmesser in Beton (ca. 200 Stück) HLS-Arbeiten Aushub Rohrgraben 710 m³ Rohrgrabenverbau 800 m² Technische Anlagen Schmutzwasserkanal PP DN 100 - DN 150 280 m Regenwasserkanal PP DN 100 - DN 250 250 m Schacht Regenwasser 8 Stk Schacht Schmutzwasser 5 Stk Erdverlegte Lüftungsleitung PP DN 75 5 m Erdverlegte Lüftungsleitung PE DN 1300 30 m Hauseinführungen 6 Stk Bodenabläufe 10 Stk Baustelleneinrichtung Flexible Wasserleitung DN 25 50 m Bauwasser-Zapfstelle 2 Stk Begleitheizung für Leitung DN 25 35 m

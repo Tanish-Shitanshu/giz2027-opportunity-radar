@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 466933-2026
+Notice type: cn-standard
+Publication date: 2026-07-07+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Malerarbeiten
+Notice title [ENG]: Germany – Painting work – Malerarbeiten
+Procedure title [DEU]: Malerarbeiten
+Buyer [DEU]: Klinikum Bad Hersfeld GmbH
+CPV: 45442100, 45432220
+Place of performance (NUTS): DE733
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-06+02:00
+Procedure identifier: 77149ea3-78d2-4a8b-8b49-87f3b49de747
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 2.000 m² Beschichtung von Stahlbeton-Bauteilen bzw. Abgehängten Decken im Aussenbereich ca. 6.000 m² Beschichtung von Stahlbetondecken in Technikbereichen und Nebenräumen, z.T. verputzt bzw. mit Dämmplatten verkleidet ca. 24.000 m² Beschichtung von Abgehängten GK-Deckenflächen, z.T. als Lochgipsdecken bzw. Deckenfriese um reversible Deckenfelder ca. 17.000 m² Beschichtung von Wänden in Technikbereichen und Nebenräumen, Untergrund aus Stahlbeton, Putz bzw. Mauerwerk ca. 1.800 m² Beschichtung von Sichtbeton-Bauteilen in Treppenhäusern und öffentlichen Bereichen ca. 63.000 m² Wandbeschichtung, bestehend aus Glasgewebe mit Anstrich, in Funktionsbereichen, Personal- und Diensträumen, Fluren, Patientenzimmern und Nasszellen bzw. WC´s ca. 5.000 m² Wandbeschichtung in Treppenhäusern ca. 7.000 m² Spachtelung von Putzflächen ca. 4.800 m² Lackierung von Türelementen einschl. Zargen aus Stahlblech ca. 1.050 St. Lackierung von Türzargen unterschiedlicher Grösse, z.T. als Schiebetürzargen ca. 5.000 m² Beschichtung von Fussbodenflächen in Technikbereichen und Nebenräumen
+Lot title [DEU]: Malerarbeiten
+
+Lot description [DEU]:
+ca. 2.000 m² Beschichtung von Stahlbeton-Bauteilen bzw. Abgehängten Decken im Aussenbereich ca. 6.000 m² Beschichtung von Stahlbetondecken in Technikbereichen und Nebenräumen, z.T. verputzt bzw. mit Dämmplatten verkleidet ca. 24.000 m² Beschichtung von Abgehängten GK-Deckenflächen, z.T. als Lochgipsdecken bzw. Deckenfriese um reversible Deckenfelder ca. 17.000 m² Beschichtung von Wänden in Technikbereichen und Nebenräumen, Untergrund aus Stahlbeton, Putz bzw. Mauerwerk ca. 1.800 m² Beschichtung von Sichtbeton-Bauteilen in Treppenhäusern und öffentlichen Bereichen ca. 63.000 m² Wandbeschichtung, bestehend aus Glasgewebe mit Anstrich, in Funktionsbereichen, Personal- und Diensträumen, Fluren, Patientenzimmern und Nasszellen bzw. WC´s ca. 5.000 m² Wandbeschichtung in Treppenhäusern ca. 7.000 m² Spachtelung von Putzflächen ca. 4.800 m² Lackierung von Türelementen einschl. Zargen aus Stahlblech ca. 1.050 St. Lackierung von Türzargen unterschiedlicher Grösse, z.T. als Schiebetürzargen ca. 5.000 m² Beschichtung von Fussbodenflächen in Technikbereichen und Nebenräumen

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 36868-2026
+Notice type: can-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW Duisburg / Uedem / Radarstellung Marienbaum / Rohbauarbeiten / 020-25-00429
+Notice title [ENG]: Germany – Structural shell work – BLB NRW Duisburg / Uedem / Radarstellung Marienbaum / Rohbauarbeiten / 020-25-00429
+Procedure title [DEU]: BLB NRW Duisburg / Uedem / Radarstellung Marienbaum / Rohbauarbeiten / 020-25-00429
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Duisburg
+Winner [DEU]: Heinrichs & Overkämping Objektbau GmbH
+CPV: 45223220
+Place of performance (NUTS): DEA1B
+Procedure type: restricted
+Contract nature: works
+Total value: 1027083.48 EUR
+Result value: 1027083.48 EUR
+Procedure identifier: e0784d0f-81db-4dc0-81e3-5a0a3ba8d4e5
+Official language: DEU
+
+Procedure description [DEU]:
+Ein vorhandener Radarturm (BGF 600 m2, Gesamthöhe 48 m) muss bedarfsgerecht hergerichtet und saniert werden. Im Rahmen dieser Ausschreibung sollen die Rohbauarbeiten vergeben werden.
+Lot title [DEU]: BLB NRW Duisburg / Uedem / Radarstellung Marienbaum / Rohbauarbeiten / 020-25-00429
+
+Lot description [DEU]:
+Wesentliche Positionen: - Baustellenrichtung - Erdarbeiten: Erstellung Baugrube (Baugrubensohle ca. 450m2, Aushubtiefe ca. 2,00 m ab OK Pflaster) - Entwässerungsarbeiten: Erstellung Leitungsgräben, Aushubtiefe bis 1,25 m,: 45 m3 - Maurerarbeiten: Sicht-Mauerwerk Außenwand: 330 m2 im EG inkl. Herstellung von Öffnungen - Erstellung Treppenturm aus Stahlbeton: Bodenplatte 75 m2, Außenwand 1.360 m2 bis in 36,5 m Höhe inkl. Tür- und Fensteröffnungen, Durchbrüchen / Kernbohrungen, Fertigteil-Treppen sowie zwei Kragplatten in ca. 30 m Höhe - Bewehrungsarbeiten: ca. 100 t Stahl - Dämm- und Abdichtungsarbeiten am neu erstellten Turm - Erstellung Montagegerüst im neu erstellten Turm inkl. statischer Berechnung: 600 m3 bis zu 30 m Höhe

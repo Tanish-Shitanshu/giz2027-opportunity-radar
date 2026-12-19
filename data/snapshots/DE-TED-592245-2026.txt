@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 592245-2026
+Notice type: cn-standard
+Publication date: 2026-08-27+02:00
+Notice title [DEU]: Deutschland – Hochwasserschutzarbeiten – Sulz.3063.01 - Zwischenausbau SW Sulzbach I
+Notice title [ENG]: Germany – Flood-prevention works – Sulz.3063.01 - Zwischenausbau SW Sulzbach I
+Procedure title [DEU]: Sulz.3063.01 - Zwischenausbau SW Sulzbach I
+Buyer [DEU]: WIGES Wasserbauliche Infrastrukturgesellschaft mbH
+Buyer [DEU]: Bundesrepublik Deutschland und Freistaat Bayern letztlich vertreten durch die WIGES Wasserbauliche Infrastrukturgesellschaft mbH
+CPV: 45246400
+Place of performance (NUTS): DE22B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-29+02:00
+Procedure identifier: 2c9d615b-9887-4b6f-9cfa-70b4edf0a788
+Official language: DEU
+
+Procedure description [DEU]:
+- Betonleitwände als Fertigteile ca. 50 m - Oberbodenarbeiten ca. 240 m3 - Ansaatarbeiten ca. 900 m2 - Mäharbeiten ca. 2.800 m2 - Vegetationssoden umsetzen ca. 140 m2 - Erdarbeiten ca. 2.300 m3 - Spundwandarbeiten ca. 420 m2 - Verpressarbeiten ca. 20.000 Liter - Unbewehrter Beton ca. 30 m3 - Kopfbalken und Bodenplatte aus Stahlbeton ca. ca. 53 m3 - Wand und Pfeiler aus Stahlbeton ca. 42 m3 - Mauerscheiben als Fertigteile 12 St - Rechteckige Durchlässe als Fertigteile (lichte Abmessungen BxHxL = 3m x 1,5m x 15m) aus Stahlbeton 3 St - Schottertragschicht ca. 200 m3 - Schotterrasen ca. 35 m3 - Pflasterarbeiten ca. 35 m2 - Böschungstreppe ca. 8 m - Rohrleitungsbau (Kabelschutzrohre) ca. 70 m - Absperrschieber aus Stahl einschl. Verankerung, Schutzhaube, Zubehör, Planung 1 St - Mobiler HWS-Verschluss mit Endstützen und Zubehör ca. 2 m2 - Handlauf aus Stahl mit Pfostenfundamenten ca. 8 m - Inbetriebsetzungen und Inbetriebnahmen, Betreibereinweisungen
+Lot title [DEU]: Sulz.3063.01 - Zwischenausbau SW Sulzbach I
+
+Lot description [DEU]:
+- Betonleitwände als Fertigteile ca. 50 m - Oberbodenarbeiten ca. 240 m3 - Ansaatarbeiten ca. 900 m2 - Mäharbeiten ca. 2.800 m2 - Vegetationssoden umsetzen ca. 140 m2 - Erdarbeiten ca. 2.300 m3 - Spundwandarbeiten ca. 420 m2 - Verpressarbeiten ca. 20.000 Liter - Unbewehrter Beton ca. 30 m3 - Kopfbalken und Bodenplatte aus Stahlbeton ca. ca. 53 m3 - Wand und Pfeiler aus Stahlbeton ca. 42 m3 - Mauerscheiben als Fertigteile 12 St - Rechteckige Durchlässe als Fertigteile (lichte Abmessungen BxHxL = 3m x 1,5m x 15m) aus Stahlbeton 3 St - Schottertragschicht ca. 200 m3 - Schotterrasen ca. 35 m3 - Pflasterarbeiten ca. 35 m2 - Böschungstreppe ca. 8 m - Rohrleitungsbau (Kabelschutzrohre) ca. 70 m - Absperrschieber aus Stahl einschl. Verankerung, Schutzhaube, Zubehör, Planung 1 St - Mobiler HWS-Verschluss mit Endstützen und Zubehör ca. 2 m2 - Handlauf aus Stahl mit Pfostenfundamenten ca. 8 m - Inbetriebsetzungen und Inbetriebnahmen, Betreibereinweisungen

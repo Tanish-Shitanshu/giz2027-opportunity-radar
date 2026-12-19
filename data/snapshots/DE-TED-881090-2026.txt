@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881090-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Neubau Zentralbau II, Estricharbeiten 2 (B 2.- 6.OG)
+Notice title [ENG]: Germany – Screed works – Neubau Zentralbau II, Estricharbeiten 2 (B 2.- 6.OG)
+Procedure title [DEU]: Neubau Zentralbau II, Estricharbeiten 2 (B 2.- 6.OG)
+Buyer [DEU]: Klinikum St. Georg gGmbH
+Winner [DEU]: N3Bau GmbH
+CPV: 45262320, 45262321
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Total value: 179817.09 EUR
+Result value: 179817.09 EUR
+Estimated value: 179817.09 EUR
+Procedure identifier: c14ecfb8-b27c-498c-a7a4-638cf976991a
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Internistisches Zentralgebäude (Zentralbau II) Klinikum St. Georg gGmbH Delitzscher Straße 141, 04129 Leipzig Das Klinikum St. Georg gGmbH beabsichtigt am Standort Eutritzsch zur Verbesserung der medizinischen Versorgung einen weiteren Zentralbau zu errichten. Das Baufeld befindet sich im rückwärtigen, westlichen Teil des Klinikums.
+Lot title [DEU]: Neubau Zentralbau II, Estricharbeiten 2 (B 2.- 6.OG)
+
+Lot description [DEU]:
+Bauvorhaben: Neubau Internistisches Zentralgebäude (Zentralbau II) Klinikum St. Georg gGmbH Delitzscher Straße 141, 04129 Leipzig Los 1378 Estricharbeiten 2 (B 2.- 6.OG) Das Klinikum St. Georg gGmbH beabsichtigt am Standort Eutritzsch zur Verbesserung der medizinischen Versorgung einen weiteren Zentralbau zu errichten. Das Baufeld befindet sich im rückwärtigen, westlichen Teil des Klinikums. Bestandteile der ausgeschriebenen Leistungen sind somit unter anderem: Zementestriche (Verbund-/ Schwimmende Estriche) in 2.-6.Obergeschoss 2.Obergeschoss: ca. 4.478 m2 VE, ca. 133 m2 SE 3.Obergeschoss: ca. 3.915 m2 VE, ca. 82 SE 4.Obergeschoss: ca. 3.611 m2 VE, ca. 81 m2 SE 5-6.Obergeschoss: ca. 1.095 m2 SE Alle Bauteile verstehen sich inkl. den im LV beschriebenen Dienstleistungen.

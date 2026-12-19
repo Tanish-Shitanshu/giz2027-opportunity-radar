@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882479-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Los 20a ELT Starkstrom REGSGH
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Los 20a ELT Starkstrom REGSGH
+Procedure title [DEU]: Los 20a ELT Starkstrom REGSGH
+Buyer [DEU]: Landkreis Mansfeld-Südharz
+CPV: 45311000
+Place of performance (NUTS): DEE0A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 736f8641-904c-4ca2-a65c-0993a99b0b76
+Official language: DEU
+
+Procedure description [DEU]:
+REGENT Sangerhausen - Errichtung eines regionalen Gesundheits- und Notfallzentrums Los 20a - Elektroanlage Starkstrom
+Lot title [DEU]: Los 20a ELT Starkstrom REGSGH
+
+Lot description [DEU]:
+Die Baustelle befindet sich am südlichen Ortsrand der Stadt Sangerhausen, in südlicher Richtung angrenzend an ein paar Gewerbeeinheiten. In westlicher und nordöstlicher Richtung grenzen Wohngebiete, in nordwestlicher Richtung grenzen Kinder bzw. Schuleinrichtungen an die Baustelle an. Die Zufahrt zur Baustelle erfolgt über die Wilhelm-Koenen-Straße und wird ab dem Baufeld mittels einer geschotterten Baustraße realisiert. - 2 St Hauptverteilung Gebäude, 630A - 16 St Unterverteilungen - ca. 950 Einbaugeräte für o.g. Feldverteiler - ca. 1.250 Installationsgeräte - ca. 33 km Kabel- und Leitungen - ca. 3.500 m Installationskanal / -rohr - ca. 200 m Kabelrinne - ca. 2.300 St Sammelhalter - ca. 400 St Bohrungen - ca. 50 l Brandschutzmörtel - ca. 40St Weichschotts - ca. 100 St Ringspaltverschlüsse - 4 St Fußbodentanks - 1 St zentrale Sonnenschutzsteuerung mit ca. 30 Motorsteuereinheiten - 1 St zentrale Sonnenschutzsteuerung mit ca. 10 Motorsteuereinheiten - ca. 500 LED-Innenleuchten - ca. 310 m LED-Lichtband Innen - ca. 120 m LED-Lichtband außen - 12 St Mastleuchten mit 6 m Stahlmast - ca. 120 Sicherheits- und Rettungszeichenleuchten - ca. 3.000 m Potentialausgleichsleitung - 10 St Baustromkleinverteiler - ca. 40 St LED-Bauleuchten Verkehrswege innen - ca.20 St LED-Bauleuchten für Gerüst außen - ca. 4 St elektrische Heizlüfter - ca. 4 St Rollrüstung

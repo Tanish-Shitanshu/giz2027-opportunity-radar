@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 830272-2026
+Notice type: cn-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Erweiterung KA Rot am See - Funktionalabschnitt 2: Erweiterung Kläranlage 1.BA
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Erweiterung KA Rot am See - Funktionalabschnitt 2: Erweiterung Kläranlage 1.BA
+Procedure title [DEU]: Erweiterung KA Rot am See - Funktionalabschnitt 2: Erweiterung Kläranlage 1.BA
+Buyer [DEU]: Gemeindeverwaltung Rot am See
+CPV: 45200000, 45220000, 45112000, 45231000
+Place of performance (NUTS): DE11A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: f58c5d79-3f4f-4cc7-a7a4-eb9fcb3a2613
+Official language: DEU
+
+Procedure description [DEU]:
+Tief-, Stahlbeton- und Leitungsbau
+Lot title [DEU]: Erweiterung KA Rot am See - Funktionalabschnitt 2: Erweiterung Kläranlage 1.BA
+
+Lot description [DEU]:
+Tief-, Stahlbeton- und Leitungsbau

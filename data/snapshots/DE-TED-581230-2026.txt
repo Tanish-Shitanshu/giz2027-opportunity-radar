@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 581230-2026
+Notice type: cn-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – B 184 Ersatzneubau der Zerbster Brücke über Gleise der DB InfaGo in Roßlau - Rückbau
+Notice title [ENG]: Germany – Demolition work – B 184 Ersatzneubau der Zerbster Brücke über Gleise der DB InfaGo in Roßlau - Rückbau
+Procedure title [DEU]: B 184 Ersatzneubau der Zerbster Brücke über Gleise der DB InfaGo in Roßlau - Rückbau
+Buyer [DEU]: Landesstraßenbaubehörde Sachsen-Anhalt RB Ost
+CPV: 45111100
+Place of performance (NUTS): DEE01
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-20+02:00
+Procedure identifier: c38d1b5e-603d-4763-a7f5-3b2a8460d23a
+Official language: DEU
+
+Procedure description [DEU]:
+B 184 Ersatzneubau der Zerbster Brücke über Gleise der DB InfaGo in Roßlau - Rückbau
+Lot title [DEU]: B 184 Ersatzneubau der Zerbster Brücke über Gleise der DB InfaGo in Roßlau - Rückbau
+
+Lot description [DEU]:
+Stahlspundwände herstellen: 900 m² Spundwandfläche, davon: - 310 m² mit Bohlenlänge 6-9 m - 180 m² mit Bohlenlänge 9-12 m - 410 m² mit Bohlenlänge 12-15 m Mikropfähle einschließlich Probepfähle und Prüfungen: 930 m / 64 St. reguläre Mikropfähle, davon: - Ø 195 mm: 860 m / 57 St. - Ø 135 mm: 70 m / 7 St. zusätzlich 98 m / 10 St. Probepfähle und 10 Belastungsprüfungen Konstruktiver Betonabbruch: 1.224 m³ Stahlbeton, davon: - Stützwand: 293 m³ - Überbau: 360 m³ - Flügel: 128 m³ - Widerlager: 443 m³ Kraneinsätze: 2 Einsatzpakete, davon: - Ausheben Überbau - Ausheben der Widerlager Ost und West Stopf- und Gleisrichtarbeiten: 5 Tage Stopfkolonne vorhalten 160 m Gleis nachstopfen/richten 160 m Gleislage aufnehmen 1 Schicht Stopf-Richtmaschine 5 t Bettungsstoff

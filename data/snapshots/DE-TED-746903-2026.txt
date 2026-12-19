@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 746903-2026
+Notice type: pin-only
+Publication date: 2026-10-28+01:00
+Notice title [DEU]: Deutschland – Küsten- und Hafenanlagen – Errichtung einer Steganlage
+Notice title [ENG]: Germany – Marine installations – Errichtung einer Steganlage
+Procedure title [DEU]: Errichtung einer Steganlage
+Buyer [DEU]: Nationalparkamt Vorpommern
+CPV: 45244100
+Place of performance (NUTS): DE80L
+Contract nature: works
+Total value: 623000 EUR
+Estimated value: 623000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Errichtung einer Steganlage auf der Insel Barther Oie zur Absicherung der Beweidung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 710204-2026
+Notice type: cn-standard
+Publication date: 2026-10-14+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Regionales Berufliches Bildungszentrum Müritz, Außenstelle Malchin, Modernisierung Haus 1 - Los 2 Bauhauptgewerke
+Notice title [ENG]: Germany – Construction work – Regionales Berufliches Bildungszentrum Müritz, Außenstelle Malchin, Modernisierung Haus 1 - Los 2 Bauhauptgewerke
+Procedure title [DEU]: Regionales Berufliches Bildungszentrum Müritz, Außenstelle Malchin, Modernisierung Haus 1 - Los 2 Bauhauptgewerke
+Buyer [DEU]: Landkreis Mecklenburgische Seenplatte
+CPV: 45000000
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-12+01:00
+Procedure identifier: 55ef8230-3be2-4354-ad30-c8d8febb72bf
+Official language: DEU
+
+Procedure description [DEU]:
+Regionales Berufliches Bildungszentrum Müritz, Außenstelle Malchin, Modernisierung Haus 1 - Los 2 Bauhauptgewerke
+Lot title [DEU]: Regionales Berufliches Bildungszentrum Müritz, Außenstelle Malchin, Modernisierung Haus 1 - Los 2 Bauhauptgewerke
+
+Lot description [DEU]:
+Der Landkreis Mecklenburgische Seenplatte plant die Sanierung des Außenstandortes Malchins des Regionalen Beruflichen Bildungszentrums Müritz in 17139 Malchin in der Basedower Straße 74. Die Maßnahme umfasst den Abbruch des vorhandenen Kopf- und Verbindungsbaus, die Sanierung des Hauptgebäudes und den Neubau eines neuen Kopfbaus. Die Leistung des Loses 2 Bauhauptgewerke umfasst folgende Grobmengen: - 1.163,7 m3 Aushub - 430 m3 Füllboden - 135 m3 Kies-Tragschicht - 895 m Rohrgraben - 1 St offene Wasserhaltung - 735 m PP-Kanalrohr - 210 m Drainagerohr - 35,45 m3 Fundamente - 750 m2 Bodenplatte - 240 m2 Stahlbetonbodenplatte - 921,5 m2 Stahlbeton-Elementwand - 650 m Leerrohr Elektro - 517,7 m2 Filigrandecken - 56 m2 Ortbetondecken - 1 St Ortbetontribüne - 2 St Fertigteil-Winkeltreppe - 2 St Ortbeton-Winkeltreppe - 56,8 t Betonstahl - 1.115 m2 Mineralwolle - 1.937 m2 OSB/4-Schalung - 1.909 m Holzbalken - 14 St Stahlträger - 1 St Stahl-Stützen-Riegel-Konstruktion - 83 St Stahlsturz - 930 m2 Bitumenbahn - 180 m2 Abdichtung MDS - 489 m2 Perimeterdämmung - 475 m2 Abdichtung FPD - 338 m nachträgliche Horizontalsperre - 560 m flankierende Wandabdichtung - 560 m Injektionsschlauchsystem - 2.900 m2 Wandputz - 645 m Leibungsputz - 1.450 m Anarbeiten an Bestandsputz - 137 m Brandschutzverkleidung Putz - 1.205 m2 Estrich und Dämmung - 1 St Komplettabbruch Kopf- und Verbindungsbau - 1.805 m2 Abbruch Dielung - 181,5 m3 Abbruch Schüttung - 41,6 m3 Abbruch Ziegelwand - 436 m2 Abbruch Betonestrich - 4 St Abbruch Stahlbetontreppe - 83,4 m2 Wandöffnung Herstellen

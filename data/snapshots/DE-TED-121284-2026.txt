@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 121284-2026
+Notice type: can-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A565 AS Bonn-Poppelsdorf bis AK Bonn-Nord; Umbau AK Bonn-Nord, Teil 1
+Notice title [ENG]: Germany – Construction work – A565 AS Bonn-Poppelsdorf bis AK Bonn-Nord; Umbau AK Bonn-Nord, Teil 1
+Procedure title [DEU]: A565 AS Bonn-Poppelsdorf bis AK Bonn-Nord; Umbau AK Bonn-Nord, Teil 1
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+Winner [DEU]: STRABAG AG, Bereich Bonn
+CPV: 45000000, 45233110, 45223200
+Place of performance (NUTS): DEA14
+Procedure type: open
+Contract nature: works
+Procedure identifier: 2b0b5987-41b3-42d0-8b09-d445e58b46ff
+Official language: DEU
+
+Procedure description [DEU]:
+AS BN-Endenich bis AK BN-Nord, A565 AS Bonn-Poppelsdorf bis AK Bonn-Nord; Umbau AK Bonn-Nord, Teil 1: Zur Kompensation und Lenkung der durch die Großbaumaßnahme "Tausendfüßler" veränderten Verkehrsströme sind straßenbauliche Anpassungen innerhalb des Autobahnkreuz Bonn-Nord erforderlich: Bau einer neuen Rampe (Ast 6) von A565 zu A555 Rtg Bonn-Zentrum und Umbau der Bestandsrampe (Ast 5), umfangreiche KMR-Leistungen, Regenrückhaltebecken+LFA+Kanalbau, Stützwand Nr.: 5208 999, gesamte Straßenausstattung
+Lot title [DEU]: A565 AS Bonn-Poppelsdorf bis AK Bonn-Nord; Umbau AK Bonn-Nord, Teil 1
+
+Lot description [DEU]:
+A565 AS Bonn-Poppelsdorf bis AK Bonn-Nord; Umbau AK Bonn-Nord, Teil 1 Straßenbau ca. 760 m KMR-Bohrlochsondierung ca. 5.000 m3 Erdarbeiten ca. 600 m Entwässerungsleitungen DN 300/400 ca. 1.000 m³ Frostschutzschicht 0/32 ca. 6.000 m² Schottertragschicht 0/32 ca. 2.200 m² Asphalttragschicht AC 32 T S ca. 2.200 m² Asphaltbinderschicht AC 16 B S ca. 3.000 m² Asphaltdeckschicht SMA 11 S Ingenieurbauwerk Stützwand: ca. 588 m2 Spundwandbohlen GU 15N einbringen ca. 299 m Mikropfähle einbauen ca. 42 m Geländer montieren Ingenieurbauwerk Geschiebeschacht: ca. 60 m3 Stahlbeton einbauen ca. 210 m2 Spundwandbohlen AU 20 einbringen ca. 107 m3 Unterwasserbetonsohle herstellen ca. 17 m Geländer montieren

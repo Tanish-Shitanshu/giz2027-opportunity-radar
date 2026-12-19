@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 256638-2026
+Notice type: can-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Neubau Bildungszentrum Geradstetten - Vorhangfassade/Wellblech und Sonnenschutz
+Notice title [ENG]: Germany – Facade work – Neubau Bildungszentrum Geradstetten - Vorhangfassade/Wellblech und Sonnenschutz
+Procedure title [DEU]: Neubau Bildungszentrum Geradstetten - Vorhangfassade/Wellblech und Sonnenschutz
+Buyer [DEU]: Bildungsakademie der Bauwirtschaft Baden-Württemberg gGmbH
+CPV: 45443000, 45212190, 44115900, 45321000
+Place of performance (NUTS): DE116
+Procedure type: open
+Contract nature: works
+Procedure identifier: 1d3c6918-4425-45dc-bab4-315511b3121b
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Bildungszentrum Geradstetten - Vorhangfassade/Wellblech und Sonnenschutz
+Lot title [DEU]: Neubau Bildungszentrum Geradstetten - Vorhangfassade/Wellblech und Sonnenschutz
+
+Lot description [DEU]:
+ÜBERGEORDNETE ARBEITEN - BAUSTELLENEINRICHTUNG - DOKUMENTATION - TECHNISCHE BEARBEITUNG - VORBEREITENDE ARBEITEN / MUSTER - STUNDENLOHNARBEITEN AUSSENLUFTDURCHLÄSSE - SCHALLDÄMMLÜFTER GHV - SCHALLDÄMMLÜFTER SMF SONNENSCHUTZANLAGEN - FENSTERMARKISEN GHV - FENSTERMARKISEN SMF FENSTER-/ TÜRZARGEN - FENSTERZARGEN GHV - TÜRZARGEN GHV - FENSTERZARGEN SMF - TÜRZARGEN SMF ABSTURZSICHERUNGEN - ABSTURZSICHERUNGEN GHV - ABSTURZSICHERUNGEN SMF FLACHDACHABSCHLUSS - FLACHDACHABSCHLUSS GHV - FLACHDACHABSCHLUSS SMF VORGEHÄNGTE FASSADEN - FASSADE GHV - UK / DÄMMUNG / BEKLEIDUNG - FASSADE GHV - DETAILAUSBILDUNGEN - INNENHOF GHV - UK / DÄMMUNG / BEKLEIDUNG - INNENHOF GHV - DETAILAUSBILDUNGEN - FASSADE SMF - UK / DÄMMUNG / BEKLEIDUNG - FASSADE SMF - DETAILAUSBILDUNGEN - DACHAUSGANG SMF - UK / DÄMMUNG / BEKLEIDUNG - DACHAUSGANG SMF - DETAILAUSBILDUNGEN - FASSADE FOYER - UK / DÄMMUNG / BEKLEIDUNG - FASSADE FOYER - DETAILAUSBILDUNGEN - INNENHOF FOYER - UK / DÄMMUNG / BEKLEIDUNG - INNENHOF FOYER - DETAILAUSBILDUNGEN VORDACH FOYER - TRAGKONSTRUKTION - SCHALUNG / DAMPFSPERRE / DÄMMUNG - DOPPELSTEHFALZEINDECKUNG / ENTWÄSSERUNG - STIRNSEITIGE BEKLEIDUNG - ABGHANGDECKE Hauptmassen - Außenluftdurchlässe Schalldämmlüfter ca. 230 St - Sonnenschutzanlagen Fenstermarkisen ca. 210 St - Fenster-/ Türzargen - - Fensterzargen ca. 255 St - - Türzargen ca. 60 St - Absturzsicherungen absturzsicherndes Fenstergeländer ca. 180 St - Flachdachabschluß Attikaunterkonstruktion ca. 415 lfm - vorgehängte Blechfassade - - Fassaden GHV ca. 1.725 m² - - Fassaden SMF ca. 1.440 m² - Vordach Foyer - - Tragkonstruktion ca. 4.200 kg - - Trapezblecheindeckung ca. 110 m² - - Stehfalzeindeckung / Dämmung ca. 55 m² - - Abhangdecke ca. 55 m²

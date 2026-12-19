@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 640304-2026
+Notice type: can-standard
+Publication date: 2026-09-17+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – 26S80017, FlPl Wunstorf, Baul. Voraussetzung zur Aufn. eines PTT, Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – 26S80017, FlPl Wunstorf, Baul. Voraussetzung zur Aufn. eines PTT, Erweiterte Rohbauarbeiten
+Procedure title [DEU]: 26S80017, FlPl Wunstorf, Baul. Voraussetzung zur Aufn. eines PTT, Erweiterte Rohbauarbeiten
+Buyer [DEU]: Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen
+Winner [DEU]: dechant hoch- u. ingenieurbau gmbh
+CPV: 45210000
+Place of performance (NUTS): DE929
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 4499151.74 EUR
+Result value: 4499151.74 EUR
+Procedure identifier: 460e8396-95c6-4611-9d32-60cb23e91d05
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: 26S80017, FlPl Wunstorf, Baul. Voraussetzung zur Aufn. eines PTT, Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau bestehend aus einer eingeschossigen Halle (ca. 990m², H= 14,90m) mit einem zweigeschossigen Mantelbau. Im EG Technik- und Sozialräume (ca.470m²), im OG Technikzentrale (ca. 130m²). Grobmassen: 1 St. Baustelleneinrichtung, Gerüstbauarb. 2.900m², Erdarb. 1.980m³, Grundleitungen 410m, SW-Tank 5m³, Stahlbeton (Ortbeton) 1.180 m³, Bauwerksabdichtung 400m², Estricharb. 340m², 10 St. STB- Fertigteil Satteldachbinder 130m³, Spannbeton-Hohlkammerdecke (Fertigteile) 950 m², Dachabdichtung und Dämmung 1720m², Dachaufbau ext. Gründach 1.100m², Mauerwerk (Kalksandstein) 970 m², Verblender (Klinker) 220 m², Vorhangfassade (Mineralfaser, Profilblech) 2.020 m², 1 St Rolltor bxh = 7,90m x 9,62m, 11 St. Stahl- Außentüren, Fenster mit Außensonnenschutz 50m², Fenster (Profilglas) 180m²

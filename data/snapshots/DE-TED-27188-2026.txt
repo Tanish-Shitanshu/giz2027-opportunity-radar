@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 27188-2026
+Notice type: can-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 07 - Rohbau-Hochbau
+Notice title [ENG]: Germany – Construction work – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 07 - Rohbau-Hochbau
+Procedure title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 07 - Rohbau-Hochbau
+Buyer [DEU]: Stadt Schwedt/Oder
+Winner [DEU]: Brüninghoff GmbH & Co. KG
+CPV: 45000000, 45200000, 45210000, 45220000, 45223200, 45223220, 45262310, 45262311
+Place of performance (NUTS): DE40I
+Procedure type: open
+Contract nature: works
+Total value: 3633402.13 EUR
+Result value: 3633402.13 EUR
+Procedure identifier: 97951169-ac9d-48ff-aee7-e59a0e1f92f7
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a Leistung: Los 07 - Rohbau-Hochbau Eine Vor-Ort-Begehung wird empfohlen.
+Lot title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 07 - Rohbau-Hochbau
+
+Lot description [DEU]:
+Die Stadt Schwedt/Oder plant den Neubau eines Service- und Transformationsgebäudes im Westbereich des bisherigen Omnibusbahnhofes in Schwedt (ZOB). Der Neubau soll als viergeschossiger Strukturbau aus Stahl mit den Außenabmessungen von ca. 39 Metern mal 31,5 Metern realisiert werden. Die Brutto-grundfläche des Neubaus wird über alle Geschosse ca. 4200 Quadratmeter betragen. Baukonstruktiv ist der Neubau in einem Tragwerksraster von 3,75 x 7,00 - 8,00 m geplant. Das flexible Stahlskelett aus Stützen und Trägern wird durch elementierte Brettsperrholzdecken ergänzt. Die vertikale Aussteifung des Gebäudes erfolgt durch diagonal angeordnete Träger. Ortbeton kommt für die Gründung zum Einsatz. Die hochelementierte Pfosten-Riegel Fassade erhält Fensterelemente mit einer Dreifachverglasung. Alle geschlossenen Flächen bestehen aus demontablen, hochgedämmten Holzständerwänden mit Fassadenblechen. Die Innenwände werden hauptsächlich in Trockenbauweise ausgeführt. Eine Geothermieanlage mit Wärmepumpe versorgt das Gebäude im Winter mit Wärme und sorgt im Sommer für moderate Kühlung. Die Geothermieanlage wird durch eine grundlastoptimierte PV-Anlage auf dem Dach ergänzt. Eine mechanische Lüftungsanlage belüftet sowohl die großen Veranstaltungs- und Seminarräume im Erdgeschoss als auch die innenliegenden Räume in der Kernzone. LOS 07 - Rohbau-Hochbau Neubau Service- und Transformationsgebäude Stahlbauarbeiten - Errichtung einer Stahlskelettkonstruktion, bestehend aus Stützen und Trägern, - Errichtung eines Vordachs - Errichtung von 2 Außentreppenanlagen aus Stahl mit Gitterroststufen, - Tonnagen: Innenbauteile: ca. 204 t, Außenbauteile: ca. 114 t, Gesamt: ca. 318 t - Die inneren Stahlbauteile sind mit einer Brandschutzbeschichtung zu beschichten, die äußeren Bauteile sind feuerverzinkt auszuführen. Holzbauarbeiten - Die Holzbauarbeiten umfassen die Herstellung nichttragender Außenwände als vorgefertigte Holzrahmenelemente (ca. 864 m2), - nichttragende Innenwände aus Brettsperrholz einschließlich der Wände eines Aufzugsschachtes (ca. 370 m2), - eine massive Innentreppe aus Brettsperrholz, - Brettsperrholzdecken (ca. 3180 m2), - eine Hohlbodenkonstruktion bestehend aus Brettsperrholzrippen mit einer aufgelegten lastverteilenden Platte Dacharbeiten - Herstellung einer Warmdachkonstruktion bestehend aus Dampfbremse, nichtbrennbarer Dämmung, Abdichtung und Bekiesung. Gesamtfläche: ca. 1162 m2. - Zwei Oberlichtkuppeln, - ein Dachausstieg - ein Seilsicherungssystem

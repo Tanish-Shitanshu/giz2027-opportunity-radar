@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 301770-2026
+Notice type: cn-standard
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wasser- und Abwasserrohrleitungen – FB Riedensheim - Bauliche Anlagen für Abwasserbeseitigung
+Notice title [ENG]: Germany – Construction work for water and sewage pipelines – FB Riedensheim - Bauliche Anlagen für Abwasserbeseitigung
+Procedure title [DEU]: FB Riedensheim - Bauliche Anlagen für Abwasserbeseitigung
+Buyer [DEU]: Wasserwirtschaftsamt Ingolstadt
+Buyer [DEU]: Vergabekammer Südbayern
+CPV: 45231300, 45232400, 45232423, 45232431, 45232420
+Place of performance (NUTS): DE21I
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: 783c4974-226c-45c3-93a1-764f7ea6eeba
+Official language: DEU
+
+Procedure description [DEU]:
+Die bautechnischen Leistungen beinhaltet Erstellen der Baugrube für das neue Pumpwerk und den Beckenüberlauf sowie die dazugehörigen Stahlbetonbauwerke. Darüber hinaus ist für die Mischwasserbehandlungsanlage der Stauraumkanal sowie die angeschlossenen Freispiegelkanälen zu erstellen. Im Wesentlichen umfasst das Baulos 2 folgende Leistungen: - Gesamtaushub für Rohrgräben und Baugruben: ca. 1100 m³ - Mischwasserkanal DN 300 – DN 1000: ca. 60 m - Stauraumkanal DN 2400: ca. 12 m - Neubau Beckenüberlauf in Stahlbetonbauweise (Ortbeton): 1 St. - Neubau Pumpwerk in Stahlbetonbauweise (Ortbeton): 1 St. - Verdämmung Bestandskanäle DN 250- DN 500 ca. 75 m Die Stahlbetonbauwerke für das Pumpwerk und den Beckenüberlauf sind vom Prüfstatiker einschließlich Verbau zu prüfen. Die freigegebenen statischen Berechnungen für die Bauwerke und die Bewehrungspläne werden dem AN vom AG zur Verfügung gestellt. Die statischen Berechnungen des Verbaus sind vom AN zu erstellen und dem Prüfstatiker vorzulegen.
+Lot title [DEU]: FB Riedensheim - Bauliche Anlagen für Abwasserbeseitigung
+
+Lot description [DEU]:
+Die bautechnischen Leistungen beinhaltet Erstellen der Baugrube für das neue Pumpwerk und den Beckenüberlauf sowie die dazugehörigen Stahlbetonbauwerke. Darüber hinaus ist für die Mischwasserbehandlungsanlage der Stauraumkanal sowie die angeschlossenen Freispiegelkanälen zu erstellen. Im Wesentlichen umfasst das Baulos 2 folgende Leistungen: - Gesamtaushub für Rohrgräben und Baugruben: ca. 1100 m³ - Mischwasserkanal DN 300 – DN 1000: ca. 60 m - Stauraumkanal DN 2400: ca. 12 m - Neubau Beckenüberlauf in Stahlbetonbauweise (Ortbeton): 1 St. - Neubau Pumpwerk in Stahlbetonbauweise (Ortbeton): 1 St. - Verdämmung Bestandskanäle DN 250- DN 500 ca. 75 m Die Stahlbetonbauwerke für das Pumpwerk und den Beckenüberlauf sind vom Prüfstatiker einschließlich Verbau zu prüfen. Die freigegebenen statischen Berechnungen für die Bauwerke und die Bewehrungspläne werden dem AN vom AG zur Verfügung gestellt. Die statischen Berechnungen des Verbaus sind vom AN zu erstellen und dem Prüfstatiker vorzulegen.

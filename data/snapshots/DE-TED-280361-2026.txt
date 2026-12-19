@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 280361-2026
+Notice type: can-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Installation von Sanitäreinrichtungen – Schüchtermann-Klinik, Neubau Kardiologie, Sanitärtechnik
+Notice title [ENG]: Germany – Sanitary fixture installation work – Schüchtermann-Klinik, Neubau Kardiologie, Sanitärtechnik
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Sanitärtechnik
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: Koch + Thüner GmbH
+CPV: 45332400, 45343200, 45231300, 45321000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 1069837.3 EUR
+Result value: 1069837.3 EUR
+Procedure identifier: da8de9dd-b191-49a0-8dcc-83520c4c1db6
+Official language: DEU
+
+Procedure description [DEU]:
+Allgemein: Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage sowie einer Pfosten-Riegel-Konstruktion verbaut. Zwischen den Fenstern, der Pfosten-Riegel-Konstruktion sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Die Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Sanitärtechnik
+
+Lot description [DEU]:
+Der Neubau der Schüchtermann Klinik wird über den bestehenden Trinkwasserhausanschluss versorgt. Die neue Trinkwasserverteilungsanlagen werden im Untergeschoss des Neubaus aufgebaut und werden über Steigeschächte in die darüber liegenden Etagen geführt. Hier werden sie in der Abhangdecke verteilt. Jeder Abzweig von der Hauptleitung in die Patientenzimmer wird mit Absperr- oder Regulierarmaturen versehen und die Warmwasser-Zirkulation wird bis an den letzten verbrauchter geführt. Alle Entnahmestellen werden durchgeschliffen. Als Material für die Trinkwasserleitungen ist Edelstahl- und bei kleineren Dimensionen Mehrschichtverbundrohr vorzusehen. Das Mehrschichtverbundrohr ist mit Biegezangen zu biegen. Als Material für die Schmutz- und Regenwasserleitungen ist eine vollständige SML-Installation umzusetzen. Der Anschluss der Fallpunkte für die Schmutz- und Regenwasserleitungen erfolgt an bauseits erstellte Grundleitungsanschlüsse. Trinkwasserleitungen werden entsprechend mit Mineralwolle gedämmt. Regenwasserleitungen erhalten eine diffusionsdichte Dämmung aus geschlossenzelligem Polyethylenschaum. Dazu gehören im Wesentlichen folgende Leistungen: - ca. 2.500 m Trinkwasserleitungen - ca. 2.000 m Abwasserleitungen - ca.80 Waschtischanlagen - ca. 70 WC-Anlagen - ca. 35 Duschanlagen - ca. 5 Arbeitspflegekombinationen

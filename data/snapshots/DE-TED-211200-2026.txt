@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 211200-2026
+Notice type: cn-standard
+Publication date: 2026-03-27+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Panoramabad Wartberg - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Panoramabad Wartberg - Rohbauarbeiten
+Procedure title [DEU]: Neubau Panoramabad Wartberg - Rohbauarbeiten
+Buyer [DEU]: Stadt Pforzheim - Zentrale Vergabestelle
+CPV: 45223220, 44212310, 45112000, 45261410, 45112100, 45231100, 45212212
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-30+02:00
+Procedure identifier: c68e4c08-149a-4888-a0ce-1c18b464da78
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten
+Lot title [DEU]: Neubau Panoramabad Wartberg - Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau Panoramabad Wartberg Hallenbadneubau: Erd- Grundleitungsarbeiten, Rohbau- Dämm- und Abdichtungsarbeiten, Einlegearbeiten HLSE,Wasserhaltung,Gerüstarbeiten - Baugrubenaushub mit Zwischenlagerung z.T. Entsorgung: ca. 32.000m³ - Bodenaustausch: ca. 400m³ - Schottertragschicht: ca. 2.600m³ - Betonmassen alle Bauteile: ca. 22.500m³ - Schalungen: ca. 49.200 m² - Stahlmassen alle Bauteile: ca. 2.800t - Abdichtungsarbeiten: ca. 7.500m² - Dampfsperre / Notabdichtung: ca. 4.000m² - Dämmung: ca. 6.300m² - Traggerüst: ca. 255.000m³

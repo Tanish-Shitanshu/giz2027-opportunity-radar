@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883658-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Reparatur und Wartung von Sicherheitsausrüstung – Wartung und Instandhaltung der Gefahrenmeldeanlagen in div. Liegenschaften im Bezirk Marzahn-H.
+Notice title [ENG]: Germany – Repair and maintenance services of security equipment – Wartung und Instandhaltung der Gefahrenmeldeanlagen in div. Liegenschaften im Bezirk Marzahn-H.
+Procedure title [DEU]: Wartung und Instandhaltung der Gefahrenmeldeanlagen in div. Liegenschaften im Bezirk Marzahn-H.
+Buyer [DEU]: Bezirksamt Marzahn-Hellersdorf von Berlin
+CPV: 50610000, 45312100, 31625300, 45312200, 50000000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: services
+Tender deadline: 2026-12-23+01:00
+Procedure identifier: cc9f6f8b-f8df-4870-8a1a-452a11debc23
+Official language: DEU
+
+Procedure description [DEU]:
+Wartung und Instandhaltung der Gefahrenmeldeanlagen in diversen Liegenschaften im Bezirk Marzahn-Hellersdorf von Berlin
+Lot title [DEU]: Los1 Wartung GMA Marzahn
+Lot title [DEU]: Los2 Wartung GMA Marzahn
+Lot title [DEU]: Los3 Wartung GMA Hellersdorf
+Lot title [DEU]: Los4 Wartung GMA Hellersdorf
+
+Lot description [DEU]:
+Wartung und Instandhaltung der Gefahrenmeldeanlagen in diversen Liegenschaften im Bezirk Marzahn-Hellersdorf von Berlin

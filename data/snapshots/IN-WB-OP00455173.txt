@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00455173
+Notice type: Contract Award
+Notice date: 07-Jul-2026
+Country: India
+Project: P510002 - Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Bid reference: IN-PWRD, ASSAM-509428-CW-RFB
+Bid description: Upgradation and 4-year maintenance of Corridor-2:Near Jiri (Km 96+500) to Near near Longkuk (Km 112+000) under ADRHARDP,(L=15.50 Km),Package No: CE/EAP/ADRHARDP/Corr-2/Pkg.10
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P510002-Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-PWRD, ASSAM-509428-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation and 4-year maintenance of Corridor-2 Near Jiri (Km. 96+500) to near Longkuk (Km 112+000),Package No. CE/EAP/ADRHARDP/Corr-2/Pkg. 2G.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/02
+Duration of Contract
+30 Month(s)
+Awarded Bidder(s):
+DAIPAYAN PAUL AND CHANCHAL PAUL JV (982497)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 803823242.00
+Signed Contract price
+INR 884402062.00
+[REDACTED]

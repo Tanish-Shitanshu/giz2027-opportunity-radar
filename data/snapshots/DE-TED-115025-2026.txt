@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 115025-2026
+Notice type: cn-standard
+Publication date: 2026-02-18+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten, 3. BA
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten, 3. BA
+Procedure title [DEU]: Rohbauarbeiten, 3. BA
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45223220, 45112400, 45262520, 45262300, 45262310, 45261420, 45321000, 45311000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-31+02:00
+Procedure identifier: aef366b9-546d-447e-a18e-782ad2b10944
+Official language: DEU
+
+Procedure description [DEU]:
+Grund- und Mittelschule Torquato-Tasso-Straße, Neubau; VE: Rohbauarbeiten, 3. Bauabschnitt
+Lot title [DEU]: Rohbauarbeiten 3. Bauabschnitt
+
+Lot description [DEU]:
+- Restaushub Baugrube, 2.450 m3 - Hinterfüllen Lieferkies F1, 4.220 m3 - RC-Beton Typ 1 (Decken), 2.445 m3 - CO2-reduzierter Beton (Bodenplatte + Wände), 3.125 m3 - WU-Beton-Anteil von CO2-reduzierter Beton, 2.325 m3 - Hohlkörper zur Gewichtsreduzierung, 1.450 m2 - Schalung, 20.860 m2 - Ortbeton-Balkone und -Vordächer ü. 1.OG und 2.OG incl. Schalung, 760 m2 - Beton-Stabstahl/ -Stahlmatten, 1.050 t - Edelstahl-Profile und -Schweißteile, 10 t - MW-Wände aus Kalksandstein-Plansteinen D 17,5 und 20 cm, 250 m2 - PMBC-Abdichtung, 1.100 m2 - Frischbeton-Verbundfolien-Abdichtung, 2.100 m2 - Dampfsperre Decke erdüberdeckt, 950 m2 - Bitumenabdichtung Bodenplatte oberseitig, 370 m2 - FLK Abdichtung und Balkon-/Vordachabdichtung, 800 m2 - Perimeterdämmung, 4.020 m2 -- Vormaler/ Wand- und Deckenanstrich Technik-/ Installationsbereiche, 1.340 m2 - Bodenbeschichtungen Technik-/Installationsbereiche, 250 m2 - Elektroleerrohre in Beton verlegen, ca. 4.500 m - Elektrobetoneinlegedosen, ca. 1.150 St

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00469993
+Notice type: Contract Award
+Notice date: 21-Sep-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 27/BR/RFB-EPC/U-PREPARE/2025
+Bid description: Construction of 93m length motor Bridge at Govindghat, District Chamoli.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179749-Uttarakhand Disaster Preparedness and Resilience Project
+Loan/Credit/TF Info:IBRD-96540
+Bid/Contract Reference No:27/BR/RFB-EPC/U-PREPARE/2025
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of 93M length Motor Bridge at Govindghat in District Chamoli
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/31
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+KAILASH HILLWAYS ENGINEERING ASSOCIATES (362206)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 143898305.00
+Signed Contract price
+INR 143898305.00
+[REDACTED]

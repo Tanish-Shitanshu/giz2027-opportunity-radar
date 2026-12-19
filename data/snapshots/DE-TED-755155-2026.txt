@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 755155-2026
+Notice type: can-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Kita Lotte Lemke
+Notice title [ENG]: Germany – Excavating and earthmoving work – Kita Lotte Lemke
+Procedure title [DEU]: Kita Lotte Lemke
+Buyer [DEU]: Stadt Heilbronn Rechtsamt - Zentrales Vergabemanagement -
+Winner [DEU]: Holderbach - Bau GmbH
+CPV: 45112000, 45223220
+Place of performance (NUTS): DE117
+Procedure type: open
+Contract nature: works
+Total value: 452619.06 EUR
+Result value: 452619.06 EUR
+Procedure identifier: 0efd2fba-5139-468e-9723-36c7afd36d1d
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten
+Lot title [DEU]: Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Der Neubau wird mit zwei Vollgeschossen in Holzbauweise geplant. Die Stützen und Wände werden auf der Bodenplatte mit umlaufender Sockelaufkantung aus Stahlbeton gegründet. Die Frostsicherheit wird durch Streifenfundament/Frostriegel sichergestellt. Die Streifenfundamente, sowie die Bodenplatte liegen auf Magerbetonplomben auf, welche bis zum tragfähigen Baugrund reichen. Die Gründungsvorgaben des Baugrundgutachtens, sowie der beiligenden Ergänzung, sind zu beachten und umzusetzen. Siehe hierzu außerdem die ergänzende Setzungseinschätzung durch den Geologen. Die Erdarbeiten umfassen im Wesentlichen alle erforderlichen Aushub- und Wiederverfüllungsarbeiten, die für den Bau und die Standsicherheit des Tragwerks, so wie die technische Ver- und Entsorgung des Gebäudes erforderlich sind.

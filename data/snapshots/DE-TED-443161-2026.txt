@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 443161-2026
+Notice type: cn-standard
+Publication date: 2026-06-29+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Oktaviostraße 143 - Maler
+Notice title [ENG]: Germany – Painting work of buildings – Oktaviostraße 143 - Maler
+Procedure title [DEU]: Oktaviostraße 143 - Maler
+Buyer [DEU]: SBH | Schulbau Hamburg
+CPV: 45442110, 45442100, 45442180, 45442300
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 9600000 EUR
+Estimated value: 9600000 EUR
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 6f725af6-8e5e-4005-ac06-67d81b77c478
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Oktaviostraße 143 ist ein Neubau eines Klassenhauses in 3-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- und Mauerwerkswänden und Stahlbetondecken ausgeführt. Das Gebäude soll DGNB / QNG zertifiziert werden. --------------- Hier: Maler --------------- - Wandanstrich Innenwände NAK 1, ca. 1.500 qm - Wandanstrich Innenwände NAK 2; ca. 3.000 qm - Mehrfarb-Beflockung, ca. 700 qm
+Lot title [DEU]: Oktaviostraße 143 - Maler
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Oktaviostraße 143 ist ein Neubau eines Klassenhauses in 3-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- und Mauerwerkswänden und Stahlbetondecken ausgeführt. Das Gebäude soll DGNB / QNG zertifiziert werden. --------------- Hier: Maler --------------- - Wandanstrich Innenwände NAK 1, ca. 1.500 qm - Wandanstrich Innenwände NAK 2; ca. 3.000 qm - Mehrfarb-Beflockung, ca. 700 qm

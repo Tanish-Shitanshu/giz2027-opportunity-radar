@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00463064
+Notice type: Contract Award
+Notice date: 18-Aug-2026
+Country: India
+Project: P507865 - Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Bid reference: IN-ASSAM PWD-510341-CW-RFB
+Bid description: Package 16 - Construction of additional 7 Nos. of classrooms in 2 Nos. of elementary schools each and 5 Nos. of classrooms in 1 No. of secondary school with labs and additional facilities under Darrang District Territorial Building Division, Darrang
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P507865-Assam: School Education and Adolescent Wellbeing Project (ASAP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-ASSAM PWD-510341-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Package 16:Construction ofAdditional Ciass Rooms under Assam School Education and Adolescent Well-Being Project (ASAP) uncler Darrang District Territorial Building Division.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/03/13
+Duration of Contract
+1.5 Year(s)
+Awarded Bidder(s):
+GOSWAMI ENTERPRISE (1116388)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 112218915.00
+Signed Contract price
+INR 112218915.00
+[REDACTED]

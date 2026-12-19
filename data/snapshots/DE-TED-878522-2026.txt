@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 878522-2026
+Notice type: cn-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bautischlerarbeiten – Erweiterung Waldstadt-GS (27), Los 20 - Innentüren Holz - Neubau, 14478 Potsdam
+Notice title [ENG]: Germany – Joinery work – Erweiterung Waldstadt-GS (27), Los 20 - Innentüren Holz - Neubau, 14478 Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 20 - Innentüren Holz - Neubau, 14478 Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45421000, 45421131
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-02+01:00
+Procedure identifier: 9936a3f7-43f9-42d8-88c8-5aa8de0153a9
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 20 - Innentüren Holz - Neubau, 14478 Potsdam
+
+Lot description [DEU]:
+Innentüren Holzwerkstoff, Holz-Glas, teilweise mit Brandschutzanforderungen: - 93 Stk. Innentüren - Holzwerkstofftüren mit Stahlzargen; - 14 Stk. Holzrahmentüranlagen mit VSG-Verglasungen; - 4 Stk. Holzrahmenglastrennwände VSG.

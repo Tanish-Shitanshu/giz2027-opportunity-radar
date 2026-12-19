@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 285473-2026
+Notice type: cn-standard
+Publication date: 2026-04-27+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Med. Schule - Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Med. Schule - Rohbauarbeiten
+Procedure title [DEU]: Med. Schule - Rohbauarbeiten
+Buyer [DEU]: Universitätsklinikum Brandenburg an der Havel GmbH
+CPV: 45214000
+Place of performance (NUTS): DE401
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-26+02:00
+Procedure identifier: 50534b0e-7c88-4f3b-8421-370ae2fa5b62
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Medizinische Schule - VE04: Rohbauarbeiten
+Lot title [DEU]: Med. Schule - Rohbauarbeiten
+
+Lot description [DEU]:
+Folgende Arbeiten sind im Rahmen der Rohbauarbeiten zu tätigen: - ca. 1410 m³ Stahlbetonbodenplatte - ca. 490 m² Stahlbetonwände monolithisch - ca. 3030 m² Stahlbetonwände als Hohlwandelemente - ca. 260 m² Sichtbeton Kassettendecke - ca. 4550 m² Stahlbetondecken als Filigrandecken - ca. 120 m Stahlbetonstützen - ca. 290 m Stahlbetonunterzüge - ca. 750 m² Wandoberflächen mit Sichtbetonqualität SB3 - ca. 24 St Fertigteiltreppenläufe Stahlbeton - 1 St Treppenlauf Ortbeton - ca. 745 m² KS-Mauerwerk - ca. 800 m Erdungsleitungen - ca. 110 m Grundleitungen

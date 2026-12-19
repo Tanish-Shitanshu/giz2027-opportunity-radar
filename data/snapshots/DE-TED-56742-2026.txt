@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 56742-2026
+Notice type: cn-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Statische Sicherung Großmarkthallen
+Notice title [ENG]: Germany – Construction work – Statische Sicherung Großmarkthallen
+Procedure title [DEU]: Statische Sicherung Großmarkthallen
+Buyer [DEU]: Regierung von Oberbayern, Vergabekammer Südbayern
+CPV: 45000000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: 0d2fda79-2fac-4f03-927c-7512b5b830ec
+Official language: DEU
+
+Procedure description [DEU]:
+Die LHM als Eigentümer und AG vertreten durch die Markthallen München (MHM) beabsichtigt die notwendigen statischen Ertüchtigungsmaßnahmen im Untergeschoß (leerstehend, nur Technikbereiche genutzt) der Großmarkthalle 1-6 auf dem Großmarktgelände, Schäftlarnstr. 10, 81371 München, durchzuführen. Für die Arbeiten wurden im Vorfeld Voruntersuchungen durchgeführt und eine Baugenehmigung eingeholt. Das Gebäude ist im EG in Betrieb (Großmarkthalle inkl. Nebengebäude, Lagerhallen/Verteilhallen für Obst und Gemüse). Vor der hier ausgeschriebenen Maßnahme sind bereits eine Maßnahme Freimachung UG mit Abbrucharbeiten, Entsorgung Schadstoffen und in Teilen brandschutztechnischer - und statischer Ertüchtigungsmaßnahmen und erste Bauabschnitte der statischen Ertüchtigungsmaßnahmen im Untergeschoß (BA01 u. BA07) erfolgt. Parallel erfolgt in Teilen noch eine laufende Sanierungsmaßnahme bei Halle 1 und dem Verwaltungsgebäude Süd.
+Lot title [DEU]: Baumeister BA06
+
+Lot description [DEU]:
+Im Gebäude sind diverse Umbau- und Ertüchtigungsmaßnahmen sowie statische Abstützungsmaßnahmen und Betonsanierungsmaßnahmen inkl. Vorarbeiten durch den AN erforderlich. Bei dem Tragwerk des Gebäudes handelt es sich um eine klassische Massivbauweise aus Stahlbeton/Mauerwerk, Stahlbetondecken, Aussenwände Mauerwerk verputzt/Stahlbeton verputzt, Holzfenstern (teilweise Stahl-/Kunststofffenster) ein Flachdach (Stahlbeton) mit Blecheindeckung. Das Gebäude ist vollständig unterkellert.

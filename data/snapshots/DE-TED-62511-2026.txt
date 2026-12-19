@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 62511-2026
+Notice type: cn-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Trennvorhang Sporthalle - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Construction work – Trennvorhang Sporthalle - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Trennvorhang Sporthalle - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+CPV: 45000000, 39515200
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-27+01:00
+Procedure identifier: 9249eb45-b1ca-4bec-a4c5-4aefcadf7b61
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Trennvorhang Sporthalle - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer ist eine Trennvorhanganlage nach DIN 18032 Teil 4 für eine Sporthalle zu liefern und einzubauen. Hierzu gehören der Vorhang aus PVC-freiem Kunstleder, die Antriebsanlage und ihre Grundkonstruktion sowie eine projektbezogene Unterkonstruktion zur Befestigung am Hallendach.

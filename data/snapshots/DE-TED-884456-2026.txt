@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884456-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Betonreparaturarbeiten – Generalsanierung Hallenbad Greven | Betonsanierung
+Notice title [ENG]: Germany – Concrete repair work – Generalsanierung Hallenbad Greven | Betonsanierung
+Procedure title [DEU]: Generalsanierung Hallenbad Greven | Betonsanierung
+Buyer [DEU]: Grevener Bäder GmbH
+Winner [DEU]: T.O.M. Technisches Oberflächen Management GmbH
+CPV: 45262330
+Place of performance (NUTS): DEA37
+Procedure type: open
+Contract nature: works
+Procedure identifier: c321a804-9089-4ddd-a8a6-5375c6a17226
+Official language: DEU
+
+Procedure description [DEU]:
+Der Auftraggeber plant die Generalsanierung des Hallenbades in Greven. Ziel des Projektes ist die Umsetzungen der erforderlichen Sanierungsmaßnahmen zur Substanzerhaltung des Hallenbades bei gleichzeitiger energetischer Optimierung. Die Arbeiten sollen nicht im laufenden Betrieb durchgeführt werden. In diesem Zusammenhang hat der Auftraggeber das Gewerk VE 331.02 - Betonsanierung vergeben.
+Lot title [DEU]: Generalsanierung Hallenbad Greven | Betonsanierung
+
+Lot description [DEU]:
+Der Auftraggeber plant, das Hallenbad in Greven zu sanieren. Das im Jahre 1975 errichtete Hallenbad in Greven wurde in Stahlbetonskelettbauweise mit Ortbeton gefertigt und erstreckt sich über zwei Geschosse dem Keller- und Erdgeschoss. Das Hallenbad wird durchschnittlich von 85.000 Badegästen pro Jahr besucht. Im Erdgeschoss sind die vier Schwimmbecken, ein Fitnessstudio und Umkleiden sowie Wasch- und Sozialräume untergebracht. Im südlichen Teil des Hallenbades befindet sich das Schwimmer-/ Variobecken mit Hubboden und mit 65 m langer Wasserrutsche so-wie ein Sprungbecken mit 1, 3 und 5 Meter-Turm. Zusätzlich gibt es ein Nichtschwimmerbecken und ein Kinderbecken mit Hubboden. Die gesamte Wasserfläche beträgt 574,3 m². Ziel des Projektes ist die Umsetzungen der erforderlichen Sanierungsmaßnahmen zur Substanzerhaltung des Hallenbades bei gleichzeitiger energetischer Optimierung. Die Arbeiten sollen nicht im laufenden Betrieb durchgeführt werden. Das Gewerk VE 331.02 - Betonsanierung umfasst die Arbeiten zur Sanierung von Betonschäden im Hallenbad. Im Einzelnen haben sich im Untergeschoß des Hallenbades durch undichte Deckenfugen starke Schäden an den darunter liegenden Bauteilen gebildet. Die am Becken anbetonierten Deckenauflagerkonsolen zeigen Salz- und Kalkablagerungen sowie Betonabplatzungen oberhalb von stark korrodierter Bewehrung. Ebenfalls stark geschädigt sind die Unterzüge mit Auflagerkonsolen. Es ist geplant den mit hohen Chloriden belasteten Betonbereich abzustemmen und durch Spritzbeton wieder zu reprofilieren. Aufgrund einer ungenügenden Betonüberdeckung werden die Bauteile mit einer zusätzlichen Spritzmörtelschicht versehen. Die Einzelheiten zum Inhalt des Gewerks Betonsanierung sind der anliegenden Baubeschreibung sowie den Vergabeunterlagen nebst weiteren Anlagen zu entnehmen.

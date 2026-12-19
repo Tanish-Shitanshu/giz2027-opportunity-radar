@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 415733-2026
+Notice type: cn-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neue Verwaltungsgebäude Rheydt; NVR-2026-010 Holzhybridbau/Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neue Verwaltungsgebäude Rheydt; NVR-2026-010 Holzhybridbau/Rohbau
+Procedure title [DEU]: Neue Verwaltungsgebäude Rheydt; NVR-2026-010 Holzhybridbau/Rohbau
+Buyer [DEU]: NVR - Neue Verwaltungsgebäude Rheydt, EäE der Stadt Mönchengladbach
+CPV: 45223220, 45223800, 45223820, 45320000
+Place of performance (NUTS): DEA15
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-30+02:00
+Procedure identifier: edd4823b-6b6a-4a32-be76-2b72bec312f7
+Official language: DEU
+
+Procedure description [DEU]:
+Das Neue Verwaltungsgebäude Rheydt ( NVR) Bauteil A umfasst den Bereich des alten Rathauses zwischen Limitenstraße und der Gasse Am Neumarkt. Auf einer Fläche von 17.800 qm sollen insgesamt 629 Arbeitsplätze für bis zu 850 Mitarbeitende der Stadt Mönchengladbach in einer offenen Arbeitswelt entstehen. Gegenstand dieser Ausschreibung ist die Vergabeeinheit NVR-2026-010 Holzhybridbau/Rohbau.
+Lot title [DEU]: Neue Verwaltungsgebäude Rheydt; NVR-2026-010 Holzhybridbau/Rohbau
+
+Lot description [DEU]:
+Der zu vergebende Auftrag umfasst folgende Leistungen: a) Baustelleneinrichtung, b) Erdarbeiten: Erstellung der Tragschicht, des Planums, Aushub und Entsorgung in bauseitiger Baugrube / Verbau, c) Rohbauarbeiten: - BRI insg. ca. 71.000 cbm, - insg. ca. 2.700 to Bewehrungsstahl, - insg. ca. 18.500 cbm Ortbeton, -insg. ca. 8.100 qm Filigrandecken, d) Holzhybridbau: Lieferung und Einbau in Holz-Beton-Verbundbauweise von ca. 900 cbm Brettschichtholz Stützen und Träger, e) Stahlbauarbeiten: Lieferung und Einbau einer Stahltreppe (ca. 4 to) mit Betonverfüllung, f) Dämm- und Abdichtungsarbeiten, g) Arbeiten im und am denkmalgeschützten Bestand, h) TGA - Grundleitungen und Einbauteile, i) TGA - Einbauteile für Aufzugsanlagen, j) TGA - Elektro-Leerrohrarbeiten und Erdungsanlagen, k) Gerüstarbeiten und Absturzsicherungen für die Erbringung der eigenen Leistung. Mit der Ausführung der Leistung ist voraussichtlich zwischen Ende Dezember 2026 und Ende Mai 2027 zu beginnen. Die Leistung ist dann innerhalb eines Zeitraums von 432 Werktagen fertigzustellen.

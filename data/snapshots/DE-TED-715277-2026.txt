@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 715277-2026
+Notice type: cn-standard
+Publication date: 2026-10-16+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – ABW gGmbH - Fischerstr. - Gesamtstandort - VE K01 Abbruch- und Rückbauarbeiten
+Notice title [ENG]: Germany – Demolition work – ABW gGmbH - Fischerstr. - Gesamtstandort - VE K01 Abbruch- und Rückbauarbeiten
+Procedure title [DEU]: ABW gGmbH - Fischerstr. - Gesamtstandort - VE K01 Abbruch- und Rückbauarbeiten
+Buyer [DEU]: Berliner Wasserbetriebe
+CPV: 45111100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: 2e7b7108-f0e8-4cf2-9639-07d92d0ace9f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung der Abbruch- und Rückbauarbeiten vom Gebäude "Rotes Wunder" DIN 18459 Abbruch- und Rückbauarbeiten
+Lot title [DEU]: ABW gGmbH - Fischerstr. - Gesamtstandort - VE K01 Abbruch- und Rückbauarbeiten
+
+Lot description [DEU]:
+Abbruch und Rückbau eines schadstoffbelasteten Gebäudes mit den Abmaßen 74m x 13,4m mit 5 Geschossen und Kellergeschoss. - Baustelleneinrichtung - Einrichten der Sanierungsbereiche - Abbruch von Bekleidungsplatten an Decke - Abbruch von Bodenbelag und Sockelstreifen - Abbruch von Türen aus Holz/Holzwerkstoff und aus Aluminium - Abbruch von Fenstern und Schutzgittern aus beschicheten Stahl - Abbruch von Systemtrennwänden aus Aluminium und Glas - Abbruch von Trockenbauwänden aus Gipsplatten - Abbruch von Fliesen/Platten an Wand aus Steinzeugfliesen - Abbruch der Innenwand aus Mauerwerk aus Mauerziegel - Abbruch und Entsorgung einer freitragenden Stahltreppenkonstruktion über 6 Geschosse mit Steinstufen bestehend aus Treppenlauf und Zwischenpodest - Abbruch der Dachabdichtung und Abbruch der Wärmedämmung - Rückbau der innenseitigen Fugenverkleidung und -füllung an den Stoßstellen der Fassadenelemente - Abbruch Vordächer aus Stahlbeton ca. 20-25qm - Abbruch und Entsorgung der vorhandenen Treppenanlage inkl. aller Podeste aus Stahlbeton und Geländer aus Stahl verzinkt - Abbruch und Entsorgung der vorhandenen Treppenanlage inkl. aller Podeste aus Stahlbeton und Geländer aus Stahl verzinkt - Abbruch und Entsorgung der vorhanden Betonbodenfläche im Innenhof zur Vorbereitung der Neubauten - Aushub zum Freilegen der Fundamente - Verfüllen mit Erdmaterial nach Abbruch - Abbruch der Stahlkonstruktion und Anschlussschiene - Abbruch und Entsorgung der Deckenelemente aus Stahlbeton - Demontage von Anlagenteilen (u.a. Sanitärobjekte, Heizkörper, Heizungsleitungen und Stränge, Heizungszentrale einschließlich Warmwasserbereitung, Lüftungsgeräte, Lüftungskanäle, Splitkälteanlagen, Kältemittelleitungen und zugehörige Rohrsysteme, Aufzüge) - Freischaltung und Demontage der Gebäudehaupt- und unterverteilung - Transport und Entsorgung

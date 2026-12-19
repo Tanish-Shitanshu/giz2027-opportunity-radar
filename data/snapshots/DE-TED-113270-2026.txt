@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 113270-2026
+Notice type: can-standard
+Publication date: 2026-02-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Pommernstr. 10 - Neubau Schulzentrum Südwest / 2.BA - B3.1303 Rohbau IV
+Notice title [ENG]: Germany – Construction work – Pommernstr. 10 - Neubau Schulzentrum Südwest / 2.BA - B3.1303 Rohbau IV
+Procedure title [DEU]: Pommernstr. 10 - Neubau Schulzentrum Südwest / 2.BA - B3.1303 Rohbau IV
+Buyer [DEU]: Stadt Nürnberg Hochbauamt
+Winner [DEU]: GS Schenk Bauunternehmung GmbH
+CPV: 45000000, 45214000, 45214200, 45214220, 45262000, 45262210, 45262300, 45262310, 45262500, 45262520, 45262522
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Total value: 427979.7 EUR
+Result value: 427979.7 EUR
+Procedure identifier: 06924de6-1325-4fb4-b799-135f8ce0a4a3
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 230 m3 Stahlbeton (Fundamente, Stützen und Deckenplatte mit Attika) ca. 40 t Bewehrung ca. 170 m2 Schalung für Fundamente ca. 180 m Schalung für runde Stützen ca. 580 m2 Schalung für Decken ca. 190 m2 Schalung für Attiken ca. 2.300 m3 Traggerüste Bemessungklasse B ca. 12 m3 Stahlbeton (Brüstungen von Einbringöffnungen SGB) ca. 2 t Bewehrung für Brüstungen ca. 80 m Bewehrungsanschlüsse ca. 75 m2 Schalung für Brüstungen ca. 55 m2 Sichtmauerwerk (freistehende Wand), einschl. Abdeckung mit Betonfertigteil ca. 22 m Kimmschicht D 24 cm, einschl. Abdichtung und MSB ca. 800 kg Profilstahl nichtrostend, einschl. Befestigung auf Fundament ca. 100 m Grundleitungen für Entwässerung, einschl. Zubehör, Formteile und Erdarbeiten ca. 900 m Leerverrohrung ELT, einschl. Zubehör
+Lot title [DEU]: Pommernstr. 10 - Neubau Schulzentrum Südwest / 2.BA - B3.1303 Rohbau IV
+
+Lot description [DEU]:
+ca. 230 m3 Stahlbeton (Fundamente, Stützen und Deckenplatte mit Attika) ca. 40 t Bewehrung ca. 170 m2 Schalung für Fundamente ca. 180 m Schalung für runde Stützen ca. 580 m2 Schalung für Decken ca. 190 m2 Schalung für Attiken ca. 2.300 m3 Traggerüste Bemessungklasse B ca. 12 m3 Stahlbeton (Brüstungen von Einbringöffnungen SGB) ca. 2 t Bewehrung für Brüstungen ca. 80 m Bewehrungsanschlüsse ca. 75 m2 Schalung für Brüstungen ca. 55 m2 Sichtmauerwerk (freistehende Wand), einschl. Abdeckung mit Betonfertigteil ca. 22 m Kimmschicht D 24 cm, einschl. Abdichtung und MSB ca. 800 kg Profilstahl nichtrostend, einschl. Befestigung auf Fundament ca. 100 m Grundleitungen für Entwässerung, einschl. Zubehör, Formteile und Erdarbeiten ca. 900 m Leerverrohrung ELT, einschl. Zubehör

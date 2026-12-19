@@ -1,0 +1,30 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 577368-2026
+Notice type: cn-standard
+Publication date: 2026-08-20+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau
+Notice title [ENG]: Germany – Road construction works – Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau
+Procedure title [DEU]: Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau
+Buyer [DEU]: Stadt Nürnberg - Servicebetrieb Öffentlicher Raum
+CPV: 45233120, 44141100, 45111100, 45111250, 45112400, 45221111, 45223210, 45223820, 45232450, 45247110, 45262200, 45262310, 45262426, 71311220, 71319000, 77211100
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-05+02:00
+Procedure identifier: 659f136e-7c04-41ba-805c-9c2d481d6301
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausschreibung umfasst den Ausbau des Frankenschnellwegs von der Anschlussstelle Nürnberg/Fürth bis zur Anschlussstelle Nürnberg-Westring (Jansenbrücke) auf einer Länge von rd. 2 km. Die Ausschreibung umfasst Straßen- und Ingenieurbauarbeiten und ist in drei Lose unterteilt: Los 1, Straßenbau: Komplette Erneuerung des Fahrbahnaufbaus (Vollausbau) und der Straßenentwässerung. Los 2, Ingenieurbau: Bau von bis zu 8,0 m hohen, gebogenen Lärmschutzwänden beiderseits des Frankenschnellwegs mit einer Länge von ca. 1,1 km je Fahrtrichtung, Bau von geraden Lärmschutzwänden auf der Jansenbrücke, Ertüchtigung der südlichen Ausfahrtsrampe der Jansenbrücke, Errichtung zweier Verkehrszeichenbrücken. Los 3, Ersatzneubau Brücke über die Sigmundstraße: Erneuerung des Brückenbauwerks über die Sigmundstraße (Sigmundbrücke) als integrales Stahlverbundbauwerk.
+Lot title [DEU]: VE200, Los 1 Straßenbau
+Lot title [DEU]: VE200 Los 2 IB Lärmschutzwände
+Lot title [DEU]: VE200 Los 3 IB Sigmundbrücke
+
+Lot description [DEU]:
+Komplette Erneuerung des Fahrbahnaufbaus (Vollausbau) und der Straßenentwässerung.
+
+Lot description [DEU]:
+Bau von bis zu 8,0 m hohen, gebogenen Lärmschutzwänden beiderseits des Frankenschnellwegs mit einer Länge von ca. 1,1 km je Fahrtrichtung, Bau von geraden Lärmschutzwänden auf der Jansenbrücke, Ertüchtigung der südlichen Ausfahrtsrampe der Jansenbrücke, Errichtung zweier Verkehrszeichenbrücken.
+
+Lot description [DEU]:
+Erneuerung des Brückenbauwerks über die Sigmundstraße (Sigmundbrücke) als integrales Stahlverbundbauwerk.

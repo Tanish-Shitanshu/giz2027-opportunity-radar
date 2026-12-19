@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 9515-2026
+Notice type: cn-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Universität Stuttgart, HLRS, III. Ausbaustufe Malerarbeiten 1
+Notice title [ENG]: Germany – Painting work of buildings – Universität Stuttgart, HLRS, III. Ausbaustufe Malerarbeiten 1
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Malerarbeiten 1
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45442110
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 155818.8 EUR
+Estimated value: 155818.8 EUR
+Tender deadline: 2026-02-10+01:00
+Procedure identifier: 1710c1fa-8511-4d4e-b118-3ecbf164e794
+Official language: DEU
+
+Procedure description [DEU]:
+Malerarbeiten 1
+Lot title [DEU]: Malerarbeiten 1
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Die Leistung des AN umfasst die kompletten Malerarbeiten 1. Mengen: Malerarbeiten: Anstrich Beton Dispersionsfarbe 3,5m bis 5,5m 770m2 Anstrich Beton Dispersionsfarbe bis 5,5m 7800m2 WDVS: WDVS Wand 355m2 Abschlussprofil Außenputz 15mm 380m Anarbeiten an diverse Wandöffnungen 98 St

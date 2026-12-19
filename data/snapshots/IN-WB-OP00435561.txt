@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00435561
+Notice type: Invitation for Bids
+Notice date: 30-Mar-2026
+Country: India
+Project: P170811 - Punjab Municipal Services Improvement Project
+Bid reference: IN-LMC-531505-CW-RFB
+Bid description: Construction of Office for Water Utility at Ludhiana
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-03-31T00:00:00Z
+Contact organization: Ludhiana Municipal Corporation
+
+Notice text:
+Construction of Office utility hbuilding

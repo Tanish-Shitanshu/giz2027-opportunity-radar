@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 84849-2026
+Notice type: can-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Zimmererarbeiten
+Notice title [ENG]: Germany – Construction work – Zimmererarbeiten
+Procedure title [DEU]: Zimmererarbeiten
+Buyer [DEU]: Stadtwerke Leipzig GmbH
+Winner [DEU]: PAMPELBAU GMBH
+CPV: 45000000
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Procedure identifier: 71d61062-fcf2-40b1-ab31-260aef307a57
+Official language: DEU
+
+Procedure description [DEU]:
+Stadtwerke Leipzig GmbH - Campus Südost - Umbau und Sanierung Haus 218/219, G03.13 - Zimmererarbeiten
+Lot title [DEU]: Zimmererarbeiten
+
+Lot description [DEU]:
+Auf dem Gelände der Stadtwerke Leipzig GmbH in der Arno-Nitzsche-Straße in Leipzig ist die Sanierung der Halle 218/219 geplant. Haus 218 und 219 ist ein Teil des ehemaligen Gaswerks auf dem Areal und Teil eines Gebäudeensembles, welches aus zwei ähnlichen Hallenmauerwerksbauten sowie einem flachen Mittelbau besteht. Es wurde ca. um 1890 in massiver Ziegelbauweise erbaut und ist in der Denkmalliste der Stadt Leipzig erfasst. Das Gebäude 218 ist ein Hallenbau aus Mauerwerk, der mit einer Binderkonstruktion überspannt ist. Der Funktionsbau ist über seine komplette Länge stützenlos konstruiert und mittels dicker Außenwände ausgesteift. Das Gebäude ist in drei Teile gegliedert, der mittlere Werkstattbereich war als offener Raum wahrnehmbar, während die beiden Seitenflügel zweigeschossig kleinteilig unterteilt waren. Dieser Zustand ist inzwischen durch die Abbrucharbeiten und Gründungsarbeiten verändert, die Halle ist insgesamt ohne Einbauten, diese sind zurück gebaut. Die Gebäude Haus 218 /219 sollen grundhaft saniert und umgebaut werden zu einer Kantine mit Küche und weiteren Räumen. Inhalt der Ausschreibung sind die Zimmerarbeiten der Dachkonstruktion mit Schalung, ein Teil des Daches als kompletter Neubau, ein Teil als Reparatur bestehender Bauteile. Die Dachschalung ist im nördlichen Bereich ab Achse N komplett zu erneuern, im südlichen Teil sollen nur einzelne Bereiche geöffnet und erneuert werden, die technologisch notwendig sind (Dachfenstereinbau), bzw. wo Schäden an den Sparren erkennbar sind. Weiterhin ist ein BSH-Träger für das Obergeschoss für den Sitzungssaal zu liefern und einzubauen. Die Arbeiten an der Dachkonstruktion sind in enger Abstimmung mit dem Dachdecker auszuführen. Die Gerüste werden bauseits gestellt. Eine Hebebühne, die evtl. für Arbeiten von innen benötigt wird, ist im LV vorgesehen, ebenso ein kleines Gerüstfeld. Beim Öffnen der Dachflächen ist es notwendig, immer eine Regensicherung zu gewährleisten. Umfang der Leistung: ca. - 980 m² Dachschalung und Bitumenbahn abbrechen, entsorgen 20 m³ Dachsparren ausbauen, entsorgen 820 m Abbinden/Verlegen Sparren KVH 99 m Abbinden/Verlegen Stirnbalken 700 m² Holzschalung 28 mm; Unterdeckbahn Dachgaube aus KVH liefern, abbinden, errichten 4 m³ geschädigte Sparren ausbauen, abbinden/verlegen neuer Sparren Reparatur Bestandskonstruktion: Sparrenfuß anlaschen, Holzverbindungen reparieren, Dachschalung ergänzen 1 St BSH-Träger 11,3 m liefern und einbauen

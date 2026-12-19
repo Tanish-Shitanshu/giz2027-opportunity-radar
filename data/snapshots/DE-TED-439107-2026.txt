@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 439107-2026
+Notice type: cn-standard
+Publication date: 2026-06-26+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45261210, 45261410, 44115400
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 16e2e35b-3d3e-422e-b8da-dc036ac4b69f
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil-(Wände/ Decken) und Mauerwerkskonstruktion konzipiert. Die Flachdächer (Gebäude 49N, Eingangsbereich und Verbindungsgang) bestehen aus Stahlbeton. Das Flachdach im Bereich der Sportraum wird aus Trapezprofilblechen hergestellt, welche auf einem Primärtragwerk aus Brettschichtholzbindern (BSH) aufliegen. Darauf wird der Gründachaufbau mit Extensivbegrünung aufgebaut. Eine separate Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang und somit zur Baumaßnahme. Die Werkhalle ist ebenfalls als Ortbeton- und Halbfertigteilkonstruktion (Wände) konzipiert. Das Pultdach der Werkhalle bekommt als Tragkonstruktion Brettschichtholzbinder und der Dachbelag wird in Form einer Brettstapeldecke mit einer Dicke von ca. 12 cm ausgeführt. Darauf wird der Gründachaufbau mit Extensivbegrünung aufgebaut. Alle Dächer werden mit Photovoltaikanlagen ausgestattet.
+Lot title [DEU]: Dachdeckerarbeiten
+
+Lot description [DEU]:
+VWR43-300-02 Dachdeckerarbeiten 1.150 m² Abdichtung gegen Bodenfeuchtigkeit 1.700 m² Dachabdichtung 1.400 m² Dachbegrünung 160 m² Terrassenbelag Betonplatten 485 m Attikaabdeckung 160 m Regenfallrohre 5 St. Lichtkuppeln 90 m² Estrich mit Abdichtung aus Kunstharz 20 m² Betonplatten Unterkonstruktion Standfläche

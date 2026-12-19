@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 89848-2026
+Notice type: can-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Maurerarbeiten – Rohbauarbeiten 1. Abschnitt
+Notice title [ENG]: Germany – Masonry and bricklaying work – Rohbauarbeiten 1. Abschnitt
+Procedure title [DEU]: Rohbauarbeiten 1. Abschnitt
+Buyer [DEU]: Klinikum St. Georg gGmbH
+Winner [DEU]: Hochbau GmbH Ganzig
+CPV: 45262500, 45262670, 45223220
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Total value: 384626.19 EUR
+Result value: 384626.19 EUR
+Procedure identifier: f0d296da-c152-4bf3-836a-23607039c76d
+Official language: DEU
+
+Procedure description [DEU]:
+Gesundheitsakademie St Georg / Haus 06, Klinikum St. Georg gGmbH, Delitzscher Straße 141, 04129 Leipzig. Das Klinikum St. Georg beabsichtigt den Umbau eines Bettenhauses (Haus 6) am Standort Eutritzsch zur Gesundheitsakademie "St. Georg" als medizinisches Berufs- und Bildungszentrum. Das Gebäude wurde 1913 fertiggestellt. Es ist Teil eines Flächendenkmals und verfügt über fünf Regelgeschosse. Das Gebäude wurde letztmalig in den 1970er Jahren grundlegen saniert und mit einem zweigeschossigen Anbau erweitert. Für die beabsichtigte Umnutzung ist das Gebäude grundlegend zu sanieren und innerhalb des bestehenden statischen Systems für den vorgesehenen Zweck umzubauen. Das Baufeld befindet sich im rückwärtigen Teil des Klinikums.
+Lot title [DEU]: Rohbauarbeiten 1. Abschnitt
+
+Lot description [DEU]:
+Bauvorhaben: Gesundheitsakademie St. Georg - Haus 06 Klinikum St. Georg gGmbH Delitzscher Straße 141, 04129 Leipzig Los: 142 Rohbauarbeiten Die geplante Umnutzung führt teilweise zu veränderten Lastannahmen. Grundrissänderungen führen teilweise zu statischen Ersatzkonstruktionen. Teile des Tragwerks sind statisch zu ertüchtigen. Bestandteile der ausgeschriebenen Leistungen sind unter anderem: - Abbruch tragender Bodenplatten, Wände und Decken - Errichtung neuer Stahlbeton-Bodenplatten, -Fundamente, -Stützen und -Decken im Innen- und Außenbereich - Herstellen, Ändern und Verschließen von Tür- und Fensteröffnungen in Bestands-Mauerwerkswänden - Errichtung neuer Mauerwerkswände - Verlegung neuer Grundleitungen im Gebäude - Errichtung neuer Ziegeldecken Grobmassen - 60 qm Abbruch und Entsorgung von Bodenplatten - 10 cbm Abbruch von Mauerwerkswänden - 212 qm Abbruch von Massivdecken - 1 Stk Massivtreppe - 72 qm Erdaushub innerhalb und außerhalb von Gebäuden - 16 cbm Fundamentunterfangungen - 20 cbm Stahlbeton-Bodenplatten - 7 cbm Stahlbeton-Fundamente - 8 cbm Stahlbeton-Wände - 3 cbm Stahlbeton-Decken - 94 St Herstellen/Änderung neuer Tür- und Fensteröffnungen im Bestands-Mauerwerk - 175 qm Verschluss von Tür- und Fensteröffnungen im Bestands-Mauerwerk - 51 Stk Wanddurchbrüche schließen - 98 qm neue Mauerwerkswände - 60 m Erneuerung Grundleitungen im Gebäude - 220 qm Errichtung neuer Ziegeldecken - 115 St Herstellen von Auflagertaschen für Stahlkonstruktionen in Bestands-Mauerwerkswänden - 3 t Betonstahl

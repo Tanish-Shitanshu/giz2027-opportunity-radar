@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00342893
+Notice type: Contract Award
+Notice date: 02-Jan-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KULLU-440570-CW-RFQ
+Bid description: Renovation of Water Bauries under APO IDP unit Banjar, Shamshi & Naggar for the Financial Year 2024-25
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P155617-Assam Agribusiness and Rural Transformation Project
+Loan/Credit/TF Info:IBRD-87800
+Bid/Contract Reference No:IN-OPIU-IND & COM-380168-GO-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Supply and Installation of 6 Ton Per Day Expellor Mustard Oil Processing Unit with related services in Chengmora Jarani, Biswanath
+Notice Version No:1
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/03/16
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+SWASTIK TRADERS (923849)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 7784000.00
+Signed Contract price
+INR 7784000.00
+[REDACTED]

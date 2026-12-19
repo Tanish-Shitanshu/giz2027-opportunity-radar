@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 387496-2026
+Notice type: cn-standard
+Publication date: 2026-06-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45310000, 45315100, 45311200, 45315300, 45312100, 45312000, 32552000, 45312200
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Estimated value: 0 EUR
+Tender deadline: 2026-07-22+02:00
+Procedure identifier: 908dc8be-5fc7-47fb-b851-9f67af8feaaa
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Die Erweiterung ist mit einem 2- geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil-(Wände/ Decken) und Mauerwerkskonstruktion konzipiert. Eine sep. Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang und somit zur Baumaßnahme. Die Werkhalle ist ebenfalls als Ortbeton- und Halbfertigteilkonstruktion (Wände) konzipiert. Die Ausschreibung beinhaltet alle schwachstrom- und sicherheitstechnischen Anlagen mit zugehöriger Verkabelung. Im Wesentlichen bestehend aus Datennetzwerk, Sprechanlage, Patientenrufanlage, TV-Anlage, Gefahrenmeldeanlagen BMA, EMA, Videoanlage, Türsteuerungssysteme, Zugangskontrolle und Personen Notrufsystem. Die Ausführung erfolgt in weiten Bereichen mit vandalismussicheren Komponenten.
+Lot title [DEU]: Schwachstromanlagen
+
+Lot description [DEU]:
+VWR43-400-07.2 Schwachstromanlagen Schwachstromanlagen 7 St. Gegensprechanlage, Sprechstellen 28 St. Patientenrufanlage vandalensicher, Terminals 39 St. Personennotrufanlage, IP-DECT Sender 14 St. Uhrenanlage, Nebenuhren 17 St. SAT-TV Anlagen, Anschlussdosen 200 St. EMA, Fenster-/Türüberwachung, Alarmkontakte 230 St. Brandmeldeanlage, automat. Brandmelder 2 St. RAS Systeme 19 St. Zugangskontrolle, Türsteuerungen 45 St. Videoüberwachungsanlage innen/außen mit Detektion, IP-Kameras 45 St. KNX System Sonnenschutz-/ Schaltaktoren 6.500 m Schwachstromkabel gemischt, BMA, FM, LWL Übertragungsnetze 8 St. EDV Dateverteiler 230 St. Kat 6 Datenanschlüsse 7.000 m Kat 7 Datenkabel Außenkabel, Erschließung 2.150 m Schwachstrom, LWL/Kupfer

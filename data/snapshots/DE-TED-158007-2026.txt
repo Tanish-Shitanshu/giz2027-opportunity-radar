@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 158007-2026
+Notice type: cn-standard
+Publication date: 2026-03-06+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Bauhof Grimma; Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau Bauhof Grimma; Rohbau
+Procedure title [DEU]: Neubau Bauhof Grimma; Rohbau
+Buyer [DEU]: Stadtverwaltung Grimma
+CPV: 45223220
+Place of performance (NUTS): DED52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-10+01:00
+Procedure identifier: 51af271b-1eec-4888-9061-b861028c1a57
+Official language: DEU
+
+Procedure description [DEU]:
+Fachlos - Rohbau
+Lot title [DEU]: Neubau Bauhof Grimma; Rohbau
+
+Lot description [DEU]:
+Errichtung eines Betriebsgebäudes mit angeschlossenen Werkstätten und Garagen, Grundfläche ca. 760 m², zweigeschossig, Massivbau, mit den Gewerken Erdarbeiten, Beton-, Stahlbeton-, Maurerarbeiten, Putzarbeiten (Innenputz), Abdichtung. Teilleistungen für 3 Hallen in Montagebauweise, bestehend aus Erdarbeiten und Erstellung von Gründung/ Bodenplatten/ Ortbetonstützen, Grundflächen der Hallen 350 m²/ 420 m² / 440 m² .

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 819772-2026
+Notice type: cn-standard
+Publication date: 2026-11-25+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Stahlbetonarbeiten (120ZW502 / BB, BPolD, Neubau MKÜ-Gebäude)
+Notice title [ENG]: Germany – Reinforced-concrete work – Stahlbetonarbeiten (120ZW502 / BB, BPolD, Neubau MKÜ-Gebäude)
+Procedure title [DEU]: Stahlbetonarbeiten (120ZW502 / BB, BPolD, Neubau MKÜ-Gebäude)
+Buyer [DEU]: Bundesrepublik Deutschland endvertreten durch Gebäudemanagement Schleswig-Holstein
+CPV: 45262310
+Place of performance (NUTS): DEF0D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 1d55971c-69d1-4e41-9713-ccb20b6316c0
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Bürotraktes für die Bundespolizei Liefern u. einbauen von 900 m² Perimeterdämmung Herstellen von 260 m² Fundament- u. Wandschalung Liefern u. einbauen von 190 m³ Ortbeton für Fundament, Bodenplatte und Außenwandsockel Liefern u. einbauen von 26 t Bewehrungsstahl
+Lot title [DEU]: Stahlbetonarbeiten
+
+Lot description [DEU]:
+Neubau eines Bürotraktes für die Bundespolizei Liefern u. einbauen von 900 m² Perimeterdämmung Herstellen von 260 m² Fundament- u. Wandschalung Liefern u. einbauen von 190 m³ Ortbeton für Fundament, Bodenplatte und Außenwandsockel Liefern u. einbauen von 26 t Bewehrungsstahl

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 365479-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – Bauvorhaben: Hauptsammler Ost Sanierung und Erneuerung
+Notice title [ENG]: Germany – Canal construction – Bauvorhaben: Hauptsammler Ost Sanierung und Erneuerung
+Procedure title [DEU]: Bauvorhaben: Hauptsammler Ost Sanierung und Erneuerung
+Buyer [DEU]: Entsorgungsbetriebe der Landeshauptstadt Wiesbaden
+CPV: 45247110, 45232400, 45262212, 45262300, 45262310
+Place of performance (NUTS): DE714
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-03+02:00
+Procedure identifier: 1eff9819-088b-4c53-9464-afd9418864ac
+Official language: DEU
+
+Procedure description [DEU]:
+Der Hauptsammler Ost (HS Ost) ist eine der beiden Hauptzulaufleitungen zum Hauptklärwerk der Wiesbaden und wurde im Jahr 1901 errichtet. Über eine Länge von ca. 1.560 m transportiert der Sammler das Mischwasser der Wiesbadener Kernstadt sowie der östlichen Einzugsgebiete einschließlich Regenwasser aus mehreren Regenüberlaufanlagen zum Hauptklärwerk. Die Trasse verläuft überwiegend parallel zum Salzbachkanal sowie abschnittsweise unterhalb von Bahnanlagen der Deutsche Bahn AG.
+Lot title [DEU]: Bauvorhaben: Hauptsammler Ost Sanierung und Erneuerung
+
+Lot description [DEU]:
+Im Rahmen der Maßnahme wird der Hauptsammler Ost ab dem Regenüberlaufbecken RÜ27 auf einer Länge von ca. 1.067 m im grabenlosen Verfahren mittels GFK-Rohren saniert. Die vorhandenen Schächte werden überwiegend erneuert bzw. zurück gebaut und durch neue Ortbetonschächte ersetzt. Zusätzlich werden die bestehende nördliche und südliche Gleisquerung in GFK saniert. Zur Erneuerung der bestehenden schleifenden Gleisquerung wird eine neue, rechtwinklige Gleisquerung mit einer Länge von ca. 127 m im Rohrvortrieb DN 1600 hergestellt. Daran anschließend erfolgt ein weiterer Kurvenvortrieb DN 1600 über ca. 352 m parallel zu den Bahngleisen bis zum Anschluss an den Bestandsschacht 42225. Die Maßnahme umfasst: - 10 neue Schächte in Ortbeton - 2 Kanalvortriebe STB DN 1600, 127 m und 352 m - 1067 m GFK-Sanierung des Hauptsammlers - GFK-Sanierung der nördlichen (159 m) und südlichen Gleisquerung (158 m) Die Bauausführung erfolgt unter laufendem Bahnbetrieb und in enger Abstimmung mit der Deutsche Bahn AG. Arbeiten im gleisnahen Bereich sind überwiegend innerhalb vorgegebener Sperrpausen sowie teilweise in Nacht- und Wochenendarbeit auszuführen. Zudem sind umfangreiche Anforderungen an Wasserhaltung, Lärm- und Umweltschutz sowie an den Umgang mit belasteten Böden zu berücksichtigen.

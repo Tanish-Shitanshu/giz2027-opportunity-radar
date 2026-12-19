@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 427530-2026
+Notice type: cn-standard
+Publication date: 2026-06-22+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Bürgerhaus Kastel-Kostheim- Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Bürgerhaus Kastel-Kostheim- Rohbauarbeiten
+Procedure title [DEU]: Bürgerhaus Kastel-Kostheim- Rohbauarbeiten
+Buyer [DEU]: Landeshauptstadt Wiesbaden - Der Magistrat
+CPV: 45223220
+Place of performance (NUTS): DE714
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: 2a6177d7-19a0-4e9d-89da-2a3eec364102
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Bürgerhaus Kastel-Kostheim- Rohbauarbeiten
+
+Lot description [DEU]:
+Die wesentlichen Arbeiten sind: Baustelleneinrichtung mit Kran und Containern, ca. 3.200 m³ Erdbewegungen, ca. 4.500 m³ Ortbeton, ca. 450 m Laubengang in Fertigteilen mit Wellblechkantenschalung, ca. 700 m Kanal mit Schächten und Fettabscheider

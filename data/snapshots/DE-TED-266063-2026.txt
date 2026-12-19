@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 266063-2026
+Notice type: can-standard
+Publication date: 2026-04-20+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Schüchtermann-Klinik, Neubau Kardiologie, Maler- und Lackierarbeiten
+Notice title [ENG]: Germany – Painting work – Schüchtermann-Klinik, Neubau Kardiologie, Maler- und Lackierarbeiten
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Maler- und Lackierarbeiten
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: Malerbetriebe Brück
+CPV: 45442100, 45432200
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 584497.75 EUR
+Result value: 584497.75 EUR
+Procedure identifier: af778fde-044b-4657-9e94-0968908bca68
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage verbaut. Zwischen den Fenstern sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Maler- und Lackierarbeiten
+
+Lot description [DEU]:
+Es handelt sich um Maler- und Lackierarbeiten. Dazu gehören im Wesentlichen folgende Leistungen: Wände: Rapidflies: 15.200 m² Glasgewebe: 10.000 m² Anstrich: 15.200 m² Decken: Spachteln Q3: ca. 1.000 m² Rapidflies: 400 m² Anstrich: 400 m² Fries: ca. 4.600 m Stahl: Stahlzargen streichen: ca. 275 St Stahltür: 23 St Boden: Bodenanstrich: 1.580 m² Epoxid Bodenbeschichtung: 50 m² Alle Positionen zzgl. Vorbereitung und Nachbereitung.

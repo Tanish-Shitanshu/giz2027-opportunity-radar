@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 249323-2026
+Notice type: can-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Schüchtermann-Klinik, Neubau Kardiologie, Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Schüchtermann-Klinik, Neubau Kardiologie, Trockenbauarbeiten
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Trockenbauarbeiten
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: Innenausbau Hoffrogge GmbH
+CPV: 45324000, 45421146
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Total value: 1445378.46 EUR
+Result value: 1445378.46 EUR
+Procedure identifier: 6be67bff-330b-4107-8663-4964f108269e
+Official language: DEU
+
+Procedure description [DEU]:
+Allgemein: Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage sowie einer Pfosten-Riegel-Konstruktion verbaut. Zwischen den Fenstern, der Pfosten-Riegel-Konstruktion sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Die Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Trockenbauarbeiten
+
+Lot description [DEU]:
+Es handelt sich um Trockenbauarbeiten. Dazu gehören im Wesentlichen folgende Leistungen: GK-Brandwand: ca.310 qm GK-Strahlenschutz ca. 90 qm GK-Vorsatzschale ca. 1.480 qm Wandverstärkung ca. 3.500 m Befestigungstraversen ca. 4.500 Stück Rasterdecke 626x625mm ca. 1.450 qm Deckenfries für Rasterdecke ca. 2.500 m Hygienedecke ca. 275 qm Deckenfries für Hygienedecke ca. 450 m GK-Decke glatt ca. 1.000 qm Langfeldkassettendecke ca. 1.900 qm inkl. Langfeldleuchten Metall-Kassettendecke ca. 500 qm Alle Positionen zzgl. Vorbereitung und Nacharbeiten

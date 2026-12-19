@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 440697-2026
+Notice type: cn-standard
+Publication date: 2026-06-26+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Maurerarbeiten u. Betonarbeiten im Bestand
+Notice title [ENG]: Germany – Building construction work – Maurerarbeiten u. Betonarbeiten im Bestand
+Procedure title [DEU]: Maurerarbeiten u. Betonarbeiten im Bestand
+Buyer [DEU]: Humboldt-Universität zu Berlin
+CPV: 45210000, 45262700, 45262500, 45262300
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: 7be81e06-cda0-48a2-a14f-b3b1b904fa5b
+Official language: DEU
+
+Procedure description [DEU]:
+Es handelt sich um eine Modernisierungsmaßnahme auf dem Gelände der Humboldt-Universität zu Berlin, Campus Dahlem, Lentzeallee 75, 14195 Berlin. Die Maßnahme erfolgt auf Grundlage der Masterplanung für den Campus Dahlem unter Berücksichtigung der denkmalrechtlichen Anforderungen.
+Lot title [DEU]: Maurerarbeiten u. Betonarbeiten im Bestand
+
+Lot description [DEU]:
+1.700 m3 Traggerüst 350 m3 Standgerüst flächenorientiert 2000 m2/Wo Standgerüst längenorientiert 15 m3 Abbruch Treppen und Podeste 65 m3 + 40 m2 Teilabbruch Stahlbeton- und Steineisendecken 35 m3 Abbruch Innenwände 20 m3 Abbruch loses Mauerwerk 22 m3 Neubau Decken Stahlbeton mind. C25/30 41 m3 Neubau Decken Leichtbeton LC20/22 5,5 m3 Neubau Treppen Ortbeton 2 St Neubau Treppen Fertiteile 520 m2 Neubau Mauerwerkswände 150 m2 Neubau Schachtwände Mauerwerk F50 20m2 + 5 m3 Austausch und Ergänzung Bestandsmauerwerk Innenwände 370 m3 Neubau Mauerwerk Innenwände 5 St Türöffnungen, inkl. Überdeckung mit Stahlträgern oder Ziegelstürzen 120 St Wanddurchbrüche für Installationaleitungen, diverse Größen, inkl. Überdeckung mit Stahlträgern oder Ziegelstürzen 210 m2 Brandschutzbekleidung an Stahlträgern, mit Putz DIN 4102

@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 815956-2026
+Notice type: pin-only
+Publication date: 2026-11-24+01:00
+Notice title [DEU]: Deutschland – Gleisbauarbeiten – Volumenvertrag (VolV) Weichen mit Gleisen, Region Süd der DB InfraGO AG (2028 - 2030) - Netze München und Augsburg
+Notice title [ENG]: Germany – Track construction works – Volumenvertrag (VolV) Weichen mit Gleisen, Region Süd der DB InfraGO AG (2028 - 2030) - Netze München und Augsburg
+Procedure title [DEU]: Volumenvertrag (VolV) Weichen mit Gleisen, Region Süd der DB InfraGO AG (2028 - 2030) - Netze München und Augsburg
+Buyer [DEU]: DB Netz AG (Bukr 16)
+CPV: 45234116
+Place of performance (NUTS): DE212
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 250 Weichen und ca. 40 km Gleis in drei Jahren in der Region Süd der DB InfraGO AG; Ausschreibung in 2 Teillosen (Regionallosen) : Netze München und Augsburg

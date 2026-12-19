@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 859238-2026
+Notice type: cn-standard
+Publication date: 2026-12-10+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Energiezentrale Hildburghausen - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Energiezentrale Hildburghausen - Rohbauarbeiten
+Procedure title [DEU]: Energiezentrale Hildburghausen - Rohbauarbeiten
+Buyer [DEU]: Wohnungsgesellschaft Hildburghausen mbH
+CPV: 45223220, 45223500, 45262300, 45262310, 45312310
+Place of performance (NUTS): DEG0E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: 1c596d04-de7f-47c2-bd9b-d9ef2275f5cc
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten (Baumeisterarbeiten) für den Neubau einer Biomasse-Heizzentrale in Hildburghausen: Stahlbeton-Fertigteilbau, Ortbeton- und Rohbauarbeiten, Kernbohrungen und Hauseinführungen, Rinnen sowie Fundamenterder, Erdung und Blitzschutz.
+Lot title [DEU]: Energiezentrale Hildburghausen - Rohbauarbeiten
+
+Lot description [DEU]:
+Die Wohnungsgesellschaft Hildburghausen mbH, eine Tochtergesellschaft der Stadt Hildburghausen, betreibt das Fernwärmenetz der Stadt einschließlich eines eigenen Heizwerks. Zur Umstellung der Wärmeerzeugung auf erneuerbare Energien und zur Erweiterung der Fernwärmeversorgung errichtet sie auf dem Grundstück An der Tongrube (Flurstück 1464/17) in Hildburghausen eine neue Biomasse-Heizzentrale in unmittelbarer Nachbarschaft zum bestehenden Heizwerk. Die Biomasse-Heizzentrale umfasst im Wesentlichen zwei Heizhäuser mit Hackschnitzelkesseln, ein Hackschnitzellager mit Schubbodenaustragung, Pufferspeicher, Hydraulik und Fernwärmeübergabe, ein BHKW sowie Betriebs-, Leitwarten- und Sozialräume. Gegenstand dieses Auftrags sind die Rohbauarbeiten (Baumeisterarbeiten), im Wesentlichen: - Baustelleneinrichtung und Arbeitsvorbereitung - Stahlbeton-Fertigteilbau: Stützen, Unterzüge, Binder, Wände, Treppen und Decken einschließlich Einbauteilen - Ortbeton- und Rohbauarbeiten für Keller-, Erd- und Obergeschoss, Fundamente und Bodenplatte - Kernbohrungen, Hauseinführungen und Rinnen - Potentialausgleich, Fundament- und Ringerder, Erdung und Blitzschutz - Stundenlohnarbeiten Art und Umfang der Leistungen ergeben sich aus dem Leistungsverzeichnis und den Plänen in den Vergabeunterlagen.

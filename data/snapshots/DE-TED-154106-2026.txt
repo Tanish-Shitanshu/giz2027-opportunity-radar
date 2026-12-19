@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 154106-2026
+Notice type: cn-standard
+Publication date: 2026-03-05+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Großer Markt 10 in 19348 Perleberg, Los 22 - Blendschutz und Vorhänge
+Notice title [ENG]: Germany – Building construction work – Großer Markt 10 in 19348 Perleberg, Los 22 - Blendschutz und Vorhänge
+Procedure title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 22 - Blendschutz und Vorhänge
+Buyer [DEU]: BIG Städtebau GmbH - Treuhänderischer Sanierungsträger der Stadt Perleberg
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 43000 EUR
+Estimated value: 43000 EUR
+Tender deadline: 2026-04-07+02:00
+Procedure identifier: 51eb0171-37e8-496e-b617-1e062cd34015
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Baumaßnahme ist der Umbau des Gebäudes am Großen Markt 10 zur Stadtbibliothek und Stadtinformation in 19348 Perleberg. Das geplante Bauvorhaben beinhaltet folgende Baumaßnahmen: - Umbau und Sanierung des denkmalgeschützten vollunterkellerten ehemaligen Wohn- und Geschäftshaus aus verputzen Mauerwerk mit Holzbalkendecken und Holzdachstuhl. inkl. Ausbau des Dachgeschosses (Vorderhaus Großer Markt 10) - Umbau und Sanierung des denkmalgeschützten ehemaligen Speichergebäudes aus unverputzten Ziegelmauerwerk (Saalgebäude auf den hinteren Teil des Grundstücks zur Schuhstraße) - Neubau des zum Teil zweigeschossigen, nicht unterkellerten Verbindungsbau aus Stahlbeton mit Klinkerfassade (Verbindungsbau zwischen Vorderhaus und dem Saalgebäude) Das Gebäudeensemble wird zukünftig als Stadtbibliothek und Stadtinformation genutzt.
+Lot title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 22 - Blendschutz und Vorhänge
+
+Lot description [DEU]:
+Leistungen für Los 22 - Blendschutz und Vorhänge: Blendschutzrollos Vorderhaus: - 13 Stück Kettenbetriebenes Rollo-System (BxH: 134cm x 234cm) - 7 Stück Elektro-Rollo-System (BxH: 96cm x 150cm) - 2 Stück Funkhandsender für Elektro-Rollo-System Blendschutzrollos Saalgebäude: - 1 Stück Elektro-Rollo-System (BxH: 110cm x 195cm) Blendschutz-Vorhänge für Saalgebäude: - 1 Stück Vorhang als Blendschutz (BxH: 6,2m x 3,3m) mit elektrischem Vorhangzugsystem - 1 Stück Vorhang als Blendschutz (BxH: 7,4m x 3,3m) mit elektrischem Vorhangzugsystem - 90,75 m² Behang für o.g. Vorhänge

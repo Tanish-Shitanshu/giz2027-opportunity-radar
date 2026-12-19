@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 508020-2026
+Notice type: cn-standard
+Publication date: 2026-07-22+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – TBM2 Tiefbauarb endstaendige Trassen
+Notice title [ENG]: Germany – Road construction works – TBM2 Tiefbauarb endstaendige Trassen
+Procedure title [DEU]: TBM2 Tiefbauarb endstaendige Trassen
+Buyer [DEU]: Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung, SG Bau
+CPV: 45233120, 45247110, 45232150, 45231000
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Total value: 12902941.92 EUR
+Estimated value: 12902941.92 EUR
+Tender deadline: 2026-08-25+02:00
+Procedure identifier: de6d1ce8-e512-4c02-9284-486fe3f9951a
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbauarbeiten, endständige Trassen 1. Straßen in Asphaltbauweise, ca. 12.100m2 2. Trink- und Löschwasserversorgung, Rohrleitungsbau (HDPE-Rohre) in den Durchmessern DN80 bis DN150, ca.3.070m. 3. Herstellen von Nahwärme- und Nahkälteleitungen (DN100 - DN350), ca. 3.330m, 4. Entwässerungskanäle in den Durchmessern DN150 bis DN 300, ca. 1.960m, in Verlegtiefen über 1,50 m bis 5,50 m. 5. Entwässerungsschächte in den Durchmessern DN 1000 - DN 2000 bis 5,50m: 65 Stück 6. Regenwasserfilterschächte bis DN 1500: 15 Stück 7. Versickerungsanlagen / Sedimentationsanlage, Ausführung als Kunststoff-Box-Rigole,Volumen ca. 1.300m3 8. Kabelleerrohrsystem aus Rohren DN 150 PP: ca. 1.370m 9 Kabelschächte Stahlbeton in verschiedenen Nennweiten: ca. 45 Stück 10. Erdarbeiten für die Verfüllung zwischen den Baugruben GGB1 und GGB2: ca. 11.000m3
+Lot title [DEU]: TBM2 Tiefbauarb endstaendige Trassen
+
+Lot description [DEU]:
+Tiefbauarbeiten, endständige Trassen 1. Straßen in Asphaltbauweise, ca. 12.100m2 2. Trink- und Löschwasserversorgung, Rohrleitungsbau (HDPE-Rohre) in den Durchmessern DN80 bis DN150, ca.3.070m. 3. Herstellen von Nahwärme- und Nahkälteleitungen (DN100 - DN350), ca. 3.330m, 4. Entwässerungskanäle in den Durchmessern DN150 bis DN 300, ca. 1.960m, in Verlegtiefen über 1,50 m bis 5,50 m. 5. Entwässerungsschächte in den Durchmessern DN 1000 - DN 2000 bis 5,50m: 65 Stück 6. Regenwasserfilterschächte bis DN 1500: 15 Stück 7. Versickerungsanlagen / Sedimentationsanlage, Ausführung als Kunststoff-Box-Rigole,Volumen ca. 1.300m3 8. Kabelleerrohrsystem aus Rohren DN 150 PP: ca. 1.370m 9 Kabelschächte Stahlbeton in verschiedenen Nennweiten: ca. 45 Stück 10. Erdarbeiten für die Verfüllung zwischen den Baugruben GGB1 und GGB2: ca. 11.000m3

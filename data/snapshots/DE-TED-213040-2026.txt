@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 213040-2026
+Notice type: cn-standard
+Publication date: 2026-03-27+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Entwässerungsanlagen – 216_6-500 HBB Neubau Hallenbad Essen-Borbeck hier: Außenanlagen
+Notice title [ENG]: Germany – Drainage construction works – 216_6-500 HBB Neubau Hallenbad Essen-Borbeck hier: Außenanlagen
+Procedure title [DEU]: 216_6-500 HBB Neubau Hallenbad Essen-Borbeck hier: Außenanlagen
+Buyer [DEU]: Stadt Essen, vertreten durch die GVE Grundstücksverwaltung Stadt Essen GmbH
+CPV: 45232450, 34928200, 45112700, 45112720, 45212212, 45233252, 45233253, 45247110, 45262620, 77310000, 77314100
+Place of performance (NUTS): DEA13
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-10+02:00
+Procedure identifier: 736e7b8b-d4f8-410e-92d3-390fd8c9f7be
+Official language: DEU
+
+Procedure description [DEU]:
+Mit diesem Vergabeverfahren beabsichtigt die GVE im Namen und im Auftrag der Stadt Essen ( Sport-und Bäderbetriebe) die Landschaftsbauarbeiten für den Neubau des Hallenbades in Essen-Borbeck zu vergeben. Nähere Einzelheiten und Fristen sind den Ausschreibungsunterlagen zu entnehmen.
+Lot title [DEU]: 216_6-500 HBB Neubau Hallenbad Essen-Borbeck hier: Außenanlagen
+
+Lot description [DEU]:
+Bauleistung gemäß den Vergabeunterlagen (2.500 m2 Betonsteinpflaster incl. Einfassungen und Entwässerungseinrichtungen, 450 m2Wassergebundene Wegedecke 130 m Stahlbeton-Stützwände bis 230 cm 270 m Staukanal HPP DN 500 bis DN 630 15 Stück Schächte DN 1000 425 m Leitungen PP bis DN 315 155 m Zaunbauarbeiten 18 m Lärmschutzwand 2 Stück Handschranken 500 m2 Rasenflächen 900 m2 Pflanzflächen 27 Stück Einzelbäume)

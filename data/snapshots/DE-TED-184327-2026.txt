@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 184327-2026
+Notice type: cn-standard
+Publication date: 2026-03-17+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Landeshauptstadt Hannover - Fachbereich Gebäudemanagement
+CPV: 45223220, 45223500, 45112000, 45262522, 45214200
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-28+02:00
+Procedure identifier: 20460a0f-aa7f-489b-bb3b-8489254129cb
+Official language: DEU
+
+Procedure description [DEU]:
+1300 m³ Erdaushub für Fundamente und Bodenplatte, 1350 m³ Sohlplatte aus WU- Beton, d= 20 cm, inkl. Perimeterdämmung und Frischbetonverbundsystem, 230 m³ Streifenfundamente aus Stahlbeton in verschiedenen Abmessungen, 360 m³ Magerbetonauffüllung unter Streifenfundamenten, 450 m² Betonwände als Betonfertigteil, 220 m² Elementdecken, 200 m² Innenmauerwerk aus Kalksandstein. Der Neubau der Oberschule Pestalozzi soll auf dem Gelände des Schulzentrums Anderten errichtet werden. Der nicht unterkellerte, zweigeschossige Neubau mit Innenhof wird als Holzrahmenbau mit aussteifenden Stahlbetonkernen errichtet.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+1300 m³ Erdaushub für Fundamente und Bodenplatte, 1350 m³ Sohlplatte aus WU- Beton, d= 20 cm, inkl. Perimeterdämmung und Frischbetonverbundsystem, 230 m³ Streifenfundamente aus Stahlbeton in verschiedenen Abmessungen, 360 m³ Magerbetonauffüllung unter Streifenfundamenten, 450 m² Betonwände als Betonfertigteil, 220 m² Elementdecken, 200 m² Innenmauerwerk aus Kalksandstein

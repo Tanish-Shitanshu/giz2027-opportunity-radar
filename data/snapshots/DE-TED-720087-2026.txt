@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 720087-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Garten- und Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Landscaping work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Garten- und Landschaftsbauarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Garten- und Landschaftsbauarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45112700
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: 276845ac-6af4-4e5e-8f65-dbb0113f14e4
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Garten- und Landschaftsbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind Garten- und Landschaftsbauarbeiten. Den Schwerpunkt bilden die Herstellung der umlaufenden Erschließungsflächen aus Betonsteinpflaster, die Anlage der Fahrradstellplätze größtenteils mittels Rasenwaben sowie die Errichtung der PKW-Stellplätze. Darüber hinaus umfasst die Ausschreibung die Herstellung von Vegetationsflächen (Rasen-, Gehölz-, Stauden- und Baumpflanzungen), die Lieferung und Montage von Ausstattungsgegenständen, die Wiederaufstellung des vorhandenen Mobiliars sowie die Herstellung der Niederschlagswasserversickerung über Rigolen. In einem Teilbereich ist die Fällung von 28 nicht geschützten Bestandsbäumen erforderlich. Im Zuge der Baufeldfreimachung für den Erweiterungsbau waren bereits Fällarbeiten notwendig; die hierfür vorgesehenen Ersatzpflanzungen sind ebenfalls Bestandteil dieser Ausschreibung.

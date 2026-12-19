@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 665495-2026
+Notice type: cn-standard
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Abwasserbeseitigungsanlagen – Neubau Trennbauwand mit Feinrechen und MID DN 1200, baulicher Teil
+Notice title [ENG]: Germany – Sewage work – Neubau Trennbauwand mit Feinrechen und MID DN 1200, baulicher Teil
+Procedure title [DEU]: Neubau Trennbauwand mit Feinrechen und MID DN 1200, baulicher Teil
+Buyer [DEU]: Stadtentwässerung Kaiserslautern AöR
+CPV: 45232420, 45232400, 45232410, 45262212, 45223500
+Place of performance (NUTS): DEB32
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-29+01:00
+Procedure identifier: 4faa8e23-5031-4815-a322-19bfd0dab6a8
+Official language: DEU
+
+Procedure description [DEU]:
+Voraushub V= ~ 1.500m³ Bohrpfahlwand herstellen Ø88cm und Ø62cm, Lges= 3870m Hauptbauwerk in Ortbeton (L/B/T = 23 x 8 x 6,5m) Heber-Startschacht/Geröllfang in Ortbeton (L/B/T = 6 x 5 x 7,5m) Heber-Endschacht in Fertigteilbauweise (L/B/T = 4 x 3,5 x 5m) 2x Ortbetonschacht, Sondermaß, T = 6,5m Fertigteilschacht, Sondermaß, T = 4m Heberanlage DN1200, L= ~ 116m RW-Kanal DN400, L = ~ 22m MW-Kanal DN500, DN1200, DN1600 und DN2000 (Lges = ~150m) Technikgebäude inkl. aller Leerrohre (L = ~ 1.800m) Außenanlagen inkl. L-Steinmauer (L = ~48m) und Betonblocksteinen (L = ~16m) WHG-Fläche A = ~ 140m²; Asphaltfläche A = ~ 1.900m²
+Lot title [DEU]: Neubau Trennbauwerk mit Feinrechen und MID DN 1200, baulicher Teil
+
+Lot description [DEU]:
+Voraushub V= ~ 1.500m³ Bohrpfahlwand herstellen Ø88cm und Ø62cm, Lges= 3870m Hauptbauwerk in Ortbeton (L/B/T = 23 x 8 x 6,5m) Heber-Startschacht/Geröllfang in Ortbeton (L/B/T = 6 x 5 x 7,5m) Heber-Endschacht in Fertigteilbauweise (L/B/T = 4 x 3,5 x 5m) 2x Ortbetonschacht, Sondermaß, T = 6,5m Fertigteilschacht, Sondermaß, T = 4m Heberanlage DN1200, L= ~ 116m RW-Kanal DN400, L = ~ 22m MW-Kanal DN500, DN1200, DN1600 und DN2000 (Lges = ~150m) Technikgebäude inkl. aller Leerrohre (L = ~ 1.800m) Außenanlagen inkl. L-Steinmauer (L = ~48m) und Betonblocksteinen (L = ~16m) WHG-Fläche A = ~ 140m²; Asphaltfläche A = ~ 1.900m²

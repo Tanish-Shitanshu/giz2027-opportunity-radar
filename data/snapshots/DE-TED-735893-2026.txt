@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 735893-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp
+Notice title [ENG]: Germany – Structural shell work – Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp
+Procedure title [DEU]: Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp
+Buyer [DEU]: Gemeinde Kropp
+CPV: 45223220
+Place of performance (NUTS): DEF0B
+Procedure type: open
+Contract nature: works
+Total value: 867227 EUR
+Estimated value: 867227 EUR
+Tender deadline: 2026-11-23+01:00
+Procedure identifier: 3d32d887-674a-4461-9c0c-723a97b6a9cb
+Official language: DEU
+
+Procedure description [DEU]:
+Maurer - und Betonarbeiten
+Lot title [DEU]: Neubau der Offenen Ganztagsschule (OGS) in der Gemeinde Kropp
+
+Lot description [DEU]:
+Die Gemeinde Kropp beabsichtigt, die Geestlandschule um einen zweigeschossigen Neubau für den Offenen Ganztag (OGS) zu erweitern. Die Vergabeunterlagen umfassen die Mauer- und Betonarbeiten des Rohbaus. Dazu gehören die Baustelleneinrichtung mit Turmdrehkran, eine Flachgründung in verlorener Schalung mit Gründungsarbeiten am unterkellerten Bestand nach DIN 4123, eine WU-Bodenplatte mit Perimeterdämmung sowie Stahlbetonwände, -stützen, -unterzüge und -decken in Ortbeton, teilweise in Sichtbeton SB3, einschließlich eines wandartigen Trägers. Ferner gehören dazu Treppenläufe und Podest als Sichtbeton-Fertigteile, tragendes und nichttragendes KS-Mauerwerk mit Gebäudeabschlusswänden zum Bestand, Bauwerksabdichtung, Kerndämmung sowie Klinker-Verblendmauerwerk mit Edelstahlabfangungen und Fertigteilstürzen. Die Ausführung erfolgt bei laufendem Schulbetrieb zwischen Bestandsschule und Turnhalle.

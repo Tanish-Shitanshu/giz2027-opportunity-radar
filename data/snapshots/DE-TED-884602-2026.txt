@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884602-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Konstruktion, Errichtung, Lieferung und Inbetriebnahme der Verdichtereinheiten für das Projekt BGEA Rosenburg
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Konstruktion, Errichtung, Lieferung und Inbetriebnahme der Verdichtereinheiten für das Projekt BGEA Rosenburg
+Procedure title [DEU]: Konstruktion, Errichtung, Lieferung und Inbetriebnahme der Verdichtereinheiten für das Projekt BGEA Rosenburg
+Buyer [DEU]: ONTRAS Gastransport GmbH
+CPV: 45200000, 42123000, 42123100, 51134000
+Place of performance (NUTS): DEE0C
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 868f4674-0a4d-426b-b7eb-fbcff849a89f
+Official language: DEU
+
+Procedure description [DEU]:
+Die ONTRAS Gastransport GmbH (ONTRAS) beabsichtigt die Errichtung einer Anlage zur Einspeisung von aufbereitetem Biogas (BGEA - BioGasEinspeiseAnlage) am Standort Groß Rosenburg. Diese Ausschreibung beinhaltet die Vergabe der Konstruktion, Errichtung, Lieferung und Inbetriebnahme von drei redundanten Verdichtereinheiten, inklusive aller Nebenleistungen und Hilfseinrichtungen, für die BGEA Rosenburg.
+Lot title [DEU]: Konstruktion, Errichtung, Lieferung und Inbetriebnahme der Verdichtereinheiten für das Projekt BGEA Rosenburg
+
+Lot description [DEU]:
+Die ONTRAS Gastransport GmbH (ONTRAS) beabsichtigt die Errichtung einer Anlage zur Einspeisung von aufbereitetem Biogas (BGEA - BioGasEinspeiseAnlage) am Standort Groß Rosenburg. Die vorliegende Ausschreibung beinhaltet die Vergabe der Konstruktion, Errichtung, Lieferung und Inbetriebnahme von drei redundanten Verdichtereinheiten, inklusive aller Nebenleistungen und Hilfseinrichtungen, für die BGEA Rosenburg. Zum Liefer- und Leistungsumfang gehören im Wesentlichen je Verdichtereinheit: der Verdichter mit Druckstufentrennung; Elektromotoren mit Frequenzumrichtern; verbindende Rohrleitungen und Armaturen; Anlageneingang und -ausgang; jegliche Peripheriesysteme (Schmier- und Kühlsysteme, etc.); Energieversorgung, MSR-Technik, Prozessleittechnik, Kommunikationsanbindung mit Verkabelung, Automatisierung, Not-AUS-System; Planung, Errichtung und Inbetriebnahme im bereitgestellten Gebäude; Datenanbindung; Kennzeichnung und Beschilderung; Dokumentation; Kommunikation und Absprache zum Planer der Gesamtanlage. Die hier beschriebenen redundanten Verdichtereinheiten stellen einen Teil der technologischen Verfahrenseinheit zur Einspeisung von Biomethan in das Ferngasleitungsnetz der ONTRAS Gastransport GmbH dar. Das Biomethan wird mit vereinbartem Druck und Brennwert und bis zu einem vereinbarten Gesamtvolumenstrom bzw. in Teilmengen kontinuierlich von der BGAA bereitgestellt. Alle Anlagenzustände werden durch umfassende Messtechnik erfasst, durch ein Prozessleitsystem überwacht, als Information aufbereitet, verfügbar gemacht und für automatische Abläufe und für Systeme zur Datenanbindung an das übergeordnete Leitsystem bereitgestellt. Die Verdichtereinheiten werden ohne ständige Aufsicht betrieben. Zustands- und Funktionskontrollen erfolgen im Rahmen turnusmäßiger Rundgänge im monatlichen Intervall. Die Anlage wird in ihren Baugruppen und Anlagenteilen zur Gewährleistung einer Volllastverfügbarkeit entsprechend Gasnetzzugangsverordnung aufgebaut. Die Verfügbarkeit wird über drei redundante Verdichter, eingelagerte Ersatzteile und organisatorische Maßnahmen realisiert. Jede Verdichtereinheit muss so aufgebaut sein, dass Wartung- und Instandhaltungsmaßnahmen innerhalb von zwei Jahren oder 16.000 Betriebsstunden ohne Rückbau von Anlagenteilen durchgeführt werden können. Die Inbetriebnahme der Verdichtereinheiten ist für Oktober 2029 geplant.

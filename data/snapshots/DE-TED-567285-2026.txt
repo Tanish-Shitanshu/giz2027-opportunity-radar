@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 567285-2026
+Notice type: cn-standard
+Publication date: 2026-08-17+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 2. BA Tief-, Entwässerungs-, Stahlbeton-, Holzbauarbeiten
+Notice title [ENG]: Germany – Construction work – 2. BA Tief-, Entwässerungs-, Stahlbeton-, Holzbauarbeiten
+Procedure title [DEU]: 2. BA Tief-, Entwässerungs-, Stahlbeton-, Holzbauarbeiten
+Buyer [DEU]: Verbandsgemeindeverwaltung Wissen
+CPV: 45000000, 45216110
+Place of performance (NUTS): DEB13
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-16+02:00
+Procedure identifier: 8fa87b1c-deab-466b-97d7-95aa9f64893e
+Official language: DEU
+
+Procedure description [DEU]:
+Tief-, Entwässerungs-, Stahlbeton-, Holzbauarbeiten
+Lot title [DEU]: 2. BA Tief-, Entwässerungs-, Stahlbeton-, Holzbauarbeiten
+
+Lot description [DEU]:
+Tief-, Entwässerungs-, Stahlbeton-, Holzbauarbeiten

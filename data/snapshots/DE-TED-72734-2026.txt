@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 72734-2026
+Notice type: can-standard
+Publication date: 2026-02-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+Winner [DEU]: Gottlob Rommel Bauunternehmung GmbH & Co KG
+CPV: 45223220, 45112400, 45111100, 45262310
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 1645386.21 EUR
+Result value: 1645386.21 EUR
+Procedure identifier: 14774a52-a16f-4223-ba65-945e5a3a0242
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für 2-geschossiges teilunterkellertes Gebäude in Holzbeton-Verbundkonstruktion. Abbrucharbeiten bestehender Bodenplatte und Fundamente, Entwässerungsarbeiten im Außenbereich, im Wesentlichen: - 4.260 m3 Erdaushub - 290 m Drainagearbeiten - 1 Hebeanlage - 1.120 m3 Betonarbeiten - 4.000 m2 Schalungen - 1.700 m2 Dämmarbeiten - 760 m2 Abdichtungsarbeiten - 160 m Grundleitungen - 500 m Entwässerungsleitungen - 17 Fertigteilschächte * u.a. Terminschiene, siehe BVB 214: - Fertigstellung Rohbau Fachklassenbau KW 25/2026 - Entwässerungsarbeiten im Bereich des südlichen Schulhofs 30.07. bis 11.09.2026 - Kanalanschluss an der Sigmaringer Straße 03.08. bis 07.08.2026 - Rückbau Baustraße, Bauwasser, Baustrom, Bauschild KW 40/2027
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten für 2-geschossiges teilunterkellertes Gebäude in Holzbeton-Verbundkonstruktion. Abbrucharbeiten bestehender Bodenplatte und Fundamente, Entwässerungsarbeiten im Außenbereich, im Wesentlichen: - 4.260 m3 Erdaushub - 290 m Drainagearbeiten - 1 Hebeanlage - 1.120 m3 Betonarbeiten - 4.000 m2 Schalungen - 1.700 m2 Dämmarbeiten - 760 m2 Abdichtungsarbeiten - 160 m Grundleitungen - 500 m Entwässerungsleitungen - 17 Fertigteilschächte * u.a. Terminschiene, siehe BVB 214: - Fertigstellung Rohbau Fachklassenbau KW 25/2026 - Entwässerungsarbeiten im Bereich des südlichen Schulhofs 30.07. bis 11.09.2026 - Kanalanschluss an der Sigmaringer Straße 03.08. bis 07.08.2026 - Rückbau Baustraße, Bauwasser, Baustrom, Bauschild KW 40/2027

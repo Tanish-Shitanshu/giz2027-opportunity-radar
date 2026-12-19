@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 408115-2026
+Notice type: cn-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Modernisierung GS Dorschbergschule - Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Roof insulation work – Modernisierung GS Dorschbergschule - Dachabdichtungsarbeiten
+Procedure title [DEU]: Modernisierung GS Dorschbergschule - Dachabdichtungsarbeiten
+Buyer [DEU]: Stadtverwaltung Wörth am Rhein
+CPV: 45261410
+Place of performance (NUTS): DEB3E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: 65ae2bf2-bba2-41ff-991b-ab0870d519ca
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Dorschberg in Wörth a. Rh. wurde 1966 baulich errichtet und liegt hinter dem Mittelbau der Carl–Benz–Gesamtschule in Wörth am Rhein. Die Grundschule besteht aus vier Gebäudeteilen, zu welchen ein ein- bzw. zweigeschossiger Gebäudeteil mit Verbindungsgängen gehört sowie eine Pausenhalle mit einem Verwaltungstrakt und einem eingeschossigen Pavillonbau mit vier Pavillongebäuden. Die Gebäude sind mit Pausengängen verbunden und verfügen über zwei Toilettengebäude. Die ein- bis zweigeschossigen Gebäude wurden in massiver Bauweise mit Beton-Fertigteilen errichtet und weisen Flachdächer in unterschiedlichen Höhenlagen mit umlaufender Attika auf und wurden bis heute mehrfach saniert und modernisiert. Mitte der 1990er Jahre fand eine Betonsanierung statt. In diesem Zuge wurde ein Wärmedämm-Verbundsystem und die Alucobond-Verkleidungen der Attiken und der Fertigteilstützen angebracht. Wesentliche bauliche Maßnahmen - Der bestehende eingeschossige Klassentrakt wird aufgestockt und der bisherige Innenhofbereich zwischen den beiden bestehenden Klassentrakten wird geschlossen und überdacht. Hierzu wird die nicht ausreichend tragfähige Spannbetondecke über dem nördlichen Klassentakt zurück gebaut und durch eine neue Stahlbeton-Massivdecke ersetzt. - Das neue Obergeschoss wird in vorgefertigter Holzbauweise mit tragenden Wänden als Massivholzkonstruktion bzw. Holzständerkonstruktion und oberster Geschossdecke als Brettsperrholzkonstruktion errichtet. - Die zentrale Aula wird mit einer Glasdachkonstruktion versehen. - Die Spannbetondecke im Flurbereich über dem bestehenden Kriechkeller des Nordtraktes muss durch Stahlträger ertüchtigt werden. - Kleinteilige Grundrissänderungen im Bestand - Die Pavillons werden entkernt und zur erweiterten überdachten Pausenhoffläche - Verbesserung des Wärmeschutzes sämtlicher Gebäudehüllflächen (Dachflächen, Fenster, hinterlüftete Holzfassaden, Kellerdeckendämmung) - Modernisierung der technischen Gebäudeausrüstung inkl. kontrollierten Lüftungseinrichtung mit Wärmerückgewinnung, energiesparender Beleuchtungssysteme, Gebäudeautomation, einschließlich der digitalen Anforderungen an Schulgebäude - Optimierung des Brandschutzes und Umsetzung des schulischen Schutzkonzepts
+Lot title [DEU]: Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Bauabschnitt I (14.04.2027 bis 24.04.2028): - Dachabdichtungsarbeiten: Dampfsperre + Wärmedämmung PUR-PIR o. Steinwolle 10cm und Gefälledämmung PUR-PIR o. Steinwolle und Abdichtung verlegen; 787 m² - extensiven Dachbegrünung max. 110kg/m²; 553 m² - Attikaabdeckung Aluminium 3mm, pulverbeschichtet; 94 m - Regenentwässerung inkl. 2 innenliegende Entwässerungspunkte und Notentwässerung und 5 Attikaentwässerungspunkte und Notentwässerung; 14 Stk. - Dachrandsicherung als Sicherheitsgeländer durchdringungsfrei, inkl. Betongewichte; 91 m - Lichtkuppeln Flachdachfenster 1,5 x 1 m davon 5 als RWA; 14 Stk. Bauabschnitt II (15.06.2027 bis 09.05.2028): - Dachabdichtungsarbeiten: Anschluss Bestandsdach; 1 Stk. - Attikaabdeckung Aluminium 3mm , pulverbeschichtet inkl. Unterlage Attikabekleidung; 115 m

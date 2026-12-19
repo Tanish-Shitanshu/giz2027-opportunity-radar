@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00478634
+Notice type: Contract Award
+Notice date: 02-Nov-2026
+Country: India
+Project: P175728 - Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Bid reference: IN-AMC-524150-CW-RFP
+Bid description: Rehabilitation of Sewer Line for western side  of City
+Procurement group: CW
+Procurement method: RFP - Request for Proposals
+
+Notice text:
+Contract Award
+Project:P175728-Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Loan/Credit/TF Info:IBRD-94490
+Bid/Contract Reference No:IN-AMC-524150-CW-RFP
+Procurement Method:RFP-Request for Proposals
+Scope of Contract:Rehabilitation of Existing Sewer Lines on Western Side of City of Ahmedabad a. Rehabilitation of main trunk line from Gota Lake to 285 TSPS (Marengo CIMS Hospital Char Rasta to Iskcon Char Rasta)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/18
+Duration of Contract
+730 Day(s)
+Awarded Bidder(s):
+GYPSUM STRUCTURAL INDIA PRIVATE LIMITED (594691)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 842447766.00
+Signed Contract price
+INR 908227283.00
+[REDACTED]

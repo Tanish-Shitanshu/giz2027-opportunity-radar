@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 861305-2025
+Notice type: can-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ersatzneubau BW 170_3 Fürstenrieder Str. FR 12 BMP
+Notice title [ENG]: Germany – Construction work – Ersatzneubau BW 170_3 Fürstenrieder Str. FR 12 BMP
+Procedure title [DEU]: Ersatzneubau BW 170_3 Fürstenrieder Str. FR 12 BMP
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südbayern
+Winner [DEU]: Glass GmbH Bauunternehmung
+CPV: 45000000, 45221110, 45221100, 45233110, 45233130, 45221111
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Procedure identifier: 84e5788e-94e0-4a23-9a9c-27c18a51031b
+Official language: DEU
+
+Procedure description [DEU]:
+A 96 Lindau - Memmingen - München Ersatzneubau Brücke BW 170_3 Fürstenrieder Straße
+Lot title [DEU]: Ersatzneubau BW 170_3 Fürstenrieder Str. FR 12 BMP
+
+Lot description [DEU]:
+Ersatzneubau BW 170_3 Fürstenrieder Str. FR 12 BMP Das bestehende Zweifeldbauwerk wird in zwei Bauabschnitten abgebrochen und ebenfalls als Zweifeldbrücke in zwei Bauabschnitten neu errichtet. Die Überbauten des Ersatzneubaus werden aus Fertigteilen hergestellt und vor Ort mittels Autokran eingehoben. Es sind folgende wesentliche Arbeiten durchzuführen: - Ausführungsplanung, Werkstattplanung sowie Bestandsunterlagen für das Brückenbauwerk (ÜKO, Lager, Geländer u. dgl.) einschließlich aller Baubehelfe, Anschlagmittel / Anschlagpunkte für die Montage bzw. den Einhub, Verbauten, Abbruch u. dgl. - Abbruch des Bestandsbauwerks - Vermessungsleistungen - Baustelleneinrichtung - Verbauarbeiten - Bohrpfahlherstellung - Oberbodenabtrag, Baufeldfreimachung - Baugrubenaushub, Bauwerkshinterfüllung - Brückenbau, Stahlbeton- und Spannbetonarbeiten - Gerüste (Trag-, Arbeits- und Schutzgerüste) - Oberflächenschutz, Abdichtung, Fugen in Beton - Brückenausstattung - Erdungsarbeiten - Erd- und Deckenbauarbeiten (A 96 und Fürstenrieder Straße)

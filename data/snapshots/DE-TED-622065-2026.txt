@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 622065-2026
+Notice type: can-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – Brueckenbau und Strassenbau
+Notice title [ENG]: Germany – Road bridge construction work – Brueckenbau und Strassenbau
+Procedure title [DEU]: Brueckenbau und Strassenbau
+Buyer [DEU]: Staatliches Bauamt Schweinfurt
+Winner [DEU]: Eiffage Infra-Süd GmbH
+CPV: 45221111, 45233120
+Place of performance (NUTS): DE265
+Procedure type: open
+Contract nature: works
+Total value: 5612093.34 EUR
+Result value: 5612093.34 EUR
+Procedure identifier: 2115d053-490e-4b21-8c58-d5f56bb538ca
+Official language: DEU
+
+Procedure description [DEU]:
+B62SALSB003500 L2291 ERN BW ü. Thulba b. Oberthulba Brückenbau- und Straßenbauarbeiten: ca. 9.200 m3 Erdbau ca. 1.200 m3 Stahlbeton ca. 370 m3 Spannbeton ca. 130 lfm Bohrpfähle ca. 2.700 m2 Spundwände ca. 10.000 m2 Asphaltbau
+Lot title [DEU]: Brueckenbau und Strassenbau
+
+Lot description [DEU]:
+B62SALSB003500 L2291 ERN BW ü. Thulba b. Oberthulba Brückenbau- und Straßenbauarbeiten: ca. 9.200 m3 Erdbau ca. 1.200 m3 Stahlbeton ca. 370 m3 Spannbeton ca. 130 lfm Bohrpfähle ca. 2.700 m2 Spundwände ca. 10.000 m2 Asphaltbau

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 868904-2026
+Notice type: cn-standard
+Publication date: 2026-12-15+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Teilneubau GEH II - Winkelstützwand Ost
+Notice title [ENG]: Germany – Reinforced-concrete work – Teilneubau GEH II - Winkelstützwand Ost
+Procedure title [DEU]: Teilneubau GEH II - Winkelstützwand Ost
+Buyer [DEU]: Klinikum Region Hannover GmbH
+CPV: 45262310, 45112000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: a483b008-86ca-4488-b0cd-40285697011d
+Official language: DEU
+
+Procedure description [DEU]:
+Der Bauherr plant die Errichtung eines Ersatzneubaus.
+Lot title [DEU]: Teilneubau GEH II - Winkelstützwand Ost
+
+Lot description [DEU]:
+Erd-/Bodenarbeiten davon H2-H4 davon H5 davon H6/Kalkmergel Handaushub Boden entsorgen Verfüllung und Verdichtung Arbeit Gründungsplanum Berliner Verbau Vorhaltung Trägerbohlwand Träger ziehen Sauberkeitsschicht Stahlbeton Fundamentplatten Stahlbeton Winkelstützwände C30/37 Betonstahl / Bewehrung Schalung Winkelstützwände Bauwerks-/Dehnungsfugen Arbeitsgerüst

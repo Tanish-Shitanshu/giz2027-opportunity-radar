@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 660652-2026
+Notice type: cn-standard
+Publication date: 2026-09-25+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Erweiterungsfläche Köhlbrandhöft, Fahrzeug- und Logistikhalle (IA-23/04-100-101 und K-25/2432)
+Notice title [ENG]: Germany – Building construction work – Erweiterungsfläche Köhlbrandhöft, Fahrzeug- und Logistikhalle (IA-23/04-100-101 und K-25/2432)
+Procedure title [DEU]: Erweiterungsfläche Köhlbrandhöft, Fahrzeug- und Logistikhalle (IA-23/04-100-101 und K-25/2432)
+Buyer [DEU]: Hamburger Stadtentwässerung AöR
+CPV: 45210000, 45112000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-14+02:00
+Procedure identifier: d675609f-3dd1-43d5-b63b-ed6149ea6309
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterungsfläche Köhlbrandhöft, Fahrzeug- und Logistikhalle Tief- und Rohbau Lagerhalle + Erschließung (IA-23/04-100-101 und K-25/2432)
+Lot title [DEU]: Erweiterungsfläche Köhlbrandhöft, Fahrzeug- und Logistikhalle (IA-23/04-100-101 und K-25/2432)
+
+Lot description [DEU]:
+Auf dem Klärwerksgelände Köhlbrandhöft soll auf einer aufgeschütteten Fläche der HPA eine Erweiterungsfläche entstehen. Bestandteile dieser Fläche sind eine große Lager- und Fahrzeughalle, eine Containerhalle, eine Containerstellfläche, ein Polderverteidigungsweg sowie weitere zugehörige Außenanlagen. Der Tief- und Rohbau der Lager- und Fahrzeughalle sowie der Tief- und Rohbau der Erschließung und Außenanlagen der Erweiterungsfläche sind Bestandteile dieser Ausschreibung.

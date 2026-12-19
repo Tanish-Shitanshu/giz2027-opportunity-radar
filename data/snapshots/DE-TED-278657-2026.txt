@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 278657-2026
+Notice type: cn-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – A 14_VKE 1.5_Neubau BW52A und BW53A
+Notice title [ENG]: Germany – Road bridge construction work – A 14_VKE 1.5_Neubau BW52A und BW53A
+Procedure title [DEU]: A 14_VKE 1.5_Neubau BW52A und BW53A
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Ost
+CPV: 45221111, 45233124
+Place of performance (NUTS): DEE0D
+Procedure type: open
+Contract nature: works
+Total value: 3342325 EUR
+Estimated value: 3342325 EUR
+Tender deadline: 2026-05-22+02:00
+Procedure identifier: d7328d6f-20d3-4173-8de8-2489c6a0e438
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau BW52A über den Graben A024 und BW 53A über den Graben A 025005
+Lot title [DEU]: A 14_VKE 1.5_Neubau BW52A und BW53A
+
+Lot description [DEU]:
+A 14_VKE 1.5_Neubau BW52A und BW53A * Neubau von 2 Einfeldbauwerken mit jeweils getrennten Überbauten je Richtungsfahrbahn * Stützweiten: 9,16 m bzw. 7,76 m * Breite zwischen Geländern: 28,60 m * Überbauquerschnitt: Stahlbetonplatte * ca. 1.000 m Ortbetongroßbohrpfähle * ca. 1.400 m3 Beton * ca. 360 t Betonstahl, ca. 15 t Spannstahl * ca. 24.000 m3 Rückbau Vorschüttung * ca. 2.500 m3 Bodenaushub * ca. 1.500 m3 Boden liefern und einbauen

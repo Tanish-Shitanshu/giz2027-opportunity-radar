@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880785-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation (außer Software) – Netzwerk-Kommunikations-Infrastruktur
+Notice title [ENG]: Germany – Installation services (except software) – Netzwerk-Kommunikations-Infrastruktur
+Procedure title [DEU]: Netzwerk-Kommunikations-Infrastruktur
+Buyer [DEU]: Techniker Krankenkasse
+Winner [DEU]: E.INFRA GmbH
+CPV: 51000000, 32415000, 32420000, 72315000, 72511000, 72710000, 50000000, 45314320
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: services
+Total value: -1 EUR
+Procedure identifier: d4425a9b-53d6-4cc5-bad0-78c451d87734
+Official language: DEU
+
+Procedure description [DEU]:
+Rahmenvertrag zur Herstellung, Erweiterung und Anpassung der Kommunikationsinfrastruktur (passive Verkabelung/Verteilung und aktive Netzkoppelelemente) in den bundesweit verteilten Standorten der TK.
+Lot title [DEU]: Netzwerk-Kommunikations-Infrastruktur
+
+Lot description [DEU]:
+Jährlich werden zahlreiche Installationsmaßnahmen unterschiedlicher Größenordnung erwartet. Das Spektrum reicht von kleinen Ergänzungsmaßnahmen (Nachverkabelungen) und Störungsbehebungen bis zu kompletten Installationen in mittleren und großen Dienststellen. Die Schätzung basiert auf den Erfahrungswerten der vergangenen Jahre und kann von den konkreten zukünftigen Projekten erheblich abweichen. Der Höchstwert beträgt 110 Prozent des Angebotsvergleichspreises.

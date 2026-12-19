@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 71057-2026
+Notice type: cn-standard
+Publication date: 2026-01-30+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erd-, Mauer- und Betonarbeiten
+Notice title [ENG]: Germany – Structural shell work – Erd-, Mauer- und Betonarbeiten
+Procedure title [DEU]: Erd-, Mauer- und Betonarbeiten
+Buyer [DEU]: Gelderner Bau Gesellschaft mbH
+CPV: 45223220, 45000000, 45210000, 45262500, 45262521, 45262522, 45262200, 45262210, 45262300, 45262310, 45214000, 45214200, 45214210
+Place of performance (NUTS): DEA1B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-03+01:00
+Procedure identifier: f4286405-43ed-4a6d-ae8a-591387ff677e
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Mauer- und Betonarbeiten für den Umbau und Erweiterung der St.-Martinischule in Veert.
+Lot title [DEU]: Erd-, Mauer- und Betonarbeiten
+
+Lot description [DEU]:
+Aufnahme und Entsorgung von ca. 920qm Pflasterfläche inkl. Unterbau, ca. 600 cbm Füllkies und ca. 400 cbm Kalksteinschotter liefern und einbauen 380m KG- Rohr inkl. Gräben und Formteile, Fettabscheider ca. 290cbm Fundamente inkl. Schalung, ca. 750qm Sauberkeitsschicht, ca. 510qm Perimeterdämmung, ca. 1.135qm Stb- Bodenplatte d= 20cm 39 cbm Stahlbetonstützen inkl. Schalung, ca. 463 Stb.- Doppelwände d= 25cm, ca. 56 cbm. Stb.- Balken und -Unter-/Überzüge inkl. Schalung ca. 1.820 qm Stb.- Decke d= 28cm, ca. 245 qm Stb.- Decke d= 24cm, ca. 156 t Bewehrung ca. 140qm KS- Mwk d= 24cm, ca. 180qm KS- Mwk d= 17,5cm, ca. 790qm Verblendmauerwerk inkl. Verfugung

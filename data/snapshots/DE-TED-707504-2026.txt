@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 707504-2026
+Notice type: cn-standard
+Publication date: 2026-10-14+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A1, 1. BA - Ersatzneubau 3 Bauwerke, 6 ENB bei Bakum
+Notice title [ENG]: Germany – Construction work – A1, 1. BA - Ersatzneubau 3 Bauwerke, 6 ENB bei Bakum
+Procedure title [DEU]: A1, 1. BA - Ersatzneubau 3 Bauwerke, 6 ENB bei Bakum
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Westfalen
+CPV: 45000000, 45233124, 45221111
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-17+01:00
+Procedure identifier: df17a6da-800f-41cb-85c0-8b6a6e7a4040
+Official language: DEU
+
+Procedure description [DEU]:
+A1, ENB 6 BW Bakum, A1, 1. BA - Ersatzneubau 3 Bauwerke, 6 ENB bei Bakum
+Lot title [DEU]: A1, 1. BA - Ersatzneubau 3 Bauwerke, 6 ENB bei Bakum
+
+Lot description [DEU]:
+Ersatzneubau von zwei Straßenüberführungen und Rückbau einer Straßenüberführung über die BAB A1 bei Bakum einschließlich Erd-, Ingenieur-, Straßen- und Entwässerungsbauarbeiten. Die Maßnahme umfasst den Abbruch des Bauwerks BW 3215559 "Up'n Brink", den Ersatzneubau der Bauwerke BW 3215561 (K258 Bakumer Straße) und BW 3215557 (K257 Langfördener Straße) einschließlich Unterbauten, Überbauten, Kappen, Abdichtungen, Fahrzeug-Rückhaltesystemen und Bauwerksausstattung. Weiterhin sind umfangreiche Erdarbeiten, Baugrubenherstellung, Verbauarbeiten, Straßenbauarbeiten im Zuge der Kreisstraßen K257 und K258, Entwässerungsarbeiten sowie Anpassungen von Schutzeinrichtungen auszuführen. Wesentliche Mengen: - ca. 18.000 m³ Erdarbeiten und Baugrubenaushub - ca. 1.100 m³ Stahlbeton- und Spannbetonbau - ca. 850 m² Bauwerksabdichtung - ca. 860 m² Fahrbahn- und Belagsflächen auf Bauwerken - ca. 700 m Fahrzeug-Rückhaltesysteme - Rückbau von 3 Bestandsbauwerken einschließlich Gründungen und Ausstattung

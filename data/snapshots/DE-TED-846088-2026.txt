@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 846088-2026
+Notice type: cn-standard
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – TGZ_BDC_Los 505.01_Winkelstützen Ost
+Notice title [ENG]: Germany – Landscaping work – TGZ_BDC_Los 505.01_Winkelstützen Ost
+Procedure title [DEU]: TGZ_BDC_Los 505.01_Winkelstützen Ost
+Buyer [DEU]: TGZ Halle Technologie- und Gründerzentrum Halle GmbH
+CPV: 45112700, 45262620, 45112710, 45112000, 45262300
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-04+01:00
+Procedure identifier: 85eba152-68fc-4294-83ba-727694a9556d
+Official language: DEU
+
+Procedure description [DEU]:
+Abfangung des Geländes mittels Stahlbeton-Winkelstützen (WSW)
+Lot title [DEU]: TGZ_BDC_Los 505.01_Winkelstützen Ost
+
+Lot description [DEU]:
+Die Baumaßnahme beinhaltet die Abfangung des Geländes mittels Stahlbeton-Winkelstützen (WSW) der SB3 auf frostsicherem Ortbeton-Streifenfundament in Teilen an einer Verbauwand entlang. Neben dem Aushub unter erschwerten Bedingungen entlang der Verbauwand umfasst der Leistungsumfang wesentliche Baumschutzmaßnahmen nach DIN 18920, eine rückwärtige Dränage der WSW mit Sickerschächten sowie die Verlegung von Leerrohrtrassen für die spätere Wegebeleuchtung. Abgerundet wird die Leistung durch einen mehrjährigen Schutz zur Sicherung der WSW während der gesamten Bauzeit des Gebäudes (2027 bis 2030).

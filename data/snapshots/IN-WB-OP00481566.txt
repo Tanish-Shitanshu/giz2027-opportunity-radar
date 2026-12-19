@@ -1,0 +1,79 @@
+Source: World Bank procurement notices
+Notice: OP00481566
+Notice type: Invitation for Bids
+Notice date: 14-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-PWD (HP)-569350-CW-RFB
+Bid description: ACTICITY 283 (CHOPAL) AMP  of Badlog to Jhina road KM 0/00 to 12/500. (SH:- Providing and Laying renewal coat using Bituminious Concrete 25mm thick i/c rectification of road surface and Thermoplastic Paint Strip at KM 0/000 to 7/00) under AMP(PMGSY).
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-11-14T00:00:00Z
+Contact organization: Public Works Deptt.
+
+Notice text:
+NOT TO BE PUBLISHED
+SECTION 1
+Executive Engineer, Chopal Division HPPWD Chopal
+NOTICE INVITING TENDER (NIT)
+No. PW.CHD.CB.E-9/2024-25- 10643-10742Dated: 18/03/2025
+The Executive Engineer, Chopal Division, HPPWD Chopal on behalf of Governor of Himachal Pradesh invites the Percentage Rate Bids, in electronic tendering system, for following work(s), from the eligible and approved contractors registered with HPPWD.
+Sl. No.
+Name of the work
+Estimated Cost (Rs.)
+Period of Completion
+Bid Security (Rs.) (Online)
+Cost of tender form (Rs.) (Online)
+1
+Periodic maintenance of Sainj Chopal Nerwa Fediz road km 20/0 to 90/0 (SH:- Providing and laying renewal coat using Bituminous Concrete 25mm thick i/c rectification of surface and Thermoplastic Paint Strip between KM RD 45/0 to 46/0 and 54/0 to 59/0) under AMP (MDR) 2025-26
+9903950.00
+One month
+200000.00
+2000.00
+2
+Periodic maintenance of Badlog to Jhina road km 0/0 to 12/500 (SH:- Providing and laying renewal coat using Bituminous Concrete 25mm thick i/c rectification of surface and Thermoplastic Paint Strip between KM RD 0/0 to 7/0) under AMP (PMGSY) 2025-26
+11452731.00
+One month
+230000.00
+5000.00
+1.      Date of release of Invitation for Bids through e-procurement: 18/03/2025
+2.      Cost of Bid Form: As per package/job (non-refundable) shown against each (Online) in favour of Executive Engineer, Chopal Division, HPPWD, Chopal.
+3.      Availability of Bid Document and mode of submission: The bid document is available online and bid should be submitted online on website www.hptenders.gov.in. The bidder would be required to register in the web-site which is free of cost. For submission of bids, the bidder is required to have valid Digital Signature Certificate (DSC) from one of the authorized Certifying Authorities (CA). Aspiring bidders who have not obtained the user ID and password for participating in e-tendering in State Head may obtain the same from the website: www.hptenders.gov.in. Digital signature is mandatory to participate in the e-tendering. Bidders already possessing the valid digital signature issued from authorized CAs can use the same in this tender.
+4.      Last Date/ Time for receipt of bids through e-tendering: 29.03.2025 upto 1700 hrs.
+5.      The site for the work is available.
+6.      Only online submission of bids is permitted, therefore; bids must be submitted online on website www.hptenders.gov.in. The technical qualification part of the bids will be opened online at 1100 Hours on 01.04.2025 in the office of Executive Engineer, Chopal Division HPPWD Chopal by the authorized officers. If the office happens to be closed on the date of opening of the bids as specified, the bids will be opened online on the next working day at the same time.
+7.      The work shall has to be started within fifteen days after the date of award. If the contractor fails to start the work, the same shall be cancelled and earnest money deposited will be forfeited.
+All the required materials like Cement/Steel/Bitumen/Explosive etc. shall be arranged by the Contractor at his own level.
+8.      Bidders may bid for any one or more of the works mentioned in the Table above. To qualify for a package of contracts made up of this for which bids are invited in the same NIT, the bidder must demonstrate having experience and resources sufficient to meet the aggregate of the qualifying criteria for the individual contracts.
+9.      Other details can be seen in the bidding documents. The Employer shall not be held liable for any delays due to system failure beyond its control. Even though the system will attempt to notify the bidders of any bid updates, the Employer shall not be liable for any information not received by the bidder. It is the bidder's responsibility to verify the website for the latest information related to the tender.
+10.    Any Ambiguous/Conditional/Telegraphic tender(s) and the application received without earnest money or tenders submitted by fax/mail/whatsapp/any other un-verified media shall not be entertained.
+11.    The contractors/firms should possess the following documents (photo copy to be self-attested with application for obtaining the tenders documents :-
+(a)  Latest enlistment/renewal orders along-with application of tender form for the intended job.
+(b)  Scanned Copy of the G.S.T. Certificate issued by the GST department, along-with an affidavit certifying the full knowledge of latest status of the GST no. stating whether it is in operative/active condition or not, at the time of submission of bid. The said certificate should invariably mention that the firm/contractor participating in the bid has nil pendency of GSTR-3B Return filing or dues towards the GST department upto the date of submission of bid.
+(c)  A scanned copy of PAN (Permanent Account Number) issued by the Income Tax Department.
+(d)  A scanned copy of EPF issued from the competent authority.
+12.    The Executive Engineer, Chopal Division HPPWD Chopal reserves the right to reject any tender without assigning any reason(s) thereof.
+13.    The Labour cess Charges @ 1% will be deducted from the gross amount of work done of the contractor.
+14.    The work will have to be completed by the contractor within the stipulated period.
+15.    The tender form shall be issued to only those contractor/firms who are eligible suitable and competent.
+16.    TDS of GST and Income Tax will be deducted as per rates fixed by the Government.
+Executive Engineer
+HPPWD Division Chopal
+(E-mail: [REDACTED])
+Copy forwarded to:-
+1.      The Engineer-in-Chief HPPWD Shimla-2.
+2.      The Chief Engineer (Shimla Zone) HPPWD Shimla-2.
+3.      All the Superintending Engineers HPPWD (under Shimla Zone).
+4.      All the Executive Engineers under 04th Circle, HPPWD Shimla.
+5.      The SDO(C) Chopal for information.
+6.      The SDO (C) Kupvi for information.
+7.      The BDO Chopal for information.
+8.      The BDO Kupvi for information.
+9.      All the intending contractors for information.
+10.    All the Assistant Engineers under this Division.
+11.    All the Head of Branches in this office.
+12.    Notice Board.
+Executive Engineer
+HPPWD Division Chopal
+District Shimla H.P on behalf of
+Governor of Himachal Pradesh.

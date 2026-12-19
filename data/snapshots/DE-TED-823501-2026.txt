@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 823501-2026
+Notice type: cn-standard
+Publication date: 2026-11-26+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Erdbau- und Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Erdbau- und Rohbauarbeiten
+Procedure title [DEU]: Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Erdbau- und Rohbauarbeiten
+Buyer [DEU]: Stadt Arnsberg
+CPV: 45210000, 45223220, 45112000, 45113000, 45262522
+Place of performance (NUTS): DEA57
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-02+01:00
+Procedure identifier: d8c21bcb-1e16-4f33-a2dd-93e6ff57a3be
+Official language: DEU
+
+Procedure description [DEU]:
+Erdbau- und Rohbauarbeiten, Hauptmassen: Baustelleneinrichtung: ca. 3 St. Container, ca. 85 m Bauzaun geschlossen, ca. 50 m Seitenschutz. ca. 3.030 m3 Bodenausbub Hom. A/B/X. ca. 520 m Abwasserleitung. ca. 1.257 m2 Perimeterdämmung XPS D=200 mm / ca. 506 m2 XPS, D=160mm. ca. 221 m3 WU-Beton/ ca. 405 m3 Ortbeton C20/25. ca. 104 t Betonstahl. ca. 349 m WU-Einbauteil Abdichtung Betonierfugen mit Systemabd. ca. 2 St. Treppenfertigteile. ca. 723 m2 Sichtmauerwerk-Vmb- 1,8-20, inkl. Schacht- und Installationswänden.
+Lot title [DEU]: Ersatzneubau Lehrschwimmbecken und Turnhalle Herdringen, Heinrich-Knoche-Weg 1, 59757 Arnsberg - Erdbau- und Rohbauarbeiten
+
+Lot description [DEU]:
+Erdbau- und Rohbauarbeiten, Hauptmassen: Baustelleneinrichtung: ca. 3 St. Container, ca. 85 m Bauzaun geschlossen, ca. 50 m Seitenschutz. ca. 3.030 m3 Bodenausbub Hom. A/B/X. ca. 520 m Abwasserleitung. ca. 1.257 m2 Perimeterdämmung XPS D=200 mm / ca. 506 m2 XPS, D=160mm. ca. 221 m3 WU-Beton/ ca. 405 m3 Ortbeton C20/25. ca. 104 t Betonstahl. ca. 349 m WU-Einbauteil Abdichtung Betonierfugen mit Systemabd. ca. 2 St. Treppenfertigteile. ca. 723 m2 Sichtmauerwerk-Vmb- 1,8-20, inkl. Schacht- und Installationswänden.

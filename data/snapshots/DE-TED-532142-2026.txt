@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 532142-2026
+Notice type: cn-standard
+Publication date: 2026-07-31+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – JVA Ravensburg, Umbau und Erweiterung Wärmeversorgung, Neubau Heizungszentrale Abbruch-Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – JVA Ravensburg, Umbau und Erweiterung Wärmeversorgung, Neubau Heizungszentrale Abbruch-Rohbauarbeiten
+Procedure title [DEU]: JVA Ravensburg, Umbau und Erweiterung Wärmeversorgung, Neubau Heizungszentrale Abbruch-Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Ravensburg
+CPV: 45000000
+Place of performance (NUTS): DE148
+Procedure type: open
+Contract nature: works
+Total value: 3316705.55 EUR
+Estimated value: 3316705.55 EUR
+Tender deadline: 2026-09-03+02:00
+Procedure identifier: 8e35b824-0816-43b8-88f2-91df1f010a61
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch-Rohbauarbeiten
+Lot title [DEU]: Abbruch-Rohbauarbeiten
+
+Lot description [DEU]:
+Das Land Baden-Württemberg, vertreten durch den Landesbetrieb Vermögen und Bau, Amt Ravensburg, plant auf der Liegenschaft der Justizvollzugsanstalt Ravensburg, Hinzistobel 34, 88212 Ravensburg, den Neubau einer Heizzentrale im Zusammenhang mit dem Umbau und der Erweiterung der Strom- und Wärmeversorgung. Im Zuge der Gesamtmaßnahme sind Abbruch-, Erd- und Rohbauarbeiten für den Neubau als Stahlbetonmassivbau mit einer Vorhangfassade aus Stahlbetonfertigteilen zu erbringen. Weiters sind Erdarbeiten für die angrenzenden Sondenfelder für Erdwärme zu erbringen. Die Baumaßnahmen betreffen weite Teile des Areals und sind in unterschiedliche Einzelmaßnahmen aufgeteilt. WESENTLICHE LEISTUNGEN - Abbruch von Bestandskonstruktionen (Beton) und von Außenanlagen (Straßen, Einfassungen, Schächte, Rinnen) - Baustelleneinrichtung (Container, Bauzaun etc.) - Erdarbeiten (Oberbodenabtrag, Aushub etc.) für Baugrube und Sondenfelder - Baugrubenverbau (Teilbereiche) - Baustraße/ Kiesauskofferung für Sondenfelder - Stahlbetonbauarbeiten für Neubau (Bodenplatte, Wände, Decken, Stützen, Unterzüge) - Wartungs-/ Einbringöffnungen in Fassade und Dachdecke - Installationskanal vom Neubau zum Altbau - unterirdisch aus Stahlbeton (Bodenplatte, Wände, Decken) - Stahleinbauteile - Gedämmte und hinterlüftete Sichtbetonfertigteilfassade - Gerüstarbeiten (Fassadengerüst WESENTLICHE MASSEN - ca. 300 m Bauzaun - ca. 2.500 m3 Aushub Baugrube - ca. 1.500 m2 Baustraßen Sondenfelder - ca. 1.500 m2 Stahlbetonbodenplatte - ca. 750 m2 Betonwände - ca. 650 m2 Betondecken/ -dach - ca. 20 to. Bewehrungsstahl - ca. 1.500 m2 Gerüstfläche Fassadengerüst - ca. 1.000 m2 Fassadenfläche Sichtbetonfertigteile Zur Ausführung der Leistungen sind die Anforderungen der Gemeinsamen Verwaltungsvorschrift Fremdpersonenüberprüfung vom 25.07.2017 (GABl. 2017, Seite 453) zu erfüllen.

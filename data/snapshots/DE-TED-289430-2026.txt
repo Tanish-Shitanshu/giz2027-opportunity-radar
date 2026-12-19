@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 289430-2026
+Notice type: cn-standard
+Publication date: 2026-04-28+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Rohbau- und Straßenbauarbeiten Brücke
+Notice title [ENG]: Germany – Road construction works – Rohbau- und Straßenbauarbeiten Brücke
+Procedure title [DEU]: Rohbau- und Straßenbauarbeiten Brücke
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Schwerin
+CPV: 45233120, 45223220
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-11+02:00
+Procedure identifier: d0d0cc47-82bc-444b-9e76-8e9cd09dc2bf
+Official language: DEU
+
+Procedure description [DEU]:
+Freilegung und Sanierung historisches Mauerwerk, Wiederherstellung histor. Brückenbrüstung. Stahlbeton-Bauteile zur Bestandssicherung des MW, Herstellung Stahlbeton-Trog als Fahrbahn und Brüstungen. Fahrbahnaufbau Brücke (mit Asphaltdichtung, Sandsteinpflaster) Fahrbahnaufbau Gebäudedurchfahrten (Sandstein-/Granitpflaster) Natursteinarbeiten Brüstungsabdeckung Brücke, Sandstein
+Lot title [DEU]: Rohbau- und Straßenbauarbeiten Brücke
+
+Lot description [DEU]:
+Freilegung und Sanierung historisches Mauerwerk, Wiederherstellung histor. Brückenbrüstung. Stahlbeton-Bauteile zur Bestandssicherung des MW, Herstellung Stahlbeton-Trog als Fahrbahn und Brüstungen. Fahrbahnaufbau Brücke (mit Asphaltdichtung, Sandsteinpflaster) Fahrbahnaufbau Gebäudedurchfahrten (Sandstein-/Granitpflaster) Natursteinarbeiten Brüstungsabdeckung Brücke, Sandstein

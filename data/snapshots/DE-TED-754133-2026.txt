@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 754133-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Neubau Kita Schwalbennest - Zimmerarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Neubau Kita Schwalbennest - Zimmerarbeiten
+Procedure title [DEU]: Neubau Kita Schwalbennest - Zimmerarbeiten
+Buyer [DEU]: Gemeinde Schönefeld
+CPV: 45422000, 45000000
+Place of performance (NUTS): DE406
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-09+01:00
+Procedure identifier: 0a9dffb2-ebb2-40e6-a6a3-97f187b1f38e
+Official language: DEU
+
+Procedure description [DEU]:
+Das neue Kitagebäude ist ein 2-geschossiger, im EG L-förmiger, Bau mit zum Teil auskragendem Obergeschoss. Es sollen insgesamt 168 Kinder untergebracht werden. Im EG sind Gruppen- und Nebenräume für 60 Krippen- und im OG für 108 Kitakinder geplant. Für ca. 40 Mitarbeiter sind Sozial- und Nebenräume geplant. Im EG wird die Kitaleitung im nördlichen Gebäudeteil untergebracht, sowie ein Büro- und Kursraum für die Kiez-Arbeit. Der Haupteingang ist an dem Vorplatz zum Schwalbenweg hin angeordnet. Die interne Erschließung erfolgt über zwei innenliegende Treppenhäuser und einen zentralen Flur. Im Foyer sind sowohl im EG, als auch im OG die Mensen mit mobilen Trennwandsystemen geplant, welche auch für Aufführungen oder Versammlungen genutzt und in der Fläche erweitert werden können. Das Gebäude ist in massiver Bauweise als KS-Mauerwerksbau mit Stahlbetondecken und einer Holz-Satteldachkonstruktion im OG geplant. Über dem nördlichen eingeschossigen Gebäudeteil ist ein Stahlbeton-Flachdach geplant. Auf beiden Dachformen ist ein Gründachaufbau mit extensiver Begrünung als Warmdachkonstruktion vorgesehen. Die Fassade bekommt in Teilbereichen eine Vorhangfassade aus Holz und ansonsten eine Vorsatzklinkerschale mit entsprechenden Dämmungen.
+Lot title [DEU]: Neubau Kita Schwalbennest - Zimmerarbeiten
+
+Lot description [DEU]:
+Grobmengenangaben: KVH-Si Konstruktionsvollholz: 10 m3 Brettschichtholz GL28h: 105 m3 Abbund KVH: 440 m Abbund BSH: 1350 m Dachschalung: 1350 m2

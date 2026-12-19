@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 729247-2026
+Notice type: cn-standard
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – RÖM104 - Neubau Wohnheim Heidelberg
+Notice title [ENG]: Germany – Structural shell work – RÖM104 - Neubau Wohnheim Heidelberg
+Procedure title [DEU]: RÖM104 - Neubau Wohnheim Heidelberg
+Buyer [DEU]: Studierendenwerk Heidelberg AöR
+CPV: 45223220
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: 72bc8adc-4c85-46b5-a83a-d139656c0d0d
+Official language: DEU
+
+Procedure description [DEU]:
+Studierendenwerk Heidelberg AöR plant den Neubau eines Wohnheims in Heidelberg. Das Studierendenwerk Heidelberg AöR investiert kontinuierlich in den Neubau, die Erweiterung und die Modernisierung studentischen Wohnraums in Heidelberg und der Region. Das Studierendenwerk Heidelberg AöR freut sich über das Interesse leistungsfähiger und engagierter Unternehmen und lädt diese ein, sich an den jeweiligen Vergabeverfahren zu beteiligen.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau eines Studierendenwohnheims für das Studierendenwerk Heidelberg AöR in der Römerstraße 104 in Heidelberg. Auf dem Grundstück in der Heidelberger Weststadt entsteht ein viergeschossiges Wohnheim mit Innenhof, Staffelgeschoss und Dachterrasse. Das Gebäude umfasst insgesamt 282 Wohnplätze in 260 Wohneinheiten einschließlich barrierefreier Apartments, Wohngruppen und Gemeinschaftsflächen. Im Untergeschoss sind zusätzlich 50 temporäre Notunterkunftsplätze vorgesehen. Die Bruttogrundfläche beträgt ca. 8.257 m², der Bruttorauminhalt ca. 23.840 m³. Das Gebäude wird in konventioneller Bauweise aus Stahlbeton und Mauerwerk mit tragender Bodenplatte in WU-Ausführung errichtet. Zum Vorhaben gehören außerdem Außenanlagen mit PKW-Stellplätzen, rund 200 Fahrradstellplätzen, Innenhof, Dachterrasse sowie PV-Anlagen auf den Dachflächen. Gegenstand dieser Ausschreibung sind die Rohbauarbeiten mit im Wesentlichen folgenden Leistungsbereichen: - Baustelleneinrichtung - Erdarbeiten - Entwässerungskanalarbeiten - Mauerarbeiten - Betonarbeiten - Abdichtungsarbeiten - Betoneinlegearbeiten - Verlegesysteme

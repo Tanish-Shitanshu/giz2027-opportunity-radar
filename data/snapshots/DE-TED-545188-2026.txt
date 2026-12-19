@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 545188-2026
+Notice type: can-standard
+Publication date: 2026-08-06+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 109 - Fassadenarbeiten Außenputz BA 3
+Notice title [ENG]: Germany – Building construction work – Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 109 - Fassadenarbeiten Außenputz BA 3
+Procedure title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 109 - Fassadenarbeiten Außenputz BA 3
+Buyer [DEU]: Wohnungsbaugesellschaft der Stadt Wittenberge mbH
+Winner [DEU]: DOM.A.S Bauunternehmung
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 119109.5 EUR
+Result value: 119109.5 EUR
+Estimated value: 82000 EUR
+Procedure identifier: 5d8170eb-a9d8-431c-a778-77b06b076e68
+Official language: DEU
+
+Procedure description [DEU]:
+Im Auftrag der Wohnungsbaugesellschaft der Stadt Wittenberge mbH erfolgt die vollständige Sanierung des Bahnhofsempfangsgebäudes in Wittenberge. Das denkmalgeschützte Bahnhofsgebäude (Einzeldenkmal) befindet sich auf dem Bahnhofsvorplatz (Salomon-Herz-Platz) der Stadt Wittenberge. Östlich des Gebäudes schließen der Hausbahnsteig und der Gleiskörper der Bahn an. Die Brutto - Grundfläche (BGF) des Gebäudes beträgt 7.564 m² Das Gebäude gliedert sich nach Errichtungszeit und Nutzung in vier Bauteile: - BT A: dreigeschossiger Mauerwerksbau von 1846, Keller mit Außenwänden aus Feldstein- und Zwischenwänden aus Ziegelmauerwerk, Geschossdecke über KG tlw. als Ziegelkappendecken, tlw. später massiv, obere Geschossdecken Holzbalken mit Fehlboden, flaches Drempelgeschoss mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT A leerstehend - BT B1 und B2: zweigeschossiger Mauerwerksbau als Erweiterung 1873, Keller mit Ziegelmauerwerk, Geschossdecke über KG als Ziegelkappendecken, tlw. später massiv, obere Geschossdecke Holzbalken mit Fehlboden, Kriechdach mit Holzdachstuhl, flach geneigtes Dach mit Bitumen-/Teerpappdeckung; BT B1 mit zweigeschossigem Saal, BT B2 in Nutzung (Büro- und Funktionsräume Deutsche Bahn) - BT C: eingeschossiger Mauerwerksbau als Erweiterung 1924, Teilunterkellerung, Außenwände in Ortbeton, Decken über KG: Stahlsteindecken zwischen Trägern Gebäudeabmessungen insgesamt (größte Ausdehnung) Gebäudebreite: ca. 112 m Gebäudetiefe: ca. 25 m Gebäudehöhe: ca. 17m
+Lot title [DEU]: Sanierung Bahnhofsempfangsgebäude Wittenberge - Los 109 - Fassadenarbeiten Außenputz BA 3
+
+Lot description [DEU]:
+Die in diesem Leistungsverzeichnis beschriebenen Arbeiten umfassen Reparaturputz auf den Ostfassaden des Bauteils A3, B1 und B2 des gesamten Gebäudes als Quaderputz mit profiliertem Randprofil einschl. Reparatur des Fassadenschmucks wie Gesimsen, Bekleidungen, Verdachungen und Spiegeln einschl. Herstellung der dafür notwendigen Schablonem Bekleidungen, Profilierungen, Gesimse etc. sind als handwerkliche Profilzüge vor Ort herzustellen und an den Bestand anzupassen - Überprüfen und reparieren von ca. 500m² Fassadenfläche, Quaderputz mit profilierter, breiter V-Fuge 50/25mm, mit einfachen Rillen in Quaderanordnung und glattem Oberputz, Ausführung in räumlich nicht zusammenhängenden Klein- und Kleinstflächen - Alle Reparaturstellen sind an den Bestand profilfolgend anzuarbeiten - ca. 400m lfm Profilzüge- Herstellen von ca. 11 Schablonenarten - 60m² Sockelputz Es ist mit abschnittsweiser Leistungserbringung und witterungsbedingten Schutzmaßnahmen zu kalkulieren

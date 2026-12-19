@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 837974-2026
+Notice type: cn-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – HRB Helsa: Erd, Beton, Stahlbeton, Bohrpfahl, Leitungs und Wegebauarbeiten
+Notice title [ENG]: Germany – Excavating and earthmoving work – HRB Helsa: Erd, Beton, Stahlbeton, Bohrpfahl, Leitungs und Wegebauarbeiten
+Procedure title [DEU]: HRB Helsa: Erd, Beton, Stahlbeton, Bohrpfahl, Leitungs und Wegebauarbeiten
+Buyer [DEU]: Wasserverband Losse
+CPV: 45112000, 45262310, 45262426, 45247210, 45247110
+Place of performance (NUTS): DE734
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 82917410-c14e-42fc-a366-8a58393e74bd
+Official language: DEU
+
+Procedure description [DEU]:
+Bau des Hochwasserrückhaltebeckens Helsa – Baulos 1
+Lot title [DEU]: HRB Helsa: Erd, Beton, Stahlbeton, Bohrpfahl, Leitungs und Wegebauarbeiten
+
+Lot description [DEU]:
+Bau des Hochwasserrückhaltebeckens Helsa – Baulos 1

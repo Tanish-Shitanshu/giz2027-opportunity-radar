@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 817617-2026
+Notice type: cn-standard
+Publication date: 2026-11-25+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Hallenerweiterung Stadtbahnwerkstatt Döhren - erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Hallenerweiterung Stadtbahnwerkstatt Döhren - erweiterte Rohbauarbeiten
+Procedure title [DEU]: Hallenerweiterung Stadtbahnwerkstatt Döhren - erweiterte Rohbauarbeiten
+Buyer [DEU]: ÜSTRA Hannoversche Verkehrsbetriebe Aktiengesellschaft
+CPV: 45223220, 45262311, 45262670, 45432130
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 1900000 EUR
+Estimated value: 1900000 EUR
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 16e8090a-6771-4ad9-bfea-f913bfc84232
+Official language: DEU
+
+Procedure description [DEU]:
+Hallenerweiterung Stadtbahnwerkstatt Döhren - erweiterte Rohbauarbeiten Die Rohbauarbeiten umfassen nach Übergabe der Baugrube die Herstellung der Gründung, der unterirdischen und oberirdischen Tragkonstruktionen sowie der konstruktiv erforderlichen Stahlbau- und Ausbauleistungen. Grundlage der Arbeiten sind die Tragwerksplanung, das WU-Konzept und die Ausführungsplanung. Nach Herstellung des Feinplanums werden Sauberkeitsschichten, Fundamentbalken, Bodenplatten sowie sämtliche erforderliche Erdungs- und Einbauteile als wasserundurchlässige Stahlbetonkonstruktion gemäß WU-Konzept ausgeführt. Dazu gehören die Bodenplatte, die Untergeschossaußenwände, Arbeits- und Bewegungsfugenabdichtungen, Durchdringungen und Anschlüsse an den Bestand. Die tragende Konstruktion des Untergeschosses wird aus Stahlbetonwänden, Stützen, Unterzügen und Geschossdecken hergestellt. Die Außenwände des Untergeschosses werden überwiegend als Element- bzw. Hohlwände mit Ortbetonkern ausgeführt. Ergänzend kommen Ortbeton-wände, Stahlbetonstützen und Stahlverbundträger zur Ausführung. Die oberirdische Hallenkonstruktion wird überwiegend in Stahlbetonfertigteilbauweise errichtet. Außerdem gehört die Herstellung der Erdungsanlage, einschließlich Ringerder, die erforderlichen Kabel- und Medienführungen und Ankerschienen zu den Rohbauarbeiten. Der Leistungsumfang umfasst auch Stahlbauarbeiten die Montage tragender Stahlkonstruktion, die Herstellung der Dachtragkonstruktion mit Trapezblechen, sowie Anschluss- und Verstärkungsarbeiten. Im Rohbau gehören Estricharbeiten, keramische Bodenbeläge, Innenputzarbeiten, Vorsatzschalen, Innentüren zum Umfang der Leistungen.
+Lot title [DEU]: Hallenerweiterung Stadtbahnwerkstatt Döhren - erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Hallenerweiterung Stadtbahnwerkstatt Döhren - erweiterte Rohbauarbeiten Die Rohbauarbeiten umfassen nach Übergabe der Baugrube die Herstellung der Gründung, der unterirdischen und oberirdischen Tragkonstruktionen sowie der konstruktiv erforderlichen Stahlbau- und Ausbauleistungen. Grundlage der Arbeiten sind die Tragwerksplanung, das WU-Konzept und die Ausführungsplanung. Nach Herstellung des Feinplanums werden Sauberkeitsschichten, Fundamentbalken, Bodenplatten sowie sämtliche erforderliche Erdungs- und Einbauteile als wasserundurchlässige Stahlbetonkonstruktion gemäß WU-Konzept ausgeführt. Dazu gehören die Bodenplatte, die Untergeschossaußenwände, Arbeits- und Bewegungsfugenabdichtungen, Durchdringungen und Anschlüsse an den Bestand. Die tragende Konstruktion des Untergeschosses wird aus Stahlbetonwänden, Stützen, Unterzügen und Geschossdecken hergestellt. Die Außenwände des Untergeschosses werden überwiegend als Element- bzw. Hohlwände mit Ortbetonkern ausgeführt. Ergänzend kommen Ortbeton-wände, Stahlbetonstützen und Stahlverbundträger zur Ausführung. Die oberirdische Hallenkonstruktion wird überwiegend in Stahlbetonfertigteilbauweise errichtet. Außerdem gehört die Herstellung der Erdungsanlage, einschließlich Ringerder, die erforderlichen Kabel- und Medienführungen und Ankerschienen zu den Rohbauarbeiten. Der Leistungsumfang umfasst auch Stahlbauarbeiten die Montage tragender Stahlkonstruktion, die Herstellung der Dachtragkonstruktion mit Trapezblechen, sowie Anschluss- und Verstärkungsarbeiten. Im Rohbau gehören Estricharbeiten, keramische Bodenbeläge, Innenputzarbeiten, Vorsatzschalen, Innentüren zum Umfang der Leistungen.

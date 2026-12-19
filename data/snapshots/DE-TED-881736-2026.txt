@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881736-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – Ersatz der Schwieringhauser Brücke Nr. 7 bei DEK-km 6,626
+Notice title [ENG]: Germany – Road bridge construction work – Ersatz der Schwieringhauser Brücke Nr. 7 bei DEK-km 6,626
+Procedure title [DEU]: Ersatz der Schwieringhauser Brücke Nr. 7 bei DEK-km 6,626
+Buyer [DEU]: Wasserstraßen- und Schifffahrtsamt Westdeutsche Kanäle
+CPV: 45221111, 45233120, 45247100
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Total value: 13000000 EUR
+Estimated value: 13000000 EUR
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: 969448dd-284d-482b-8360-a961e3885700
+Official language: DEU
+
+Procedure description [DEU]:
+Die ausgeschriebenen Leistungen umfassen im Wesentlichen: - die temp. Umlegung des Schwieringhauser Baches an den Rand des Baufeldes und Herstellung der Baustelleneinrichtungsfläche - den Neubau der Schwieringhauser Brücke Nr. 7 (einfeldrige Stahlstabbogenbrücke mit orthotroper Platte) einschließlich der neuen Widerlager und Tiefgründungen auf Großbohrpfählen ca. 19,0 Meter nordwestlich des vorhandenen Brückenbauwerkes - Aufhöhung und Tieferbringen von bestehenden Uferwänden im Brückenbereich sowie den Anschlussbereichen auf dem rechten Ufer - Umankern der vorhandenen Uferspundwände im Bereich des neuen und des alten Brückenbauwerkes, beidseitig des DEK - die Herstellung der neuen Rampenkörper und Anschluss an den Bestand - den Abbruch der bestehenden Schwieringhauser Brücke Nr. 7 einschließlich der beiden Widerlager bis ca. 1,0 m unter Geländeoberkante (GOK) nach Verkehrsfreigabe des neuen Bauwerkes - die Renaturierung der Baustelleneinrichtungsfläche und die naturnahe Umgestaltung des zuvor für die Bauzeit temp. umgelegten Schwiering- hauser Baches
+Lot title [DEU]: Ersatz der Schwieringhauser Brücke Nr. 7 bei DEK-km 6,626
+
+Lot description [DEU]:
+Umfang der ausgeschriebenen Arbeiten: Der Umfang der ausgeschriebenen Leistungen ist hier nur zusammenfassend für die Hauptleistungen wiedergegeben, um einen allgemeinen Überblick über den Umfang der Baumaßnahme darzustellen. Verbindlich sind allein die im Leistungsverzeichnis enthaltenen Mengenangaben. Für das Gewässerbett: ca. 19 t Spundbohlen als Ankertafeln liefern (ca. 188 m2 kleinteilig) ca. 175 m2 Spundbohlen als Ankertafeln einbringen an Land ca. 185 m Spundwandgurt herstellen ca. 50 m Spundwandholm herstellen ca. 205 lfm Rundstahlanker herstellen (17 Stück, Längen 7,50 m, 12,0 m u. 14,0 m) ca. 13 St Rundstahlanker ausbauen / diverse Längen ca. 3.500 m3 Boden als Vorschüttung unter Wasser einbauen + ausbauen + entsorgen ca. 620 m3 Wasserbausteine auf Vorschüttung unter Wasser einbauen + ausbauen +entsorgen Für die Brücke: 1 St Stahl-Überbau (ca. 290 to) mit Betonfahrbahnplatte + Asphalt (ca. 100 to) Ausschwimmen und abbrechen 2 St Widerlager aus Stahlbeton abbrechen (gesamt ca. 550 m3) ca. 570 t Stahlüberbau herstellen und montieren ca. 4.800 m2 Stahlfläche grund-, zwischen-, und deckbeschichten ca. 630 m2 RHD-Belag herstellen ca. 280 lfm Füllstabgeländer auf Brückenbauwerk, Widerlager und Spundwandholm ca. 420 lfm Rohrgeländer in Böschungen und Böschungstreppen ca. 780 m3 Stahlbeton für Widerlager und Pfahlkopfplatte herstellen ca. 120 t Betonstahl für Widerlager und Pfahlkopfplatte einbauen ca. 608 lfm Großbohrpfähle herstellen ca. 104 t Betonstahl für Großbohrpfähle einbauen ca. 3.500 m3 Oberboden der BE-Fläche abtragen und in Mieten lagern ca. 4.500 m3 Oberboden auf Böschungen abtragen und abfahren ca. 10.000 m2 Oberboden der BE andecken ca. 13.000 m2 Oberboden auf Böschungen liefern und andecken ca. 1.000 m3 Boden für Baugruben ausheben und abfahren ca. 1.500 m3 Boden für Verkehrsanlage ausheben und abfahren ca. 27.000 m3 Boden zur Herstellung der neuen Rampen liefern und einbauen ca. 10.000 m2 Baustelleneinrichtungsfläche aus Schotter herstellen und zurückbauen ca. 500 lfm Straßenentwässerung (DN 200) inkl. Schächte herstellen ca. 40 lfm Raubettmulden herstellen ca. 407 lfm Versickerungsmulden inkl. Bodenaustausch herstellen ca. 2.650 m2 Wegebau auf den neuen Rampen (Asphaltbauweise) ca. 1.500 m2 Wegebau Nebenrampen und Betriebswege (wassergebundene Decke)

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 86070-2026
+Notice type: can-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Rathaus 2. BA
+Notice title [ENG]: Germany – Building construction work – Sanierung Rathaus 2. BA
+Procedure title [DEU]: Sanierung Rathaus 2. BA
+Buyer [DEU]: Vier-Tore-Stadt Neubrandenburg
+Winner [DEU]: Dettmann Gerüstbau Logistik GmbH
+Winner [DEU]: Zarow Baugesellschaft mbH
+CPV: 45210000
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Total value: 272388 EUR
+Result value: 272388 EUR
+Procedure identifier: de8a9984-fa4e-42e8-8c2d-cc1cf208268a
+Official language: DEU
+
+Procedure description [DEU]:
+Los R3.02 – Gerüstbauarbeiten Los R3.07 – Erw. Rohbau losweise Vergabe
+Lot title [DEU]: Los R 3.02 Gerüst und Los R 3.07 erweiterter Rohbau
+
+Lot description [DEU]:
+Los Gerüst 1435 m² Fassadengerüst 1 Stück Treppenturm 135 lfm Dachdeckerfanggerüst 1435 m² Gerüstplanen 266 lfm Absturzsicherung 266 lfm Gerüstkonsolen 4420 m³ Raumgerüst, innen, verschiedene Räumlichkeiten 2 Stück Rollgerüst 150 m² Schutzmaßnahmen aus Dachflächen 35 lfm Schutzdächer 1 Stück Materialaufzug Los erw. Rohbau 120 m³ Erdstoff ausheben und wieder verfüllen für Abdichtungsarbeiten 32 m² Kalksandsteinmauerwerk für Aufzug innerhalb des Gebäudes 24 m² Mauerwerk nachträglich einziehen Diverse Öffnungen in Mauerwerk schließen 40 lfm Bodenschlitz für Grundleitung 25 m³ StB Beton für Gründung Aufzug und Ergänzung Bestand 3 m² Stahlbeton für Aufzugsunterfahrt 25 m² Betonsanierung 145 m² Abdichtungsarbeiten Außenwände diverse Öffnungsüberdeckungen

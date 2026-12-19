@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 800797-2026
+Notice type: cn-standard
+Publication date: 2026-11-18+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – HSW Heubach 2.BA - Brückenabbruch + Ersatzneubau + Schutzmauer entlang Maybachstr.
+Notice title [ENG]: Germany – Demolition work – HSW Heubach 2.BA - Brückenabbruch + Ersatzneubau + Schutzmauer entlang Maybachstr.
+Procedure title [DEU]: HSW Heubach 2.BA - Brückenabbruch + Ersatzneubau + Schutzmauer entlang Maybachstr.
+Buyer [DEU]: Stadtverwaltung Göppingen - Vergabestelle
+CPV: 45111100, 45221110, 45262620
+Place of performance (NUTS): DE114
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 961a1889-a3f0-4e6e-9a96-a66a1c3d9e14
+Official language: DEU
+
+Procedure description [DEU]:
+HSW Heubach 2.BA - Erd-, Beton-, Straßenbau-, Stahl- und Leitungsarbeiten: Abbruch + Entsorgung Bestandsbrücke; Errichtung Ersatzneubau (Alu-Brücke); Errichtung Schutzmauer Maybachstr.
+Lot title [DEU]: HSW Heubach 2.BA - Brückenabbruch + Ersatzneubau + Schutzmauer entlang Maybachstr.
+
+Lot description [DEU]:
+Wesentliche Leistung(en): Bindigen Boden liefern: 300 m3; Boden einbauen + verdichten: 500 m³; Bodenaustausch mit Magerbeton C8/10: 250 m3; Sauberkeitsschicht C 12/15: 700 m2; Ortbeton-Stahlbeton, gesamt: 219 m3; HWS-Wand aus Fertigteilen: 77/472,2 St / m; Betonstahl, gesamt: 35,8 t; Mastfundamente Straßenbeleuchtung: 12 St; Schottertragschicht 0/45: 390 m3; Frostschutzschicht 0/45: 310 m3; Versickerungsfähiges Betonpflaster, Gehweg: 940 m2; Granitbordsteine setzen: 530 m; Asphaltbefestigung, Fläche: 800 m2; Stahlgeländer, gesamt: 505 m; Geländertür: 1 St; Bauseitige Straßenbeleuchtungsmasten wieder aufstellen: 12 St; Druckwasserdichte Fenster: 2 St; Dammbalnenverschluss: 1 St; Aluminium-Fachwerktrogbrücke: 1/9,8 - 2,4 St / m

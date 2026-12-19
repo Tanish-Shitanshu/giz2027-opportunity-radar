@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 80800-2026
+Notice type: cn-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – VE400.061 Förderanlagen
+Notice title [ENG]: Germany – Lift installation work – VE400.061 Förderanlagen
+Procedure title [DEU]: VE400.061 Förderanlagen
+Buyer [DEU]: Große Kreisstadt Donauwörth
+CPV: 45313100
+Place of performance (NUTS): DE27D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-05+01:00
+Procedure identifier: d228c71b-4c53-464d-a655-0aec09a1d077
+Official language: DEU
+
+Procedure description [DEU]:
+Förderanlagen
+Lot title [DEU]: VE400.061 Förderanlagen
+
+Lot description [DEU]:
+Leistungsumfang: Lieferung, Montage und Inbetriebnahme von zwei Personenaufzügen einschließlich aller erforderlichen Nebenarbeiten. Aufzug 1 - Personenaufzug • Tragfähigkeit: ca. 15 Personen, 1.150 kg • Förderhöhe: ca. 20,61 m • Haltestellen: 7 • Dübelbefestigung • Schachtausführung: Stahlbeton Aufzug 2 - Personen-/Lastenaufzug • Tragfähigkeit: ca. 33 Personen, 2.500 kg • Förderhöhe: ca. 17,64 m • Haltestellen: 7 • Dübelbefestigung • Schachtausführung: Stahlbeton Besondere Anforderungen: • Ausführung gemäß DIN EN 81-20, DIN EN 81-50 sowie den einschlägigen Vorschriften der BetrSichV. • Barrierefreiheit nach DIN EN 81-70. • Integration eines Notrufsystems gemäß DIN EN 81-28. • Brandschutzanforderungen gemäß DIN EN 81-58.

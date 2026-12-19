@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 108056-2026
+Notice type: can-standard
+Publication date: 2026-02-16+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – VOB 17-25O Errichtung eines Berufsschulcampus BA 1; VE 2-3025 Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – VOB 17-25O Errichtung eines Berufsschulcampus BA 1; VE 2-3025 Erweiterte Rohbauarbeiten
+Procedure title [DEU]: VOB 17-25O Errichtung eines Berufsschulcampus BA 1; VE 2-3025 Erweiterte Rohbauarbeiten
+Buyer [DEU]: Landkreis Vorpommern-Rügen
+Winner [DEU]: Paul Althans GmbH & Co KG
+CPV: 45200000, 45223220
+Place of performance (NUTS): DE80L
+Procedure type: open
+Contract nature: works
+Total value: 737299.01 EUR
+Result value: 737299.01 EUR
+Procedure identifier: 54ea03b5-7967-47dc-b83c-00adff547a7d
+Official language: DEU
+
+Procedure description [DEU]:
+Im Zuge der Modernisierungsarbeiten am Haus II auf dem Berufsschulcampus Stralsund sind unterschiedliche erweiterte Rohbauarbeiten auszuführen.
+Lot title [DEU]: VOB 17-25O Errichtung eines Berufsschulcampus BA 1; VE 2-3025 Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Im Zuge der Modernisierungsarbeiten am Haus II auf dem Berufsschulcampus Stralsund sind folgende erweiterte Rohbauarbeiten auszuführen: - Erdarbeiten in geringerem Umfang - Abdichtungs- und Dämmarbeiten im Sockelteilbereichen - Abbrucharbeiten im Bereich von bestehenden Lichtschächten - Rohbauarbeiten (Stahlbeton, Mauerwerk und Porenbeton) außen und innen: o Erstellung neue Lichtschächte o Einkürzung und Erstellung Brüstungen o Öffnungen in Bestandsdecken und Wänden schließen o Öffnungen in Bestandsdecken und Wänden herstellen - Putzarbeiten innen in Teilbereichen - provisorische Entwässerung und offene Wasserhaltung für die Bauphase - Bauheizung - Bauwasser

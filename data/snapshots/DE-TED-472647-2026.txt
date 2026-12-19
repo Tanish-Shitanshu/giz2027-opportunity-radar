@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 472647-2026
+Notice type: cn-standard
+Publication date: 2026-07-09+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Fassadenarbeiten
+Notice title [ENG]: Germany – Facade work – Fassadenarbeiten
+Procedure title [DEU]: Fassadenarbeiten
+Buyer [DEU]: Chiemgau Invest
+CPV: 45443000, 45422000, 45212190
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-07+02:00
+Procedure identifier: fea15a1d-6283-4d8c-81ba-37292b544816
+Official language: DEU
+
+Procedure description [DEU]:
+Los 1: - Werk- und Montageplanung Holzbau - Holzrahmenwandelemente, nichtragend: 3.700m² - Vorgehängte hinterlüftete Holzfassade auf Holz: 3.700m² - Vorgehängte hinterlüftete Holzfassade auf Stahlbeton: 1.000m² - Vorgehängte hinterlüftete Fassade aus Faserzement: 300m² Los 2: - Werk- und Montageplanung PR-Fassaden: 1 psch - Holz-Aluminium PR-Elemente, versch. Abmessungen, ca. 3-4m² groß: 170 Stck. - Holz-Aluminium PR-Elemente, versch. Abmessungen, ca. 14m² groß: 75 Stck. - Holz-Aluminium Türen: 70 Stck. - Holz-Aluminium PR-Fassaden: 413m² - Aluminium PR-Elemente, versch. Abmessungen, ca. 3-4m² groß: 16 Stck. - Aluminium PR-Elemente, versch. Abmessungen, ca. ca. 10-12m² groß: 6 Stck. - Holz-Aluminium Türen: 5 Stck. - Stahlblechtüren: 9 Stck. - Sonnenschutzanlagen, Einbau, Raffstore: 290 Stck. - Sonnenschutzanlagen, freitragend, Raffstore: 60 Stck.
+Lot title [DEU]: Zimmererarbeiten
+Lot title [DEU]: PR Fassaden Türen Sonnenschutz
+
+Lot description [DEU]:
+Los 1: - Werk- und Montageplanung Holzbau - Holzrahmenwandelemente, nichtragend: 3.700m² - Vorgehängte hinterlüftete Holzfassade auf Holz: 3.700m² - Vorgehängte hinterlüftete Holzfassade auf Stahlbeton: 1.000m² - Vorgehängte hinterlüftete Fassade aus Faserzement: 300m² Los 2: - Werk- und Montageplanung PR-Fassaden: 1 psch - Holz-Aluminium PR-Elemente, versch. Abmessungen, ca. 3-4m² groß: 170 Stck. - Holz-Aluminium PR-Elemente, versch. Abmessungen, ca. 14m² groß: 75 Stck. - Holz-Aluminium Türen: 70 Stck. - Holz-Aluminium PR-Fassaden: 413m² - Aluminium PR-Elemente, versch. Abmessungen, ca. 3-4m² groß: 16 Stck. - Aluminium PR-Elemente, versch. Abmessungen, ca. ca. 10-12m² groß: 6 Stck. - Holz-Aluminium Türen: 5 Stck. - Stahlblechtüren: 9 Stck. - Sonnenschutzanlagen, Einbau, Raffstore: 290 Stck. - Sonnenschutzanlagen, freitragend, Raffstore: 60 Stck.

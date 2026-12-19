@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 229989-2026
+Notice type: can-standard
+Publication date: 2026-04-02+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – 2024-0305, Stahlbauarbeiten, Sanierung Festhalle-Opladen, Opladener Platz 5a, 51379 Leverkusen
+Notice title [ENG]: Germany – Metalworking – 2024-0305, Stahlbauarbeiten, Sanierung Festhalle-Opladen, Opladener Platz 5a, 51379 Leverkusen
+Procedure title [DEU]: 2024-0305, Stahlbauarbeiten, Sanierung Festhalle-Opladen, Opladener Platz 5a, 51379 Leverkusen
+Buyer [DEU]: Stadt Leverkusen - Fachbereich Recht und Vergabestelle
+Winner [DEU]: Rudolf Jaeschke GmbH & Co. KG
+CPV: 45262670
+Place of performance (NUTS): DEA24
+Procedure type: open
+Contract nature: works
+Total value: 175138 EUR
+Result value: 175138 EUR
+Procedure identifier: 6fe7f006-ab91-4e5c-ac48-98a9cd486b5a
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Festhalle-Opladen, Opladener Platz 5a
+Lot title [DEU]: 2024-0305, Stahlbauarbeiten, Sanierung Festhalle-Opladen, Opladener Platz 5a, 51379 Leverkusen
+
+Lot description [DEU]:
+Die Festhalle Opladen, zugehörig zum Landrat-Lucas-Gymnasium wird einer umfassenden Sanierung unterzogen. Die Sanierung umfasst die Gebäudehülle sowie die komplette Bühnentechnik inkl. der gebäudetechnischen Einrichtung. Die Stahlbauarbeite umfassen zusammengefasst die folgende Leistungen im Bereich des Bühenturms, der Ertüchtigung des Tragwerks der Saaldecke und eine Aussentreppe als Fluchttreppe. -7 x Anschlussdetail-Statik einschl. Ausführungsplanung -1,2 t Stahlkonstruktion Treppenanlage Nordseite -16 St Gitterroststufen -3 qm Podestbelag Gitterrost -19 lfm Treppen- und Podestgeländer -Stahlstützen einschl. Verbindungen -2,9 t Stahlkonstruktion Treppenanlage und Lagerfläche -24 St Gitterroststufen -36 qm Podestbelag Gitterrost -37 lfm Treppen- und Podestgeländer -Diverse Anschlüsse an Massivbauteile -0,5 tStahlkonstruktion Treppe Arbeitsgalerie -8 St Gitterroststufen -3,3 qm Podestbelag Gitterrost -5,7 lfm Treppen- und Podestgeländer -1,5 t Stahlkonstruktion Abfangung Arbeitsgalerie -Diverse Anschlüsse an Massivbauteile -21 qm Belag Arbeitsgalerie -4,0 t Stahlkonstruktion Ertüchtigung Tragkonstruktion Schnürboden + Treppenaufgang -114 qm Gitterrostbelag / Podestbelag -13 St Gitterroststufen -9 lfm Treppen- und Podestgeländer -Diverse Ertüchtigungen vorhandener Verbindungen -1,0 t Stahlkonstruktion Ertüchtigung Fachwerkbinder -Diverse Anschlüsse an Massivbauteile -13 Abfangungen im Trapezblech für Lichtkuppeln, Rauchabzüge, etc. -1,5 t Stahlkonstruktion Verlängerung Stahlträger -Demontagearbeiten Randträger

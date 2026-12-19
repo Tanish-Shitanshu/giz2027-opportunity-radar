@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 310877-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg , Los 3.12 Sektionaltore
+Notice title [ENG]: Germany – Construction work – Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg , Los 3.12 Sektionaltore
+Procedure title [DEU]: Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg , Los 3.12 Sektionaltore
+Buyer [DEU]: Landeshauptstadt Magdeburg, Die Oberbürgermeisterin
+CPV: 45000000, 44221300
+Place of performance (NUTS): DEE03
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-17+02:00
+Procedure identifier: 904d849e-00f9-4c4c-bc30-e5c8d22ef5d9
+Official language: DEU
+
+Procedure description [DEU]:
+Die Landeshauptstadt Magdeburg beabsichtigt am Standort Klinikum Olvenstedt den Neubau einer Rettungswache. Vorgesehen ist ein eingeschossiges Gebäude, ohne Unterkellerung. wesentliche Leistungen: Torrahmen aus Stahlhohlprofil 100x60x3 mm zum Einbau von Sektionaltoren 8 Stück Aluminium Sektionaltore ca. 3,85m x 3,99m mit Schlupfftür 3 Stück Aluminium Sektionaltore ca. 3,85m x 3,99m ohne Schlupfftür 5 Stück Stahlbeton Vollfertigteil Sockelelement ca. BxHxL 120mmx890mmx2100mm 9 Stück ISO Paneele d=120mm BxH ca. 2100mm ca. 3410mm ca. 59 m2 Ausführung Aufmaß, Werk- und Montagplanung Beginn 05.10.2026 Lieferung und Montage Beginn 23.11.2026 bis 22.01.2027
+Lot title [DEU]: Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg , Los 3.12 Sektionaltore
+
+Lot description [DEU]:
+wesentliche Leistung: Torrahmen aus Stahlhohlprofil 100x60x3 mm zum Einbau von Sektionaltoren 8 Stück Aluminium Sektionaltore ca. 3,85m x 3,99m mit Schlupfftür 3 Stück Aluminium Sektionaltore ca. 3,85m x 3,99m ohne Schlupfftür 5 Stück Stahlbeton Vollfertigteil Sockelelement ca. BxHxL 120mmx890mmx2100mm 9 Stück ISO Paneele d=120mm BxH ca. 2100mm ca. 3410mm ca. 59 m2 Ausführung Aufmaß, Werk- und Montagplanung Beginn 05.10.2026 Lieferung und Montage Beginn 23.11.2026 bis 22.01.2027

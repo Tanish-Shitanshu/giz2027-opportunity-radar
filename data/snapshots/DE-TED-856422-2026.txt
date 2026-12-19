@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856422-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 16 Malerarbeiten
+Notice title [ENG]: Germany – Painting work – Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 16 Malerarbeiten
+Procedure title [DEU]: Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 16 Malerarbeiten
+Buyer [DEU]: Ostseebad Boltenhagen über Amt Klützer Winkel
+CPV: 45442100
+Place of performance (NUTS): DE80M
+Procedure type: open
+Contract nature: works
+Total value: 48863 EUR
+Estimated value: 48863 EUR
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 01a251a6-045e-4b85-9a77-08c7f60785b9
+Official language: DEU
+
+Procedure description [DEU]:
+Ostseebad Boltenhagen: Neubau Feuerwehrhaus - Los 16 Malerarbeiten
+Lot title [DEU]: Los 16 Malerarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Ostseebad Boltenhagen beabsichtigt den Neubau des Feuerwehrhauses in Boltenhagen. Hierfür sind Bauleistungen erforderlich, welche sich in diesem Leistungsverzeichniss in nachfolgende Titel gliedern. LV Malerarbeiten: Titel 01 Baustelleneinrichtung Titel 02 Erstbeschichtung Deckenflächen Titel 03 Erstbeschichtung Wandflächen Titel 04 Stahlzargen und Türen Titel 05 Bodensiegel Titel 06 Stundenlöhne Das Bauwerk beinhaltet zwei Gebäudeteile (Sozialgebäude und Fahrzeughalle) und besteht aus: 1. Sozialgebäude OKFFB EG ± 0,00m = +13,37m ü.NHN Konstruktion: Gründung: Streifen- und Randstreifenfundamente Bodenplatte: Stahlbeton Außenwände: Ziegel-Mauerwerk mit Wärmedämmung und Klinkervorsatzschale Innenwände tragend: Ziegel-Mauerwerk Nichttragend: Trockenbau Geschossdecke: Spannbeton-Hohldielen und Stb.-Decke Dachdecke: Flachdach Stahlbeton mit Gefälledämmung und extensiver Dachbegrünung Dachform: Flachdach Gebäudehöhe: Rohdach ca.+7,46m = +20,81m ü.NHN Oberkante Attika ca. +8,21m = +21,58m ü.NHN Gebäudeform: Rechteck Anzahl Geschosse: 2 Gebäudeabmessungen (max.): ca. 27,52m x 14,27m 2. Fahrzeughalle OKFFB EG ± 0,00m = +13,37m ü.NHN Konstruktion: Gründung: Stahlbeton Einzel- und Streifenfundamente Bodenplatte: Stahlbeton mit Industriefußbodenheizung Außenwände: gedämmter Stahlbetonfrostbalken, Metall-Sandwichelemente, gedämmt Innenwände Tragend: Plan-Hohlblock-Mauerwerk Zwischendecke Empore: Stahlbetondecke Dachtragwerk: Holz-Dachbinder Dachdecke: Trapezblech-Unterkonstruktion mit aufliegender Wärmedämmung und Metalldacheindeckung Dachform: Pultdach, ca. 3° Gebäudehöhe: First ca. +7,67m = +21,04 m ü. NHN Traufe ca. +6,42 m = +19,79 m ü. NHN Gebäudeabmessungen (max.): ca. 26,86m x 20,92m Die Einzelheiten ergeben sich aus dem Leistungsverzeichnis.

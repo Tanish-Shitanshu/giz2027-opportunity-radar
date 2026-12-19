@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 372883-2026
+Notice type: pin-only
+Publication date: 2026-06-01+02:00
+Notice title [DEU]: Deutschland – Maurerarbeiten – Baumeister, Spezialtiefbau, statischer Abbruch
+Notice title [ENG]: Germany – Masonry and bricklaying work – Baumeister, Spezialtiefbau, statischer Abbruch
+Procedure title [DEU]: Baumeister, Spezialtiefbau, statischer Abbruch
+Buyer [DEU]: Stiftung Katholische Universität Eichstätt-Ingolstadt
+CPV: 45262500, 45262310, 45111100
+Place of performance (NUTS): DE219
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+- Abbrucharbeiten stat. Konstruktionen * Teilbereich Bodenplatte und Geschossdecken * Mauerwerks- und Stahlbetonwände * Stahlbeton Geschosstreppen * Tankauflager und Heizkanal - Spezialtiefbauarbeiten * Düsenstrahlverfahren (DSV) für Unterfangung Neubau Treppenhäuser * DSV – Sohlen für Neubau Treppenhaus und Sprinkleranlage - Beton – und Stahlbetonarbeiten * Sohlplatten Neubau Treppenhaus * Stahlbetonwände Treppenhaus und Aufzugsschacht * Stahlbetonarbeiten Geschosstreppen * Stahlbetonarbeiten Aufstockung Kunstbau * Stahlbetonarbeiten Stützwand * Sichtbeton - Fassade - Mauerarbeiten * Mauerwerkswände * Mauerwerkswände Fugenmauerwerk wie Bestand - Stahlarbeiten * Stahltragkonstruktionen Holz-Verbund-Beton (HBV) Geschossdecken * Stahltragkonstruktionen Cross-Laminated-Timber (CLT) Geschossdecken - Holzarbeiten * Holz-Verbund-Beton Geschossdecken * Cross-Laminated-Timber (CLT) Geschossdecken etc.

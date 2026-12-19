@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 652018-2026
+Notice type: can-standard
+Publication date: 2026-09-22+02:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – GNUE Neubau Pandemieresilienz-Zentrum Halle, Gebäude 1 (PRZ 1), Spezialtiefbau Baugrubenherstellung und -sicherung
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – GNUE Neubau Pandemieresilienz-Zentrum Halle, Gebäude 1 (PRZ 1), Spezialtiefbau Baugrubenherstellung und -sicherung
+Procedure title [DEU]: GNUE Neubau Pandemieresilienz-Zentrum Halle, Gebäude 1 (PRZ 1), Spezialtiefbau Baugrubenherstellung und -sicherung
+Buyer [DEU]: Universitätsklinikum Halle (Saale) AöR
+Winner [DEU]: GP Spezialtiefbau GmbH
+CPV: 45221250, 45112400, 45262212, 45112000
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Total value: 933244.02 EUR
+Result value: 933244.02 EUR
+Procedure identifier: 731427f3-92a4-4523-82e6-eed26ba0057c
+Official language: DEU
+
+Procedure description [DEU]:
+Spezialtiefbau Baugrubenherstellung und -sicherung
+Lot title [DEU]: GNUE Neubau Pandemieresilienz-Zentrum Halle, Gebäude 1 (PRZ 1), Spezialtiefbau Baugrubenherstellung und -sicherung
+
+Lot description [DEU]:
+Baugrubenverbau mittels Ortbeton-Bohrpfahlwänden (teils überschnitten) mit Spritzbetonausfachung und Rückverankerung mit Verpressankern, oberhalb als Trägerbohlwand mit Steckträgern und mit Holzausfachung, Baugrubenaushub von -6,50 m (bis punktuell -8,80 m) Tiefe Baustelleneinrichtungsfläche: 1100 m² Schottertragschicht Bohrpfahlwände: 365 m Großbohrung DN 880 (überschnitten) 260 m Großbohrung DN 880 (aufgelöst) 240 m Zulage für Fels, Bohrung DN 880 9,2 t Verbauträger als Steckträger S235, liefern und einstellen 160 m² Holzausfachung 115 m² Spritzbetonausfachung 380 m³ Ortbeton Pfähle DN 880, C35/45 30 t Bewehrungsstahl Pfähle DN 880 Trägerbohlwände: 410 m Bohrung für Träger herstellen 190 m Zulage für Fels, Trägerbohrung 55 t Verbauträger S235, liefern und einstellen 540 m² Holzausfachung liefern und einbauen Verpressanker: 98 St Verpressanker, Bohrpunkt einrichten 1820 m Verpressanker herstellen; Ad < 400 kN bis 850 kN 1450 m Zulage Verpressanker Fels Aushubarbeiten: 2630 m² Baugrubenaushub, Homogenbereich A, natürliche und künstliche Auffüllungen 2250 m² Baugrubenaushub, Homogenbereich B, Felszersatz, Lockergestein 2280 m² Baugrubenaushub, Homogenbereich C, Fels Schluff- und Sandsteinen, Konglomeraten Rückbau von Flächenbefestigungen und Tiefenenttrümmerung, Entsorgung: 340 m² Rückbau von Asphaltschichten 30 m³ Tiefenenttrümmerung, Fernwärmebauwerk, Kanäle, Schächte, usw. 6670 t Entsorgung von Aushub und Bauschutt

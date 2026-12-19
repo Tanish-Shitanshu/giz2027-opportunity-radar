@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 793868-2026
+Notice type: can-standard
+Publication date: 2026-11-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Brücken über den Breitenbachplatz, Rückbau der Brücken über den Breitenbachplatz
+Notice title [ENG]: Germany – Construction work – Brücken über den Breitenbachplatz, Rückbau der Brücken über den Breitenbachplatz
+Procedure title [DEU]: Brücken über den Breitenbachplatz, Rückbau der Brücken über den Breitenbachplatz
+Buyer [DEU]: Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt
+Winner [DEU]: TVF ALTWERT GmbH
+CPV: 45000000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 2889285.59 EUR
+Result value: 2889285.59 EUR
+Procedure identifier: 59b00c46-3f55-4d19-b376-1b44f54d28b2
+Official language: DEU
+
+Procedure description [DEU]:
+Rückbau von quer und längs vorgespannten Spannbetonüberbauten. Betroffen sind die Rampenbrücken sowie die Brücken der Konstruktion. Insgesamt beträgt die Brückenanlagenfläche, welche zurückzubauen ist, rund 10.100 m². 7.200 m³ Beton abbrechen, Herstellen von Einrüstungen sowie Schutz- und Traggerüsten, 1 Stück Verkehrszeichenbrücke demontieren, Rückbau Betriebsgebäude, Technische Bearbeitung, Logistikkonzept, Qualitätssicherungskonzept Baulärm und Staub, Qualitätssicherungskonzept Erschütterungen, Vermessungstechnische Leistungen, Erstellung von Verkehrszeichenplänen
+Lot title [DEU]: Brücken über den Breitenbachplatz, Rückbau der Brücken über den Breitenbachplatz
+
+Lot description [DEU]:
+Rückbau von quer und längs vorgespannten Spannbetonüberbauten. Betroffen sind die Rampenbrücken sowie die Brücken der Konstruktion. Insgesamt beträgt die Brückenanlagenfläche, welche zurückzubauen ist, rund 10.100 m². 7.200 m³ Beton abbrechen, Herstellen von Einrüstungen sowie Schutz- und Traggerüsten, 1 Stück Verkehrszeichenbrücke demontieren, Rückbau Betriebsgebäude, Technische Bearbeitung, Logistikkonzept, Qualitätssicherungskonzept Baulärm und Staub, Qualitätssicherungskonzept Erschütterungen, Vermessungstechnische Leistungen, Erstellung von Verkehrszeichenplänen

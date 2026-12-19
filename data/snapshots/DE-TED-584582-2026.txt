@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 584582-2026
+Notice type: can-standard
+Publication date: 2026-08-25+02:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Heizungs- und Sanitärinstallationen
+Notice title [ENG]: Germany – Plumbing and sanitary works – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Heizungs- und Sanitärinstallationen
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Heizungs- und Sanitärinstallationen
+Buyer [DEU]: Landkreis Oberhavel
+Winner [DEU]: Stephan & Stephan GmbH
+CPV: 45330000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Total value: 275660 EUR
+Result value: 275660 EUR
+Procedure identifier: 95a89c95-4b05-4bc2-a52d-75d68dcd876b
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Heizungs- und Sanitärinstallationen
+
+Lot description [DEU]:
+Die HLS-Maßnahmen umfassen die medientechnische Versorgung des Schulerweiterungsbaus auf dem Grundstück Waldstraße 1A in 16540 Hohen Neuendorf einschließlich der Gewerke Sanitär, Heizung und Wärmeversorgung. Die Entwässerungsanlage wird gemäß den geltenden DIN- und EN-Normen ausgeführt. Die Schmutzwasserentsorgung erfolgt über neu herzustellende Grundleitungen mit Anschluss an einen neu zu errichtenden Schmutzwasserschacht. Für den Technikbereich im Untergeschoss ist ein Pumpensumpf mit Hebeanlage vorgesehen. Die Trinkwasserversorgung des Neubaus erfolgt über die bestehende Hausanschlussanlage des Schulgebäudes. Die Verteilung erfolgt über Edelstahl- und Mehrschichtverbundrohrsysteme. Die sanitären Einrichtungen werden mit wassersparenden Armaturen und Sanitärobjekten mittleren Standards ausgestattet. Die Warmwasserversorgung der Lehrküche erfolgt dezentral über elektrische Durchlauferhitzer. Die Wärmeversorgung des Erweiterungsbaus wird als hybride Anlage ausgeführt. Diese besteht aus einer Luft/Wasser-Wärmepumpe sowie der Einbindung in die bestehende Heizungsanlage des Schulgebäudes. Die Wärmeerzeugungsanlage wurde systembezogen geplant und hinsichtlich aller hydraulischen und regelungstechnischen Komponenten abgestimmt. Zur Sicherstellung eines energieeffizienten und betriebssicheren Anlagenbetriebs wird ein Pufferspeicher mit 1.000 l Inhalt vorgesehen. Die Wärmeverteilung erfolgt über Heizkreisverteiler und gedämmte Rohrleitungsnetze. Sämtliche Unterrichts- und Aufenthaltsräume erhalten eine Fußbodenheizung mit Einzelraumregelung über die Gebäudeautomation. Alle Leitungsdurchführungen werden entsprechend den brandschutztechnischen Anforderungen fachgerecht abgeschottet und gemäß den geltenden Vorschriften gekennzeichnet. Grobmassen: Sanitär: - Schmutzwasserleitungen: ca. 120 m DN40-DN 100 - Trinkwasserleitungen : 280 m DN 12-DN32 einschl. Dämmung - 13 Absperrventile , - 35 Rohrschotts DN 12- DN 90 Sanitäre Objekte: - 6 Stck. Waschtischanlage nur Kaltwasseranschluß - 9 Stck. WC-Anlage - 6 Stck. Durchlauferhitzer 11 KW Lehrküche Heizung: - 1 Stck. Hybride Wärmeerzeugeranlage bestehend aus: - 1Stck. Luft-/Wasser-Wärmepumpe und 1 Stck. Anbindung an Bestand - 980 m² Fußbodenheizung - ca. 600 m Heizungsrohr DN 15-DN 54 einschl. Dämmung - 14 Stck. Strangregulier- und absperrventile DN 15-DN 35 - 10 Stck. Absperrventile DN 15-DN50

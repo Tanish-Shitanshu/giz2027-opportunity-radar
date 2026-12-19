@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 750964-2026
+Notice type: can-standard
+Publication date: 2026-10-29+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW BB/Aachen/AC_N_LöKa Neubau U-Geb. III u. V//Rohbau
+Notice title [ENG]: Germany – Structural shell work – BLB NRW BB/Aachen/AC_N_LöKa Neubau U-Geb. III u. V//Rohbau
+Procedure title [DEU]: BLB NRW BB/Aachen/AC_N_LöKa Neubau U-Geb. III u. V//Rohbau
+Buyer [DEU]: Bau- und Liegenschaftbetrieb NRW Bundesbau
+Winner [DEU]: H-P Molls Bau GmbH & CoKG
+CPV: 45223220
+Place of performance (NUTS): DEA2D
+Procedure type: open
+Contract nature: works
+Total value: 2368094.59 EUR
+Result value: 2368094.59 EUR
+Procedure identifier: 369df9e3-e04f-402f-9db3-e1053ee6376f
+Official language: DEU
+
+Procedure description [DEU]:
+Bei der Baumaßnahme handelt es sich um Neubauten von zwei Unterkunftsgebäuden in der Löwensteinkaserne in Aachen. Sie gehört zu den Liegenschaften, die der BLB NRW NL Bundesbau für die BImA betreut und bearbeitet. Die Baukörper sind langgezogene, nicht unterkellerte dreigeschossige Riegel. Als oberer Abschluss wird ein Satteldach mit einer Neigung von 30° aufgesetzt. Im Dachraum werden Lüftungsleitungen verlegt, ansonsten bleibt das Geschoss ungenutzt. Die Gebäude werden in Massivbauweise errichtet. Der Dachstuhl wird aus einer Zimmermannskonstruktion aufgesetzt und mit Dachsteinen eingedeckt. Die Außenwände werden aus Stahlbeton hergestellt. Sie erhalten ein Wärmedämmverbundsystem. Die Fassade wird im Bereich des Erdgeschosses mit Klinkerriemchen verkleidet . Die restliche Fläche wird mit Scheibenputz versehen.
+Lot title [DEU]: BLB NRW BB/Aachen/AC_N_LöKa Neubau U-Geb. III u. V//Rohbau
+
+Lot description [DEU]:
+Rohbau

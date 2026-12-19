@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00481978
+Notice type: Invitation for Bids
+Notice date: 17-Nov-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-PUNJAB WRD-578129-CW-RFB
+Bid description: Dam rehabilitation works in foundation and various galleries along with other basic facilities improvement works of Ranjit Sagar Dam Project.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-12-15T00:00:00Z
+Contact organization: Punjab Water Resources Division
+
+Notice text:
+LAST DATE AND TIME FOR RECEIPT OF BIDS.

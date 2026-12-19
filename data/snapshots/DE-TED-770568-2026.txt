@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 770568-2026
+Notice type: cn-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – K ST 26021 Rohbauarbeiten- Erweiterung Grundschule Andreas – Ausbau OGS – Pescher Str. 127, 41352 Korschenbroich
+Notice title [ENG]: Germany – Construction work – K ST 26021 Rohbauarbeiten- Erweiterung Grundschule Andreas – Ausbau OGS – Pescher Str. 127, 41352 Korschenbroich
+Procedure title [DEU]: K ST 26021 Rohbauarbeiten- Erweiterung Grundschule Andreas – Ausbau OGS – Pescher Str. 127, 41352 Korschenbroich
+Buyer [DEU]: Stadt Korschenbroich
+CPV: 45000000, 45214200, 45262310, 45262522
+Place of performance (NUTS): DEA1D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: e3788b6a-3e6b-44dc-af47-61d0162daa8b
+Official language: DEU
+
+Procedure description [DEU]:
+- Sanitär-/Aufenthalts-/Büro-Container 4 Stck. - Stahlplatten (Schutz) ca. 200 m² - Baustromverteiler/-schränke 5 Stck. - Gummischlauchleitung ca. 550 m - BBQ-E Koordination 1 psch. - Brunnengründung Schachtringe bis 280 cm tief DN200-29 Stck/DN150-19 Stck./DN120-12 Stck. - Schachtringe Aushub ca. 388 m³ - Schachtringe Fundamentbeton ca. 388 m³ - Streifenfundamente Beton ca. 127 m³ - Streifenfundamente Dämmung ca. 552 m² - Streifenfundamente Schalung ca. 410 m² - Bodenplatte 30 cm Beton ca. 956 m² - Perimeter-Dämmung Bodenplatte ca. 776 m² - Perimeter-Dämmung Sockel ca. 170 m² - PP-Rohr Grundleitung ca. 365 m - PP-Rohr Bögen, Abzweige etc. ca. 300 Stck. - Ausschachtung Rohrleitg/Streifenfund. ca. 275 m³ - Verfüllen Aushub/Füllkies/Schotter ca. 653 m³ - Entsorgung Schotter ca. 330 m³ - Entsorgung Aushub Z1.1 ca. 1.012 t - Fettabscheider (außen) 1 Stck. - Mauerwerk 24 cm KS ca. 239 m² - Mauerwerk 11,5 cm KS ca. 546 m² - Stahlbetonwände 24 cm ca. 614 m² - Stahlbetonwände 25 cm Aufzug ca. 63 m² - Stahlbetonwände 30 cm Unterfahrt ca. 8 m² - Stahlbeton-Pfeiler i.d.R. 24 cm ca. 127 m - Stahlbetondecke 40 cm über EG ca. 924 m² - Stahlbeton-Treppenlaufplatte 25 cm ca. 29 m² - Stahlbeton-Decken 25 cm über OG ca. 86 m² - Betonstabstahl ca. 43 t - Betonmattenstahl ca. 94 t
+Lot title [DEU]: K ST 26021 Rohbauarbeiten- Erweiterung Grundschule Andreas-Ausbau OGS- Pescher Str. 127, 41352 Korschenbroich
+
+Lot description [DEU]:
+- Sanitär-/Aufenthalts-/Büro-Container 4 Stck. - Stahlplatten (Schutz) ca. 200 m² - Baustromverteiler/-schränke 5 Stck. - Gummischlauchleitung ca. 550 m - BBQ-E Koordination 1 psch. - Brunnengründung Schachtringe bis 280 cm tief DN200-29 Stck/DN150-19 Stck./DN120-12 Stck. - Schachtringe Aushub ca. 388 m³ - Schachtringe Fundamentbeton ca. 388 m³ - Streifenfundamente Beton ca. 127 m³ - Streifenfundamente Dämmung ca. 552 m² - Streifenfundamente Schalung ca. 410 m² - Bodenplatte 30 cm Beton ca. 956 m² - Perimeter-Dämmung Bodenplatte ca. 776 m² - Perimeter-Dämmung Sockel ca. 170 m² - PP-Rohr Grundleitung ca. 365 m - PP-Rohr Bögen, Abzweige etc. ca. 300 Stck. - Ausschachtung Rohrleitg/Streifenfund. ca. 275 m³ - Verfüllen Aushub/Füllkies/Schotter ca. 653 m³ - Entsorgung Schotter ca. 330 m³ - Entsorgung Aushub Z1.1 ca. 1.012 t - Fettabscheider (außen) 1 Stck. - Mauerwerk 24 cm KS ca. 239 m² - Mauerwerk 11,5 cm KS ca. 546 m² - Stahlbetonwände 24 cm ca. 614 m² - Stahlbetonwände 25 cm Aufzug ca. 63 m² - Stahlbetonwände 30 cm Unterfahrt ca. 8 m² - Stahlbeton-Pfeiler i.d.R. 24 cm ca. 127 m - Stahlbetondecke 40 cm über EG ca. 924 m² - Stahlbeton-Treppenlaufplatte 25 cm ca. 29 m² - Stahlbeton-Decken 25 cm über OG ca. 86 m² - Betonstabstahl ca. 43 t - Betonmattenstahl ca. 94 t

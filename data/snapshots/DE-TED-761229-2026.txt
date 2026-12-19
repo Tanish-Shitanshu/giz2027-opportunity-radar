@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 761229-2026
+Notice type: cn-standard
+Publication date: 2026-11-03+01:00
+Notice title [DEU]: Deutschland – Blechdachdeckarbeiten – Neubau Rathaus Erbach - Dachdeckungsarbeiten
+Notice title [ENG]: Germany – Metal roof-covering work – Neubau Rathaus Erbach - Dachdeckungsarbeiten
+Procedure title [DEU]: Neubau Rathaus Erbach - Dachdeckungsarbeiten
+Buyer [DEU]: Stadt Erbach
+CPV: 45261213, 45261210
+Place of performance (NUTS): DE145
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-16+01:00
+Procedure identifier: d8512621-c79c-4e65-8a5a-1ee4ae523fdd
+Official language: DEU
+
+Procedure description [DEU]:
+Dachdeckungsarbeiten
+Lot title [DEU]: Neubau Rathaus Erbach - Dachdeckungsarbeiten
+
+Lot description [DEU]:
+Dachdeckungsarbeiten: 890 m2 Stehfalzdeckung Titanzink, mit Lattung, Schalung, Trennlage, Schneefang 45 m2 Ortgangverblechung 43 m Lüfterfirst 90 m Titanzinkrinne vorgehängt 80 m Fallrohr

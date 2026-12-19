@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 864849-2026
+Notice type: cn-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – BLB BB/Aachen/LöKa/Neubau UIII+V/Metallbau
+Notice title [ENG]: Germany – Metalworking – BLB BB/Aachen/LöKa/Neubau UIII+V/Metallbau
+Procedure title [DEU]: BLB BB/Aachen/LöKa/Neubau UIII+V/Metallbau
+Buyer [DEU]: Bau- und Liegenschaftbetrieb NRW Bundesbau
+CPV: 45262670
+Place of performance (NUTS): DEA2D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-25+01:00
+Procedure identifier: fbbbcadb-34d8-40d4-ad08-000402674fc0
+Official language: DEU
+
+Procedure description [DEU]:
+Bei der Baumaßnahme handelt es sich um Neubauten von zwei Unterkunftsgebäuden in der Löwensteinkaserne in Aachen. Sie gehört zu den Liegenschaften, die der BLB NRW NL Bundesbau für die BImA betreut und bearbeitet. Die Baukörper sind langgezogene, nicht unterkellerte dreigeschossige Riegel. Als oberer Abschluss wird ein Satteldach mit einer Neigung von 30° aufgesetzt. Im Dachraum werden Lüftungsleitungen verlegt, ansonsten bleibt das Geschoss ungenutzt. Die Gebäude werden in Massivbauweise errichtet. Der Dachstuhl wird aus einer Zimmermannskonstruktion aufgesetzt und mit Dachsteinen eingedeckt. Die Außenwände werden aus Stahlbeton hergestellt. Sie erhalten ein Wärmedämmverbundsystem. Die Fassade wird im Bereich des Erdgeschosses mit Klinkerriemchen verkleidet . Die restliche Fläche wird mit Scheibenputz versehen. Der Zugang zur Unterkunft und das Haupttreppenhaus befindet sich ca. mittig im Gebäude. Als 2. Fluchtweg dient eine außenliegende Stahltreppe. Der Neubau wird unter Berücksichtigung aller, zum Zeitpunkt der Genehmigung geltenden, gesetzlichen Anforderungen hinsichtlich Brand-, Betriebs-, Arbeits- und Wärmeschutz ausgeführt. Das Gebäude liegt in der Erdbebenzone II. Abmessungen Gebäude U III: L x B: ca. : 48,60 m x 13,60 m zzgl. Dachüberstände und Nottreppe Firsthöhe ca.: + 14,86 m Traufhöhe ca. : + 10.92 m Satteldach mit 30° Dachneigung Abmessungen Gebäude UV: L x B: ca. : 52,02 m x 13,60 m zzgl. Dachüberstände und Nottreppe Firsthöhe ca.: + 14,46 m Traufhöhe ca. : + 10.51 m Satteldach mit 30° Dachneigung
+Lot title [DEU]: BLB BB/Aachen/LöKa/Neubau UIII+V/Metallbau
+
+Lot description [DEU]:
+Metallbauarbeiten. Siehe LV

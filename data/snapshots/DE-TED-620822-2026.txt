@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 620822-2026
+Notice type: cn-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten im Rahmen der Errichtung KITA Bayreuth St. Johannis
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten im Rahmen der Errichtung KITA Bayreuth St. Johannis
+Procedure title [DEU]: Rohbauarbeiten im Rahmen der Errichtung KITA Bayreuth St. Johannis
+Buyer [DEU]: Diakonisches Werk - Stadtmission Bayreuth e.V.
+CPV: 45223220, 45262310, 45262522
+Place of performance (NUTS): DE242
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-08+02:00
+Procedure identifier: 53df8603-ea54-4fb8-839d-7aad7cdfd1f6
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand dieser Ausschreibung sind Baumeisterarbeiten/ Rohbauarbeiten für die Errichtung der Kindertagesstätte Bayreuth St. Johannis.
+Lot title [DEU]: Rohbauarbeiten im Rahmen der Errichtung KITA Bayreuth St. Johannis
+
+Lot description [DEU]:
+Das Diakonische Werk, Stadtmission Bayreuth e.V. plant den Neubau einer Kindertagesstätte. Das Baugrundstück befindet sich in Bayreuth -St. Johannis auf Flurstück Nr. 297 (Teilfläche) der Gemarkung St. Johannis und wird über die Straße Ochsenhut angefahren. Das Baugrundstück wird ab der Straße Ochsenhut durch eine neu zu bauende Erschließungsstraße mit Kanal und allen Versorgungsleitungen erschlossen. Das Baugrundstück selbst hat eine Geländeneigung von Nord-Ost nach Süd-West von bis zu 6 m. Das Gelände wird teils abgegraben und aufgefüllt, so dass eine ebene Fläche entsteht. Das Gebäude wird zweigeschossig in Massivbauweise mit Kalksandstein- und Betonwänden/-stützen und Wärmedämmverbundsystem ausgeführt. Es ist nicht unterkellert. Die Gründung erfolgt über Streifenfundamente als Frostriegel und einer flächig gebetteten lastabtragender Stahlbetonbodenplatte. Die Dachdecke wird als Stahlbetondecke mit dem entsprechenden Aufbau nach Flachdachrichtlinien ausgeführt und wird begrünt. Die Begrenzung der Flachdachflächen erfolgt durch eine gemauerte bzw. betonierte Attika.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 239119-2026
+Notice type: can-standard
+Publication date: 2026-04-08+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW D / Düsseldorf (WE 1313) / D-Neubau IUF/ VE 002 Erdbau / Verbau / Rohbau 1 065-25-00310
+Notice title [ENG]: Germany – Structural shell work – BLB NRW D / Düsseldorf (WE 1313) / D-Neubau IUF/ VE 002 Erdbau / Verbau / Rohbau 1 065-25-00310
+Procedure title [DEU]: BLB NRW D / Düsseldorf (WE 1313) / D-Neubau IUF/ VE 002 Erdbau / Verbau / Rohbau 1 065-25-00310
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Düsseldorf
+Winner [DEU]: Deurer GmbH & Co.KG
+CPV: 45223220, 45112000, 45262212
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Total value: 11363925.36 EUR
+Result value: 11363925.36 EUR
+Procedure identifier: 86ede4b3-fa1c-4cbb-91f3-57a810018e47
+Official language: DEU
+
+Procedure description [DEU]:
+VE 002 Erdbau / Verbau / Rohbau 1
+Lot title [DEU]: BLB NRW D / Düsseldorf (WE 1313) / D-Neubau IUF/ VE 002 Erdbau / Verbau / Rohbau 1 065-25-00310
+
+Lot description [DEU]:
+Neubau Leibniz-Institut für umweltmedizinische Forschung (IUF) VE 002 Erdbau / Verbau / Rohbau 1 Aushub: ca. 16.000m3 Verbau: ca. 1.800m Bodenplatte: ca. 3.100m2 Decken: ca. 11.3002 Betonwände: ca. 8000m2 Erdarbeiten: Handschachtung und Feinaushub 100 m3 Oberboden bis ca. 30#cm Tiefe abtragen, transp. LKW AN entsorgen 1000 m3 Boden Baugrube, Auffüllmaterial, lösen sammeln laden auf Haufwerke transportieren 9000 m3 Boden Baugrube, Hochflutsedimente, lösen sammeln laden auf Haufwerke transportieren 3000 m3 Boden für Baugrube, Sanden und Kiesen, lösen sammeln laden auf Haufwerke transportieren 3000 m3 Abtrag verunreinigter oberflächennaher Böden im Abbruchbereich 1000 m3 Haufwerksbeprobung des Aushubmaterials 16000 m3 Haufwerke Abdecken Folie 5000 m2 Abfall nicht gefährlich AVV170504 nicht schadstoffbelastet EBV 2023 BM-0 LKW AN transp. entsorgen Verwertungsanlage, Vergüt.Entsorg. AN 150 t Abfall nicht gefährlich AVV170504 schadstoffbelastet EBV 2023 BM-0* LKW AN transp. entsorgen Verwertungsanlage, Vergüt.Entsorg. AN 20520 t Abfall nicht gefährlich AVV170504 schadstoffbelastet EBV 2023 BM-F0* LKW AN transp. entsorgen Verwertungsanlage, Vergüt.Entsorg. AN 4500 t Abfall nicht gefährlich AVV170504 schadstoffbelastet EBV 2023 BM-F3 LKW AN transp. entsorgen Verwertungsanlage, Vergüt.Entsorg. AN 3600 t Abfall nicht gefährlich AVV170504 schadstoffbelastet EBV 2023 SWS_1 LKW AN transp. entsorgen Verwertungsanlage, Vergüt.Entsorg. AN 180 t Gründungspolster, mind. 0,40 m, einschließlich Auffüllung und Wiederverfüllung mit Liefermaterial 5200 m2 Gründungssohle verdichten Baugrube 5200 m2 Planum Feinplanum Abweichung +/-2cm 5200 m2 Lastplattendruckversuch 25 St Arbeitsräume, verfüllen, verdichten Liefermaterial 3000 m3 Arbeitsräume, verfüllen, verdichten Lagermaterial 5200 m3 Oberboden abtragen und abfahren 30 t Aushub Erdplanum - Abfuhr 60 m3 Verbau: Trägerbohlwand Bohrung Bohlträger einmessen 1 PSCH Ankerbohrung einmessen 1 PSCH Bohrung Trägerbohlwand Durchm. 620mm T bis ca. 11m 1000 m Träger T bis ca. 11 m Boden GU Doppel-U-Profile U300 570 m Träger T bis ca. 10 m Boden GU Doppel-U-Profile U400 230 m Ausfachung Trägerbohlwand rückbauen, Holzbohle, D 14cm T bis ca.6 m 170 m Ausfachung Trägerbohlwand rückbauen, Träger Doppel-U-Profil H 300mm L 10-12m 570 m Ausfachung Trägerbohlwand rückbauen, Träger Doppel-U-Profil H 400mm L 10-12m 230 m Bohrpfahlwand Schablone Bohrpfahlwand Pfähle überschnitten Beton Durchm. 900mm H bis 0,5m 90 m Abbruch der Bohrschablone 90 m Bohrung Bohrpfahlwand Durchm. 900mm Primärpfahl T 12-15m Boden 1500 m Mehrverbrauch Bentonitsuspension 50 m3 Liefern und einbauen der Bewehrung für Bohrpfahlwände 60 St Ortbeton Bohrpfahl Stahlbeton C25/30 Durchm. 900mm T 10-12m L 10-12m 1500m Spundwand Stahlspundbohle Doppelbohle einbringen, Wx 3600-5000cm3/m B 50-60cm L 10-12m 600 t Bohrung zur Einbringhilfe für Spundwände, Ø 620 mm, Tiefe 10-12 m 1200 m Spundwandschloss abdichten eingebaut 2000 m

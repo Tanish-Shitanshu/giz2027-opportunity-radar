@@ -1,0 +1,31 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 229080-2026
+Notice type: can-standard
+Publication date: 2026-04-02+02:00
+Notice title [DEU]: Deutschland – Bau von Fernstraßen – B 43 Mainbrücke Kostheim grundhafte Instandsetzung
+Notice title [ENG]: Germany – Trunk road construction work – B 43 Mainbrücke Kostheim grundhafte Instandsetzung
+Procedure title [DEU]: B 43 Mainbrücke Kostheim grundhafte Instandsetzung
+Buyer [DEU]: Hessen Mobil, Straßen- und Verkehrsmanagement, Heppenheim
+Winner [DEU]: EUROVIA Infrastructure GmbH
+Winner [DEU]: FFR GmbH
+CPV: 45233124, 45221119
+Place of performance (NUTS): DE715, DE714
+Procedure type: open
+Contract nature: works
+Procedure identifier: 6628e7b4-da44-4821-afc3-e2893a348b31
+Official language: DEU
+
+Procedure description [DEU]:
+B 43 Mainbrücke Kostheim, grundhafte Instandsetzung
+Lot title [DEU]: Bauleistung
+Lot title [DEU]: Verkehrssicherung
+Lot title [DEU]: Kabel- und Rohrverlegungen
+
+Lot description [DEU]:
+Brückenstandsetzung, 3 Teilbauwerke, u.a. Ing. Bauten aus Beton und Stahlbeton, Spannbeton, Stahl, Mauerwerk. Des Weiteren u.a. Kampfmittelräumarbeiten, Verbau, Entwässerung, Asphaltbau, Übergangskonstruktionen, Korrosionsschutz, Geländer, Dichtungsschichten
+
+Lot description [DEU]:
+Verkehrssicherung für Bauleistung Los 1
+
+Lot description [DEU]:
+Kabel- und Rohrverlegungen der Mainzer Netze im Zuge der Bauleistung Los 1, gemäß Bedingungen der Mainzer Netze

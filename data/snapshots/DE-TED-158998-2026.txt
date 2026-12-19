@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 158998-2026
+Notice type: cn-standard
+Publication date: 2026-03-06+01:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B25 Brueckenbauarbeiten BW 1 bis 2
+Notice title [ENG]: Germany – Bridge construction work – B25 Brueckenbauarbeiten BW 1 bis 2
+Procedure title [DEU]: B25 Brueckenbauarbeiten BW 1 bis 2
+Buyer [DEU]: Staatliches Bauamt Ansbach
+CPV: 45221110
+Place of performance (NUTS): DE256
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-07+02:00
+Procedure identifier: 7b9c30ee-384b-4ea7-aa0e-a88e3625e50c
+Official language: DEU
+
+Procedure description [DEU]:
+Brückenbauarbeiten Rahmenbauwerk (1-Feld) mit Tiefgründung und Überbauplatte aus Ortbeton Stützweite in Achse 8,38m Breite zw. Borden 8,00m Breite zw. Geländern 11,60m Brückenfläche 97m² Bauwerkswinkel 78gon Aushub ca. 900m³ Pfahlgründung ca. 96m Stahlbeton ca. 480m³ Betonstahl ca. 115to Brückenabdichtung ca. 170m² Kabelbau ca. 100m Straßenbau ca. 50m
+Lot title [DEU]: B25 Brueckenbauarbeiten BW 1 bis 2
+
+Lot description [DEU]:
+Brückenbauarbeiten Rahmenbauwerk (1-Feld) mit Tiefgründung und Überbauplatte aus Ortbeton Stützweite in Achse 8,38m Breite zw. Borden 8,00m Breite zw. Geländern 11,60m Brückenfläche 97m² Bauwerkswinkel 78gon Aushub ca. 900m³ Pfahlgründung ca. 96m Stahlbeton ca. 480m³ Betonstahl ca. 115to Brückenabdichtung ca. 170m² Kabelbau ca. 100m Straßenbau ca. 50m

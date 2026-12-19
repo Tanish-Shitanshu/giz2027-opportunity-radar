@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 319703-2026
+Notice type: cn-standard
+Publication date: 2026-05-11+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Jagowstr. 31: Erweiterter Rohbau inkl. Abbrucharbeiten
+Notice title [ENG]: Germany – Demolition work – Jagowstr. 31: Erweiterter Rohbau inkl. Abbrucharbeiten
+Procedure title [DEU]: Jagowstr. 31: Erweiterter Rohbau inkl. Abbrucharbeiten
+Buyer [DEU]: Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH
+CPV: 45111100, 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: 9ab3fee4-d177-419d-80d2-827200d95b76
+Official language: DEU
+
+Procedure description [DEU]:
+Der LV besteht aus zwei Teilen: 1) Abbruch von Baumaterialen und Bauteilen sowie Entsorgung der dabei anfallenden, überwiegend nicht gefährlichen Abfälle in dazu von AN bereitgestellten Schuttcontainern, sowie Beförderung und nachweislichen Entsorgung von tlw. kontaminierten Abfällen. Für den überwiegenden Anteil der kontaminierten Materialien wird ein separates LV für den Schadstoffabbruch erstellt. Dieses ist nicht Bestandteil dieser Ausschreibung. 2) Rohbau-, Maurer-, Dämm- und Putzarbeiten.
+Lot title [DEU]: Jagowstr. 31: Erweiterter Rohbau inkl. Abbrucharbeiten
+
+Lot description [DEU]:
+1) Abbruch von Baumaterialen und Bauteilen: Mauerwerk, Schächte und Wandschlitze: ca. 1.500 m² Geschossdecke und DD: ca. 300 m² Stahlbetontreppen: 2 St. Abhang- und Unterdecken: ca. 1.400 m² Innentüren: ca. 70 St. Fahrzeughallentore: 22 St. Abbruch STB-Bodenplatte: ca. 90 m³ Bodenaushub innerhalb Haus 3: ca. 450 m³ Wand- und Bodenbeläge, sonstige Leistungen 2) Rohbau-, Mauer-, Dämmung- und Putzarbeiten: Stahl- Träger und Stützen, Sturzträger: ca. 2.800 Kg Fundamente, Treppen, Wände aus STB, Ortbeton: ca. 25 m³ Ziegel-Elementdecke: ca. 55 m² Mauerwerk: ca. 450 m² Innenputz: ca. 6.300 m² Neue Bodenplatte aus Stahlbeton: ca. 60 m³ Unterbodendämmung und Schaumglasschotter: 185 m² Drei Bestandsgebäude: ein Haupthaus (H1) im hinteren Bereich und zwei straßenseitige Gebäude (H2 und H3); insgesamt ca. 5.990 m² BGF. Haus 1: UG, EG und OG; 1909 errichtet; Hauptgebäude Haus 2: UG und EG; 1970 errichtet Haus 3: EG; 1970 errichtet

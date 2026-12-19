@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 634033-2026
+Notice type: can-standard
+Publication date: 2026-09-15+02:00
+Notice title [DEU]: Deutschland – Einbau von Trennwänden – Trockenbauarbeiten Haus 7
+Notice title [ENG]: Germany – Installation of partitioning – Trockenbauarbeiten Haus 7
+Procedure title [DEU]: Trockenbauarbeiten Haus 7
+Buyer [DEU]: Handwerkskammer Dortmund
+Winner [DEU]: Peters Elementebau GmbH
+CPV: 45421141, 45421146
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Total value: 48516.4 EUR
+Result value: 48516.4 EUR
+Procedure identifier: 4998d3ad-3ddf-4349-b33a-a08fa91129fe
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk.
+Lot title [DEU]: Trockenbauarbeiten Haus 7
+
+Lot description [DEU]:
+210 m² Gipskartonwand 15 cm 27 m² Installationswand 31 m² Vorsatzschale 9 Stck Türen mit Zargen, versch. Größen 3 Stck Durchblickfenster, versch. Größen 29 m² Zementgeb. Decke außen 86 m² Rasterdecke 62,5/62,5 16 m² Rasterdecke 62,5/125 7 m² GK-Akustikdecke

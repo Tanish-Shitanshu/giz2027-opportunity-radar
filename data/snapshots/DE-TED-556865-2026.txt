@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 556865-2026
+Notice type: cn-standard
+Publication date: 2026-08-11+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Grundschule Wallenbaum Saarbrücken - Erweiterungsneubau - EMB
+Notice title [ENG]: Germany – Structural shell work – Grundschule Wallenbaum Saarbrücken - Erweiterungsneubau - EMB
+Procedure title [DEU]: Grundschule Wallenbaum Saarbrücken - Erweiterungsneubau - EMB
+Buyer [DEU]: Gebäudemanagementbetrieb der Landeshauptstadt Saarbrücken - GMS
+CPV: 45223220
+Place of performance (NUTS): DEC01
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-10+02:00
+Procedure identifier: 7905004e-1333-415e-a569-d11af0d2de35
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Mauer- und Betonarbeiten
+Lot title [DEU]: Grundschule Wallenbaum Saarbrücken - Erweiterungsneubau - EMB
+
+Lot description [DEU]:
+Der 3-geschossige, teilunterkellerte Neubau mit Räumen für die Nachmittags- betreuung sowie Verwaltung schließt mittels einem neuen Verbindungstrakts an das östliche Treppenhaus des Bestandsgebäudes an und wird u.a über diesen im späteren Betrieb erschlossen. Teilabbruch Mauerwerk Bestandsgebäude ca. 35 m3 Rückbau + Entsorgung von Asphaltflächen ca. 310m2 Abruch Betondecke und Betonunterzüge Kohlenkeller ca. 32m3 Abruch Mauerwerk Kohlenkeller ca. 57m3 Aushub Baugrube ca. 2.600m3 Ortbeton Bodenpl. UG , WU-Stahlbeton, C30/37 ca. 110m3 Ortbeton Bodenpl. EG Stahlbeton C30/37 ca. 325m3 Schalung Deckenplatte UG-OG2 ca. 3.800m2 Ortbeton Deckenplatte UG-OG2 ca. 1.000m3 Ortbeton Außenwand UG, WU-Stahlbeton, C30/37 ca. 100m2 Schalung Außenwand UG, Schalungstyp S2 ca. 615m2 Ortbeton Außen-+Innenwand EG-OG2, C 30/37 ca. 520m3 Schalung Außen-+Innenwand EG-OG2, Schalung S2 ca. 5.100m2 Stabstahl Fundamente, Bodenplatte, Decken, Wände ca. 270to

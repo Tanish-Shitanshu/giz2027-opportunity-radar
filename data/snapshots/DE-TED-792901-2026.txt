@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 792901-2026
+Notice type: cn-standard
+Publication date: 2026-11-16+01:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – Gerüst 70-00371-3850-303 - PR1335521-3850-B
+Notice title [ENG]: Germany – Scaffolding work – Gerüst 70-00371-3850-303 - PR1335521-3850-B
+Procedure title [DEU]: Gerüst 70-00371-3850-303 - PR1335521-3850-B
+Buyer [DEU]: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau
+CPV: 45262100, 45200000
+Place of performance (NUTS): DE223
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: b2406668-4afa-40a3-9f9d-4fbcb9a25351
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstbauarbeiten, Gerüstarbeiten
+Lot title [DEU]: Gerüst 70-00371-3850-303
+
+Lot description [DEU]:
+* Termine zur Durchführung der Hauptleistung auf der Baustelle: Leistungsbeginn 22.03.2027; Leistungsende 25.02.2028 * Einzeltermine: Ausführungsbeginn 12 WT nach Zugang der Aufforderung durch den AG (Werktage gem. gesetzl. Regelungen) §5 Abs. 2 VOB/B - Aufforderung voraussichtlich bis zum 08.03.2027. Arbeitsvorbereitung 12 Werktage, Leistungszeitraum Baustelle: 300 Werktage. Die hier genannten Termine zur Leistungserbringung dienen der Kalkulation. Es gilt die genannte Anzahl der Werktage zur Leistungserbringung. * Beschreibung der Beschaffung: 1. Fassadengerüst Fassadengerüst als Standgerüst, längsorientiert - Gerüstfläche ca. 2.190 m² - Aufbau in Abschnitten, rohbaubegleitend - Vorhaltezeit ca. 12 Monate - Gerüstbreite 90cm / teilweise 60 cm - Gerüstverbreiterungen 30cm, ca. 840 lfm - Dreiteiliger Seitenschutz innen, ca. 840 lfm 2. Gebäudebeschreibung: - Gebäudeabmessung: L/B ca. 40,0 x 16,0 m / Höhe ca. 13,50 m - Geschosse: EG- 3.OG ; Massivbau aus Stahlbeton - Flachdach

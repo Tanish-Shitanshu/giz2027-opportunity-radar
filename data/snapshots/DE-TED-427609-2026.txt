@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 427609-2026
+Notice type: cn-standard
+Publication date: 2026-06-22+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung und Sanierung Realschule Plus Kell am See
+Notice title [ENG]: Germany – Construction work – Erweiterung und Sanierung Realschule Plus Kell am See
+Procedure title [DEU]: Erweiterung und Sanierung Realschule Plus Kell am See
+Buyer [DEU]: Kreisverwaltung Trier-Saarburg
+CPV: 45000000, 45214220, 45223220, 45262311
+Place of performance (NUTS): DEB25
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-27+02:00
+Procedure identifier: fd378dd7-17a1-4bde-85a8-ef4a3ebc492d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten Erd-, Kanal-, Mauer- und Betonarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Bauweise Stahlbeton-Massivbauweise: ca. 30 % Stahlbeton-Halbfertigteile, ca. 70 % Ortbetonbauweise, ca. 395 Tonnen Bewehrungsstahl ca. 6.985 m3 Bodenaushub ca. 655 m Entwässerungsleitungen ca. 1.330 m2 Sauberkeitsschicht ca. 4.360 m2 Deckenschalung ca. 760 m3 Ortbeton-Innen- und Außenwände u.-stützen

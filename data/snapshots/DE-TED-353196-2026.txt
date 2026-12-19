@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 353196-2026
+Notice type: can-standard
+Publication date: 2026-05-22+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – Ersatzneubau der Mühlendammbrücke - Berlin Mitte, Neubau TBW 1, TBW 2 und Rückbau TBW 2
+Notice title [ENG]: Germany – Construction work for bridges – Ersatzneubau der Mühlendammbrücke - Berlin Mitte, Neubau TBW 1, TBW 2 und Rückbau TBW 2
+Procedure title [DEU]: Ersatzneubau der Mühlendammbrücke - Berlin Mitte, Neubau TBW 1, TBW 2 und Rückbau TBW 2
+Buyer [DEU]: Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt
+Winner [DEU]: Budimex Bau GmbH
+Winner [DEU]: Budimex SA
+Winner [DEU]: Mostostal Krakow SA
+CPV: 45221100
+Place of performance (NUTS): DE300
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 1 EUR
+Result value: 1 EUR
+Procedure identifier: c7d830d9-5a11-4e17-9d76-4295cf69d5fb
+Official language: DEU
+
+Procedure description [DEU]:
+Der Mühlendamm in Berlin ist eine der Hauptverkehrsstraßen im Ortsteil Mitte und Teil der Bundesstraße 1. Die Mühlendammbrücke, verbindet den südlichen Teil der Spreeinsel (Fischerinsel) mit dem Molkenmarkt auf dem nordöstlichen Spreeufer und ist mit ca. 73.000 KFZ/24 h werktags stark frequentiert. Die Brücke verfügt über zwei getrennte Überbauten. Die hier vorliegende Ausschreibung beinhaltet den Ersatzneubau der Teilbauwerke 1 und 2 der Mühlendammbrücke sowie den Rückbau Teilbauwerk 2 sowie von Teilen der Unterbauten Teilbauwerk 1. Maßgebliche Leistungen: Technische Bearbeitung Neubaumontage, Werkstattplanung Neubau, Technische Bearbeitung Rückbau, Traggerüst herstellen, 2.000,00 m³ Beton abbrechen Spannbeton Überbau, 200,00 m³ Beton abbrechen Kappe, 160,00 m³ Beton abbrechen Pfeiler, 1.800,00 m² Asphaltbefestigung aufnehmen 5 cm, 2.400,00 m² Abdichtung aufnehmen, 5.000 m³ Bewehrten Beton herstellen, 1.000 t Betonstahl einbauen, 1.400 t Stahlkonstruktion herstellen.
+Lot title [DEU]: Ersatzneubau der Mühlendammbrücke - Berlin Mitte, Neubau TBW 1, TBW 2 und Rückbau TBW 2
+
+Lot description [DEU]:
+Der Mühlendamm in Berlin ist eine der Hauptverkehrsstraßen im Ortsteil Mitte und Teil der Bundesstraße 1. Die Mühlendammbrücke, verbindet den südlichen Teil der Spreeinsel (Fischerinsel) mit dem Molkenmarkt auf dem nordöstlichen Spreeufer und ist mit ca. 73.000 KFZ/24 h werktags stark frequentiert. Die Brücke verfügt über zwei getrennte Überbauten. Die hier vorliegende Ausschreibung beinhaltet den Ersatzneubau der Teilbauwerke 1 und 2 der Mühlendammbrücke sowie den Rückbau Teilbauwerk 2 sowie von Teilen der Unterbauten Teilbauwerk 1. Maßgebliche Leistungen: Technische Bearbeitung Neubaumontage, Werkstattplanung Neubau, Technische Bearbeitung Rückbau, Traggerüst herstellen, 2.000,00 m³ Beton abbrechen Spannbeton Überbau, 200,00 m³ Beton abbrechen Kappe, 160,00 m³ Beton abbrechen Pfeiler, 1.800,00 m² Asphaltbefestigung aufnehmen 5 cm, 2.400,00 m² Abdichtung aufnehmen, 5.000 m³ Bewehrten Beton herstellen, 1.000 t Betonstahl einbauen, 1.400 t Stahlkonstruktion herstellen.

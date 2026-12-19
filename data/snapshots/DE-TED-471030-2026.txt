@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 471030-2026
+Notice type: can-standard
+Publication date: 2026-07-08+02:00
+Notice title [DEU]: Deutschland – Betonreparaturarbeiten – Kläranlage Heepen Faulbehälter II+III - Betonsanierung
+Notice title [ENG]: Germany – Concrete repair work – Kläranlage Heepen Faulbehälter II+III - Betonsanierung
+Procedure title [DEU]: Kläranlage Heepen Faulbehälter II+III - Betonsanierung
+Buyer [DEU]: Stadt Bielefeld - Amt für Zentrale Leistungen
+Winner [DEU]: REAKU Spezialbau GmbH
+CPV: 45262330, 45442120
+Place of performance (NUTS): DEA41
+Procedure type: open
+Contract nature: works
+Total value: 138112.22 EUR
+Result value: 138112.22 EUR
+Procedure identifier: 328fcc36-cbcd-44f5-ae59-b9825d7a6708
+Official language: DEU
+
+Procedure description [DEU]:
+Der hier ausgeschriebene Leistungsumfang umfasst die Sanierung der Stahlbeton - Innen- und Außenwandflächen, sowie die Betonringe der Faulbehälter II und III auf der Kläranlage Bielefeld Heepen.
+Lot title [DEU]: Kläranlage Heepen Faulbehälter II+III - Betonsanierung
+
+Lot description [DEU]:
+Bei den beiden Faulbehältern handelt es sich um Spannbetonbauwerke in runder / eiförmiger Bauausführung, mit einem Fassungsvolumen von jeweils ca. 3.200 m3. Die Trichterspitze liegt jeweils ca. 9,00 m unter OK Gelände, die Wandkrone des im Faulbehälterkopf angeordneten Gasdoms befindet sich etwa 14,5 m über Geländeoberkante. Leistungsumfang: - Untergrundvorbehandlung der Stahlbeton - Wand- und Deckenflächen Abtrag bis auf gesunden Kernbeton, einschl. restloser Beseitigung der Altbeschichtung - vollflächige Überprüfung der Oberflächen, mit Freistemmen vorh. Fehlstellen - Reprofilierung der Fehlstellen - kraftschlüssige Verpressung evtl. vorgefundener Risse - Feinspachtelung der vorbehandelten Stahlbetonoberflächen - Applikation einer Epoxidharzbeschichtung - stellenweise Betonsanierung an der Außenseite der FB - Betonsanierung der Betonringe am Kopf der Faulbehälter

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00417646
+Notice type: Contract Award
+Notice date: 23-Dec-2025
+Country: India
+Project: P510002 - Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Bid reference: IN-PWRD, ASSAM-493463-CW-RFB
+Bid description: Upgradation and 4-year maintenance of Corridor-2:(Thongikro – Bonkhai – Kolaidisa – Khejurbond – Dehangi – New Sangbar – Umrongso – Khandong Section in Dima Hasao District): from Km 15+860 (near Girijanapur) to Km 30+700 (Semkhor) under the ADRHARDP,Pkg.5
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P510002-Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-PWRD, ASSAM-493463-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation and 4-year maintenance of Corridor-2 :from Km 15+860 (near Girijanapur) to Km 30+700 (Semkhor), (Total Length: 14.84 km),Pacakge No. CE/EAP/ADRHARDP/Corr-2/Pkg. 5
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/11/26
+Duration of Contract
+30 Month(s)
+Awarded Bidder(s):
+M/S ANUSHA PROJECTS PRIVATE LIMITED (505946)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 923513020.90
+Signed Contract price
+INR 941157523.90
+[REDACTED]

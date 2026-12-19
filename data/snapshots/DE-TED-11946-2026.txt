@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 11946-2026
+Notice type: can-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Installation von Zäunen, Geländern und Sicherheitseinrichtungen – A.0435.190543 THM C10 Energ. Fassadensanierung Schlosserarbeiten
+Notice title [ENG]: Germany – Fencing, railing and safety equipment installation work – A.0435.190543 THM C10 Energ. Fassadensanierung Schlosserarbeiten
+Procedure title [DEU]: A.0435.190543 THM C10 Energ. Fassadensanierung Schlosserarbeiten
+Buyer [DEU]: Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe
+Winner [DEU]: RB IMPRA GmbH
+CPV: 45340000, 45262400
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Total value: 181477.3 EUR
+Result value: 181477.3 EUR
+Procedure identifier: 7b6e142a-05d4-4c53-b3ea-d8866821885b
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbauarbeiten (DIN 18 335);
+Lot title [DEU]: A.0435.190543 THM C10 Energ. Fassadensanierung Schlosserarbeiten
+
+Lot description [DEU]:
+Das zu sanierende Gebäude C10 der THM in Giessen befindet sich in der Ringallee 5. Die Umbaumaßnahmen erfolgen teilweise im Laufenden Betrieb bzw. unter Nutzung des Gebäudes. Schlosserarbeiten - Bereich Einhausung Befahranlage Eine neue Stahl-Einhausung dient dem Zweck des Witterungsschutzes der vorhandenen Fassadenbefahranlage. - Bereich Lüftungsbauwerke Nordseite Fortluftbauteile, Unterkonstruktionen mit Rahmen aus Quadradrohren, bekleidet mit verzinktem Stahlblech, befestigt an Außenwand bzw. Schacht aus Stahlbeton, inkl. Lüftungsgitter. - Bereich Erweiterung Stahltreppenhaus Aufstockung Treppenhaus und zusätzliche Unterkonstruktion für Dachentwässerung und vertikal montierte Photovoltaikelemente. - Bereich Geländer Stahlgeländer an Treppenwangen Haupteingang Südseite Achse 14-17, Erdgeschoss, Staffelgeschoss und Dachgeschoss. - Bereich Vordächer - Werkplanung - Dokumentation

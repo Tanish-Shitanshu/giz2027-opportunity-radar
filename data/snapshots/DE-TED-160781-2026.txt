@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 160781-2026
+Notice type: cn-standard
+Publication date: 2026-03-09+01:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten und Spezialbauarbeiten – Neubau Sporthalle Melle / Dachdecker- und Trapezblecharbeiten
+Notice title [ENG]: Germany – Roof works and other special trade construction works – Neubau Sporthalle Melle / Dachdecker- und Trapezblecharbeiten
+Procedure title [DEU]: Neubau Sporthalle Melle / Dachdecker- und Trapezblecharbeiten
+Buyer [DEU]: Landkreis Osnabrück - Abt. 13.3 Zentrale Vergabestelle
+CPV: 45260000
+Place of performance (NUTS): DE94E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-10+02:00
+Procedure identifier: 929e81c6-bbc5-49cd-8d38-e3d0d050dc6f
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Sporthalle Melle / Dachdecker- und Trapezblecharbeiten
+Lot title [DEU]: Neubau Sporthalle Melle / Dachdecker- und Trapezblecharbeiten
+
+Lot description [DEU]:
+Der Landkreis Osnabrück beabsichtigt den Neubau einer 3-Feld-Sporthalle mit Tribüne für bis zu 199 Personen in Melle inklusive zusätzlichem Kursraum und großzügigem Foyer. Bei der Sporthalle Melle handelt es sich um ein Gebäude mit entsprechend teilbarer 3-Feld-Halle mit einer Hallenfläche von rd. 27 x 46 m und vorgesetztem 1- bzw. 2-geschossigem Baukörper. Das Gebäude ist nicht unterkellert. Im Erdgeschoss befinden sich die Hallenebene, die dazugehörigen Umkleide- und Geräteräume sowie das offene Eingangsfoyer, Kursräume und weitere Nebenflächen. Im Obergeschoss sind im Wesentlichen weitere Foyerflächen, Tribüne, Nebenräume und die Technikzentrale untergebracht. Das gesamte Gebäude wird massiv als Stahlbeton- bzw. Stahlbetonskelettbau errichtet, in Kombination aus Ortbeton und Fertigteilen, diese sind zum Teil als Sandwichelement im erdgeschossigen Bereich ausgeführt. Die äußere Fassadengestaltung gliedert sich dadurch in einen massiven geschlossenen Sockel mit Sichtbetonfertigteilen und einer oberen Fassade, welche als vorgehängte Fassade konstruiert ist, bestehend aus verschiedenfarbigen, vertikal angeordneten Keramikelementen. Das Dach der Sporthalle besteht aus einer Spannbetonbinderkonstruktion und einer Tragschale aus Trapezblech. Das Dach wird als extensives Gründach mit PV- Anlagen ausgeführt. Die Binder haben eine Richtlänge von rd. 37m und liegen auf entsprechenden Stahlbetonstützen auf. Die Dachflächen der vorgesetzten Baukörper werden massiv in Stahlbeton ausgeführt, ebenfalls mit einem extensiven Gründach, jedoch ohne PV-Module. Die Gründung des gesamten Gebäudes erfolgt mittels Bohrpfählen (Vollverdrängungspfähle aus Beton zur Baugrundverbesserung) und Pfahlkopfbalken. Die Stahlbetonsohlplatte wird in WU-Konstruktion als freitragende Platte ausgeführt. Der Unterbau wird mit Schottertragschicht, Sauberkeitsschicht und Perimeterdämmung gebildet. Das Gebäude liegt in einem Hochwasserschutzgebiet. Entsprechende Genehmigungen hierzu liegen bereits vor. Maßnahmen zum Hochwasserschutz werden im Wesentlichen mittels angepasster Freianlagenplanung getroffen. Gegenstand dieses Vergabeverfahrens sind die für das Bauvorhaben erforderlichen Dachdecker- und Trapezblecharbeiten. Der Ausführungszeitraum der zu vergebenden Bauleistung ist - bei Beginn dieses Vergabeverfahrens - von Ende Juni 2026 - November 2026 vorgesehen.

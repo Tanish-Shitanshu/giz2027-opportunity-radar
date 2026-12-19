@@ -1,0 +1,78 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 462475-2026
+Notice type: cn-standard
+Publication date: 2026-07-06+02:00
+Notice title [DEU]: Deutschland – Gleichrichter – Neubau Gleichrichterunterwerk im Glückstein-Quartier (M016)
+Notice title [ENG]: Germany – Rectifiers – Neubau Gleichrichterunterwerk im Glückstein-Quartier (M016)
+Procedure title [DEU]: Neubau Gleichrichterunterwerk im Glückstein-Quartier (M016)
+Buyer [DEU]: Rhein-Neckar-Verkehr GmbH
+CPV: 31153000, 45315300, 44211000, 31170000, 51112000, 31200000, 31210000, 31682000, 31100000, 31174000, 31151000, 31230000, 31682300, 31158100, 31400000, 31440000, 45311000, 45311200, 45314300, 45314310, 45315700, 45317000, 45317300, 51112200, 31162000, 45311100, 45316000, 45316200
+Place of performance (NUTS): DE126
+Procedure type: open
+Contract nature: supplies
+Tender deadline: 2026-08-04+02:00
+Procedure identifier: 04c17e6c-2947-4f53-94a4-99527410abec
+Official language: DEU
+
+Procedure description [DEU]:
+Vergabegegenstand ist die Herstellung und Lieferung von einzelnen Komponenten für den Neubau eines Gleichrichterunterwerks. Der Auftrag wurde in mehrere Lose unterteilt: Los 1 – Beton Fertiggebäude Herstellung und Lieferung eines Gleichrichterunterwerks als monolithisches Betonfertiggebäude aus Stahlbeton in typgeprüfter Ausführung nach DIN EN 62271-202. Los 2 – Mittelspannungsanlage Herstellung und Lieferung einer 7-feldrige 20-kV-metall-gekapseltegasisoliert Mittelspannungsschaltanlage. Los 3 – Transformatoren Herstellung und Lieferung eines 2.500-kVA Drehstrom-Gießharz-Transformator Yy0 für die Versorgung von einem 6 pulsigen Silizium-Gleichrichter, Nennspannung bis 1000 V, Nennstrom 3000 A Belastungsklasse VI nach DIN 41756, sowie ein 100 kVA Drehstrom-Gießharz-Transformator Yzn 5 im Schutzgehäuse IP23. Los 4 – Gleichrichter Herstellung und Lieferung eines in 6-pulsiger Silizium-Gleichrichter für Nennspannung 750 VDC, Nennstrom 3.000A Belastungsklasse VI nach VDE 0558 Teil 11. Los 5 – Gleichstromanlage Herstellung und Lieferung einer 3-feldrige Gleichstromanlage bestehend aus einem Kombifeld Plusverteilung / Gleichrichterbedienfeld mit 2 Streckenabgangsfeld. Los 6 – NSHV Herstellung und Lieferung einer Niederspannungshauptverteilung mit einem 400VAC und 60VDC Teil. Los 7 – Batterieanlage Lieferung einer Batterie mit Ladegleichrichter. Los 8 – Montagearbeiten Durchführung von Montagearbeiten am Gleichrichterunterwerk. Los 9 – Fernwirk-Steuerschrank FW-Anbindung GUW Landteilstraße Herstellung und Lieferung eines Fernwirksteuerschrank für FW-Anbindung GUW Landteilstraße. Los 10 – Montage Fernwirk-Steuerschrank FW-Anbindung GUW Landteilstraße Durchführung der Montage des Fernwirk-Steuerschrank für FW-Anbindung GUW Landteilstraße. Los 11 – Engineering FW-Anbindung GUW Landteilstraße Engineering für FW-Anbindung GUW Landteilstraße. Los 12 – Standardmontageplatte V2 GUW Landteilstraße Herstellung und Lieferung von Standardmontageplatte V2 für FW-Anbindung GUW Landteilstraße. Los 13 – Steuerplatte für Batterieüberwachung GUW Herstellung und Lieferung von Steuerplatte für die Batterieüberwachung für GUW Landteilstraße. Los 14 – Lieferung Messeingangskarten für SAE-FW-50 / Optional Fernwirksystem SAE-FW-50-4 Lieferung von analogen Messeingangskarten für SAE-FW-50 sowie optional modulares Fernwirksystem SAE-FW-50-4. Los 15 – Integration der Steuerplatte Batterieüberwachung im ISL/OPAL GUW Landteilstraße Integration der Steuerplatte zur Batterieüberwachung im ISL/OPLAL.
+Lot title [DEU]: Beton-Fertiggebäude
+Lot title [DEU]: Mittelspannungsanlage
+Lot title [DEU]: Transformatoren
+Lot title [DEU]: Gleichrichter
+Lot title [DEU]: Gleichstromanlage
+Lot title [DEU]: Niederspannungshauptverteilung
+Lot title [DEU]: Batterieanlage mit Ladegleichrichter
+Lot title [DEU]: Montagearbeiten Neubau
+Lot title [DEU]: Fernwirk-Steuerschrank FW-Anbindung GUW
+Lot title [DEU]: Montage Fernwirk-Steuerschrank FW-Anbindung GUW
+Lot title [DEU]: Engineering FW-Anbindung GUW
+Lot title [DEU]: Standardmontageplatte V2 GUW
+Lot title [DEU]: Steuerplatte für Batterieüberwachung GUW
+Lot title [DEU]: Lieferung Messeingangskarten
+Lot title [DEU]: Integration der Steuerplatte Batterieüberwachung im ISL/OPAL
+
+Lot description [DEU]:
+Herstellung und Lieferung eines Gleichrichterunterwerks als monolithisches Betonfertiggebäude aus Stahlbeton in typgeprüfter Ausführung nach DIN EN 62271-202. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Lieferung eines 2.500-kVA Drehstrom-Gießharz-Transformator Yy0 für die Versorgung von einem 6 pulsigen Silizium-Gleichrichter, Nennspannung bis 1000 V, Nennstrom 3000 A Belastungsklasse VI nach DIN 41756, sowie ein 100 kVA Drehstrom-Gießharz-Transformator Yzn 5 im Schutzgehäuse IP23. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Transformatoren Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Lieferung eines in 6-pulsiger Silizium-Gleichrichter für Nennspannung 750 VDC, Nennstrom 3.000A Belastungsklasse VI nach VDE 0558 Teil 11. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Herstellung und Lieferung einer 3-feldrige Gleichstromanlage bestehend aus einem Kombifeld Plusverteilung / Gleichrichterbedienfeld mit 2 Streckenabgangsfeld. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Lieferung einer Niederspannungshauptverteilung mit einem 400VAC und 60VDC Teil. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Lieferung einer Batterie mit Ladegleichrichter. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Durchführung von Montagearbeiten am Gleichrichterunterwerk. Die GAEB-Datei mit allen Inhalten kann unter "Anlagen" heruntergeladen werden.
+
+Lot description [DEU]:
+Lieferung eines Fernwirksteuerschrank für FW-Anbindung GUW Landteilstraße.
+
+Lot description [DEU]:
+Durchführung der Montage des Fernwirk-Steuerschrank für FW-Anbindung GUW Landteilstraße.
+
+Lot description [DEU]:
+Engineering für FW-Anbindung GUW Landteilstraße.
+
+Lot description [DEU]:
+Herstellung und Lieferung von Standardmontageplatte V2 für FW-Anbindung GUW Landteilstraße.
+
+Lot description [DEU]:
+Lieferung Teile für Steuerplatte für die Batterieüberwachung, Aufbau der Steuerplatte f. d. Batterieüberwachung, Verkabelung der Steuerplatte für die Batterieüberwachung
+
+Lot description [DEU]:
+Lieferung von analogen Messeingangskarten für SAE-FW-50 sowie optional modulares Fernwirksystem SAE-FW-50-4.
+
+Lot description [DEU]:
+Integration der Steuerplatte zur Batterieüberwachung im ISL/OPLAL. Parametrierung und Programmierung, Inbetriebnahme, Anbindung ins Leitsystem

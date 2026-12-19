@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 509755-2026
+Notice type: cn-standard
+Publication date: 2026-07-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Geb.3403 Grundinstandsetzung und Nachnutzung f. Bauing. (1.BA) VE305 Rohbauarbeiten innen
+Notice title [ENG]: Germany – Structural shell work – Geb.3403 Grundinstandsetzung und Nachnutzung f. Bauing. (1.BA) VE305 Rohbauarbeiten innen
+Procedure title [DEU]: Geb.3403 Grundinstandsetzung und Nachnutzung f. Bauing. (1.BA) VE305 Rohbauarbeiten innen
+Buyer [DEU]: Gottfried Wilhelm Leibniz Universität Hannover Stiftung Öffentlichen Rechts
+CPV: 45223220, 45112100, 45223210, 45262520
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: 244501c6-9057-493a-b5ae-0e24b45ff687
+Official language: DEU
+
+Procedure description [DEU]:
+Das Leistungsverzeichnis beinhaltet Rohbauarbeiten; Erd-, Mauer-, Beton-, Stahlbeton-, Stahl-, und Rückbauarbeiten, die im Zuge einer Sanierung des sog. Gebäudes 3403 der Leibniz Universität Hannover am Standort Appelstraße 11 / 11a benötigt werden. Die Maßnahme umfasst eine Grundinstandsetzung. Durch die Notwendigkeit, die gesamte Haustechnik zu erneuern, die Räumlichkeiten an die neue Nutzung anzupassen sowie die laut Brandschutzkonzept notwendigen Ertüchtigungsmaßnahmen umzusetzen, erfolgt eine komplette Sanierung des Gebäudes.
+Lot title [DEU]: Geb.3403 Grundinstandsetzung und Nachnutzung f. Bauing. (1.BA) VE305 Rohbauarbeiten innen
+
+Lot description [DEU]:
+Rohbauarbeiten innen gemäß beigefügtem Leistungsverzeichnis u.a. Rohbauarbeiten im Bestand, Aufzugsschacht, Stundenlohnarbeiten.

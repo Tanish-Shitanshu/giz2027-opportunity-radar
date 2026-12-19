@@ -1,0 +1,28 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 548737-2026
+Notice type: can-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – René-Schickele-Schule, Sanierung und Erweiterung Grundschule
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – René-Schickele-Schule, Sanierung und Erweiterung Grundschule
+Procedure title [DEU]: René-Schickele-Schule, Sanierung und Erweiterung Grundschule
+Buyer [DEU]: Gemeinde Badenweiler, Bauamt
+Winner [DEU]: Joos Umwelttechnik GmbH
+CPV: 45200000, 45221250, 45223220, 45262600, 45112000, 45262310, 45110000, 45210000, 45262210
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Total value: 231577.9 EUR
+Result value: 231577.9 EUR
+Procedure identifier: aca843f5-9ec2-4987-a319-80ae0bdfb7cc
+Official language: DEU
+
+Procedure description [DEU]:
+Los 1 umfasst Spezialtiefbauarbeiten zur Sicherung und Stabilisierung des Bestands sowie des angrenzenden Geländes. Hierzu gehören die Herstellung einer Unterfangung 90m³ inkl. erforderlicher Erdarbeiten, Abbruch eines Magerbetonfundaments von 54 m³ und eine Hangvernagelung mit Spritzbeton von 25 m². Los 2 umfasst die Tiefbauarbeiten inkl. Baugrubenaushub, Leitungsgräben, Rohrleitungen und Ringerder. Darüber hinaus umfassen die Arbeiten den Neubau Mensa und Aufzugsanbau in Stahlbeton sowie kleinere Abbruch- und Mauerarbeiten im Bestand.
+Lot title [DEU]: Spezialtiefbauarbeiten
+Lot title [DEU]: Rohbau- und Tiefbauarbeiten
+
+Lot description [DEU]:
+Los 1 umfasst Spezialtiefbauarbeiten zur Sicherung und Stabilisierung des Bestands sowie des angrenzenden Geländes. Hierzu gehören die Herstellung einer Unterfangung 90m³ inkl. erforderlicher Erdarbeiten, Abbruch eines Magerbetonfundaments von 54 m³ und eine Hangvernagelung mit Spritzbeton von 25 m².
+
+Lot description [DEU]:
+Los 2 umfasst die Tiefbauarbeiten inkl. Baugrubenaushub, Leitungsgräben, Rohrleitungen und Ringerder. Darüber hinaus umfassen die Arbeiten den Neubau Mensa und Aufzugsanbau in Stahlbeton sowie kleinere Abbruch- und Mauerarbeiten im Bestand.

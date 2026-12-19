@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 39886-2026
+Notice type: can-standard
+Publication date: 2026-01-20+01:00
+Notice title [DEU]: Deutschland – Bau von Tankstellen – Neubau Rostascheaufbereitung - Los 5 - Tankplatz
+Notice title [ENG]: Germany – Petrol/gas stations construction work – Neubau Rostascheaufbereitung - Los 5 - Tankplatz
+Procedure title [DEU]: Neubau Rostascheaufbereitung - Los 5 - Tankplatz
+Buyer [DEU]: AVG Abfallentsorgungs- und Verwertungsgesellschaft Köln mbH
+Winner [DEU]: Heinz Schnorpfeil Bau GmbH
+CPV: 45223720
+Place of performance (NUTS): DEA27
+Procedure type: open
+Contract nature: works
+Procedure identifier: be9eb3d7-5ba5-4090-bbfe-09731b58d82c
+Official language: DEU
+
+Procedure description [DEU]:
+Die AVG Köln plant die Errichtung einer neuen Behandlungsanlage für Rostaschen. Die Rostascheaufbereitungsanlage wird auf der Deponie Vereinigte Ville in Erftstadt neben der derzeitigen Betriebsfläche der bestehenden Rostascheaufbereitungsanlage errichtet.
+Lot title [DEU]: Neubau Rostascheaufbereitung - Los 5 - Tankplatz
+
+Lot description [DEU]:
+Die vorliegende Ausschreibung betrifft die Errichtung eines betriebsfertigen Tankplatzes, d. h. die Erdbauarbeiten, Herstellung einer Abfüllfläche aus Stahlbeton, Errichtung und Montage einer Überdachung mit Blitzschutz und Lieferung, Montage und Inbetriebnahme einer Zapfanlage inkl. Diesel- und Harnstofftank. Hinsichtlich der Einzelheiten der ausschreibungsgegenständlichen Leistungserbringung, insbesondere auch betreffend den Rahmenterminplan, den Genehmigungsstand, die Schnittstellen der auf die acht Ausschreibungen verteilten Leistungen, die Planungsgrundlagen und die Anforderungen, wird auf die Leistungsbeschreibung nebst deren Anhänge 1.1 bis 1.3 Bezug genommen. Ferner wird auf die Vertragsbedingungen verwiesen.

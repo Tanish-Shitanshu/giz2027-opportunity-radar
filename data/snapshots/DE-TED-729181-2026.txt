@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 729181-2026
+Notice type: pin-only
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Generalunternehmerleistung zum Errichten der zum Betrieb der Liegenschaften notwendigen Zubauten von Gebäuden unterschiedlicher Art und Nutzung sowie deren verkehrlicher und infrastruktureller Erschliessung und Anbindung an bestehende Einrichtungen der Liegenschaften.
+Notice title [ENG]: Germany – Construction work – Generalunternehmerleistung zum Errichten der zum Betrieb der Liegenschaften notwendigen Zubauten von Gebäuden unterschiedlicher Art und Nutzung sowie deren verkehrlicher und infrastruktureller Erschliessung und Anbindung an bestehende Einrichtungen der Liegenschaften.
+Procedure title [DEU]: Generalunternehmerleistung zum Errichten der zum Betrieb der Liegenschaften notwendigen Zubauten von Gebäuden unterschiedlicher Art und Nutzung sowie deren verkehrlicher und infrastruktureller Erschliessung und Anbindung an bestehende Einrichtungen der Liegenschaften.
+Buyer [DEU]: Staatliches Hochbauamt Schwäbisch Hall
+CPV: 45000000, 45200000
+Place of performance (NUTS): DE127
+Contract nature: works
+Total value: 500000000 EUR
+Estimated value: 500000000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Für die im Betrieb befindliche Liegenschaft der Bundeswehr in Altheim und Wermutshausen sollen die erforderlichen Bau -und Lieferleistungen an einen Generalunternehmer vergeben werden. Diese bestehen im Wesentlichen im Errichten der zum Betrieb der Liegenschaften notwendigen Zubauten von Gebäuden unterschiedlicher Art und Nutzung sowie deren verkehrlicher und infrastruktureller Erschliessung und Anbindung an bestehende Einrichtungen der Liegenschaften. Massenauszug der Hauptleistung: Erdarbeiten ca. 1 Million m³ Entwässerungskanalarbeiten ca. 20 km Betonarbeiten: ca. 130.000 m³ Strassen, Wege, Plätze ca. 150.000 m²

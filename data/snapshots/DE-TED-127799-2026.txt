@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 127799-2026
+Notice type: can-standard
+Publication date: 2026-02-24+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterter Rohbau
+Notice title [ENG]: Germany – Structural shell work – Erweiterter Rohbau
+Procedure title [DEU]: Erweiterter Rohbau
+Buyer [DEU]: DBFZ - Deutsches Biomasseforschungszentrum gGmbH
+Winner [DEU]: Hundhausen-Bau GmbH Eisenach NL Weida
+CPV: 45223220, 45112000, 45223210, 45261210, 45443000
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Procedure identifier: 19d669f5-c42b-4a79-b948-d0a8ac64b36f
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterter Rohbau
+Lot title [DEU]: Erweiterter Rohbau
+
+Lot description [DEU]:
+Die DBFZ Deutsches Biomassenforschungszentrum gemeinnützige GmbH beabsichtigt eine Neubauhalle zur Errichtung und den Betrieb einer Versuchs- und Forschungsanlage zur Herstellung von synthetischen Biogas auf der Erweiterungsfläche des Betriebsgeländes, in der Torgauer Str. 116, 04347 Leipzig zu errichten. Die Vergabe "Erweiterte Rohbau" umfasst den folgenden Umfang: Gerüstarbeiten Standgerüst, AH ab 3,50 m, ca. 100 m² Erdarbeiten Abbruch und Abfallentsorgung von Bau- und Abbruchabfälle Bodenaushub, ca. 650 m³ / 564 t Baugrube herstellen, ca. 3.297 m³ Tragfähige Boden liefern einbauen, ca. 2.460 m³ Verlegung Grundrohrleitungen, ca. 140 m Rohbauarbeiten Fundamenterdung, ca. 930 m Fundament Halle und Außenfundamente herstellen, ca. 2.000 m³ Bodenabläufe herstellen, ca. 9 Stk. Bodenplattenversprünge Halle Produktionsbereich herstellen, ca. 57 m³ Perimeterdämmung, ca. 884 m² Ortbeton Deckenplatten herstellen, ca. 40 m³ Mauerwerksarbeiten Innenwand, ca. 155 m² Stahlbauarbeiten Stahlkonstruktion Hallenrahmen, ca. 89 t Stahlkonstruktion Vordach, ca. 7 t Trapezblech als Vordacheindeckung, ca. 344 m² Stahl- und Metallbau Außentreppe Metallbau Innentreppe Schwerlastgitterroste Rinnensystem Bodenplatte, ca. 65 m² Gitterrost begehbar, ca. 80 m² Gittertrennwandsystem Innen, ca. 100 m² Dacharbeiten Trapezblech als Dach, ca. 1.020,00 m² Trapezblech, Dachausschnitt herstellen, ca. 6 Stk. Dampfsperrbahn selbstklebend, ca. 1.020,00 m² Wärmedämmschicht Flachdach PS-Hartschaum, ca. 1.020,00 m² Drän- und Wasserspeicherelement, ca. 1.020,00 m² Extensivsubstrat für Schrägdach, ca. 883 m² Lichtband, ca. 6 Stk. Motoröffner für LB-Klappe Blitzschutzanlage Fassadenarbeiten Sandwichpaneele, ca. 1934 m² inkl. Fensterelemente und Außentüren Sektionaltore, ca. 2 Stk.

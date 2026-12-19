@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 148771-2026
+Notice type: can-standard
+Publication date: 2026-03-04+01:00
+Notice title [DEU]: Deutschland – Bau von weiterführenden Schulen – Erd-, Rohbau- und Stahlbetonarbeiten
+Notice title [ENG]: Germany – Secondary school construction work – Erd-, Rohbau- und Stahlbetonarbeiten
+Procedure title [DEU]: Erd-, Rohbau- und Stahlbetonarbeiten
+Buyer [DEU]: Stadt Filderstadt Hochbauamt
+Winner [DEU]: Gottlob Brodbeck GmbH & Co. KG
+CPV: 45214220
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Procedure identifier: 38c74934-305c-4bd5-b1a2-76fb38b2b9fe
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Rohbau- und Stahlbetonarbeiten
+Lot title [DEU]: Erd-, Rohbau- und Stahlbetonarbeiten
+
+Lot description [DEU]:
+Art und Umfang der Leistungen: Erd-, Rohbau- und Stahlbetonarbeiten Baugrubenaushub 3.800m³ davon Fels 0 m³ Sohlfilter 4/45 1.370 m² Brunnen-/Plombengründung 470 m³ Ortbeton als RC-Beton C25/30 (Wand und Decke) 1.685 m³ davon WU-Beton 5 m³ Wandschalung 4.500 m² davon Sichtbeton in unterschiedl. Qualitäten 2.845 m² Deckenschalung 2.100 m² Betonstabstahl B 500 B 244 t FBV-Verbundabdichtung 20 m²

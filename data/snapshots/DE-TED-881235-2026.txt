@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881235-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Wartung von Straßenbeleuchtungen – Betrieb der öffentlichen Beleuchtung der Stadt Gladbeck für die Jahre 2027 bis 2041
+Notice title [ENG]: Germany – Street-lighting maintenance services – Betrieb der öffentlichen Beleuchtung der Stadt Gladbeck für die Jahre 2027 bis 2041
+Procedure title [DEU]: Betrieb der öffentlichen Beleuchtung der Stadt Gladbeck für die Jahre 2027 bis 2041
+Buyer [DEU]: Stadt Gladbeck ZVST
+Winner [DEU]: SPIE SAG GmbH - Niederlassung Essen
+CPV: 50232100, 34928500, 34928510, 34993000, 45316110
+Place of performance (NUTS): DEA36
+Procedure type: neg-w-call
+Contract nature: services
+Procedure identifier: e967df55-0810-4bdc-898b-c986cafe2b9d
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand dieser Ausschreibung ist der Betrieb der öffentlichen Beleuchtung in der Stadt Gladbeck. Die Stadt Gladbeck beabsichtigt, den auslaufenden Beleuchtungsvertrag über den Betrieb der öffentlichen Beleuchtung ab dem 01.01.2027 bis zum 31.12.2041 neu zu vergeben. Der Betreiber der öffentlichen Beleuchtung ist insbesondere für die technische Betriebsführung, die Wartung und Instandhaltung, Energieeffizienzmaßnahmen und die Erneuerung, den Neu- und Rückbau der Beleuchtungsanlagen verantwortlich. Der Betreiber schuldet deswegen in Summe nicht eine rein anlassbezogene Tätigkeit, sondern den Beleuchtungserfolg insgesamt. Nicht Gegenstand der Ausschreibung ist eine Eigentumsübertragung des für die Beleuchtung genutzten Anlagevermögens. Die Stadt Gladbeck ist und bleibt Eigentümerin der Beleuchtungsanlagen. Sie räumt dem obsiegenden Bieter jedoch eine unentgeltliche Nutzungsbefugnis an den Beleuchtungsanlagen zur Durchführung des Vertrages ein.
+Lot title [DEU]: Betrieb der öffentlichen Beleuchtung der Stadt Gladbeck für die Jahre 2027 bis 2041
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung ist der Betrieb der öffentlichen Beleuchtung in der Stadt Gladbeck. Die Stadt Gladbeck beabsichtigt, den auslaufenden Beleuchtungsvertrag über den Betrieb der öffentlichen Beleuchtung ab dem 01.01.2027 bis zum 31.12.2041 neu zu vergeben. Der Betreiber der öffentlichen Beleuchtung ist insbesondere für die technische Betriebsführung, die Wartung und Instandhaltung, Energieeffizienzmaßnahmen und die Erneuerung, den Neu- und Rückbau der Beleuchtungsanlagen verantwortlich. Der Betreiber schuldet deswegen in Summe nicht eine rein anlassbezogene Tätigkeit, sondern den Beleuchtungserfolg insgesamt. Nicht Gegenstand der Ausschreibung ist eine Eigentumsübertragung des für die Beleuchtung genutzten Anlagevermögens. Die Stadt Gladbeck ist und bleibt Eigentümerin der Beleuchtungsanlagen. Sie räumt dem obsiegenden Bieter jedoch eine unentgeltliche Nutzungsbefugnis an den Beleuchtungsanlagen zur Durchführung des Vertrages ein.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 738987-2026
+Notice type: cn-standard
+Publication date: 2026-10-26+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten BA2
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten BA2
+Procedure title [DEU]: Rohbauarbeiten BA2
+Buyer [DEU]: Stadt Augsburg
+CPV: 45223220, 45262311
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-25+01:00
+Procedure identifier: 910355c5-9fbb-4bb0-b34a-a8dfb7c3632a
+Official language: DEU
+
+Procedure description [DEU]:
+Montagegerüste Schächte, Umwehrungen, prov. Regen- und Oberflächenwasserableitung, Erdbauarbeiten Sockelbereich, Perimeterdämmung und Sockelabdichtung mit bituminösen Schweißbahnen und Flüssigkunststoffabdichtung, Sanierung Grundleitungen unter Bodenplatte, Schlitze in Bodenplatte, Dachabläufe ausstemmen und neue Dachabläufe einbetonieren, Blitzschutzarbeiten, Wände und Türöffnungen aus KS-Mauerwerk teils mit statischen Ertüchtigungen aus Stahlbeton, Durchstanzbewehrung in Stahlbeton M16 bis M20, Kernbohrungen, Stemmen von nachträglichen Durchbrüchen in Deckenplatten und Wänden mit Ergänzung Laibung oder Schließen von Durchbrüchen in Deckenplatten und Wänden jeweils mit nachträglicher Bewehrung mit Injektionsmörtel F0 und F90 und mit Betonersatzmörtel, Sanierung Bauteilfugen Stahlbetonbauteile F90, Einzelfundamente Windfang mit Abdichtung, Teilabbruch und Ersatzneubau Bodenplatte, Erstellung rechteckige Sitzstufen aus Stahlbeton, Teilabbruch und Ergänzung von Deckenrändern/Attiken.
+Lot title [DEU]: Rohbauarbeiten BA2
+
+Lot description [DEU]:
+Montagegerüste Schächte, Umwehrungen, prov. Regen- und Oberflächenwasserableitung, Erdbauarbeiten Sockelbereich, Perimeterdämmung und Sockelabdichtung mit bituminösen Schweißbahnen und Flüssigkunststoffabdichtung, Sanierung Grundleitungen unter Bodenplatte, Schlitze in Bodenplatte, Dachabläufe ausstemmen und neue Dachabläufe einbetonieren, Blitzschutzarbeiten, Wände und Türöffnungen aus KS-Mauerwerk teils mit statischen Ertüchtigungen aus Stahlbeton, Durchstanzbewehrung in Stahlbeton M16 bis M20, Kernbohrungen, Stemmen von nachträglichen Durchbrüchen in Deckenplatten und Wänden mit Ergänzung Laibung oder Schließen von Durchbrüchen in Deckenplatten und Wänden jeweils mit nachträglicher Bewehrung mit Injektionsmörtel F0 und F90 und mit Betonersatzmörtel, Sanierung Bauteilfugen Stahlbetonbauteile F90, Einzelfundamente Windfang mit Abdichtung, Teilabbruch und Ersatzneubau Bodenplatte, Erstellung rechteckige Sitzstufen aus Stahlbeton, Teilabbruch und Ergänzung von Deckenrändern/Attiken.

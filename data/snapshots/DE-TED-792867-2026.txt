@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 792867-2026
+Notice type: cn-standard
+Publication date: 2026-11-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Kernbohrungen (VE25), CVK, DHZC
+Notice title [ENG]: Germany – Construction work – Kernbohrungen (VE25), CVK, DHZC
+Procedure title [DEU]: Kernbohrungen (VE25), CVK, DHZC
+Buyer [DEU]: Charité - Universitätsmedizin Berlin
+CPV: 45000000, 76340000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-17+01:00
+Procedure identifier: 3b741030-b438-4c2f-a022-10458e808645
+Official language: DEU
+
+Procedure description [DEU]:
+Die Charité-Universitätsmedizin Berlin, Campus Virchow-Klinikum (CVK), Augustenburger Platz 1, 13353 schreibt für den Neubau des Deutschen Herzzentrums der Charité inkl. ZNA und ZSVA, CVK (DHZC) folgende Bauleistung aus: Kernbohrungen Stahlbetonwand: ca. 27.000 cm Kernbohrungen Stahlbeton Unterzüge: ca. 4000 cm Kernbohrungen Stahlbeton Stützen: ca. 1.300 cm Kernbohrungen Stahlbetondecken: ca. 82.400 cm Kernbohrungen Mauerwerkswand: ca. 9.400 cm Nähere Informationen können den auf der Vergabeplattform der Charité (https://vergabeplattform.charite.de) zur Verfügung gestellten Unterlagen entnommen werden.
+Lot title [DEU]: Kernbohrungen (VE25), CVK, DHZC
+
+Lot description [DEU]:
+Die Charité-Universitätsmedizin Berlin, Campus Virchow-Klinikum (CVK), Augustenburger Platz 1, 13353 schreibt für den Neubau des Deutschen Herzzentrums der Charité inkl. ZNA und ZSVA, CVK (DHZC) folgende Bauleistung aus: Kernbohrungen Stahlbetonwand: ca. 27.000 cm Kernbohrungen Stahlbeton Unterzüge: ca. 4000 cm Kernbohrungen Stahlbeton Stützen: ca. 1.300 cm Kernbohrungen Stahlbetondecken: ca. 82.400 cm Kernbohrungen Mauerwerkswand: ca. 9.400 cm Nähere Informationen können den auf der Vergabeplattform der Charité (https://vergabeplattform.charite.de) zur Verfügung gestellten Unterlagen entnommen werden.

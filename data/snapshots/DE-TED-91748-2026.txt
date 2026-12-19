@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 91748-2026
+Notice type: cn-standard
+Publication date: 2026-02-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Hybridbau (Rohbau- und Holzbauarbeiten) Grundschule Am Castrum, Gehrden
+Notice title [ENG]: Germany – Structural shell work – Hybridbau (Rohbau- und Holzbauarbeiten) Grundschule Am Castrum, Gehrden
+Procedure title [DEU]: Hybridbau (Rohbau- und Holzbauarbeiten) Grundschule Am Castrum, Gehrden
+Buyer [DEU]: Stadt Gehrden
+CPV: 45223220
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-17+01:00
+Procedure identifier: b05f3e0f-38aa-4b64-b850-43331857c6e3
+Official language: DEU
+
+Procedure description [DEU]:
+Hybridbau (Rohbau- und Holzbauarbeiten)
+Lot title [DEU]: Hybridbau (Rohbau- und Holzbauarbeiten) Grundschule Am Castrum, Gehrden
+
+Lot description [DEU]:
+Kurzbeschreibung: • 1450m³ Gründungspolster • Grundleitungen • Fettabscheideranlage • Traggerüste Bemessungsklasse B • 8400m² Abdichtungsarbeiten (Abdichtung Bodenplatte, Notabdichtung Dach) • 3450m² Perimeterdämmung • 1500m³ Beton Gründung (Einzel,-Streifenfundamente, Bodenplatte) • 2500m³ Beton Gebäudetragwerk (Skelettbauweise) • Großteil Wandfläche, runde Stützen, Treppenläufe in SB3 • Fertigteile Stahlbeton Laubengänge ca. 1200m² • Stahlstützen rund, ca. 650m • Verbundstützen rund, ca. 300m • ca. 700m Leerrohre für Elektro • ca. 550 to Bewehrung und Stahleinbauteile • Holzrahmen-Außenwände ca. 2900m²

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 705247-2026
+Notice type: cn-standard
+Publication date: 2026-10-13+02:00
+Notice title [DEU]: Deutschland – Bau von Entwässerungskanälen – Entwässerungskanalarbeiten nach DIN 18306
+Notice title [ENG]: Germany – Drainage canal construction work – Entwässerungskanalarbeiten nach DIN 18306
+Procedure title [DEU]: Entwässerungskanalarbeiten nach DIN 18306
+Buyer [DEU]: Stadt Göttingen
+CPV: 45247112
+Place of performance (NUTS): DE91C
+Procedure type: open
+Contract nature: works
+Total value: 149540.35 EUR
+Estimated value: 149540.35 EUR
+Tender deadline: 2026-11-19+01:00
+Procedure identifier: 03fcae9c-87ae-4857-bdcc-06b9c6cdbdb7
+Official language: DEU
+
+Procedure description [DEU]:
+##Entwässerungskanalarbeiten im Rahmen der Sanierung des Otfried-Müller-Hauses -Junge Theater-, Hospitalstraße 6 / 37073 Göttingen ##wesentliche Ausführungsarbeiten sind: #- Vorh. Tragschicht lösen und entsorgen ~ 160 m³ #- Füllboden liefern und einbauen ~ 100 m³ #- Grabenverbau ein seitig bis 3,00 m Stahlkanaldielen ~ 50 m #- Kontrollschacht RW DN 1000 2 St #- Kontrollschacht SW DN 1000 2 St #- Rigolenfüllkörper aus PP Block 30 St #- Doppelpumpstation Abwasser 2 x 2,6 kW #- Kompakt-Lichtschacht, Stahlbeton+Rost 2 St #- Lichtschacht klein 3 St
+Lot title [DEU]: Entwässerungskanalarbeiten nach DIN 18306
+
+Lot description [DEU]:
+##Entwässerungskanalarbeiten im Rahmen der Sanierung des Otfried-Müller-Hauses -Spielstätte Junges Theater- Hospitalstraße 6 / 37073 Göttingen ##Das Bauvorhaben sieht die Sanierung des in Teilen denkmalgeschützten Otfried-Müller-Hauses und des ebenfalls in Teilen denkmalgeschützten Saalbaus vor. Der neuere, nicht geschützte Anbau wird abgerissen und durch einen neuen Anbau ersetzt. Das Gebäude steht seit Sommer 2019 leer, es ist nicht mehr in Betrieb und weist einen erheblichen Sanierungsbedarf auf. #Anbau: Der neue Anbau wird als Massivbau, hauptsächlich mit Spannbetonhohldielen als Deckenkonstruktion und mit einem üblichen Holzdachstuhl neu erstellt. Dieser Anbau wird aus einem Kellergeschoss und 2 Obergeschossen bestehen, erschlossen durch ein Treppenhaus, welches vom Keller bis in das 2. Obergeschoss reicht. ##Das Gebäude liegt in Ortskernlage der Stadt Göttingen, Hospitalstrasse 6, 37073 Göttingen. Vorgelagert zu dem Gebäude in östlicher und nördlicher Richtung befindet sich ein großer L-förmiger asphaltierter Platz „Am Wochenmarkt“. ##Baugrund: Das Ensemble steht auf der Fläche des ehemaligen Stadtgrabens und liegt im Bereich von anthropogenen Ablagerungen (Auffüllungen), die eine Schicht mit gemischtem Anteil Böden und künstlichen Materialien (inhomogene Sedimente) beinhalten. ##Verkehrsverhältnisse auf der Baustelle, insbesondere Verkehrsbeschränkungen: #Das Halten auf dem Baustellengelände ist nur zum Aus- und Einladen zulässig. Parkplätze auf der Baustelle werden nicht gestellt. Es ist Sache jedes Unternehmers, für seine Parkplätze zu sorgen. Der Platz „Am Wochenmarkt“ darf ebenfalls nicht als Parkplatz genutzt werden, über den Platz „Am Wochenmarkt“ führt eine Feuerwehrzufahrt, die immer offengehalten werden muss. #Der Wochenmarkt ist in einer Belastungsklasse BK 1,0 gebaut worden. Dieses entspricht einer maximalen Achslast von 10to bei maximal 40to zulässigem Gesamtgewicht. Diese Grenzen sind in jedem Fall einzuhalten. ##wichtiger Hinweis: #Die Nutzbarkeit von Transporteinrichtungen und Transportwegen des zu sanierenden Objekts sind eingeschränkt; diesbezüglich wird betreffend Art, Lage, Maße und auf die Vorbemerkungen im Leistungsverzeichnis verwiesen. #Während des Ausführungszeitraums ist mit gewerkeübergreifenden Arbeiten im Gebäudebereich zu rechnen. ##wesentliche Ausführungsarbeiten sind: #- Vorh. Tragschicht lösen und entsorgen ~ 160 m³ #- Füllboden liefern und einbauen ~ 100 m³ #- Grabenverbau ein seitig bis 3,00 m Stahlkanaldielen ~ 50 m #- Kontrollschacht RW DN 1000 2 St #- Kontrollschacht SW DN 1000 2 St #- Rigolenfüllkörper aus PP Block 30 St #- Doppelpumpstation Abwasser 2 x 2,6 kW #- Kompakt-Lichtschacht, Stahlbeton+Rost 2 St #- Lichtschacht klein 3 St

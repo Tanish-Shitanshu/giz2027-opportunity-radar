@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 867147-2026
+Notice type: can-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – HWSM Schwarze Pockau in Pockau - Los 8.2 & Straßenbau
+Notice title [ENG]: Germany – Construction work for water projects – HWSM Schwarze Pockau in Pockau - Los 8.2 & Straßenbau
+Procedure title [DEU]: HWSM Schwarze Pockau in Pockau - Los 8.2 & Straßenbau
+Buyer [DEU]: Landestalsperrenverwaltung des Freistaates Sachsen, Betrieb Freiberger Mulde / Zschopau
+Winner [DEU]: Bauunternehmung Hartmann
+CPV: 45240000
+Place of performance (NUTS): DED42
+Procedure type: open
+Contract nature: works
+Total value: 3214450.95 EUR
+Result value: 3214450.95 EUR
+Procedure identifier: 019eca6a-a200-489a-ac6b-9efbdd4097be
+Official language: DEU
+
+Procedure description [DEU]:
+HWSM Schwarze Pockau in Pockau - Los 8.2 & Straßenbau
+Lot title [DEU]: HWSM Schwarze Pockau in Pockau - Los 8.2 & Straßenbau Erstellung von HWS - Wänden, Großbohrpfahlarbeiten, Mauerwerkserhöhung
+
+Lot description [DEU]:
+Bauliche Anlage abbrechen, Schwergewichtsmauer (320,000 m³); Ufer- und Böschungssicherung aus Bruchsteinen ausbauen (220,000m³); Transport, Entsorgung EBV RC-1 (gemischter Bauschutt) (128,000 + 95,000 to); Transport, Entsorgung EBV RC-2 (gemischter Bauschutt) (307,200 + 228,000 m³); Transport, Entsorgung EBV RC-3 (gemischter Bauschutt) (76,800 + 57,000 to); Transport, Verwertung/Entsorgung EBV BM-F1 und BG-F1 (530,000 + 551,100 m³); Transport, Verwertung/Entsorgung EBV BM-F2 und BG-F2 (320,000 + 330,660m³); Bau- und Abbruchabfälle, gemischte Bau- und Abbruchabfälle (128,000 m³); Bodenaushub Baugrube Homogenbereich Erd-2, Erd-3, Erd-4 (560,00 m³); Abfall nicht gefährlich A VV170504 schadstoffbelastet Z2 LKW AN transp. Entsorgen (1.850,000 to); Transport, Entsorgung nicht gefährlicher Abfall, DK I (2.100,000 to); Einseitiger Baugrubenverbau bis 2,00 m unter GOK (200,000 m²); Werkstattplanung geprüft Pfahlgründung von Großbohrpfählen; Bohrschablone herstellen und zurückbauen; Ortbeton-Großbohrpfahl unbewehrt herstellen, DU 60 cm, Länge 3,00 m Lotrecht (300,000 + 126,000 + 33,000 m); Ortbeton-Großbohrpfahl bewehrt herstellen DU 60 cm, Länge 7,60 m u. 7,00 m Lotrecht (740,000 + 300,000 + 84,000m); Bewehrung Bohrpfähle (42 + 17 + 5 to); Abziehen Bohrpfahlwandkopf (100,000 + 12,000m); Bohrpfahlwand Herstellung erschwert (552,000 m); Verpressanker einbauen, schräg (485,000 + 200,00 + 60,000m); Durchführung Probebelastung Verpressanker (50 + 21 + 6 Stk); Kopfbalken u. Vorsatzschale bewehrt Bereich Großbohrpfähle Beton C35/45,XC4,XD3,XF3,XA2, bewehrt (145,000 m³); Brüstung HWS-Wand herstellen Beton C35/45,XC4,XD3,XF3,XA2, bewehrt (70,000 m³); Schalung für HWS-Wand und Vorsatzschale herstellen (575,000 + 240,000 m²); Betonstahl B500B Kopfbalken u. Vorsatzschale, Schaft Brüstung HWS-Wand (40+17 to); Zulage f. Matrizenschalung der Sichtbetonfläche wasserseitig (405,000 m²); Verankerungstaschen verfüllen und reprofilieren (346,000 Stk); Anschlussbewehrung einkleben und herstellen (346,000 Stk); Füllstabgeländer Gel 4, Gel10 nach Werkstattplanung (78,000 m); Bordstein aus Beton setzen TB 80 x 250 (101,000 m); Pflasterrinne Granitpflastersteine, 30 cm (101,000 m); Bauliche Anlage abbrechen, Schwergewichtsmauer (95,000 m³); Ufer- und Böschungssicherung aus Bruchsteinen ausbauen (77,000 m³); Winkelstützwand herstellen Beton C35/45 XC4, XD3, XF3, XA2, bewehrt (40,000 m³); Scha-lung für Winkelstützwand herstellen (105,000 m²); bauliches Leitelement aufstellen, abbauen (300,000 m); Reinigen von öffentl. Straßenflächen (250,000 Stk); Schicht ohne Bindemittel aufnehmen SfM *Dicke n.Unterl.AG Fahrbahn*nat. Gesteinsk. Bstoff. Verw. AN*Abrechng. Abtrag (1.150,000 m³); Kunststoffrohrleitung herstellen Rohr DN 300 (124,000 m); Asphalttragsch. aus AC 32 TS herstellen (1.900,000 m²); Asphalt-bindersch.a. AC 16 B S herstellen (1.900,000 m²); Asphaltdecksch. aus AC 11 D S herstel-len (1.900,000 m²); Pflasterdecke aus Betonsteinen herstellen (650,000 m²); Stahlgitterzaun herstellen (150,000 m).

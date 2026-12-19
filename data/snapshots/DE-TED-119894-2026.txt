@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 119894-2026
+Notice type: cn-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Sportanlagen – Neubau Grundschule Nord - Kinder Campus -Sportboden/ PU-Beschichtung
+Notice title [ENG]: Germany – Construction work for sports facilities – Neubau Grundschule Nord - Kinder Campus -Sportboden/ PU-Beschichtung
+Procedure title [DEU]: Neubau Grundschule Nord - Kinder Campus -Sportboden/ PU-Beschichtung
+Buyer [DEU]: Stadt Traunreut
+CPV: 45212200, 45432111
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-20+01:00
+Procedure identifier: 31e2caad-2133-406e-bb2b-c71d99e3c2e3
+Official language: DEU
+
+Procedure description [DEU]:
+Das Schulgebäude formuliert einen räumlichen Abschluss des Baugrundstücks nach Norden während es sich nach Süden hin mit einer einladenden Geste öffnet. Durch die geschichtete und ruhig liegende Architektur des Schulgebäudes und der Sporthalle entsteht ein Rücken zum Hang hin und formt einen großzügigen Außenraum mit Spiel- und Sportflächen. Eine einfache Grundrißstruktur im Inneren ermöglicht eine gute Orientierung. Die Eingangshalle dient als Verteilerzone. Sie ist mit dem Speisesaal zusammenschaltbar. Die große Eingangstreppe dient als zentrales, kommunikatives Element/Forum (Sitzelement bei Aufführungen). Der Ganztagesbereich mit eigenem Außenhof im Erdgeschoß bildet den Übergang zur angegliederten Sporthalle mit Umkleidebereichen im UG. Das Sporthallenfoyer bietet über einen eigenen Zugangshof einen separaten Außenzugang für die Abendnutzung. Klassenräume/Regelklassen in den Obergeschossen bilden am Kopf des Gebäudes Raumeinheiten mit inneren kommunikativen Flächen. Fachklassen sind in der Mitte des Gebäudes angeordnet. Eingeschnittene Höfe sorgen für eine gute Belichtung und Belüftung der Kernzone. Die Bibliothek bildet die zentrale gemeinsame Lernmitte. Frei angeordnete Flure bieten Flächen für offene Kommunikations- und Lernmöglichkeiten. Das statische Grundkonzept ist ein Stahlbetonskelettbau mit Stützen und Flachdecken. Treppenhauskerne sind aussteifend. Die Außen- und Innenwände sind größtenteils nichttragend (hohe Flexibilität) und als Holz-Pfosten-Riegel-Konstruktion bzw. holzbekleidete Trockenbaukonstruktionen konstruiert. Die außenliegenden, komplett umlaufenden Fluchtbalkone sind als Isokorb-Konstruktion (Stahlbeton) angedacht, aus Brandschutzgründen wird der 1.+2. Fluchtweg darüber außen geführt. Die Untergeschoßebene tritt unter dem 2-geschossigen Teil gegenüber dem EG zurück (Trog). Es sind folgende Leistungen zu erbringen: - Kombi-Elastischer Sportboden mit PUR-Oberfläche inkl. Spielfeldmarkierung ca. 470m² - PUR-Beschichtung auf bauseitigen Zementestrich ca. 420m²
+Lot title [DEU]: Neubau Grundschule Nord - Kinder Campus -Sportboden/ PU-Beschichtung
+
+Lot description [DEU]:
+Es sind folgende Leistungen zu erbringen: - Kombi-Elastischer Sportboden mit PUR-Oberfläche inkl. Spielfeldmarkierung ca. 470m² - PUR-Beschichtung auf bauseitigen Zementestrich ca. 420m²

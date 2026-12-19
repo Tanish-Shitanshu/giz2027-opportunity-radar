@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 302735-2026
+Notice type: pin-only
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Rückbau / Entkernung und Demontage der maschinen- und apparatetechnischen Einrichtungen der vollständigen Verbrennungslinie 1 im Müllheizkraftwerk Darmstadt
+Notice title [ENG]: Germany – Construction work – Rückbau / Entkernung und Demontage der maschinen- und apparatetechnischen Einrichtungen der vollständigen Verbrennungslinie 1 im Müllheizkraftwerk Darmstadt
+Procedure title [DEU]: Rückbau / Entkernung und Demontage der maschinen- und apparatetechnischen Einrichtungen der vollständigen Verbrennungslinie 1 im Müllheizkraftwerk Darmstadt
+Buyer [DEU]: Zweckverband Abfallverwertung Südhessen (ZAS)
+CPV: 45000000, 45110000
+Place of performance (NUTS): DE711
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Rückbau / Entkernung und Demontage der maschinen- und apparatetechnischen Einrichtungen der vollständigen Verbrennungslinie 1 im Müllheizkraftwerk Darmstadt, insbesondere Feuerungskessel, komplette Rauchgasreinigungslinie und weiteren apparatetechnischen / maschinentechnischen Nebeneinrichtungen, einschließlich der hierzu erforderlichen Schadstoffsanierungen KMF und Asbest.

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00440553
+Notice type: Contract Award
+Notice date: 23-Apr-2026
+Country: India
+Project: P505190 - Bihar Water Security and Irrigation Modernization Project
+Bid reference: IN-BIHAR/WRD/BWSIMP/WORKS/25-26/JBC
+Bid description: Rehabilitation and Modernisation of Jahnjharpur Branch Canal from km. 0.00 to km. 42.06 under Proposed Bihar Water Security and Irrigation modernization Project (BWSIMP)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P505190-Bihar Water Security and Irrigation Modernization Project
+Loan/Credit/TF Info:IBRD-98780
+Bid/Contract Reference No:IN-BIHAR/WRD/BWSIMP/WORKS/25-26/JBC
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Rehabilitation and Modernization of Jhanjharpur Branch Canal from KM 0.00 to KM 42.06 of Western Kosi Irrigation Scheme under Bihar Water Security and Irrigation Modernization Project (BWSIMP).
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/04/04
+Duration of Contract
+24 Month(s)
+Awarded Bidder(s):
+UNIPRO TECHNO INFRASTRUCTURE PVT. LTD. (1056312)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1627343991.00
+Signed Contract price
+INR 1627343991.00
+[REDACTED]

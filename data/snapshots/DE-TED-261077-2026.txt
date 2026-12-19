@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 261077-2026
+Notice type: cn-standard
+Publication date: 2026-04-16+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Baumeisterarbeiten - BA 1
+Notice title [ENG]: Germany – Building construction work – Baumeisterarbeiten - BA 1
+Procedure title [DEU]: Baumeisterarbeiten - BA 1
+Buyer [DEU]: Katholisches Wohnungsbau- und Siedlungswerk der Diözese Regensburg GmbH
+CPV: 45210000
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-20+02:00
+Procedure identifier: 4e68d8c9-93d2-4c79-a1bb-c40e81e03da7
+Official language: DEU
+
+Procedure description [DEU]:
+SCHULE NEUBAU Baustelleneinrichtung - Bauzaun herstellen, unterhalten, abbauen ca. 500,00 lfdm - Baustelleneinrichtung komplett, Container, Bauwasser, Baustrom ca. 1,00 Stück Erdarbeiten - Oberboden abheben, zwischenlagern ca. 2.500,00 m² - Erdaushub Baugrube, lösen, lagern ca. 12.500,00 m³ - Erdaushub Baugrube entsorgen ca. 10.500,00 m³ - Baugrube Planum herrichten ca. 2.900,00 m² - Erdaushub für Fundamente lösen, lagern ca. 50,00 m³ - Bodenaustausch unter Bodenplatte 0/56 ca. 1.500,00 m³ - Arbeitsraumhinterfüllung Baugrube, liefern, einbauen ca. 3.700,00 m³ - PE-Abwasserleitungen außerhalb der Gebäude incl. Erdarbeiten ca. 800,00 m - PE-Abwasserleitungen innerhalb der Gebäude incl. Erdarbeiten ca. 350,00 m - Fundamenterder ca. 1.400,00 m - Kabelschutzrohr incl. Erdarbeiten ca. 1.900,00 m Wasserhaltung - Filterbrunnen herstellen, vorhalten ca. 6,00 Stück - Pumpensumpf für offene Wasserhaltung herstellen, vorhalten ca. 1,00 Stück Tiefgründungen - CSV-Säulen herstellen ca. 5.061,00 m - Mikropfähle herstellen ca. 215,00 m Abbrucharbeiten - Abbruch/Entsorgung Außenbauwerke ca. 20,00 m³ - Abbruch/Entsorgung Fenster/Türen ca. 20,00 Stück - Fassadenputz abschlagen ca. 200,00 m² Stahlbetonarbeiten - StB-Bodenplatte liefern, einbauen ca. 1.000,00 m³ - StB-Halbfertigteildecken liefern, einbauen ca. 3.350,00 m² - StB-Wandplatten, verschiedene Stärken 25 – 30 cm ca. 3.150,00 m² - StB-Stützen, Unterzüge, Stürze ca. 68,00 m³ - StB-Treppen Ortbeton, gerader Verlauf, bis 2 m breit, 22 Stg. ca. 6,00 Stück - Baustahl IV M+S (500/550) liefern und einbauen ca. 468,00 to Abdichtungs- / Isolierarbeiten - Frischbetonverbundfolie horizontal ca. 1.860,00 m² - Frischbetonverbundfolie vertikal ca. 490,00 m² - Vertikale Abdichtung W1.2 ca. 555,00 m² - Perimeterdämmung an Kellerwänden, Fundamenten ca. 640,00 m² - Perimeterdämmung unter StB-Bodenplatte ca. 665,00 m²
+Lot title [DEU]: Baumeisterarbeiten - BA 1
+
+Lot description [DEU]:
+Baumeisterarbeiten - BA 1

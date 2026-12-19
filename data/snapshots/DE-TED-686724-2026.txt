@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 686724-2026
+Notice type: cn-standard
+Publication date: 2026-10-06+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Bistum Trier - Bischöfliches Generalvikariat
+CPV: 45223220
+Place of performance (NUTS): DEC01
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-05+01:00
+Procedure identifier: b85a73bc-11a8-45f2-b6b3-93b08472189e
+Official language: DEU
+
+Procedure description [DEU]:
+Gesamter Rohbau als Massivbau in Stahlbeton (teilweise WU) und KS- Mauerwerk einschließlich Wärmedämm- und Abdichtungsarbeiten der erdberührten Bauteile.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Gesamter Rohbau als Massivbau in Stahlbeton (teilweise WU) und KS- Mauerwerk einschließlich Wärmedämm- und Abdichtungsarbeiten der erdberührten Bauteile.

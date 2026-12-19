@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00452033
+Notice type: Contract Award
+Notice date: 18-Jun-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - NP-480130-CW-RFB
+Bid description: Construction of 1 no. Joygopalpur (2350) WDS at GP-Monipur, Mouza- Joygopalpur (Jl No. 53) (Plot No. 2350 ) under Sandeshkhali-II Block in the district of North 24 Pgs under DPMU, North 24 Pgs, WBADMI Project
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - NP-480130-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:FINANCIAL EVALUATION
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/05/21
+Duration of Contract
+7 Day(s)
+Awarded Bidder(s):
+GLORIOUS CONCLAVE PRIVATE LIMITED (1016440)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 453055.00
+Signed Contract price
+INR 453055.00
+[REDACTED]

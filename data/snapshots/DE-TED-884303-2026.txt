@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884303-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Schlössern – Schloss Heidecksburg, SIP I Projekt Säulensäle - Los 02 Holzbauteile: Demontage, Wärmebehandlung, Depoteinlagerung
+Notice title [ENG]: Germany – Castle construction work – Schloss Heidecksburg, SIP I Projekt Säulensäle - Los 02 Holzbauteile: Demontage, Wärmebehandlung, Depoteinlagerung
+Procedure title [DEU]: Schloss Heidecksburg, SIP I Projekt Säulensäle - Los 02 Holzbauteile: Demontage, Wärmebehandlung, Depoteinlagerung
+Buyer [DEU]: Stiftung Thüringer Schlösser und Gärten
+CPV: 45212354, 45432113, 45432210
+Place of performance (NUTS): DEG0U
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: cc9391ec-d61a-4322-93d2-ef92443c3e89
+Official language: DEU
+
+Procedure description [DEU]:
+Die ausgeschriebene Leistung bezieht sich auf die historische Ausstattung -Holzbauteile Türen, Lambris und Tafelparkett- in 3 Räumen im Erdgeschoss des Südfügels von Schloss Heidecksburg in Rudolstadt. Zum Leistungsumfang gehören sachgerechte Demontage, Auslagerung in das Depot im Umkreis von ca. 10 km, teilweise Ein- und Ausstapeln in eine WarmAir-Thermokammer sowie die geordnete Einlagerung im Depotraum. Begleitend dazu sind Dokumentationsleistungen zu erbringen: Bauteilnummerierung nach vorhandenem System, Schadenserfassung an den Rückseiten der demontierten wandfesten Bauteile einschließlich zeichnerischer und fotografischer Dokumentation, Erfassung und Dokumentation der Befestigungspunkte Lambris. Das Tafelparkett in 2 Räumen ist mit Holzschutzmittel (Wirkstoffe DDT und PCP) kontaminiert. Die Arbeiten sind deshalb unter Einhaltung der geltenden Regeln und mit geeigneter Schutzausrüstung (Handschuhe, FFP2-Maske, Overal) auszuführen. Vor dem Abtransport sind die Teile gründlich zu entstauben. Es sind ausschließlich Bauentstauber mit Staubfilterklasse H (HEPA) zulässig. Die Entsorgung von kontaminiertem Verbrauchsmaterial und von Holzresten ist nach Abfallschlüssel zu leisten und nachzuweisen.
+Lot title [DEU]: Schloss Heidecksburg, SIP I Projekt Säulensäle - Los 02 Holzbauteile: Demontage, Wärmebehandlung, Depoteinlagerung
+
+Lot description [DEU]:
+Grobmengen: 16 Türblätter (min. 0,62x2,35m, max. 0,86x3,17m), teilw. Verglast 71 Lambristeile (durchschnittlich 0,9x1,73m, d~ 3cm) 270 m² Tafelparkett, Tafeln je 0,57x0,57 m, d~2,5 cm 110 m² Dielung, NH (nur Demontage und Entsorgung)

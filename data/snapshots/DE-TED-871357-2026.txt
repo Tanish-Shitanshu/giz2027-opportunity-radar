@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 871357-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Sanitärtechnik
+Notice title [ENG]: Germany – Plumbing and sanitary works – Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Sanitärtechnik
+Procedure title [DEU]: Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Sanitärtechnik
+Buyer [DEU]: Stadt Oelde
+CPV: 45330000, 45331210
+Place of performance (NUTS): DEA38
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-04+01:00
+Procedure identifier: 0c14a86c-023b-46f2-bd13-41a6852fe12b
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Oelde beabsichtigt, die Albert-Schweitzer-Schule durch einen barrierefreien Neubau zu erweitern, das neue Schulgebäude als ganztägigen Lebens- und Lernort auszurichten und die Klassenräume multifunktional für den Ganztag einzurichten. Es ist beabsichtigt, die Leistungen für die Lüftungstechnik im Rahmen eines offenen Verfahrens zu beauftragen. Diese Ausschreibung besteht aus 12 Titeln (Titel 9 leer), auf die nur insgesamt angeboten werden kann: 01 Außerbetriebnahme/Demontage 02 Schmutzentwässerung und Zubehör 03 Dachentwässerung und Zubehör 04 Trinkwasserleitungen, Dämmung und Zubehör 05 Rohrarmaturen und Zubehör 06 Metallverbundrohr und Zubehör 07 Brandschutz 08 Einrichtungsgegenstände und Zubehör 09 leer 10 Stundenlohnarbeiten 11 Sonstiges 12 Wartungsarbeiten Titel 12 (Wartungsarbeiten) ist Bestandteil der ausgeschriebenen Leistung und von den Bietenden vollständig zu bepreisen. Die hierfür angebotenen Preise werden nach Maßgabe der in diesen Vergabeunterlagen genannten Wertungskriterien bei der Ermittlung des wirtschaftlichsten Angebots berücksichtigt. Ungeachtet der gemeinsamen Angebotswertung erfolgt die Beauftragung der Leistungen im Titel 12 (Wartungsarbeiten) aus haushalterischen Gründen in einem gesonderten Auftrag.
+Lot title [DEU]: Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Sanitärtechnik
+
+Lot description [DEU]:
+Das Neubaugebäude ist als Holzbau konzipiert. Die vorgesehene leichte Bauweise des Gebäudes mit vorgefertigten innovativen Holzbauelementen erlaubt eine gleichzeitig sehr nachhaltige Bauweise. Gegründet wird mit einer Stahlbetonflächengründung. Die Albert-Schweitzer-Grundschule wurde 1958 in Massivbauweise errichtet und erhält im Zuge der Maßnahme eine Gebäudeerweiterung auf der Nordseite in Holzbauweise. Der Aufzug wird im Bereich der Erweiterung errichtet. Gründung: Flachgründung mit Stahlbetonsohle als WU-Konstruktion Außenwände: Holzrahmenbau Decken: Holzbalkendecken Dach: Pultdach in Holzbauweise mit Aluminiumdeckung Aufzugsschacht: Wände in Stahlbeton d=20 cm Unterfahrt als WU-Konstruktion mit Stb-Sohle d= 25 cm Die Leistungen umfassen insbesondere folgende Arbeiten: - Installation der Schmutz- und Regenwasserentwässerung einschließlich erforderlicher Anschlussleitungen und Fallleitungen. - Installation der Trinkwasserversorgung einschließlich Kalt- und Warmwasserleitungen sowie erforderlicher Verteilleitungen. - Montage und Anschluss der Sanitärobjekte und Armaturen in den vorgesehenen Sanitärräumen. - Lieferung und Montage der erforderlichen Vorwandinstallationen und Unterputzelemente. - Dämmung der Rohrleitungen gemäß den gelten Vorschriften. - Durchführung der erforderlichen Druck- und Dichtheitsprüfungen sowie Spülung der Trinkwasserleitungen. - Herstellung sämtlicher erforderlicher Anschlüsse und Übergabepunkte. - Die Ausführung umfasst sämtliche erforderliche Materialien, Befestigungen, Form- und Verbindungsstücke sowie Nebenleistungen für eine vollständige und funktionsfähige Sanitärinstallation.

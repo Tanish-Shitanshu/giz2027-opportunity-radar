@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 139785-2026
+Notice type: can-standard
+Publication date: 2026-02-27+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Hofburgschule Alten-Buseck - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Hofburgschule Alten-Buseck - Rohbauarbeiten
+Procedure title [DEU]: Hofburgschule Alten-Buseck - Rohbauarbeiten
+Buyer [DEU]: Landkreis Gießen - Der Kreisausschuss -
+Winner [DEU]: Lupp Bau- und Immobilienmanagement GmbH
+CPV: 45223220
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Procedure identifier: 45b12bcd-60f7-4400-97f7-b699ce1b74c0
+Official language: DEU
+
+Procedure description [DEU]:
+Hofburgschule Alten-Buseck Zweigeschossiger Erweiterungsanbau und WC, Sanierung in der Bestandsschule - Rohbauarbeiten
+Lot title [DEU]: Hofburgschule Alten-Buseck - Rohbauarbeiten
+
+Lot description [DEU]:
+Der Landkreis Gießen beabsichtigt derzeit die Erweiterung der Hofburgschule in Alten-Buseck. Auf dem Grundstück in der Pestalozzistraße 2, 35418 Buseck, befindet sich der Schulkomplex mit zwei Gebäudeteilen aus den Jahren 1960 und 1990, die durch ein Atrium verbunden sind, sowie der Schulhof, der die Schule großzügig umrahmt. Der neue Anbau soll nördlich an das bestehende Gebäude angeschlossen werden. Dabei wird die Erweiterung an zwei Stellen wie eine Klammer mit dem Bestandsbau verbunden und umschließt in der Mitte eine neue Aula so- wie im Obergeschoss einen kleinen Lichthof. Der Anbau wird pro Etage zwei Klassenräume, einen Differenzierungsraum, einen Technikraum und ein Büro/Kopierraum umfassen. In beiden Etagen soll der neue Flur direkt an die bestehenden Flure angeschlossen werden. Die Beschaffungsmassnahme umfasst die Rohbauarbeiten: ca 430m3 Bodenaustausch im Pilgerschrittverfahren ca. 72m provisorische Regenwasserleitung ca. 170m3 Bodenplatte inkl. Schalung ca. 34t Bewehrungsstabstahl Fertigteiltreppe mit drei Läufe und zwei Podeste Fertigteilwände inkl. Einbau Tronsolen für Treppe und Schienen für Aufzug Abdichtungs und Perimeterdämmungarbeiten im Bereich Bodenplatte diverse Mauerwerk und Stürzarbeiten im Bestandsgebäude Abbrucharbeiten an Innen- und Außenwände, sowie Demontage Fenster und Türen.

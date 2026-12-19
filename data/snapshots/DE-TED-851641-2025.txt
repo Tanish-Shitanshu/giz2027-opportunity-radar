@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851641-2025
+Notice type: can-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – Fliesenarbeiten - Neubau der Goetheschule in Marl
+Notice title [ENG]: Germany – Tiling work – Fliesenarbeiten - Neubau der Goetheschule in Marl
+Procedure title [DEU]: Fliesenarbeiten - Neubau der Goetheschule in Marl
+Buyer [DEU]: Stadt Marl - Amt für Klimaschutz und Nachhaltigkeit - Zentrale Vergabestelle
+Winner [DEU]: Fliesen-Grünthal GmbH
+CPV: 45431000
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Total value: 173197.05 EUR
+Result value: 173197.05 EUR
+Procedure identifier: 6bd148d7-9c3c-4aa7-a146-0794695a7971
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Marl plant an der Hervester Straße den Neubau einer dreizügigen Grundschule als sternförmiges zweigeschossigen Schulgebäude sowie eines eingeschossigen Sportgebäudes. Beide Gebäude werden in Holzbauweise auf Fundamentplatten aus Stahlbeton geplant, das Sportgebäude erhält eine Teilunterkellerung. Das Schulgebäude ist in Clusterstruktur mit Klassen-, Gruppen-, Fachräumen, Verwaltungsbereich sowie einer Mensa/Aula ausgestattet. Im Sportgebäude sind eine Zweifeld-Sporthalle, ein Lehrschwimmbecken sowie die Nebenräume mit Umkleiden- und Sanitärbereichen untergebracht.
+Lot title [DEU]: Fliesenarbeiten - Neubau der Goetheschule in Marl
+
+Lot description [DEU]:
+Durch den Auftragnehmer sind Fliesenbeläge an Wänden und Böden auszuführen. In einigen Räumen (z. B. mit Duschen und Mensaküche) ist unter den Bodenfliesen und an den Wänden eine Verbundabdichtung einzubringen. Die Bodenfliesen sind mehrheitlich ebenflächig ohne Gefälle zu verlegen. In den Duschen und in der Mensaküche sind bauseits gestellte Bodenabläufe einzubringen. Verlegeuntergrund sind schwimmende Estriche und Verbundestriche auf dem Boden sowie Trockenbauwände. Des Weiteren sind Sanitärtrennwände in beiden Gebäudeteilen auszuführen. Ausführungsbeginn Schule: 12 Kalendertage nach Aufforderung durch den Auftraggeber Fertigstellung Schule: 30 Werktage nach Ausführungsbeginn Ausführungsbeginn Sportgebäude: 12 Kalendertage nach Aufforderung durch den Auftraggeber Fertigstellung Sportgebäude: 48 Werktage nach Ausführungsbeginn

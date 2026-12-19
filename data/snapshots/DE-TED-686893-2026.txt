@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 686893-2026
+Notice type: cn-standard
+Publication date: 2026-10-06+02:00
+Notice title [DEU]: Deutschland – Ziegeldachdeckarbeiten – VE 58.1 - Dachdecker Gebäudeteil Nord-Ost, Komplettsanierung Rathaus Potsdam, 14469 Potsdam
+Notice title [ENG]: Germany – Roof-tiling work – VE 58.1 - Dachdecker Gebäudeteil Nord-Ost, Komplettsanierung Rathaus Potsdam, 14469 Potsdam
+Procedure title [DEU]: VE 58.1 - Dachdecker Gebäudeteil Nord-Ost, Komplettsanierung Rathaus Potsdam, 14469 Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45261211
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-10+01:00
+Procedure identifier: ea7aec3f-8af4-47ba-9d2e-7d0ea54ea3fc
+Official language: DEU
+
+Procedure description [DEU]:
+Komplettsanierung des denkmalgeschützten Rathauses Potsdam
+Lot title [DEU]: VE 58.1 - Dachdecker Gebäudeteil Nord-Ost, Komplettsanierung Rathaus Potsdam, 14469 Potsdam
+
+Lot description [DEU]:
+VE 58.1 Dachdecker Gebäudeteil Nord-Ost: Abbruch: 236 m Dachrinne 236 m Gesimsbleche 236 m Einhangbleche 814 m2 Dacheindeckung Ziegel Dachlattung 726 m2 Abbruch Unterspannbahn Holzarbeiten: 85 m2 Schalung Gauben 236 m Traufbohle Dachdeckerarbeiten: 726 m2 Unterspannbahn 834 m2 Konterlattung 834 m2 Dachlatten 283 m2 Dachziegel eindecken 551 m2 Biberschwanz Doppeldeckung 236 m Schneefanggitter 1 St RWA-Fenster Dachklempner: 236 m Dachrinne 300 m Fallrohre 236 m Gesimsblech

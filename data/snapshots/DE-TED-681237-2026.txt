@@ -1,0 +1,14 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 681237-2026
+Notice type: pin-only
+Publication date: 2026-10-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Vorinformation: 76776 Mechanische Gewerke, Gesamtkomplex Ruhrstr. 1.BA (GBT E+F)
+Notice title [ENG]: Germany – Construction work – Vorinformation: 76776 Mechanische Gewerke, Gesamtkomplex Ruhrstr. 1.BA (GBT E+F)
+Procedure title [DEU]: Vorinformation: 76776 Mechanische Gewerke, Gesamtkomplex Ruhrstr. 1.BA (GBT E+F)
+Buyer [DEU]: DRV Bund Einkaufsmanagement Bauleistungen
+CPV: 45000000, 45331000, 45332000
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Dienstgebäude der Deutschen Rentenversicherung Bund Gesamtkomplex Ruhrstraße in Berlin-Wilmersdorf (Modernisierung Gebäudeteile A, B, C, E, F und Infrastrukturmaßnahme) hier: 1. Bauabschnitt (Gebäudeteile E und F) 76776 Mechanische Gewerke

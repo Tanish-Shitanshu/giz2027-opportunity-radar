@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 861683-2025
+Notice type: can-standard
+Publication date: 2025-12-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Waldfreibad Bad Wildbad - Brunnenbau Badewasser
+Notice title [ENG]: Germany – Construction work – Waldfreibad Bad Wildbad - Brunnenbau Badewasser
+Procedure title [DEU]: Waldfreibad Bad Wildbad - Brunnenbau Badewasser
+Buyer [DEU]: Stadtverwaltung Bad Wildbad
+Winner [DEU]: Burkhardt GmbH
+CPV: 45000000
+Place of performance (NUTS): DE12A
+Procedure type: open
+Contract nature: works
+Total value: 106673 EUR
+Result value: 106673 EUR
+Procedure identifier: 420c34fa-9504-4db7-935f-6f0d35f6e5d2
+Official language: DEU
+
+Procedure description [DEU]:
+Waldfreibad Bad Wildbad - Brunnenbau Badewasser
+Lot title [DEU]: Waldfreibad Bad Wildbad - Brunnenbau Badewasser
+
+Lot description [DEU]:
+Bohrarbeiten für das Überbohren eins Versuchsbrunnens DN 125 -DN 150 zum Bau eines Brunnens DN 200 Ausbau der Bohrungen zu 2 Grundwassermessstellen/Brunnen: Ausbau GWM: PVC DN 150 Liefern und Setzen Brunnenschachtbauwerk 1 Stk Liefern und Einbauen Steigleitungen, Unterwassermotorpumpe inkl. Einsanden und Pumpversuche Brunnenkopf NW 350 V4A inkl. Brunnenausrüstung 1 Stk Brunnenabschlussschachtbauwerk Stahlbeton 1 Stk

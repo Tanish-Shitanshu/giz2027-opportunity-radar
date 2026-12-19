@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 714753-2026
+Notice type: cn-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Installation von elektrischen Kabeln – Gebäudeautomation - Neubau Zusammenlegung Müllstationen
+Notice title [ENG]: Germany – Electrical wiring work – Gebäudeautomation - Neubau Zusammenlegung Müllstationen
+Procedure title [DEU]: Gebäudeautomation - Neubau Zusammenlegung Müllstationen
+Buyer [DEU]: Universitätsklinikum Düsseldorf
+CPV: 45311100, 45314310, 45315100, 45315700, 45317000, 48921000
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: a5fbfbb0-f052-45b4-975e-e7d00037cb87
+Official language: DEU
+
+Procedure description [DEU]:
+Das Universitätsklinikum Düsseldorf plant den Bau einer zentralen Abfallsammelstelle, diese wird an der Stelle des heute bestehenden Gebäudes 18.15 errichtet werden. Die Zentrale Abfallsammelstelle (kurz ZAS) besteht aus einem rechteckigen Baukörper mit einer Kantenlänge von 56 x 56,50 m, welcher von einer Lochblechfassade allseitig eingefasst wird. Der Baukörper unterteilt sich in einen nach oben offenem Innenhof, um den ein L-förmiger zweigeschossiger Einbau angeordnet ist. Das Bauwerk wird in Stahlbeton Massivbauweise errichtet, das Tragwerk des teilüberdachten Hofes wird in Stahlbauweise errichtet. Die Erschließung für Fahrzeuge erfolgt über großes Ein- und Ausfahrtstore, die Erschließung für Personen erfolgt über ein, im zweigeschossigen Einbau verorteten Treppenkern mit Hydraulikaufzug. Das Bauwerk wird im Untergrund von Kanälen gekreuzt (ein Medientunnel und ein Kanal für den automatischen Warentransport), sowie auf einer in Teilen abgebrochene Bunkeranlage errichtet. Hieraus resultiert eine komplexe Gründungssituation über ein System aus Stützen, wandartigen Trägern und Bodenplatten. Das Gebäude erhält im UG einen Anschluss an den Kanal für automatischen Warentransport, sowie einen Entladungsbahnhof im EG. Alle tragenden Wände werden in Stahlbeton ausgeführt, nichttragende Innenwände werden aus 24er Porenbeton, Innenwände in Sanitärbereichen in Leichtbauweise errichtet.
+Lot title [DEU]: Gebäudeautomation - Neubau Zusammenlegung Müllstationen
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung ist die Planung, Lieferung, Montage, Programmierung, Inbetriebnahme und Dokumentation einer Gebäudeautomationsanlage gemäß den anerkannten Regeln der Technik sowie den gültigen Normen und Richtlinien. Die Gebäudeautomation dient der Überwachung, Steuerung, Regelung, Optimierung und Bedienung der technischen Gebäudeausrüstung. Hierzu sind sämtliche erforderlichen Automationsstationen, Feldgeräte, Schaltschränke, Bedien- und Beobachtungseinrichtungen, Kommunikationsnetzwerke sowie Software- und Managementsysteme zu liefern und betriebsfertig zu installieren. Der Leistungsumfang umfasst insbesondere: - Errichtung der ASP 200 - Lieferung und Montage von Automationsstationen, DDC-Reglern, Feldgeräten, Sensoren, Aktoren und Bussystemen. - Erstellung und Implementierung der Steuerungs-, Regelungs- und Überwachungsfunktionen für die zu automatisierenden technischen Anlagen. - Integration der technischen Anlagen, insbesondere Heizungs-, Lüftungs-, Klima-, Kälte-, Sanitär- und elektrotechnischen Anlagen in das Gebäudeautomationssystem. - Herstellung aller erforderlichen Kommunikationsverbindungen und Schnittstellen zu Fremdsystemen. - Durchführung von Funktionsprüfungen, Inbetriebnahme, Probebetrieb und Optimierung der Anlagen.

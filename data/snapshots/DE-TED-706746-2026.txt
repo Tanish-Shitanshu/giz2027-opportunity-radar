@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 706746-2026
+Notice type: can-standard
+Publication date: 2026-10-13+02:00
+Notice title [DEU]: Deutschland – Ingenieur- und Hochbauarbeiten – Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Rohbau - Stahlbeton-Auflager
+Notice title [ENG]: Germany – Engineering works and construction works – Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Rohbau - Stahlbeton-Auflager
+Procedure title [DEU]: Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Rohbau - Stahlbeton-Auflager
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+Winner [DEU]: August Reiners Bauunternehmung GmbH
+CPV: 45220000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 1093dcaa-eae1-47a8-863b-971d8ccaec50
+Official language: DEU
+
+Procedure description [DEU]:
+Bahnhof Berlin Zoologischer Garten BA 5 - Brandschutztechnische Ertüchtigung Fernbahn-Gleishalle - Rohbau - Stahlbeton-Auflager - umfasst Leistungen zur Erstellung von Betonauflagern einschl. Überwachung Betoneinbau, Attikaerhöhungen, sowie Sanierungsmaßnahmen an den Lüftersteinen
+Lot title [DEU]: Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Rohbau - Stahlbeton-Auflager
+
+Lot description [DEU]:
+Bahnhof Berlin Zoologischer Garten BA 5 - Brandschutztechnische Ertüchtigung Fernbahn-Gleishalle - Rohbau - Stahlbeton-Auflager - umfasst Leistungen zur Erstellung von Betonauflagern einschl. Überwachung Betoneinbau, Attikaerhöhungen, sowie Sanierungsmaßnahmen an den Lüftersteinen

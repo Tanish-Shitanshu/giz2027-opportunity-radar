@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881009-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Oberstufenzentrum IGS Kreideberg mit KredO+, Lüneburg
+Notice title [ENG]: Germany – Metalworking – Oberstufenzentrum IGS Kreideberg mit KredO+, Lüneburg
+Procedure title [DEU]: Oberstufenzentrum IGS Kreideberg mit KredO+, Lüneburg
+Buyer [DEU]: Hansestadt Lüneburg
+Winner [DEU]: Metallbau HML GmbH
+CPV: 45262670
+Place of performance (NUTS): DE935
+Procedure type: open
+Contract nature: works
+Total value: 389218 EUR
+Result value: 389218 EUR
+Estimated value: 453000 EUR
+Procedure identifier: a5d4f488-bbc1-4afe-ba72-4d037ebaded8
+Official language: DEU
+
+Procedure description [DEU]:
+Bei der IGS Kreideberg soll ein neues Oberstufengebäude (OSZ) mit Räumen für Stadtteilarbeit gebaut werden. Diese Bauleistung beinhaltet die Metallbauarbeiten für den Zeitraum der Baumaßnahme.
+Lot title [DEU]: Metall- und Stahlbauarbeiten an der IGS Kreideberg
+
+Lot description [DEU]:
+Bei der IGS Kreideberg soll ein neues Oberstufengebäude (OSZ) mit Räumen für Stadtteilarbeit gebaut werden. Diese Bauleistung beinhaltet die Metall- und Stahlbauarbeiten für den Innenraum, das Vordach und den Rettungsbalkon inkl. Fertigung, Fundament, Beschichtung, etc.

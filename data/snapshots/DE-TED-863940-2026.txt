@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 863940-2026
+Notice type: pin-only
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – Baudurchführung - Böschungssanierung Kriegbachufer Altlußheim
+Notice title [ENG]: Germany – Construction work for water projects – Baudurchführung - Böschungssanierung Kriegbachufer Altlußheim
+Procedure title [DEU]: Baudurchführung - Böschungssanierung Kriegbachufer Altlußheim
+Buyer [DEU]: Land Baden-Württemberg, vertreten durch das Regierungspräsidium Karlsruhe - Referat 53.2
+CPV: 45240000, 45246000, 45247200, 45112000
+Place of performance (NUTS): DE128
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Böschungssicherung am nördlichen Kriegbach auf Gemarkung Altlußheim. Zur Sicherung der Böschung am nördlichen Kriegbach auf der Gemarkung Altlußheim ist die Herstellung einer rückverankerten Spundwand vorgesehen.

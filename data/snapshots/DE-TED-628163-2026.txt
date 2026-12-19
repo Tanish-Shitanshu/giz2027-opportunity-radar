@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 628163-2026
+Notice type: can-standard
+Publication date: 2026-09-11+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Neubau Grundschule Grebben/ Fertigteil-Fassade/Klinkerarbeiten
+Notice title [ENG]: Germany – Facade work – Neubau Grundschule Grebben/ Fertigteil-Fassade/Klinkerarbeiten
+Procedure title [DEU]: Neubau Grundschule Grebben/ Fertigteil-Fassade/Klinkerarbeiten
+Buyer [DEU]: Stadt Heinsberg
+Winner [DEU]: Klinkerzentrum Roland Weigel GmbH & CO. KG
+CPV: 45443000
+Place of performance (NUTS): DEA29
+Procedure type: open
+Contract nature: works
+Total value: 574933.01 EUR
+Result value: 574933.01 EUR
+Procedure identifier: 87da5f9f-a82d-4319-ae4e-eb54a4ea88d9
+Official language: DEU
+
+Procedure description [DEU]:
+Klinkerarbeiten
+Lot title [DEU]: Neubau Grundschule Grebben/ Fertigteil-Fassade/Klinkerarbeiten
+
+Lot description [DEU]:
+Baubeschreibung: Das Schulgrundstück befindet sich in heterogener städtebaulicher Lage. Ein markanter Gehölzbestand, vor allem an der südlichen Peripherie des Grundstückes, erweckt den Eindruck einer Schule im Park. Das Baufeld ist eingeschränkt durch die vorhandene und erhaltenswerte Busvorfahrt, sowie durch die Lage des bestehenden Schulgebäudes. Das Bestandsgebäude kann erst nach dem Umzug in das neue Schulgebäude abgerissen werden. Das zweiflügelige neue Schulgebäude platziert sich zwischen dem Bestandsgebäude, der Busvorfahrt und der Sporthalle. Durch die zwei versetzen Gebäudeflügel entstehen gefasste und räumlich definierte Bereiche für den Eingangsvorplatz und gartenseitig für den grünen Schulhof. Die Anordnung des Baukörpers sorgt für eine effektive Schallabschirmung des Schulbinnenbereiches zur Karl-Arnold-Straße und den nordöstlichen Gewerbegebieten. Der bemerkenswerte vorhandene Baumbestand wird durch die Neubaumaßnahme geschont und in die Ensemblegestaltung mit einbezogen. Eingangsbereich und der Ausgang zum Schulhof sind im Erdgeschoss eingerückt und somit überdacht. Materialwahl und Konstruktionsweise, Tragwerkskonzept Das 2-geschossige Gebäudetragwerk wird in Stahlbeton geplant. Die innenliegenden Flurwände werden in Sichtbeton hergestellt. Die vertikalen Lasten werden im Wesentlichen ohne Abfangkonstruktionen in die Gründungsbauteile eingeleitet. Sämtliche Treppenhäuser und Erschließungsschächte werden als gebäudeaussteifende Kerne in Massivbauweise geplant. Über die Deckenscheiben werden die Horizontallasten geschossweise in die Wandscheiben weitergeleitet. Der große Mensabereich kann ohne Unterzüge realisiert werden, die Geschossdecke wird über Rundstützen im EG und dem wandartigen Träger im OG abgefangen. Fassade Die Fassadenfläche besteht aus Ziegelverblendmauerwerk. Türen und Fenster sind überwiegend als Pfosten-Riegel-Konstruktionen geplant. Vor den Öffnungsflügeln sind Lochblechkassetten auf Abstand als Absturzsicherung vorgesehen. Die horizontalen Sichtbetonelemente kragen aus und betonen die Geschossigkeit der Baukörper. Der Sonnenschutz erfolgt über außenliegende Senkrechtmarkise aus textilem Polyestergewebe mit seitlicher, windfester Führung in Schienen. Bauabschnitte Die Umsetzung erfolgt in 2 Bauabschnitten. Der Neubau wird auf dem nördlichen Grundstücksteil erstellt. Während der Bauphase wird das südliche Grundstücksteil mit dem Bestandgebäude durch einen Bauzaun abgetrennt. Die Zugänge zur Bestandsschule und der Sporthalle sind frei zugänglich. Nach Fertigstellung des Neubaus erfolgt der Abriss des Bestandsgebäudes und die Ergänzung der südlichen Freiflächen. Kennzahlen BGF Bruttogeschossfläche: ca. 3.541m2 BRI Bruttorauminhalt: ca. 15.639m3 Fassadenelement 500/92 12,000 St Wärmedämmung hinterlüft.Fassade MW 0,035W/(mK) 2lagig D 180mm 488,000 m2 Abdichtung in/unter Wand D 40-60cm W4-E Elastomerbahn EPDM 466,000 m Hebezeug / Kran psch Kerndämmung Mineralwolle 2lagig 0,035W/(mK) D 180mm WZ 835,000 m2 Klinker-Verblendmauerwerk 835,000 m2 Fensterleibungen/ Elementanschlüsse 525,000 m Dübelanker Stahl niro eindübeln Schalenabst. 240mm 7.344,000 St Mauerwerksabfangung Einzelkonsolanker Stahl niro Laststufe 4kN 475,000 St Perimeterdämmung Sockel W4-E PS Hartschaum XPS 0,040W/(mK) D 180mm 73,000 m

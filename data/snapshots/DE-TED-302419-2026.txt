@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 302419-2026
+Notice type: can-standard
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Betonrohbauarbeiten – GNUE HS Anhalt, Standort Köthen - Forschungsbau "Interdisziplinäres Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) - KKE 3-001 Rohbauarbeiten (SDL 476-25)
+Notice title [ENG]: Germany – Concrete carcassing work – GNUE HS Anhalt, Standort Köthen - Forschungsbau "Interdisziplinäres Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) - KKE 3-001 Rohbauarbeiten (SDL 476-25)
+Procedure title [DEU]: GNUE HS Anhalt, Standort Köthen - Forschungsbau "Interdisziplinäres Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) - KKE 3-001 Rohbauarbeiten (SDL 476-25)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: Toepel Bauunternehmung GmbH
+CPV: 45262311
+Place of performance (NUTS): DEE05
+Procedure type: open
+Contract nature: works
+Total value: 2639946.1 EUR
+Result value: 2639946.1 EUR
+Procedure identifier: e032e7ae-f1c5-40aa-bfd7-33639bde0f91
+Official language: DEU
+
+Procedure description [DEU]:
+KKE 3-001 Rohbauarbeiten
+Lot title [DEU]: GNUE HS Anhalt, Standort Köthen - Forschungsbau "Interdisziplinäres Forschungszentrum für eine nachhaltige Lebensmittelproduktion" (InFonaL) - KKE 3-001 Rohbauarbeiten (SDL 478-25)
+
+Lot description [DEU]:
+1 Psch – Baustelleinrichtung eigenes Gewerk inkl. Winterbaumaßnahmen (allgemeine BE vorhanden) 115 m³ - Bodenaushub und Entsorgung bzw. Verwahrung 550 m³ - Bodeneinbau 140 m³ - Verfüllen von Arbeitsräumen 800 m³ - Ortbeton der Bodenplatte, Fundamente 450 m³ - Ortbeton der Bodenplatte C20/25, d=50 cm 1.950 m² - Fertigteile der Außenwände 2.640 m² - Halbfertigteile Innenwände, d=25cm 115 m² - Ortbeton der Innenwände d=25 cm 1.200 m² - Ortbeton der Deckenplatten C30/37, d=30 cm 150 m – Ortbeton Unterzüge 405 m – Ortbeton Stützen, 25x50cm 4.288 m² - Halbfertigteildecken 180 m² - Attika aus Halbfertigteil d=25cm, H= 1,00m 18 Stk - Treppenläufe als Fertigteil 18 Stk - Spannbetonbinder bis 20 m lang 400 t - Betonstabstahl BSt B 500 (B) 91 m² - Vertikale Abdichtung 2.180 m² - Horizontale und Vertikale Perimeterdämmung

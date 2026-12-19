@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 251637-2026
+Notice type: can-standard
+Publication date: 2026-04-14+02:00
+Notice title [DEU]: Deutschland – Verblendmauerwerk – Los N006 Verblendmauerwerk - Kultur/Kloster/Kyritz
+Notice title [ENG]: Germany – Facing brickwork – Los N006 Verblendmauerwerk - Kultur/Kloster/Kyritz
+Procedure title [DEU]: Los N006 Verblendmauerwerk - Kultur/Kloster/Kyritz
+Buyer [DEU]: Stadt Kyritz
+Winner [DEU]: L + S Verblend GmbH
+CPV: 45262521
+Place of performance (NUTS): DE40D
+Procedure type: open
+Contract nature: works
+Total value: 175394.99 EUR
+Result value: 175394.99 EUR
+Procedure identifier: f54fd1f5-079b-41d6-89a8-5674c36b1996
+Official language: DEU
+
+Procedure description [DEU]:
+Verblendmauerwerk mit Kerndämmung im wilden Verband mit Rollschichten im Sturzbereich, an den Fensterbänke, am Sockel, an der Traufe und am Ortgang. Das Verblendmauerwerk ist komplett an der Fassade mittels Konsolen anzuhängen.
+Lot title [DEU]: Los N006 Verblendmauerwerk - Kultur/Kloster/Kyritz
+
+Lot description [DEU]:
+Das Baugrundstück liegt in Kyritz im Denkmalbereich "Altstadt Kyritz" und dem Bodendenkmal "Altstadt Kyritz". Bei der geplanten Baumaßnahme handelt es sich um den Neubau eines Veranstaltungsgebäude unmittelbar an der Stadtmauer mit Verbindern zu den bestehenden Gebäuden (Museum und Bibliothek). Das Gebäude hat zwei oberirdische Geschosse und ein Dachgeschoss. Das Gebäude ist sechseckig. Die tragenden Außenwände bestehen aus Stahlbeton. Geplant ist eine Vorsatzschale aus Verblendmauerwerk im Dünnformat (DF 240 x 11,5 x 5,2) und Kerndämmung (140 mm). Durch die zu errichtenden Verbinder ist es erforderlich, die Arbeit in zwei Bauabschnitte zu teilen. Verblendmauerwerk mit Kerndämmung im wilden Verband mit Rollschichten im Sturzbereich, an den Fensterbänke, am Sockel, an der Traufe und am Ortgang. Das Verblendmauerwerk ist komplett an der Fassade mittels Konsolen anzuhängen. Fassadenfläche 475 m2 davon Rollschichten 179 m Fenster- und Türöffnungen 23 St Streifenartige Unterbrechung durch den Anschluss von Dächern und Zwischendecken an die Fassaden des Veranstaltungsgebäudes 45 m Gesamtmaßnahme: Bei der geplanten Baumaßnahme handelt es sich um den Neubau eines Veranstaltungsgebäude mit Verbindern. Zeitgleich wird neben dem Neubau der Klausurflügel des ehemaligen Klosters (Bestandsgebäude) zum Museum umgebaut. Das Baugrundstück liegt in Kyritz im Denkmalbereich "Altstadt Kyritz" und dem Bodendenkmal "Altstadt Kyritz".

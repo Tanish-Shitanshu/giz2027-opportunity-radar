@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 421604-2026
+Notice type: can-standard
+Publication date: 2026-06-19+02:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – RW- und SW-Hausanschlüsse, Fettabscheider, 1 Doppelgarage - Errichtung einer LAE III des Landes Sachsen-Anhalt in Stendal, Gebäude 6 und 7 (NSL 482-24)
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – RW- und SW-Hausanschlüsse, Fettabscheider, 1 Doppelgarage - Errichtung einer LAE III des Landes Sachsen-Anhalt in Stendal, Gebäude 6 und 7 (NSL 482-24)
+Procedure title [DEU]: RW- und SW-Hausanschlüsse, Fettabscheider, 1 Doppelgarage - Errichtung einer LAE III des Landes Sachsen-Anhalt in Stendal, Gebäude 6 und 7 (NSL 482-24)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: SeWe Tief- und Rohrleitungsbau Anlagentechnik GmbH
+CPV: 45221250
+Place of performance (NUTS): DEE0D
+Procedure type: open
+Contract nature: works
+Total value: 178500 EUR
+Result value: 178500 EUR
+Procedure identifier: 8756bf51-2296-471c-b8e4-5b578a96b913
+Official language: DEU
+
+Procedure description [DEU]:
+RW- und SW-Hausanschlüsse, Fettabscheider, 1 Doppelgarage (Gebäude 6 und 7)
+Lot title [DEU]: RW- und SW-Hausanschlüsse, Fettabscheider, 1 Doppelgarage - Errichtung einer LAE III des Landes Sachsen-Anhalt in Stendal, Gebäude 6 und 7 (NSL 482-24)
+
+Lot description [DEU]:
+455 m HA-Leitung KG 2000, DN 150, einschl. Erdbau, Tiefe bis 1,50 m- 2,50 m 18 Stk PE-Schächte, DN 600, Schachtabdeckung Kl. D 400, auftriebssicher 5 Stk PE-Schächte, DN 1000, Schachtabdeckung, Kl. D 400, auftriebssicher 2 Stk Schächte Beton DN 1000, Tiefe 1,50-2,00 m 41 m Stz-Rohren DN 150, Tiefe 1,75- 4,00 m 1 Stk Fettabscheideranlage komplett, Größe NS 10, mit 2000 l Schlammfang, aus Stahlbeton, DN 1500, Gesamttiefe: 3,49 m, inkl. Erdbau 1 Stk Probenahmeschacht, inkl. Erdbau 1 Stk. Doppelgarage, bestehend aus 2 Einzelgaragen, komplett, inkl. Bodenplatte, Erdarbeiten, Errichtung Größe je Garage: 6,00x2,98x2,50m (LxBxH) Ausführung je Garage aus Beton C 35/45 mit einem Tor, einem Fenster

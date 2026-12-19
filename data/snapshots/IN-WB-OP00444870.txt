@@ -1,0 +1,38 @@
+Source: World Bank procurement notices
+Notice: OP00444870
+Notice type: Contract Award
+Notice date: 14-May-2026
+Country: India
+Project: P169111 - Second National Ganga River Basin Project
+Bid reference: IN-NMCG-525218-CW-RFB
+Bid description: Development of STP projects at Digha and Kankarbagh in Patna, through Hybrid Annuity based PPP mode.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P169111-Second National Ganga River Basin Project
+Loan/Credit/TF Info:IBRD-91360
+Bid/Contract Reference No:IN-NMCG-525218-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Development of STP projects at Digha and Kankarbagh in Patna, through Hybrid Annuity based PPP mode.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2019/07/19
+Duration of Contract
+18 Year(s)
+Awarded Bidder(s):
+VA TECH WABAG LIMITED (343831)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 12697740393.46
+Signed Contract price
+INR 12697740393.46
+Beneficial Ownership Details
+VA TECH WABAG LIMITED (343831)
+[REDACTED]

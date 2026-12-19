@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 176191-2026
+Notice type: cn-standard
+Publication date: 2026-03-13+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Rohbau, Gründung, Abdichtung
+Notice title [ENG]: Germany – Structural shell work – Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Rohbau, Gründung, Abdichtung
+Procedure title [DEU]: Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Rohbau, Gründung, Abdichtung
+Buyer [DEU]: Stadt Wuppertal
+CPV: 45223220, 45111100, 45221250, 45210000
+Place of performance (NUTS): DEA1A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-13+02:00
+Procedure identifier: b3f3adec-b7d2-4a7c-857c-b617debbf40c
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten und Fundament-/Rohbauarbeiten, Baustelleneinrichtung, Baustraße ca. 990m², Abbruch Stahlbeton, Aushub Fundamente Rohrgräben, Dränage, Entwässerung, Leerrohre, Abdichtung, Dämmung, Beton -/ Stahlbetonarbeiten, KS-Mauerwerk 24-36cm,
+Lot title [DEU]: Turnhalle Dietrich-Bonhoeffer-Weg 1, Neubau des Umkleidegebäudes, Rohbau, Gründung, Abdichtung
+
+Lot description [DEU]:
+Erdarbeiten und Fundament-/Rohbauarbeiten, Baustelleneinrichtung, Baustraße ca. 990m², Abbruch Stahlbeton, Aushub Fundamente Rohrgräben, Dränage, Entwässerung, Leerrohre, Abdichtung, Dämmung, Beton -/ Stahlbetonarbeiten, KS-Mauerwerk 24-36cm,

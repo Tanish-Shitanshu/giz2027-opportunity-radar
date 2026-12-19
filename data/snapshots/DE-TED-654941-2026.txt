@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 654941-2026
+Notice type: can-standard
+Publication date: 2026-09-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung Sporthalle Breckenheim
+Notice title [ENG]: Germany – Structural shell work – Sanierung Sporthalle Breckenheim
+Procedure title [DEU]: Sanierung Sporthalle Breckenheim
+Buyer [DEU]: Landeshauptstadt Wiesbaden - Der Magistrat - Hochbauamt
+Winner [DEU]: Ochs GmbH
+CPV: 45223220, 45422000
+Place of performance (NUTS): DE714
+Procedure type: open
+Contract nature: works
+Total value: 1128670.52 EUR
+Result value: 1128670.52 EUR
+Procedure identifier: b07f13f8-1c26-4c38-b2d1-67e5ef173354
+Official language: DEU
+
+Procedure description [DEU]:
+Los 001 Rohbau / Holzbau (BA 2)
+Lot title [DEU]: Sanierung Sporthalle Breckenheim
+
+Lot description [DEU]:
+Umfang der wesentlichen Arbeiten: - ca. 610 cbm Erdaushub - ca. 540 qm Perimeterdämmung - ca. 170 lfm Stahlbeton-Streifenfundamente - ca. 520 qm Stahlbeton-Bodenplatte einschließlich Betonstahlmatten und -stabstahl - ca. 360 qm Holzrahmenbau-Außenwände - ca. 340 qm Holzrahmenbau-Innenwände - ca. 520 qm Brettstapeldecke - ca. 85 qm Holzrahmenbau-Attika - ca. 105 qm Pfosten-Riegel-Fassade - ca. 7 stk Fenster - ca. 2 stk Außentüren

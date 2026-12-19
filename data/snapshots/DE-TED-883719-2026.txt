@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883719-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Stützmauern – Verkehrsknoten Marzahn; Bauleistung Ingenieurbauwerke Brückenknoten 2 Nordseite
+Notice title [ENG]: Germany – Supporting walls – Verkehrsknoten Marzahn; Bauleistung Ingenieurbauwerke Brückenknoten 2 Nordseite
+Procedure title [DEU]: Verkehrsknoten Marzahn; Bauleistung Ingenieurbauwerke Brückenknoten 2 Nordseite
+Buyer [DEU]: Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt
+CPV: 45262620, 45111000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-29+01:00
+Procedure identifier: d4c44b17-1dce-4c9f-aa74-0aae1f2d7681
+Official language: DEU
+
+Procedure description [DEU]:
+150 t Stahlkonstruktion zurück bauen und entsorgen, 1.340 m3 Stahlbeton abbrechen und entsorgen, 2.700 m3 Baugrubenaushub, 2.700 m3 Boden einbauen, 890 m2 Konstruktionsspundwand herstellen, 300 m2 Stahlspundwand als Baugrubenverbau herstellen, 580 m2 Trägerbohlwand als Baugrubenverbau herstellen, 230 m3 Stahlbeton herstellen, 44 t Betonstahl liefern und einbauen, 160 m Füllstabgeländer.
+Lot title [DEU]: Verkehrsknoten Marzahn, Bauleistung Ingenieurbauwerke Brückenknoten 2 Nordseite
+
+Lot description [DEU]:
+50 t Stahlkonstruktion zurück bauen und entsorgen, 1.340 m3 Stahlbeton abbrechen und entsorgen, 2.700 m3 Baugrubenaushub, 2.700 m3 Boden einbauen, 890 m2 Konstruktionsspundwand herstellen, 300 m2 Stahlspundwand als Baugrubenverbau herstellen, 580 m2 Trägerbohlwand als Baugrubenverbau herstellen, 230 m3 Stahlbeton herstellen, 44 t Betonstahl liefern und einbauen, 160 m Füllstabgeländer

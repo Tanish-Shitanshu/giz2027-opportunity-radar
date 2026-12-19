@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00419357
+Notice type: Contract Award
+Notice date: 06-Jan-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU BIRBHUM-447349-CW-RFB
+Bid description: Construction,Installation,maintenance of 7nos Dug Well Along With SolarWater Pump i.e. POLASHBAN(392),GOHALIARA(239),GOHALIARA(218),GOHALIARA(298),GOHALIARA(1538),GOHALIARA(1493),GOHALIARA(129) PDW at Plot-392, JL-67,Mouza-Polashban and Plot-239,218,298,1
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU BIRBHUM-447349-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction,Installation,maintenance of 7nos Dug Well Along With SolarWater Pump i.e. POLASHBAN(392),GOHALIARA(239),GOHALIARA(218),GOHALIARA(298),GOHALIARA(1538),GOHALIARA(1493),GOHALIARA(129) PDW at
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/02/06
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+M/S. MAA MANGALCHANDI ENTERPRISE (740216)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 4999988.00
+Signed Contract price
+INR 4999988.00
+[REDACTED]

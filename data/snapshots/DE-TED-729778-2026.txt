@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 729778-2026
+Notice type: cn-standard
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – APw Heinersdorf, Neubau als Schachtpumpwerk - VP 3.1: Erd-, Tief-, Beton- und Wasserhaltungsarbeiten
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – APw Heinersdorf, Neubau als Schachtpumpwerk - VP 3.1: Erd-, Tief-, Beton- und Wasserhaltungsarbeiten
+Procedure title [DEU]: APw Heinersdorf, Neubau als Schachtpumpwerk - VP 3.1: Erd-, Tief-, Beton- und Wasserhaltungsarbeiten
+Buyer [DEU]: Berliner Wasserbetriebe
+CPV: 45221250, 45240000, 45262300
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: 1c19a15f-eddc-493e-86ca-0b595d8e30b8
+Official language: DEU
+
+Procedure description [DEU]:
+Erstellung einer Baugrube inkl. Polymerbetonpumpenschacht und eines umhüllenden Erddruckschachtes aus Stahlbeton, inkl. notwendiger Erdarbeiten
+Lot title [DEU]: APw Heinersdorf, Neubau als Schachtpumpwerk - VP 3.1: Erd-, Tief-, Beton- und Wasserhaltungsarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung, Erdarbeiten, Spundwandarbeiten, GEWI-Pfähle, Düsenstrahlarbeiten, Unterwasserbetonarbeiten, Wasserhaltungsarbeiten, Polymerbeton, Stahlbetonarbeiten

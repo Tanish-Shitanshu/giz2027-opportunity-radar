@@ -1,0 +1,15 @@
+Source: World Bank procurement notices
+Notice: OP00449222
+Notice type: Invitation for Bids
+Notice date: 05-Jun-2026
+Country: India
+Project: P157929 - Assam Inland Water Transport Project
+Bid reference: IN-IWT-512844-CW-RFB
+Bid description: Supply, Installation, Testing and Commissioning of IT and Audio Video system at existing IWT office building at Ulubari, Guwahati-7 to be transferred to AIWCL.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-06-05T00:00:00Z
+Contact organization: Directorate of Inland Water Transport, Assam
+
+Notice text:
+E-Procurement Notice :: Request for Bids Name of Project : Assam Inland Water Transport Project (AIWTP) RFB Reference no : IN-IWT-512844-CW-RFB (R) Assignment Title : Supply, Installation, Testing and Commissioning of IT and Audio Video system at existing IWT office building at Ulubari, Guwahati-7 to be transferred to AIWCL. Estimated Project Cost : INR 56,12,314.00 only The Government of India has obtained financing from the World Bank towards cost of the Assam IWT Project. Under the project, State Project Director, Assam Inland Water Transport Development Society (AIWTDS) invites Request for Bid through National Open Competitive bidding process from eligible bidders for the aforesaid assignment. Complete documents of the RFB shall be available on website www.assamtenders.gov.in & www.aiwtdsociety.assam.gov.in Intending bidders are required to register at e-tender portal of the Assam Govt. www.assamtenders.gov.in and participate through e-tender portal only. The last date and time of online submission of bid is on 22/12/2025 at 14:00 HRS(IST).

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 314303-2026
+Notice type: cn-standard
+Publication date: 2026-05-07+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – Ersatzneubau der Überführung St578, BW 454b BMP
+Notice title [ENG]: Germany – Motorway construction works – Ersatzneubau der Überführung St578, BW 454b BMP
+Procedure title [DEU]: Ersatzneubau der Überführung St578, BW 454b BMP
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Nordbayern
+CPV: 45233110, 45233124, 45111000, 45221111
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: 71ce1a7d-3d01-4979-b73a-0c964b13da2d
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau der Überführung St578, BW 454b
+Lot title [DEU]: Ersatzneubau der Überführung St578, BW 454b BMP
+
+Lot description [DEU]:
+Die Baumaßnahme umfasst den Ersatzneubau des Brückenbauwerks BW 454b als Rahmenbauwerk in Stahlverbundbauweise. Die Brücke überführt die Staatsstraße St 578 über die Bundesautobahn BAB A81. - Erdbau / Baugrubenaushub: 21 000 m³ - Einbau / Hinterfüllung: 17 000 m³ - Stahlbeton: 2950 m³ - Betonstahl: 560 to - Konstruktionsstahl: 370 to - Überbauabdichtung: 960 m² - Verbauten: 400 m² - Abbruch Beton: 1990 m³ - Asphaltbauweise: 4900 m²

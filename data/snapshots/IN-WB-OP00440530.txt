@@ -1,0 +1,38 @@
+Source: World Bank procurement notices
+Notice: OP00440530
+Notice type: Contract Award
+Notice date: 23-Apr-2026
+Country: India
+Project: P505190 - Bihar Water Security and Irrigation Modernization Project
+Bid reference: IN-BIHAR/WRD/BWSIMP/WORKS/25-26/ESML
+Bid description: Raising, Strengthening and Construction of Flexible Pavement Road on ESML (Total Length – 31.985 Km) with Restoration of 7 Nos. stud and Construction of 13 Nos. new studs From Km 14.00 to Km 26.275 of ESML under Proposed BWSIMP
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P505190-Bihar Water Security and Irrigation Modernization Project
+Loan/Credit/TF Info:IBRD-98780
+Bid/Contract Reference No:IN-BIHAR/WRD/BWSIMP/WORKS/25-26/ESML
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Raising, Strengthening and Construction of Flexible Pavement Road on with Restoration of 7 Nos. stud and Construction of 13 Nos. new studs from Km 14.00 to Km 26.275 of ESML under BWSIMP
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/04/08
+Duration of Contract
+32 Month(s)
+Awarded Bidder(s):
+NIRAJ CEMENT STRUCTURALS LTD. (1045338)
+[REDACTED]
+Country: India
+YOJAKA (INDIA) PVT. LTD. (1045341)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 2568960663.00
+Signed Contract price
+INR 2568960663.00

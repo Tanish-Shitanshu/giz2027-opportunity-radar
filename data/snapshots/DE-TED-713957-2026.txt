@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 713957-2026
+Notice type: cn-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten für den Neubau des Berufskollegs Meschede
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten für den Neubau des Berufskollegs Meschede
+Procedure title [DEU]: Rohbauarbeiten für den Neubau des Berufskollegs Meschede
+Buyer [DEU]: Hochsauerlandkreis
+CPV: 45223220, 45000000, 45262311
+Place of performance (NUTS): DEA57
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-27+01:00
+Procedure identifier: 7e31fa18-4414-45ca-a6c5-c063c9a8f9f6
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für den Neubau des Berufskollegs Meschede
+Lot title [DEU]: Rohbauarbeiten für den Neubau des Berufskollegs Meschede
+
+Lot description [DEU]:
+Rohbauarbeiten zum Neubau des Berufskollegs in Meschede Der Neubau des Berufskollegs ist als 3-geschossiger Massivbau ohne Unterkellerung mit Flachdach geplant: Grundfläche: ca. 6.400 m2 inkl. Innenhof Nord (ca. 750 m2) und Innenhof Süd (ca. 600 m2) Geschossfläche: ca. 15.000 m2 (ohne Innenhöfe) Gebäudekontur: ca.115 m x 56 m Gebäudehöhe: ca. 14,5 m (Planum bis OK Attika) Gebäudeklasse: 5 - Vorab für Tiefbau: Winkelstützwand in Ortbeton ausführen - Gründung und Einbau Flächendrainage - Bodenplatte mit Aufzugsschacht und Übergabeschacht Hauseinführung - Wandelemente aus Betonfertigteilen und Ortbeton - Deckenelemente mit Spannbetonhohldielen und Filigrandeckenelementen - Fertigteiltreppen - Mauerwerkswände Konkretere Angaben sind den Vergabeunterlagen zu entnehmen.

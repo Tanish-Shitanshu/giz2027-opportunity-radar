@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 625578-2026
+Notice type: cn-standard
+Publication date: 2026-09-10+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – rekoSUN, BP2 - Bauabschnitt 0 – Neubau Bereitstellungshalle, Gebäude F10
+Notice title [ENG]: Germany – Structural shell work – rekoSUN, BP2 - Bauabschnitt 0 – Neubau Bereitstellungshalle, Gebäude F10
+Procedure title [DEU]: rekoSUN, BP2 - Bauabschnitt 0 – Neubau Bereitstellungshalle, Gebäude F10
+Buyer [DEU]: Stadt Nürnberg - Stadtentwässerung und Umweltanalytik Nürnberg
+CPV: 45223220, 44163110, 45223500, 45261213, 45262212, 45262520
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: b9ad030e-34af-4b53-b16b-2e0f4022de05
+Official language: DEU
+
+Procedure description [DEU]:
+Übergeordnete Baustelleneinrichtung einschl. Verkehrssicherungsmaßnahmen 70 m geschlosserner Bauzaun; 80m offener Bauzaun, Baustrom- und Bauwasseranschlüsse Herstellen 72 m2 gebohrten Trägerbohlverbau mit 20 Stck 4,85m Verbauträgern 800 m3 Erdarbeiten / Bodenaustausch, Rohbauarbeiten Ortbeton; 30m3 Einzel- und Streifenfundamente, 15m3 Bodenplatten, 140m3 Innen-und Außenwände + Stützen, 25m3 Unterzüge mit oberseitigen Gefälle, umlaufende Attikaausbildung tragende Dachfläche mit Trapezblech auf umlaufenden Auflagerwinkel Rohbauarbeiten mit Erdungs- und Blitzschutzleistung 120 m Rohrleitungen bis DN200 einschl. Rohrgräben für Entwässerung Regenwasser Erdarbeiten und Herstellung Tunnelrigole einschl. der Schächte
+Lot title [DEU]: rekoSUN, BP2 - Bauabschnitt 0 – Neubau Bereitstellungshalle, Gebäude F10
+
+Lot description [DEU]:
+Übergeordnete Baustelleneinrichtung einschl. Verkehrssicherungsmaßnahmen 70 m geschlosserner Bauzaun; 80m offener Bauzaun, Baustrom- und Bauwasseranschlüsse Herstellen 72 m2 gebohrten Trägerbohlverbau mit 20 Stck 4,85m Verbauträgern 800 m3 Erdarbeiten / Bodenaustausch, Rohbauarbeiten Ortbeton; 30m3 Einzel- und Streifenfundamente, 15m3 Bodenplatten, 140m3 Innen-und Außenwände + Stützen, 25m3 Unterzüge mit oberseitigen Gefälle, umlaufende Attikaausbildung tragende Dachfläche mit Trapezblech auf umlaufenden Auflagerwinkel Rohbauarbeiten mit Erdungs- und Blitzschutzleistung 120 m Rohrleitungen bis DN200 einschl. Rohrgräben für Entwässerung Regenwasser Erdarbeiten und Herstellung Tunnelrigole einschl. der Schächte

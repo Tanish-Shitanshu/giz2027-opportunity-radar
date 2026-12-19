@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 3987-2026
+Notice type: cn-standard
+Publication date: 2026-01-06+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Entsorgungszentrum Reutlingen, Erd- und Rohrlegearbeiten Phase 1
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Entsorgungszentrum Reutlingen, Erd- und Rohrlegearbeiten Phase 1
+Procedure title [DEU]: Entsorgungszentrum Reutlingen, Erd- und Rohrlegearbeiten Phase 1
+Buyer [DEU]: Technische Betriebsdienste Reutlingen
+CPV: 45200000, 45000000, 45221200, 45230000, 45231110, 45233200
+Place of performance (NUTS): DE141
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-05+01:00
+Procedure identifier: 68d23a82-dec1-4ced-a965-873867a3a1ba
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Stahlbeton-, Asphalt- und Entwässerungskanalarbeiten
+Lot title [DEU]: Entsorgungszentrum Reutlingen, Erd- und Rohrlegearbeiten Phase 1
+
+Lot description [DEU]:
+Tiefbauarbeiten zur Herstellung einer Müllumschlagstation mit Wertstoffhof. - Bodenbewegungen 5.000 m³ - Grabenarbeiten 1.500 m³ - Befestigung (Asphalt und Betonbodenplatten) von ca. 12.000 m² Fläche - Rohrleitungsbau Abwasser ca. 1.800m inkl. Schachtbauwerke - Pumpstation mit Druckleitung ca. 200m - Stahlbetonrückhaltebecken 4x (25m³, 75 m³, 130m³, 500m³) - 140m Stützwand als Stahlbetonwand Höhe 5-6m - 100m Abwurfkante als Stahlbetonwand Höhe ca. 3m - Herstellung einer Überfahrt aus Wellstahlrohren - Diverse Fundamente

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 712376-2026
+Notice type: cn-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Neubau KA Ober-Eschbach, Betriebsgebäude VE04_01 - Neubau eines Betriebsgebäudes
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Neubau KA Ober-Eschbach, Betriebsgebäude VE04_01 - Neubau eines Betriebsgebäudes
+Procedure title [DEU]: Neubau KA Ober-Eschbach, Betriebsgebäude VE04_01 - Neubau eines Betriebsgebäudes
+Buyer [DEU]: Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -
+CPV: 45252100, 45213000
+Place of performance (NUTS): DE718
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-21+02:00
+Procedure identifier: 040175fc-122a-47fc-a242-c4ecdf882d54
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Betriebsgebäudes
+Lot title [DEU]: Neubau KA Ober-Eschbach, Betriebsgebäude VE04_01 - Neubau eines Betriebsgebäudes
+
+Lot description [DEU]:
+Der Auftraggeber plant den Neubau der Kläranlage. Ein Teil dieses Projektes ist der Neubau des Betriebsgebäudes sowie der dazugehörigen erdverlegten Leitungen und Schächte. Es handelt sich bei dieser Ausschreibung um eine GU-Ausschreibung für die gebrauchstaugliche Errichtung des Betriebsgebäudes. Abmessungen und Beschreibung des Betriebsgebäudes: Es handelt sich um ein freistehendes zweigeschossiges Gebäude zuzüglich Kellergeschoss mit einer Grundfläche von ca. 680 m2. Das Gebäude wird in Massivbauweise mit einer Bodenplatte, 2 Geschossdecken und einem Flachdach aus Stahlbeton erstellt. Die tragenden Außen- und Innenwände werden aus Kalksandsteinmauerwerk erstellt. Wo erforderlich wurden Stahlbetonstützen ergänzt. Nichttragende Innenwände werden als Gipskartonständerwände und in Nassbereichen aus KS-Mauerwerk realisiert. Das Kellergeschoss ist als "weiße Wanne" geplant und wird mit WU-Beton ausgeführt. Zusätzlich werden alle erdberührten, wasserbelasteten Stahlbetonbauteile mit einem wasserseitig angeordnetem Frischbetonverbund-System versehen. Die Gebäudehülle erhält eine Mineralwolldämmung mit einer Putzfassade im Erdgeschoss und einer Metall-Vorhangfassade im Obergeschoss. Für die Dachfläche ist eine extensive Begrünung vorgesehen. Eine aufgeständerte Lüftungsanlage ist auf dem Dach zu installieren. Zum Leistungsumfang dieser Vergabeeinheit gehört unter anderem: - Erdarbeiten für Errichtung der Baugrube des Betriebsgebäudes und der dazugehörigen erdverlegten Leitungen und Schächte, - Rohbau Betriebsgebäude, - Ausbau Betriebsgebäude, - Technische Gebäude Ausrüstung (TGA), - EMSR, - Erdverlegte Leitungen Brauchwasser, Trinkwasser, Regen- und Mischwasserkanäle bis zu Übergabestellen bzw. Übergabeschächten. Im Wesentlichen sind folgende Massen ausgeschrieben: - Erdaushub: ca. 2.650 m3, - Bodenentsorgung: ca. 5.800 t, - Verfüllung mit Lieferboden: ca. 1.600 m3, - Beton und Stahlbeton: ca. 920 m3, - Betonstahl: ca. 130 t, - KS-Mauerwerk: ca. 1.900 m2.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 345652-2026
+Notice type: can-standard
+Publication date: 2026-05-20+02:00
+Notice title [DEU]: Deutschland – Verglasungsarbeiten – Fensterarbeiten-Brandschutzelemente GS Buggingen
+Notice title [ENG]: Germany – Glazing work – Fensterarbeiten-Brandschutzelemente GS Buggingen
+Procedure title [DEU]: Fensterarbeiten-Brandschutzelemente GS Buggingen
+Buyer [DEU]: Gemeinde Buggingen
+Winner [DEU]: Winterhalter & Maurer GmbH
+CPV: 45441000, 45443000, 45343100
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Procedure identifier: 4cba813d-fa94-4c83-9233-9af2ca6ca1b0
+Official language: DEU
+
+Procedure description [DEU]:
+Fenster-/Verglasungsarbeiten - Innen-/Brandschutzelemente
+Lot title [DEU]: Fensterarbeiten-Brandschutzelemente GS Buggingen
+
+Lot description [DEU]:
+Bei diesem Bauvorhaben handelt es sich um die Sanierung und Erweiterung der Grundschule in 79246 Buggingen. Auf einem zum Teil aufgefüllten Hang-Grundstück neben der bestehenden Schule soll der nicht unterkellerte 2-geschossige Schulanbau mit den dazugehörenden Freiflächen und einem neuen Innenhof entstehen. Die Schule erhält in dem L-förmigen Erweiterungsbau im EG mehrere neue Betreuungsräume, eine Mensa mit Küche und Lager und zusätzliche Sanitärräume. Im OG sind vier neue Klassenräume sowie eine Technik- und Lüftungszentrale vorgesehen. Der Erweiterungsbau ist als Massivbau (Ortbetonwände 20 cm) mit Wärmedämm-Verbundsystem (MW 16 cm) geplant. Das Gebäude wird mit einem Flachdach 0° (Stahlbeton 22cm) und PS-Dachdämmung (i.M. 20 cm) versehen. Die Blechnerarbeiten sollen in Titanzink ausgeführt werden. Das Haus erhält eine Photovoltaikanlage und eine Lüftungsanlage mit Wärmerückgewinnung. Die Innen- und Außenwände werden zum großen Teil verputzt und mit Farbe beschichtet. Die Fenster und Jalousien sind in Aluminium vorgesehen. Im gesamten Gebäude werden, außer im Technikbereich, abgehängte Akustikdecken eingeplant. Die Innentüren (mit / ohne Brandschutzanforderungen) werden teilweise in Glas, teilweise in Holzwerkstoffen ausgeführt. Die mobilen Trennwände, Wc-Trennwände, Fensterbänke und Einbaumöbel werden ebenfalls in Holzwerkstoffen ausgeführt.

@@ -1,0 +1,93 @@
+Source: World Bank procurement notices
+Notice: OP00468622
+Notice type: Invitation for Bids
+Notice date: 14-Sep-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: IN-DRINKING WATER-554222-CW-RFQ
+Bid description: UJN - Repair & Restoration of Protection work and retaining wall at 1100 KL OHT damage under Dhalwala Census Town water supply Scheme in Block- Narendra Nagar, Dist- Tehri
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-09-21T00:00:00Z
+Contact organization: CERC-Drinking Water
+
+Notice text:
+REQUEST FOR QUOTATIONS
+Procurement of Works under RFQ/Shopping Procedures
+E-Procurement Notice
+(Two-Envelope with e-Procurement Bidding Process)
+Project:  Uttarakhand Disaster Preparedness & Resilience Project (U-PREPARE)
+Contract title:  Survey, Design & Construction of Protection Work Of Retaining Wall, Boundary Wall, Staff Quarter etc. Under Dhalwala Census Town Water Supply Scheme At Dhalwala, Rishikesh, Dist. Tehri (Completion Period 12 Month)
+RFQ No:  IN-DRINKING WATER-554220-CW-RFQ/UJN-
+Date: 31.08.2026
+Applicable Procurement Guidelines/Regulations Date: Sep 2025
+Government of India has received fund for financing from the World Bank towards the cost of the Uttarakhand Disaster Preparedness & Resilience Project (U-PREPARE) and intends to apply part of the proceeds of this credit to eligible payments under the contract for which this request for quotations is issued. The implementing agency, Uttarakhand Peyjal Nigam (UJN) through its General Manager, Project Implementation Unit, Head Office, 11 Mohani Road,  Uttarakahnd Peyjal Nigam, Dehradun on behalf of Program Manager, PIU, DDWS (Department of Drinking Water and Sanitation), invites quotations electronically from eligible bidders for construction of the following work, which will be executed by s.The Executive Engineer, World Bank Project Unit, Uttarakhand Peyjal Nigam (UKPJN), Dehradun on behalf of the employer, as per following details:
+Brief Description
+of the Works
+Period of
+Completion
+Quotation Security (Rs.)
+Cost of document
+(Rs.)
+Survey, Design & Construction of Protection Work Of Retaining Wall, Boundary Wall, Staff Quarter etc. Under Dhalwala Census Town Water Supply Scheme At Dhalwala, Rishikesh, Dist. Tehri
+09 Months
+2,00,0 00.00
+4,000.00 + 18% GST
+2.         This e-Procurement notice includes the following documents to facilitate preparation and submission of quotations, criteria for qualification, evaluation, and for award of contract; and relevant forms to be filled by the bidders. Implementing Agency has not issued a separate RFQ document for this purchase. The e-Procurement notice including the various documents and forms to be filled etc. can be downloaded free of cost by logging on to the website www.uktenders.gov.in. The bidders would be required to register in the website which is free of cost.
+i.          Indicative Layout Drawings of the works;
+ii.         Environmental & Social Screening Report & ESMP;
+iii.       Detailed Bill of Quantities, with estimated rates and prices;
+iv.        Technical Specifications;
+v.         Instructions to Bidders;
+vi.        Qualification Information;
+vii.       Format for Submission of Quotation;
+viii.     Criteria for Evaluation and Award of Contract;
+ix.        Relevant Forms; and
+x.         Draft Contract Agreement format which will be used for finalizing the agreement for this Contract.
+3.         For submission of Quotation, the Bidder is required to have Digital Signature Certificate (DSC) from one of the Certifying Authorities authorized by Government of India for issuing DSC. Bidders can see the list of licensed CAs from the link (www.cca.gov.in). Bidders who have not obtained the user ID and password for participating in e-procurement in this Project, may obtain the same from the website: www.uktenders.gov.in.
+4.        The Quotation shall be accompanied by the following documents, the originals of which must be submitted to the Office of the Executive Engineer, World Bank Project Unit, Uttarakhand Peyjal Nigam, Dehradun, on or before the quotation submission deadline:
+Quotation Security of the amount as indicated in above table, drawn in favour of Executive Engineer, World Bank Project Unit, Uttarakhand Peyjal Nigam, Dehradun. The Quotation Security must be in form of FDR or Bank Guarantee only and to be valid for 90 days beyond the validity of the Quotation.
+B.    Cost of Document as indicated in above table drawn in favour of Executive Engineer, World Bank Project Unit, Uttarakhand Peyjal Nigam, Dehradun in form of DD only.
+C. An original Affidavit on the 100 Rs. non-judicial stamp paper duly signed by the authorized signatory, certifying that all information and documents submitted as part of the Quotation are true, correct, complete, and authentic, and that no material information has been concealed or misrepresented.
+Non submission of the above documents will lead to disqualification of the bidder
+5.        Quotations, both Technical Part and Financial Part shall be submitted on www.uktender.gov.in in separate envelopes on or before 15.00 hours on 21.09.2026. Any quotation or modifications to quotation received outside e-procurement system will not be considered. The electronic bidding system would not allow late submission of quotations. The ‘Technical Part’ of the Quotations will be opened online on  21.09.2026 at 16.00 hours, this can also be viewed by the bidders online. The summary of quotation opening of technical part will be generated and uploaded online.
+6.        If the implementing agency’s office happens to be closed on the date of opening of the Quotations as specified, the ‘Technical Part’ of the Quotations will be opened on the next working day at the same time. The Financial Parts of the Quotations shall remain unopened in the e-procurement system, until the subsequent online opening, following the evaluation of the Technical Parts of the Quotations.
+7.        Other details can be seen in the RFQ document. The implementing agency shall not be held liable for any delays due to system failure beyond its control. A Bidder requiring any clarification of the RFQ document may notify the Implementing agency online or may visit the office of the implementing agency at the address given below.
+8.        Clarifications, Amendments & Pre-bid meeting: A Pre-Bid meeting will be held on 07/09/2026 at 11:00 AM in the Office of The General Manager, Project Implementation Unit, Head Office, 11 Mohani Road,  Uttarakahnd Peyjal Nigam, Dehradun. Clarifications may be requested by 07.09.2026 1500 hrs. Response of the Employer including a description of the inquiry, but without identifying its source, shall be uploaded on the e-procurement portal for information of all Bidders. It is the bidder’s responsibility to check on the e- procurement portal, for any clarifications or amendments to the bidding documents.
+Note: The intended Bidders wishing to participate in Pre-Bid meeting virtually are requested to send their request by dated 06/09/2026, 17:00hrs on e-mail [REDACTED],  for sending virtual meeting link.
+(Er. Pallavi Kumari)
+GENERAL MANAGER,
+PROJECT IMPLEMENTATION UNIT,
+UTTARAKHAND PEYJAL NIGAM,
+HEAD OFFICE, 11 MOHANI ROAD,
+DEHRADUN,
+Letter No.                     /        Nivida             /                                 Dated                /      / 2026
+Copy to following for information & necessary action:-
+Program Manager, PIU DDWS/SPSU.
+Chief Engineer (HQ/ Garhwal/Kumaun), Uttarakhand Peyjal Nigam, Dehradun/ Pauri/Haldwani.
+Additional Program Director (U-Prepare), USDMA Building, IT Park, Dehradun.
+General Manager (EAP), Uttarakhand Peyjal Nigam, Dehradun.
+Executive Engineer, World Bank Project Unit, Uttarakhand Peyjal Nigam, Dehradun for preparing the errorless Bid Document of the above scheme timely & publish the NIT enclosed in two widely circulated Local News Papers for wide publicity of the Tenders (Enclosed as mentioned).
+Office notice board.
+GENERAL MANAGER
+Letter no                       /                                                /                           Dated
+NOTICE INVITING QUOTATION
+The Government of India has received financing from the World Bank towards the cost of the U-PREPARE and intends to apply part of the proceeds for following packages of works. On behalf of Programme Manager, PIU DDWS, General Manager, Project Implementation Unit, Head Office, 11 Mohani Road,  Uttarakahnd Peyjal Nigam, Dehradun invites e-quotation for the following works. Quotation documents in English will be available on website https://uktenders.gov.in from dated 31.08.2026, 17.00 hours to 21.09.2026, 15.00 hours and may be downloaded by interested eligible bidders from the website. Quotation must be submitted online on the above mentioned website.
+Brief Description
+of the Works
+Period of
+Completion
+Quotation Security (Rs.)
+Cost of document
+(Rs.)
+Survey, Design & Construction of Protection Work Of Retaining Wall, Boundary Wall, Staff Quarter etc. Under Dhalwala Census Town Water Supply Scheme At Dhalwala, Rishikesh, Dist. Tehri
+09 Months
+2,00,0 00.00
+4,000.00 + 18% GST
+Note:-    1. The corrigendum for the above package will be uploaded on website- https://uktenders.gov.in.
+2. For any clarification or information, bidders may contact on E mail ID- [REDACTED]
+GENERAL MANAGER,
+PROJECT IMPLEMENTATION UNIT,
+UTTARAKHAND PEYJAL NIGAM,
+HEAD OFFICE, 11 MOHANI ROAD,
+DEHRADUN,

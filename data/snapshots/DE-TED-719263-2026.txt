@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 719263-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BMP Ersatzneubau Bruecke BW2 u. 2a Unterhaching
+Notice title [ENG]: Germany – Construction work – BMP Ersatzneubau Bruecke BW2 u. 2a Unterhaching
+Procedure title [DEU]: BMP Ersatzneubau Bruecke BW2 u. 2a Unterhaching
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südbayern
+CPV: 45000000, 45233100, 45233110, 45221100, 45221111
+Place of performance (NUTS): DE21H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-19+01:00
+Procedure identifier: a73d6296-7452-4b0a-acd6-17ef6374257a
+Official language: DEU
+
+Procedure description [DEU]:
+A 995 München Giesing - AK Brunnthal Ersatzneubau Brücke BW 2 und 2a Unterhaching
+Lot title [DEU]: BMP Ersatzneubau Bruecke BW2 u. 2a Unterhaching
+
+Lot description [DEU]:
+BMP Ersatzneubau Bruecke BW2 u. 2a Unterhaching Ersatzneubau Brücke BW 2 und BW 2a in AS Unterhaching-Nord auf A995 Abbrucharbeiten Ersatzneubau Stahlbeton/Spannbeton Ausstattung Brückenbauwerk

@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00485338
+Notice type: Invitation for Bids
+Notice date: 03-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569388-CW-RFB
+Bid description: Removal and disposal of silt accumulated  in the Reservoir including cuneate of Ganvi Power House stage-II which was damaged due to heavy flood in Ganvi Khad on dated.13.08.2025 for the year 2025-26.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-12-03T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+NOT FOR PUBLISHING
+Removal and disposal of silt accumulated in the reservoir incluing cuneate of Ganvi Power.House Stage-ll which was deposited due to heavy flood in Ganvi Khad

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 87829-2026
+Notice type: cn-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Bauhauptarbeiten Kleinwachau Haus A
+Notice title [ENG]: Germany – Building construction work – Bauhauptarbeiten Kleinwachau Haus A
+Procedure title [DEU]: Bauhauptarbeiten Kleinwachau Haus A
+Buyer [DEU]: Epilepsiezentrum Kleinwachau gemeinnützige GmbH
+CPV: 45210000
+Place of performance (NUTS): DED2C
+Procedure type: open
+Contract nature: works
+Total value: 65000 EUR
+Estimated value: 65000 EUR
+Tender deadline: 2026-03-09+01:00
+Procedure identifier: 019c2d67-59d5-4de1-8425-04fc171aa705
+Official language: DEU
+
+Procedure description [DEU]:
+Bauhauptarbeiten Kleinwachau Haus A
+Lot title [DEU]: Bauhauptarbeiten Kleinwachau Haus A
+
+Lot description [DEU]:
+Bauhauptarbeiten: 1. Baustelleneinrichtung mit Bauwasseranschluss und 50m² Staubschutzwände 2. Wand- und Deckenöffnungen - 96 Stück Kernbohrungen DN80, DN150, DN200 - 31 Stück Deckenaussparungen schließen - 39 Stück Abbruch Deckenverschluss Bestand - 12 Stück Ausmauern Durchbrüche 3. Betonsägearbeiten und Stahlträger - 13 Stück Betonsägearbeiten Stahlbeton Tür- und Fensteröffnungen und Sturzbewehrung - 2 Stück Betonsägearbeiten Stahlbeton Wandöffnungen - Unterzüge Stahlträger HEB140 und HEB180 4. Estricharbeiten - 90lfm Estrich schlitzen, Teilabbruch - 192m² Zementestrich schwimmend - 20m² Kunstharzestrich sowie Randdämmstreifen 5. Mauerwerksarbeiten - 6 Stück Ausmauern von Türöffnungen und 2 Stück Beimauern von Türleibungen - ca. 600m² Schutzabdeckung Bodenbelag 6. Putzarbeiten - ca. 290m² Innenputzarbeiten mit Kalkzementputz inkl. Vorarbeiten und Grundierung - ca. 95m² Ausführung in Q3

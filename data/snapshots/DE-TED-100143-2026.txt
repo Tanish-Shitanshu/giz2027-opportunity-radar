@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 100143-2026
+Notice type: cn-standard
+Publication date: 2026-02-11+01:00
+Notice title [DEU]: Deutschland – Bau von Brücken – K 7588 Daugendorf - Unlingen, Ersatzneubau Brücke über die Donau
+Notice title [ENG]: Germany – Bridge construction work – K 7588 Daugendorf - Unlingen, Ersatzneubau Brücke über die Donau
+Procedure title [DEU]: K 7588 Daugendorf - Unlingen, Ersatzneubau Brücke über die Donau
+Buyer [DEU]: Landratsamt Biberach, Straßenamt
+CPV: 45221110
+Place of performance (NUTS): DE146
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-17+01:00
+Procedure identifier: ab67a79b-eb3c-40c0-9703-aabb54d7d0ba
+Official language: DEU
+
+Procedure description [DEU]:
+K 7588 Daugendorf - Unlingen, Ersatzneubau Brücke über die Donau
+Lot title [DEU]: K 7588 Daugendorf - Unlingen, Ersatzneubau Brücke über die Donau
+
+Lot description [DEU]:
+Brückenbauarbeiten: Erdarbeiten (Aushub): 1.600 m³ Auffüllungen/Schüttungen: 1.000 m³ Bauwerkshinterfüllungen: 500 m³ Abbruch (Stahlbeton): 400 m³ Beton- und Stahlbeton (Ortbeton): 940 m³ Betonstahl B500S (Ortbeton): 230 to Stahlbeton-Fertigteile: 100 m³ Betonstahl B500S (Fertigteile): 20 to Baustahl S460 + S355: 515 to Bohrpfähle (Spezialtiefbau): 230 m Spundwandverbau (Spezialtiefbau): 890 m² Korrosionsschutz (Stahl / Aussenfläche): 1.670 m² Straßenbauarbeiten: Oberbodenarbeiten: 560 m³ Erdarbeiten: 150 m³ Schüttungen (Verbreitung und Dämme): 430 m³ Untergrundverbesserung: 85 m³ FSS für Fahrbahn; G-/RW, Ausgleich u. Zuwegungen: 760 m³ Leitungsverlegungen DN 50 bis DN 150: 150 m Kabelgräben und Leerrohre: 210 m Straßenabläufe: 3 Stk. Kabelschächte: 2 Stk. Lampenmastfundamente: 3 Stk. Borde, Zeiler und Rinnen: 225 m Brunnenringfundamente DN 1200 (Höhe ca. 3,00 m): 8 Stk. Asphaltbeläge fräsen (ADS + ATS): 2.400 m² Asphaltbeläge einbauen (ADS + ATS): 2.450 m² Geländer und Zäune (Höhe = 1,30 m): 175 m

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 800064-2026
+Notice type: cn-standard
+Publication date: 2026-11-17+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Ersatzneubau Neue Gertraudenbrücke; Rückbau Teilbauwerk 1
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Ersatzneubau Neue Gertraudenbrücke; Rückbau Teilbauwerk 1
+Procedure title [DEU]: Ersatzneubau Neue Gertraudenbrücke; Rückbau Teilbauwerk 1
+Buyer [DEU]: Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt
+CPV: 45111000, 45112000, 71322300
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: 327c554c-0a67-4327-8b2e-5b1d983d8f02
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der zu erbringenden Leistungen ist der Rückbau des ersten Teilbauwerkes (TBW 1). Dies umfasst den Rückbau des südöstlichen Überbaus, der Widerlager und Flügel-/Stützwände sowie die Herstellung von Zufahrtsrampen zu den Uferwegen: - Technische Bearbeitung Rückbauplanung; - Beweissicherung; Vermessung; - Herrichten der BE-Flächen; - Kampfmittelsondierung; - Beprobung, Deklarationsanalysen; - ca. 1.490 m3 Erdaushub; - ca. 2.200 m3 Verwertung Boden; - ca. 140 m2 Mittellängsverbau; - ca. 1.900 m2 Rückbau Asphalt; - ca. 325 m2 Rückbau Pflaster/Platten; - ca. 455 m3 Rückbau Stahlbeton; - ca. 179 t Rückbau Stahl.
+Lot title [DEU]: Ersatzneubau Neue Gertraudenbrücke, Rückbau Teilbauwerk 1
+
+Lot description [DEU]:
+Gegenstand der zu erbringenden Leistungen ist der Rückbau des ersten Teilbauwerkes (TBW 1). Dies umfasst den Rückbau des südöstlichen Überbaus, der Widerlager und Flügel-/Stützwände sowie die Herstellung von Zufahrtsrampen zu den Uferwegen: - Technische Bearbeitung Rückbauplanung; - Beweissicherung; Vermessung; - Herrichten der BE-Flächen; - Kampfmittelsondierung; - Beprobung, Deklarationsanalysen; - ca. 1.490 m3 Erdaushub; - ca. 2.200 m3 Verwertung Boden; - ca. 140 m2 Mittellängsverbau; - ca. 1.900 m2 Rückbau Asphalt; - ca. 325 m2 Rückbau Pflaster/Platten; - ca. 455 m3 Rückbau Stahlbeton; - ca. 179 t Rückbau Stahl.

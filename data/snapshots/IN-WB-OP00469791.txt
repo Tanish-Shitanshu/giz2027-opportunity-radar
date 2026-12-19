@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00469791
+Notice type: Contract Award
+Notice date: 19-Sep-2026
+Country: India
+Project: P175728 - Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Bid reference: IN-AMC-525189-CW-RFP
+Bid description: Rehabilitation of Sewer trunk main line for Western side of city (Package 3) from Gota lake to 285 MLD TSPS (ISKON Char rasta to 285 MLD TSPS
+Procurement group: CW
+Procurement method: RFP - Request for Proposals
+
+Notice text:
+Contract Award
+Project:P175728-Gujarat Resilient Cities Partnership: Ahmedabad City Resilience Project
+Loan/Credit/TF Info:IBRD-94490
+Bid/Contract Reference No:IN-AMC-525189-CW-RFP
+Procurement Method:RFP-Request for Proposals
+Scope of Contract:Rehabilitation of Existing Sewer Lines on Western Side of City of Ahmedabad a. Rehabilitation of main trunk line from Gota Lake to 285 TSPS (Iskcon Char Rasta to 285 MLD TSPS)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/18
+Duration of Contract
+730 Day(s)
+Awarded Bidder(s):
+WELSPUN MICHIGAN ENGINEERS LIMITED (1064188)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 2294792169.00
+Signed Contract price
+INR 2477071760.00
+[REDACTED]

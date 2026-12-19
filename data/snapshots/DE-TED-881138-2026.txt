@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881138-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 124 Fliesenarbeiten
+Notice title [ENG]: Germany – Tiling work – Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 124 Fliesenarbeiten
+Procedure title [DEU]: Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 124 Fliesenarbeiten
+Buyer [DEU]: Landkreis Mittweida Krankenhaus gGmbH
+Winner [DEU]: Fliesen und Naturstein Patrick Maul
+CPV: 45431000
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Total value: 151578.22 EUR
+Result value: 151578.22 EUR
+Procedure identifier: 019fc6cf-5dca-4d11-a5ed-5fc452ff0129
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 124 Fliesenarbeiten
+Lot title [DEU]: Ersatzneubau Krankenhaus Mittweida, Bauabschnitt: Neubau Pflege P3 - Los 124 Fliesenarbeiten
+
+Lot description [DEU]:
+Die Landkreis Mittweida Krankenhaus gGmbH plant den Ersatzneubau für die Pflege P3 auf dem Gelände des Krankenhauses. Dabei sollen für den vorzunehmenden Umbau folgende Leistungen erbracht werden: Zur Ausführung kommen dabei folgende Hauptleistungen: 250 m2 Abdichtung Estrichboden W1-I bis W3-1 einschl. Übergang Boden/Wand 780 m2 Abdichtung Wandflächen W0-I bis W3-1 480 m2 Verlegung von Feinsteinzeugfliesen auf Boden verschiedener Größen (z.B. 30x30; 20x20; 15x60; 100x100 cm) und Rutschfestigkeiten R9-R12V4 einschl. Verfugung 830 m2 Verlegung von Feinsteinzeugfliesen auf Wand verschiedener Größen (z.B. 10x25; 30x60 cm) einschl. Verfugung

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 464674-2026
+Notice type: cn-standard
+Publication date: 2026-07-06+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Großer Markt 10 in 19348 Perleberg, Los 20b - Malerarbeiten
+Notice title [ENG]: Germany – Building construction work – Großer Markt 10 in 19348 Perleberg, Los 20b - Malerarbeiten
+Procedure title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 20b - Malerarbeiten
+Buyer [DEU]: BIG Städtebau GmbH - Treuhänderischer Sanierungsträger der Stadt Perleberg
+CPV: 45210000
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Total value: 56000 EUR
+Estimated value: 56000 EUR
+Tender deadline: 2026-08-04+02:00
+Procedure identifier: c28e58a9-0401-4d0d-9850-e3c3dc3fc802
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Baumaßnahme ist der Umbau des Gebäudes am Großen Markt 10 zur Stadtbibliothek und Stadtinformation in 19348 Perleberg. Das geplante Bauvorhaben beinhaltet folgende Baumaßnahmen: - Umbau und Sanierung des denkmalgeschützten vollunterkellerten ehemaligen Wohn- und Geschäftshaus aus verputzen Mauerwerk mit Holzbalkendecken und Holzdachstuhl. inkl. Ausbau des Dachgeschosses (Vorderhaus Großer Markt 10) - Umbau und Sanierung des denkmalgeschützten ehemaligen Speichergebäudes aus unverputzten Ziegelmauerwerk (Saalgebäude auf den hinteren Teil des Grundstücks zur Schuhstraße) - Neubau des zum Teil zweigeschossigen, nicht unterkellerten Verbindungsbau aus Stahlbeton mit Klinkerfassade (Verbindungsbau zwischen Vorderhaus und dem Saalgebäude) Das Gebäudeensemble wird zukünftig als Stadtbibliothek und Stadtinformation genutzt.
+Lot title [DEU]: Großer Markt 10 in 19348 Perleberg, Los 20b - Malerarbeiten
+
+Lot description [DEU]:
+Leistungen Los 20b - Malerarbeiten: - Egalisierende Spachtelung von Wandflächen Q3 (zum Teil mit Einbettung eines Vlieses) - Wandbeschichtungen mit Solsilikatfarbe auf Kalkputzen und Gipskarton im Bestandsgebäude/Vorderhaus, einschl. Fensterleibungen und Fensterstürze, weiß - Deckenbeschichtungen auf Gipskartonabhangdecken mit Solsilikatfarbe, weiß - Beschichtung von kalkgeschlämmten Ziegel-Mauerwerksflächen mit Solsilikatfarbe im Bereich Bestandgebäude/Saal, farbig abgetönt - Wand- und Deckenbeschichtung auf Gipsputz und Gipskarton im Bereich Neubau/Zwischengebäude, weiß und abgetönt - Fußbodenversiegelung auf 2K-Epoxidharzbasis, sowohl farbig als auch farblos, einschl. 10 cm hoher, umlaufender Sockelbeschichtung und dauerelastischer Verfugung der Übergänge zwischen Boden und Wand - Erstbeschichtung von grundierten Stahlblechtüren - Brandschutzbeschichtung von Stahlstützen, Innenbereich, mit farbigem Überzugslack in RAL-Farbton

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 308798-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Staatliches Bauamt Würzburg
+CPV: 45223220
+Place of performance (NUTS): DE268
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: c29b341c-1ed2-48c8-aeb2-e41bd2872d2c
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für den Neubau der Polizeiinspektion Kitzingen, bestehend u. a. aus Erd-, Beton-, Mauer-, Abdichtungs- sowie Entwässerungsarbeiten einschließlich Baustelleneinrichtung und Nebenleistungen. 1.150 m3 Frostschutzschicht Kies-Sand-Gemisch; 475 m2 Ortbeton Außenwand Stahlbeton C25/30; 1.160 m2 Ortbeton Deckenpl. waager. Stahlbeton C25/30 Decken-D 22cm; 86 t Betonstabstahl B500A alle Durchmesser Bodenplatte; 2.210 m2 Schalung Außenwand.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten für den Neubau der Polizeiinspektion Kitzingen, bestehend u. a. aus Erd-, Beton-, Mauer-, Abdichtungs- sowie Entwässerungsarbeiten einschließlich Baustelleneinrichtung und Nebenleistungen. 1.150 m3 Frostschutzschicht Kies-Sand-Gemisch; 475 m2 Ortbeton Außenwand Stahlbeton C25/30; 1.160 m2 Ortbeton Deckenpl. waager. Stahlbeton C25/30 Decken-D 22cm; 86 t Betonstabstahl B500A alle Durchmesser Bodenplatte; 2.210 m2 Schalung Außenwand.

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 6263-2026
+Notice type: can-standard
+Publication date: 2026-01-07+01:00
+Notice title [DEU]: Deutschland – Installation von Lüftungs- und Klimaanlagen – Denksteinweg 17 - Lüftung
+Notice title [ENG]: Germany – Ventilation and air-conditioning installation work – Denksteinweg 17 - Lüftung
+Procedure title [DEU]: Denksteinweg 17 - Lüftung
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: VAC-Projects Ventilation Air-Conditioning Solutions GmbH
+CPV: 45331200, 45331000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 232120 EUR
+Result value: 232120 EUR
+Estimated value: 6640000 EUR
+Procedure identifier: 17723a23-2a2f-4c4f-8315-f87bb939b765
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Trapezblechdach (Halle) und Verblendmauerwerksfassade ausgeführt. --------------- Hier: Lüftung --------------- Folgende Leistungen sind enthalten: KG 431 Lüftungsgeräte und Zubehör KG 431 Kanäle, Rohrleitungen und Zubehör KG 431 Dämmungsarbeiten KG 439 Sonstiges
+Lot title [DEU]: Denksteinweg 17 - Lüftung
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Trapezblechdach (Halle) und Verblendmauerwerksfassade ausgeführt. --------------- Hier: Lüftung --------------- Folgende Leistungen sind enthalten: KG 431 Lüftungsgeräte und Zubehör KG 431 Kanäle, Rohrleitungen und Zubehör KG 431 Dämmungsarbeiten KG 439 Sonstiges

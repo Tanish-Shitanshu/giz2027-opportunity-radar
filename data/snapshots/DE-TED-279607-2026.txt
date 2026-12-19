@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 279607-2026
+Notice type: cn-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – 2026_MD9_Abbruch UW Leinefelde
+Notice title [ENG]: Germany – Demolition work – 2026_MD9_Abbruch UW Leinefelde
+Procedure title [DEU]: 2026_MD9_Abbruch UW Leinefelde
+Buyer [DEU]: TEN Thüringer Energienetze GmbH & Co. KG
+CPV: 45111100
+Place of performance (NUTS): DEG06
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: c46fb3ba-9825-4166-8093-3bf4f1db68c1
+Official language: DEU
+
+Procedure description [DEU]:
+Die Thüringer Energienetze GmbH & Co.KG plant den Abriss und Neubau des Umspannwerkes in Leinefelde. Hierzu soll innerhalb von zwei Bauabschnitten zuerst der Ostteil und später der Westteil des Geländes vollständig neu strukturiert werden. Hierbei soll die komplette Freischaltanalage des UW Leinefelde mit dazugehörigem Unterbau neu errichtet werden. Das Los Abbruch umfasst den Totalabbruch der Bauabschnitte 01 und 02. Sämtliche Bauteile wie Beton, Stahlbeton, Entwässerung, erdverlegte Kabel, Kabelkanäle, Schutzrohre, Erdungsanlage, Altgeräte usw. sind abzubrechen.
+Lot title [DEU]: 2026_MD9_Abbruch UW Leinefelde
+
+Lot description [DEU]:
+Die Thüringer Energienetze GmbH & Co.KG plant den Abriss und Neubau des Umspannwerkes in Leinefelde. Hierzu soll innerhalb von zwei Bauabschnitten zuerst der Ostteil und später der Westteil des Geländes vollständig neu strukturiert werden. Hierbei soll die komplette Freischaltanalage des UW Leinefelde mit dazugehörigem Unterbau neu errichtet werden. Das Los Abbruch umfasst den Totalabbruch der Bauabschnitte 01 und 02. Sämtliche Bauteile wie Beton, Stahlbeton, Entwässerung, erdverlegte Kabel, Kabelkanäle, Schutzrohre, Erdungsanlage, Altgeräte usw. sind abzubrechen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854332-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A42, Brückenbauarbeiten; AK Herne
+Notice title [ENG]: Germany – Construction work – A42, Brückenbauarbeiten; AK Herne
+Procedure title [DEU]: A42, Brückenbauarbeiten; AK Herne
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Westfalen
+CPV: 45000000
+Place of performance (NUTS): DEA55
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-25+01:00
+Procedure identifier: 1279a4af-ecaa-46ea-b63e-3d0573aebe51
+Official language: DEU
+
+Procedure description [DEU]:
+A43 AS Bochum/Riemke (o) - AK Herne, A42, Brückenbauarbeiten; AK Herne
+Lot title [DEU]: A42, Brückenbauarbeiten; AK Herne
+
+Lot description [DEU]:
+Hauptleistungen Ca. 6500 m3 Dammbau Ca. 2000 m2 Asphaltdeckschicht Ca. 2200 m3 Baugrubenaushub Ca. 750 m Tiefgründung herstellen Ca. 3800 m3 Bodeneinbau Ca. 2200 m3 Stahlbeton Ca. 300 t Baustahl Ca. 450 t Betonstahl

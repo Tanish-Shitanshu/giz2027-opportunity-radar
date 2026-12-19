@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 651607-2026
+Notice type: cn-standard
+Publication date: 2026-09-22+02:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – Vilbeler Straße 38, Feuerwehrhaus Ober-Erlenbach - Wärmedämmverbundsystem
+Notice title [ENG]: Germany – Scaffolding work – Vilbeler Straße 38, Feuerwehrhaus Ober-Erlenbach - Wärmedämmverbundsystem
+Procedure title [DEU]: Vilbeler Straße 38, Feuerwehrhaus Ober-Erlenbach - Wärmedämmverbundsystem
+Buyer [DEU]: Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -
+CPV: 45262100, 45321000
+Place of performance (NUTS): DE718
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-22+02:00
+Procedure identifier: 997363cd-e471-40a4-ad6e-f4602648e9b1
+Official language: DEU
+
+Procedure description [DEU]:
+Wärmedämmverbundsystem
+Lot title [DEU]: Vilbeler Straße 38, Feuerwehrhaus Ober-Erlenbach - Wärmedämmverbundsystem
+
+Lot description [DEU]:
+Die Stadt Bad Homburg v. d. Höhe plant den Neubau eines Feuerwehrhauses in Bad Homburg - Ober-Erlenbach, Vilbeler Straße 38, 61352 Bad Homburg vor der Höhe. ALLGEMEINE KONSTRUKTIONSBESCHREIBUNG Das geplante Gebäude gliedert sich in drei zusammenhängende Gebäudeteile. - einem zweigeschossigen Riegel, - einem eingeschossigen Verbindungsbau, - Fahrzeughalle mit zweigeschossigem Technikbereich. Das Gebäude ist in Massivbauweise geplant. Tragende und aussteifende Bauteile werden in Stahlbeton und Mauerwerk ausgeführt. Nichttragende Innenwände sind als Leichtbauwände geplant. Die Geschossdecken und die Decken über dem Obergeschoss (Dach) des Riegels, des Verbindungsbaus und der Technikspange in der Fahrzeughalle sind Stahlbetondecken. Das Dach der Fahrzeughalle wird als Holzkonstruktion ausgeführt. Gegründet wird das Gebäude über eine elastisch gebettete Stahlbetonfundamentplatte auf einem entsprechend vorbereiteten tragfähigen Baugrund. Bei den Dachkonstruktionen handelt es sich um Flachdächer, die als Warmdächer mit einer oberseitigen extensiven Begrünung ausgeführt werden. VERTIKALE ERSCHLIEßUNG, AUFZÜGE und HEBEZEUGE Die vertikale Erschließung vom Erdgeschoss bis in das 1. Obergeschoss erfolgt über einen Erschließungstreppenraum im Bereich der Gebäudeachse E12-H13 im südlichen Bereich des Riegelgebäudes. In der zweigeschossigen Technikspange im hinteren Teil der Fahrzeughalle steht eine weitere Erschließungstreppe zur Verfügung. Wesentlicher Leistungsumfang: 1.050 m² Fassadengerüst als Arbeits- und Schutzgerüst 900 m² Wärmedämmverbundsystem (WDVS)

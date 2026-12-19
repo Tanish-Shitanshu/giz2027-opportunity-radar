@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 460241-2026
+Notice type: can-standard
+Publication date: 2026-07-03+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – Systemdach u. Fassade
+Notice title [ENG]: Germany – Roof-covering work – Systemdach u. Fassade
+Procedure title [DEU]: Systemdach u. Fassade
+Buyer [DEU]: Gemeinde Inning a. Ammersee
+Winner [DEU]: Werder Bedachungen GmbH
+CPV: 45261210
+Place of performance (NUTS): DE21L
+Procedure type: open
+Contract nature: works
+Total value: 683533 EUR
+Result value: 683533 EUR
+Procedure identifier: bab373b4-b852-4082-80a5-424465a6a247
+Official language: DEU
+
+Procedure description [DEU]:
+Beschreibung: Alu-Systemdach gedämmt mit Stehfalzprofildeckung 1.130 m² | Schneefang 80 lfm | Dachrinnen 80 lfm | Fallrohre 49 lfm | Absturzsicherungssystem | Oberlichtkuppel 4 Stk. | Alu-Systemfassade hinterlüftet und gedämmt mit Wellprofil 439 m² | Holzfassade hinterlüftet und gedämmt mit Boden-Deckel-Schalung 416 m²
+Lot title [DEU]: Systemdach u. Fassade
+
+Lot description [DEU]:
+Beschreibung: Alu-Systemdach gedämmt mit Stehfalzprofildeckung 1.130 m² | Schneefang 80 lfm | Dachrinnen 80 lfm | Fallrohre 49 lfm | Absturzsicherungssystem | Oberlichtkuppel 4 Stk. | Alu-Systemfassade hinterlüftet und gedämmt mit Wellprofil 439 m² | Holzfassade hinterlüftet und gedämmt mit Boden-Deckel-Schalung 416 m²

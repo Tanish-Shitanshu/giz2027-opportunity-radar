@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 280862-2026
+Notice type: cn-standard
+Publication date: 2026-04-24+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Stadt Gefrees-Sanierung Stadthalle
+Notice title [ENG]: Germany – Structural shell work – Stadt Gefrees-Sanierung Stadthalle
+Procedure title [DEU]: Stadt Gefrees-Sanierung Stadthalle
+Buyer [DEU]: Stadt Gefrees
+CPV: 45223220, 45112000, 45262310, 45262500
+Place of performance (NUTS): DE246
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-21+02:00
+Procedure identifier: fd639742-f2e6-48fe-a5ab-ff047817f80d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Stadt Gefrees-Sanierung Stadthalle
+
+Lot description [DEU]:
+Erdaushub Homogenbereich B1, ca. 124,00 m3 Einbau von Füllmaterial, ca. 785,00 m3 Bodenplatte WU C35/458, ca. 36 m3 Stahlbetonaußenwände Ortbeton C25/30, ca. 112 m3 Schalung für Außenwände, ca. 802,00 m3 Halbfertigteildecken, ca. 156 m2 Ortbeton Treppenläufe, ca. 2,3 m3

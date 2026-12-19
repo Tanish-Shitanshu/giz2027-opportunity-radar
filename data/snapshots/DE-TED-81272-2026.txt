@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 81272-2026
+Notice type: cn-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung Realschule - BA 4 - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Sanierung Realschule - BA 4 - Rohbauarbeiten
+Procedure title [DEU]: Sanierung Realschule - BA 4 - Rohbauarbeiten
+Buyer [DEU]: Stadtverwaltung Balingen
+CPV: 45223220
+Place of performance (NUTS): DE143
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-16+01:00
+Procedure identifier: 323c1fd0-1a7a-407a-b486-8f21a43edaea
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Realschule - BA 4 - Rohbauarbeiten
+Lot title [DEU]: Sanierung Realschule - BA 4 - Rohbauarbeiten
+
+Lot description [DEU]:
+44 m² Perimeterdämmung Sockelwände 5 m³ Abbruch Stahlbetonbauteile 25 m² Brüstungsergänzungen in Ortbeton

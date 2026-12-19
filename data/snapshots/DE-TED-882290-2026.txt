@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882290-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Sanitärarbeiten
+Notice title [ENG]: Germany – Construction work – Sanitärarbeiten
+Procedure title [DEU]: Sanitärarbeiten
+Buyer [DEU]: Stadt Todtnau
+Winner [DEU]: Dietsche Heizungsbau GmbH
+CPV: 45000000
+Place of performance (NUTS): DE139
+Procedure type: open
+Contract nature: works
+Procedure identifier: 411214fb-3568-4d78-b274-783ee3ece67f
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitärarbeiten
+Lot title [DEU]: Sanitärarbeiten
+
+Lot description [DEU]:
+Sanitärarbeiten

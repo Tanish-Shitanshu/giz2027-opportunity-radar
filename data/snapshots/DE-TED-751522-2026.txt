@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 751522-2026
+Notice type: cn-standard
+Publication date: 2026-10-29+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Abbruch und Rückbauarbeiten
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Abbruch und Rückbauarbeiten
+Procedure title [DEU]: Abbruch und Rückbauarbeiten
+Buyer [DEU]: Landkreis Kassel - Der Kreisausschuss -
+CPV: 45110000, 45111000
+Place of performance (NUTS): DE734
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-08+01:00
+Procedure identifier: ba3755de-8ca5-421e-89a5-e629537def36
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch und Entsorgung von: 580 m² Welleternitplatten 1.300 m² Kunststoffbodenbeläge 1.200 m² Unterkonstruktion Hallenboden Holz 70 m³ Stahlbeton Fundamente 110 m³ Stahlbeton Bodenplatte 170 m³ Kalksandstein Mauerwerk
+Lot title [DEU]: Abbruch und Rückbauarbeiten
+
+Lot description [DEU]:
+Abbruch und Entsorgung von: 580 m² Welleternitplatten 1.300 m² Kunststoffbodenbeläge 1.200 m² Unterkonstruktion Hallenboden Holz 70 m³ Stahlbeton Fundamente 110 m³ Stahlbeton Bodenplatte 170 m³ Kalksandstein Mauerwerk

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 66359-2026
+Notice type: cn-standard
+Publication date: 2026-01-29+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Außenanlagen
+Notice title [ENG]: Germany – Landscaping work – Außenanlagen
+Procedure title [DEU]: Außenanlagen
+Buyer [DEU]: Klinikum Main-Spessart
+CPV: 45112700, 45233200
+Place of performance (NUTS): DE26A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-04+01:00
+Procedure identifier: c7d39b03-82f9-4fb0-87a2-e848b329287c
+Official language: DEU
+
+Procedure description [DEU]:
+Bei den ausgeschriebenen Leistungen handelt es sich im Wesentlichen um die Herstellung der Außenanlagen (Belagsflächen aus Ortbeton, Asphalt und Pflaster, sowie Stützkonstruktionen, Grünflächen, Leitungsgräben, Entwässerungseinrichtungen, Ausstattungen u.ä.) für den Neubau des Klinikums in 97816 Lohr am Main.
+Lot title [DEU]: Außenanlagen
+
+Lot description [DEU]:
+Bei den ausgeschriebenen Leistungen handelt es sich im Wesentlichen um die Herstellung der Außenanlagen (Belagsflächen aus Ortbeton, Asphalt und Pflaster, sowie Stützkonstruktionen, Grünflächen, Leitungsgräben, Entwässerungseinrichtungen, Ausstattungen u.ä.) für den Neubau des Klinikums in 97816 Lohr am Main.

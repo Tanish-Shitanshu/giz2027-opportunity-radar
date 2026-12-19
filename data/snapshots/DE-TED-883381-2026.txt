@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883381-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Eletroinstallationsarbeiten
+Notice title [ENG]: Germany – Electrical fitting work – Eletroinstallationsarbeiten
+Procedure title [DEU]: Eletroinstallationsarbeiten
+Buyer [DEU]: Stadt Salzgitter
+CPV: 45311200
+Place of performance (NUTS): DE912
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: 4dfcaa8c-55eb-466a-8fd4-09ea1253ddb1
+Official language: DEU
+
+Procedure description [DEU]:
+Durchführung von Elektroinstallationsarbeiten
+Lot title [DEU]: Eletroinstallationsarbeiten
+
+Lot description [DEU]:
+Durchführung von Elektroinstallationsarbeiten

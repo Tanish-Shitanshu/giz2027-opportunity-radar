@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 59334-2026
+Notice type: can-standard
+Publication date: 2026-01-27+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 2025-0650 Zukunftsgarten Duisburg IGA 2027 - Teilprojekt 10 Erweiterung Skateanlage - Fachbau Ortbeton
+Notice title [ENG]: Germany – Construction work – 2025-0650 Zukunftsgarten Duisburg IGA 2027 - Teilprojekt 10 Erweiterung Skateanlage - Fachbau Ortbeton
+Procedure title [DEU]: 2025-0650 Zukunftsgarten Duisburg IGA 2027 - Teilprojekt 10 Erweiterung Skateanlage - Fachbau Ortbeton
+Buyer [DEU]: Wirtschaftsbetriebe Duisburg - AöR im Namen und für Rechnung der Stadt Duisburg
+Winner [DEU]: Schneestern GmbH & Co. KG
+CPV: 45000000
+Place of performance (NUTS): DEA12
+Procedure type: open
+Contract nature: works
+Total value: 163629.71 EUR
+Result value: 163629.71 EUR
+Procedure identifier: ded09574-887e-4802-a0e0-6dd6c112c03e
+Official language: DEU
+
+Procedure description [DEU]:
+Infotext zur Gesamtmaßnahme IGA 2027 in Duisburg: Die IGA Metropole Ruhr 2027 (IGA 2027) ist ein regionales Dekadenprojekt und Laborraum für die nachhaltige Städte-Landschaft der Zukunft mit überregionaler Ausstrahlung, an der sich verschiedene Kommunen, Vereine und Initiativen beteiligen. Fünf Zukunftsgärten bilden die internationalen Schauräume der IGA 2027. Die IGA 2027 wird demnach die erste dezentrale Interna-tionale Gartenausstellung. Organisiert wird die Gartenausstellung von der IGA Metropole Ruhr 2027 gGmbH als Durchführungsgesellschaft, dem Regional-verband Ruhr als Regionalinstitution für die Metropole Ruhr sowie den Kommunen als Projektträger, u.a. der Stadt Duisburg. Die Stadt Duisburg repräsentiert mit dem Zukunftsgarten "RheinPark und Anbindung" einen der drei zentralen Hauptstandorte der Internationalen Gartenausstellung 2027 (IGA) und wird, in der Verbindung von Stadtentwicklung und grüner Infrastruktur, die Leitfrage "Wie wollen wir morgen leben?" beispielgebend, innovativ und ganz konkret beantworten: urban! Ausgangspunkt des Zukunftsgartens ist der RheinPark im Stadtteil Hochfeld, der auf ca. 33 ha Grün- und Freiflächen ein facettenreiches Freizeitangebot mit direkter Rheinnähe bietet. Der südliche Bereich des Zukunftsgartens ist durch den ehemaligen Industriehafen (Kultushafen) geprägt und soll im Rahmen der IGA 2027 zu einem erlebnisreichen Ort am Wasser umgebaut werden. Ziel ist es, die vorhandenen Grünstrukturen im Stadtraum aufzuwerten, zu ergänzen und somit den Anteil von Grün- und Freiräumen im Stadtteil, vor allem auf Basis der Nachhaltigkeit, zukunftsfähig zu steigern. Es handelt sich um eine geförderte Maßnahme. Die daraus resultierenden Nebenbestimmungen sind einzuhalten. Aufgrund des Beschlusses des Rates der Stadt Duisburg vom 12.06.2023 wurden darüber hinaus die Aufgaben der planerischen, baulichen, gestalterischen und inhaltlichen Bearbeitung und die Umsetzung der Maßnahmen IGA 2027 im Stadtgebiet von Duisburg durch den Beschluss des Rates der Stadt Duisburg vom 12.06.2023 (DS-Nr. 18-0877/15 v. 02.06.2023) auf die Wirtschaftsbetriebe Duisburg - Anstalt des öffentlichen Rechts (WBD-AöR) übertragen, die dieses Vergabeverfahren daher - soweit vergaberechtlich zulässig - im Namen und für Rechnung der Stadt Duisburg (im Folgenden Auftraggeberin oder AG) durchführt.
+Lot title [DEU]: 2025-0650 Zukunftsgarten Duisburg IGA 2027 - Teilprojekt 10 Erweiterung Skateanlage - Fachbau Ortbeton
+
+Lot description [DEU]:
+Stichwortartige Grobzusammenstellung der auszuführenden Arbeiten. Der genaue Leistungsumfang ist dem Leistungsverzeichnis und Ausführungsunterlagen zu entnehmen. Es sind folgende Hauptarbeiten durchzuführen: - Erstellung /Modellierung von Tragschichten - Einbau und Lieferung von Metallelementen (Handläufe, Rails, Coping etc.) - Herstellung Ortbetonrampen und - elemente - Herstellung Skate-Flat

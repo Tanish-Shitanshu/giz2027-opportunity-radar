@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 786236-2026
+Notice type: pin-only
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Baustahlmontagearbeiten für Gebäude – Schlosserarbeiten im Innenraum
+Notice title [ENG]: Germany – Structural steel erection work for buildings – Schlosserarbeiten im Innenraum
+Procedure title [DEU]: Schlosserarbeiten im Innenraum
+Buyer [DEU]: Landratsamt Forchheim
+CPV: 45262410, 45000000, 45223210
+Place of performance (NUTS): DE248
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Bei den anzubietenden Leistungen handelt es sich um Schlosserarbeiten im Innenraum für die Erstellung des Neubaus (BA1) der Erweiterung des sonderpädagogischen Förderzentrums in Forchheim vom EG bis 2.OG. Brüstungsgeländer mit Streckmetallfüllung ca. 62 lfm Treppengeländer ca. 16 lfm Absturzsicherung raumhoch ca. 13 lfm Handlaufunterkonstruktionen ca. 21 lfm Handlaufkonsolen ca. 32 Stk. Sitzrahmen mit Edelstahlnetz als Absturzsicherung B 2,6 x H 2,9m 5 Stk. Deckengerüste B 3,6m x 1,8m 2 Stk.

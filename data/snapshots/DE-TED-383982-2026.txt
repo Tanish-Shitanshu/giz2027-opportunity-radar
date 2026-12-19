@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 383982-2026
+Notice type: cn-standard
+Publication date: 2026-06-04+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Steinwache, Erdarbeiten
+Notice title [ENG]: Germany – Construction work – Neubau Steinwache, Erdarbeiten
+Procedure title [DEU]: Neubau Steinwache, Erdarbeiten
+Buyer [DEU]: Vergabe und Beschaffungszentrum Dortmund
+CPV: 45000000
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-17+02:00
+Procedure identifier: 4ab90440-5609-400b-843c-653f25554924
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten
+Lot title [DEU]: Neubau Steinwache, Erdarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung und Planung Genehmigungs- und Ausführungsplanung Baustelleneinrichtungen Bohrpfahlwände Bohrschablonen 85 m Großbohrungen 1261 m Ortbeton 730 m³ Stahl 27 t Trägerbohlverbau Großbohrungen (Verbauträger) 355 m Stahl 45 t Holzausfachung 172 m² Rückbau Unterfangung Gebäudeunterfangung mit ERKA-Pfählen Rückverankerung Verpressanker herstellen 408 m Rückverankerung herstellen 19 Stk Erdarbeiten Boden lösen 5440 m³ Entsorgung BM-0 7330 t Entsorgung BM-F3 4680 t Entsorgung BM F3 370 t Pfahlgründung Großbohrungen DN 900 130 m Ortbeton 58 m³ Stahl 7 t

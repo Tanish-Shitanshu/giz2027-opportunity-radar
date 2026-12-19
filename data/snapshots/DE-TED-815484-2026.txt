@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 815484-2026
+Notice type: cn-standard
+Publication date: 2026-11-24+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – A81, Los 1 Bau/Instandsetzung Engenbrücken
+Notice title [ENG]: Germany – Construction work for bridges – A81, Los 1 Bau/Instandsetzung Engenbrücken
+Procedure title [DEU]: A81, Los 1 Bau/Instandsetzung Engenbrücken
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45221100, 45221119, 45233124
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: be121342-3949-49d8-8f4b-38ea864b204e
+Official language: DEU
+
+Procedure description [DEU]:
+A81, Los 1 Bau/Instandsetzung Engenbrücken
+Lot title [DEU]: A81, Los 1 Bau/Instandsetzung Engenbrücken
+
+Lot description [DEU]:
+Talbachbrücke: -Ertüchtigung und Instandsetzung -Spannbeton Hohlkasten -Stützweite 484 m -Breite zw. Geländer 17,45 m / 16,3 m -Brückenfläche 16.335 m² -Baujahr 1973 Brudertalbrücke: -Ertüchtigung und Instandsetzung -Spannbeton Hohlkasten -Stützweite 314,5 m -Breite zw. Geländer 17,2 m / 16,6 m -Brückenfläche 10.615 m² -Baujahr 1972 UF Schützenstraße: -Abbruch und Ersatzneubau -Stahlbeton Einfeldrahmen -Stützweite 13,2 m -Breite zw. Geländer 20,8 m / 17,05 m -Brückenfläche 546 m² Strecke: -Grundhafte Erneuerung von 4 Mittelstreifenüberfahrten -Grundhafte Erneuerung der Autobahn auf einer Länge von ca. 1.125 m -Herstellung drainiertes Versickerungsbecken -Fahrbahnverbreiterung in Teilbereichen mit tlw. Anpassung der Streckenentwässerung Mit folgenden Hauptmassen: Beton 5.024 m² Betonstahl 682 t Spannstahl 113 t Beton Abbruch 3.673 m³ Bohrpfähle 755 m Verbundanker 15.518 St Kalottenlager 66 St ÜKO 144 m Erdarbeiten 8.000 m³ Asphalt fräsen 33.395 m² Asphaltdeckschicht 35.180 m²

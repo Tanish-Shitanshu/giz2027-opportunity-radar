@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 408785-2026
+Notice type: cn-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Montanushauptschule Hückeswagen - Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Montanushauptschule Hückeswagen - Rohbauarbeiten
+Procedure title [DEU]: Montanushauptschule Hückeswagen - Rohbauarbeiten
+Buyer [DEU]: Schloss-Stadt Hückeswagen
+CPV: 45000000, 45223220, 45262311
+Place of performance (NUTS): DEA2A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: 7e690f58-1019-421e-ac89-5fbd3b3032ec
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistung Rohbauarbeiten zur Sanierung der Montanushauptschule in Hückeswagen.
+Lot title [DEU]: Montanushauptschule Hückeswagen - Rohbauarbeiten
+
+Lot description [DEU]:
+Durch den Auftragnehmer sind Rohbauarbeiten in verschiedenen Teilbereichen auszuführen. Dies umfasst den konstruktiven Rückbau von Beton, Stahlbeton und Mauerwerksbauteilen u.a. von Vordächern und Innen-Wänden, Herstellen von Durchbrüchen und Öffnungen, Schneiden von Decken. Stahlbetonarbeiten u.a. für Einzelfundamente, Deckenergänzungen, Stützen, Unterzüge und Aufzugsunterfahrten. Stahlbauarbeiten zur Errichtung eines Vordaches, sowie Einbau von Stahlbauteilen für Unterzüge und tragende Stützen. Mauerwerksarbeiten, Abdichtungsarbeiten und Ergänzen von Grundleitungen. Im Weiteren sind hierzu provisorische Baukonstruktionen für den Bauzwischenzustand auszuführen. Mit den vorbeschriebenen Arbeiten sind die notwendigen Anpassungen des Rohbaus für die nachfolgenden Fassaden (Holzbau) und Ausbau arbeiten vorgesehen.

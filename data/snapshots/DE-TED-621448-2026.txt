@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 621448-2026
+Notice type: can-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 62-2026-429-EA - Metallbauarbeiten Fenster und Türen gem. DIN 18360
+Notice title [ENG]: Germany – Construction work – 62-2026-429-EA - Metallbauarbeiten Fenster und Türen gem. DIN 18360
+Procedure title [DEU]: 62-2026-429-EA - Metallbauarbeiten Fenster und Türen gem. DIN 18360
+Buyer [DEU]: Stadt Regensburg
+Winner [DEU]: InoFaTec Metallbau GmbH
+CPV: 45000000, 45262670, 45262800, 45421110, 45421130
+Place of performance (NUTS): DE232
+Procedure type: open
+Contract nature: works
+Total value: 115154 EUR
+Result value: 115154 EUR
+Procedure identifier: 52df324c-fffa-41d5-8a7a-fca54a1ddd06
+Official language: DEU
+
+Procedure description [DEU]:
+Lieferung und Montage von Außenfenstern, Außentüren und Innentüren in einem kernsanierten Massivbau (ca. 17/12 m) mit vorgehängter, hinterlüfteter Fassade. Einbau auf Stahlbeton-, Kalksandstein- und Trockenbauuntergründen in drei Geschossen. Anforderung u. a. Brand- und Rauchschutz sowie verglaste Elemente. Inkl. Wartungsarbeiten während der Gewährleistungszeit einschließlich Dokumentation. Mengen: - ca. 11 festverglaste Fenster, - ca. 33 öffenbare Fenster, - ca. 3 Außentüren, - ca. 6 Innentüren
+Lot title [DEU]: 62-2026-429-EA - Metallbauarbeiten Fenster und Türen gem. DIN 18360
+
+Lot description [DEU]:
+Lieferung und Montage von Außenfenstern, Außentüren und Innentüren in einem kernsanierten Massivbau (ca. 17/12 m) mit vorgehängter, hinterlüfteter Fassade. Einbau auf Stahlbeton-, Kalksandstein- und Trockenbauuntergründen in drei Geschossen. Anforderung u. a. Brand- und Rauchschutz sowie verglaste Elemente. Inkl. Wartungsarbeiten während der Gewährleistungszeit einschließlich Dokumentation. Mengen: - ca. 11 festverglaste Fenster, - ca. 33 öffenbare Fenster, - ca. 3 Außentüren, - ca. 6 Innentüren

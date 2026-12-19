@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 813636-2026
+Notice type: pin-only
+Publication date: 2026-11-23+01:00
+Notice title [DEU]: Deutschland – Elektrotechnikinstallation – Grundinstandsetzung der elektrotechnischen Ausrüstung von Schleusenanlagen
+Notice title [ENG]: Germany – Electrical engineering installation works – Grundinstandsetzung der elektrotechnischen Ausrüstung von Schleusenanlagen
+Procedure title [DEU]: Grundinstandsetzung der elektrotechnischen Ausrüstung von Schleusenanlagen
+Buyer [DEU]: Fachstelle für Maschinenwesen West beim Wasserstraßen-Neubauamt Datteln (FMW
+CPV: 45315100, 31214000, 45314000, 45316000, 71314100, 71320000
+Place of performance (NUTS): DE949
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die Fachstelle für Maschinenwesen West beim Wasserstraßen-Neubauamt Datteln (FMW) bereitet die Vergabe von Leistungen zur Teilerneuerung der elektrotechnischen Ausrüstung der Schleusen Bollingerfähr, Varloh, Hilter und Düthe vor. Die Leistungen umfassen insbesondere Planung, Lieferung, Montage, Inbetriebnahme und Dokumentation. Vor Einleitung eines etwaigen Vergabeverfahrens führt die FMW eine Markterkundung mit interessierten Unternehmen durch. Die Markterkundung dient dazu, das Interesse und die Möglichkeiten des Marktes zu sondieren und Fragen zu Leistungszuschnitt, Umsetzung und Anforderungen an ein mögliches Vergabeverfahren frühzeitig zu erörtern. Die Ergebnisse sollen in die Vorbereitung der weiteren Projekt- und Vergabekonzeption einfließen.

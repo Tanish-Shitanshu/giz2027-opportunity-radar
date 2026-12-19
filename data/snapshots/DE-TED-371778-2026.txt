@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 371778-2026
+Notice type: can-standard
+Publication date: 2026-06-01+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Universität Stuttgart, HLRS, III. Ausbaustufe Gerüstarbeiten DIN 18451
+Notice title [ENG]: Germany – Building construction work – Universität Stuttgart, HLRS, III. Ausbaustufe Gerüstarbeiten DIN 18451
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Gerüstarbeiten DIN 18451
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+Winner [DEU]: QuadreX Gerüstbau GmbH
+CPV: 45210000, 44212317, 45262670
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 140408.1 EUR
+Result value: 140408.1 EUR
+Estimated value: 310266.92 EUR
+Procedure identifier: 42c1afa3-7a38-4f9f-a47d-071faa7163f6
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstarbeiten DIN 18451
+Lot title [DEU]: Gerüstarbeiten DIN 18451
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Die Leistung des AN umfasst Gerüstarbeiten im Fassaden- und Atriumbereich Mengen der Gerüstarbeiten: Arbeitsgerüst längenorientiert Fassade 4000m2 Stützgerüste 1500m3 Arbeitsgerüst flächenorientiert innen 1920m3 Schwerlast Absetzplattformen 3Stk Bauaufzug 1Stk Treppenaufgänge 5Stk fahrbare Arbeitsbühnen 3Stk

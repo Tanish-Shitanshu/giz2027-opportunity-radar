@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 343658-2026
+Notice type: can-standard
+Publication date: 2026-05-20+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Baumeisterarbeiten, Erdarbeiten einschl. Verbau
+Notice title [ENG]: Germany – Building construction work – Baumeisterarbeiten, Erdarbeiten einschl. Verbau
+Procedure title [DEU]: Baumeisterarbeiten, Erdarbeiten einschl. Verbau
+Buyer [DEU]: Stadt Wolfratshausen
+Winner [DEU]: Grossmann Bau -GmbH & Co. KG
+CPV: 45210000, 45214200, 45262300, 45320000, 45262212, 45112400, 45112420
+Place of performance (NUTS): DE216
+Procedure type: open
+Contract nature: works
+Total value: 3379581.4 EUR
+Result value: 3379581.4 EUR
+Procedure identifier: f56c6189-4942-4881-aafd-2106f94e8a64
+Official language: DEU
+
+Procedure description [DEU]:
+Beschreibung der Ausführung Rohbauarbeiten - Herstellung einer Weißen Wanne mit zusätzlicher Abdichtung aus Frischbetonverbundfolie - Herstellung der Streifenfundamente und Einlegen der Lüftungsleitungen - Liefern und Einbauen von Betonfertigteilen (Treppen) und Halbfertigteilen (Elementwandtavel) Aushub der Baugrube unter dem Gebäude samt Innenhof und Planum herstellen Lichthof zu Bauteil 2 herstellen Kurzbeschreibung der Hauptleistungspositionen Betonarbeiten BT4 ca.303m3 Ortbeton Bodenplatten WU Beton ca.100m3 Kelleraußenwände WU Beton ca.200m3 Außenwände Stahlbeton (Brüstung+ Wand) ca.280m2 Elementwandtafel Außenwand ca.520m3 Innenwände UG-OG3 ca.1241m3 Stahlbeton Decken waagerecht ca.190m3 Stahlbeton Decken geneigt (Dach) 6 St. Stützen rund Sichtbeton D=35cm 50 St. Stützen Ortbeton rechteckig ca.15m3 Stahlbeton Decken Sichtbeton waagerecht ca.10m3 Stahlbeton Decken geneigt ca.450t Bewehrung Baustahl 15 St. Fertigteiltreppenlauf, einläufig mit Zwischenpodest 1 St. Brüstung Fertigteil Erdarbeiten/Aushub ca.1050 m3 Erdaushub Baugrube Ca.485 m3 Boden lösen, liefern, einbauen, verdichten Ca.475 m2 Planum herstellen Ca.200 m3 Arbeitsraum verfüllen Umbauarbeiten BT 2 ca.40 m3 großer Lichthof, Winkelstützwand+ Fundament
+Lot title [DEU]: Baumeisterarbeiten, Erdarbeiten einschl. Verbau; BA02
+
+Lot description [DEU]:
+Beschreibung der Ausführung Rohbauarbeiten - Herstellung einer Weißen Wanne mit zusätzlicher Abdichtung aus Frischbetonverbundfolie - Herstellung der Streifenfundamente und Einlegen der Lüftungsleitungen - Liefern und Einbauen von Betonfertigteilen (Treppen) und Halbfertigteilen (Elementwandtavel) Aushub der Baugrube unter dem Gebäude samt Innenhof und Planum herstellen Lichthof zu Bauteil 2 herstellen Kurzbeschreibung der Hauptleistungspositionen Betonarbeiten BT4 ca.303m3 Ortbeton Bodenplatten WU Beton ca.100m3 Kelleraußenwände WU Beton ca.200m3 Außenwände Stahlbeton (Brüstung+ Wand) ca.280m2 Elementwandtafel Außenwand ca.520m3 Innenwände UG-OG3 ca.1241m3 Stahlbeton Decken waagerecht ca.190m3 Stahlbeton Decken geneigt (Dach) 6 St. Stützen rund Sichtbeton D=35cm 50 St. Stützen Ortbeton rechteckig ca.15m3 Stahlbeton Decken Sichtbeton waagerecht ca.10m3 Stahlbeton Decken geneigt ca.450t Bewehrung Baustahl 15 St. Fertigteiltreppenlauf, einläufig mit Zwischenpodest 1 St. Brüstung Fertigteil • Erdrbeiten/Aushub ca.1050 m3 Erdaushub Baugrube Ca.485 m3 Boden lösen, liefern, einbauen, verdichten Ca.475 m2 Planum herstellen Ca.200 m3 Arbeitsraum verfüllen Umbauarbeiten BT 2 ca.40 m3 großer Lichthof Winkelstützwand+ Fundament

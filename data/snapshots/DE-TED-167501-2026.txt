@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 167501-2026
+Notice type: cn-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN) - Erweiterungsbau - Holzbauarbeiten - Vergabe 3207/2025
+Notice title [ENG]: Germany – Construction work – Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN) - Erweiterungsbau - Holzbauarbeiten - Vergabe 3207/2025
+Procedure title [DEU]: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN) - Erweiterungsbau - Holzbauarbeiten - Vergabe 3207/2025
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung für die Bundesanstalt für Immobilienaufgaben
+CPV: 45000000, 45422000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-17+01:00
+Procedure identifier: 637ed6d8-315f-406a-aaf2-205718b68100
+Official language: DEU
+
+Procedure description [DEU]:
+Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN) - Erweiterungsbau Stresemannstraße / Erna-Berger-Straße, D-10117 Berlin Holzbauarbeiten - DIN 18334 - BTA - 316.1
+Lot title [DEU]: Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN) - Erweiterungsbau - Holzbauarbeiten - Vergabe 3207/2025
+
+Lot description [DEU]:
+VE 316.1 – Holzbauarbeiten BTA (DIN 18334) Auf dem Grundstück Stresemannstraße / Erna-berger-Straße in Berlin-Mitte wird ein Erweiterungsbau des BMUKN errichtet. Das Gebäude ist gegliedert in zwei 7-geschossige Bauteile A und B, welche über eine mehrstöckige Brücke miteinander verbunden sind. 1. Art und Umfang der Leistung ca. 2325 m BSH-Stützen 30x30cm (insgesamt ca. 700 Stück), ca. 230 m BSH-Sonderstützen in unterschiedlichen Querschnitten (insgesamt ca. 70 Stück), ca. 2100 m BSH – Balken 30x28 bzw. 32 cm, ca. 9770 m² Brettsperrholzdecke D 24 cm 7schichtig REI90, ca. 820 m² Brettsperrholzdecke D 28 cm 7schichtig REI90, ca. 510 m Attika aus Brettsperrholz D 18 cm, Höhe 75 cm; ca. 67 m³ BSH-Binder (8 Stück) Ober- und Unterseite gekrümmt Querschnitt 34 x 130 cm Einzellänge ca. 19 m Montage mit Mobilkran; 415 m² Dachschalung als Brettstapelkonstruktion D 80 mm auf gekrümmten Dachbindern; ca. 780 m² Brettsperrholzdecke D 20 cm 5 schichtig REI90; ca. 4600 m Brandschutzbekleidung aller umlaufenden Anschlüsse der Decken mit Kalziumsilikat, ca. 780 m² Brandschutzbekleidung Unterseite Brettsperrholzdecke; ca. 19 t HEB 240/280 als deckengleiche Unterzüge einschl. Anschlussknoten; ca. 4650 m Stahlwinkel L200x100x10 mm als Auflager Brettsperrholzdecken; ca. 1,65 t Flachstahlkonsolen als Balkenauflager; ca. 435 m³ Stahlbetondecke auf verlorener Schalung, D 18 cm, zugehöriger Holz- und Korrosionsschutz, ca. 11360 m² Feuchteschutzmembran; ca. 6200 m Seitenschutz als Absturzsicherung 2. Ausführungsfristen Beginn der Ausführung: 12 WT nach Auftragserteilung Beginn auf der Baustelle: 8.KW 2027 Fertigstellung/Dauer: 36.KW/2027 3. Hinweis - BNB-Zertifizierung Für das Gebäude wird eine BNB-Zertifizierung in Gold sowie eine BNB-Zertifizierung in Silber für die Außenanlagen angestrebt. Der Auftragnehmer hat an der erfolgreichen Zertifizierung mitzuwirken. Der Auftragnehmer hat dazu entsprechende Anforderungen hinsichtlich der Abfallarmut, Lärmarmut, Staubarmut sowie die Anforderungen gemäß Bundes-Bodenschutz- und Altlastenverordnung bei der Bauausführung zu beachten. Des Weiteren gelten die in Anlage 01 „Materialanforderungen“ aufgeführten Anforderungen im Qualitätsniveau 5. Der Auftragnehmer hat alle zur Verwendung vorgesehenen Materialien, Produkte, Neben- und Hilfsprodukte sowie Bauelemente hinsichtlich ihrer Inhaltsstoffe bzw. Eigenschaften zu deklarieren. Hierzu ist die Anlage 02 „Deklarationstabellen“ in digitaler Form (Excel-Dateiformat) auszufüllen und die zugehörigen technischen Datenblätter und Sicherheitsdatenblätter gemäß 1907/2006/EG (ebenfalls in digitaler Form) zuzuordnen und beizulegen. Für verwendete Holzprodukte sind FSC- bzw. PEFC-CoC-Handelszertifikate (Chain of Custody) nachzuweisen.

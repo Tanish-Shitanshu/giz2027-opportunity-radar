@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 571318-2026
+Notice type: can-standard
+Publication date: 2026-08-18+02:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Erd- und Verbauarbeiten
+Notice title [ENG]: Germany – Excavating and earthmoving work – Erd- und Verbauarbeiten
+Procedure title [DEU]: Erd- und Verbauarbeiten
+Buyer [DEU]: Hamburger Gesellschaft für Gewerbebauförderung mbH vertreten durch Sprinkenhof GmbH
+Winner [DEU]: Hanse Umwelt GmbH
+CPV: 45112000, 45262212
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 458730 EUR
+Result value: 458730 EUR
+Procedure identifier: 839ec7f4-dd94-41c2-8d07-705c66fcecf6
+Official language: DEU
+
+Procedure description [DEU]:
+Die derzeitig als Parkplatz genutzte Fläche am S-Bahnhof Friedrichsberg in Hamburg-Barmbek soll einer gewerblichen Nutzung als Gewerbe- und Handwerkerhof zugeführt werden. Der das Grundstück prägende Baumbestand bleibt dabei so weit wie möglich erhalten. Die Außenabmessungen des geplanten Gebäudes mit vier oberirdischen Geschossen und Vollunterkellerung betragen ca. 54 x 16 m. Im Erd- und in den Obergeschossen sind insgesamt 34 Mieteinheiten mit einer Nutzfläche von ca. 36 – 90 m2 geplant. Im Untergeschoss sind Technik- und Lagerräume untergebracht. Der Rohbau des Gebäudes wird als Massivbau mit stützenfrei aufgelagerten Stahlbeton-Flachdecken und tragenden Stahlbetonwänden ausgeführt. Die Fassade erhält im Erdgeschoss einen geschosshohen Sockel aus Vollziegel. Oberhalb ist eine Blechfassade mit unterschiedlich breiten Scharen vorgesehen. Alle Mieteinheiten erhalten Fenster mit Lüftungsmöglichkeit und vorgesetzte Prallscheiben zur Schallminderung. Im Erdgeschoss sind neben den Zugangstüren auch Sektionaltore zu den 7 Mieteinheiten geplant. Das Dach ist als Gründach ohne Regenrückhaltung (Retention) geplant. ________________________________________________________________________________________________ Das Leistungsverzeichnis der Erd- und Verbauarbeiten umfasst: - Baustelleneinrichtung - Kampfmittelsondierung - Baugrubenumschließung (Trägerbohlwände) - Erdarbeiten ________________________________________________________________________________________________ Wesentliche Arbeiten: Kampfmittelsondierung: ca. 300 m2 allgemeine Bomben-blindgängerverdachtsfläche Baugrubenumschließung aus ca. 87 Tonnen Verbauträger mit Holzausfachung Baugrubenaushub ca. 5.500 m3
+Lot title [DEU]: Erd- und Verbauarbeiten
+
+Lot description [DEU]:
+Die derzeitig als Parkplatz genutzte Fläche am S-Bahnhof Friedrichsberg in Hamburg-Barmbek soll einer gewerblichen Nutzung als Gewerbe- und Handwerkerhof zugeführt werden. Der das Grundstück prägende Baumbestand bleibt dabei so weit wie möglich erhalten. Die Außenabmessungen des geplanten Gebäudes mit vier oberirdischen Geschossen und Vollunterkellerung betragen ca. 54 x 16 m. Im Erd- und in den Obergeschossen sind insgesamt 34 Mieteinheiten mit einer Nutzfläche von ca. 36 – 90 m2 geplant. Im Untergeschoss sind Technik- und Lagerräume untergebracht. Der Rohbau des Gebäudes wird als Massivbau mit stützenfrei aufgelagerten Stahlbeton-Flachdecken und tragenden Stahlbetonwänden ausgeführt. Die Fassade erhält im Erdgeschoss einen geschosshohen Sockel aus Vollziegel. Oberhalb ist eine Blechfassade mit unterschiedlich breiten Scharen vorgesehen. Alle Mieteinheiten erhalten Fenster mit Lüftungsmöglichkeit und vorgesetzte Prallscheiben zur Schallminderung. Im Erdgeschoss sind neben den Zugangstüren auch Sektionaltore zu den 7 Mieteinheiten geplant. Das Dach ist als Gründach ohne Regenrückhaltung (Retention) geplant. ________________________________________________________________________________________________ Das Leistungsverzeichnis der Erd- und Verbauarbeiten umfasst: - Baustelleneinrichtung - Kampfmittelsondierung - Baugrubenumschließung (Trägerbohlwände) - Erdarbeiten ________________________________________________________________________________________________ Wesentliche Arbeiten: Kampfmittelsondierung: ca. 300 m2 allgemeine Bomben-blindgängerverdachtsfläche Baugrubenumschließung aus ca. 87 Tonnen Verbauträger mit Holzausfachung Baugrubenaushub ca. 5.500 m3

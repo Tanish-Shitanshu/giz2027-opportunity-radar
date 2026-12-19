@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884414-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – Fenster Fassaden Alu KGE
+Notice title [ENG]: Germany – Installation of windows – Fenster Fassaden Alu KGE
+Procedure title [DEU]: Fenster Fassaden Alu KGE
+Buyer [DEU]: Stiftung Katholische Universität Eichstätt-Ingolstadt
+CPV: 45421132, 45443000
+Place of performance (NUTS): DE219
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-20+01:00
+Procedure identifier: e3fe9237-2f2a-4b62-89f8-8d2671c724da
+Official language: DEU
+
+Procedure description [DEU]:
+- Demontage Fensterelemente und entsorgen - Verglasung abbrechen und entsorgen - Verblechung / Blenden/ Deckschalen abbrechen - Sonnenschutzanlagen demontieren und entsorgen - Fensterelemente inkl. Verglasung - Überarbeitung Fensterelemente - Erneuerung Verblechung/ Blenden/ Deckschalen - Erneuerung PASK Beschläge mit Motor - Erneuerung Raffstoreanlagen - Erneuerung Verglasung - Erneuerung Glasleisten
+Lot title [DEU]: Fenster Fassaden Alu KGE
+
+Lot description [DEU]:
+- Demontage Fensterelemente und entsorgen - Verglasung abbrechen und entsorgen - Verblechung / Blenden/ Deckschalen abbrechen - Sonnenschutzanlagen demontieren und entsorgen - Fensterelemente inkl. Verglasung - Überarbeitung Fensterelemente - Erneuerung Verblechung/ Blenden/ Deckschalen - Erneuerung PASK Beschläge mit Motor - Erneuerung Raffstoreanlagen - Erneuerung Verglasung - Erneuerung Glasleiste

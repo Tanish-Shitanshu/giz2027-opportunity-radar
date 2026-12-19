@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 817731-2026
+Notice type: cn-standard
+Publication date: 2026-11-25+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Baumeisterarbeiten BA1.2
+Notice title [ENG]: Germany – Building construction work – Baumeisterarbeiten BA1.2
+Procedure title [DEU]: Baumeisterarbeiten BA1.2
+Buyer [DEU]: Markt Schierling
+CPV: 45210000
+Place of performance (NUTS): DE238
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: b6196a90-b728-4764-a17f-2f02816c67fc
+Official language: DEU
+
+Procedure description [DEU]:
+- Abbruch Massivbauteile – ca. 90 m3 - Erdaushub – ca. 200 m3 - Ortbeton Wände – ca. 80 m3 - Ortbeton Bodenplatte, Decken u. Treppen – ca. 60 m3
+Lot title [DEU]: Baumeisterarbeiten BA1.2
+
+Lot description [DEU]:
+- Abbruch Massivbauteile – ca. 90 m3 - Erdaushub – ca. 200 m3 - Ortbeton Wände – ca. 80 m3 - Ortbeton Bodenplatte, Decken u. Treppen – ca. 60 m3

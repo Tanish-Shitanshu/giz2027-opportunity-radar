@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 555450-2026
+Notice type: cn-standard
+Publication date: 2026-08-11+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Neubau Leitstelle Feuerwehr, erweiterter Rohbau
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Neubau Leitstelle Feuerwehr, erweiterter Rohbau
+Procedure title [DEU]: Neubau Leitstelle Feuerwehr, erweiterter Rohbau
+Buyer [DEU]: Stadt Halle (Saale), Fachbereich Recht, Team Vergabe Bauleistungen/Bauplanungen
+CPV: 45200000
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-15+02:00
+Procedure identifier: ec9cfe22-d83b-4e97-9e57-dcb2ca5368e3
+Official language: DEU
+
+Procedure description [DEU]:
+Los 303 Erweiterter Rohbau
+Lot title [DEU]: Neubau Leitstelle Feuerwehr, erweiterter Rohbau
+
+Lot description [DEU]:
+Leistungsteil Neubau Funktionsgebäude: - ca. 1.720 m³ Erdarbeiten - ca. 66 St. Großbohrpfähle - ca. 1.615 m³ Stahlbeton - ca. 600 t Betonstahl - ca. 22 St. Fertigteiltreppenläufe - ca. 980 m² Kalksandsteinmauerwerk - ca. 285 m Grundleitungen - ca. 2.770 m Erdungsanlage - ca. 1.620 m² Innenputz - ca. 120 m³ Betonabbruch Bestand Leistungsteil Kanalsanierung: - ca. 500 m³ Aushub - ca. 250 m³ Verfüllung von Rohrleitungen - ca. 100 m² Holzausfachung Trägerbohlwand - ca. 180 m² Straßenbeton aufbrechen - ca. 115 m² Betondecke und Asphaltbetondeckschicht - ca. 48 m Rahmenprofil aus Fertigteil - ca. 8 m Fertigteile als Krümmer, Kürzstücke, mit Notentleerung - ca. 260 m² Betontragschicht aus unbewehrtem Beton - ca. 240 m² Bitumenabdichtung Stahlbetondecke und Stöße - ca. 1 St. Schacht DN 1200

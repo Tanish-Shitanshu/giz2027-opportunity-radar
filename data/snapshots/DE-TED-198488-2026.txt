@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 198488-2026
+Notice type: cn-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 26E0079 - Polizeidienstgeb. Trier Moltkestr. 21-23/Kürenzer Str.3, Polizeipräsidium TR Kürenzerstr. NB zentr Notruf/Einsatzmanagement - Erd,- Entwässerungskanal-, Beton-, Abbruch- u. Rückbauarbeiten, Anprallschutz, DIN 18300, 18306, 18331, 18459
+Notice title [ENG]: Germany – Construction work – 26E0079 - Polizeidienstgeb. Trier Moltkestr. 21-23/Kürenzer Str.3, Polizeipräsidium TR Kürenzerstr. NB zentr Notruf/Einsatzmanagement - Erd,- Entwässerungskanal-, Beton-, Abbruch- u. Rückbauarbeiten, Anprallschutz, DIN 18300, 18306, 18331, 18459
+Procedure title [DEU]: 26E0079 - Polizeidienstgeb. Trier Moltkestr. 21-23/Kürenzer Str.3, Polizeipräsidium TR Kürenzerstr. NB zentr Notruf/Einsatzmanagement - Erd,- Entwässerungskanal-, Beton-, Abbruch- u. Rückbauarbeiten, Anprallschutz, DIN 18300, 18306, 18331, 18459
+Buyer [DEU]: Landesbetrieb Liegenschafts- und Baubetreuung Niederlassung Trier
+CPV: 45000000, 45111100, 45223500, 45112000, 45232400
+Place of performance (NUTS): DEB21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-22+02:00
+Procedure identifier: 270524eb-fc76-4e44-962a-76744ed189a8
+Official language: DEU
+
+Procedure description [DEU]:
+Abbruch Befestigte Fläche (Betonpflaster und Natursteinbelag) ca. 780m² Abbruch Grenzmauer ca. 20m Aushubarbeiten mit Entsorgung ca. 430m³ Neuherstellung Abwasserleitungen ca. 66m Stahlbeton Anprallschutz mit Wiederlager ca. 150m insgesamt
+Lot title [DEU]: 26E0079 - Polizeidienstgeb. Trier Moltkestr. 21-23/Kürenzer Str.3, Polizeipräsidium TR Kürenzerstr. NB zentr Notruf/Einsatzmanagement - Erd,- Entwässerungskanal-, Beton-, Abbruch- u. Rückbauarbeiten, Anprallschutz, DIN 18300, 18306, 18331, 18459
+
+Lot description [DEU]:
+Abbruch Befestigte Fläche (Betonpflaster und Natursteinbelag) ca. 780m² Abbruch Grenzmauer ca. 20m Aushubarbeiten mit Entsorgung ca. 430m³ Neuherstellung Abwasserleitungen ca. 66m Stahlbeton Anprallschutz mit Wiederlager ca. 150m insgesamt

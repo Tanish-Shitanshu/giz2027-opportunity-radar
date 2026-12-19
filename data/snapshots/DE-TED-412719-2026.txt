@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 412719-2026
+Notice type: cn-standard
+Publication date: 2026-06-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Schlosserarbeiten
+Notice title [ENG]: Germany – Construction work – Schlosserarbeiten
+Procedure title [DEU]: Schlosserarbeiten
+Buyer [DEU]: Freie Waldorfschule Weilheim
+CPV: 45000000, 45262670, 45223210, 45262410
+Place of performance (NUTS): DE21N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-16+02:00
+Procedure identifier: 5e54703f-99fb-4c50-894a-9caa8649ef79
+Official language: DEU
+
+Procedure description [DEU]:
+Die Freie Waldorfschule Weilheim, gemeinnützige Genossenschaft eG, baut ein Schulgebäude für 13 Klassen, mit Verwaltung und diversen Fachräumen sowie einer Küche und Mehrzweckräumen. Es handelt sich um einen zweigeschossigen Holzbau in Massivholzbauweise auf einer Bodenplatte aus Stahlbeton. Der Neubau ist nichtunterkellert. Lage und Erschließung: Das Baugrundstück mit einer Gesamtfläche von 14.348m2 befindet sich am Narbonner Ring / Am Hardt auf dem Flurgrundstück Nr. 2297/1 in der Gemarkung Weilheim i. Obb. Gebäudekennzahlen: NRF=3.045m2, BGF=3.793m2, BRI=17.235m3. Geschossigkeit: Zwei Geschosse. Bauart: Sonderbau Schule. Gebäudeklasse: drei. Schlosserarbeiten: Innen: Treppen- und Brüstungsgeländer, Schwarzstahl, ca. 84 lfm. Holzhandläufe mit Stahl-Unterkonstruktion: ca. 60 lfm. Estrich-Abstellwinkel: ca. 48 lfm. Freistehende Handläufe aus Schwarzstahl-Rundrohren, ca. 27 lfm. Außen: Strahlrahmen ca. 1.500 x 3.000 mm als Unterkonstruktion für Holzfassade, 4 Stück. Außentreppen auf Stützrahmen mit Flachstahlwangen und Gitterroststufen/-podesten: 2 Stück. Rampen und Podeste aus Gitterrost mit Stahl-Unterkonstruktion, ca. 50 m². Flachstahlrahmen als Geländer für Rampen und Podeste, ca. 40 lfm. Handläufe für Rampen und Podeste, ca. 40 lfm.
+Lot title [DEU]: Schlosserarbeiten
+
+Lot description [DEU]:
+Schlosserarbeiten: Innen: Treppen- und Brüstungsgeländer, Schwarzstahl, ca. 84 lfm. Holzhandläufe mit Stahl-Unterkonstruktion: ca. 60 lfm. Estrich-Abstellwinkel: ca. 48 lfm. Freistehende Handläufe aus Schwarzstahl-Rundrohren, ca. 27 lfm. Außen: Strahlrahmen ca. 1.500 x 3.000 mm als Unterkonstruktion für Holzfassade, 4 Stück. Außentreppen auf Stützrahmen mit Flachstahlwangen und Gitterroststufen/-podesten: 2 Stück. Rampen und Podeste aus Gitterrost mit Stahl-Unterkonstruktion, ca. 50 m². Flachstahlrahmen als Geländer für Rampen und Podeste, ca. 40 lfm. Handläufe für Rampen und Podeste, ca. 40 lfm.

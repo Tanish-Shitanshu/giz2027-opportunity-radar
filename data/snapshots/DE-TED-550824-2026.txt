@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 550824-2026
+Notice type: cn-standard
+Publication date: 2026-08-10+02:00
+Notice title [DEU]: Deutschland – Bau von weiterführenden Schulen – Sanierung Grundleitungen 2.BA
+Notice title [ENG]: Germany – Secondary school construction work – Sanierung Grundleitungen 2.BA
+Procedure title [DEU]: Sanierung Grundleitungen 2.BA
+Buyer [DEU]: Zweckverband Staatliche weiterführende Schulen in Haar
+CPV: 45214220, 45231100, 45231300, 45231111, 45200000, 45231113, 45223220, 45231110, 45221250, 45453100
+Place of performance (NUTS): DE21H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-08+02:00
+Procedure identifier: 50abf2da-422d-486d-b13a-3d5d94f606cd
+Official language: DEU
+
+Procedure description [DEU]:
+Titel 1 – Rohbau Grundleitungssanierung:-Oberflächennaher Trennschnitt in Stahlbeton-Bodenplatten, ca. 175,0 m-Sägeschnitt in horizontalen Stahlbetonbauteilen (bis 25 cm), ca. 45,0 m²-Teilabbruch und Entsorgung von Stahlbeton-Bodenplatten (10–25 cm), ca. 26,5 m³-Stemmen von Durchbrüchen in der Bodenplatte, ca. 17 St (zzgl. Großöffnungen ca. 2,5 m²)-Vertikale Kernbohrungen (bis DN 300), ca. 12,5 m-Ortbeton Sauberkeitsschicht C16/20, 5 cm, ca. 101,0 m²-XPS-Perimeterdämmung 100 mm unter Bodenplatte, ca. 101,0 m²-Nachträgliche Anschlussbewehrung einkleben (Bohren + Verkleben), ca. 700 St-Betonstahl (Stabstahl / Lagermatten), ca. 2,8 t-Ortbeton Stahlbeton-Bodenplatte C20/25 (WU/WF), ca. 24,0 m³-Flügelglätten der Bodenplattenoberfläche, ca. 101,0 m²-Entsorgung Beton- und Abbruchabfälle (versch. Verwertungsklassen), ca. 32,6 tTitel 2 - (HLS / Grundleitungen, IB Ulherr):-Rohrgraben-Aushub und Wiederverfüllung, ca. 88,0 m³-Rohrbettung / Ein- und Überdeckung mit Füllmaterial, ca. 190,0 m-Grundleitungen KG-2000 DN 110, ca. 137,0 m-Grundleitungen KG-2000 DN 160, ca. 50,0 m-Bodenabläufe DN 100 mit Geruchsverschluss, ca. 3 St
+Lot title [DEU]: Sanierung Grundleitungen 2.BA
+
+Lot description [DEU]:
+Titel 1 – Rohbau Grundleitungssanierung:-Oberflächennaher Trennschnitt in Stahlbeton-Bodenplatten, ca. 175,0 m-Sägeschnitt in horizontalen Stahlbetonbauteilen (bis 25 cm), ca. 45,0 m²-Teilabbruch und Entsorgung von Stahlbeton-Bodenplatten (10–25 cm), ca. 26,5 m³-Stemmen von Durchbrüchen in der Bodenplatte, ca. 17 St (zzgl. Großöffnungen ca. 2,5 m²)-Vertikale Kernbohrungen (bis DN 300), ca. 12,5 m-Ortbeton Sauberkeitsschicht C16/20, 5 cm, ca. 101,0 m²-XPS-Perimeterdämmung 100 mm unter Bodenplatte, ca. 101,0 m²-Nachträgliche Anschlussbewehrung einkleben (Bohren + Verkleben), ca. 700 St-Betonstahl (Stabstahl / Lagermatten), ca. 2,8 t-Ortbeton Stahlbeton-Bodenplatte C20/25 (WU/WF), ca. 24,0 m³-Flügelglätten der Bodenplattenoberfläche, ca. 101,0 m²-Entsorgung Beton- und Abbruchabfälle (versch. Verwertungsklassen), ca. 32,6 tTitel 2 - (HLS / Grundleitungen, IB Ulherr):-Rohrgraben-Aushub und Wiederverfüllung, ca. 88,0 m³-Rohrbettung / Ein- und Überdeckung mit Füllmaterial, ca. 190,0 m-Grundleitungen KG-2000 DN 110, ca. 137,0 m-Grundleitungen KG-2000 DN 160, ca. 50,0 m-Bodenabläufe DN 100 mit Geruchsverschluss, ca. 3 St

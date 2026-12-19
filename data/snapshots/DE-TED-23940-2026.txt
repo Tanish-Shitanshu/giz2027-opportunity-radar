@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 23940-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Notice title [ENG]: Germany – Building construction work – Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Procedure title [DEU]: Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Buyer [DEU]: Große Kreisstadt Deggendorf
+CPV: 45210000, 45000000, 45112000
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: d9e6e060-5147-4a44-9db8-6db054b7a993
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudebeschreibung: Rechteckiger Baukörper mit Vor- u. Rücksprüngen Lage sh. beiliegenden Lageplan bzw. Baustelleneinrichtungsplan Gebäudeabmessung: Zwei Baukörper, durch den Abbruch des Turnhallenbereichs räumlich getrennt. Baukörper Ost: L/B ca. 21 m x 24,5 m Höhe ca. 15,20 m Anbau eingeschossig: L/B ca. 12,5 m x 13 m Höhe ca. 4,00 m Baukörper Nord: L/B ca. 21 m x 14 m Höhe ca. 15,20 m Anbau: L/B ca. 10,5m x 8 m Höhe ca. 15,20 m Baujahr 1970 Bauart Massivbau aus Stahlbeton, Wände, Treppen und Stützen in Beton, Aussen- und Innenwände in Mauerwerk teilweise mit Glasbausteinen Außenwände teilweise doppelschalig Innenwände teilweise aus GKB oder mit Trockenputz Dachkonstruktion: - Flachdach , Bitumendach mit darunterliegender Bitumenabdichtung und Wärmedämmung, Gasbetonplatten Fenster- und Aussentüren: -Holz- und Metallfenster und -türen Abgehängte Decken: - Aus GK-Bauplatten teilweise als GK-Lochdecken und Metalldecken mit darüberliegenden Installationen Innentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: - Zement- und Gussasphaltestrich und Beläge aus PVC, Teppich und Fliesen Befestigte Freiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Erdarbeiten Turnhalle
+
+Lot description [DEU]:
+Baugrubenaushub für den Neubau einer Turnhalle-14150 m³ Bodenaushub -2350 m² Planum erstellen-9800 m³ Einbau Erdreich in Lärmschutzwall2100 m² Erstellen BE-Fläche mit Freimachen und Planum erstellen

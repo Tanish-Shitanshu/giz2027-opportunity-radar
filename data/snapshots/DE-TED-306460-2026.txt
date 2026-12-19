@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 306460-2026
+Notice type: cn-standard
+Publication date: 2026-05-05+02:00
+Notice title [DEU]: Deutschland – Betonrohbauarbeiten – Neuerrichtung eines klimaneutralen Verwaltungsgebäudes; Erweiterter Rohbau
+Notice title [ENG]: Germany – Concrete carcassing work – Neuerrichtung eines klimaneutralen Verwaltungsgebäudes; Erweiterter Rohbau
+Procedure title [DEU]: Neuerrichtung eines klimaneutralen Verwaltungsgebäudes; Erweiterter Rohbau
+Buyer [DEU]: Kreis Stormarn
+CPV: 45262311, 45262500, 45262400, 45262100
+Place of performance (NUTS): DEF0F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-12+02:00
+Procedure identifier: 3cb64b46-54f4-4e59-b814-d804dd356aa0
+Official language: DEU
+
+Procedure description [DEU]:
+Der Kreis Stormarn plant die Errichtung eines Neubaus auf der Gründung des bestehenden Gebäudes Mewesstrase 22 - 24. Mit einer Grundflache von rund 790 m2 wird das Gebäude mit nachhaltigen Baustoffen errichtet und durch eine Zertifizierung begleitet.
+Lot title [DEU]: Neuerrichtung eines klimaneutralen Verwaltungsgebäudes; Erweiterter Rohbau
+
+Lot description [DEU]:
+Der Kreis Stormarn plant die Errichtung eines Neubaus auf der Gründung des bestehenden Gebäudes Mewesstrase 22 - 24. Mit einer Grundflache von rund 790 m2 wird das Gebäude mit nachhaltigen Baustoffen errichtet und durch eine Zertifizierung begleitet. Die Hauptkonstruktion setzt sich aus mehreren Elementen zusammen: Die Decke über dem Erdgeschoss bis zum 3. Obergeschoss besteht aus Vollholzdecken aus Brettsperrholz, unterstützt durch Verbundunterzüge. Die Decke über dem Untergeschoss wird als Stahlbetondecke mit entsprechenden Unterzügen ausgeführt. Die Stahlbetonskelettkonstruktion umfasst die Randunter- und -überzuge sowie die Aussenwände und Randstützen. Tragende und aussteifende Wände bestehen aus Stahlbeton. Im Untergeschoss bleiben die bestehenden Kelleraussenwände erhalten, während neue wasserundurchlässige (WU) Aussenwände und innere Stutzen sowie Wände aus Stahlbeton und Mauerwerk ergänzt werden. Die bestehende Sohle bleibt erhalten, ergänzt durch eine neue WU-Bodenplatte im Bereich der Tiefgarage. • Rohbauarbeiten • Stahlbauarbeiten unter Einsatz von Deltabeam-Trägern • Lieferung und Einbau von CLT-Decken • Mauerwerksarbeiten • Blitzschutz- und Erdungsanlagen • Baustellenlogistik • Bereitstellung und Betrieb eines Turmdrehkrans Ausführungszeitraum/Vertragslaufzeit: von 24. KW 2026 bis 09. KW 2027 für Bauleistung, bis 33. KW 2027 für Vorhaltung (Kran, Gerüst) Laufzeit in Monaten: 9 Monate für Bauleistung, 15 Monate für Vorhaltung (Kran, Gerüst)

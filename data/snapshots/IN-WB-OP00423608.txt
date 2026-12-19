@@ -1,0 +1,64 @@
+Source: World Bank procurement notices
+Notice: OP00423608
+Notice type: Invitation for Bids
+Notice date: 29-Jan-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNPCB-530118-CW-RFQ-2
+Bid description: Establishment of Discarded Fishnet Collection Centres (DFNCC) in 06 Coastal Districts (Tiruvallur, Chennai, Chengalpattu, Cuddalore, Villupuram and Tiruvarur) of Tamil Nadu
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-02-09T00:00:00Z
+Contact organization: Tamil Nadu Green Climate Company (TNGCC)
+
+Notice text:
+REQUEST FOR QUOTATIONS
+Procurement of Works under RFQ
+E-Procurement Notice
+(Two-Envelope with e-Procurement Bidding Process)
+Project: Tamil Nadu Strengthening Coastal Resilience and the Economy (TNSHORE)
+Contract title: Establishment of Discarded Fishnet Collection Centres (DFNCC) in 06(Tiruvallur, Chennai, Chengalpattu, Cuddalore, Villupuram and Tiruvarur)Coastal Districts of Tamil Nadu.
+RFQ No: IN-TNPCB-530118-CW-RFQ_2
+Date: 05.01.2026
+Applicable Procurement Guidelines/Regulations Date: September 2025
+1.         Government of Tamil Nadu has received financing from the World Bank towards the cost of the Tamil Nadu Strengthening Coastal Resilience and the Economy Project (TN-SHORE) Project and intends to apply part of the proceeds of this credit to eligible payments under the contract for which this request for quotations is issued. The Tamil Nadu Pollution Control Board (TNPCB) invites quotations electronically from eligible bidders for construction of the following works.
+Brief Description
+of the Works
+Approximate value
+of Works (Rs.)
+Period of
+Completion
+Establishment of Discarded Fishnet Collection centres (DFNCC)in  06 coastal districts of Tamil Nadu namely:
+Tiruvallur - near Pazhaverkadu Village, Lat 13.4022383, Long 80.301209
+Chennai – near Loop Road, Pattinapakkam beach stretch, Lat 13.0391, Long 80.2795
+Chengalpattu – Kovalam beach stretch, Lat 12.795388, Long 80.242020
+Villupuram – White beach stretch, near Kunimedu village, Lat 12.0744, Long 79.8909
+Cuddalore – near Mudalsoda black beach stretch,   Lat 11.480472, Long 79.769972
+Thiruvarur–near Muthupettairegion, Lat 10.4122006, Long 79.4941933
+Rs.72,00,000/-(Rupees Seventy two Lakhs only)
+3 Months (90 days)
+(2 districts – 1 month)
+2.         This e-Procurement notice includes the following documents to facilitate preparation and submission of quotations, criteria for qualification, evaluation, and for award of contract; and relevant forms to be filled by the bidders. Implementing Agency has not issued a separate RFQ document for this purchase. The e-Procurement notice including the various documents and forms to be filled etc. can be downloaded free of cost by logging on to the websitehttps://tntenders.gov.inThe bidders would be required to register in the website which is free of cost.
+i.       Layout Drawings of the works;
+ii.      Structural Details;
+iii.     Detailed Bill of Quantities, with estimated rates and prices;
+iv.     Technical Specifications;
+v.      Instructions to Bidders;
+vi.     Qualification Information;
+vii.    Format for Submission of Quotation;
+viii.   Criteria for Evaluation and Award of Contract;
+ix.     Relevant Forms; and
+x.      Draft Contract Agreement format which will be used for finalizing the agreement for this Contract.
+3.        For submission of Quotation, the Bidder is required to have Digital Signature Certificate (DSC) from one of the Certifying Authorities authorized by Government of India for issuing DSC. Bidders can see the list of licensed CA’s from the link (www.cca.gov.in). Bidders who have not obtained the user ID and password for participating in e-procurement in this Project, may obtain the same from the website: https://tntenders.gov.in and https://tnpcb.gov.in/
+5.        Quotations, both Technical Part and Financial Part shall be submitted on https://tntenders.gov.inon or before 15.00 hours on 09.02.2026. Any quotation or modifications to quotation received outside e-procurement system will not be considered. The electronic bidding system would not allow late submission of quotations. The ‘Technical Part’ of the Quotations will be opened online on 09.02.2026 at 15.30 hours, this can also be viewed by the bidders online. The electronic summary of quotation opening of technical part will be generated and uploaded online.
+6.        If the implementing agency’s office happens to be closed on the date of opening of the Quotations as specified, the ‘Technical Part’ of the Quotations will be opened on the next working day at the same time. The Financial Parts of the Quotations shall remain unopened in the e-procurement system, until the subsequent online opening, following the evaluation of the Technical Parts of the Quotations.
+7.        Other details can be seen in the RFQ document. The implementing agency shall not be held liable for any delays due to system failure beyond its control. A Bidder requiring any clarification of the RFQ document may notify the Implementing agency online or may visit the office of the implementing agency at the address given below.
+8.        Issuance of the Work Order / Letter of Acceptance is conditional upon procurement of Coastal Regulation Zone (CRZ) clearance for the Discarded Fish Net Collection Centres at Chennai and Villupuram districts.
+9.         Locations mentioned in the RFQ are provisional and may subject to change.
+Sd/-xxxx
+Chairperson,
+Tamil Nadu Pollution Control Board,
+No.76, Mount Salai,
+Guindy, Chennai – 600032
+[REDACTED]
+Email: [REDACTED]

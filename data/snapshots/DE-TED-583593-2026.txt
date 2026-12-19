@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 583593-2026
+Notice type: cn-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Rohbauarbeiten i. R. der Erweiterung des Ganztagangebotes an der Jim-Knop-Schule in 61200 Wölfersheim-Södel
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Rohbauarbeiten i. R. der Erweiterung des Ganztagangebotes an der Jim-Knop-Schule in 61200 Wölfersheim-Södel
+Procedure title [DEU]: Rohbauarbeiten i. R. der Erweiterung des Ganztagangebotes an der Jim-Knop-Schule in 61200 Wölfersheim-Södel
+Buyer [DEU]: Wetteraukreis
+CPV: 45110000, 45214000
+Place of performance (NUTS): DE71E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-10+02:00
+Procedure identifier: 2fd805b8-3e8a-4e29-bcf2-22b8d3a08964
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten Im Rahmen der Erweiterung des Ganztagangebotes an der Jim-Knopf-Schule in 61200 Wölfersheim-Södel ist der Rohbau zu errichten. Zuvor ist die Baustelle einzurichten und zu sichern, vorhandene Anlagen sind rückzubauen. Danach sind die erforderlichen Erd-, Rohbau-, Stahlbeton-, Maurer- und Abdichtungsarbeiten auszuführen. Die Einzelheiten entnehmen Sie bitte dem Leistungsverzeichnis.
+Lot title [DEU]: Rohbauarbeiten i. R. der Erweiterung des Ganztagangebotes an der Jim-Knop-Schule in 61200 Wölfersheim-Södel
+
+Lot description [DEU]:
+Hauptmassen "Tiefbauarbeiten" zur Aufstellung des Veröffentlichungstextes: Abbruch, Trennlage, Geotextil GRK-3: ca. 920m² Stabgitterzaun abbrechen, bis 2m ca. 110m Randeinfassung abbrechen ca. 190m Oberboden abtragen + entsorgen ca. 1.040m² Aushub Auffüllungen entsorgen ca. 550m³ Planum herstellen ca. 850m² Bodenuntersuchung nach LAGA 1 Stck Zus. Probenahmen 5 Stck KS-Mauerwerk, d=11-30cm ca. 1.470m² Abdichtung, Bodenfläche: ca. 700m² Kapillarbrechende Schicht: ca. 545m² Magerbetonschicht: ca. 1.425m² Bodenplatte C25/30 ca. 650m² Stahlbeton, Außenwand ca. 360m² Schalung, Wand 2-häuptig; AW ca. 705m² Filigrandecke ca. 350m² Ortbetondecke ca. 190m² Randschalung ca. 150m Betonstahl ca. 95t

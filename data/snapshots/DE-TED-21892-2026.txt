@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 21892-2026
+Notice type: can-standard
+Publication date: 2026-01-13+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Kreiskrankenhaus Alsfeld, Spezialtiefbau- und Erdarbeiten, KKA
+Notice title [ENG]: Germany – Construction work – Neubau Kreiskrankenhaus Alsfeld, Spezialtiefbau- und Erdarbeiten, KKA
+Procedure title [DEU]: Neubau Kreiskrankenhaus Alsfeld, Spezialtiefbau- und Erdarbeiten, KKA
+Buyer [DEU]: Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH
+Winner [DEU]: STRABAG GmbH
+CPV: 45000000, 45112000
+Place of performance (NUTS): DE725
+Procedure type: open
+Contract nature: works
+Procedure identifier: df9942ab-ff55-4238-9a25-c4c21eb04bd2
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Kreiskrankenhaus Alsfeld, Spezialtiefbau- und Erdarbeiten, KKA
+Lot title [DEU]: Neubau Kreiskrankenhaus Alsfeld, Spezialtiefbau- und Erdarbeiten, KKA
+
+Lot description [DEU]:
+Herstellen von STB-Pfählen als Gründungskörper für den Neubau des Kreiskrankenhauses in den Achsen 1 und 2, jeweils K bis B, Verbauarbeiten aus überschnittenen STB-Pfählen, Herstellen einer Trägerbohlwand (Berliner Verbau) und Herstellen einer Baugrube mit Böschungen. Die überschnittenen Bohrpfähle dienen auch als verlorene Schalung für die durch das Nachfolgegewerk "erweiterte Rohbauarbeiten" herzustellende STB-Wände. Sämtliche Verbaumaßnahmen sind ohne Rückverankerung vorgesehen und entsprechend herzustellen. Auszuführende Bauleistungen: · Trägerbohlwand: ca. 70m² · Überschnittene Bohrpfahlwände: ca. 440 m² · Ortbetonbohrpfähle ca.: ca. 840 lfm · Erdaushub inkl. Entsorgung ca. 37.300 m³

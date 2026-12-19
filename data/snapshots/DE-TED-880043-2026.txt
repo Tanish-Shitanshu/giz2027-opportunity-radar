@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880043-2026
+Notice type: can-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen – Interdisziplinäre Planungsleistungen gem. Anlage 1 und Aufgabenbeschreibung
+Notice title [ENG]: Germany – Architectural, engineering and planning services – Interdisziplinäre Planungsleistungen gem. Anlage 1 und Aufgabenbeschreibung
+Procedure title [DEU]: Interdisziplinäre Planungsleistungen gem. Anlage 1 und Aufgabenbeschreibung
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Freiburg
+Winner [DEU]: NICKL PARTNER ARCHITEKTEN SCHWEIZ AG
+CPV: 71240000, 71320000, 45215120
+Place of performance (NUTS): DE131
+Procedure type: neg-w-call
+Contract nature: services
+Total value: 1688891 EUR
+Result value: 1688891 EUR
+Estimated value: 2410000 EUR
+Procedure identifier: 6b2ad202-a6ba-4243-a08d-d52204e27188
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Freiburg, Mathildenstraße1, Universitätsklinikum Freiburg, Ersatzneubau Zahn-, Mund-, Kieferklinik Leistung: Interdisziplinäre Planungsleistungen für ambulante Zahnmedizin in Systembauweise Beschreibung: Mit dem Ersatzneubau ZMK soll ein modernes, zahnmedizinisches Diagnostik-, Therapie- und Lehrzentrum geschaffen werden. Die Nutzfläche des Gebäudes beträgt max. 4.999 m². Der Ersatzneubau ZMK soll in Element-/Modulbauweise mit maximal beschleunigter Bauzeit realisiert werden. Der interdisziplinäre Planungspartner erstellt u.a. eine Funktionale Leistungsbeschreibung für die Vergabe der Ausführungsleistungen an einen Totalunternehmer (TU) und schafft damit die Voraussetzungen für eine systemoffene und funktionsgerechte Lösung der Bauaufgabe. Die Planungsleistungen ist sind auf eine elementierte bzw. modulare Bauweise auszurichten, um eine maximal beschleunigte Bauausführung und die Vermeidung redundanter Planungs- und Abstimmungsprozesse zu gewährleisten. Dabei muss der Planungspartner sämtliche relevanten Architektur- und Fachplanungensleistungen bündeln und koordinieren. Die Aufgabe umfasst u.a die Klärung und Definition der Zielvorgaben in folgenden Bereichen: Betriebsorganisatorisches und funktionales Flächenaudit, Erstellung eines digitalen Raumkatalogs (Raumbücher), Erstellung von Funktionslayouts für Gebäude und Außen- bzw. Freianlagen, Erstellung von Konzeptionen für Informations- und Kommunikationstechnik, Medizin-IT, Technische Gebäudeausrüstung, Medizintechnik, Entwässerung und Baulogistik, Erstellen einer Funktionalen Leistungsbeschreibung für einen Totalunternehmer, Mitwirken bei der Vergabe und Qualitätssicherung im Rahmen der Leistungsphase 4 (Genehmigungsplanung) des TU. Termine: Die Auftragsbekanntmachung des TU-Vergabeverfahrens auf Grundlage der Funktionalen Leistungsbeschreibung ist für Q I 2028 vorgesehen. Die Qualitätssicherung der Leistungsphase 3 und 4 des TU soll voraussichtilich bis Q III 2028 abgeschlossen sein. Die Realisierung der Baumaßnahme muss insgesamt bis spätestens Q IV 2030 abgeschlossen sein.
+Lot title [DEU]: Interdisziplinäre Planungsleistungen gem. Anlage 1 und Aufgabenbeschreibung
+
+Lot description [DEU]:
+Die Bewerbung hat mit dem vom Auftraggeber vorgegebenen Teilnahmeantrag zu erfolgen. Der Teilnahmeantrag ist abrufbar unter der oben genannten Internetadresse. Bieter sowie deren Nach- und Verleihunternehmer haben mit Angebotsabgabe die einschlägigen Verpflichtungserklärungen nach § 5 LTMG, einsehbar unter ' https://rp.baden-wuerttemberg.de/themen/wirtschaft/tariftreue/seiten/mustererklaerungen/ ', abzugeben. Dieses Verfahren wird unter der Vergabenummer 26-33345 durchgeführt. (Bei Rückfragen bitte angeben).

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883814-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Sanierung Schwimmhalle Schilksee, Hauptbecken, Ersatzneubau eines Lehrschwimmbeckens; Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Sanierung Schwimmhalle Schilksee, Hauptbecken, Ersatzneubau eines Lehrschwimmbeckens; Trockenbauarbeiten
+Procedure title [DEU]: Sanierung Schwimmhalle Schilksee, Hauptbecken, Ersatzneubau eines Lehrschwimmbeckens; Trockenbauarbeiten
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+CPV: 45324000, 45323000
+Place of performance (NUTS): DEF02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: 4728ed10-50b7-47aa-a4d9-6fec95d0dc8e
+Official language: DEU
+
+Procedure description [DEU]:
+Trockenbauarbeiten
+Lot title [DEU]: Sanierung Schwimmhalle Schilksee, Hauptbecken, Ersatzneubau eines Lehrschwimmbeckens; Trockenbauarbeiten
+
+Lot description [DEU]:
+Sanierung Schwimmhalle Schilksee Hauptbecken und Ersatzneubau eines Lehrschwimmbeckens Trockenbauarbeiten

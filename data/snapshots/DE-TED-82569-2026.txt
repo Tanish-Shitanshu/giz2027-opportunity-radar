@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 82569-2026
+Notice type: cn-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – VE-304 Zimmerer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – VE-304 Zimmerer- und Holzbauarbeiten
+Procedure title [DEU]: VE-304 Zimmerer- und Holzbauarbeiten
+Buyer [DEU]: Stadt Roth
+CPV: 45422000, 45420000, 45421000, 45422100
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-05+01:00
+Procedure identifier: d88d280a-c975-4d63-ba4d-b8c0897d4c72
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. Das Gesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände bestehen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtung und einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf: R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau Position Beschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² - Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UK Dach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-304 Zimmerer- und Holzbauarbeiten
+
+Lot description [DEU]:
+-ca. 500 m² Wände aus Holzständerwerk-ca. 750 m² formschlüssige Deckleistenschalung-ca. 800 m² Rohdach aus Holz-2 Stück Holz-Außentüren

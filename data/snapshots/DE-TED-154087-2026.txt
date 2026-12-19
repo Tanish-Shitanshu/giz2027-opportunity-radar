@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 154087-2026
+Notice type: can-standard
+Publication date: 2026-03-05+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – NGH-G-H04 Baumeisterarbeiten
+Notice title [ENG]: Germany – Construction work – NGH-G-H04 Baumeisterarbeiten
+Procedure title [DEU]: NGH-G-H04 Baumeisterarbeiten
+Buyer [DEU]: Stadt Würzburg Fachbereich Schule
+Winner [DEU]: Burger Bau GmbH
+CPV: 45000000, 45210000, 45214200, 45214220, 45262300, 45262310, 45200000, 45112000
+Place of performance (NUTS): DE263
+Procedure type: open
+Contract nature: works
+Total value: 2795457 EUR
+Result value: 2795457 EUR
+Procedure identifier: 3811d3c8-ce1d-4028-94b7-bd5c2f4d4b11
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Grundschule mit Tiefgarage und Generalsanierung 3-fach Sporthalleam Hubland, WürzburgDer Fachbereich Schule der Stadt Würzburg plant den Neubau derGrundschule am Hubland Würzburg, mit einer Tiefgarage und die Generalsanierung derbestehenden 3-fach Sporthalle.
+Lot title [DEU]: NGH-G-H04 Baumeisterarbeiten
+
+Lot description [DEU]:
+Bodenverbesserung ca. 3900 m³ Erdarbeiten für Leitungsbau ca. 530 m³ Ver- und Entsorgungsleitungen ca. 1065 m Regenrückhaltung aus Kunststoffboxen ca. 140 m³ Verfüllarbeiten Arbeitsraum zw. Fundament/unter Bodenplatte ca. 3690 m³ Gründung Kran Ortbeton unbewehrt, H bis 1,5 m ca. 55 m³ Ortbeton bewehrt ca. 40 m³ Sauberkeits-/Ausgleichsschichten ca. 400 m³ Ortbeton Bodenplatte WU D 25cm ca. 200 m² Ortbetonsockel WU SB2 D 28 cm ca. 72 m² Ortbeton Einzelfundament ca. 160 m³ Ortbeton Streifenfundament ca. 182 m³ Ortbeton Fundament Stützwand ca. 19 m³ Ortbeton Bodenplatte schwimmend D 20cm ca. 313 m² Elementplattendecke Bodenkanal ca. 19m² Einkornbeton Rampe ca. 520 m² Ortbeton Bodenplatte Rampe ca. 207 m² Ortbeton Stützwand ca. 138 m² Ortbeton Stütze b/h=30/60cm ca. 120 m Elementwand ca. 1200 m² Betonthermo-Elementwand ca. 390 m² Fertigteiltreppenläufe 3 Stück Ortbeton Decke D 40 cm ca. 2700 m² Ortbeton Decke D 60 cm ca. 1520 m² Ortbeton Aufkantungen/Brüstungen ca. 60 m³ Lüftungsschacht Betonthermowandtafel B/L 2,29/ 2,41 m ca. 10 m Fertigteil Sitzelemente Ellipsenbogen, Umfang 17,80 4 Stück Pfahlkopfbalken b/h=75-85/40cm ca. 75 m Bewehrung Stabstahl/Matten ca. 520 to Mauerwerkswände KS D24 ca. 48 m² Beschichtungsarbeiten radondicht ca. 285 m²Stahlblechtüren 15 Stück Fettabscheideranlage 1 Stück Luftleitung erdverlegt ca. 11 m Erdungsanlage ca. 2190 m Turmdrehkran obendrehend Ausladung 60m 1 Stück Ausführungsfristen: Beginn: 02.04.26 Ende: 23.07.2027Zwischentermine: Beginn Probefeld Bodenverbesserung KW17/2026 Fertigstellung Vorleistung Holzbau KW 45/2026 Sitzstufen, Abbau Kran, Decke schließen KW 27-29/2027

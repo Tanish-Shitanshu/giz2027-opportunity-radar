@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 581485-2026
+Notice type: cn-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B48, Hochspeyer-Fischbach, Brückenbauwerke
+Notice title [ENG]: Germany – Bridge construction work – B48, Hochspeyer-Fischbach, Brückenbauwerke
+Procedure title [DEU]: B48, Hochspeyer-Fischbach, Brückenbauwerke
+Buyer [DEU]: LBM Kaiserslautern
+CPV: 45221110
+Place of performance (NUTS): DEB3F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-22+02:00
+Procedure identifier: 1e6b68a6-a52d-4fd5-9b28-ae68aa1cf26f
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer Radwegbrücke und Ersatzneubau der Straßenbrücke sowie Bau einer Stützwand im Bahndamm
+Lot title [DEU]: B48, Hochspeyer-Fischbach, Brückenbauwerke
+
+Lot description [DEU]:
+Brückenbauarbeiten über den Fischbach: Erdarbeiten ca. ; Stahlbeton ca. ; Betonstahl ca. ; Stahlüberbau ca. ; Asphalt ca.

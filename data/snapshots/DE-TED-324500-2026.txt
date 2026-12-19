@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 324500-2026
+Notice type: cn-standard
+Publication date: 2026-05-12+02:00
+Notice title [DEU]: Deutschland – Wasserinstallationsarbeiten – GS EDS, Haus 6 - Abwasser-, Wasser-, Gasanlagen
+Notice title [ENG]: Germany – Water plumbing work – GS EDS, Haus 6 - Abwasser-, Wasser-, Gasanlagen
+Procedure title [DEU]: GS EDS, Haus 6 - Abwasser-, Wasser-, Gasanlagen
+Buyer [DEU]: Gemeinde Veitshöchheim
+CPV: 45332200, 45332300, 45332400
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Total value: 575000 EUR
+Estimated value: 575000 EUR
+Tender deadline: 2026-06-11+02:00
+Procedure identifier: 748860d2-61cf-4cd7-bb84-b5bb6a4e5b08
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Veitshöchheim ist Schulaufwandsträger und Bauherr der Eichendorff-Grund-/ Mittelschule und plant die Erweiterung um ein Hortgebäude zur Mittagsbetreuung und Angebot an einer Ganztagesbetreuung auf dem Schulcampus. Bei dem Neubau handelt es sich um ein teilunterkellertes 4-geschossiges Gebäude (Ebene -3 bis Ebene 0). Die unterste Ebene, in Stahlbeton errichtet, schiebt sich aufgrund der Geländesituation mit den Technikflächen in den Hang und stellt kein Vollgeschoss dar. Die unterste Ebene beherbergt die Mensa mit Küche, sowie Lager und Technikräume. Der Zugang erfolgt stufenlos über den Vorplatz. In den drei oberirdischen Geschossen, die in Holzbauweise errichtet werden, befinden sich alle notwendigen Räume wie Differenzierungs-/ Bewegungsräume, Gruppenräume des Ganztages/ der Mittagsbetreuung, aber auch sämtliche notwendigen Personalräume sowie Sanitäranlagen.
+Lot title [DEU]: GS EDS, Haus 6 - Abwasser-, Wasser-, Gasanlagen
+
+Lot description [DEU]:
+350 m Abwasserrohr Kunststoff 1195 m Edelstahl Installationsrohr 97 St Sanitäreinrichtungsgegenstände 1 St Enthärtungsanlage 1 St Druckerhöhungsanlage 1 St Gartenwasser - Tennstation 8 St Trocken Feuerwehr Entnahmekästen 1 St Feuerwehr Einespeisekasten 85 m Edelstahl trockene Hydrantenleitung gepresst

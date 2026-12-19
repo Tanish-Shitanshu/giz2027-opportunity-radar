@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 482413-2026
+Notice type: cn-standard
+Publication date: 2026-07-13+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – 17564 0312+4773 FR, JVA, Sicherungsverwahrung, Aufstockung und Erweiterung 3023_3335_Putzarbeiten_Außenputz (SV)
+Notice title [ENG]: Germany – Plastering work – 17564 0312+4773 FR, JVA, Sicherungsverwahrung, Aufstockung und Erweiterung 3023_3335_Putzarbeiten_Außenputz (SV)
+Procedure title [DEU]: 17564 0312+4773 FR, JVA, Sicherungsverwahrung, Aufstockung und Erweiterung 3023_3335_Putzarbeiten_Außenputz (SV)
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Freiburg
+CPV: 45410000
+Place of performance (NUTS): DE131
+Procedure type: open
+Contract nature: works
+Total value: 243715 EUR
+Estimated value: 243715 EUR
+Tender deadline: 2026-08-12+02:00
+Procedure identifier: cc9dcf67-5396-4fc2-84d5-48549cb23014
+Official language: DEU
+
+Procedure description [DEU]:
+3023_3335_Putzarbeiten_Außenputz (SV)
+Lot title [DEU]: 3023_3335_Putzarbeiten_Außenputz (SV)
+
+Lot description [DEU]:
+Ausschreibung über Außenputzarbeiten und WDVS: Pzutz auf Mauerwerk(200m²), WDVS auf Stahlbeton (620m²), Armierungsputz und Oberputz (1257m²) Zur Ausführung der Leistungen sind die Anforderungen der Gemeinsamen Verwaltungsvorschrift Fremdpersonenüberprüfung vom 25.07.2017 (GABl. 2017, Seite 453) zu erfüllen.

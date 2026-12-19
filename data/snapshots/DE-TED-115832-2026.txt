@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 115832-2026
+Notice type: can-standard
+Publication date: 2026-02-18+01:00
+Notice title [DEU]: Deutschland – Stahlbetonkonstruktionen – LK - Neubau Schulzentrum Emmerthal - VE334.01 Stahlbetonfertigteile Balkon und Fassadenelemente
+Notice title [ENG]: Germany – Reinforced-concrete structures – LK - Neubau Schulzentrum Emmerthal - VE334.01 Stahlbetonfertigteile Balkon und Fassadenelemente
+Procedure title [DEU]: LK - Neubau Schulzentrum Emmerthal - VE334.01 Stahlbetonfertigteile Balkon und Fassadenelemente
+Buyer [DEU]: Landkreis Hameln-Pyrmont
+Winner [DEU]: OTTO HEIL GmbH & Co. KG Kostenstelle 511000 sk
+CPV: 45223500, 45223800
+Place of performance (NUTS): DE923
+Procedure type: open
+Contract nature: works
+Total value: 562241.05 EUR
+Result value: 562241.05 EUR
+Procedure identifier: de0815eb-a0c7-4b6c-8c23-0b7e3a8ef5ee
+Official language: DEU
+
+Procedure description [DEU]:
+VE334.01 Stahlbetonfertigteile Balkon und Fassadenelemente
+Lot title [DEU]: LK - Neubau Schulzentrum Emmerthal - VE334.01 Stahlbetonfertigteile Balkon und Fassadenelemente
+
+Lot description [DEU]:
+2-3-geschossige Schulneubau einschl. Mensa. Schulgebäude besteht aus 3 einzelnen "Schulhäusern", die durch eine gemeinsame "Schulstraße" über alle Ebenen miteinander verbunden sind. Die Gesamt-Bruttogeschossfläche des Neubaus beträgt ca. 9.735 m² BGF Auf bauseitiger Unterkonstruktion aufliegende Fertigteil Balkonplatten in Betonbauweise mit Sichtbetonabforderungen. In Einzelgrößen von ca. 1600 x 4000mm bis 2600 x 4100mm Etwa 120 Stk. Vorgehängte Stahlbeton Fassadenelemente in Einzelgrößen von 1000 x 3890mm bis 2170x4360mm. Etwa 40 Stk.

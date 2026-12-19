@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884647-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Blitzschutzarbeiten – Blitzschutzanlagen
+Notice title [ENG]: Germany – Lightning-protection works – Blitzschutzanlagen
+Procedure title [DEU]: Blitzschutzanlagen
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Neubrandenburg
+CPV: 45312310
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-25+01:00
+Procedure identifier: d8d1972a-a951-41f6-a603-a02b57571069
+Official language: DEU
+
+Procedure description [DEU]:
+Erdungs- und Blitzschutzanlage, Tiefbauarbeiten
+Lot title [DEU]: Blitzschutzanlagen
+
+Lot description [DEU]:
+Erdungs- und Blitzschutzanlage, Tiefbauarbeiten

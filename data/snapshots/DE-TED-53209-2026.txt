@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 53209-2026
+Notice type: cn-standard
+Publication date: 2026-01-23+01:00
+Notice title [DEU]: Deutschland – Einbau von Türen und Fenstern sowie Zubehör – Schreinerarbeiten Innentüren
+Notice title [ENG]: Germany – Installation of doors and windows and related components – Schreinerarbeiten Innentüren
+Procedure title [DEU]: Schreinerarbeiten Innentüren
+Buyer [DEU]: Kommunalunternehmen Buch a.Erlbach
+CPV: 45421100
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-26+01:00
+Procedure identifier: 086f7067-3d43-4628-b5b8-0fc1628fc7ef
+Official language: DEU
+
+Procedure description [DEU]:
+Kinderhaus Buch am Erlbach Neubau einer Kindertagesstätte mit fünf Kindergartengruppen und vier Kinderkrippengruppen Die Gebäude-Hauptabmessungen betragen ca.: Länge: 53 m Breite: 21 m Höhe: 9 m (Flachdach) Konstruktion: Gründung: Stahlbetonplattengründung inkl. Frostschürze Außen- und Innenwände: Massivbau Ziegel und Beton Decken: Stahlbeton Dach: Stahlbeton mit Flachdachaufbau Fassade: Putz und Holzlamellen Treppenhäuser und Aufzug in Stahlbetonbauweise
+Lot title [DEU]: Schreinerarbeiten Innentüren
+
+Lot description [DEU]:
+Innentüren und Innenfenster: 22 Türen mit geschlossenem Türblatt 11 Türen mit Glasausschnitt 14 Türen mit Glasausschnitt und festverglastem Seitenfeld 2 Windfangelemente mit 2 festverglasten Seitenfeldern 5 Schiebetüren 2 Innenfenster 80x80cm mit Brandschutzanforderung: 8 Türen T30RS 3 Türen mit festverglastem Seitenfeld T30RS 2 Türen T30 2 Innenfenster 80x80cm F30

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 646695-2026
+Notice type: cn-standard
+Publication date: 2026-09-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 011-300 NSE II Eckenausbau Stadion Essen, Hafenstraße 97A, 45356 Essen- hier Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 011-300 NSE II Eckenausbau Stadion Essen, Hafenstraße 97A, 45356 Essen- hier Rohbauarbeiten
+Procedure title [DEU]: 011-300 NSE II Eckenausbau Stadion Essen, Hafenstraße 97A, 45356 Essen- hier Rohbauarbeiten
+Buyer [DEU]: GVE Grundstücksverwaltung Stadt Essen GmbH
+CPV: 45223220, 45212000, 45212224
+Place of performance (NUTS): DEA13
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-16+02:00
+Procedure identifier: 24ed0952-7886-406e-80a2-518d0f79c42d
+Official language: DEU
+
+Procedure description [DEU]:
+Die GVE schreibt in diesem Vergabeverfahren die Rohbauarbeiten für den Eckenausbau des Stadions Essen aus. Die Einzelheiten können Sie den Vergabeunterlagen entnehmen.
+Lot title [DEU]: 011-300 NSE II Eckenausbau Stadion Essen, Hafenstraße 97A, 45356 Essen- hier Rohbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Baumaßnahme ist die Erweiterung und Modernisierung des bestehenden Stadions zur Erhöhung der Zuschauerkapazität. Dies umfasst die Erweiterung und Modernisierung des bestehenden Stadions durch Schließung der Stadionecken mittels neuer Tribünenanlagen sowie die Erweiterung der Businesslounge im Bereich der Westtribüne. Die neuen Tribünenanlagen werden in die vorhandene Stadionstruktur integriert und orientieren sich hinsichtlich Konstruktion, Materialität und Gestaltung am Bestandsgebäude. Die Erweiterung der Businesslounge erfolgt als mehrgeschossiger Anbau in Stahlverbundbauweise. Die Erschließung der neuen Tribünen erfolgt über zusätzliche Zugänge und Rettungswege auf Ebene der bestehenden Stadionerschließung. Die vorhandenen Rampenanlagen bleiben erhalten und werden in die neuen Gebäudeteile eingebunden. Die Bauausführung erfolgt in mehreren Bauabschnitten unter Aufrechterhaltung des Stadionbetriebs. Mit diesem offenen Verfahren werden die Rohbauarbeiten ausgeschrieben.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 852194-2026
+Notice type: cn-standard
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung Waldstadt-GS (27), Los 14.8 Gebäudeautomation, Potsdam
+Notice title [ENG]: Germany – Construction work – Erweiterung Waldstadt-GS (27), Los 14.8 Gebäudeautomation, Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.8 Gebäudeautomation, Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45000000, 48921000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: cb855220-233f-4342-a591-6be270e1e57e
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.8 Gebäudeautomation, Potsdam
+
+Lot description [DEU]:
+- Automationsstationen einschl. erforderliche Eingangs- und Ausgangsmodule und deren Dienstleistungen, - 8 Stück Schaltschränke innerhalb des Gebäudes für die Steuerung der sanitär-, heizungs-, klima-, nutzerspezifischen- und elektrotechnischen Anlagen sowie die Zonenregelung, - 5 Schaltschränke primär zur Regelung der RLT-Anlagen - Feldgeräte der GA, - Elt.-Verkabelung (Feldgeräte - Schaltschrank), - Kommunikation Bacnet/IP und Busaufschaltung, - Probebetrieb / 1:1 Test / Aufschaltung auf ein übergeordnetes bestehendes Cloud-basiertes Managementsystem

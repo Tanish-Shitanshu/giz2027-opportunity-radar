@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 597859-2026
+Notice type: can-standard
+Publication date: 2026-08-31+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten; Bau eines Bildungs-, Prüfungs- und Verwaltungszentrums der schwäbischen Wirtschaft
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten; Bau eines Bildungs-, Prüfungs- und Verwaltungszentrums der schwäbischen Wirtschaft
+Procedure title [DEU]: Rohbauarbeiten; Bau eines Bildungs-, Prüfungs- und Verwaltungszentrums der schwäbischen Wirtschaft
+Buyer [DEU]: Industrie- und Handelskammer Schwaben
+Winner [DEU]: Kreuzer GmbH & Co. KG Bauunternehmung
+CPV: 45223220, 45262310, 45112400, 45113000, 45262522, 45232400, 45320000
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Total value: 2920561.7 EUR
+Result value: 2920561.7 EUR
+Procedure identifier: acf57082-0f34-4bdf-b629-95b605195ac1
+Official language: DEU
+
+Procedure description [DEU]:
+Durchführung der Rohbauarbeiten für den Neubau eines Bürogebäudes Neidhartstraße 32, 86159 Augsburg. Die IHK Schwaben ist Eigentümer des Grundstücks Neidhartstraße 32 auf dem ein dreigeschossigen Mehrfamilienhaus aus dem Jahr 1952 stand. Das Grundstück liegt südlich angrenzend zur Hauptgeschäftsstelle der IHK. Das bestehende Mietshaus wurde bereits vollständig zurück gebaut. An dieser Stelle entsteht mit dem Haus 4 ein zeitgemäßes Bürogebäude, das den aktuellen Anforderungen an Funktionalität und Energieeffizienz entspricht. Der Neubau wird über ein eingeschossiges Verbindungsgebäude direkt an die Bestandsbauten der IHK angebunden. Die Errichtung des kompakten, viergeschossigen Neubau erfolgt in Stahlbetonskelettbauweise. Die im Bestand vorhandene Tiefgarage wird erweitert, so dass keine neue Zufahrt geschaffen werden muss.
+Lot title [DEU]: Rohbauarbeiten; Bau eines Bildungs-, Prüfungs- und Verwaltungszentrums der schwäbischen Wirtschaft
+
+Lot description [DEU]:
+Durchführung der Rohbauarbeiten für den Neubau eines Bürogebäudes Neidhartstraße 32, 86159 Augsburg. Die IHK Schwaben ist Eigentümer des Grundstücks Neidhartstraße 32 auf dem ein dreigeschossigen Mehrfamilienhaus aus dem Jahr 1952 stand. Das Grundstück liegt südlich angrenzend zur Hauptgeschäftsstelle der IHK. Das bestehende Mietshaus wurde bereits vollständig zurück gebaut. An dieser Stelle entsteht mit dem Haus 4 ein zeitgemäßes Bürogebäude, das den aktuellen Anforderungen an Funktionalität und Energieeffizienz entspricht. Der Neubau wird über ein eingeschossiges Verbindungsgebäude direkt an die Bestandsbauten der IHK angebunden. Die Errichtung des kompakten, viergeschossigen Neubau erfolgt in Stahlbetonskelettbauweise. Die im Bestand vorhandene Tiefgarage wird erweitert, so dass keine neue Zufahrt geschaffen werden muss. Im Rahmend der Maßnahmen kommen voraussichtlich folgenden Massenansätze zur Ausführung: Grobmengen: Ortbeton: ca. 3.300 m3 Schalung: ca. 6.500 m2, davon 3.650 m2 Sichtbeton Bewehrung: 500 t Erdarbeiten: ca. 650 m3 Hinterfüllungen: ca. 1.400 m3 Erdberührte Dämmung: ca. 1000 m2 Tiefgaragendämmung: ca. 900 m2

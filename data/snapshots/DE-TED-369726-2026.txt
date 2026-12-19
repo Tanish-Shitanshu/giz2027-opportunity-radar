@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 369726-2026
+Notice type: cn-standard
+Publication date: 2026-05-29+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau für Kinderbetreuung Vogtsburg-Oberrotweil - Erd- / Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau für Kinderbetreuung Vogtsburg-Oberrotweil - Erd- / Rohbauarbeiten
+Procedure title [DEU]: Neubau für Kinderbetreuung Vogtsburg-Oberrotweil - Erd- / Rohbauarbeiten
+Buyer [DEU]: Stadtverwaltung Vogtsburg i.K.
+CPV: 45223220, 45221250, 45232410, 45247110
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-23+02:00
+Procedure identifier: 6d4ecf77-4d67-4d40-b383-ffae80f526b1
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- / Rohbauarbeiten
+Lot title [DEU]: Neubau für Kinderbetreuung Vogtsburg-Oberrotweil - Erd- / Rohbauarbeiten
+
+Lot description [DEU]:
+- ca. 1.500 m² Gelände - ca. 600m³ Aushub - ca 200m SW Rohre - Schächte - 60m FW Leitung - 100m ELT Leerrohre - 1.00 m² Schalung - 480 m³ Beton - 10 Stk Fertigteile

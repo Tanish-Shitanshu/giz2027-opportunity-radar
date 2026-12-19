@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00481331
+Notice type: Invitation for Bids
+Notice date: 13-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-567304-CW-RFB
+Bid description: Hiring of earth moving machinery for removal of silt and boulders at HPPCL Sainj Hydro Electric Plant.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-13T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+Not for publishing
+Deployment of 02 no tipper of capacity 4.5 Cum and 02 nos. Hyva/Dumper of 15 Cum, 01 no tractor with compressor, 03 nos Chain mounted Excavator of 01 Cum capacity and 01 no. JCB of 0.26 Cum capacity on hourly basis for removal of silt and boulders accumulated in front of the TRT outfall due to cloudburst inJiwaNallah on 25-06-2025 of SHEP.

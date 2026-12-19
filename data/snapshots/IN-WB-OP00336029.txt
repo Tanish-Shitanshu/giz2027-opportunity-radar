@@ -1,0 +1,37 @@
+Source: World Bank procurement notices
+Notice: OP00336029
+Notice type: Contract Award
+Notice date: 10-Jul-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, SHIMLA-429956-CW-RFQ
+Bid description: Construction of Primary Water Harvesting and Storage such as Check Dam and Sub Surface Dykes in APO Sainj unit under DPO, IDP, Shimla for the F.Y. 2024-25. These will be carried out in different locations. It involves multiple contracts.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P180323-Integrated Flood Resilience and Adaptation Project
+Loan/Credit/TF Info:IDA-73330
+Bid/Contract Reference No:PK-PMD-429268-GO-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Procurement of IT equipment
+Notice Version No:1
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/10/13
+Duration of Contract
+30 Day(s)
+Awarded Bidder(s):
+AW TRADERS (892681)
+[REDACTED]
+Country: Pakistan
+Bid Price at Opening
+PKR 1769500.00
+Evaluated Bid Price
+PKR 1769500.00
+Signed Contract price
+PKR 1769500.00
+Beneficial Ownership Details
+AW TRADERS (892681)
+[REDACTED]

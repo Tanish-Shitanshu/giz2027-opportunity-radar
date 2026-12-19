@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00447416
+Notice type: Contract Award
+Notice date: 27-May-2026
+Country: India
+Project: P501071 - Rajasthan Highway Modernization Project (RHMP)
+Bid reference: IN-RSHA-548441-CW-RFB
+Bid description: Upgradation, Development and Maintenance of Dudu to Bhatipura Section of SH-02 On EPC Mode
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P501071-Rajasthan Highway Modernization Project (RHMP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-RSHA-548441-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation, Development and Maintenance of Dudu to Bhatipura section of SH-02 from Design Chainage Km 130+680 (Existing chainage- 130+680 i.e. intersection with Jaipur Kishangarh expressway) to Km 16
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/05/26
+Duration of Contract
+550 Day(s)
+Awarded Bidder(s):
+BRN INFRASTRUCTURES PRIVATE LIMITED (1083947)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1110000000.00
+Signed Contract price
+INR 1110000000.00
+[REDACTED]

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882760-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Wasserbauarbeiten – SV-JWA-261216-002 - Westerhamer Wehr - Neubau Wasserkraftanlage, Los 3 - Bautechnik
+Notice title [ENG]: Germany – Construction work for water projects – SV-JWA-261216-002 - Westerhamer Wehr - Neubau Wasserkraftanlage, Los 3 - Bautechnik
+Procedure title [DEU]: SV-JWA-261216-002 - Westerhamer Wehr - Neubau Wasserkraftanlage, Los 3 - Bautechnik
+Buyer [DEU]: Stadtwerke München GmbH
+CPV: 45240000
+Place of performance (NUTS): DE212
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: d1647a5a-d98a-4df0-9636-42a7ad450db8
+Official language: DEU
+
+Procedure description [DEU]:
+Westerhamer Wehr - Neubau Wasserkraftanlage, Los 3 - Bautechnik
+Lot title [DEU]: Westerhamer Wehr - Neubau Wasserkraftanlage, Los 3 - Bautechnik
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung ist die bautechnische Realisierung des Neubaus einer Wasserkraftanlage am Westerhamer Wehr (Mangfall, Fluss-km 27,9) einschließlich der Herstellung der ökologischen Durchgängigkeit durch den Neubau einer Fischaufstiegsanlage. Die Wasserkraftanlage wird am orografisch rechten Ufer unmittelbar neben dem bestehenden Wehr errichtet. Vorgesehen ist ein Laufwasserkraftwerk mit einer Kaplan- Turbine (Ausbauabfluss 8,0 m³/s, Fallhöhe ca. 4,8 m, Leistung ca. 320 kW) sowie einer Fischaufstiegsanlage mit 40 Becken als Schlitzpass-Bauweise. Die Leistungen umfassen insbesondere den Spezialtiefbau mit Herstellung wasser- und landseitiger Baugruben einschließlich Wasserhaltung, Spundwand- und Bohrpfahlverbau, Verankerungen und Aussteifungen. Hierfür sind u. a. ca. 2.000 m² Spundwandverbau, ca. 640 lfm Bohrpfähle sowie ca. 100 Verpressanker mit einer Gesamtlänge von ca. 1.500 lfm herzustellen. Weiter umfasst das Los sämtliche Erd- und Massivbauarbeiten für Kraftwerk und Fischaufstiegsanlage mit insgesamt ca. 5.000 m³ Baugrubenaushub, ca. 1.800 m³ Stahlbeton und 130 m³ Massenbeton, rd. 320 t Bewehrungsstahl. Zum Leistungsumfang gehören neben der Herstellung von Zulaufbauwerk, Turbinenkammer, Auslaufbereich, Fischaufstiegsanlage, Betriebswegen und Bauwerksanschlüssen auch Sohl- und Böschungssicherungsarbeiten im Gewässer, der Rückbau einer Sohlschwelle im Unterwasser, die Herstellung einer temporären Baustraße durch eine Flutmulde sowie sämtliche für die Bauausführung erforderlichen Wasserhaltungs-, Verbau-, Verkehrs- und Baustelleneinrichtungsmaßnahmen. Die Bauausführung erfolgt im Bereich eines bestehenden Wehrs unter laufenden wasserwirtschaftlichen Randbedingungen und innerhalb eines Überschwemmungsgebiets. Die geplante Bauzeit beträgt 31 Monate mit Baubeginn im September 2027.

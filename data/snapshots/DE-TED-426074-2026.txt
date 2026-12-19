@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 426074-2026
+Notice type: can-standard
+Publication date: 2026-06-22+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Neubau AusBHalle BoxerWiesel
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Neubau AusBHalle BoxerWiesel
+Procedure title [DEU]: Neubau AusBHalle BoxerWiesel
+Buyer [DEU]: Staatliches Bauamt Schweinfurt
+Winner [DEU]: Anton Schick GmbH
+CPV: 45200000, 45216200, 45232140
+Place of performance (NUTS): DE265
+Procedure type: open
+Contract nature: works
+Total value: 8889167.93 EUR
+Result value: 8889167.93 EUR
+Procedure identifier: db3ee38b-d7b8-4ea2-8f71-f6e2dd67e478
+Official language: DEU
+
+Procedure description [DEU]:
+B62HE402040040 HAB_SaaleckKa, AusHalle BOXER/WIESEL Generalunternehmerleistung Neubau eines Gebäudekomplexes, bestehend aus einem Hallentrakt in Stb-Bauweise, Abmessungen ca. 74 x 15 m, Attikahöhe ca. 8,15 m, sowie einem Lehrsaaltrakt als Holzkonstruktion mit einem massiven Technikkern, Abmessungen ca. 35 x 20 m, Dachrandhöhe i.M. ca. 4,10 m. Beide Gebäudeteile mit 2 Prozent geneigten Flachdächern mit Gründachaufbau und Photovoltaik. Vorgehängte Fassade Hallentrakt aus Aluminiumverbundplatten und profiliertem Aluminiprofilsystem, Lehrsaaltrakt mit profilierter Holzbekleidung. 280 m³ Ortbeton Bodenplatte Stahlbeton C35/45 XF2 XM3 XC3 XD3 D 25-50cm 1.110 m² El.-Wandplatte Wand-H 7 m D 25cm Außenwand Stahlbeton Normalbeton C20/25 XF1 XC3 720 m² Brettsperrholzdecke F30-B Nadelholz D 200 mm 520 m² VHF Alu-Zackenprofil Außenwand 576 St Photovoltaikmodul, monokristallin, 425 Wp
+Lot title [DEU]: Neubau AusBHalle BoxerWiesel, Saaleck-Kaserne Hammelburg
+
+Lot description [DEU]:
+B62HE402040040 HAB_SaaleckKa, AusHalle BOXER/WIESEL Generalunternehmerleistung Neubau eines Gebäudekomplexes, bestehend aus einem Hallentrakt in Stb-Bauweise, Abmessungen ca. 74 x 15 m, Attikahöhe ca. 8,15 m, sowie einem Lehrsaaltrakt als Holzkonstruktion mit einem massiven Technikkern, Abmessungen ca. 35 x 20 m, Dachrandhöhe i.M. ca. 4,10 m. Beide Gebäudeteile mit 2 Prozent geneigten Flachdächern mit Gründachaufbau und Photovoltaik. Vorgehängte Fassade Hallentrakt aus Aluminiumverbundplatten und profiliertem Aluminiprofilsystem, Lehrsaaltrakt mit profilierter Holzbekleidung. 280 m³ Ortbeton Bodenplatte Stahlbeton C35/45 XF2 XM3 XC3 XD3 D 25-50cm 1.110 m² El.-Wandplatte Wand-H 7 m D 25cm Außenwand Stahlbeton Normalbeton C20/25 XF1 XC3 720 m² Brettsperrholzdecke F30-B Nadelholz D 200 mm 520 m² VHF Alu-Zackenprofil Außenwand 576 St Photovoltaikmodul, monokristallin, 425 Wp

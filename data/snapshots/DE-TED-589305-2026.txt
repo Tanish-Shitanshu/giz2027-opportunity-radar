@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 589305-2026
+Notice type: cn-standard
+Publication date: 2026-08-26+02:00
+Notice title [DEU]: Deutschland – Neuanstricharbeiten – Maler und Lackierarbeiten
+Notice title [ENG]: Germany – Repainting work – Maler und Lackierarbeiten
+Procedure title [DEU]: Maler und Lackierarbeiten
+Buyer [DEU]: Staatliches Bauamt Aschaffenburg
+CPV: 45442180, 45442110
+Place of performance (NUTS): DE269
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-06+02:00
+Procedure identifier: 85108e4f-c6b2-4232-8934-7199cc905c1b
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Finanzamt Obernburg mit Bearbeitungsstelle Nürnberg Nord
+Lot title [DEU]: Maler und Lackierarbeiten
+
+Lot description [DEU]:
+Neubau Finanzamt Obernburg mit Bearbeitungsstelle Nürnberg Nord: Spachtelarbeiten Stahlbeton, innen • Wände ca. 140 m2 • Decken ca. 100 m2 Anstricharbeiten auf Stahlbeton, Mauerwerk und Gipskarton, innen • Wände ca. 2.630 m2 • Decken ca. 300 m2 Lackierarbeiten Metallgeländer, innen und Kantenschutz • Treppengeländer ca. 85 m2 • Kantenschutzprofil Treppenstufen ca. 45 m2 Bodenbeschichtungen Epoxi/ WHG • Epoxi/ WHG auf Estrich bzw Beton ca. 380 m2

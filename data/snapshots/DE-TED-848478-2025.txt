@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 848478-2025
+Notice type: can-standard
+Publication date: 2025-12-19+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 25E50133 5325_Bestand GEMI - Abbruch- und Rohbauarbeiten_VE19
+Notice title [ENG]: Germany – Structural shell work – 25E50133 5325_Bestand GEMI - Abbruch- und Rohbauarbeiten_VE19
+Procedure title [DEU]: 25E50133 5325_Bestand GEMI - Abbruch- und Rohbauarbeiten_VE19
+Buyer [DEU]: Georg-August-Universität Göttingen Stiftung Öffentlichen Rechts
+Winner [DEU]: Wiegand Bau- und Sanierungs GmbH
+CPV: 45223220
+Place of performance (NUTS): DE91C
+Procedure type: open
+Contract nature: works
+Total value: 386717.58 EUR
+Result value: 386717.58 EUR
+Procedure identifier: 8d32bbc8-a3be-41e6-9ca7-aec48c85ed7f
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahmen-Nr.: 71047 E8 0002 / 5325 Neubau Forschungszentrum HuCaB / 25E50133 5325_Bestand GEMI - Abbruch- und Rohbauarbeiten_VE19
+Lot title [DEU]: 5325_Bestand GEMI - Abbruch- und Rohbauarbeiten_VE19
+
+Lot description [DEU]:
+- 1 psch. Sicherung von Sichtklinker, Ziegel, Formsteine bei Umbaumaßnahme - 10 m³ Abbruch Geschossdecke über KG - 20 m³ Abbruch innere Trennwände Mauerziegel, Porenbeton - 60 m³ Abbruch Innere Trennwand Trockenbau - 125 m³ Keller verfüllen - 26 m³ Ortbeton-Bodenplatte neu herstellen für Verbinder Neubau - 136 m³ Brandwand KS-Mauerwerk 24 cm aufmauern - 6 Stk. Fensteröffnungen in Sichtklinker neu herstellen nach Abstimmung mit UDB

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 204020-2026
+Notice type: cn-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Hebebrandstraße 1 - Maler
+Notice title [ENG]: Germany – Painting work – Hebebrandstraße 1 - Maler
+Procedure title [DEU]: Hebebrandstraße 1 - Maler
+Buyer [DEU]: SBH | Schulbau Hamburg
+CPV: 45442100, 45442110
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 44934000 EUR
+Estimated value: 44934000 EUR
+Tender deadline: 2026-04-24+02:00
+Procedure identifier: b81dffc7-ed84-4f72-97c5-a1bfbc0aa9f1
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Hebebrandstr. 1 ist die Neugründung einer 6-zügigen Campusschule geplant. Die Neugründung des Schulstandortes erfordert die Errichtung einer Dreifeldsporthalle. Diese soll auf dem zukünftig entstehenden Baufeld des abzureißenden Gebäudes 05 entstehen. Die Sporthalle wird als Versammlungsstätte geplant und muss den Anforderungen des Denkmalschutzes entsprechen. --------------- Hier: Maler --------------- Bei der Sporthalle handelt es sich um eine Dreifeld-Halle mit Schul- und Vereinsnutzung, inkl. Nebenräume. Der Sporthallenbau ist zweigeschossig ausgebildet und erhält eine Tribüne die über zwei Treppen zu erreichen ist. Neben der Haupterschließung der Halle über Eingänge von außen ist der Neubau mittels eines geschlossenen Brückenbauwerks vom Bestandsbau aus zugänglich. Die Sporthalle ist als Versammlungsstätte deklariert. Die Sporthalle ist als Stahlbeton-Massivbau konzipiert und wird flach gegründet. Es sind Malerarbeiten gem. LV zu errichten.
+Lot title [DEU]: Hebebrandstraße 1 - Maler
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Hebebrandstr. 1 ist die Neugründung einer 6-zügigen Campusschule geplant. Die Neugründung des Schulstandortes erfordert die Errichtung einer Dreifeldsporthalle. Diese soll auf dem zukünftig entstehenden Baufeld des abzureißenden Gebäudes 05 entstehen. Die Sporthalle wird als Versammlungsstätte geplant und muss den Anforderungen des Denkmalschutzes entsprechen. --------------- Hier: Maler --------------- Bei der Sporthalle handelt es sich um eine Dreifeld-Halle mit Schul- und Vereinsnutzung, inkl. Nebenräume. Der Sporthallenbau ist zweigeschossig ausgebildet und erhält eine Tribüne die über zwei Treppen zu erreichen ist. Neben der Haupterschließung der Halle über Eingänge von außen ist der Neubau mittels eines geschlossenen Brückenbauwerks vom Bestandsbau aus zugänglich. Die Sporthalle ist als Versammlungsstätte deklariert. Die Sporthalle ist als Stahlbeton-Massivbau konzipiert und wird flach gegründet. Es sind Malerarbeiten gem. LV zu errichten.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 734773-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – Kanalerneuerung Entlastung Bergsammler (Teil 1)
+Notice title [ENG]: Germany – Canal construction – Kanalerneuerung Entlastung Bergsammler (Teil 1)
+Procedure title [DEU]: Kanalerneuerung Entlastung Bergsammler (Teil 1)
+Buyer [DEU]: Stadtentwässerung Frankfurt am Main
+CPV: 45247110
+Place of performance (NUTS): DE712
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-28+01:00
+Procedure identifier: b28099d4-38de-4f7b-b90c-ad5eb1fdfb80
+Official language: DEU
+
+Procedure description [DEU]:
+Herstellung eines Mischwasserentlastungskanals DN 2500 in geschlossener Bauweise mittels Rohrvortrieb, ein Entlaustungsbauwerk sowie diverser Zugangs- und ein Auslaufbauwerk
+Lot title [DEU]: Kanalerneuerung Entlastung Bergsammler (Teil 1)
+
+Lot description [DEU]:
+Umfang der geforderten Leistung: Kanalbauarbeiten in geschlossener Bauweise - Rohrvortrieb -1110 m Rohrvortrieb DN 2500 in drei Abschnitten, Sohltiefen bis 11,0 m Bauwerke + Leitungen - 6 Stück Ortbetonbauwerke hestellen (Entlastungsbauwerk, Zugangsbauwerke 1+2, Entleerungspumpwerk, Auslaufbauwerk und Auslaufkanal) - 790 m³ Betonierarbeiten (Sohl-, Wand - und Deckenbeton) - 2900 m² Schalarbeiten - 2 Stück Tangentialschächte aus Ortbeton und Stahlbeton-Fertigteilen - 700 m Kabelschutzrohre einschl. Kabelschächte verlegen Verbauarbeiten - 7530 m Bohrpfahlwände aus Bohrpfählen DN 900-1500 herstellen (Bohrpfahllängen bis 24,0 m) - 600 m³ Baugruben-/Unterwasserbetonsohlen - 850 m Mikropfähle (Längen bis 17,00m) - 1230 m² Stahlspundwandverbau (Bohlenlängen bis 18,00nn) - 630 m² Stahlspundwanderbau im Gewässer (Bohlenlängen bis 13,50m) - Mainbaugrube - 190 m VerpressankerNerankerugen (Ankerlängen bis 23,5m) - 1500 m² Verbau für Leitungs- und Kanalgräben (Grabentiefen bis 6m) Erdarbeiten - 8060 m³ Bodenausbau (Rohrvortrieb) - 8650 m³ Bodenaushub Baugruben (Baugrubentiefen bis 15,5m) - 2500 m³ Bondenauhub Kanal-/Leitungsgräben (Grabentiefen bis 6,00m) - 6390 m³ Baugruben- und Kanal-/Leitungsgrabenverfüllungen - 48500 t Bodentransporte Oberflächenarbeiten - 430 m³ Oberboden abtragen und wieder andecken - 1220 m² Bituminöse Befestigung aufbrechen und wiederherstellen - 330 m² Wassergebundene Tragdeckschicht aufbrechen und wiederherstellen - 840 m² Pflaster und Platten aus Beton oder Naturstein aus- und wiedereinbauen weitere Leistungen: - Kampfmittelräumarbeiten - Verkehrssicherungen - Grundwasserhaltungsmaßnahmen - Abbrucharbeiten - Abwasserhaltungsmaßnahmen - Gewässerbauarbeiten/Wasserbauarbeiten (im/am Main) - Gleisbauarbeiten

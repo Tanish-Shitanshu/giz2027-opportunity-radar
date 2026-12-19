@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 11172-2026
+Notice type: cn-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Kinder- und Jugendtreff Südstadt, Abbruch- und Neubau
+Notice title [ENG]: Germany – Structural shell work – Kinder- und Jugendtreff Südstadt, Abbruch- und Neubau
+Procedure title [DEU]: Kinder- und Jugendtreff Südstadt, Abbruch- und Neubau
+Buyer [DEU]: Stadt Karlsruhe Amt für Hochbau und Gebäudewirtschaft
+CPV: 45223220, 45262311
+Place of performance (NUTS): DE122
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-12+01:00
+Procedure identifier: c0e0bf50-6b57-4933-afec-05b86182b06b
+Official language: DEU
+
+Procedure description [DEU]:
+Betonarbeiten (Rohbau) mit Sonderbeton nach Eigenschaften mit 100%-Rezyklat-Anteil gemäß ZiE, einschließlich Entwässerungskanalarbeiten, Einlegearbeiten Elektro, Erdarbeiten, Ausbildung Weiße Wanne, Abdichtungs- und Dämmarbeiten - 600m³ R-Beton als Ortbeton - 70t Bewehrungsstahl - 2.000m² Wandschalung davon 1.200m² mit Sichtbetonanforderungen - 1.000m² Deckenschalung - 800m² Abdichtungs- und Dämmarbeiten - 600m³ Arbeitsraumverfüllung - 400m³ Rohrgrabenaushub - 600m erdverlegte Leitungen - 900m Leerrohre als Einlegearbeiten Beton
+Lot title [DEU]: Betonarbeiten (Rohbau)
+
+Lot description [DEU]:
+Betonarbeiten (Rohbau) mit Sonderbeton nach Eigenschaften mit 100%-Rezyklat-Anteil gemäß ZiE, einschließlich Entwässerungskanalarbeiten, Einlegearbeiten Elektro, Erdarbeiten, Ausbildung Weiße Wanne, Abdichtungs- und Dämmarbeiten - 600m³ R-Beton als Ortbeton - 70t Bewehrungsstahl - 2.000m² Wandschalung davon 1.200m² mit Sichtbetonanforderungen - 1.000m² Deckenschalung - 800m² Abdichtungs- und Dämmarbeiten - 600m³ Arbeitsraumverfüllung - 400m³ Rohrgrabenaushub - 600m erdverlegte Leitungen - 900m Leerrohre als Einlegearbeiten Beton

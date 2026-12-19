@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882066-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bekanntmachung Nachträge, Zimmer- und Holzbau BTM
+Notice title [ENG]: Germany – Construction work – Bekanntmachung Nachträge, Zimmer- und Holzbau BTM
+Procedure title [DEU]: Bekanntmachung Nachträge, Zimmer- und Holzbau BTM
+Buyer [DEU]: Stadt Forst (Lausitz), Die Bürgermeisterin, Fachbereich Bauverwaltung
+Winner [DEU]: S+K Dachbau GmbH
+CPV: 45000000
+Place of performance (NUTS): DE40G
+Procedure type: open
+Contract nature: works
+Total value: 821022.13 EUR
+Result value: 821022.13 EUR
+Estimated value: 653681.46 EUR
+Procedure identifier: 5ee56e42-84f4-4f9a-8217-670a628260b6
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Brandenburgisches Textilmuseum - Sanierung und Ausbau der Bestandgebäude - Aufstockung, Sanierung und Ausbau der Nebengebäude - Errichtung eines Neubaus (Empfangsraum, Schauwerkstatt, WC-Einheiten) - Umbau Innenhof
+Lot title [DEU]: Bekanntmachung Nachträge, Zimmer- und Holzbau BTM
+
+Lot description [DEU]:
+Angebotsänderung 1. Nachtrag: 35.559,90 EUR Stielsicherung Dachfläche + Ergebnis Prüfstatik 2. Nachtrag: 31.695,00 EUR HG 3.OG 3. Nachtrag: 8.805,45 EUR Fußbodenschutz 4. Nachtrag: 25.191,25 EUR 5. Nachtrag: 32.919,77 EUR Holzbalkendecke 1 OG, DAchdeckun NG und Decke Archiv 6. Nachtrag: 3.176,41 EUR Schutzmaßnahme Abbruch Dach 7.+8. Nachtrag: 45.593,81 EUR Witerungsschutz TH3 und Decke 1OG NG 9. Nachtrag: 6.078,60 EUR zusätzliches WC 1.OG NG 10.+11. Nachtrag: 11.240,25 EUR Pultdach Verbinder und Fußbodenschutz Foyer

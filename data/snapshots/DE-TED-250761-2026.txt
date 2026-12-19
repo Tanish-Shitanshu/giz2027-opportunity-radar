@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 250761-2026
+Notice type: can-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Geb.4201 Energetische Sanierung + BS (A, D, E) - VE358 Trockenbauarbeiten (Teil A) - Rückversetzung zu Vergabenummer 4201_358_25_099
+Notice title [ENG]: Germany – Plasterboard works – Geb.4201 Energetische Sanierung + BS (A, D, E) - VE358 Trockenbauarbeiten (Teil A) - Rückversetzung zu Vergabenummer 4201_358_25_099
+Procedure title [DEU]: Geb.4201 Energetische Sanierung + BS (A, D, E) - VE358 Trockenbauarbeiten (Teil A) - Rückversetzung zu Vergabenummer 4201_358_25_099
+Buyer [DEU]: Gottfried Wilhelm Leibniz Universität Hannover Stiftung Öffentlichen Rechts
+Winner [DEU]: S.E Bau und ing. Büro
+CPV: 45324000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 126793.62 EUR
+Result value: 126793.62 EUR
+Procedure identifier: 80e3e482-d8b2-4e6f-b516-02dbfbd623f6
+Official language: DEU
+
+Procedure description [DEU]:
+Das Gebäude der Fakultät für Architektur & Landschaft in der Herrenhäuser Str. 8 wurde in den 1960-er Jahren als Werkkunstschule in massiver Bauweise (Stahlbeton-Skelettbau) errichtet; in den Jahren 2001/2002 fand ein umfangreicher Innenumbau statt. Das Gebäude besteht aus 5 Gebäudeteilen (A-E). Die Leibniz Universität Hannover plant im Rahmen einer gesonderten Maßnahme die Sanierung der Fassaden- und einiger Dachbereiche des Gebäudes. Um Synergien, z.B. bei der Räumung von Gebäudebereichen, zu nutzen und die Schnittstellen zwischen den beiden Maßnahmen direkt zu bearbeiten (z.B. Anschluss Brandschutzwände an Fensterfassade), wird parallel zur Brandschutzsanierung auch die Fassadensanierung ausgeführt. Im Zuge dieser Baumaßnahme werden Trockenbauarbeiten für Bauteil A ausgeschrieben.
+Lot title [DEU]: Geb.4201 Energetische Sanierung + BS (A, D, E) - VE358 Trockenbauarbeiten (Teil A) - Rückversetzung zu Vergabenummer 4201_358_25_099
+
+Lot description [DEU]:
+Trockenbauarbeiten (Bauteil A) gemäß beigefügtem Leistungsverzeichnis u.a. Vorbereitende und Abbrucharbeiten Wand, Vorbereitende und Abbrucharbeiten Decke, Trockenbauarbeiten Wand, Trockenbauarbeiten Decke, Stundenlohnarbeiten.

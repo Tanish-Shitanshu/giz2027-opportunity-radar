@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881631-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – Grundschule 3 - Fenster PVC
+Notice title [ENG]: Germany – Installation of windows – Grundschule 3 - Fenster PVC
+Procedure title [DEU]: Grundschule 3 - Fenster PVC
+Buyer [DEU]: Landeshauptstadt Erfurt, Stadtverwaltung, Stadtkämmerei-Vergabestelle
+Winner [DEU]: Stanschus Bauelemente GmbH & CO. KG
+CPV: 45421132
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Total value: 350584.67 EUR
+Result value: 350584.67 EUR
+Procedure identifier: 2da749e0-fd20-4365-950f-ee93a7d2cb86
+Official language: DEU
+
+Procedure description [DEU]:
+Generalsanierung Schule, Grundschule 3, Muldenweg 10, 99097 Erfurt - Fenster PVC
+Lot title [DEU]: Grundschule 3 - Fenster PVC
+
+Lot description [DEU]:
+Generalsanierung Schule, Grundschule 3, Muldenweg 10, 99097 Erfurt - Fenster PVC Ausbau und Entsorgung: 35 St KS-Fenster-Element Typ A – groß (6,36 m x 2,18 m) 6 St KS-Fenster-Element Typ B – klein (2,18 m x 2,18 m) 3 St KS-Fenster-Element Typ C – Shed (6,36 m x 1,20 m) 38 St Außenfensterbank - Typ A + C 6 St Außenfensterbank - Typ B 38 St Innenfensterbank - Typ A + C 6 St Innenfensterbank - Typ B 41 St Verkleidung Stahlstütze, Trockenbau (Maße: 140 x 80, Höhe: 2,2 m) Ertüchtigung und Wiederherstellung: 290,00 m Anschlüsse oben_Sturzbereich 260,00 m Anschlüsse unten_Fensterbankbereich 200,00 m Anschlüsse unten_seitlich Planung: 1 psch Werkplanung 1 psch Planung Gebäudeautomation 1 Psch Statik für Fensterelemente 75 St Element ID 1 psch Element ID - cloudbasierte Dokumentation / Revisionsunterlage Außenelemente Fenster: 32 St KS-Fenster-Element Typ 01, Maße: 6,26 m x 2,090 m 4 St KS-Fenster-Element Typ 02, Maße: 6,26 m x 0,905 m 2 St KS-Fenster-Element Typ 03, Maße: 2,08 m x 0,905 m 12 St KS-Fenster-Element Typ 06, Maße: 1,00 m x 0,787 m 3 St KS-Fenster-Element Typ 07, Maße: 1,12 m x 1,880 m 7 St KS-Fenster-Element Typ 08, Maße: 0,60 m x 0,657 m 3 St KS-Fenster-Element Typ 09, Maße: 6,26 m x 1,200 m 1 St KS-Fenster-Element Typ 11, Maße: 6,26 m x 2,080 m 1 St KS-Fenster-Element Typ 13, Maße: 1,90 m x 2,090 m 1 St KS-Fenster-Element Typ 14, Maße: 1,90 m x 1,200 m 2 St KS-Fenster-Element Typ 15, Maße: 6,26 m x 2,050 m 6 St KS-Fenster-Element Typ 16, Maße: 2,08 m x 2,080 m Zusatzausstattungen: 18 St flexibles Gestänge 1 St Lieferung eines Netzteils 24 V DC / 2,0 A, Hutschienenmontage 1 St Lieferung eines Automation Managers 1 St Lieferung eines KNX-Gateways 7 St Lieferung der Netzteile 5 m² Folie satiniert 4 St Insektenschutzgitter, Fenster Typ 01, Maße: 0,87 m x 1,240 m 4 St Insektenschutzgitter, Fenster Typ 01, Maße: 0,87 m x 0,415 m 3 St Insektenschutzgitter, Fenster Typ 07, Maße: 0,96 m x 0,470 m 7 St Insektenschutzgitter, Fenster Typ 08, Maße: 0,44 m x 0,470 m 550,00 m Abdeckleiste 3-seitig – innen 2 St Mehraufwand: für alternative Befestigung 20,00 m Mehraufwand: Bauplatten aus extrudiertem Hartschaum Raffstoren Sonnenschutz 5 Stk Fenster-System-Raffstore, 2-teilig, separat gesteuert, Fenster Typ 01 27 Stk Fenster-System-Raffstore, 2-teilig, gemeins. gesteuert, Fenster Typ 01 4 Stk Blindblende, 2-teilig, Fenster Typ 02 2 Stk Blindblende, 1-teilig, Fenster Typ 03 3 Stk Fenster-System-Raffstore, 2-teilig, gemeins. gesteuert, Fenster Typ 09 1 Stk Fenster-System-Raffstore, 2-teilig, gemeins. gesteuert, Fenster Typ 11 1 Stk Fenster-System-Raffstore, 1-teilig, Fenster Typ 13 1 Stk Fenster-System-Raffstore, 1-teilig, Fenster Typ 14 2 Stk Fenster-System-Raffstore, 4-teilig, Fenster Typ 15 2 Stk Zusatzausstattung: Manuelle Arretierung (Fluchtweg) 6 Stk Fenster-System-Raffstore, 1-teilig, Fenster Typ 16 88 Stk Motorleitung 5 m 88 Stk Kernbohrungen in Stahlbeton-Bestandswänden 280,00 m Mehraufwand Anschluss Fenster / Raffstore-Blendkasten Stundenlohnarbeiten 30 Std Facharbeiter 50 Stk. Ausgleich Stahlbeton-Unterzüge, bis 10 mm, Distanz-/ Unterfütterungselemente

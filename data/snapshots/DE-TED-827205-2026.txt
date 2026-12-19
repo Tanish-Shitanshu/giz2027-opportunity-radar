@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 827205-2026
+Notice type: cn-standard
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Sanierung und Erweiterung der OGGS Overath: Betonsanierung
+Notice title [ENG]: Germany – Concrete work – Sanierung und Erweiterung der OGGS Overath: Betonsanierung
+Procedure title [DEU]: Sanierung und Erweiterung der OGGS Overath: Betonsanierung
+Buyer [DEU]: Stadt Overath-Amt für Personal und Organisation | Vergabestelle
+CPV: 45262300, 45262330
+Place of performance (NUTS): DEA2B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-04+01:00
+Procedure identifier: 83e4dd3b-7de3-4b51-90f0-8ca6178b716c
+Official language: DEU
+
+Procedure description [DEU]:
+Betonsanierung
+Lot title [DEU]: Sanierung und Erweiterung der OGGS Overath: Betonsanierung
+
+Lot description [DEU]:
+1.01.01.0010 Baustelleneinrichtung 1.01.01.0020 Verlängerung der Vorhaltung der Baustelleneinrichtung 1.01.01.0030 Güteüberwachung 1.01.01.0040 Staubschutzwand 1.01.01.0050 Schutzmaßnahmen, Baufolie nach Fläche 1.01.01.0060 Mobile Arbeitsgerüste bis 3,2 m 1.01.01.0070 Schwerlaststützen 30 kN (3 m) aufstellen, vorhalten, abbauen 1.01.01.0080 Reinigungsarbeiten 1.01.02.0010 Fassadengerüst, bauseits gestellt vor Verschmutzung schützen 1.01.02.0020 Fassadengerüst, bauseits gestellt, reinigen 1.01.03.0010 Betonflächen untersuchen, Risse/Schadstellen markieren 1.01.03.0020 Schadhaften Stahlbeton abtragen bis 0,01 m2 1.01.03.0030 Mehrtiefe schadhaften Stahlbeton abtragen bis 0,01 m2 1.01.03.0040 Schadhaften Stahlbeton abtragen bis 0,05 m2 1.01.03.0050 Mehrtiefe schadhaften Stahlbeton abtragen bis 0,05 m2 1.01.03.0060 Schadhaften Stahlbeton abtragen bis 0,1 m2 1.01.03.0070 Mehrtiefe schadhaften Stahlbeton abtragen bis 0,1 m2 1.01.03.0080 Schadhaften Stahlbeton abtragen bis 0,25 m2 1.01.03.0090 Mehrtiefe schadhaften Stahlbeton abtragen bis 0,25 m2 1.01.03.0100 Schadhaften Stahlbeton abtragen bis 0,5 m2 1.01.03.0110 Mehrtiefe schadhaften Stahlbeton abtragen bis 0,5 m2 1.01.03.0120 Bewehrung freilegen 1.01.03.0130 Untergrundvorbereitung, freigelegte Schadstellen, bis 0,01 m2 1.01.03.0140 Untergrundvorbereitung, freigelegte Schadstellen, bis 0,05 m2 1.01.03.0150 Untergrundvorbereitung, freigelegte Schadstellen, bis 0,1 m2 1.01.03.0160 Untergrundvorbereitung, freigelegte Schadstellen, bis 0,25 m2 1.01.03.0170 Untergrundvorbereitung, freigelegte Schadstellen, bis 0,5 m2 1.01.03.0180 Untergrundvorbereitung, freigelegte Bewehrung 1.01.03.0190 Reprofilierung der Schadstellen bis 0,01 m2 1.01.03.0200 Reprofilierung der Schadstellen, Mehrtiefe 10 mm, bis 0,01 m2 1.01.03.0210 Reprofilierung der Schadstellen bis 0,05 m2 1.01.03.0220 Reprofilierung der Schadstellen , Mehrtiefe 10 mm, bis 0,05 m2 1.01.03.0230 Reprofilierung der Schadstellen bis 0,1 m2 1.01.03.0240 Reprofilierung der Schadstellen, Mehrtiefe 10 mm, bis 0,1 m2 1.01.03.0250 Reprofilierung der Schadstellen bis 0,25 m2 1.01.03.0260 Reprofilierung der Schadstellen, Mehrtiefe 10 mm, bis 0,25 m2 1.01.03.0270 Reprofilierung der Schadstellen bis 0,5 m2 1.01.03.0280 Reprofilierung der Schadstellen, Mehrtiefe 10 mm, bis 0,5 m2 1.01.03.0290 Reprofilierung freigelegter Bügelbewehrung 1.01.03.0300 Bewehrungsergänzung, Stabstahl, gerade, gebogen, Durchm. bis 20 mm 1.01.03.0310 Rückverankerung der freigelegten Bewehrung 1.01.03.0320 Reprofilierung freigelegter Bewehrung 1.01.03.0330 Kantenausbildung, Schalungsarbeiten 1.01.04.0010 Untergrundvorbereitung für Betondeckungserhöhung, vertikal 1.01.04.0020 Untergrundvorbereitung für Betondeckungserhöhung, Deckenunterseite 1.01.04.0030 Betondeckungserhöhung, vertikal 1.01.04.0040 Betondeckungserhöhung, Deckenunterseite 1.01.05.0010 Untergrundvorbereitung für zu beschichtende Flächen 1.01.05.0020 Oberflächenschutz - OS4 1.01.05.0030 Oberflächenschutz - OS2 1.01.06.0010 Rissinjektion, F-I (P), einseitig (mit PUR) 1.01.06.0020 Mehrverbrauch F-I(P) 1.01.06.0030 Rissinjektion, F-I (H), einseitig (mit Zementsuspension) 1.01.06.0040 Mehrverbrauch F-I(H) 1.01.07.0010 Bauteilfugen ausräumen 1.01.07.0020 Bauteilfugen schließen 1.01.07.0030 Aussparungen schließen 1.01.08 Bereich Stundenlohnarbeiten

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 97751-2026
+Notice type: cn-standard
+Publication date: 2026-02-11+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Universität Stuttgart; Ersatzbau Fachbereich Physik, Zentralgebäude Rohbauarbeiten I
+Notice title [ENG]: Germany – Building construction work – Universität Stuttgart; Ersatzbau Fachbereich Physik, Zentralgebäude Rohbauarbeiten I
+Procedure title [DEU]: Universität Stuttgart; Ersatzbau Fachbereich Physik, Zentralgebäude Rohbauarbeiten I
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45210000, 45223220, 45262300
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 30133288.47 EUR
+Estimated value: 30133288.47 EUR
+Tender deadline: 2026-02-24+01:00
+Procedure identifier: aadbaeed-851d-4b2a-a31a-c3139c75f3f3
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten I
+Lot title [DEU]: Rohbauarbeiten I
+
+Lot description [DEU]:
+Erdarbeiten, Rohbauarbeiten, Betonkonstruktionen, Stahlbau, Abdichtungs- und Dämmarbeiten Erdarbeiten: ca. 3000m³ Drän-und Versickerungsarbeiten ca. 900m WU-Beton mit Frischbetonverbundfolie Bodenplatten, Fundamente teilweise GFK-Amiert ca 4800m³ GFK-Amierung ca. 40 to WU-Aussenwände mit Frischbetonverbundfolie ca. 1500m³ Ortbeton Wände Decken Stützen Unterzüge Bewehrung ca 4200 to Betonfertigteile: Balkon, 90 Treppenläufe, 9 Spannbetonbinder Dachtragwerk je 15 to Stahlverbundtragwerk Hörsaal 9 Stück je 30 to Stahlbau Verbindungsbau Dach Dämmarbeiten Aussenwände ca. 4200 m² Dämmarbeiten Zu- und Fortluftkanäle, Entrauchungsschächte ca. 2500 m² Schaumglas, 2400 m² Mineraldämmplatten mit Oberflächenbehandlung

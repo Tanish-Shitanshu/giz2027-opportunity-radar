@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884864-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – BLH, MidSommerland, Rohbauarbeiten (XA-25/0007-012/SB)
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – BLH, MidSommerland, Rohbauarbeiten (XA-25/0007-012/SB)
+Procedure title [DEU]: BLH, MidSommerland, Rohbauarbeiten (XA-25/0007-012/SB)
+Buyer [DEU]: Bäderland Hamburg GmbH
+CPV: 45331000, 45212212
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-08+01:00
+Procedure identifier: 4d7e67d0-4705-4e17-82cc-1b95c5c3fd06
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: BLH, MidSommerland, Rohbauarbeiten (XA-25/0007-012/SB)
+
+Lot description [DEU]:
+Rohbauarbeiten für die Sanierung des Freizeitbades und Herstellung eines Erweiterungsneubaus als Saunaanlage mit den Leistungsbereichen: • Abbruch- und Rückbauarbeiten von Bestandsbauteilen • Sanierungsarbeiten im gesamten Gebäude • Betonierarbeiten (WU-Beton, Wände, Decken, Stützen, etc.) • Mauerarbeiten • Kernbohrungen, Trennschnitte • Herstellung von Schächten in Außenanlagen inkl. Erdarbeiten • Rampenanlagen und Treppen

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 269076-2026
+Notice type: cn-standard
+Publication date: 2026-04-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bauleistungen Ganztags- und Grundschulgebäude Los 2: Stahlbetonarbeiten
+Notice title [ENG]: Germany – Construction work – Bauleistungen Ganztags- und Grundschulgebäude Los 2: Stahlbetonarbeiten
+Procedure title [DEU]: Bauleistungen Ganztags- und Grundschulgebäude Los 2: Stahlbetonarbeiten
+Buyer [DEU]: Gemeinde Handewitt
+CPV: 45000000, 45200000, 45210000, 45214200
+Place of performance (NUTS): DEF0C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-18+02:00
+Procedure identifier: 8a3750a9-5de8-4ff0-ab2d-a7e5f5506bb9
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung ist der Neubau eines Ganztags- und Grundschulgebäudes in der Gemeinde Handewitt, SH. Der Neubau ist eine Erweiterung des Standortes und befindet sich auf dem Grundstück der Siegfried-Lenz-Schule. Jeder Jahrgang der Grundschule erhält eines der vier "Lernhäuser", mit einem eigenen Eingang und einer großzügige Garderobe. Der Eingangsbereich schließt an das sogenannte Forum an, dem zentralen Raum eines jeden Lernhauses. Vier gleich große Unterrichtsräume grenzen an das Forum an. Sie werden, wie auch die Garderobe, mit zum Teil großflächigen Verglasungen zum Forum abgetrennt. Die Räume für das Ganztagsangebot, für Inklusion, für Schulsozialarbeit und für das pädagogische Personal werden überwiegend den einzelnen Lernhäusern zugeordnet oder befinden sich, wie die allgemeinen Funktionsflächen, in unmittelbarer Nähe zu der zentralen Aula.
+Lot title [DEU]: Bauleistungen Ganztags- und Grundschulgebäude Los 2: Stahlbetonarbeiten
+
+Lot description [DEU]:
+Gegenstand der Beschaffung sind Stahlbeton- und Abdichtungsarbeiten für den Neubau eines Schulgebäudes. Die auszuführenden Leistungen umfassen insbesondere die Herstellung von Stahlbetonkonstruktionen wie Fundamente und Bodenplatten, einschließlich Schalungs-, Bewehrungs- und Betonagearbeiten, die mineralische Abdichtung des Sohlenrandes und des Stahlbetonsockels sowie alle erforderlichen Nebenleistungen. Das Herstellen der Sohle ist in 5 Abschnitten vorgesehen in folgender Reihenfolge: 1. Abschnitt Sohle Gebäudeteil D 2. Abschnitt Sohle Gebäudeteil C 3. Abschnitt Sohle Gebäudeteil E 4. Abschnitt Sohle Gebäudeteil A 5. Abschnitt Sohle Gebäudeteil B Ziel der Maßnahme ist die fachgerechte und termingerechte Ausführung der tragenden Stahlbeton- und Abdichtungsarbeiten für den Neubau des Ganztags- und Grundschulgebäudes.

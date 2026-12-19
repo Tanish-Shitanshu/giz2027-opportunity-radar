@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 848184-2026
+Notice type: can-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 34 - Sanitärarbeiten
+Notice title [ENG]: Germany – Construction work – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 34 - Sanitärarbeiten
+Procedure title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 34 - Sanitärarbeiten
+Buyer [DEU]: Stadt Schwedt/Oder
+Winner [DEU]: Dieter Kolb & Co. GmbH
+CPV: 45000000, 45210000, 45200000
+Place of performance (NUTS): DE40I
+Procedure type: open
+Contract nature: works
+Total value: 165877.94 EUR
+Result value: 165877.94 EUR
+Procedure identifier: 8b4558c9-a15d-433d-b2ce-2cb6694fdd3a
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a Leistung: Los 34 - Sanitärarbeiten
+Lot title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 34 - Sanitärarbeiten
+
+Lot description [DEU]:
+Die Stadt Schwedt/Oder plant den Neubau eines Service- und Transformationsgebäudes im Westbereich des bisherigen Omnibusbahnhofes in Schwedt (ZOB). Der Neubau soll als viergeschossiger Strukturbau aus Stahl mit den Außenabmessungen von ca. 39 Metern mal 31,5 Metern realisiert werden. Die Bruttogrundfläche des Neubaus wird über alle Geschosse ca. 4200 Quadratmeter betragen. Baukonstruktiv ist der Neubau in einem Tragwerksraster von 3,75 x 7,00 - 8,00 m geplant. Das flexible Stahlskelett aus Stützen und Trägern wird durch elementierte Brettsperrholzdecken ergänzt. Die vertikale Aussteifung des Gebäudes erfolgt durch diagonal angeordnete Träger. Ortbeton kommt für die Gründung zum Einsatz. Die hochelementierte Pfosten-Riegel Fassade erhält Fensterelemente mit einer Dreifachverglasung. Alle geschlossenen Flächen bestehen aus demontablen, hochgedämmten Holzständerwänden mit Fassadenblechen. Die Innenwände werden hauptsächlich in Trockenbauweise ausgeführt. Eine Geothermieanlage mit Wärmepumpe versorgt das Gebäude im Winter mit Wärme und sorgt im Sommer für moderate Kühlung. Die Geothermieanlage wird durch eine grundlastoptimierte PV-Anlage auf dem Dach ergänzt. Eine mechanische Lüftungsanlage belüftet sowohl die großen Veranstaltungs- und Seminarräume im Erdgeschoss als auch die innenliegenden Räume in der Kernzone. LOS 34 - Sanitär Neubau Service- und Transformationsgebäude - Allgemeine Arbeiten der Kostengruppe 410 - Sanitärarbeiten - 200 m Regenwasserleitungen, einschließlich Einläufe, als Druck und Freispiegelentwässerung - 150 m Schmutzwasserleitungen, 400 m Trinkwasserleitungen, Armaturen - Montageelemente, 17 WC´s (teilweise barrierefrei), 3 Urinale mit elektronischer Spülauslösung, 14 Waschtische (teilweise barrierefrei), 2 Duschen - Accessoires für zuvor genannte Objekte - Rückspülfilter, Hygienespülungen, frostsichere Außenarmaturen, Durchlauferhitzer, Systemtrenner und Sicherheitstrennstation - Wartung Sanitärtechnische Anlagen

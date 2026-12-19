@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 135109-2026
+Notice type: can-standard
+Publication date: 2026-02-26+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Beton- und Stahlbetonarbeiten, Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Beton- und Stahlbetonarbeiten, Rohbauarbeiten
+Procedure title [DEU]: Beton- und Stahlbetonarbeiten, Rohbauarbeiten
+Buyer [DEU]: Land Berlin – Sondervermögen Immobilien des Landes Berlin (SILB) c/o BIM Berliner Immobilienmanagement GmbH
+Winner [DEU]: CONEX Baugesellschaft mbH
+CPV: 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 741291.13 EUR
+Result value: 741291.13 EUR
+Procedure identifier: 01e5497f-4b76-4265-ae1d-53715d26f818
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten mit ca. 302m3 Ortbeton Bodenplatte, ca. 1527m2 Filigrandecke und ca. 257m3 Ortbeton Decken. Betonfertigteile bestehend aus: 119 Wandelemente, 12 Hallenstützen und 6 Hallenbinder 3 Fertigteiltreppen aus 11 Elementen, Frostschürze 22 Elemente. Ca. 131qm Sockelabdichtung, ca. 593qm Horizontalabdichtung, ca. 440qm Industriebodenheizung, Kernbohrungen.
+Lot title [DEU]: Beton- und Stahlbetonarbeiten, Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten mit ca. 302m3 Ortbeton Bodenplatte, ca. 1527m2 Filigrandecke und ca. 257m3 Ortbeton Decken. Betonfertigteile bestehend aus: 119 Wandelemente, 12 Hallenstützen und 6 Hallenbinder 3 Fertigteiltreppen aus 11 Elementen, Frostschürze 22 Elemente. Ca. 131qm Sockelabdichtung, ca. 593qm Horizontalabdichtung, ca. 440qm Industriebodenheizung, Kernbohrungen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 471887-2026
+Notice type: cn-standard
+Publication date: 2026-07-08+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten für Fahrzeugdach
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten für Fahrzeugdach
+Procedure title [DEU]: Rohbauarbeiten für Fahrzeugdach
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+CPV: 45223220, 45262311, 45113000, 45112000
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-12+02:00
+Procedure identifier: 6c1e40c7-6486-4494-8da3-e8d14bc6ec5b
+Official language: DEU
+
+Procedure description [DEU]:
+- Baustelleneinrichtung - Erdarbeiten (Kellerverfüllung, Bohrpfähle, Rohrgräben) - Kanalarbeiten (Dränage, Grundleitungen) - Betonarbeiten (Bodenplatte, Stützen und Fundamente) - Abdichtungs- und Dämmarbeiten - 750 lfm Bohrpfähle, Durchmesser ca. 900mm, Tiefe ca. 18-20m - ca. 7.000 m3 Kellerverfüllung - ca. 250 m3 Ortbeton - ca. 100 t Bewehrungsstahl - ca. 180 lfm Entwässerungskanäle Fertigstellung der Hauptleistung bis 23.04.2027
+Lot title [DEU]: Rohbauarbeiten für Fahrzeugdach
+
+Lot description [DEU]:
+- Baustelleneinrichtung - Erdarbeiten (Kellerverfüllung, Bohrpfähle, Rohrgräben) - Kanalarbeiten (Dränage, Grundleitungen) - Betonarbeiten (Bodenplatte, Stützen und Fundamente) - Abdichtungs- und Dämmarbeiten - 750 lfm Bohrpfähle, Durchmesser ca. 900mm, Tiefe ca. 18-20m - ca. 7.000 m3 Kellerverfüllung - ca. 250 m3 Ortbeton - ca. 100 t Bewehrungsstahl - ca. 180 lfm Entwässerungskanäle Fertigstellung der Hauptleistung bis 23.04.2027

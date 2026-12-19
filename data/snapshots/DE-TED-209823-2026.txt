@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 209823-2026
+Notice type: can-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – TUD Lehmann-Zentrum II
+Notice title [ENG]: Germany – Structural shell work – TUD Lehmann-Zentrum II
+Procedure title [DEU]: TUD Lehmann-Zentrum II
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: Ed. Züblin AG, Bereich Sachsen
+CPV: 45223220, 45262310, 45262500, 45111100, 45320000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 13435313.37 EUR
+Result value: 13435313.37 EUR
+Procedure identifier: 3b5f0fe5-e0f6-4c31-93c7-1d5ac992934f
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: TUD Lehmann-Zentrum II
+
+Lot description [DEU]:
+Herstellung des Rohbaus (Stahlbeton-Skelettbau) für ein Büro- und Forschungsgebäude mit 2 Hang- und 3 oberirdischen Geschossen (inkl. Innenhöfe) sowie einer mittigen Technikebene auf dem Dach. Grundfläche: 87,75 x 54,00 m. BGFa: 19.881 m2, BRIa: 86.040 m3 - Erdbauarbeiten o Baustraße 1.200 m² o Kampfmittelsondierung o Restaushub bis Feinplanum, inkl. Entsorgung 8.000 m³ o Offene Wasserhaltung o Rückbau Ausfachung Träger-Bohl-Verbau 1.700 m² o Rückverfüllung 5.000 m³ - Baustelleneinrichtung o Traggerüste Klasse B 10.000 m³ o Unterjochungen bis 625 kn/m 500 m - Betonarbeiten o Abdichtung FBVS 7.070 m² o Bodenplatte bis C35/45 5.400 m³ o Deckenplatten bis C35/45 5.200 m³ o Wände, Stützen, Unterzüge bis C40/50 5.450 m³ o Bewehrung BSt 500 S 2.500 to o Ankerschienen 2.000 m o Stahl-Verbundstützen und -träger 40 St - Stahlbauarbeiten - Schachtausbauten 15 to - MW-Arbeiten - KS-Innenwände 800 m² - Perimeterdämmung 1.250 m² - Behelfsabdichtung 4.550 m² - Grundleitungen im Beton, bis DN 200 600 m - Bateilaktivierung 4.380 m² - Erdungsanlage (Blitzschutzdraht zzgl. Zubehör) 14.010 m - Elt-Installationsrohre (zzgl. Zubehör) 13.200 m - Hauseinführungen 12 St - Medien Außenanlagen o Regenwasserschächte 15 St o Regenwasserleitungen PP bis DN 400 505 m o Schmutzwasserschächte 6 St o Schmutzwasserleitungen PP DN 160 120 m o Trinkwasserleitung 20 m o Schutzrohrtrassen 1500 m o Kabelschachtsysteme 5 St - Schutzmaßnahmen - Winterbaumaßnahmen

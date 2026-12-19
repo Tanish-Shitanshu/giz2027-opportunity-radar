@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 722405-2026
+Notice type: can-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Los 4 Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Los 4 Rohbauarbeiten
+Procedure title [DEU]: Los 4 Rohbauarbeiten
+Buyer [DEU]: Gemeinde Michendorf
+Winner [DEU]: Schielicke Bau Hoch-, Tief- und Ingenieurbau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE40E
+Procedure type: open
+Contract nature: works
+Total value: 1159354.44 EUR
+Result value: 1159354.44 EUR
+Procedure identifier: 5315d983-8703-486b-b1e2-e4b0e7928035
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Michendorf beabsichtigt den Neubau einer Zweifeldsporthalle für die Grund- und Oberschule Wilhelmshorst in mehreren Losen zu vergeben. Bei diesem Verfahren handelte es sich um das Los 4 - Rohbau. Die Zweifeldhalle wird auf dem Gelände der Grund und Oberschule Wilhelmshorst errichtet. Die Schule liegt eingebettet in einem Wohngebiet mit offener Bebauung, die vorwiegend aus Einfamilienhäusern besteht. Direkt angrenzend an das Baufeld steht die alte Sporthalle, welche noch bis zur Fertigstellung des Neubaus in Betrieb bleiben soll.
+Lot title [DEU]: Los 4 Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbau Stahlbetonarbeiten Bewehrung Fertigteile Zusatzleistungen Stahlbeton Durchbrüche, Kernbohrungen Dachkonstruktion

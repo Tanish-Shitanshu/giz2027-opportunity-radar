@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 330001-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Kindergärten – GU-Vergabe Neubau Kita Wolkenwunder
+Notice title [ENG]: Germany – Construction work for kindergarten buildings – GU-Vergabe Neubau Kita Wolkenwunder
+Procedure title [DEU]: GU-Vergabe Neubau Kita Wolkenwunder
+Buyer [DEU]: Hamm.Invest GmbH
+Winner [DEU]: Materio GmbH
+CPV: 45214100, 45210000
+Place of performance (NUTS): DEA54
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: fb9a86cc-54fe-4bf9-b291-fc8a53f771ff
+Official language: DEU
+
+Procedure description [DEU]:
+Schlüsselfertige Errichtung einer Kita in Hamm einschließlich noch erforderlicher Planungsleistungen (insb. zur Genehmigungs- und Ausführungsplanung).
+Lot title [DEU]: GU-Vergabe Neubau Kita Wolkenwunder
+
+Lot description [DEU]:
+Die Hamm.Invest GmbH (Tochtergesellschaft der Stadt Hamm) beabsichtigt den Neubau einer Kita für die Stadt Hamm. Das Bauvorhaben soll als dreigeschossiger Neubau im Stadtbezirk Hamm-Mitte errichtet werden. Vorgesehen ist eine Konstruktion in Holzständerwerkbauweise (Wände) und in Stahlbeton (EG Wände, Aufzugsschacht, Treppenhaus), ggfs. aus Fertigteilen. Decken/Dach EG bzw. Dach 1. OG und 2. OG Ausführung als Brettschichtholzdecke. Ausführung der erdberührenden Bauteile als Sperrbetonkonstruktion. Alle Dachflächen sind als Flachdach vorzusehen. Auf der Kita ist eine PV-Anlage vorgesehen, freie Dachflächen sind mit einer Begrünung vorzusehen. Für die PV-Anlage und die Heizungsanlage ist ein Contracting-Modell vorgesehen, d. h. diese Anlagen werden vom Generalunternehmer unmittelbar an den Contractor übergeben und diesem separat in Rechnung gestellt. Gegenstand des Auftrags ist die schlüsselfertige und betriebsbereite Errichtung des Bauvorhabens (mit zugehörigen Außenanlagen) einschließlich aller hierzu noch erforderlichen Planungsleistungen (insb. der Genehmigungs- und Ausführungsplanung).

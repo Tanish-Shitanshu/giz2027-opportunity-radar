@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 740912-2026
+Notice type: cn-standard
+Publication date: 2026-10-26+01:00
+Notice title [DEU]: Deutschland – Installation von Beleuchtungs- und Signalanlagen – V26a Mess-, Steuer- und Regelungstechnik (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Notice title [ENG]: Germany – Installation work of illumination and signalling systems – V26a Mess-, Steuer- und Regelungstechnik (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Procedure title [DEU]: V26a Mess-, Steuer- und Regelungstechnik (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+Buyer [DEU]: Kommunale Energieverwertung Schwaben gKU
+CPV: 45316000
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: 65b584b2-beb7-43f6-a93a-6d50a40e7373
+Official language: DEU
+
+Procedure description [DEU]:
+Das geplante Gebäude besteht aus Hallen für die Klärschlamm-Upcycling-Anlage und einem Verwaltungsgebäude. Die Halle ist ein L-förmiger Baukörper mit einer Gesamtlänge ca. 60 m und einer Breite von ca, 40 m. Die Halle ist Erdgeschossig. Der nördliche Hallenteil, in dem die Anlieferung untergebracht ist, ist teilweise unterkellert. Die Halle wird in Stahlbeton-Skelettbauweise mit Dachtragwerk aus Holzbindern mit Sandwichpaneel ausgeführt. Die gesamte Bruttogrundfläche der Halle beträgt 1.642 m². Im Südwesten der Halle befindet sich das Verwaltungsgebäude, das durch eine Brandwand abgetrennt erstellt wird. Das Verwaltungsgebäude besteht aus einem Erdgeschoss und einem Obergeschoss. Es hat eine Länge von ca. 15 m und eine Breite von ca. 9,9 m. Das gesamte Gebäude wird in massiver Bauart aus Stahlbeton errichtet. Das Dach wird als Flachdach mit Attika und Bitumenabdichtung erstellt. Das Verwaltungsgebäude besteht aus einer Nutzungseinheit. Die Bruttogrundfläche des Verwaltungsgebäudes beträgt ca. 151 m², Höhe 7,00m. Das Leistungsverzeichnis sowie der Ausführungsterminplan werden ergänzend in Bezug genommen.
+Lot title [DEU]: V26a Mess-, Steuer- und Regelungstechnik (480), Kommunale Energieverwertung Schwaben gKU, Neubau einer Klärschlammtrocknung mit Pyrolyse und Verwaltungsgebäude
+
+Lot description [DEU]:
+Mess-, Steuer- und Regelungstechnik (480) (Schwerpunkte): Lieferung, Montage, Programmierung und Inbetriebnahme der MSR-Technik und eines übergeordneten Prozessleitsystems (PLS) für eine Produktions- und eine Anlieferungshalle. Dazu gehören: - Ca. 130 Feldgeräte und Automationsstationen. - Ca. 1750 Datenpunkte auf Prozessleitsystem. - Schaltanlagen - Einbindung der Gebäudetechnik und der verfahrenstechnischen Anlagen: Trockner, Pyrolyse, Wasseraufbereitung, Pumpwerk, EMI-Messung - Fernwirkanbindung der Kläranlage und der Biogasanlage über OPC UA, Modbus TCP und LTE - Anschließen von Kabel, Leitungen und Verlegesysteme sowie Industrial-Ethernet-Netzwerk - Planung, Prüfung und Dokumentation Terminvorgaben: Beginn: 08.02.2027; Fertigstellung: 30.11.2027 Im Übrigen werden die Vergabe- und Vertragsunterlagen in Bezug gneommen.

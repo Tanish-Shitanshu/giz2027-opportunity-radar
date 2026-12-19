@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 170631-2026
+Notice type: cn-standard
+Publication date: 2026-03-11+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Maler- und Lackierarbeiten
+Notice title [ENG]: Germany – Painting work – Maler- und Lackierarbeiten
+Procedure title [DEU]: Maler- und Lackierarbeiten
+Buyer [DEU]: Stadt Bogen
+CPV: 45442100, 45442110, 45442120, 45442000, 45442300, 45442180, 45410000
+Place of performance (NUTS): DE22B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-23+02:00
+Procedure identifier: 1cd76fd9-ba1b-4b5a-af29-0daa7e77138a
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer 5-zügigen Grundschule mit einer Zwei-Feld-Sporthalle und Sportflächen im Außenbereich.Die Gesamtabmessung des Vorhabens beträgt ca. 48,00 x 129,50 m.Das Vorhaben ist in 3 zweigeschossige Gebäudeteile gegliedert.Bauteil 1 - BT 1: ZweifachsporthalleBauteil 2 - BT 2: Haupteingang, Lernhaus - Verwaltungs- u. Pädagogen-Bereich, Kernlernbereich Jgs 3 + 4Bauteil 3 - BT 3: Lernhaus - Fachräume, Kernlernbereich Jgs 1 + 2Die Gebäude werden über 2 Zwischenbauten verbunden.Grobmassen / Beschreibung:Putzarbeiten: ca. 4.026 m²Spachtelarbeiten auf Stahlbeton: ca. 1.310 m²Anstrich auf Stahlbeton, Gipskarton und Mauerwerk: ca. 14.341 m²Anstrich auf Holz: ca. 283 m²Bodenbeschichtung: ca. 489 m²Anstrich Stahlzargen: ca. 113 StückDie Arbeiten erfolgen in Kaskade nach Bauteilen und in zeitlich versetzen Abschnitten.
+Lot title [DEU]: Maler- und Lackierarbeiten
+
+Lot description [DEU]:
+Neubau einer 5-zügigen Grundschule mit einer Zwei-Feld-Sporthalle und Sportflächen im Außenbereich.Die Gesamtabmessung des Vorhabens beträgt ca. 48,00 x 129,50 m.Das Vorhaben ist in 3 zweigeschossige Gebäudeteile gegliedert.Bauteil 1 - BT 1: ZweifachsporthalleBauteil 2 - BT 2: Haupteingang, Lernhaus - Verwaltungs- u. Pädagogen-Bereich, Kernlernbereich Jgs 3 + 4Bauteil 3 - BT 3: Lernhaus - Fachräume, Kernlernbereich Jgs 1 + 2Die Gebäude werden über 2 Zwischenbauten verbunden.Grobmassen / Beschreibung:Putzarbeiten: ca. 4.026 m²Spachtelarbeiten auf Stahlbeton: ca. 1.310 m²Anstrich auf Stahlbeton, Gipskarton und Mauerwerk: ca. 14.341 m²Anstrich auf Holz: ca. 283 m²Bodenbeschichtung: ca. 489 m²Anstrich Stahlzargen: ca. 113 StückDie Arbeiten erfolgen in Kaskade nach Bauteilen und in zeitlich versetzen Abschnitten.

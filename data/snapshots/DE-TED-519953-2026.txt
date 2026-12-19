@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 519953-2026
+Notice type: can-standard
+Publication date: 2026-07-28+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Rohbau- und Straßenbauarbeiten Brücke
+Notice title [ENG]: Germany – Road construction works – Rohbau- und Straßenbauarbeiten Brücke
+Procedure title [DEU]: Rohbau- und Straßenbauarbeiten Brücke
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Schwerin
+Winner [DEU]: Hermann Schütt Hoch u.Tiefbau Schwerin GmbH & CoKG
+CPV: 45233120
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Total value: 986120.62 EUR
+Result value: 986120.62 EUR
+Procedure identifier: d0d0cc47-82bc-444b-9e76-8e9cd09dc2bf
+Official language: DEU
+
+Procedure description [DEU]:
+Freilegung und Sanierung historisches Mauerwerk, Wiederherstellung histor. Brückenbrüstung. Stahlbeton-Bauteile zur Bestandssicherung des MW, Herstellung Stahlbeton-Trog als Fahrbahn und Brüstungen. Fahrbahnaufbau Brücke (mit Asphaltdichtung, Sandsteinpflaster) Fahrbahnaufbau Gebäudedurchfahrten (Sandstein-/Granitpflaster) Natursteinarbeiten Brüstungsabdeckung Brücke, Sandstein
+Lot title [DEU]: Rohbau- und Straßenbauarbeiten Brücke
+
+Lot description [DEU]:
+Freilegung und Sanierung historisches Mauerwerk, Wiederherstellung histor. Brückenbrüstung. Stahlbeton-Bauteile zur Bestandssicherung des MW, Herstellung Stahlbeton-Trog als Fahrbahn und Brüstungen. Fahrbahnaufbau Brücke (mit Asphaltdichtung, Sandsteinpflaster) Fahrbahnaufbau Gebäudedurchfahrten (Sandstein-/Granitpflaster) Natursteinarbeiten Brüstungsabdeckung Brücke, Sandstein

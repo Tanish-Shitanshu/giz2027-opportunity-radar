@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854188-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BW 1-12 inkl. K130
+Notice title [ENG]: Germany – Construction work – BW 1-12 inkl. K130
+Procedure title [DEU]: BW 1-12 inkl. K130
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Nordwest
+CPV: 45000000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-28+01:00
+Procedure identifier: f385f53a-f676-4177-bbd8-f096cf046f4d
+Official language: DEU
+
+Procedure description [DEU]:
+A20 Abschnitt 1, BW 1-12 inkl. K130
+Lot title [DEU]: BW 1-12 inkl. K130
+
+Lot description [DEU]:
+BW 1-12 inkl. K130

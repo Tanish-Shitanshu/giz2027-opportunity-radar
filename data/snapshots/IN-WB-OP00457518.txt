@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00457518
+Notice type: Contract Award
+Notice date: 18-Jul-2026
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: BRIDGE SHRAKWARA
+Bid description: CONSTRUCTION OF 1 X 50.0 m Span Trussed Girder Bridge with Approaches at Shrakwara (Balance Work)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P154990-Jhelum and Tawi Flood Recovery Project
+Loan/Credit/TF Info:IDA-56950
+Bid/Contract Reference No:BRIDGE SHRAKWARA
+Procurement Method:RFB-Request for Bids
+Scope of Contract:CONSTRUCTION OF 1X50m SINGLE SPAN TRUSSED GIRDER BRIDGE WITH APPROACHES AT SHRAKWARA
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/04/22
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+SHAN CONSTRUCTIONS (1107080)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 33096501.00
+Signed Contract price
+INR 33096501.00
+[REDACTED]

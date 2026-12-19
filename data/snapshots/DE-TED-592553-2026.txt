@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 592553-2026
+Notice type: cn-standard
+Publication date: 2026-08-27+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Gebäude 38.2, Neubau Orthopädie-OP,Erd-, Verbau-, Infrastruktur- und Rohbau-, Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Structural shell work – Gebäude 38.2, Neubau Orthopädie-OP,Erd-, Verbau-, Infrastruktur- und Rohbau-, Dachabdichtungsarbeiten
+Procedure title [DEU]: Gebäude 38.2, Neubau Orthopädie-OP,Erd-, Verbau-, Infrastruktur- und Rohbau-, Dachabdichtungsarbeiten
+Buyer [DEU]: Universitätsklinikum des Saarlandes
+CPV: 45223220, 45112500, 45210000, 45262510, 45112710
+Place of performance (NUTS): DEC05
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-07+02:00
+Procedure identifier: 4244ea8a-c287-47b1-ba71-27fe452f6803
+Official language: DEU
+
+Procedure description [DEU]:
+Das Saarland, vertreten durch das Ministerium für Inneres, Bauen und Sport, vertreten durch das Dezernat IV des Universitätsklinikums des Saarlandes, plant den Neubau eines Orthopädie-OPs auf dem Gelände des Universitätsklinikums des Saarlandes (UKS). Die Maßnahme beinhaltet das Herstellen von ca. 1.022m2 Nutzfläche für Räumlichkeiten wie OPs, Einleitung, Aufwachbereich und Überwachung, Anästhesie, Rüstzone, Lagerbereiche, Büros sowie Nebenräume. Das Raumprogramm sieht einen 2,5-geschossigen Baukörper (UG, EG, OG) vor. Als DG wird lediglich ein Aufzugsmaschinenraum ausgebildet, der als einzelner Raum eine weitaus kleinere Fläche umfasst als das darunterliegende Geschoss. Das Gebäude wird als Massivkonstruktion mit Stahlbetondecken, Stahlbetonunterzügen, Wänden aus Stahlbeton und Stahlbetonstützen ausgeführt. Mauerwerk wird für nichttragende Trennwände im Untergeschoss geplant. Das Untergeschoss des Orthopädie-OPs ist in Ortbeton als WU-Konstruktion (Außenbauteile), mit Frischbetonverbundfolie in Sonderbauweise geplant. Für die Innenwände, sowie die weiteren Geschosse kommen Stahlbeton-Halbfertigteile zum Einsatz, z.T. als Sichtbetonflächen mit einer Schutzschicht, welche die erhöhten hygienischen Anforderungen des sterilen Bereichs erfüllt. Die Dachfläche wird als Flachdach (Umkehrdachkonstruktion) als Retentionsfläche mit extensiver Begrünung sowie mit PV-Anlage ausgeführt. Die Gebäudehülle wird umlaufend gedämmt und mit einer hinterlüfteten Fassade ausgestattet, Ausnahme an den Stellen des direkten Anschlusses an das Bestandsgebäude Haus 38.1. Es werden hochwärmegedämmte Fenster- und Außentürelemente eingesetzt. Die Fassade unterteilt sich in Keramik-, Blech- sowie WDVS-Fassade. Projekt-Rahmendaten Nutzung: Orthopädie-OP Gebäudebezeichnung: 38.2 Standort: 66424 Homburg, Flur 4, Flurstück 850/49 TERMINE Vorbereitung: ca. Anfang Dezember 2026 Leistungsbeginn: ca. Anfang Januar 2027
+Lot title [DEU]: Gebäude 38.2, Neubau Orthopädie-OP,Erd-, Verbau-, Infrastruktur- und Rohbau-, Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Kurze Beschreibung Projekt: Neubau Orthopädie Hier: Erd-, Verbau-, Infrastruktur- und Rohbauarbeiten, Dachabdichtungsarbeiten mit ext. Begrünung Dieses Bauprojekt besteht aus mehreren Losen, die jeweils in voneinander getrennten Fachlosen vergeben werden sollen. Der geschätzte Gesamtauftragswert des Gesamtprojekts überschreitet den zum Zeitpunkt der Veröffentlichung der Auftragsbekanntmachung geltenden EU-Schwellenwert. Der gegenständliche Bauauftrag stellt ein Fachlos des Gesamtprojekts dar und ist gemäß § 3 Abs. 7 VgV europaweit im Offenen Verfahren auszuschreiben. Es wird darauf hingewiesen, dass neben diesem offenen Verfahren weitere nationale und europaweite Vergabeverfahren durchgeführt werden. Geplante europaweite Ausschreibung: - Baufeldfreimachung - Erd-, Rohbau- und Dachabdichtungsarbeiten - Raumlufttechnische- und Kälteanlagen - Sanitär- und Wärmeversorgungsanlagen - Mess-, Steuerungs- und Regelungstechnik - Starkstrom-, Kommunikations-, Sicherheits- und Informationstechnische Anlagen - Metallbauarbeiten - Trockenbauarbeiten und Wandbeläge - Medizintechnik - Fassadenarbeiten Geplante nationale Verfahren: - Rodung - vorlaufende Maßnahme - Hausanschluss - Aufzugsanlagen - Bauzaun - Blitzschutz- und Erdungsanlagen - Bauschild - Medizinische Gase - Rohrpostsystem - Gerüstbau - Brandmeldeanlagen - Bodenaufbauten - PV-Anlage - Verkehrsumleitung - vorlaufende Maßnahme - Schreinerarbeiten - Schließanlage - Beschilderung - Freianlagen - Baureinigung - lose Möblierung

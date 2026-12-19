@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 81939-2026
+Notice type: can-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Heizungs- und sonstige Elektroinstallationen in Gebäuden – Neubau von 4 Feuerwehrhäusern - Heizungs- und Sanitärarbeiten
+Notice title [ENG]: Germany – Electrical installation work of heating and other electrical building-equipment – Neubau von 4 Feuerwehrhäusern - Heizungs- und Sanitärarbeiten
+Procedure title [DEU]: Neubau von 4 Feuerwehrhäusern - Heizungs- und Sanitärarbeiten
+Buyer [DEU]: Samtgemeinde Bevensen-Ebstorf
+Winner [DEU]: Haustechnik Meyer, Inhaber Thorsten Meyer e.K.
+CPV: 45315000
+Place of performance (NUTS): DE93A
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 9ec92c8b-c57f-4813-abd9-b6d0f7c03289
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauprojekt werden vier Feuerwehrgerätehäuser an vier verschiedenen Standorten errichtet. Die Standorte befinden sich in Hesebeck, Weste, Römstedt und Jelmstorf. Gegenstand dieses Vergabeverfahrens ist die Heizungs- und Sanitärinstallation.
+Lot title [DEU]: Neubau von 4 Feuerwehrhäusern - Heizungs- und Sanitärarbeiten
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung ist die Lieferung und Errichtung der gesamten Heizungsinstallation, bestehend aus Wärmeerzeugung, -verteilung und -übergabe. Die Wärmeerzeugung erfolgt über eine Kaskade aus monoenergetischen Luft/Wasser-Wärmepumpen, die auf dem Dach aufgestellt werden. Die Wärmeverteilung erfolgt über zwei Pufferspeicher: Ein Niedertemperaturspeicher versorgt die Gebäudeheizung, während ein Hochtemperaturspeicher die ebenfalls im Leistungsumfang enthaltene Frischwasserstation zur Warmwasserbereitung speist. Das Temperaturniveau wird mittels einer elektrischen Heizpatrone angehoben. Die Wärmeabgabe erfolgt als Bodenheizung: In der Fahrzeughalle mittels bauseitiger Industriebodenheizung und in allen weiteren Räumen mittels Fußbodenheizung. Zusätzlich wird das Heizregister der RLT-Anlage über die Heizungsanlage versorgt. Das Rohrnetz wird in Edelstahl im 2-Rohr-System ausgeführt. Alle Leitungen sind gemäß den Vorgaben des GEG und der LAR zu dämmen. In sichtbaren Bereichen ist eine ordentliche Installation mit besonderem Anspruch an die Ausführung gefordert. Hier erfolgt bei Bedarf eine zusätzliche Ummantelung. Die gesamte Anlage wird über eine Einzelraumregelung betrieben und ist hydraulisch abzugleichen und zu dokumentieren. Bei dem Gebäude handelt es sich um einen Massivholzbau. Es handelt sich hierbei um ein eingeschössiges Gebäude. Die Oberkante der Attika im Bereich des Sozialgebäudes liegt bei etwa 4,15 m OK Gelände, die Attika der Fahrzeughalle kann mit etwa 6,35 m angenommen werden. Die Fahrzeughalle wird in Ortbeton hergestellt.

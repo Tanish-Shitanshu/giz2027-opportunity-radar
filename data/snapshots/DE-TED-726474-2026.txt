@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 726474-2026
+Notice type: can-standard
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Generalsanierung Höhenfreibad Wartberg - Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Generalsanierung Höhenfreibad Wartberg - Erd- und Rohbauarbeiten
+Procedure title [DEU]: Generalsanierung Höhenfreibad Wartberg - Erd- und Rohbauarbeiten
+Buyer [DEU]: Stadt Pforzheim - Zentrale Vergabestelle
+Winner [DEU]: Projektbau Matthias Regner GmbH
+CPV: 45223220, 45262300, 45111100, 45111200, 45262522, 45000000, 45262670, 45212212
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Procedure identifier: b25d87dd-7a81-49af-acd6-23573202e692
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten
+Lot title [DEU]: Generalsanierung Höhenfreibad Wartberg - Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Generalsanierung Höhenfreibad Wartberg Pforzheim UG-Erweiterung Bestandsgebäude,Dämm- u.Abdichtungsarbeiten, Beton-und MW-Arbeiten, Abbrucharbeiten, Erdbauarbeiten - Erdbauarbeiten: ca. 6.558m³ - Herstellung Verbau: 31.100 kg Verbauträger - Neubau einer Untergeschosserweiterung (Beton u. WU Beton): BRI ca. 1477m³ - Abbruch und Neubau Mauerwerksfassade: 75m² - Abdichtungsarbeiten Bitumen: 210m² - Perimeterdämmung: 250m²

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 416561-2026
+Notice type: cn-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fortbildungseinrichtungen – Los 04 - Großbohrpfähle
+Notice title [ENG]: Germany – Construction work for buildings of further education – Los 04 - Großbohrpfähle
+Procedure title [DEU]: Los 04 - Großbohrpfähle
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+CPV: 45214500
+Place of performance (NUTS): DEG0J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-23+02:00
+Procedure identifier: 4c60d15f-bfaf-435c-9e67-1eb27869ecf7
+Official language: DEU
+
+Procedure description [DEU]:
+Thüringer Landesfeuerwehr- und Katastrophenschutzschule Bad Köstritz, Errichtung einer Eisenbahntunnelübungsanlage in Crossen
+Lot title [DEU]: Los 04 - Großbohrpfähle
+
+Lot description [DEU]:
+In der Thüringer Landesfeuerwehr- und Katastrophenschutzschule, Zweigstelle Crossen ist der Neubau einer Eisenbahntunnelübungsanlage geplant. Die ausgeschriebenen Leistungen umfassen die Großbohrpfähle. # Leistungsübersicht: 1.400 m² Baustraße herstellen; 3.200 m³ Baugrube herstellen; 6.900 t Erdstoff entsorgen; 1.850 m³ Betonrecycling (zertifiziert) einbauen; 1.200 m Großbohrpfähle, Ortbeton, DN 90 cm herstellen, Einzellänge 7,5m bis 18m; 44 Stück Ausbau der Großbohrpfähle zu Energiepfählen

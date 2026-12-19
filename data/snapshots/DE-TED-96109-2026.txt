@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 96109-2026
+Notice type: cn-standard
+Publication date: 2026-02-10+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Bauleistungen für Grünanlagen – ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Außenanlagen
+Notice title [ENG]: Germany – Landscaping work for green areas – ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Außenanlagen
+Procedure title [DEU]: ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Außenanlagen
+Buyer [DEU]: Kommunalbetriebe Neustadt GmbH
+CPV: 45112710
+Place of performance (NUTS): DE247
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-11+01:00
+Procedure identifier: c3a8a06f-85a2-46b5-9a6a-ff56840e322d
+Official language: DEU
+
+Procedure description [DEU]:
+Außenanlagen
+Lot title [DEU]: ZV - Kommunalbetriebe Neustadt GmbH - Wohnbebauung Märchenpark - Außenanlagen
+
+Lot description [DEU]:
+- 4-geschossige Gebäude teilunterkellert , L-förmigen Grundriss - beide Gebäudeteile mit Schenkellängen von 31,70 m und 30,615 m, laufen in einem stumpfen Winkel zusammen - im Schnittpunkt der Gebäudeachsen befindet sich das Treppenhaus mit Aufzug - asymmetrisches Satteldach, Oberkante des Firstes liegt ca 14,00 m über Geländeoberkante - vertikale Erschließung der Wohnungen in den Obergeschossen über angeordnete Laubengänge - Errichtung in Massivbauweise (KS-Mauerwerk) - Geschoss-,Loggien und Laubengangdecken als Filigrandecken in Stahlbeton - eine Gebäudehälfte ist unterkellert, Kelleraußenwände als Stahlbeton-Halbfertigteile, tragende Wände als Kalksandstein, Abdichtung des Kellergeschosses gegen drückendes Wasser, Lastfall W 2.1-E - Gründung über einer elastisch gebetteten WU-Stahlbetonbodenplatte, Stärke 50 cm auf Schottertragschicht

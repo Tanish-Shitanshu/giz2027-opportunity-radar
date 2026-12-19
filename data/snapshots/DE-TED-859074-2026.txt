@@ -1,0 +1,28 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 859074-2026
+Notice type: can-standard
+Publication date: 2026-12-10+01:00
+Notice title [DEU]: Deutschland – Bau von Flussufermauern – HWSM Schwarze Pockau in Pockau - Los 5, Los 7.1 u. Lückenschluss Los 8.3; Erstellung HWS-Wände und Großbohrpfahlarbeiten
+Notice title [ENG]: Germany – River-wall construction – HWSM Schwarze Pockau in Pockau - Los 5, Los 7.1 u. Lückenschluss Los 8.3; Erstellung HWS-Wände und Großbohrpfahlarbeiten
+Procedure title [DEU]: HWSM Schwarze Pockau in Pockau - Los 5, Los 7.1 u. Lückenschluss Los 8.3; Erstellung HWS-Wände und Großbohrpfahlarbeiten
+Buyer [DEU]: Landestalsperrenverwaltung des Freistaates Sachsen, Betrieb Freiberger Mulde / Zschopau
+Winner [DEU]: Hundhausen-Bau GmbH Eisenach NL Erzgebirge
+CPV: 45246100, 45000000
+Place of performance (NUTS): DED42
+Procedure type: open
+Contract nature: works
+Total value: 4304790 EUR
+Result value: 4304790 EUR
+Procedure identifier: 019cd70d-668c-41c3-a2e6-af8f45246df6
+Official language: DEU
+
+Procedure description [DEU]:
+HWSM Schwarze Pockau in Pockau - Los 5, Los 7.1 u. Lückenschluss Los 8.3; Erstellung HWS-Wände und Großbohrpfahlarbeiten
+Lot title [DEU]: Leistungen im Auftrag und auf Rechnung der Landestalsperrenverwaltung des Freistaates Sachsen
+Lot title [DEU]: Leistungen im Auftrag und auf Rechnung der Stadtverwaltung Pockau- Lengefeld
+
+Lot description [DEU]:
+Baulos 5: • Bauschutt und Abbruchmaterial sowie Erdstoffentsorgung/-wiederwertung nach LAGA und Ersatzbaustoffverordnung (EBV) von ca. 2.300 to; • Aufbau der Baustraße im Gewässer mittels Grobschlag (ca. 870 m³) und Betonblöcke (155 m), Asphaltarbeiten für Baustraßenzufahrt, ca. 120 m²; • Herstellung Hochwasserschutzwände aus Stahlbeton mit beidseitiger Strukturmatrize (ca. 140 m, 530 m³), Gründung auf be- und unbewehrt tangierten Bohrpfählen, ca. 350 m³ Tiefe bis 6,70 m davon 2 m im Fels, • Herstellung der Binnenentwässerung, Länge ca. 120,0 m (4 Schachtbauwerke DN 1000), Rohrleitungen bis DN 400; • Schacht Komplexbauwerk, 1,90 * 2,85 * 2,0 m, ca. 7,5 m³ Beton; • Herstellung eines Unterhaltungsweges mit Granitpflaster, Breite 1,0 m Länge ca. 140 m; • Herstellung und Einbau von 2 Dammbalkenverschlüssen, je zweigeteilt, ca. 4,70 * 1,70 m und 4,0 * 1,30 m; • Abriss Garagenanbau, Mauerwerk, Höhe bis 3,0 m; • Abbruch Holzscheune (zweistöckig), ca. 4,0 * 8,0 * 6,0 m; • Pflasterarbeiten in Grundstücksbereich, Betonpflaster ca. 120 m². Baulos 7.1: • Bauschutt und Abbruchmaterial sowie Erdstoffentsorgung/ -wiederwertung nach LAGA und Ersatzbaustoffverordnung (EBV) von ca. 2.300 to; • Aufbau und Erweiterung der Baustraße im Gewässer mittels Grobschlag (ca. 870 m³) und Betonblöcke (120 m); • Herstellung einer nichtbefahrbaren Arbeitsebene/ Arbeitsgerüst im Gewässer, Länge ca. 70 m; • Herstellung bauzeitliche Gewässerüberfahrt (2 Stück separat) ohne Unterbrechung des Gewässerdurchflusses; • Herstellung Hochwasserschutzwände aus Stahlbeton mit beidseitiger Strukturmatrize (ca. 130 m, 205 m³), Gründung auf be- und unbewehrt tangierten Bohrpfählen, ca. 310 m³, Tiefe bis 6,20 m davon 2 m im Fels; • Erhöhung bestehender Hochwasserschutzwände in Stahlbeton mit beidseitiger Strukturmatrize (ca. 75 m, 45 m³) Höhe bis ca. 1,40 m, auf bestehendem Mauerwerk; • Herstellung der Binnenentwässerung, 5 Entwässerungsschächte mit Einleitung ins Gewässer, Rohrleitungen bis DN 150; • Herstellung eines Unterhaltungsweges mit Granitpflaster, Breite 1,0 m Länge ca. 200 m; • Brückenabbruch BW 3, Stahlbeton ca. 160 m³; • Aufbruch und Neubau Straße, ca. 1.100 m², Aufbau BK1,0; • Abbruch Schuppen Holz/Mauerwerk, ca. 2,0 * 8,0 * 2,5 m. Baulos 8.3: • Bauschutt und Abbruchmaterial sowie Erdstoffentsorgung/ -wiederwertung nach LAGA und Ersatzbaustoffverordnung (EBV) von ca. 230 to; • Aufbau einer Arbeitsebene im Gewässer mittels Grobschlag (ca. 30 m³) und Betonblöcke (15 m); • Herstellung Hochwasserschutzwände aus Stahlbeton mit beidseitiger Strukturmatrize (ca. 12 m, 20 m³), Gründung auf be- und unbewehrt tangierten Bohrpfählen, ca. 31 m³, Tiefe bis 5,80 m davon 2 m im Fels; • Erhöhung bestehender Hochwasserschutzwände in Stahlbeton mit beidseitiger Strukturmatrize (ca. 10 m, 6 m³) Höhe bis ca. 1,40 m, auf bestehendem Mauerwerk; • Herstellung eines Unterhaltungsweges mit Granitpflaster, Breite 1,0m Länge ca. 25m.
+
+Lot description [DEU]:
+Straßenbeleuchtungsarbeiten im Baulos 9.2; Verlegung von Leerrohren für die Breitbandverkabelung und Verlegung von Kabel für die Straßenbeleuchtung im Baulos 7.2

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 475623-2026
+Notice type: can-standard
+Publication date: 2026-07-09+02:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – St 2165 OU Kuemmersbruck BW 4 1
+Notice title [ENG]: Germany – Road bridge construction work – St 2165 OU Kuemmersbruck BW 4 1
+Procedure title [DEU]: St 2165 OU Kuemmersbruck BW 4 1
+Buyer [DEU]: Staatliches Bauamt Amberg-Sulzbach
+Winner [DEU]: STRABAG AG
+CPV: 45221111
+Place of performance (NUTS): DE234
+Procedure type: open
+Contract nature: works
+Total value: 746636.64 EUR
+Result value: 746636.64 EUR
+Procedure identifier: f95ee6de-b12b-43fb-8a9b-2415a5023bac
+Official language: DEU
+
+Procedure description [DEU]:
+OU Kümmersbruck Brückenbauwerk BW 4 1 Brückenneubauarbeiten Brückenfläche 103,50 m² Brückenquerschnitt: Integraler Stahlbetonrahmen mit biegesteifer Vollplatt in Ortbetonbauweise, Breite zwischen den Geländern: 5,0 m Stützweiten: 20,70 m Traggerüst der Bemessungsklasse B Bauwerksgeländer mit Drahtseil und Streckmetallführung Ausführung der Brückenbauarbeiten unter erschwerten Bedingungen unter einer Arbeitshöhenbegrenzung infolge Lage unter Hochspannungsleitung
+Lot title [DEU]: St 2165 OU Kuemmersbruck BW 4 1
+
+Lot description [DEU]:
+OU Kümmersbruck Brückenbauwerk BW 4 1 Brückenneubauarbeiten Brückenfläche 103,50 m² Brückenquerschnitt: Integraler Stahlbetonrahmen mit biegesteifer Vollplatt in Ortbetonbauweise, Breite zwischen den Geländern: 5,0 m Stützweiten: 20,70 m Traggerüst der Bemessungsklasse B Bauwerksgeländer mit Drahtseil und Streckmetallführung Ausführung der Brückenbauarbeiten unter erschwerten Bedingungen unter einer Arbeitshöhenbegrenzung infolge Lage unter Hochspannungsleitung

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 672905-2026
+Notice type: cn-standard
+Publication date: 2026-09-30+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – VE-310 Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – VE-310 Trockenbauarbeiten
+Procedure title [DEU]: VE-310 Trockenbauarbeiten
+Buyer [DEU]: Stadt Roth
+CPV: 45324000
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-29+01:00
+Procedure identifier: 94c1e6b4-2e31-497a-aefe-730bcd4c7a67
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. Das Gesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände beste hen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtung und einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf: R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau Position Beschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 m Geschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² - Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UK Dach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-310 Trockenbauarbeiten
+
+Lot description [DEU]:
+Hauptmassen:-Einfachständerwände: ca. 1200 m²-Doppelständerwände: ca. 250 m²-Vorsatzschalen: ca. 600 m²-Abhangdecken, Rasterdecken: ca. 200 m²-Abhangdecken, GK glatt: ca. 30 m²-Abhangdecken, Holzwolle: ca. 1000 m²-WC-Trennwände: ca. 50 m

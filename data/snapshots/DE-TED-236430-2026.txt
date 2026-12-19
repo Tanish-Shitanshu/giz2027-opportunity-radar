@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 236430-2026
+Notice type: pin-only
+Publication date: 2026-04-08+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Fensterelemente und Pfosten-Riegel-Fassade, Holz-Aluminium
+Notice title [ENG]: Germany – Construction work – Fensterelemente und Pfosten-Riegel-Fassade, Holz-Aluminium
+Procedure title [DEU]: Fensterelemente und Pfosten-Riegel-Fassade, Holz-Aluminium
+Buyer [DEU]: BBS Bau- und Betriebsservice GmbH
+CPV: 45000000
+Place of performance (NUTS): DE126
+Contract nature: works
+Total value: 257000 EUR
+Estimated value: 257000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+380,00 m² Holz-Aluminium-Fensterelemente 120,00 m Fensterbänke innen Multiplex 120,00 m Fensterbänke außen LM-eloxiert 105,00 m² Holz-Aluminium-Pfosten-Riegel-Fassade mit 2 Außentüren 5 St Tapetentüren, Holz-Bekleidung bauseits

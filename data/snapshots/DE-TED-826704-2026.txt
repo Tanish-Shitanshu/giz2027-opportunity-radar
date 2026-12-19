@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 826704-2026
+Notice type: pin-only
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – VB GE Voigtsgrün – Lengenfeld – Falkenstein
+Notice title [ENG]: Germany – Railway construction works – VB GE Voigtsgrün – Lengenfeld – Falkenstein
+Procedure title [DEU]: VB GE Voigtsgrün – Lengenfeld – Falkenstein
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234100
+Place of performance (NUTS): DED44
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+- Gleiserneuerung auf der Strecke 6650 mit Bettungsreinigung - Wiederherstellen von Randwegen und die neu Herstellung von Randwegskonstruktion - BÜ-Belagserneuerung von 2 Bahnübergängen - Entfernung und Ebnung von Aufwallung im Baubereich - Einbau von Brückenbalken auf der EÜ - Längsverschieblicher Oberbau muss auf einer EÜ erhalten werden - GVP neueinbauen - Sicherungsleistungen

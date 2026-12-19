@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 776204-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – 012-01 Baumeisterarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete work – 012-01 Baumeisterarbeiten
+Procedure title [DEU]: 012-01 Baumeisterarbeiten
+Buyer [DEU]: VG Waging a. See
+CPV: 45262310
+Place of performance (NUTS): DE21M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-04+01:00
+Procedure identifier: b9d47410-4c85-49f7-a8fa-bd3694e88b9b
+Official language: DEU
+
+Procedure description [DEU]:
+Ca. 8.000m³ BodenaushubCa. 1800m² SauberkeitsschichtCa. 700m³ Bodenplatten D=25-50cmCa. 1.400m² Außen- und innewnände Stahlbeton incl. Schalung, D=25-30cmCa. 200m² Mauerwerk InnenwändeCa. 150m Stützen Stahlbeton incl. Schalung, rund, D=30-40cmCa. 3800m² Decken Stahlbeton incl. Schalung Ca. 450t Baustahl für OrtbetonbauteileCa. 1.750m² Perimeterdämmung unter BodenplatteCa. 800m² Abdichtung erdberührter Wände, PMBCCa. 800m² Perimeterdämmung an KellerwändenCa. 400m Abwasser-Grundleitungen, DN 100-DN 150Ca. 75 m² Rigolenvolumen / VersickerungsanlageCa. 6 m² Sickerschacht (spezifisches Speichervolumen)
+Lot title [DEU]: 012-01 Baumeistearbeiten
+
+Lot description [DEU]:
+Ca. 8.000m³ BodenaushubCa. 1800m² SauberkeitsschichtCa. 700m³ Bodenplatten D=25-50cmCa. 1.400m² Außen- und Innenwände Stahlbeton incl. Schalung, D=25-30cmCa. 200m² Mauerwerk InnenwändeCa. 150m Stützen Stahlbeton incl. Schalung, rund, D=30-40cmCa. 3800m² Decken Stahlbeton incl. Schalung Ca. 450t Baustahl für OrtbetonbauteileCa. 1.750m² Perimeterdämmung unter BodenplatteCa. 800m² Abdichtung erdberührter Wände, PMBCCa. 800m² Perimeterdämmung an KellerwändenCa. 400m Abwasser-Grundleitungen, DN 100-DN 150Ca. 75 m² Rigolenvolumen / VersickerungsanlageCa. 6 m² Sickerschacht (spezifisches Speichervolumen)

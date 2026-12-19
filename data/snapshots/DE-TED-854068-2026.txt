@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854068-2026
+Notice type: cn-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Tür-/Torelemente
+Notice title [ENG]: Germany – Metalworking – Tür-/Torelemente
+Procedure title [DEU]: Tür-/Torelemente
+Buyer [DEU]: Stadtwerke Warendorf GmbH
+CPV: 45262670, 45421131, 45421148
+Place of performance (NUTS): DEA38
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-15+01:00
+Procedure identifier: f24fc1dc-e157-4d2a-b111-39eadfa0329b
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Heizwerkes - EmsWerk - mit Speicher für Flusswasser-Wärmepumpen an der Ems. Gewerk: Tor-/Türelemente
+Lot title [DEU]: Tür-/Torelemente
+
+Lot description [DEU]:
+Im Rahmen des Neubaus des EmsWerks in Warendorf werden die Lieferung und fachgerechte Montage von Tür- und Torelementen ausgeschrieben. Der Leistungsumfang umfasst insbesondere: - Lieferung und Montage von Stahl-Außentüren, teilweise mit besonderen Anforderungen an Einbruchhemmung, Wärme- und Schallschutz - Lieferung und Montage von ein- und zweiflügeligen Stahl-Innentüren - Lieferung und Montage von Feuer- und Rauchschutztüren der Feuerwiderstandsklassen T30 und T60 - Lieferung und Montage eines elektrisch betriebenen Industrie-Sektionaltores mit Verglasung und integrierter Schlupftür - Einbau der erforderlichen Türbeschläge, Schließsysteme, Feststellanlagen sowie Sicherheits- und Überwachungskontakte - Durchführung sämtlicher erforderlicher Anschluss-, Einstell- und Inbetriebnahmearbeiten Die Montage erfolgt überwiegend in Stahlbeton-Fertigteilwänden. Die Ausführung hat entsprechend den technischen Anforderungen des Leistungsverzeichnisses sowie den geltenden technischen Vorschriften und Normen zu erfolgen.

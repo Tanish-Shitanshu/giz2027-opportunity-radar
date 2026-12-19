@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 834593-2026
+Notice type: cn-standard
+Publication date: 2026-12-01+01:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – 264_2 KIZBA2 - kbo Kinderzentrum München - 3320-01 Dachabdichtung
+Notice title [ENG]: Germany – Roof insulation work – 264_2 KIZBA2 - kbo Kinderzentrum München - 3320-01 Dachabdichtung
+Procedure title [DEU]: 264_2 KIZBA2 - kbo Kinderzentrum München - 3320-01 Dachabdichtung
+Buyer [DEU]: kbo-Kinderzentrum München gemeinnützige GmbH
+CPV: 45261410
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: da5c7f08-2a14-4273-a193-a76397c525ec
+Official language: DEU
+
+Procedure description [DEU]:
+kbo Kinderzentrum München - Erweiterung, Neustrukturierung, Integration, Behandlungseinheit f. Kinder u. Jugendpsychiatrie
+Lot title [DEU]: 264_2 KIZBA2 - kbo Kinderzentrum München - 3320-01 Dachabdichtung
+
+Lot description [DEU]:
+2600 m² Dampfsperre, Elastomerbitumen-Dampfsperrbahn 2000 m² Grunddämmung PU verklebt 2000 m² Gefälledämmung PU verklebt 1000 m² Erste Abdichtungslage, Elastomerbitumen-Kaltselbstklebebahn 3300 m² Zweite Abdichtungslage (Oberlage), Polymerbitumen-Schweißbahn 51 St Dachablauf DN70 PP beheizt 400 St Flachdachentlüfter Strangentlüfter DN100 Länge 450mm 74 St Kernbohrung Stahlbeton Wand od. Decke 460 m² Attikaabdeckung, Aluminium eloxal, E6 550 m² Verwahrblech 390 m² Seilsicherungssystem

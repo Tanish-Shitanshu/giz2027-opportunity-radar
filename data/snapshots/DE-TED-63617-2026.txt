@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 63617-2026
+Notice type: can-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Bau von Grundschulen – EB GS Wallenbaum Saarbrücken - EMB
+Notice title [ENG]: Germany – Primary school construction work – EB GS Wallenbaum Saarbrücken - EMB
+Procedure title [DEU]: EB GS Wallenbaum Saarbrücken - EMB
+Buyer [DEU]: Gebäudemanagementbetrieb der Landeshauptstadt Saarbrücken - GMS
+CPV: 45214210
+Place of performance (NUTS): DEC01
+Procedure type: open
+Contract nature: works
+Procedure identifier: 2b7ce141-ecda-4125-a3bd-d5a99a7604dd
+Official language: DEU
+
+Procedure description [DEU]:
+EMB
+Lot title [DEU]: EB GS Wallenbaum Saarbrücken - EMB
+
+Lot description [DEU]:
+Folgende Leistungen sind zu vergeben: Der 3-geschossige, teilunterkellerte Neubau mit Räumen für die Nachmittagsbetreuung sowie Verwaltung schließt mittels einem neuen Verbindungstrakts an das östliche Trep-penhaus des Bestandsgebäudes an und wird u.a über diesen im späteren Betrieb er-schlossen. - Teilabbruch Mauerwerk Bestandsgebäude ca. 35 m³ - Rückbau + Entsorgung von Asphaltflächen ca. 310 m² - Abruch Betondecke und Betonunterzüge Kohlenkeller ca. 32 m³ - Abruch Mauerwerk Kohlenkeller ca. 57 m³ - Aushub Baugrube ca. 2.600 m³ - Ortbeton Bodenpl. UG, WU-Stahlbeton, C30/37 ca. 110 m³ - Ortbeton Bodenpl. EG Stahlbeton C30/37 ca. 325 m³ - Schalung Deckenplatte UG-OG2 ca. 3.800 m² - Ortbeton Deckenplatte UG-OG2 ca. 1.000 m³ - Ortbeton Außenwand UG, WU-Stahlbeton, C30/37 ca. 100 m² - Schalung Außenwand UG, Schalungstyp S2 ca. 615 m² - Ortbeton Außen-+ Innenwand EG-OG2, C 30/37 ca. 520 m³ - Schalung Außen-+ Innenwand EG-OG2, Schalung S2 ca. 5.100 m² - Stabstahl Fundamente, Bodenplatte, Decken, Wände ca. 270 to

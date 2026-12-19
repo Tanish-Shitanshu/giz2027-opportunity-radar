@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 107239-2026
+Notice type: can-standard
+Publication date: 2026-02-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schwimmbäder – BLH, MidSommerland, Malerarbeiten Technikkeller (XA-25/0007-034.1/TSB)
+Notice title [ENG]: Germany – Construction work for swimming pool – BLH, MidSommerland, Malerarbeiten Technikkeller (XA-25/0007-034.1/TSB)
+Procedure title [DEU]: BLH, MidSommerland, Malerarbeiten Technikkeller (XA-25/0007-034.1/TSB)
+Buyer [DEU]: Bäderland Hamburg GmbH
+Winner [DEU]: Maler Wesp GmbH
+CPV: 45212212
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Procedure identifier: fbcc68de-868c-45f6-b6fd-01b34f9ee70b
+Official language: DEU
+
+Procedure description [DEU]:
+Malerarbeiten für die gesamte Technikfläche Trainigsschwimmhalle, Bestand, Neubau Sauna mit den Leistungsbereichen: • Grundbeschichtung Kellerwände aus Stahlbeton und Mauerwerk, Weißanstrich • Grundbeschichtung Kellerdecke aus Stahlbeton, Weißanstrich • Treppenhäuser Wände & Decke weiß streichen • Laibungen weiß streichen • Bewegungsfugen weiß streichen • Stützen, Unterzüge weiß streichen • Bodenbeschichtung mit R 10 Rutschhemmung • Sockelstreifen, Stützensockel streichen • Fahrbares Systemgerüst für Malerarbeiten • Gerüststellung für Malerarbeiten Treppenhaus
+Lot title [DEU]: BLH, MidSommerland, Malerarbeiten Technikkeller (XA-25/0007-034.1/TSB)
+
+Lot description [DEU]:
+Malerarbeiten für die gesamte Technikfläche TSH, Bestand, Neubau Sauna mit den Leistungsbereichen: • Grundbeschichtung Kellerwände aus Stahlbeton und Mauerwerk, Weißanstrich • Grundbeschichtung Kellerdecke aus Stahlbeton, Weißanstrich • Treppenhäuser Wände & Decke weiß streichen • Laibungen weiß streichen • Bewegungsfugen weiß streichen • Stützen, Unterzüge weiß streichen • Bodenbeschichtung mit R 10 Rutschhemmung • Sockelstreifen, Stützensockel streichen • Fahrbares Systemgerüst für Malerarbeiten • Gerüststellung für Malerarbeiten Treppenhaus

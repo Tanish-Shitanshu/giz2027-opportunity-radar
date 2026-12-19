@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 121966-2026
+Notice type: can-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Stahlbrücken – DHK - Gründungs-, Massivbau- und Strassenbauarbeiten
+Notice title [ENG]: Germany – Construction work for steel bridges – DHK - Gründungs-, Massivbau- und Strassenbauarbeiten
+Procedure title [DEU]: DHK - Gründungs-, Massivbau- und Strassenbauarbeiten
+Buyer [DEU]: Amt für Recht, Vergabe und Versicherungen
+Winner [DEU]: Wahl GmbH
+CPV: 45221115
+Place of performance (NUTS): DEA23
+Procedure type: open
+Contract nature: works
+Total value: 6959492.14 EUR
+Result value: 6959492.14 EUR
+Procedure identifier: 3c051463-81a3-4e9a-9a10-1aa2e51c139c
+Official language: DEU
+
+Procedure description [DEU]:
+Gründungsarbeiten, Erdarbeiten und Bau der Widerlager beider Brücken
+Lot title [DEU]: DHK - Gründungs-, Massivbau- und Strassenbauarbeiten
+
+Lot description [DEU]:
+Im Rahmen der Gesamtbaumaßnahme sind unter anderem folgende Leistungen zu erbringen: - Herstellung der Unterbauten für die KfZ-Brücke, beide Widerlager tiefgegründet - Teilabbruch der Kaimauer inklusive eines Kranfundamentes im Bereich der beiden Widerlager der KfZ-Brücke - Herstellung der Stützwände für die Zufahrtsrampen der KfZ-Brücke, tief- und flachgegründet, Flachgründung mit Bodenverbesserung - Herstellung der Zufahrtsrampenprovisorien der KfZ-Brücke - Herstellung der Unterbauten für die Geh- und Radwegbrücke, beide Widerlager tiefgegründet - Abbruch der Kaimauer inklusive eines Kranfundamentes im Bereich der beiden Widerlager der Geh- und Radwegbrücke - Herstellung der provisorischen Umleitung des Regenwasserkanals an der Geh- und Radwegbrücke - Ausführung von Sondierungsbohrungen und Kampfmitteluntersuchung Art und Umfang der Leistung •KFZ-Brücke und Stützwände der Rampen o Circa 8450 m³ Baugrubenaushub o Circa 260 m³ Abbrucharbeiten o Circa 210 lfm Bohrpfähle Ø88cm o Circa 630 lfm Bohrpfähle Ø150cm o Circa 683 m² Bodenverbesserung o Circa 2580 m³ Stahlbeton o Circa 450 t Bewehrungsstahl o 104 Stück Spannanker •Rampenprovisorium der KfZ-Brücke o Circa 855 m³ Baugrubenaushub o Circa 6065 m³ Verfüllung/Rampenaufschüttung o Circa 2650 m² Bodenverbesserung o Circa 2050 m² Asphalttragdeckschicht herstellen • Geh- und Radwegbrücke o Circa 5750 m³ Baugrubenaushub o Circa 265 m³ Abbrucharbeiten o Circa 240 lfm Bohrpfähle Ø150cm o Circa 760 m³ Stahlbeton o Circa 115 t Bewehrungsstahl o 52 Stück Spannanker

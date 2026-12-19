@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 62428-2026
+Notice type: can-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – BImA, BPol Bundespolizei Potsdam, Comp. Haus 8, 13, 14, erweiterter Rohbau Haus 8 + 14
+Notice title [ENG]: Germany – Demolition work – BImA, BPol Bundespolizei Potsdam, Comp. Haus 8, 13, 14, erweiterter Rohbau Haus 8 + 14
+Procedure title [DEU]: BImA, BPol Bundespolizei Potsdam, Comp. Haus 8, 13, 14, erweiterter Rohbau Haus 8 + 14
+Buyer [DEU]: Brandenburgischer Landesbetrieb für Liegenschaften und Bauen (BLB) - Zentrale Vergabestelle
+Winner [DEU]: PLP Bau- und Dienstleistungen für die Immobilienwirtschaft GmbH
+CPV: 45111100, 45261420, 45262690
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Total value: 1062634.1 EUR
+Result value: 1062634.1 EUR
+Procedure identifier: 475f2838-b2c0-412c-b1d9-fd28147dca49
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterter Rohbau Haus 8 + 14
+Lot title [DEU]: BImA, BPol Bundespolizei Potsdam, Comp. Haus 8, 13, 14, erweiterter Rohbau Haus 8 + 14
+
+Lot description [DEU]:
+Gegenstand der hier ausgeschriebenen Leistungen sind die erweiterten Rohbauarbeiten für das Haus 08 und 14. Diese umfassen u.a.: - Werks- und Montageplanungen sowie statische Berechnungen für Betonarbeiten, Stahlbau und Traggerüste Bemessungsklasse B - Abbruch tragender vertikaler und horizontaler Bauteile und Bodenplatten - Erdarbeiten im KG als Vorleistung für die Herstellung der Bodenplatte, Aufzugsunterfahrten und der Pumpensümpfe - Abdichtungsarbeiten unter und auf den Bodenplatten und Anschluss an Horizontalabdichtung des Gewerkes Erd- und Abdichtungsarbeiten, Ziel der hier ausgeschriebenen Abdichtungsarbeiten im Zusammenspiel aus vertikalen Abdichtungen an Außen- wie Innenwänden, nachträglichen Horizontalsperren und horizontalen Abdichtungen der Bodenplatten eine Wanne aus zusammenhängenden Abdichtungssystemen auszubilden ? Betonarbeiten zur Erneuerung der Bodenplatten sowie partiell der Geschossdecken und Fundamente und der Herstellung der Aufzugsschächte - Mauerwerksarbeiten zur Herstellung neuer und zum Verschluss alter Öffnungen, sowie das Aufmauern neuer Wände - Entsorgung aller Abbruchabfälle 8 St Bauheizgeräte, 4 St Bautrocknergeräte und 2 St Druckluftversorgungssystem 130 m2 Abbruch Innenwände Mauerwerk versch. Dicken 300 m2 Abbruch Balken, Stahlbeton und Stahlsteindecken 375 m3 Erdarbeiten im Gebäude für Herstellung neuer Bodenplatte, Unterfangungen und Aufzugsunterfahrt 475 m2 Herstellung neue Bodenplatte einschl. Abbruch alter 700 m2 Herstellung horizontale Abdichtung unter neuer bzw. auf Bestandsbodenplatten, einschl. Anschluss an neuer Horizontalsperren (vertikale Abdichtung) 45 m Grundleitungen verlegen 250 m2 Herstellung neuer Decken aus Stahlbeton einschl. Traggerüste Bemessungsklasse B,bis H = 4,5 250 m2 Stahlbetonwände für Aufzugsschacht, Pumpensumpf, etc. herstellen 90 St Öffnungen in Mauerwerk herstellen / Erweitern 220 St Durchbrüche TGA in Wänden und Decken (Mauerwerk, Stb, ...) herstellen 750 St Kernbohrungen in Mauerwerk und Stb herstellen 110 m2 Aufmauern neuer Wände bis D 24cm aus KS- oder Porenbeton-Steinen 200 lfm Brand- und Korrosionsschutzbeschichtungen Bestandsträger, versch. Formate 27 t Bewehrungsstahl B500A 15 t Profilstähle S235 für Stahlstürze und -unterzüge

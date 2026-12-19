@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 150283-2026
+Notice type: can-standard
+Publication date: 2026-03-04+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Rohrleitungen, Fernmelde- und Stromleitungen – Denksteinweg 17 - Schwachstrom
+Notice title [ENG]: Germany – Construction work for pipelines, communication and power lines – Denksteinweg 17 - Schwachstrom
+Procedure title [DEU]: Denksteinweg 17 - Schwachstrom
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: EPS Engel & Pannier GmbH
+CPV: 45231000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 77707 EUR
+Result value: 77707 EUR
+Estimated value: 6640000 EUR
+Procedure identifier: 5bda6c86-bd03-424e-b367-d50c05723f3f
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Holzdach (Halle) und Verblendmauerwerksfassade ausgeführt. --------------- Hier: Schwachstrom --------------- Folgende Leistungen sind enthalten: Baustelleneinrichtung und Vorhaltung Übertragungsnetze Beschallungs- und Sprachalarmsystem Schwachstromverkabelung Alarmierung/ Beschallung Schwachstromverteiler Verlegesysteme Regiearbeiten und Dokumentation
+Lot title [DEU]: Denksteinweg 17 - Schwachstrom
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Denksteinweg 17 ist ein Neubau von Klassen, Mensa und Sporthalle in 2-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- bzw. Holzdach (Halle) und Verblendmauerwerksfassade ausgeführt. --------------- Hier: Schwachstrom --------------- Folgende Leistungen sind enthalten: Baustelleneinrichtung und Vorhaltung Übertragungsnetze Beschallungs- und Sprachalarmsystem Schwachstromverkabelung Alarmierung/ Beschallung Schwachstromverteiler Verlegesysteme Regiearbeiten und Dokumentation

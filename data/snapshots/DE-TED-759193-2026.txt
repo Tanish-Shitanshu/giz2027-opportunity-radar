@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 759193-2026
+Notice type: cn-standard
+Publication date: 2026-11-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – SPH Waal - Baumeisterarbeiten BA 2
+Notice title [ENG]: Germany – Structural shell work – SPH Waal - Baumeisterarbeiten BA 2
+Procedure title [DEU]: SPH Waal - Baumeisterarbeiten BA 2
+Buyer [DEU]: Landkreis Ostallgäu für den Eigenbetrieb Senioren- und Pflegeheime des Landkreises Ostallgäu
+CPV: 45223220
+Place of performance (NUTS): DE27B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-30+01:00
+Procedure identifier: ed5c955f-41a1-4ef0-8f6e-09cf906f4d0b
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeisterarbeiten BA 2
+Lot title [DEU]: SPH Waal - Baumeisterarbeiten BA 2
+
+Lot description [DEU]:
+- Sämtliche Abbruch- (ca. 260 m³ Ziegelmauerwerk in unterschiedlichen Stärken) und Baumeisterarbeiten im Bestand (Rohbauarbeiten in Mauerwerks- und Stahlbetontechnologie - ca. 120 m² Stahlbetonbodenplatte inkl. Fundamentierung, ca. 310 m² Stahlbetondecken und andere Stahlbetonbauteile in Ortbeton, ca. 433 m² neues Außenmauerwerk, ca. 925 m² Innenmauerwerk als HLZ bzw. PFZ) - Demontage kompletter Dachstuhl mit Aufbau (ca. 650 m²) sowie umfassende Entkernung im Gebäudeinneren - Sämtliche Abdichtungs- / Dämmarbeiten (ca. 335 m²) nach Gebäudefreilegung (ca. 520 m³) inkl. Erdarbeiten und Entwässerungsarbeiten im Freien und Gebäudeinneren inkl. Erdarbeiten (ca. 250 m neues Grundleitungsnetz mit Entwässerungseinrichtungen) - Sämtliche Gerüstarbeiten mit Zubehör inkl. Vorhaltung (ca. 2.250 m² Fassadengerüst)

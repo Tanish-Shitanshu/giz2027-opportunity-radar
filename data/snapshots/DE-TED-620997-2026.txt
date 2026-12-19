@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 620997-2026
+Notice type: can-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 26S80056, FlPl Wunstorf, Neubau TFSG, Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 26S80056, FlPl Wunstorf, Neubau TFSG, Erweiterte Rohbauarbeiten
+Procedure title [DEU]: 26S80056, FlPl Wunstorf, Neubau TFSG, Erweiterte Rohbauarbeiten
+Buyer [DEU]: Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen
+Winner [DEU]: Gottfried Stehnke Bauunternehmung GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE929
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 4080031.98 EUR
+Result value: 4080031.98 EUR
+Procedure identifier: 8b877eba-f42b-49c5-b9d9-a4273ca10ed3
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: 26S80056, FlPl Wunstorf, Neubau TFSG, Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Erweiterte Rohbauarbeiten für einen Neubau mit BGF von ca. 3.300m², BRI von ca. 13.000m³ und einer bebauten Fläche von ca. 1.100 m². Das Bauvorhaben umfasst einen zweigeschossigen, vollunterkellerten Gebäuderiegel (L=ca. 76,50 m, B=ca. 15,50 m, H= ca. 9,00 m (über Gelände)) sowie ein 10-geschossiges Turmgebäude (L=ca. 10,00 -23,00 m, B=ca. 9,00 m, H=ca. 37,00 m). Grobmengen: Baustelleneinrichtung 1 Stk., Erdarbeiten: ca. 7.000 m³, Grundleitungen: ca. 60 m, Gerüstarbeiten: ca. 4.000 m², Erdungsanlagen: ca. 3.000 m, Stahlbeton: ca. 2.200 m³ (Ortbeton), Mauerwerk: ca. 1.600 m², Verblendmauerwerk: ca. 1.100 m², Putzarbeiten (innen): ca. 6.500 m².

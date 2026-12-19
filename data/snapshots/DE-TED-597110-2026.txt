@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 597110-2026
+Notice type: can-standard
+Publication date: 2026-08-31+02:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 08 - Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 08 - Trockenbauarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 08 - Trockenbauarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+Winner [DEU]: KAEFER Deutschland Pro Services GmbH
+CPV: 45324000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Total value: 153999 EUR
+Result value: 153999 EUR
+Procedure identifier: 0a466e84-5233-4d6b-98e2-7884590d8b8b
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 08 - Trockenbauarbeiten
+
+Lot description [DEU]:
+Kurzbeschreibung/Grobmengen der ausgeschriebenen Leistungen dieses Loses: - Trockenbauwände (ca. 470 m², Einzel-/Doppelständer, teils Brandschutz/Feuchtraum), - Deckensysteme (ca. 1.067 m² Holzwolle, abwaschbare MF, F30/F0, Akustik-Einlegung), - eine Mobile Trennwand (ca. 22 m²), - 3 WC-Trennwandanlagen (je 3 Kabinen)

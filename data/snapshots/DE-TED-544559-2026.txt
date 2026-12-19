@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 544559-2026
+Notice type: cn-standard
+Publication date: 2026-08-06+02:00
+Notice title [DEU]: Deutschland – Bau von Müllverbrennungsanlagen – Rohbauarbeiten / Ennigerloh Neubau Dreifeldsporthalle
+Notice title [ENG]: Germany – Refuse-incineration plant construction work – Rohbauarbeiten / Ennigerloh Neubau Dreifeldsporthalle
+Procedure title [DEU]: Rohbauarbeiten / Ennigerloh Neubau Dreifeldsporthalle
+Buyer [DEU]: Stadt Ennigerloh
+CPV: 45252300, 45262520, 45212200
+Place of performance (NUTS): DEA38
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-01+02:00
+Procedure identifier: 1045c889-a546-41c3-a6ff-1123e2b0688e
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Vorhaben (Dreifeldhalle als Versammlungsstätte) handelt es sich um den Ersatzneubau der in die Jahre gekommenen Olympiahalle in Ennigerloh. Hier: Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten / Ennigerloh Neubau Dreifeldsporthalle
+
+Lot description [DEU]:
+- 250 m Grundleitungen - 450 m3 Erdarbeiten - 2.800 m3 Stahlbeton - Fertigteil Tribüne - 300 m2 KS- Mauerwerk - 600 m Leerrohre - 250 m2 Abdichtung

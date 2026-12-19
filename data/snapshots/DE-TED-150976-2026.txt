@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 150976-2026
+Notice type: can-standard
+Publication date: 2026-03-04+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – VE 4.2.124 Abbruch und Rohbau Decke - Ost
+Notice title [ENG]: Germany – Demolition work – VE 4.2.124 Abbruch und Rohbau Decke - Ost
+Procedure title [DEU]: VE 4.2.124 Abbruch und Rohbau Decke - Ost
+Buyer [DEU]: Klinikum Ingolstadt GmbH
+Winner [DEU]: KSS Bau GmbH
+CPV: 45111100, 45262660, 45223220
+Place of performance (NUTS): DE211
+Procedure type: open
+Contract nature: works
+Total value: 1450706.26 EUR
+Result value: 1450706.26 EUR
+Procedure identifier: 113af14b-9512-4fdf-832b-d86a588a4003
+Official language: DEU
+
+Procedure description [DEU]:
+Ziel der Maßnahme ist der Abbruch der Decke inkl. anschließendem Neubau der Decke zwischen den Geschossen E04 und E05. Neben den Stahlbetonarbeiten sind Kernbohrungen, das Erstellen von Durchbrüchen, WDVS- und Fugen-Arbeiten notwendig Abbrucharbeiten 2312m² Abbruch Bimsbetondecke im Innenbereich 2312m² Abdichtung von Bimsbetondielen entfernen 30m² Bodenfliesen abbrechen 3129m² PVC Bodenbelag abbrechen 3159m² Estrich abbrechen 434St. Kernbohrungen von 50 bis 370 mm Neubau 2312m² Leichtbetondecke 15 cm, inkl. Schalung und Bewehrung Baustahlergänzungsrabeiten 63m² WDVS-Arbeiten, Mineralwolle 219m Schließen von Brandschutzfugen
+Lot title [DEU]: VE 4.2.124 Abbruch Decke - Ost
+
+Lot description [DEU]:
+Ziel der Maßnahme ist der Abbruch der Decke inkl. anschließendem Neubau der Decke zwischen den Geschossen E04 und E05. Neben den Stahlbetonarbeiten sind Kernbohrungen, das Erstellen von Durchbrüchen, WDVS- und Fugen-Arbeiten notwendig.

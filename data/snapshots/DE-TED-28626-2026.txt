@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 28626-2026
+Notice type: can-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a, Los 06 - Rohbau Gründung
+Notice title [ENG]: Germany – Construction work – Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a, Los 06 - Rohbau Gründung
+Procedure title [DEU]: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a, Los 06 - Rohbau Gründung
+Buyer [DEU]: Stadt Schwedt/Oder
+Winner [DEU]: Baugesellschaft mbH Casekow
+CPV: 45000000, 45200000, 45223000, 45223220, 45262300
+Place of performance (NUTS): DE40I
+Procedure type: open
+Contract nature: works
+Total value: 547415.65 EUR
+Result value: 547415.65 EUR
+Procedure identifier: 94403d51-53d7-4e12-9068-53803b87f8d0
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a Leistung: Los 06 - Rohbau Gründung Eine Vor-Ort-Begehung wird empfohlen.
+Lot title [DEU]: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a, Los 06 - Rohbau Gründung
+
+Lot description [DEU]:
+Die Stadt Schwedt/Oder plant den Neubau eines Service- und Transformationsgebäudes im Westbereich des bisherigen Omnibusbahnhofes in Schwedt (ZOB). Der Neubau soll als viergeschossiger Strukturbau aus Stahl mit den Außenabmessungen von ca. 39 Metern mal 31,5 Metern realisiert werden. Die Bruttogrundfläche des Neubaus wird über alle Geschosse ca. 4200 Quadratmeter betragen. Baukonstruktiv ist der Neubau in einem Tragwerksraster von 3,75 x 7,00 - 8,00 m geplant. Das flexible Stahlskelett aus Stützen und Trägern wird durch elementierte Brettsperrholzdecken ergänzt. Die vertikale Aussteifung des Gebäudes erfolgt durch diagonal angeordnete Träger. Ortbeton kommt für die Gründung zum Einsatz. Die hochelementierte Pfosten-Riegel Fassade erhält Fensterelemente mit einer Dreifachverglasung. Alle geschlossenen Flächen bestehen aus demontablen, hochgedämmten Holzständerwänden mit Fassadenblechen. Die Innenwände werden hauptsächlich in Trockenbauweise ausgeführt. Eine Geothermieanlage mit Wärmepumpe versorgt das Gebäude im Winter mit Wärme und sorgt im Sommer für moderate Kühlung. Die Geothermieanlage wird durch eine grundlastoptimierte PV-Anlage auf dem Dach ergänzt. Eine mechanische Lüftungsanlage belüftet sowohl die großen Veranstaltungs- und Seminarräume im Erdgeschoss als auch die innenliegenden Räume in der Kernzone. LOS 06 - Rohbau-Gründung Abbrucharbeiten - Vorhandener Asphaltbelag, inkl. Tragschichten aus Asphalt und Beton abbrechen im Bereich des Baufeldes - Vorhandene Regenentwässerungseinrichtungen abbrechen (Einläufe, Kanäle und Schächte), inkl. Entsorgung Erdarbeiten/Baugrube - Aushub der Baugrube bis zur tragfähigen Schicht - Aushub der Streifenfundamente, der Aufzugsunterfahrt und eines tieferliegenden Bereichs für den Sprinklertank - Planum herstellen - Arbeitsräume verfüllen mit gelagertem Aushubmaterial - Offene Wasserhaltung im Bereich des Sprinklertanks - Rohrleitungsgräben herstellen - Restliche Aushubmasse entsorgen Sprinklertank - Sprinklertank als Beton-Fertigteil liefern und einbauen, inkl. aller Nebenarbeiten Nichtöffentliche Erschließung - Grundleitungen verlegen - Hausanschluss herstellen - provisorische Regenentwässerung herstellen auf dem Grundstück - Blitzschutz Dämm- und Abdichtungsarbeiten - Schaumglasschotter einbringen unter der Bodenplatte - Abdichtung verlegen auf der tieferliegenden Bodenplatte bzw. unter Wänden. Betonarbeiten/Baugrube - Streifenfundamente aus Stahlbeton herstellen - Bodenplatte herstellen - Aufzugsunterfahrt aus WU- Beton herstellen - Sauberkeitsschicht einbringen

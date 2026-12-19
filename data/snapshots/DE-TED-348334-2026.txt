@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 348334-2026
+Notice type: can-standard
+Publication date: 2026-05-21+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – SPK - Interimsgebäude Rathgen-Forschungslabor - Modulbau GU-Vergabe - Vergabe 2309/2025
+Notice title [ENG]: Germany – Construction work – SPK - Interimsgebäude Rathgen-Forschungslabor - Modulbau GU-Vergabe - Vergabe 2309/2025
+Procedure title [DEU]: SPK - Interimsgebäude Rathgen-Forschungslabor - Modulbau GU-Vergabe - Vergabe 2309/2025
+Buyer [DEU]: Stiftung Preußischer Kulturbesitz, vertreten durch das Bundesamt für Bauwesen und Raumordnung
+Winner [DEU]: KLEUSBERG
+CPV: 45000000
+Place of performance (NUTS): DE300
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 9810170 EUR
+Result value: 9810170 EUR
+Procedure identifier: f8d17fcf-f28d-44f2-89b1-35ef8615ea6e
+Official language: DEU
+
+Procedure description [DEU]:
+siehe LOT-0001
+Lot title [DEU]: Stiftung Preußischer Kulturbesitz - Staatliche Museen zu Berlin - Interimsgebäude Rathgen-Forschungslabor - Modulbau GU-Vergabe - Vergabe 2309/2025
+
+Lot description [DEU]:
+Projektbeschreibung Rathgen-Forschungslabor Der anzubietende Leistungsumfang beinhaltet die Ausführungsplanung, Herstellung, Lieferung und schlüsselfertige Montage eines 3-geschossigen, barrierefreien Labor- und Bürogebäudes in modularer Systembauweise einschließlich aller Installationen gemäß beigefügten Planunterlagen, einschließlich aller für die Ausführung und Leistung erforderlichen Aufwendungen. Projektstandort ist Berlin-Dahlem, Takustraße 38. Übergeben werden muss ein komplettes, voll funktionsfähiges, gebrauchsfertiges, mängel- und restleistungsfreies und bezugsfertiges Bauwerk. Das dreigeschossige Gebäude ist nicht unterkellert und barrierefrei erschlossen. Es ist je Ebene in drei Bereiche gegliedert (Dreibund) – auf der Nordseite (Parkplatzseite) sind Messräume und Laboratorien untergebracht, auf der Südseite (Gartenseite) Büro- und Technikräume. Im Mittelbund sind die Vertikalerschließung in Form von Treppen und Aufzugsanlage sowie Technik- und Lagerräume und im 1. Obergeschoss Sanitärräume und Umkleiden angeordnet. Gebäudemaße/-flächen: Laborgebäude 31,5 x 21,28 m, Höhe 12,435 m Grundfläche: 670 m2 BGF: 1.997 m2 NF: 1.018 m2 Lichte Raumhöhen: 3,06 m Ausgangsgröße Grundrisse maximale Modulmaße in aktueller Planung: 12 m x 4,20 m - Planungsleistung: Der AN erstellt eine vollständige Ausführungsplanung für das Gebäude, die technischen Anlagen und die Medienerschließung/Anbindung an den Bestand über definierte Übergabepunkte. Eine Entwurfsplanung und Leitdetails liegen vor und bilden die Grundlage der zu erstellenden Planung. - Genehmigungen/Nachweise: Eine Baugenehmigung im Zustimmungsverfahren liegt vor. Bei wesentlichen Abweichungen muss der AN ein erneutes Verfahren durchführen und die Kosten dafür tragen. Der AN erstellt eine Statik und beauftragt einen Prüfstatiker sowie den Brandschutzprüfer sowie Prüfung Wärmschutznachweis. Alle erforderlichen Genehmigungen, technischen Nachweise, Zulassungen etc. sind durch den AN beizubringen und zu übergeben. Nachweise nach GEG Die Einhaltung des BNB-Qualitäts Standards Silber ist zu gewährleisten. Es liegt eine Zielvereinbarungstabelle und eine Schnittstellenliste vor. Die BNB-Schnittstellenliste dient als Grundlage für die Ermittlung aller BNB-Nachweise zur Silber-Zertifizierung. Bis zur Fertigstellung müssen in der Schnittstellenliste genannten Dokumente abgerufen und an die BNB-Konformitätsprüfungsstelle (KPS) sowie KB I4 übermittelt werden.

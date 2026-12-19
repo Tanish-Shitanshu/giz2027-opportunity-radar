@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 859366-2025
+Notice type: can-standard
+Publication date: 2025-12-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Abwasserbeseitigungsanlagen – Stadtwerke Mörfelden-Walldorf, Sanierung und Erweiterung der Kläranlage
+Notice title [ENG]: Germany – Sewage work – Stadtwerke Mörfelden-Walldorf, Sanierung und Erweiterung der Kläranlage
+Procedure title [DEU]: Stadtwerke Mörfelden-Walldorf, Sanierung und Erweiterung der Kläranlage
+Buyer [DEU]: Kommunales Vergabezentrum Kreis Groß-Gerau für die Stadtwerke Mörfelden-Walldorf
+Winner [DEU]: Michel Bau GmbH
+CPV: 45232420
+Place of performance (NUTS): DE717
+Procedure type: open
+Contract nature: works
+Procedure identifier: 3a575914-df52-4110-a64f-78cce4b3c6bc
+Official language: DEU
+
+Procedure description [DEU]:
+Bauabschnitt 4, Bauarbeiten
+Lot title [DEU]: Stadtwerke Mörfelden-Walldorf, Sanierung und Erweiterung der Kläranlage
+
+Lot description [DEU]:
+- Abbruch von Bestandsbauwerken - Neubau von Schächten und eines Sandfangs aus Stahlbeton - Tiefbauarbeiten inkl. Infrastruktur - Abdeckung aus GFK

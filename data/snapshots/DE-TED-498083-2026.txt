@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 498083-2026
+Notice type: cn-standard
+Publication date: 2026-07-20+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – A565, Ersatzneubau 1. Teilbauwerk der Vorlandbrücke linksrheinisch der Rheinbrücke Bonn-Nord
+Notice title [ENG]: Germany – Construction work – A565, Ersatzneubau 1. Teilbauwerk der Vorlandbrücke linksrheinisch der Rheinbrücke Bonn-Nord
+Procedure title [DEU]: A565, Ersatzneubau 1. Teilbauwerk der Vorlandbrücke linksrheinisch der Rheinbrücke Bonn-Nord
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA22
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 4d196552-e400-410f-ad72-f2df4eb4590f
+Official language: DEU
+
+Procedure description [DEU]:
+A565, Ersatzneubau 1. Teilbauwerk der Vorlandbrücke linksrheinisch der Rheinbrücke Bonn-Nord
+Lot title [DEU]: A565, Ersatzneubau 1. Teilbauwerk der Vorlandbrücke linksrheinisch der Rheinbrücke Bonn-Nord
+
+Lot description [DEU]:
+Die Beschaffung beinhaltet im Rahmen einer funktionalen Ausschreibung Planungs- und Bauleistungen. Zum Leistungsumfang gehören neben anderen Leistungen insbesondere: Planungsleistungen • Entwurfsplanung/Bauwerksentwurf • Ausführungsplanung, Verkehrsanlage und Ingenieurbau • BIM-Planung • Tragwerksplanung • Entwässerungsplanung- Ristwag Anlage • Bauablaufplanung, • Umweltplanung, landschaftspflegerische Begleitplanung Ingenieurbau / Verkehrsanlage • Herstellung der Gründungen • Herstellung der Unterbauten • Herstellung der Überbauten • Herstellung einer RiStWaG-Entwässerungsanlage • Anschluss an die heutige Strombrücke bzw. den BAB-Bestand

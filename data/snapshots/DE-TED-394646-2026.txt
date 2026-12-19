@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 394646-2026
+Notice type: can-standard
+Publication date: 2026-06-09+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – ZI,Verkehrspol.dir,Steinhäuslebühl(N) Rohbauarbeiten (einschl. Rückbau im Bestand, Grabarbeiten Leitungsgräben, Stahlbeton-Arbeiten Fundamente, Wände, Decken +Treppen, Abdichtung, Mauerwerksarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – ZI,Verkehrspol.dir,Steinhäuslebühl(N) Rohbauarbeiten (einschl. Rückbau im Bestand, Grabarbeiten Leitungsgräben, Stahlbeton-Arbeiten Fundamente, Wände, Decken +Treppen, Abdichtung, Mauerwerksarbeiten
+Procedure title [DEU]: ZI,Verkehrspol.dir,Steinhäuslebühl(N) Rohbauarbeiten (einschl. Rückbau im Bestand, Grabarbeiten Leitungsgräben, Stahlbeton-Arbeiten Fundamente, Wände, Decken +Treppen, Abdichtung, Mauerwerksarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Konstanz
+Winner [DEU]: Hans J. Theurer Hoch- und Tiefbau GmbH
+CPV: 45200000
+Place of performance (NUTS): DE135
+Procedure type: open
+Contract nature: works
+Total value: 532710.4 EUR
+Result value: 532710.4 EUR
+Estimated value: 646638.66 EUR
+Procedure identifier: 6169b54f-de85-42b5-9020-944b655be96e
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten (einschl. Rückbau im Bestand, Grabarbeiten Leitungsgräben, Stahlbeton-Arbeiten Fundamente, Wände, Decken +Treppen, Abdichtung, Mauerwerksarbeiten) -Verkehrspolizei Zimmern
+Lot title [DEU]: Rohbauarbeiten (einschl. Rückbau im Bestand, Grabarbeiten Leitungsgräben, Stahlbeton-Arbeiten Fundamente, Wände, Decken +Treppen, Abdichtung, Mauerwerksarbeiten) -Verkehrspolizei Zimmern
+
+Lot description [DEU]:
+ca. 130m³ Fels lösen, ca. 35m³ Fundament-Beton Streifen, ca. 6m³ Fundament-Beton Einzel, ca. 130m³ Stahlbeton-Bodenplatte, ca. 1.050m² DStahlbeton-Deckenplatten, ca. 170m³ Stahlbeton Wand, ca. 4 St. Stahlbeton-Treppenläufe, ca. 9 t Baustahl-Matten, ca. 70 t Stabstahl, ca. 200 m² 17,5er-Mauerwerk, ca. 20 m² 24er-Mauerwerk, ca. 160 m² 30er-Mauerwerk. Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

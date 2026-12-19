@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 641629-2026
+Notice type: pin-only
+Publication date: 2026-09-17+02:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – BLB NRW DU / JHQ Mönchengladbach / Neubau Unterbringungseinrichtung für Ausreisepflichtige (UfA) / Totalunternehmerleistung (020-25-00421) (Kopie)
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – BLB NRW DU / JHQ Mönchengladbach / Neubau Unterbringungseinrichtung für Ausreisepflichtige (UfA) / Totalunternehmerleistung (020-25-00421) (Kopie)
+Procedure title [DEU]: BLB NRW DU / JHQ Mönchengladbach / Neubau Unterbringungseinrichtung für Ausreisepflichtige (UfA) / Totalunternehmerleistung (020-25-00421) (Kopie)
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Duisburg
+CPV: 45200000, 71000000
+Place of performance (NUTS): DEA1B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Beschaffung ist die Vergabe eines Totalunternehmerauftrags im Verfahren eines vergüteten wettbewerblichen Dialogs. Der Auftrag umfasst die Planung und Ausführung sämtlicher zur Realisierung des Projekts erforderlichen Leistungen einschließlich Koordination aller Fachgewerke bis zur Übergabe. Der wettbewerbliche Dialog ist für die Dauer von ca. 1,5 Jahre geplant. Die Veröffentlichung des Vergabeverfahrens soll im September 2026 starten. Wenn Sie sich für das Projekt und das Verfahren interessieren oder sich weiter austauschen möchten, können Sie gerne Kontakt mit uns aufnehmen: [REDACTED]

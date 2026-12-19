@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 323705-2026
+Notice type: cn-standard
+Publication date: 2026-05-12+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Neubau Wohngebäude und Kinderhaus; Gewerk: Holzbau- mit Fassade, Fenster- und Verschattungsarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – Neubau Wohngebäude und Kinderhaus; Gewerk: Holzbau- mit Fassade, Fenster- und Verschattungsarbeiten
+Procedure title [DEU]: Neubau Wohngebäude und Kinderhaus; Gewerk: Holzbau- mit Fassade, Fenster- und Verschattungsarbeiten
+Buyer [DEU]: Wohnbau Pfullingen
+CPV: 45422000, 45443000, 45421130, 44115900
+Place of performance (NUTS): DE141
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-18+02:00
+Procedure identifier: 899d1218-bafd-4874-8644-1d86acd0641a
+Official language: DEU
+
+Procedure description [DEU]:
+Holzbau- mit Fassade, Fenster- und Verschattungsarbeiten
+Lot title [DEU]: Neubau Wohngebäude und Kinderhaus; Gewerk: Holzbau- mit Fassade, Fenster- und Verschattungsarbeiten
+
+Lot description [DEU]:
+Der Neubau in der Großen Heerstraße in Pfullingen umfasst 40 Wohnungen sowie eine dreigruppige Kindertageseinrichtung. Auf einem massiven Erdge- schoss in Stahlbeton entstehen vier unterschiedlich hohe Wohngebäude in Massiv-Holzbauweise. Die Architektur setzt auf einfache, effiziente Grundrisse, übereinanderliegende Modulbäder und eine klare konstruktive Struktur. Die hinterlüfteten Holzfassaden erhalten eine Lasur, welche zur innenhofzuge- wandten Seite eine stärkere Farbgebung erhält. Ein aufgeständerter Lauben- gang erschließt alle Wohnungen und bietet durch Öffnungen und Begrünung Erschließungsfläche und Aufenthaltsfläche zugleich. Die Kindertageseinrich- tung im Erdgeschoss verfügt über einen geschützten Außenbereich zum 3/8 Kanal. Das Projekt verbindet funktionale, nachhaltige Holzbauweise mit einer klaren architektonischen Haltung und einem starken Fokus auf gemeinschaftli- che Räume und natürliche Materialien. Ausgeschrieben werden hier die Holzbauarbeiten mit Fassade, Fenster- und Ver- schattungssystemen für den Neubau der Wohnbebauung mit Kindertages- einrichtung in der Großen Heerstraße 80 in Pfullingen. Das Bauvorhaben um- fasst ein fünfgeschossiges Gebäude mit einem massiven Erdgeschoss (Stahl- beton) und darüberliegenden Obergeschossen in Brettsperrholzbauweise. Leistungsbestandteile sind u. a. tragende Holzbaukonstruktionen, hinterlüftete Holz- und Faserzementfassaden, Holz-Alu-Fenster und Außentüren, Sonnen- schutzanlagen (Vertikalmarkisen) sowie zugehörige Neben - und Einbauarbei- ten. Die Ausführung erfolgt auf Grundlage der VOB/C, einschlägiger DIN - Nor- men sowie der HolzBauRL Baden - Württemberg. Hohe Anforderungen an Brandschutz, Nachhaltigkeit, Vorfertigungsgrad und Bauqualität sind Bestandteil der Ausschreibung.

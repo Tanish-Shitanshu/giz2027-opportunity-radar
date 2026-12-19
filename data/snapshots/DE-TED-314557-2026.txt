@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 314557-2026
+Notice type: can-standard
+Publication date: 2026-05-07+02:00
+Notice title [DEU]: Deutschland – Bau von Bürogebäuden – 65_Neues Rathaus Dresden_FL 3234 Innenputzarbeiten Nord - Sektoren S6, S4, S3, S7
+Notice title [ENG]: Germany – Office block construction work – 65_Neues Rathaus Dresden_FL 3234 Innenputzarbeiten Nord - Sektoren S6, S4, S3, S7
+Procedure title [DEU]: 65_Neues Rathaus Dresden_FL 3234 Innenputzarbeiten Nord - Sektoren S6, S4, S3, S7
+Buyer [DEU]: Landeshauptstadt Dresden, GB Stadtentwicklung, Bau, Verkehr und Liegenschaften, Amt f. Hochbau u. Immobilienverwaltung
+Winner [DEU]: Ararat GmbH
+CPV: 45213150
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 674071.1 EUR
+Result value: 674071.1 EUR
+Procedure identifier: ddf048b0-3140-40b2-b6d0-b76d84f559ab
+Official language: DEU
+
+Procedure description [DEU]:
+Fachlos 3234: Innenputzarbeiten Nord - Sektoren S6, S4, S3, S7
+Lot title [DEU]: 65_Neues Rathaus Dresden_FL 3234 Innenputzarbeiten Nord - Sektoren S6, S4, S3, S7
+
+Lot description [DEU]:
+Art und Umfang der Leistung : Innenputzarbeiten von Sockelgeschoss bis 3.Obergeschoss. Innenputz an Decken und Wänden. Decken aus Stahlbeton, Kappendecken, Tonnengewölbe und Kreuzgratgewölben. Ausbessern bestehender Putze, schließen von Schlitzen, Anarbeiten an Durchbrüche. Kalkzementputze, hydraulischer Kalkputz, Sanierputz. Besonderheiten : Die Baustelle befindet sich in der Innenstadt und ist von öffentlichen Verkehrsflächen umgeben. Während der Bauarbeiten wird das Rathaus im östlichen Teil weiter genutzt, es findet Verwaltungstätigkeit und Besucherverkehr statt. +++Folgende Unterlagen sind auf gesondertes Verlangen der Vergabestelle vorzulegen: - Urkalkulation Inhalt der Urkalkulation: Diese ist mindestens gemäß dem Inhalt nach Formblatt 223 - Aufgliederung der Einheitspreise von ALLEN Positionen zu erstellen, d. h.: LV-Position; Kurzbezeichnung; Menge; Mengeneinheit; Zeitansatz; Teilkosten einschl. Zusätze in Euro je Mengeneinheit (Löhne, Stoffe, Geräte, Sonstiges); angebotener Einheitspreis (Summe Löhne, Stoffe, Geräte, Sonstiges).+++ +++ Weitere Vertragsfristen siehe Vergabeunterlagen +++ +++Das ausgefüllte Entsorgungskonzept ist spätestens 14 Tage nach Zuschlagserteilung dem Auftraggeber vorzulegen.+++

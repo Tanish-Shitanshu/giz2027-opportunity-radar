@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 359268-2026
+Notice type: cn-standard
+Publication date: 2026-05-27+02:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – Baustelleneinrichtung 70-00371-3850-323 - PR1218938/PR1218949-3850-B
+Notice title [ENG]: Germany – Siteworks – Baustelleneinrichtung 70-00371-3850-323 - PR1218938/PR1218949-3850-B
+Procedure title [DEU]: Baustelleneinrichtung 70-00371-3850-323 - PR1218938/PR1218949-3850-B
+Buyer [DEU]: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau
+CPV: 45113000, 45200000
+Place of performance (NUTS): DE223
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: 21a2579e-5874-4343-bb53-c3f0f4f787e3
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung
+Lot title [DEU]: Baustelleneinrichtung 70-00371-3850-323
+
+Lot description [DEU]:
+* Termine zur Durchführung der Hauptleistung auf der Baustelle: Ausführungsbeginn 12 WT nach Zugang der Aufforderung durch den AG (Werktage gem. gesetzl. Regelungen) §5 Abs. 2 VOB/B - Aufforderung voraussichtlich bis zum 28.08.2026. Leistungszeitraum Baustelle: 600 Werktage * Beschreibung der Beschaffung: Baustelleneinrichtung für Hochbau: Gebäudeabmessung: L/B ca. 40,0 x 16,0 m / Höhe ca. 13,50 m Geschosse: EG- 3.OG ; Massivbau aus Stahlbeton 1. Baustrom einrichten und vorhalten: - Baustromanschlussschrank 1 St. und Gruppenverteiler 1 St. - Baustrom Verteilerschrank 7 St. - Kabelbrücken 2 St. - Kabel, Leitungen, Leerrohre ca.1000m - Leuchten ca. 26 St. - Rettungswegzeichen ca. 18 St. 2. Bauwasseranschluss herstellen und vorhalten: 3. Sanitäranlagen einrichten und vorhalten: - 1 St. WC-Container - 2 St. Toilettenkabinen 4. Besprechungscontainer - 2 St. Container für Bauleitung - 1 St Doppelcontainer für Besprechungen 5. Bauschild: 1 St, B/H ca. 3,00/5,00 m 6. Bauzaun: 420m Bitte beachten sie auch die weiteren Veröffentlichungen für das Projekt: - 502 Erd- und Tiefbauarbeiten PR1216735/PR1218927-3850-B - 302 Baumeisterarbeiten PR1199271/PR1199288-3850-B

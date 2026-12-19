@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 342221-2026
+Notice type: cn-standard
+Publication date: 2026-05-19+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Universität Stuttgart, HLRS, III. Ausbaustufe Fassadenbauarbeiten Streckmetall
+Notice title [ENG]: Germany – Building construction work – Universität Stuttgart, HLRS, III. Ausbaustufe Fassadenbauarbeiten Streckmetall
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Fassadenbauarbeiten Streckmetall
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45210000, 45443000, 45262670
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 1552271.8 EUR
+Estimated value: 1552271.8 EUR
+Tender deadline: 2026-06-17+02:00
+Procedure identifier: 4e073131-6b69-430d-9ecb-48b0092d155b
+Official language: DEU
+
+Procedure description [DEU]:
+Fassadenbauarbeiten Streckmetall
+Lot title [DEU]: Fassadenbauarbeiten Streckmetall
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für die Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Gegenstand dieser Ausschreibung ist die Lieferung und Montage einer vorgehängten hinterlüfteten Fassade (VHF) aus zylindrisch konkav gebogenen Streckmetallblechen sowie einer Glattblechfassade im Eingangsbereich des Erdgeschosses. Die Streckmetallflächen befinden sich in den Ansichten Süd, West und Nord in den Geschossen OG1 und OG2. Der Auftragnehmer hat die Werkstatt- und Montageplanung sowie alle zur Ausführung erforderlichen Detailplanungen zu erbringen. Geometrie Streckmetallblech: - Vertikale Fuge zwischen den Elementen: 20 mm - Horizontales Achsmaß: 1200 mm - Elementbreite: 1180 mm - Biegeradius: 1850 mm Höhen: - Unterschiedliche Höhen gemäß den jeweiligen Positionen Materialität: - Aluminium EN AW-5005A Farbgebung / Oberfläche: - Die Streckmetalle sind eloxiert auszuführen. Der gewünschte Farbton ist ein kupferfarbener Eloxalton. Mengen: Streckmetallfassade mit Unterkonstruktion 1500 m2 Glattblechfassade mit Unterkonstruktion 260 m2 Dämmung aus nicht brennbarer Mineralwolle 100mm 60 m2 Fassaden-Spannbahn 60 m2

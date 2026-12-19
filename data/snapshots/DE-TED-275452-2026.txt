@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 275452-2026
+Notice type: can-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Einbau von Türen – Hallbergmoos "Neubau Feuerwehr Goldach'' - Innentüren
+Notice title [ENG]: Germany – Installation of doors – Hallbergmoos "Neubau Feuerwehr Goldach'' - Innentüren
+Procedure title [DEU]: Hallbergmoos "Neubau Feuerwehr Goldach'' - Innentüren
+Buyer [DEU]: BayernGrund Grundstücksbeschaffungs- und -erschließungs-GmbH
+Winner [DEU]: Ohning Innenausbau GmbH
+CPV: 45421131
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 67c541e5-bc83-406b-8d75-a4bfffa746d5
+Official language: DEU
+
+Procedure description [DEU]:
+Innentüren für den Neubau eines Feuerwehrgerätehauses mit Waschhalle und Schlauchturm in Hallbergmoos
+Lot title [DEU]: Hallbergmoos "Neubau Feuerwehr Goldach'' - Innentüren
+
+Lot description [DEU]:
+BAUMASSNAHME: Neubau eines Feuerwehrgerätehauses mit Waschhalle und Übungsturm LAGE DER BAUSTELLE: Gemeinde: Hallbergmoos Gemarkung: 85399 Goldach Flurstück Nr. 2024/2 Hauptstraße ANGABEN ZUR BAUSTELLE Grundstücksfläche ca. 10.000 m² Grundfläche Gebäude ca. 3.100 m² Grundfläche Außenanlagen: ca. 4.000 m² Brutto-Rauminhalt: ca. 19.100.00 m³ OKFB 0.00 = 462.60 ü.NN GOK i.M. = 461.95 ü.NN BAUWEISE: Flächengründung, Streifen- und Einzelfundamente Massivbau Stahlbeton und Mauerwerk Tragwerk als Holzkonstruktion aus Bindern und Pfetten Dachaufbau Schalung, Dämmung, Abdichtung und Begrünung Fassade in Teilbereichen Metall-Kassetten ________________________________________________________________________________ BAUSEITIGE VORLEISTUNGEN: Voraushub und Bodenaustausch, Rohbau, Zimmerer, Dachabdichtung, Fassade, Fenster und Fenstertüren, Tore LEISTUNGEN Innentüren Holz und Stahl: - Stahlumfassungszargen ca. 40 Stück - Türblätter Holz ca. 40 Stück - Brandschutztüren Holz ca. 10 Stück - Stahltüren ca. 5 Stück AUSFÜHRUNGSFRISTEN: Mit der Ausführung ist zu beginnen: Stahlzargen für Mauerwerk ab KW 46/25 Stahlzargen für Trockenbau ab KW 10/26 Innentürblätter KW 23/26 Fertigstellung KW 25/26

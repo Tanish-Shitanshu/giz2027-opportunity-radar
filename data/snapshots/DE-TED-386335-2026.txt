@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 386335-2026
+Notice type: can-standard
+Publication date: 2026-06-05+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Energetische Ertüchtigung und Sanierung Oberschule Friedrich Rückert
+Notice title [ENG]: Germany – Electrical fitting work – Energetische Ertüchtigung und Sanierung Oberschule Friedrich Rückert
+Procedure title [DEU]: Energetische Ertüchtigung und Sanierung Oberschule Friedrich Rückert
+Buyer [DEU]: Stadt Plauen, Vergabestelle
+Winner [DEU]: Elektrotechnik Plauen GmbH
+CPV: 45311200
+Place of performance (NUTS): DED44
+Procedure type: open
+Contract nature: works
+Total value: 567451.95 EUR
+Result value: 567451.95 EUR
+Procedure identifier: 14142382-4f15-44cf-a374-358d76bead1a
+Official language: DEU
+
+Procedure description [DEU]:
+Los 40 - Elektroinstallation mit Sicherheitstechnik
+Lot title [DEU]: Energetische Ertüchtigung und Sanierung Oberschule Friedrich Rückert
+
+Lot description [DEU]:
+Elektroanlagen mit Sicherheitstechnik Starkstromanlagen: • 1 NSHV mit Wandlermess- und Zählerschrank und Abgangsschrank mit Netzumschalter • 5 Unterverteilerschränke • ca.26.000 m Installationsleitungen • ca. 3.000 m Verlegesysteme in verschiedenen Ausführungen 800 Installationsgeräte • Innenbeleuchtung in verschiedenen Ausführungen, 185 Einzelleuchten (Anbau- und Pendelleuchten) und ca. 880m abgependelter Lichtkanal • 1 Notlichtanlage mit 1 Zentralbatteriesystemen 8 Unterstationen mit ca. 107 LED-Rettungszeichen und Sicherheitsleuchten (teilweise dynamisch) • ca.300 Durchbrüche und Bohrungen in Mauerwerk und Stahlbeton • Brandschottungen in verschiedenen Größen innerer Blitzschutz/ Potentialausgleich • Sonnenschutzanlage für 119 Fenster (Anschluss und Steuerung) • 1 Datennetz mit 1 Netzwerkschrank und ca. 5100m Datenleitung Cat 7 Schwachstromanlagen: • 1 ELA mit ca. 60 Lautsprecher • Brandmeldeanlage mit ca. 119 Meldern und 59 Signalgebern, FW-Säule

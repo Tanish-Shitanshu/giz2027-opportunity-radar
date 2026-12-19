@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 225861-2026
+Notice type: can-standard
+Publication date: 2026-04-01+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Isestraße 144-146 - Keramikarbeiten Fassade
+Notice title [ENG]: Germany – Facade work – Isestraße 144-146 - Keramikarbeiten Fassade
+Procedure title [DEU]: Isestraße 144-146 - Keramikarbeiten Fassade
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: Dach Schneider Weimar GmbH
+CPV: 45443000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 472582 EUR
+Result value: 472582 EUR
+Estimated value: 9750000 EUR
+Procedure identifier: 05bf9be5-297c-4a54-bc65-3211053afc44
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Die Freie und Hansestadt Hamburg, vertreten durch Schulbau Hamburg I SBH beabsichtigt, aufgefordert durch die Behörde für Schule und Berufsbildung, am Standort Isestraße 144-146 in 20149 Hamburg Eimsbüttel zwei Bestandsgebäude zur Neugründung einer Grundschule zu sanieren. Das Grundstück beherbergt derzeit das Landesinstitut für Lehrerbildung und Schulentwicklung (LI) und soll nach Baufertigstellung des 1.BA 2025 bereits teilweise, ab Beendigung des 2.BA 2027 vollständig, der zukünftigen 2,5 zügigen Grundschule Isestraße Raum bieten. Montieren einer hinterlüfteten Fassade als Keramikfassade inkl. Wärmedämmung und Unterkonstruktion. --------------- Hier: Keramikarbeiten Fassade --------------- Keramikfassade inkl. Unterkonstruktion, befestigt an Stahlbeton oder Mauerwerk, 800 m2 Wärmedämmung für hinterlüftete Fassade, Mineralwolle, ca. 800 m2 Sockeldämmung/ Perimeterdämmung ca. 200 m2
+Lot title [DEU]: Isestraße 144-146 - Keramikarbeiten Fassade
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Die Freie und Hansestadt Hamburg, vertreten durch Schulbau Hamburg I SBH beabsichtigt, aufgefordert durch die Behörde für Schule und Berufsbildung, am Standort Isestraße 144-146 in 20149 Hamburg Eimsbüttel zwei Bestandsgebäude zur Neugründung einer Grundschule zu sanieren. Das Grundstück beherbergt derzeit das Landesinstitut für Lehrerbildung und Schulentwicklung (LI) und soll nach Baufertigstellung des 1.BA 2025 bereits teilweise, ab Beendigung des 2.BA 2027 vollständig, der zukünftigen 2,5 zügigen Grundschule Isestraße Raum bieten. Montieren einer hinterlüfteten Fassade als Keramikfassade inkl. Wärmedämmung und Unterkonstruktion. --------------- Hier: Keramikarbeiten Fassade --------------- Keramikfassade inkl. Unterkonstruktion, befestigt an Stahlbeton oder Mauerwerk, 800 m2 Wärmedämmung für hinterlüftete Fassade, Mineralwolle, ca. 800 m2 Sockeldämmung/ Perimeterdämmung ca. 200 m2

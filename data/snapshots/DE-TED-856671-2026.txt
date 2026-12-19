@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 856671-2026
+Notice type: can-standard
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Bodenverlege- und Bodenbelagsarbeiten – 353_Bodenbelagsarbeiten
+Notice title [ENG]: Germany – Floor laying and covering work – 353_Bodenbelagsarbeiten
+Procedure title [DEU]: 353_Bodenbelagsarbeiten
+Buyer [DEU]: ZfP Südwürttemberg Bad Schussenried
+CPV: 45432100
+Place of performance (NUTS): DE146
+Procedure type: open
+Contract nature: works
+Procedure identifier: 5b1b3f55-c4c5-44c9-81cb-e46e2242152a
+Official language: DEU
+
+Procedure description [DEU]:
+Das Malvine Weiss Haus befindet sich auf dem Gelände der ZfP Süd-Württemberg in Bad Schussenried. Das Bestandsgebäude wurde in den 1970er Jahren errichtet und wurde seither mehrfach im Inneren saniert und umgebaut. Alle Ebenen werden als Pflegestationen für psychisch kranke Patienten genutzt, dies wird auch in Zukunft so sein. Es handelt sich um einen Massivbau aus Stahlbeton und Mauerwerk. Die Geschossdecken sind zur Hälfte als Stahlbetonflachdecke und zur anderen Hälfte als Stahlbeton-Rippendecke ausgeführt. Das Mauerwerk besteht größtenteils aus Bimsstein. Das Gebäude wird über alle Geschosse von Bauteilfugen in den Deckenplatten unterteilt. Die viereckige Gebäudestruktur ist kompakt und klar gegliedert. Die Geschosse gruppieren sich um einen mittig liegenden Innenhof. Großzügige Fensterflächen bringen ausreichend Licht in die Geschosse. Die Patientenzimmer orientieren sich auf der Ost- und auf der Südseite, Die Behandlungs- und Nebenräume liegen auf der Nordseite und die Aufenthaltsräume mit Patientenküche befinden sich auf der Westseite. Es gibt ein Haupttreppenhaus mit Aufzug auf der Westseite und ein zweites Fluchttreppenhaus diagonal gegenüber auf der Ostseite.
+Lot title [DEU]: 353_Bodenbelagsarbeiten
+
+Lot description [DEU]:
+Kautschuk-Bodenlag ca. 3.000m2 Textiler Bodenbelag ca. 60m2 Beschichtung Epoxidharz ca. 500m2 Sockelleisten + Zubehör BGF: 5.380m2 Ausführungszeitraum ab Mitte Februar 2025, ggf. sollten 1-2 Räume im UG Anfang Dezember 2024 ausgeführt werden.

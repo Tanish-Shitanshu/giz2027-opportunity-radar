@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 37033-2026
+Notice type: cn-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Elisabeth-Selbert-Schule, Babenhausen -Neubau Grundschule-
+Notice title [ENG]: Germany – Structural shell work – Elisabeth-Selbert-Schule, Babenhausen -Neubau Grundschule-
+Procedure title [DEU]: Elisabeth-Selbert-Schule, Babenhausen -Neubau Grundschule-
+Buyer [DEU]: Da-Di-Werk, Eigenbetrieb für Gebäudemanagement des Landkreises Darmstadt-Dieburg
+CPV: 45223220
+Place of performance (NUTS): DE716
+Procedure type: open
+Contract nature: works
+Total value: 3430383.19 EUR
+Estimated value: 3430383.19 EUR
+Tender deadline: 2026-02-16+01:00
+Procedure identifier: 78d9ccd8-a5a3-42c4-bafa-09a181b957fb
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten Der Arbeitsumfang der Rohbauarbeiten umfasst das Errichten des Tragwerks eines Neubaus einer Grundschule, einschließlich Gründung, tragende Wände, Decken und Dachkonstruktion in Form eines Flachdachs, sowie den Teilabbruch eines bestehenden Gebäudes und den Wiederaufbau, inkl. neuer Gründung, tragender Wände und Decken. Abbrucharbeiten: • rd. 870 m3 tragende Bauteile (Mauerwerk + Stahlbetonbauteile) • rd. 2.250 m2 Dacheindeckung Sandwichpanelle • rd. 50 m2 Ertüchtigung tragende Struktur mit Mauerwerk • rd. 30 m3 Ertüchtigung tragende Struktur mit Stahlbetonbauteilen Rohbau Bestand: Abmessungen Gebäude: ca. 86,00 x 24,00 x 9,60 m • rd. 780 m2 Mauerwerk, 42,5 cm • rd. 85 m2 Mauerwerk, 11,5 cm • rd. 5 m2 Mauerwerk, 17,5 cm • rd. 440 m2 Mauerwerk, 24 cm • rd. 65 m2 Mauerwerk, 30 cm • rd. 960 m3 Stahlbeton (Bodenplatte, Wände, Stützen, Decken, Aufzugskern) • rd. 1 St Einläufige Fertigteiltreppe mit Zwischenpodest, inkl. Sitzstufen (b = 5,15 m) • rd. 2 St Halbgewendelte Fertigteiltreppen mit Zwischenpodest Rohbau Neubau: Abmessungen Gebäude: ca. 85,50 x 22,50 x 9,50 m • rd. 1.650 m2 Mauerwerk, 24 cm • rd. 2.000 m3 Stahlbeton (Bodenplatte, Wände, Stützen, Decken, Flachdach, Aufzugskern) • rd. 2 St Einläufige Fertigteiltreppen mit Zwischenpodest • rd. 1 St Halbgewendelte Fertigteiltreppe mit Zwischenpodest Rohbau Zwischenbau: Abmessungen Gebäude: ca. 10,20 x 18,30 x 4,00 m • rd. 30 m3 Stahlbeton (Fundamente, Bodenplatte, Wände Windfang)
+Lot title [DEU]: Elisabeth-Selbert-Schule, Babenhausen -Neubau Grundschule-
+
+Lot description [DEU]:
+Rohbauarbeiten Der Arbeitsumfang der Rohbauarbeiten umfasst das Errichten des Tragwerks eines Neubaus einer Grundschule, einschließlich Gründung, tragende Wände, Decken und Dachkonstruktion in Form eines Flachdachs, sowie den Teilabbruch eines bestehenden Gebäudes und den Wiederaufbau, inkl. neuer Gründung, tragender Wände und Decken. Abbrucharbeiten: • rd. 870 m3 tragende Bauteile (Mauerwerk + Stahlbetonbauteile) • rd. 2.250 m2 Dacheindeckung Sandwichpanelle • rd. 50 m2 Ertüchtigung tragende Struktur mit Mauerwerk • rd. 30 m3 Ertüchtigung tragende Struktur mit Stahlbetonbauteilen Rohbau Bestand: Abmessungen Gebäude: ca. 86,00 x 24,00 x 9,60 m • rd. 780 m2 Mauerwerk, 42,5 cm • rd. 85 m2 Mauerwerk, 11,5 cm • rd. 5 m2 Mauerwerk, 17,5 cm • rd. 440 m2 Mauerwerk, 24 cm • rd. 65 m2 Mauerwerk, 30 cm • rd. 960 m3 Stahlbeton (Bodenplatte, Wände, Stützen, Decken, Aufzugskern) • rd. 1 St Einläufige Fertigteiltreppe mit Zwischenpodest, inkl. Sitzstufen (b = 5,15 m) • rd. 2 St Halbgewendelte Fertigteiltreppen mit Zwischenpodest Rohbau Neubau: Abmessungen Gebäude: ca. 85,50 x 22,50 x 9,50 m • rd. 1.650 m2 Mauerwerk, 24 cm • rd. 2.000 m3 Stahlbeton (Bodenplatte, Wände, Stützen, Decken, Flachdach, Aufzugskern) • rd. 2 St Einläufige Fertigteiltreppen mit Zwischenpodest • rd. 1 St Halbgewendelte Fertigteiltreppe mit Zwischenpodest Rohbau Zwischenbau: Abmessungen Gebäude: ca. 10,20 x 18,30 x 4,00 m • rd. 30 m3 Stahlbeton (Fundamente, Bodenplatte, Wände Windfang)

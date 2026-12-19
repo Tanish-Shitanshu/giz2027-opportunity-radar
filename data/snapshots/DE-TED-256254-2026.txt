@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 256254-2026
+Notice type: cn-standard
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Barrierefreier Ausbau Bahnhof Kaufering - Bauhauptleistungen
+Notice title [ENG]: Germany – Railway construction works – Barrierefreier Ausbau Bahnhof Kaufering - Bauhauptleistungen
+Procedure title [DEU]: Barrierefreier Ausbau Bahnhof Kaufering - Bauhauptleistungen
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+CPV: 45234100
+Place of performance (NUTS): DE21E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-02+02:00
+Procedure identifier: 2ffb7b01-6db0-423c-8ebb-22704b4302cd
+Official language: DEU
+
+Procedure description [DEU]:
+Barrierefreier Ausbau Bahnhof Kaufering Erneuerung der Verkehrsstation am Bahnhof Kaufering unter Weiterführung des Eisenbahnbetriebs während der Bauzeit: Erneuerung von 3 Bahnsteigen mit Rückbau von ca. 1.150 m Betonbahnsteigkante, Rückbau von ca. 4.300 m² Bahnsteigbelag, ca. 5.400 m³ Bodenaushub, Neubau von 4.000 m² konventionelle Bahnsteige, 5 Treppenanlagen aus 342 m³ Stahlbeton. Neuerstellung des Wegeleitsystems sowie des taktilen Leitsystems. Erneuerung der Bahnsteigausstattung. Instandsetzung der Personenunterführung mit 4,50 m lichter Breite sowie ca. 35 m Länge als WIB-Bauwerk mit Teilrückbau zum Anschluss neuer Zugangsbauwerke aus Stahlbeton. Herstellung erfolgt in verbauter Baugrube. Austausch von 110 m³ Stahlbeton der Widerlagerwände, 500 m² Abdichtung, 160 m² Betonwerkstein-Bodenbelag. Erneuerung von 3 Bahnsteigdächern mit Rückbau von 1.400 m² Dachfläche aus Metall-Wellplatten sowie dem zugehörenden Stahltragwerk und Neubau von 1.180 m² Bahnsteigdächern als Stahlkonstruktion. Herstellung der Soll-Gleislage von 2.500 m Bahnhofsgleisen, Lageänderung von ca. 1500 m Bahnhofsgleis mit Aufhöhung der Bettung (PSS). Erneuerung der Bahnsteigbeleuchtung einschließlich den Verteilanlagen, Zählerverteilungen, Erneuerung der Verteilungen und Anschluss an die Trafostation.
+Lot title [DEU]: Barrierefreier Ausbau Bahnhof Kaufering - Bauhauptleistungen
+
+Lot description [DEU]:
+Barrierefreier Ausbau Bahnhof Kaufering Erneuerung der Verkehrsstation am Bahnhof Kaufering unter Weiterführung des Eisenbahnbetriebs während der Bauzeit: Erneuerung von 3 Bahnsteigen mit Rückbau von ca. 1.150 m Betonbahnsteigkante, Rückbau von ca. 4.300 m² Bahnsteigbelag, ca. 5.400 m³ Bodenaushub, Neubau von 4.000 m² konventionelle Bahnsteige, 5 Treppenanlagen aus 342 m³ Stahlbeton. Neuerstellung des Wegeleitsystems sowie des taktilen Leitsystems. Erneuerung der Bahnsteigausstattung. Instandsetzung der Personenunterführung mit 4,50 m lichter Breite sowie ca. 35 m Länge als WIB-Bauwerk mit Teilrückbau zum Anschluss neuer Zugangsbauwerke aus Stahlbeton. Herstellung erfolgt in verbauter Baugrube. Austausch von 110 m³ Stahlbeton der Widerlagerwände, 500 m² Abdichtung, 160 m² Betonwerkstein-Bodenbelag. Erneuerung von 3 Bahnsteigdächern mit Rückbau von 1.400 m² Dachfläche aus Metall-Wellplatten sowie dem zugehörenden Stahltragwerk und Neubau von 1.180 m² Bahnsteigdächern als Stahlkonstruktion. Herstellung der Soll-Gleislage von 2.500 m Bahnhofsgleisen, Lageänderung von ca. 1500 m Bahnhofsgleis mit Aufhöhung der Bettung (PSS). Erneuerung der Bahnsteigbeleuchtung einschließlich den Verteilanlagen, Zählerverteilungen, Erneuerung der Verteilungen und Anschluss an die Trafostation.

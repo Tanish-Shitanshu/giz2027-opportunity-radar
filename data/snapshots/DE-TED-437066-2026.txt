@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 437066-2026
+Notice type: cn-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Baumeisterarbeiten DIN 18300, 18330, 18331, 18195, 18334, 1986-100, 61386
+Notice title [ENG]: Germany – Concrete work – Baumeisterarbeiten DIN 18300, 18330, 18331, 18195, 18334, 1986-100, 61386
+Procedure title [DEU]: Baumeisterarbeiten DIN 18300, 18330, 18331, 18195, 18334, 1986-100, 61386
+Buyer [DEU]: Stadt Rosenheim
+CPV: 45262300, 45111100, 45422000
+Place of performance (NUTS): DE213
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-05+02:00
+Procedure identifier: cced8957-2af5-45df-bb27-6c611cfff14b
+Official language: DEU
+
+Procedure description [DEU]:
+- Erdarbeiten ca. 2.500 m³ - Frischbetonverbundsystem ca. 1.000m² - Stahlbetonarbeiten: StB.-Wände ca. 1.700 ² StB.-Doppelwände ca. 500 m² StB.-Decke ca. 900 m² StB.-Treppenhaus und Treppenläufe aus StB. - Werkplanung Holzbaudetails - 14 St. Holzbinder mit beidseitiger Auflagerausbildung und Streichbalken Länge bis ca. 19m - Einlegepfetten und Wartungsbelag ca. 400 m² - BSP Deckenelemente ca. 500 m² - Grundleitungen mit Erdaushub 250 m - Einlegearbeiten Leerrohre Elektro 1.200 m
+Lot title [DEU]: Baumeisterarbeiten DIN 18300, 18330, 18331, 18195, 18334, 1986-100, 61386
+
+Lot description [DEU]:
+- Erdarbeiten ca. 2.500 m³ - Frischbetonverbundsystem ca. 1.000m² - Stahlbetonarbeiten: StB.-Wände ca. 1.700 ² StB.-Doppelwände ca. 500 m² StB.-Decke ca. 900 m² StB.-Treppenhaus und Treppenläufe aus StB. - Werkplanung Holzbaudetails - 14 St. Holzbinder mit beidseitiger Auflagerausbildung und Streichbalken Länge bis ca. 19m - Einlegepfetten und Wartungsbelag ca. 400 m² - BSP Deckenelemente ca. 500 m² - Grundleitungen mit Erdaushub 250 m - Einlegearbeiten Leerrohre Elektro 1.200 m

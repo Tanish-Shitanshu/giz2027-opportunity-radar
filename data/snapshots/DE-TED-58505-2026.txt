@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 58505-2026
+Notice type: can-standard
+Publication date: 2026-01-27+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Universität Stuttgart, HLRS, III. Ausbaustufe Tief- und Rohbauarbeiten Versorgungskanal Ost
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Universität Stuttgart, HLRS, III. Ausbaustufe Tief- und Rohbauarbeiten Versorgungskanal Ost
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Tief- und Rohbauarbeiten Versorgungskanal Ost
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+Winner [DEU]: Adolf List Bauunternehmung GmbH
+CPV: 45200000, 45223220, 45247110
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 1988805.88 EUR
+Result value: 1988805.88 EUR
+Estimated value: 2790000 EUR
+Procedure identifier: 4076653d-901c-4192-82eb-d1787ee4c7b5
+Official language: DEU
+
+Procedure description [DEU]:
+Tief- und Rohbauarbeiten Versorgungskanal Ost
+Lot title [DEU]: Tief- und Rohbauarbeiten Versorgungskanal Ost
+
+Lot description [DEU]:
+Beschreibung: Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch das Universitätsbauamt Stuttgart und Hohenheim, die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Für die Versorgung des neuen Rechenzentrums mit Strom und zur Nutzung der Abwärme ist der Bau eines unterirdischen, begehbaren Versorgungskanals (lichte Breite 2,75 m, lichte Höhe 3,15 m) in mehreren Abschnitten vorgesehen. Der hier ausgeschriebene Abschnitt 2 "Ost" umfasst eine Länge von 230 m. Die erforderliche Baugrube wird teilweise geböscht und teilweise mittels Trägerbohlverbau hergestellt. Die Leistungen des AN umfassen Erdarbeiten, Spezialtiefbauarbeiten, Stahlbetonarbeiten und Abdichtungsarbeiten. Massen: Oberbodenabtrag ca. 2.800 m² Baustellenverkehrsflächen herstellen ca. 2.400 m² Baugrubenaushub ca. 11.800 m³ Bodenaufbereitung und Wiedereinbau ca. 6.500 m³ Lieferung und Einbau Fremdmaterial ca. 1.700 m³ Entsorgung Boden ca. 5.300 m³ Trägerbohlwand ca. 700 m² (Bohrtiefe max. ca. 8 m, Bohrlänge ca. 430 m, Durchmesser 620mm, Stahlträger, Ausfachung aus Holzbohlen, Dicke 12 cm) Stahlbetonarbeiten ca. 1000 m³ Ortbeton (R-Beton), ca. 180 to Baustahl Frischbetonverbundsystem ca. 2.700 m² Ring- und Fundamenterder ca. 1.500 m Sicherheitsdrainage mit Filterkies ca. 230 m

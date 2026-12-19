@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 773749-2026
+Notice type: cn-standard
+Publication date: 2026-11-06+01:00
+Notice title [DEU]: Deutschland – Ingenieur- und Hochbauarbeiten – Erweiterung bzw. Sanierung der Kläranlage in Cham, Bautechnische Arbeiten BA 2.2
+Notice title [ENG]: Germany – Engineering works and construction works – Erweiterung bzw. Sanierung der Kläranlage in Cham, Bautechnische Arbeiten BA 2.2
+Procedure title [DEU]: Erweiterung bzw. Sanierung der Kläranlage in Cham, Bautechnische Arbeiten BA 2.2
+Buyer [DEU]: Stadt Cham, Marktplatz 2, 93413 Cham
+CPV: 45220000
+Place of performance (NUTS): DE235
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-10+01:00
+Procedure identifier: 418a91c6-d9d4-48bf-be72-754bde920aad
+Official language: DEU
+
+Procedure description [DEU]:
+Bautechnische Arbeiten BA 2.2 Leistungsumfang: Rückbau / Abbruch Asphalt 490 m² Stahlbeton Kleinteilig 10 m³ Rohre, Leitungen ausbauen 10 m Fenster, Türen und Tore ca. 35 Stk Dach ca. 170m² Erdarbeiten ca. 250 m³ Kanäle / Leitungen / Schächte Freispiegelkanal PP DN 160 ca. 4 m Druckleitung PE 100 SDR17 Da 125 ca. 55 m Trinkwasser PE100 SDR17 Da 32 ca. 35 m Stahlbetonschacht 1 Stk. Betonerhaltungsmaßnahmen Sanierung Mauerwerk Betonsanierung / Auflagerausbildung Sanierung Estrich ca. 25m² Fenster 5 Stk Türen 17 Stk Tore 2 Stk Dach- und Spenglerarbeiten 170m² Malerarbeiten und Putzarbeiten Außen und innen ca. 2.150 m² Fliesenarbeiten in Kleinbereichen ca. 15 m² Asphaltarbeiten ca. 500 m² Pflasterarbeiten ca. 50 m² Randeinfassungen ca. 120 m Grundwasserhaltung / Umpumpen Schmutzwasser
+Lot title [DEU]: Erweiterung bzw. Sanierung der Kläranlage in Cham, Bautechnische Arbeiten BA 2.2
+
+Lot description [DEU]:
+Bautechnische Arbeiten BA 2.2 Leistungsumfang: Rückbau / Abbruch Asphalt 490 m² Stahlbeton Kleinteilig 10 m³ Rohre, Leitungen ausbauen 10 m Fenster, Türen und Tore ca. 35 Stk Dach ca. 170m² Erdarbeiten ca. 250 m³ Kanäle / Leitungen / Schächte Freispiegelkanal PP DN 160 ca. 4 m Druckleitung PE 100 SDR17 Da 125 ca. 55 m Trinkwasser PE100 SDR17 Da 32 ca. 35 m Stahlbetonschacht 1 Stk. Betonerhaltungsmaßnahmen Sanierung Mauerwerk Betonsanierung / Auflagerausbildung Sanierung Estrich ca. 25m² Fenster 5 Stk Türen 17 Stk Tore 2 Stk Dach- und Spenglerarbeiten 170m² Malerarbeiten und Putzarbeiten Außen und innen ca. 2.150 m² Fliesenarbeiten in Kleinbereichen ca. 15 m² Asphaltarbeiten ca. 500 m² Pflasterarbeiten ca. 50 m² Randeinfassungen ca. 120 m Grundwasserhaltung / Umpumpen Schmutzwasser

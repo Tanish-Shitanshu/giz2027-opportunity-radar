@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00452065
+Notice type: Contract Award
+Notice date: 18-Jun-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - JALPAIGURI-446424-CW-RFB
+Bid description: All inone bid forDigging,InstallationandMaintenance of 8 Nos. Solar power Operated 1500 mm internal dia. Pump Dug Well including supply of all materials in different pinpoints at Mouza-Angrabhasa in thedistrict ofJalpaiguri underDPMU, Jalpaiguri, WBADMIP
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - JALPAIGURI-446424-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Digging, Installation and Maintenance of 8nos Solar power Operated 1500 mm internal dia. Pump Dug Well including supply of all materials at Mouza-Angrabhasa, Block-Nagrakata in differentpoints Ph-II
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/02/06
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+DUTTA ENTERPRISE (397003)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 4243968.00
+Signed Contract price
+INR 4243968.00
+[REDACTED]

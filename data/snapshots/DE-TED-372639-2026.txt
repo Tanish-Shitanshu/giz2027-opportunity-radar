@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 372639-2026
+Notice type: cn-standard
+Publication date: 2026-06-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulgebäude – Ersatzneubau der Grund- und Mittelschule Berching
+Notice title [ENG]: Germany – Construction work for school buildings – Ersatzneubau der Grund- und Mittelschule Berching
+Procedure title [DEU]: Ersatzneubau der Grund- und Mittelschule Berching
+Buyer [DEU]: Stadt Berching
+CPV: 45214200
+Place of performance (NUTS): DE236
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-29+02:00
+Procedure identifier: aa3f9843-1857-424d-aaf7-b2bf56433d15
+Official language: DEU
+
+Procedure description [DEU]:
+Gewerk Rohbau:Erdarbeiten (Aushub, Rohrgräben) ca. 400 m³Betonarbeiten ca. 1.500 m³Bewehrung ca. 195 tSchalung ca. 3.400 m²Schalung SB3 ca. 500 m²Grundleitungen ca. 350 mSchächte ca. 18 Stck.Leerrohre Elektro ca. 600 mDämmung ca. 2000 m²Mauerkwerk ca. 280 m²Wandanstrich/Schlämme ca. 1.200 m²Hypridabdichtung ca. 1.400 m²Erdung ca. 1.300 m
+Lot title [DEU]: Ersatzneubau der Grund- und Mittelschule Berching
+
+Lot description [DEU]:
+Gewerk Rohbau:Erdarbeiten (Aushub, Rohrgräben) ca. 400 m³Betonarbeiten ca. 1.500 m³Bewehrung ca. 195 tSchalung ca. 3.400 m²Schalung SB3 ca. 500 m²Grundleitungen ca. 350 mSchächte ca. 18 Stck.Leerrohre Elektro ca. 600 mDämmung ca. 2000 m²Mauerkwerk ca. 280 m²Wandanstrich/Schlämme ca. 1.200 m²Hypridabdichtung ca. 1.400 m²Erdung ca. 1.300 m

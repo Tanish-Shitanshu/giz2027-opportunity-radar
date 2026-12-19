@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862765-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – B 70 Ersatzbauwerk LIN 3
+Notice title [ENG]: Germany – Road bridge construction work – B 70 Ersatzbauwerk LIN 3
+Procedure title [DEU]: B 70 Ersatzbauwerk LIN 3
+Buyer [DEU]: Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäftsbereich Lingen
+CPV: 45221111
+Place of performance (NUTS): DE949
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-03+01:00
+Procedure identifier: 3398156c-1864-49fb-8e92-e341c034a6ba
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzbauwerke Stahlverbundbauwerk Lin 3 im Zusammenhang der B 70 über den Dortmund-Ems-Kanal
+Lot title [DEU]: B 70 Ersatzbauwerk LIN 3
+
+Lot description [DEU]:
+5) Beschreibung: B 70 - Ersatzneubau Brücke "LIN 3" Erdbau: ca. 30.000 m³ Ortbetonpfahlgründung: ca. 1.200 m Stahlbeton: ca. 2.500 m³ Stahlbau: ca. 850 to

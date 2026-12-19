@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 609893-2026
+Notice type: cn-standard
+Publication date: 2026-09-04+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten, Neubau Dreikönigenschule
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten, Neubau Dreikönigenschule
+Procedure title [DEU]: Rohbauarbeiten, Neubau Dreikönigenschule
+Buyer [DEU]: Neusser Bau und Immobilienmanagement GmbH c/o Stadt Neuss
+CPV: 45223220, 44163110, 45262520, 45261420
+Place of performance (NUTS): DEA1D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: 76384259-4871-4063-9cef-a159360eed73
+Official language: DEU
+
+Procedure description [DEU]:
+Lieferung und Herstellung von Rohbauarbeiten für ein 3-geschossiges, nicht unterkellertes Gebäude (BGF: ca. 4.972 m², BRI: ca. 22.164 m³) für die Stadt Neuss, einschließlich Erd-, Stahlbeton-, Dämm-, Abdichtungs- und Entwässerungsarbeiten. Das Leistungsspektrum umfasst im Wesentlichen: Stahlbetongründungsarbeiten (ca. 1.677 m²), Stahlbetonwände (ca. 2.355 m²), Stahlbetondecken (ca. 3.947 m²) sowie 2 Stück Stahlbetontreppen. Zudem Ausführung von Dämmarbeiten im Bereich der Bodenplatte (ca. 1.751 m²), Bauwerksabdichtungen (ca. 150 m²), Elektroeinlegearbeiten in Betonbauteilen (ca. 269 m), Verlegung von Kabelschutzrohren/Versorgungsleitungen (ca. 450 m), Grundleitungen für die Entwässerung (ca. 220 m) sowie die Lieferung und den Einbau von 1 Stück Fettabscheideranlage.
+Lot title [DEU]: Rohbauarbeiten, Neubau Dreikönigenschule
+
+Lot description [DEU]:
+Lieferung und Herstellung von Rohbauarbeiten für ein 3-geschossiges, nicht unterkellertes Gebäude (BGF: ca. 4.972 m², BRI: ca. 22.164 m³) für die Stadt Neuss, einschließlich Erd-, Stahlbeton-, Dämm-, Abdichtungs- und Entwässerungsarbeiten. Das Leistungsspektrum umfasst im Wesentlichen: Stahlbetongründungsarbeiten (ca. 1.677 m²), Stahlbetonwände (ca. 2.355 m²), Stahlbetondecken (ca. 3.947 m²) sowie 2 Stück Stahlbetontreppen. Zudem Ausführung von Dämmarbeiten im Bereich der Bodenplatte (ca. 1.751 m²), Bauwerksabdichtungen (ca. 150 m²), Elektroeinlegearbeiten in Betonbauteilen (ca. 269 m), Verlegung von Kabelschutzrohren/Versorgungsleitungen (ca. 450 m), Grundleitungen für die Entwässerung (ca. 220 m) sowie die Lieferung und den Einbau von 1 Stück Fettabscheideranlage.

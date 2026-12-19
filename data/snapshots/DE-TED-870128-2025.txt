@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 870128-2025
+Notice type: can-standard
+Publication date: 2025-12-31+01:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – EMG-2025 - Fensterarbeiten Holz-Alu - ExPost
+Notice title [ENG]: Germany – Installation of windows – EMG-2025 - Fensterarbeiten Holz-Alu - ExPost
+Procedure title [DEU]: EMG-2025 - Fensterarbeiten Holz-Alu - ExPost
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+CPV: 45421132, 44221100
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 291117.16 EUR
+Estimated value: 291117.16 EUR
+Procedure identifier: 695c3a2a-c09b-42ec-8c32-826c0fb0146e
+Official language: DEU
+
+Procedure description [DEU]:
+Der Main-Taunus-Kreis beabsichtigt einen Neubau als Mensa- und Betreuungseinrichtung der Marxheimer Grundschule zu errichten. Der gesamte Neubau orientiert sich an den vormaligen Bestandshöhen und Kubaturen und fügt sich in den Dorf-Charakter, der umliegenden historischen Umgebung der Marxheimer Altstadt ein. Die vier neuen Satteldachgebäude werden mit einem eingeschossigen Flachdachgebäude als Erdgeschoss und mit einem Untergeschoss und Tiefhöfen miteinander verbunden. Der Neubau wird in Hybridbauweise aus Massiv- und Holzbauteilen erstellt. Gebäudeklasse: 3 (Sonderbau). Geschosse: 1,5 Vollgeschosse, unterkellert. Bauweise: Stahlbeton, KS- Mauerwerk und Holzrahmenbau. Abmessung B x L x H: 25,36 m x 35,74 m x 9,12 m (Firsthöhe).
+Lot title [DEU]: EMG-2025 - Fensterarbeiten Holz-Alu - ExPost
+
+Lot description [DEU]:
+Die geplanten Baumaßnahmen für das Gewerk Fenster, Sonnenschutz und Außentüren werden in einem Zug ausgeführt. Im Einzelnen sind folgende Arbeiten zu verrichten: - Holz- Aluminium Fenster und Türen ca. 235 m² - Holz- Fenster 15 m² - Sonnenschutz ca. 235 m²

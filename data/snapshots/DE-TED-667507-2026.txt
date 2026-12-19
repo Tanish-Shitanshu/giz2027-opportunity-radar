@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 667507-2026
+Notice type: can-standard
+Publication date: 2026-09-29+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Neubau Bauhof Grimma; Holzbau
+Notice title [ENG]: Germany – Woodwork – Neubau Bauhof Grimma; Holzbau
+Procedure title [DEU]: Neubau Bauhof Grimma; Holzbau
+Buyer [DEU]: Stadtverwaltung Grimma
+Winner [DEU]: Scharf HolzbauWelt GmbH & Co. KG
+CPV: 45422100
+Place of performance (NUTS): DED52
+Procedure type: open
+Contract nature: works
+Procedure identifier: 90b15715-6785-4b0c-830e-90580bd61632
+Official language: DEU
+
+Procedure description [DEU]:
+Fachlos - Holzbau
+Lot title [DEU]: Neubau Bauhof Grimma; Holzbau
+
+Lot description [DEU]:
+Lieferung und Montage der Außenwände aus Fassade und Schüttwand, sowie des Daches für eine Salz- und Splittlagerhalle, inkl. Fensterelementen und Holztor. Herstellung der Fassade aus Holzstützen und einer Boden-Deckel-Schalung aus Kanadischer Lärche. Herstellung der Schüttwand aus Brettsperrholzplatten und OSB. Herstellung der Dachkonstruktion aus Holzbindern und Dachelementen aus Brettsperrholz. Grundflächen des Gebäudes ca. 400 m², Wandflächen ca. 600 m²

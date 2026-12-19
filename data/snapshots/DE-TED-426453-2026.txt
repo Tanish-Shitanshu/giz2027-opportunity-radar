@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 426453-2026
+Notice type: can-standard
+Publication date: 2026-06-22+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – VE 3.14 Malerarbeiten
+Notice title [ENG]: Germany – Painting work of buildings – VE 3.14 Malerarbeiten
+Procedure title [DEU]: VE 3.14 Malerarbeiten
+Buyer [DEU]: Ausbildungszentrum Gesundheit und Pflege Havelland GmbH
+Winner [DEU]: Hirsch GmbH
+CPV: 45442110, 45214800, 45410000
+Place of performance (NUTS): DE408
+Procedure type: open
+Contract nature: works
+Total value: 61373.1 EUR
+Result value: 61373.1 EUR
+Procedure identifier: f7cc3f48-e4ce-4c2a-8902-9593eb2e980f
+Official language: DEU
+
+Procedure description [DEU]:
+Die AGP Havelland GmbH, eine Tochtergesellschaft der Havelland Kliniken GmbH und des Landkreises Havelland für die Aus- und Fortbildung in Gesundheitsberufen, plant den 2. Bauabschnitt für die Errichtung einer beruflichen Schule am Standort Nauen. Die Schule ist insgesamt 4-zügig auszulegen, in einem ersten Bauabschnitt (Fertigstellung 2019) sind bereits die ersten zwei Züge errichtet worden. Insgesamt werden rund 1.340 qm Nutzfläche im 2. Bauabschnitt realisiert. Daraus ergibt sich eine Bruttogrundfläche BGF von etwa 1.850 qm. Für die Realisierung steht das Grundstück im Neubaugebiet "Ketziner Straße" in Nauen mit einer Größe von etwa 4.735 qm zur Verfügung, das innerhalb eines rechtsgültigen Bebauungsplans liegt. Verbunden mit dem Grundstück ist die Wärmeversorgung über ein bestehendes Nahwärmenetz. Das Gebäude soll für eine 4-zügige generalistische Pflegeausbildung konzipiert werden. Nach den ersten beiden Zügen aus dem 1.BA werden jetzt der dritte und vierte Zug in einem Erweiterungsbau realisiert. Zentrale Einrichtungen des ersten Bauabschnitts (Raumprogramm, Haustechnik) sind bereits für die Erweiterung bzw. die Erweiterbarkeit ausgelegt. Es handelt sich um einen dreigeschossigen Erweiterungsbau, der auf der Nordseite über einen "Verbinder" an die Giebelwand des dreigeschossigen Bestandsbaus angeschlossen wird. Der Anbau wird in Massivbauweise mit Massivdach ausgeführt und ist nicht unterkellert. Abmessungen des Erweiterungsbaus, inkl. Verbinder: Grundfläche: ca. 42 x 16m - Erweiterungsbau: ca. 36m x 16m - Verbinder: 6m x 12m Höhe: bis ca. 13,2m über Gelände
+Lot title [DEU]: VE 3.14 Malerarbeiten
+
+Lot description [DEU]:
+Die Errichtung des Erweiterungsbaus erfolgt im laufenden Lehrbetrieb. Tragende Bauteile: überwiegend Stahlbeton-Halbfertigteile Leistungen: Malerarbeiten im Innenbereich. Die Leistungen umfassen ca. 1.500 m² Gipsspachtelung sowie den Anstrich von ca. 4.320 m² Wandflächen (Dispersions- und Latexfarbe) und ca. 1.300 m² Decken. Zusätzlich sind Lackierarbeiten an ca. 60 Stahlumfassungszargen und ca. 25 lfm Treppengeländern auszuführen

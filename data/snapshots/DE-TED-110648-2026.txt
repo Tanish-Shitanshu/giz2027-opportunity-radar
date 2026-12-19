@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 110648-2026
+Notice type: can-standard
+Publication date: 2026-02-16+01:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – BLB NRW D/Düsseldorf/D-Neubau IUF: VE 001 Baustelleneinrichtung / Baulogistik 065-25-00243
+Notice title [ENG]: Germany – Siteworks – BLB NRW D/Düsseldorf/D-Neubau IUF: VE 001 Baustelleneinrichtung / Baulogistik 065-25-00243
+Procedure title [DEU]: BLB NRW D/Düsseldorf/D-Neubau IUF: VE 001 Baustelleneinrichtung / Baulogistik 065-25-00243
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Düsseldorf
+Winner [DEU]: SCL Sustainable Construction Logistics GmbH
+CPV: 45113000
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Total value: 1591276.92 EUR
+Result value: 1591276.92 EUR
+Procedure identifier: 6f4690e7-96d5-46fd-a0fa-b217dfa60ea6
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung / Baulogistik für das Projekt Neubau Leibniz-Institut für umweltmedizinische Forschung (IUF)
+Lot title [DEU]: BLB NRW D/Düsseldorf/D-Neubau IUF: VE 001 Baustelleneinrichtung / Baulogistik 065-25-00243
+
+Lot description [DEU]:
+Ca. 33,000 m2 Flächen D 15-20cm herrichten Ca. 45,000 m2 Schalung Einzelfundament H 1-1,5m Ca. 262,000 m Bauzaun versetzbar Stahlrohrrahmen verz Vergitterung H 2m aufstellen 312,000 StWo Tor abschließbar Metallgitter B 3,5m H 2m instandhalten 15,000 St Schlösser Profilzylinder, Schlüssel 2,000 St Personenvereinzelung / Personenzugangskontrolle 1,000 St Containeranlage aufstellen Standplatz herrichten 2-geschossig 174,000 StWo Containeranlage vor-, instandhalten, reinigen, Standplatz vorhalten 80,000 StWo Containeranlage vor-, instandhalten, reinigen, Standplatz vorhalten 200,000 StWo Container Sanitär vor-, instandhalten Standplatz vorhalten 100,000 StWo Container Büro- und Aufenthalt vor-, instandhalten Standplatz vorhalten Ca. 1.450,000 m2 Frostschutzschicht Lagerflächen DPr1 0/45 D 15-20cm Ca. 500,000 m2 Containeraufstellfläche Objektüberwachung und Sanitätscontainer wiederherstellen Ca. 3,000 Beschilderung Sammelpunkt montieren 34.800,000 StWo Absperrung ''rot-weiss'' vorhalten 50,000 St LED-Röhre 1x30 W liefern und montieren 96,000 St Bauabwasseranschluss Vorhaltung Ca. 250,000 kg Betonmasse Stahl verz L 1-1,5m bis DN150 2,000 St Bauwasserversorgung Ca. 25,000 h Bauwasserversorgung Erweiterung u. Umbau Ca. 130,000 m Frostschutz-Begleitheizung TW PE AD 50mm Ca: 130,000 m Wärmedämmung Ummantelung Rohr 180,000 d Mobile Heizzentrale 180,000 d Verbindungsleitung 180,000 d Mobile Lufterhitzer 1.800,000 l Glykol Mischung zum Frostschutz 180,000 h Brennstoff-Management 20,000 St Rettungszeichenleuchte mit Heizung 100,000 St Funk-Zusatzmodul für Leuchten mit Einzelbatterie Ca. 2.000,000 m Gummischlauchleitung H07RN-F 3G2,5 Befestigung 48,000 Mt Baustellen-Sicherheits-Beleuchtung Wartung 48,000 Mt Baustellentransformator 400kVA Ca. 100,000 m Installationsrohr Alu 63mm AP 250,000 St Anbauleuchte 6000lm 300,000 St Anbauleuchte für Gerüst 6000lm 1,000 St DV-Systeme Software Baulogistik liefern und einrichten 174,000 StWo Müllbehälter entleeren, vorhalten 600l Abdeck. beweglich wöchentlich 176,000 Wo Logistikpersonal Projektleiter Tagschicht, an Arbeitstagen 14h bis 1000Beweg. 176,000 Wo Logistikpersonal Tagschicht, an Arbeitstagen 14h bis 1000Beweg. 76,000 Wo Logistikpersonal Tagschicht, an Samstagen 12h bis 500Beweg. Anweisung AG 103,000 Wo Logistikpersonal zusätzlich Tagschicht, an Arbeitstagen 14h Anweisung AG 5,000 StMt Digitalkamera mit Klingelknopf 5,000 St Videoüberwachung Solar ausserhalb der Betriebszeiten 500,000 St Baustellenausweis als ''Dauerausweis'' erstellen 16,000 Mt Fläche Baustellenzufahrt Schnee- Eisberäumung streuen Streustoff 3,000 St Beheizen Witterungsschutz-Einhausung 5GradC Brennstoffheizung Öl 3,000 St Warmlufterzeuger mobil 298,000 Wo Reinigen während der Bauphasen außen 172,000 Wo Reinigen während der Bauphasen, innen

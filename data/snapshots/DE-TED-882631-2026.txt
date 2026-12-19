@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882631-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Sanitäreinrichtungen – Abbruch und Neubau Personalwohnheim Thoraxklinik Heidelberg gGmbH
+Notice title [ENG]: Germany – Sanitary fixture installation work – Abbruch und Neubau Personalwohnheim Thoraxklinik Heidelberg gGmbH
+Procedure title [DEU]: Abbruch und Neubau Personalwohnheim Thoraxklinik Heidelberg gGmbH
+Buyer [DEU]: Thoraxklinik am Universitätsklinikum Heidelberg gGmbH
+Winner [DEU]: Gross Energietechnik GmbH
+CPV: 45332400, 45331210, 45231300, 45343000, 45320000, 45343100, 45232452, 45232460
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 715203 EUR
+Result value: 715203 EUR
+Procedure identifier: 3499f8c1-7b3e-4fb6-83fb-3f4945b35c83
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitär- und Lüftungsinstallation
+Lot title [DEU]: Sanitär- und Lüftungsinstallation
+
+Lot description [DEU]:
+- ca. 45 sanitäre Ausstattungseinheiten - ca. 10 barrierefreie Bad-/WC-Ausstattungen - ca. 37 elektronische Unterputz-Duscharmaturen - ca. 160 Installationselemente für WC, Waschtische, Duschen und Küchen - ca. 1.900 m Trinkwasserleitungen aus Edelstahl DN 12–50 - ca. 145 Kalt- und Warmwasserzähler inkl. Zubehör - ca. 900 m Schmutz- und Abwasserleitungen DN 40–150 - 3 Profiwaschmaschinen - 3 Profitrockner - 1 Reinigungs- und Desinfektionsanlage - 1 höhenverstellbare Pflege-/Sitzbadewanne - ca. 45 Außenluftdurchlässe / Abluftelemente - 2 zentrale Lüftungsgeräte - ca. 50 Brandschutzklappen / Lüftungsabschottungen - ca. 310 m Wickelfalz- und flexible Lüftungsrohre DN 100–400 - ca. 10 m² rechteckige Lüftungskanäle - ca. 1.700 m Rohrdämmung Sanitär - ca. 230 m Dämmung von Lüftungsleitungen zzgl. Kanalflächen - ca. 300 Brandschutzabschottungen Sanitär/Lüftung

@@ -1,0 +1,30 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851948-2025
+Notice type: can-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Bau kompletter Wohnhäuser – F & W Fördern und Wohnen Hamburg: Rahmenvereinbarungen über die schlüsselfertige Errichtung von Wohn- und Sozialbauten als Generalunternehmer- bzw. Generalübernehmerleistung
+Notice title [ENG]: Germany – Houses construction work – F & W Fördern und Wohnen Hamburg: Rahmenvereinbarungen über die schlüsselfertige Errichtung von Wohn- und Sozialbauten als Generalunternehmer- bzw. Generalübernehmerleistung
+Procedure title [DEU]: F & W Fördern und Wohnen Hamburg: Rahmenvereinbarungen über die schlüsselfertige Errichtung von Wohn- und Sozialbauten als Generalunternehmer- bzw. Generalübernehmerleistung
+Buyer [DEU]: F & W Fördern und Wohnen AöR
+Winner [DEU]: Johann Bunte Bauunternehmung SE & Co. KG
+Winner [DEU]: OTTO WULFF Bauunternehmung GmbH
+Winner [DEU]: MBN GmbH
+Winner [DEU]: Peter Ahrens Bauunternehmen GmbH
+Winner [DEU]: Bernhard Kathmann Bauunternehmung GmbH u. Col. KG
+Winner [DEU]: HTG Hoch- und Tiefbau Gadebusch GmbH
+Winner [DEU]: Depenbrock Bau GmbH & Co. KG,
+CPV: 45211300, 45210000, 45200000, 45211100, 45211341
+Place of performance (NUTS): DE600
+Procedure type: neg-w-call
+Contract nature: works
+Total value: 600000000 EUR
+Estimated value: 600000000 EUR
+Procedure identifier: f79bf0a1-dac8-418a-b6f3-5af66a3fd0cb
+Official language: DEU
+
+Procedure description [DEU]:
+F & W Fördern und Wohnen AöR ("F & W") ist ein Tochterunternehmen der Freien und Hansestadt Hamburg mit über 1.500 Mitarbeitenden und 150 Standorten. Als Sozialunternehmen ist es ihre Aufgabe, obdach- und wohnungslosen, geflüchteten und Menschen, die es auf dem Wohnungsmarkt besonders schwer haben, sowie Menschen mit Behinderung oder psychischer Erkrankung in Hamburg Wohnraum und Unterstützung zu geben. Momentan gibt es in den Unterkünften von F & W mehr als 32.000 Plätze. Dank eines eigenen Projekt- und Immobilienmanagements kann F & W die für seine sozialen Aufgaben benötigten Gebäude selbst entwickeln, bauen und instand halten. Mit den zur Umsetzung erforderlichen Bauleistungen werden regelmäßig geeignete Unternehmen beauftragt, die in der Lage sind, bei Bedarf auch schlüsselfertig Wohn- und Sozialbauten zu errichten.
+Lot title [DEU]: F & W Fördern und Wohnen Hamburg: Rahmenvereinbarungen über die schlüsselfertige Errichtung von Wohn- und Sozialbauten als Generalunternehmer- bzw. Generalübernehmerleistung
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung ist der Abschluss von Rahmenvereinbarungen über die schlüsselfertige Errichtung von Wohn- und Sozialbauten als Generalunternehmer- bzw. Generalübernehmerleistung in konventioneller Bauweise. Dies kann auch Planungsleistungen beinhalten. Die Auswahl der anzubietenden Bauverfahren erfolgt technologieoffen, es erfolgt insoweit also keine Vorgabe. Zulässig sind somit alle konventionellen Bauweisen (massiv, Skelett, Stahl, Stahlbeton, Holz, Holzhybrid, etc.). Allerdings kommen der Umweltverträglichkeit und Nachhaltigkeit der Bauweise und Baustoffen sowie der architektonischen Gestaltung ein hoher Stellenwert zu. Zudem ist es zwingend erforderlich, dass die Wohnungsbauten durch die IFB Hamburg förderfähig sind. Gegenstand der von den Rahmenvertragspartnern zu erbringenden Leistungen sind im Kern die Kostengruppen 300 und 400 sowie Teile der Baunebenkosten der Kostengruppe 700, bei Bedarf allerdings auch korrespondierende Leistungen der Kostengruppen 200 (Herrichten, Erschließen), 500 (Außenanlagen und Freiflächen) und 600 (Ausstattung und Kunstwerke). Die Auswahl der Vertragspartner der Rahmenvereinbarung erfolgt mittels eines konkreten Bauvorhabens. Die Beauftragung dieses Bauvorhabens (schlüsselfertige Herstellung von Gebäuden für öffentlich-rechtliche (Folge-)Unterbringung oder vordringlich Wohnungssuchende in konventioneller Bauweise) stellt gleichzeitig den ersten Abruf aus der Rahmenvereinbarung dar, d.h. es ist beabsichtigt, dass der Bestbietende unmittelbar im Anschluss an den Zuschlag mit der Durchführung dieses Bauvorhabens beauftragt wird. Die Vergabe von Projekten während der Vertragslaufzeit ("Abruf") ist wie folgt geplant: Bei der Vergabe der Einzelaufträge wird F & W als Zuschlagskriterien den Preis mit der stärksten Gewichtung (30 bis 60 %), die verbindlichen Ausführungs- und Fertigstellungstermine sowie Aspekte des Ausstattungsumfangs, des Aufenthaltskomforts, der Nachhaltigkeit, Umweltverträglichkeit und Langlebigkeit sowie der architektonischen und städtebaulichen Qualität jeweils mit einer mittleren bis schwächeren Gewichtung (jeweils 10 bis 30 %) vorsehen. Für den Abruf legt F & W Planungs- bzw. Vergabeunterlagen für das zu errichtende Objekt vor, konkretisiert die vorgenannten Zuschlagskriterien sowie deren Gewichtung und fordert alle oder ausgewählte Rahmenvertragspartner - ggfs. nach Durchführung von Verhandlungsrunden - auf, innerhalb einer angemessenen Frist ein verbindliches Angebot für den jeweiligen Einzelauftrag einzureichen. Die Art und Weise der finalen Angebotsabgabe wird von F & W in einer Weise vorgegeben, durch die die Gleichbehandlung der Rahmenvertragspartner sowie der Geheimwettbewerb und zugleich gewährleistet ist, dass die Angebote nicht vor dem Ablauf der bestimmten Einreichungsfrist geöffnet werden. Der tatsächliche Bedarf bzw. die Größenordnung der zu vergebenden Rahmenvereinbarungen sind insbesondere aufgrund der fehlenden Planbarkeit von Baugrundstücken nur schwer prognostizierbar. Auf Grundlage der geschätzten Bedarfsmengen wird der unter der Rahmenvereinbarung geschätzte Gesamtwert der geplanten Investitionen für Generalunternehmer- und -übernehmerleistungen in den vier Jahren der Vertragslaufzeit etwa 380 bis 400 Mio. Euro (netto) zzgl. der genannten Option betragen. Der insofern unter der Rahmenvereinbarung geltende Höchstwert beträgt 600 Mio. Euro (netto).

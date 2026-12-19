@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 419419-2026
+Notice type: cn-standard
+Publication date: 2026-06-18+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – 2025-0292, Baureinigungsarbeiten, Neubau Erprobungsstufenzentrum Freiherr vom Stein-Gymnasium (FvS ESZ), Morsbroicher Straße 77, 51375 Leverkusen
+Notice title [ENG]: Germany – Plastering work – 2025-0292, Baureinigungsarbeiten, Neubau Erprobungsstufenzentrum Freiherr vom Stein-Gymnasium (FvS ESZ), Morsbroicher Straße 77, 51375 Leverkusen
+Procedure title [DEU]: 2025-0292, Baureinigungsarbeiten, Neubau Erprobungsstufenzentrum Freiherr vom Stein-Gymnasium (FvS ESZ), Morsbroicher Straße 77, 51375 Leverkusen
+Buyer [DEU]: Stadt Leverkusen - Fachbereich Recht und Vergabe
+CPV: 45410000, 90910000, 90911200, 90911300
+Place of performance (NUTS): DEA24
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-20+02:00
+Procedure identifier: 01135827-afb0-48d0-a9bb-6381cefae5e7
+Official language: DEU
+
+Procedure description [DEU]:
+2025-0292, Baureinigungsarbeiten, Neubau Erprobungsstufenzentrum Freiherr vom Stein-Gymnasium (FvS ESZ), Morsbroicher Straße 77, 51375 Leverkusen
+Lot title [DEU]: 2025-0292, Baureinigungsarbeiten, Neubau Erprobungsstufenzentrum Freiherr vom Stein-Gymnasium (FvS ESZ), Morsbroicher Straße 77, 51375 Leverkusen
+
+Lot description [DEU]:
+Am FvS wird ein Erweiterungsbau, ein- bis zweigeschossig mit Teilunterkellerung, errichtet. Der Massivbau, Stahlbeton und Mauerwerk, erhält Flachdächer als Gründach und mit Photovoltaikanlagen. Die Fassade wird mit Aluminium-Fensterbändern und Blechelementen in einer Klinker-Vorsatzschale gestaltet. BGF: 2.849,45 Quadratmeter BRI: 13.208,60 Kubikmeter Das Gebäude wird nach den Vorgaben für KfW-40-Niedrigstenergiehäuser mit zentraler Lüftung und Fußbodenheizung ausgestattet. Der Innenausbau erfolgt überwiegend mit Trockenbau und Tischlerarbeiten sowie Systemwänden. Die hier anzubietenden Leistungen umfassen im Wesentlichen: Zwischen- und Endreinigung des Neubaus

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 12508-2026
+Notice type: can-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Um- und Neubau Rathaus Grefrath - Raumlufttechnische Anlagen - Lüftungstechnik
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Um- und Neubau Rathaus Grefrath - Raumlufttechnische Anlagen - Lüftungstechnik
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Raumlufttechnische Anlagen - Lüftungstechnik
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: Germes Heizung & Sanitär GmbH
+CPV: 45331000, 45331210
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Total value: 141087.34 EUR
+Result value: 141087.34 EUR
+Procedure identifier: a895eff7-410e-4a39-b87e-d44524fa9475
+Official language: DEU
+
+Procedure description [DEU]:
+Raumlufttechnische Anlagen - Lüftungstechnik
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Raumlufttechnische Anlagen - Lüftungstechnik
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu soll der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert werden. Dieser schließt mittels eines kleinen Verbin-dungsbaus an den bestehenden Altbau an. Der Neubau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Südseite, das Dachtragwerk sowie der vorgelagerte Balkon werden im Anschluss an die Rohbauarbeiten in Holzbauweise ausgeführt. Gegenstand der Ausschreibung sind u.a. folgende Leistungen: - 1 Stck. Lüftungsgerät mit Wärmerückgewinnung - Lüftungskanäle, Einbauteile und Zubehör (132 m² Blechkanal, 460 m Rundrohr, 62 Stck. Lüftungsgitter) - 214 m² Wärmedämmung der Lüftungskanäle - 19 Stck. Brandschutzklappen + -schotts - 1 Stck. Klima Split-Gerät (Kühlung Serverraum)

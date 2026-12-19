@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 703170-2026
+Notice type: can-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – RES - Neubau Zoorestaurant Zoo Frankfurt, Vergabe Zimmer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Carpentry installation work – RES - Neubau Zoorestaurant Zoo Frankfurt, Vergabe Zimmer- und Holzbauarbeiten
+Procedure title [DEU]: RES - Neubau Zoorestaurant Zoo Frankfurt, Vergabe Zimmer- und Holzbauarbeiten
+Buyer [DEU]: Stadt Frankfurt am Main - Amt für Bau und Immobilien
+Winner [DEU]: Bast GmbH & Co.KG
+CPV: 45422000, 45432210
+Place of performance (NUTS): DE712
+Procedure type: open
+Contract nature: works
+Total value: 160392.69 EUR
+Result value: 160392.69 EUR
+Procedure identifier: 22030138-7b12-480f-91d3-f1ee5ec560e6
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmer- und Holzbauarbeiten am Neubau Zoorestaurant Zoo Frankfurt: - Vorgehängte Außenwandelemente mit hinterlüfteter Boden-Deckel-Schalung aus Vollholz - Innenwandbekleidung aus Lärchenholzbrettern in Optik der außenliegenden Boden-Deckel-Schalung
+Lot title [DEU]: RES - Neubau Zoorestaurant Zoo Frankfurt, Vergabe Zimmer- und Holzbauarbeiten
+
+Lot description [DEU]:
+Der Zoo Frankfurt möchte sein gastronomisches Angebot durch ein neues Restaurant in zentraler Lage ergänzen. Der hierfür gewählte Standort befindet sich zentral im Zoo direkt an der umlaufenden Zoomauer. Hierdurch ist eine Erschließung zooseitig für die Zoobesucher als auch straßenseitig für externe Besucher außerhalb der Zooöffnungszeiten möglich. Insgesamt steht für den Neubau inklusive der Außenterrassen im Zoobereich, Gemarkung 0477, Flur 385, Flurstück 1/4, eine Fläche von ca. 1500m² zur Verfügung. Das Zoorestaurant besteht aus zwei oberirdischen Geschossen sowie einem Kellergeschoss. Der BRI beträgt ca. 3.600m³. Das Leistungsverzeichnis "Zimmer- und Holzbauarbeiten" umfasst folgende Leistungsbereiche: - Vorgehängte Außenwandelemente mit hinterlüfteter Boden-Deckel-Schalung aus Vollholz Menge: ~ 225 m² Einbauort: Fassade, EG und OG Holzrahmenbaukonstruktion aus Stegträgern (Doppel-T-Träger) als vorgehängtes Außenwandelement Wärmedämmschicht zwischen der Unterkonstruktion aus Zellulosefasern Beplankung von außen mit OSB-Platten Darauf hinterlüftete Außenwandbekleidung aus Lärchenholz, vertikal, als Boden-Deckel-Schalung - Innenwandbekleidung aus Lärchenholzbrettern in Optik der außenliegenden Boden-Deckel-Schalung Menge: ~ 85 m² Einbauort: Innenseite der Außenwände in den Gasträumen EG und OG

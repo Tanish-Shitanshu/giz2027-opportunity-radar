@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883457-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bau von Unterwerken – Neubau eines Streckenstellwerksgebäudes in Massivbauweise
+Notice title [ENG]: Germany – Substation construction work – Neubau eines Streckenstellwerksgebäudes in Massivbauweise
+Procedure title [DEU]: Neubau eines Streckenstellwerksgebäudes in Massivbauweise
+Buyer [DEU]: MV Mannheimer Verkehr GmbH
+Winner [DEU]: Gebr. Stephan GmbH & Co. KG
+CPV: 45232220, 45200000, 45213000, 45213300, 45223220, 45262210, 45262310
+Place of performance (NUTS): DE126
+Procedure type: open
+Contract nature: works
+Total value: 491647.98 EUR
+Result value: 491647.98 EUR
+Procedure identifier: ac246fef-c850-4489-8488-2d4ede1d5322
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Gebäudes für das Streckenstellwerk. Die Ausschreibung beinhaltet folgende Leistungen: - Erdarbeiten Abtragen, Zwischenlagern und Wiederandecken des Mutterbodens - Herstellen des Erd-Grund-Niveau, Einbringen von Erdmassen - Rohbauarbeiten - Fundamenterderarbeiten - Dachabdichtungsarbeiten - Außentüren - WDVS – Arbeiten - Doppelboden - Malerarbeiten - Endreinigung - Raumlufttechnische Anlagen - Kältetechnische Anlagen - Kabeltrassen- und Leerrohrarbeiten - Pflasterarbeiten - Herstellung von provisorischen Oberflächen für die Bauarbeiten - Verkehrssicherungsleistungen mit Beschilderung und Markierung während der Bauzeit
+Lot title [DEU]: Neubau eines Streckenstellwerksgebäudes in Massivbauweise
+
+Lot description [DEU]:
+Neubau eines Gebäudes für das Streckenstellwerk. Die Ausschreibung beinhaltet folgende Leistungen: - Erdarbeiten Abtragen, Zwischenlagern und Wiederandecken des Mutterbodens - Herstellen des Erd-Grund-Niveau, Einbringen von Erdmassen - Rohbauarbeiten - Fundamenterderarbeiten - Dachabdichtungsarbeiten - Außentüren - WDVS – Arbeiten - Doppelboden - Malerarbeiten - Endreinigung - Raumlufttechnische Anlagen - Kältetechnische Anlagen - Kabeltrassen- und Leerrohrarbeiten - Pflasterarbeiten - Herstellung von provisorischen Oberflächen für die Bauarbeiten - Verkehrssicherungsleistungen mit Beschilderung und Markierung während der Bauzeit

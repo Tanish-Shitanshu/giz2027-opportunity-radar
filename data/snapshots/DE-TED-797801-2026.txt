@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 797801-2026
+Notice type: cn-standard
+Publication date: 2026-11-17+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Universität Stuttgart, HLRS, III. Ausbaustufe Systemtrennwände
+Notice title [ENG]: Germany – Building construction work – Universität Stuttgart, HLRS, III. Ausbaustufe Systemtrennwände
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Systemtrennwände
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45210000, 45421141, 45421100, 45441000
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 239594.91 EUR
+Estimated value: 239594.91 EUR
+Tender deadline: 2026-12-17+01:00
+Procedure identifier: 07575bf3-ba78-4f48-9a04-8978a4a32ba0
+Official language: DEU
+
+Procedure description [DEU]:
+Systemtrennwände
+Lot title [DEU]: Systemtrennwände
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität baut das Land Baden- Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für die Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Die Leistung des AN umfasst die komplette Lieferung und Montage von hochwertigen Systemtrennwänden inklusive integrierter Türsysteme sowie einer mobilen Trennwandanlage. - Systemtrennwände: Ausführung mit frontbündiger Doppelverglasung (Structural Glazing). Die Umsetzung erfolgt in Teilabschnitten mit Längen von ca. 1.550 mm bis 6.000 mm und Höhen von ca. 2.650 mm bis 3.300 mm. Die Ausführung erfolgt je nach Bereich mit oder ohne Brandschutzanforderung. - Integrierte Türen: Die Einzelwände sind mit passenden Systemtüren ausgestattet. Die Türen werden analog zur Festverglasung ebenfalls in frontbündiger Verglasung (Structural Glazing) ausgeführt, wahlweise mit oder ohne Brandschutzanforderung. - Mobile Trennwandanlage: Zusätzlich wird eine mobile Trennwand mit Verglasung ausgeschrieben. Technische Daten: Lichte Raumhöhe 3.287 mm, Breite Einzelelement 892,5 mm; die Wand besteht aus 4 Elementen. Mengen: Systemtrennwände ca. 155 m2 in 13 Teilabschnitten Türelemente 12 Stück mit Oberlichtern Türzubehör: Einsteckschlösser, Drückersperrschlösser Riegelschaltkontakte, Magnetkontakte, Türstopper, integrierte Türschließer Mobile Trennwand 1 Stück BxH: ca. 3,6 x 3,29 m

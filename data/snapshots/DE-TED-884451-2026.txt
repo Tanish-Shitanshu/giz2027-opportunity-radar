@@ -1,0 +1,38 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884451-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Erneuerung von 50Hz-Anlagen in Sterbfritz, Jossa und Brandenstein
+Notice title [ENG]: Germany – Railway construction works – Erneuerung von 50Hz-Anlagen in Sterbfritz, Jossa und Brandenstein
+Procedure title [DEU]: Erneuerung von 50Hz-Anlagen in Sterbfritz, Jossa und Brandenstein
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234100
+Place of performance (NUTS): DE719
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: a4bb6673-c267-4279-a06a-9489fb3d19a6
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung der Strecke3825 Flieden-Burgsinn
+Lot title [DEU]: 50 Hz VST Sterbfritz
+Lot title [DEU]: 50 Hz Netz Sterbfritz
+Lot title [DEU]: 50 Hz VST Jossa
+Lot title [DEU]: 50 Hz Netz Jossa und NEA Jossa
+Lot title [DEU]: Stromanschluss Tunnel EBE_BRA
+
+Lot description [DEU]:
+Energieversorgung Verkehrsstation, Bahnsteigbeleuchtung, Vorplatzbeleuchtung, technische Anlagen.
+
+Lot description [DEU]:
+Weichenheizstäbe, Verkabelung und Weichenheizstationen einschl. BSH, etc.
+
+Lot description [DEU]:
+Energieversorgung Verkehrsstation, Bahnsteigbeleuchtung, Vorplatzbeleuchtung, Energieversorgung Hebeanlage, technische Anlagen.
+
+Lot description [DEU]:
+Weichenheizstäbe, Verkabelung und Weichenheizstationen einschl. BSH, EEA (Energieversorgung ESTW), ZAS-Anlage, Verkabelung, NEA
+
+Lot description [DEU]:
+EBE BRA Steckdosen

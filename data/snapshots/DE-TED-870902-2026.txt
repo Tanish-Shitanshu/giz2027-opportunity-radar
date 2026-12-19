@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 870902-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Mehrzweckhalle - Außenanlagen Straßen- und Wegebau
+Notice title [ENG]: Germany – Excavating and earthmoving work – Mehrzweckhalle - Außenanlagen Straßen- und Wegebau
+Procedure title [DEU]: Mehrzweckhalle - Außenanlagen Straßen- und Wegebau
+Buyer [DEU]: Stadt Baunach
+CPV: 45112000, 45233222
+Place of performance (NUTS): DE245
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: ab4f4a65-6063-4aac-ab8d-714ee989a441
+Official language: DEU
+
+Procedure description [DEU]:
+Außenanlagen, Wege- und Straßenbau für Mehrzweckhalle- 1.120 m³ Boden lösen, entsorgen,- 1 Stück bauseits vorhandene Rigole mit Feststoffsammler montieren,- ca. 250 m Regenwasserkanal DIN 100 bis DN 300 (KG 2000),- 1 Stück RW-Schacht DN 1000 Beton,- ca. 990 m³ Frostschutzschicht 0/32 - 0/56 (UF3),- ca. 1.250 m Betonpflaster Läuferzeile auf Beton,- ca. 2.300 m² Betonpflaster 10 cm (Godelmann Drain),- ca. 945 m² Drainasphalt PA22 T WDA 10 cm,- ca. 33 m Stützmauer herstellen (L-Betonfertigelemente),- ca. 260 m Fundament (40 x 60 cm) für Treppenstufen / Stahlbänderung,- ca. 44 m³ Beton für Fundamente, Sockel etc. mit Schalung,- ca. 689 m³ Boden lösen für Baugruben, Leitungsgräben,- ca. 2.400 m² Erdplanum herstellen,- ca. 800 m flexibles Kabelschutzrohr DN 75 / DN 100,- ca. 250 m² wassergebundene Deckschicht 0/18, 11 cm,- ca. 380 m³ Oberboden abtragen.
+Lot title [DEU]: Außenanlagen
+
+Lot description [DEU]:
+Außenanlagen, Wege- und Straßenbau für Mehrzweckhalle- 1.120 m³ Boden lösen, entsorgen,- 1 Stück bauseits vorhandene Rigole mit Feststoffsammler montieren,- ca. 250 m Regenwasserkanal DIN 100 bis DN 300 (KG 2000),- 1 Stück RW-Schacht DN 1000 Beton,- ca. 990 m³ Frostschutzschicht 0/32 - 0/56 (UF3),- ca. 1.250 m Betonpflaster Läuferzeile auf Beton,- ca. 2.300 m² Betonpflaster 10 cm (Godelmann Drain),- ca. 945 m² Drainasphalt PA22 T WDA 10 cm,- ca. 33 m Stützmauer herstellen (L-Betonfertigelemente),- ca. 260 m Fundament (40 x 60 cm) für Treppenstufen / Stahlbänderung,- ca. 44 m³ Beton für Fundamente, Sockel etc. mit Schalung,- ca. 689 m³ Boden lösen für Baugruben, Leitungsgräben,- ca. 2.400 m² Erdplanum herstellen,- ca. 800 m flexibles Kabelschutzrohr DN 75 / DN 100,- ca. 250 m² wassergebundene Deckschicht 0/18, 11 cm,- ca. 380 m³ Oberboden abtragen.

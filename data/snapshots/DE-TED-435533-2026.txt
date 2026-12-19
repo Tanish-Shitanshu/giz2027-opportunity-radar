@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 435533-2026
+Notice type: can-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Generalsanierung Hallenbad Greven | Schadstoffsanierung, Rückbau- und Demontagearbeiten
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Generalsanierung Hallenbad Greven | Schadstoffsanierung, Rückbau- und Demontagearbeiten
+Procedure title [DEU]: Generalsanierung Hallenbad Greven | Schadstoffsanierung, Rückbau- und Demontagearbeiten
+Buyer [DEU]: Grevener Bäder GmbH
+Winner [DEU]: Müssmann Umweltschutz GmbH
+CPV: 45111000, 45262660
+Place of performance (NUTS): DEA37
+Procedure type: open
+Contract nature: works
+Total value: 295958.64 EUR
+Result value: 295958.64 EUR
+Procedure identifier: 75178e09-2f3c-463d-a084-62d50480fd2f
+Official language: DEU
+
+Procedure description [DEU]:
+Der Auftraggeber plant die Generalsanierung des Hallenbades in Greven. Ziel des Projektes ist die Umsetzungen der erforderlichen Sanierungsmaßnahmen zur Substanzerhaltung des Hallenbades bei gleichzeitiger energetischer Optimierung. Die Arbeiten sollen nicht im laufenden Betrieb durchgeführt werden. In diesem Zusammenhang vergibt der Auftraggeber das Gewerk VE 01 - Schadstoffsanierung, Rückbau- und Demontagearbeiten.
+Lot title [DEU]: Generalsanierung Hallenbad Greven | Schadstoffsanierung, Rückbau- und Demontagearbeiten
+
+Lot description [DEU]:
+Der Auftraggeber plant, das Hallenbad in Greven zu sanieren. Das im Jahre 1975 errichtete Hallenbad in Greven wurde in Stahlbetonskelettbauweise mit Ortbeton gefertigt und erstreckt sich über zwei Geschosse dem Keller- und Erdgeschoss. Das Hallenbad wird durchschnittlich von 85.000 Badegästen pro Jahr besucht. Im Erdgeschoss sind die vier Schwimmbecken, ein Fitnessstudio und Umkleiden sowie Wasch- und Sozialräume untergebracht. Im südlichen Teil des Hallenbades befindet sich das Schwimmer-/ Variobecken mit Hubboden und mit 65 m langer Wasserrutsche so-wie ein Sprungbecken mit 1, 3 und 5 Meter-Turm. Zusätzlich gibt es ein Nichtschwimmerbecken und ein Kinderbecken mit Hubboden. Die gesamte Wasserfläche beträgt 574,3 m². Ziel des Projektes ist die Umsetzungen der erforderlichen Sanierungsmaßnahmen zur Substanzerhaltung des Hallenbades bei gleichzeitiger energetischer Optimierung. Die Arbeiten sollen nicht im laufenden Betrieb durchgeführt werden. Das Gewerk VE 01 - Schadstoffsanierung, Rückbau- und Demontagearbeiten umfasst die Arbeiten zur Schadstoffsanierung und Entsorgung von Asbest- und KMF-haltigen Abfällen, dem Rückbau gebäudetechnischer Anlagen sowie weiteren Entkernungsarbeiten im Hallenbad Greven. Die Einzelheiten zum Inhalt des Gewerks Schadstoffsanierung, Rückbau- und Demontagearbeiten sind der anliegenden Baubeschreibung sowie den Vergabeunterlagen nebst weiteren Anlagen zu entnehmen.

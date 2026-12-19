@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 208717-2026
+Notice type: can-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Erschließung 1. BA, Straßen-, Kanalbau und Leitungsbauarbeiten
+Notice title [ENG]: Germany – Road construction works – Erschließung 1. BA, Straßen-, Kanalbau und Leitungsbauarbeiten
+Procedure title [DEU]: Erschließung 1. BA, Straßen-, Kanalbau und Leitungsbauarbeiten
+Buyer [DEU]: Stadt Amberg
+Winner [DEU]: Helmut Seebauer Tiefbau GmbH
+CPV: 45233120, 45247110
+Place of performance (NUTS): DE231
+Procedure type: open
+Contract nature: works
+Total value: 3569245.94 EUR
+Result value: 3569245.94 EUR
+Procedure identifier: 1c60ba54-04ce-4f13-bee3-6b2e04d34101
+Official language: DEU
+
+Procedure description [DEU]:
+10000 m³ Boden lösen 38000 m³ Boden liefern und einbauen 8100 m³ Frostschutzschicht 730 m Sickerleitung 670 m²AsphalttragschichtAC16 T N 3600 m²AsphalttragschichtAC22 T N 6845 m²AsphalttragschichtAC32 T N 3600 m²Asphaltdeckschicht AC 8 D N 6845 m²Asphaltdeckschicht AC 11 D N 1420 m Granitgroßpflaster Einzeiler 3230 m Granitbordstein 1020 m Kabelverlegearbeiten 30 St. Straßenbeleuchtungsmasten 1055 m Steinzeug Rohr DN300 verlegen 63 m Stahlbeton Rohr DN 300 verlegen 90 m Stahlbeton Rohr DN 400 verlegen 105 m Stahlbeton Rohr DN 600 verlegen 345 m Stahlbeton Rohr DN 800 verlegen 46 m Stahlbeton Rohr DN 1000 verlegen 72 m Stahlbeton Rohr DN 1200 verlegen 27 m Stahlbeton Rohr DN 1600 verlegen 2 Stck Lamellenklärer in Stahlbetonbecken 2 Stck Regenüberlaufbecken Stahlbeton 1 Stck Drosselschacht Beton 16m x 3,5m 970 m Wasserleitung 2000 m Niederspannungsleitung 800 m Mittelspannungsleitung 1 Trafostation
+Lot title [DEU]: Erschließung 1. BA, Straßen-, Kanalbau und Leitungsbauarbeiten
+
+Lot description [DEU]:
+10000 m³ Boden lösen 38000 m³ Boden liefern und einbauen 8100 m³ Frostschutzschicht 730 m Sickerleitung 670 m²AsphalttragschichtAC16 T N 3600 m²AsphalttragschichtAC22 T N 6845 m²AsphalttragschichtAC32 T N 3600 m²Asphaltdeckschicht AC 8 D N 6845 m²Asphaltdeckschicht AC 11 D N 1420 m Granitgroßpflaster Einzeiler 3230 m Granitbordstein 1020 m Kabelverlegearbeiten 30 St. Straßenbeleuchtungsmasten 1055 m Steinzeug Rohr DN300 verlegen 63 m Stahlbeton Rohr DN 300 verlegen 90 m Stahlbeton Rohr DN 400 verlegen 105 m Stahlbeton Rohr DN 600 verlegen 345 m Stahlbeton Rohr DN 800 verlegen 46 m Stahlbeton Rohr DN 1000 verlegen 72 m Stahlbeton Rohr DN 1200 verlegen 27 m Stahlbeton Rohr DN 1600 verlegen 2 Stck Lamellenklärer in Stahlbetonbecken 2 Stck Regenüberlaufbecken Stahlbeton 1 Stck Drosselschacht Beton 16m x 3,5m 970 m Wasserleitung 2000 m Niederspannungsleitung 800 m Mittelspannungsleitung 1 Trafostation

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 509468-2026
+Notice type: cn-standard
+Publication date: 2026-07-23+02:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Förderanlage
+Notice title [ENG]: Germany – Lift installation work – Förderanlage
+Procedure title [DEU]: Förderanlage
+Buyer [DEU]: Landratsamt Wartburgkreis
+CPV: 45313100
+Place of performance (NUTS): DEG0R
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-27+02:00
+Procedure identifier: 2f34c8d8-bc54-4a0e-b1e5-7dd4e96f1583
+Official language: DEU
+
+Procedure description [DEU]:
+Förderanlage
+Lot title [DEU]: Förderanlage
+
+Lot description [DEU]:
+Aufzug als Personenaufzug behindertengerecht, Tragfähigkeit 630kg / 8 Personen, kein Maschinenraum, Steuerung in Türzarge getriebeloser, frequenzgeregelter Synchron-Antrieb, Geschwindigkeit 1,00m/s, Fahrschacht aus Stahlbeton, Fahrschacht ca. 2140 x 2100mm Förderhöhe ca. 11,26m, 4 Ladestellen (Etagen) einseitig, Kabine 1,40 x 1,10 x 2,20m, Kabinentür einseitig öffnend als zweiteilige Teleskop-Schiebetür, Kabinenwände Edelstahl.

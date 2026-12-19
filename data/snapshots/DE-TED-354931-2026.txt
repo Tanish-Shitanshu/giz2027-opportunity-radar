@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 354931-2026
+Notice type: cn-standard
+Publication date: 2026-05-26+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Neubau einer Steg- und Treppenanlage
+Notice title [ENG]: Germany – Landscaping work – Neubau einer Steg- und Treppenanlage
+Procedure title [DEU]: Neubau einer Steg- und Treppenanlage
+Buyer [DEU]: Stadt Bocholt
+CPV: 45112700, 45240000
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 499000 EUR
+Estimated value: 499000 EUR
+Tender deadline: 2026-06-25+02:00
+Procedure identifier: 4b322888-0762-411d-b4f5-ebe8ca7f044f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Bocholt plant den Bau eines Steges aus Stahl, der an zwei Treppenanlagen aus Stahlbetonfertigteilen angebunden wird. Es erfolgt eine Vergabe in zwei Losen: Los 1 - Neubau von zwei Treppenanlagen Los 2 - Neubau einer Steganlage
+Lot title [DEU]: Neubau von zwei Treppenanlagen
+Lot title [DEU]: Neubau einer Steganlage
+
+Lot description [DEU]:
+Die Gesamtmaßnahme (Los 1 + Los 2) beinhaltet die nachfolgend angegebenen Hauptleistungen: Baustelleneinrichtung und -sicherung einschl. Herstellung prov. Oberflächenbefestigungen sowie Geräteaufstellflächen. Abbrucharbeiten Geländer + Brüstungskopfbalken Stahlbauarbeiten Steg Pfähle aus ausbetonierten Stahlrohrrammpfählen sowie Betonrammpfählen, Spundwandarbeiten Treppenanlagen aus Stahlbetonfertigteilen Stegelemente aus Stahl Beschichtung Steg RHD Einkürzen der Stahlspundwand Kopfbalken Steg aus Ortbeton Stahlgeländerarbeiten

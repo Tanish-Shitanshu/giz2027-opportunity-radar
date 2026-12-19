@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 394200-2026
+Notice type: cn-standard
+Publication date: 2026-06-09+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Müllheim, Vogesenstr-Wehrgasse-Belchenstr-Zielbergstraße, Sanierung im Altbestand, ELM Rohbau Instandsetzung nach Abbruch, A- Häuser
+Notice title [ENG]: Germany – Structural shell work – Müllheim, Vogesenstr-Wehrgasse-Belchenstr-Zielbergstraße, Sanierung im Altbestand, ELM Rohbau Instandsetzung nach Abbruch, A- Häuser
+Procedure title [DEU]: Müllheim, Vogesenstr-Wehrgasse-Belchenstr-Zielbergstraße, Sanierung im Altbestand, ELM Rohbau Instandsetzung nach Abbruch, A- Häuser
+Buyer [DEU]: Staatliches Hochbauamt Freiburg
+CPV: 45223220
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Total value: 335117.44 EUR
+Estimated value: 335117.44 EUR
+Tender deadline: 2026-07-09+02:00
+Procedure identifier: d4855013-42be-4b19-922a-c90389b3a68f
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau Instandsetzung nach Abbruch, A- Häuser
+Lot title [DEU]: Rohbau Instandsetzung nach Abbruch, A- Häuser
+
+Lot description [DEU]:
+Rohbau Instandsetzung nach Abbruch für fünf Bestandsgebäude mit insgesamt 10 Treppenhäusern und 80 Wohnungen (sechs Geschosse inkl. UG und DG): Mauerarbeiten u.a. ca. 425 St. Durchbrüche im Mauerwerk schließen (unterschiedl. Abmessungen) ca. 864 St. Mauerwerksaussparungen mit Mauerwerk ergänzen (unterschiedl. Abmessungen) ca. 184 m Schlitze mit Mauerwerk schließen ca. 420 St. Mauersteine im Hohlsteinmauerwerk ergänzen ca. 50 qm Mauerwerk Schachtwand ca. 360 m Öffnung erweitern ca. 25 St. Flachstutzen herstellen Stahlbetonarbeiten u.a. ca. 1.600 St. Bewehrungsanschluss entrosten und Korrosionsschutz aufbringen ca. 524 St. Deckendurchbrüche schließen, einschl. Schalung und Verguss ca. 190 m freiliegender Bewehrungsstahl Hohldecken sanieren Abbrucharbeiten u.a. ca. 2 cbm Rückbau Betonfundamente ca. 160 m Erweiterung Deckendurchbrüche ca. 1.200 qm Sperrschicht Fussboden abbrechen und entsorgen

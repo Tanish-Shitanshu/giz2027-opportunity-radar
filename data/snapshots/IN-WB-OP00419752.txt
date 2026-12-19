@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00419752
+Notice type: Contract Award
+Notice date: 08-Jan-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, MANDI-494951-CW-RFQ-SWHS-SNR
+Bid description: Constructions of Secondary Water Storage Tanks (2025-26) for Gravity Schemes in different GPs of APO Unit Sundernagar, Padhar & Thunag under DPO IDP Mandi
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P165129-Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal Pradesh
+Loan/Credit/TF Info:IBRD-90410
+Bid/Contract Reference No:IN-DPO, MANDI-494951-CW-RFQ-SWHS-SNR
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:C/O Secondary WHS at Jagyar i/c feeding pipe from Diversion Structure at Bila Nalla GP Dheem Kataru under APO Thunag
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/09/18
+Duration of Contract
+120 Day(s)
+Awarded Bidder(s):
+APPLEBEE SYSTEM PVT. LTD. (858108)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 497755.00
+Evaluated Bid Price
+INR 497755.00
+Signed Contract price
+INR 497755.00
+[REDACTED]

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 728447-2026
+Notice type: cn-standard
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeister VG
+Notice title [ENG]: Germany – Structural shell work – Baumeister VG
+Procedure title [DEU]: Baumeister VG
+Buyer [DEU]: Berufsförderungswerk München gemeinnützige GmbH
+CPV: 45223220, 45112000, 45262310, 45113000
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-27+01:00
+Procedure identifier: f7176caf-4776-4310-8bb3-de8c6c096da0
+Official language: DEU
+
+Procedure description [DEU]:
+Baugrubenaushub ca. 140 m³ Entsorgung Boden ca. 220 t Stahlbeton Ortbeton ca. 330 m³ Fertigteile Vordachelemente ca. 6 Stk. Deckenschalung ca. 737 m² Betonstabstahl ca. 57 t Mauerwerkswände Innen und Außen ca. 135 m² Abdichtung Wand ca. 110 m² Perimeterdämmung ca. 110 m² OS5b Kratzspachtelung ca. 90m² Dampfsperre als Behelfs- bzw. Notabdichtung 700 m²
+Lot title [DEU]: Baumeister VG
+
+Lot description [DEU]:
+Baugrubenaushub ca. 140 m³ Entsorgung Boden ca. 220 t Stahlbeton Ortbeton ca. 330 m³ Fertigteile Vordachelemente ca. 6 Stk. Deckenschalung ca. 737 m² Betonstabstahl ca. 57 t Mauerwerkswände Innen und Außen ca. 135 m² Abdichtung Wand ca. 110 m² Perimeterdämmung ca. 110 m² OS5b Kratzspachtelung ca. 90m² Dampfsperre als Behelfs- bzw. Notabdichtung 700 m²

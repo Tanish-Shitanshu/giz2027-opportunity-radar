@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 722372-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterte Rohbauarbeiten für die Sanierung der Sporthalle
+Notice title [ENG]: Germany – Structural shell work – Erweiterte Rohbauarbeiten für die Sanierung der Sporthalle
+Procedure title [DEU]: Erweiterte Rohbauarbeiten für die Sanierung der Sporthalle
+Buyer [DEU]: Bezirksamt Tempelhof-Schöneberg von Berlin
+CPV: 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-17+01:00
+Procedure identifier: af465a3b-37be-4b8b-b3de-09bdf74a079c
+Official language: DEU
+
+Procedure description [DEU]:
+VE 02 erweiterter Rohbau - Sanierung der Sporthalle mit Umbau Umkleidetrakt Marienfelder Grundschule, Erbendorfer Weg 13, 12279 Berlin Art und Umfang der Leistung 1 St Sanitärcontainer 200 m Bauzaun 850 m2 Oberboden abtragen zwischenlagern entsorgen 700 m2 Schottertragschicht Baustelleneinrichtungsfläche 425 m3 Boden für Baugrube Fundamente lösen 35 m3 Bodenaustausch 145 m3 Verfüllung Baugrube und Arbeitsräume 560 m2 Frischbetonverbundsystem - Bodenplatte horizontal und vertikal 15 m3 Ortbeton Auffüllung 10 m3 Ortbeton Unterfangung Pilgerschrittverfahren 478 m2 Ortbeton Sauberkeitsschicht 48 m3 Ortbeton Streifenfundament 138 m3 Ortbeton Fundamentplatten 114 m3 Ortbeton Innenwände Unterzüge 23 m Ortbeton Stütze B 24 cm H 24 cm 226,5 m3 Ortbeton Deckenplatten 25 m3 Ortbeton Treppen 65 t Betonstahlmatte und -stabstahl B500A 130 m2 Schalung Streifenfundament 900 m2 Schalung Wände und Decken 370 m2 Mauerwerk Außenwand Planziegel hochwärmedämmend D 49cm 315 m2 Vormauerwerk Außenwand Planziegel hochwärmegedämmt D 11,5cm und 18,5cm 63 m2 Mauerwerk Innenwand D 11,5cm - 24cm 12 St Fenster- und Türanlagen abbrechen 10 m3 Teilabbruch Stahlbeton und Mauerwwerk 5 St Baustrom- und Hauptverteiler incl.elektrischen Anschlüssen 20 St Baubeleuchtung incl. elektrischen Anschlüssen 160 m Ringerder 160 m Potentialausgleich Bandstahl sonstige Starkstromanlagen
+Lot title [DEU]: Erweiterte Rohbauarbeiten für die Sanierung der Sporthalle
+
+Lot description [DEU]:
+VE 02 erweiterter Rohbau - Sanierung der Sporthalle mit Umbau Umkleidetrakt Marienfelder Grundschule, Erbendorfer Weg 13, 12279 Berlin Art und Umfang der Leistung 1 St Sanitärcontainer 200 m Bauzaun 850 m2 Oberboden abtragen zwischenlagern entsorgen 700 m2 Schottertragschicht Baustelleneinrichtungsfläche 425 m3 Boden für Baugrube Fundamente lösen 35 m3 Bodenaustausch 145 m3 Verfüllung Baugrube und Arbeitsräume 560 m2 Frischbetonverbundsystem - Bodenplatte horizontal und vertikal 15 m3 Ortbeton Auffüllung 10 m3 Ortbeton Unterfangung Pilgerschrittverfahren 478 m2 Ortbeton Sauberkeitsschicht 48 m3 Ortbeton Streifenfundament 138 m3 Ortbeton Fundamentplatten 114 m3 Ortbeton Innenwände Unterzüge 23 m Ortbeton Stütze B 24 cm H 24 cm 226,5 m3 Ortbeton Deckenplatten 25 m3 Ortbeton Treppen 65 t Betonstahlmatte und -stabstahl B500A 130 m2 Schalung Streifenfundament 900 m2 Schalung Wände und Decken 370 m2 Mauerwerk Außenwand Planziegel hochwärmedämmend D 49cm 315 m2 Vormauerwerk Außenwand Planziegel hochwärmegedämmt D 11,5cm und 18,5cm 63 m2 Mauerwerk Innenwand D 11,5cm - 24cm 12 St Fenster- und Türanlagen abbrechen 10 m3 Teilabbruch Stahlbeton und Mauerwwerk 5 St Baustrom- und Hauptverteiler incl.elektrischen Anschlüssen 20 St Baubeleuchtung incl. elektrischen Anschlüssen 160 m Ringerder 160 m Potentialausgleich Bandstahl sonstige Starkstromanlagen

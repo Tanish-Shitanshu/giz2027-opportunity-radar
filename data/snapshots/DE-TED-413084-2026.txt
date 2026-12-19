@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 413084-2026
+Notice type: cn-standard
+Publication date: 2026-06-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Stahlkonstruktionen – Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+Notice title [ENG]: Germany – Structural steelworks – Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+Procedure title [DEU]: Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+Buyer [DEU]: Gemeinde Estenfeld
+CPV: 45223210, 45000000, 45422000
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-07+02:00
+Procedure identifier: 51320d69-fe6c-4477-856f-51c0f0079740
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbauarbeiten BA 2
+Lot title [DEU]: Neubau Grundschule und Kindertagesstätte Estenfeld - Stahlbauarbeiten BA 2
+
+Lot description [DEU]:
+- Werkstattzeichnungen und Statische Nachweise - ca. 5500 kg Stahlbau Verbindungssteg 4 Stück HEB 220 als Ober-/Untergurt 14 Stück HEB 100 als Querriegel 4 Stück Stirnplattenstöße Zugstabsystem - 8 Stück Gebäudeanschlüsse - ca. 30 m² Stahlverbunddecke mit Aufbeton - Zimmer- und Holzbauarbeiten für Unterkonstruktion Deckenuntersicht und Dach ca. 1,50 m³ KVH liefern ca. 150 m Abbund ca. 50 kg Verbindungsmittel - ca. 45 m² Deckenuntersicht OSB-Beplankung und Mineralwolldämmung - ca. 40 m² Satteldachaufbau 3-lagige OSB-Schalung, Dampfsperre, Mineralwolldämmung, Konterlattung interlüftungsebene, Unterdeckbahn, Randanschlüsse und Insektenschutz - ca. 40 m² Dachabdichtungsarbeiten Voranstrich, FPO-Dachabdichtung mit Dekorprofilen, Randanschlüsse Dachrinnen Befestigung an bauseitigen Fertigbetonteilen, Fugen mit Insekten- schutzgittern schließen

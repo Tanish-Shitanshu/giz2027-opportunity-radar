@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 13244-2026
+Notice type: cn-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 25E0392 - Justizvollzugsanstalt u. JSA Wittlich, JVA WIL, Sanierung alte Männeranstalt, Stahlbauarbeiten, Abbruch- und Rückbauarbeiten Verbundungsbrücke JSA Wittlich DIN 18335, 18459, 18299
+Notice title [ENG]: Germany – Construction work – 25E0392 - Justizvollzugsanstalt u. JSA Wittlich, JVA WIL, Sanierung alte Männeranstalt, Stahlbauarbeiten, Abbruch- und Rückbauarbeiten Verbundungsbrücke JSA Wittlich DIN 18335, 18459, 18299
+Procedure title [DEU]: 25E0392 - Justizvollzugsanstalt u. JSA Wittlich, JVA WIL, Sanierung alte Männeranstalt, Stahlbauarbeiten, Abbruch- und Rückbauarbeiten Verbundungsbrücke JSA Wittlich DIN 18335, 18459, 18299
+Buyer [DEU]: Landesbetrieb Liegenschafts- und Baubetreuung Niederlassung Trier
+CPV: 45000000
+Place of performance (NUTS): DEB22
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-11+01:00
+Procedure identifier: b8d8c344-2344-4c8f-8df1-b355b7a202b2
+Official language: DEU
+
+Procedure description [DEU]:
+6 Stück provis. Fertigteilfundamente, Stahlkonstruktion zur Abfangung des Verbindungsgangs bzw. der Brücke aus 24 Stück HEB- und 16 UPE-Trägern zzgl. weiteren Stahlbauteilen und Verbindungsmitteln, Pfetten & Träger aus Bauschnittholz, 50 m2 Fussbodenaufbau rückbauen, 330 m2 Fassadengerüst, 250 m2 Metallwandbekleidung inkl. Dämmung KMF rückbauen, 50 m2 Decke Stahlbeton abbrechen, 90 m2 Aussenwand abbrechen Stahlbeton, 55 m2 Bodenplatte Stahlbeton über Luftraum abbrechen, Stahlkonstruktion rückbauen, Entsorgungen, Beiarbeiten von Stehfalzdeckung,
+Lot title [DEU]: 25E0392 - Justizvollzugsanstalt u. JSA Wittlich, JVA WIL, Sanierung alte Männeranstalt, Stahlbauarbeiten, Abbruch- und Rückbauarbeiten Verbundungsbrücke JSA Wittlich - DIN 18335, 18459, 18299
+
+Lot description [DEU]:
+6 Stück provis. Fertigteilfundamente, Stahlkonstruktion zur Abfangung des Verbindungsgangs bzw. der Brücke aus 24 Stück HEB- und 16 UPE-Trägern zzgl. weiteren Stahlbauteilen und Verbindungsmitteln, Pfetten & Träger aus Bauschnittholz, 50 m2 Fussbodenaufbau rückbauen, 330 m2 Fassadengerüst, 250 m2 Metallwandbekleidung inkl. Dämmung KMF rückbauen, 50 m2 Decke Stahlbeton abbrechen, 90 m2 Aussenwand abbrechen Stahlbeton, 55 m2 Bodenplatte Stahlbeton über Luftraum abbrechen, Stahlkonstruktion rückbauen, Entsorgungen, Beiarbeiten von Stehfalzdeckung,

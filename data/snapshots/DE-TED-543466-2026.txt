@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 543466-2026
+Notice type: can-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Stahlbauarbeiten
+Notice title [ENG]: Germany – Metalworking – Stahlbauarbeiten
+Procedure title [DEU]: Stahlbauarbeiten
+Buyer [DEU]: Staatliches Bauamt Würzburg
+Winner [DEU]: Metallbau Schiffler
+CPV: 45262670, 45341000, 45223210
+Place of performance (NUTS): DE268
+Procedure type: open
+Contract nature: works
+Total value: 63316.27 EUR
+Result value: 63316.27 EUR
+Procedure identifier: eab9ce76-53c0-461a-a20a-cc06d7999996
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbauarbeiten für den Neubau eines Sanitätsversorgungs-Zentrums innerhalb einer Bestandsliegenschaft: 21 m Treppengeländer mit Stahlwange Geländerfelder und Handlauf sowie Erstbeschichtung; 28 m Handlauf an Stahlbeton befestigt; 28 m2 Vordach Stahlkonstruktion, freitragend mit Trapezblechdeckung und Blechkassettenuntersicht; 10 St Unterkonstruktion Fundamentbalken für Lüftungsanlagenteile auf Dachhaut liegend.
+Lot title [DEU]: Stahlbauarbeiten
+
+Lot description [DEU]:
+Stahlbauarbeiten für den Neubau eines Sanitätsversorgungs-Zentrums innerhalb einer Bestandsliegenschaft: 21 m Treppengeländer mit Stahlwange Geländerfelder und Handlauf sowie Erstbeschichtung; 28 m Handlauf an Stahlbeton befestigt; 28 m2 Vordach Stahlkonstruktion, freitragend mit Trapezblechdeckung und Blechkassettenuntersicht; 10 St Unterkonstruktion Fundamentbalken für Lüftungsanlagenteile auf Dachhaut liegend.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 528953-2026
+Notice type: can-standard
+Publication date: 2026-07-30+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BBS Ammerland - Neubau Trakt 9 - Bauhauptarbeiten
+Notice title [ENG]: Germany – Structural shell work – BBS Ammerland - Neubau Trakt 9 - Bauhauptarbeiten
+Procedure title [DEU]: BBS Ammerland - Neubau Trakt 9 - Bauhauptarbeiten
+Buyer [DEU]: Landkreis Ammerland - Vergabe
+Winner [DEU]: Rolfes bau GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE946
+Procedure type: open
+Contract nature: works
+Total value: 3203296.3 EUR
+Result value: 3203296.3 EUR
+Procedure identifier: 81a1feed-ad98-48f4-b321-009c11604f14
+Official language: DEU
+
+Procedure description [DEU]:
+BBS-Ammerland - Neubau Trakt 9 - Bauhauptarbeiten
+Lot title [DEU]: BBS Ammerland - Neubau Trakt 9 - Bauhauptarbeiten
+
+Lot description [DEU]:
+Bauhauptarbeiten für ein zweistöckiges Schul-/Werkstattgebäude in Stahl-Beton-Skelett Bauweise (ca. 105mx19m) überwiegend Stahlbeton Fertigbauteile mit Verblenderfassade.

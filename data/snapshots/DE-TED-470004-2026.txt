@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 470004-2026
+Notice type: cn-standard
+Publication date: 2026-07-08+02:00
+Notice title [DEU]: Deutschland – Wärmedämmarbeiten – Generalsanierung des Dreifachturnhallenkomplexes Fürstenstein - Wärmedämmverbundsystem
+Notice title [ENG]: Germany – Thermal insulation work – Generalsanierung des Dreifachturnhallenkomplexes Fürstenstein - Wärmedämmverbundsystem
+Procedure title [DEU]: Generalsanierung des Dreifachturnhallenkomplexes Fürstenstein - Wärmedämmverbundsystem
+Buyer [DEU]: Gemeinde Fürstenstein
+CPV: 45321000, 45443000
+Place of performance (NUTS): DE228
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-22+02:00
+Procedure identifier: 9e5534d4-442e-48cc-999c-4bb26c67e92c
+Official language: DEU
+
+Procedure description [DEU]:
+Wärmdämmverbundsystem - Fassadendämmung
+Lot title [DEU]: Wärmedämmverbundsystem
+
+Lot description [DEU]:
+Wärmedämmverbundsystem auf Teile von vorhandenen Fassadenflächen, ca. 263 m² Untergrund Stahlbeton, Mauerwerk übrige Fassadenflächen erhalten Holzverkleidungen, welche in der beschriebenen Leistung nicht enthalten sind. Die Maßnahme wird aus verschiedenen Förderprogrammen finanziert. Aus diesem Grund ist die Ausschreibung in die nachfolgenden Förderbereiche gegliedert: Los 01 - Bundesförderung (Turnhalle C) Los 02 – Städtebauförderung (Kulturzentrum, Jugendräume) Los 03 – FAG (Turnhallen A und B, Sanitärbereiche, Umkleiden) Los 04 – FAG + 15 % (Nachmittagsbetreuung) Los 05 – Übergeordneter Bereich Infolge dieser Gliederung ist es erforderlich, inhaltlich gleiche Leistungspositionen mehrfach, jeweils zugeordnet zu unterschiedlichen Förderbereichen, auszuweisen. Die ausgewiesenen Mengen sind jedoch insgesamt zu betrachten, da die Maßnahme in einem einheitlichen und zusammenhängenden Ausführungsvorgang realisiert wird. Entsprechend sind Mindermengenzuschläge nicht anzusetzen, auch wenn in einzelnen Förderbereichen geringere Mengen ausgewiesen sind, die isoliert betrachtet eine solche Zuschlagskalkulation zulassen würden. Im Titel 05 werden die allgemeinen Leistungspositionen aufgeführt, die den Förderbereichen jeweils anteilig zugeordnet werden können. Die Maßnahme wird in einem Bauabschnitt durchgeführt und im Gesamten vergeben. Die Abrechnung erfolgt jedoch nach Teillosen mit einzelnen Rechnungen pro Los.

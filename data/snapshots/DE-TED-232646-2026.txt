@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 232646-2026
+Notice type: can-standard
+Publication date: 2026-04-03+02:00
+Notice title [DEU]: Deutschland – Steinbauarbeiten – TUD WIL Willersbau, Gesamtsanierung
+Notice title [ENG]: Germany – Stonework – TUD WIL Willersbau, Gesamtsanierung
+Procedure title [DEU]: TUD WIL Willersbau, Gesamtsanierung
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: Bau Dresden-Gruna GmbH
+CPV: 45262510
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Total value: 241713.57 EUR
+Result value: 241713.57 EUR
+Procedure identifier: 6ff5deca-071d-488e-b4f2-3c4d084fc2c2
+Official language: DEU
+
+Procedure description [DEU]:
+Natur- und Werksteinarbeiten innen
+Lot title [DEU]: TUD WIL Willersbau, Gesamtsanierung
+
+Lot description [DEU]:
+Leistung Los 21 (KKE 3212) Werksteinarbeiten innen 80 St Staubschutz Vlies Zargen ca. 94 x 200 cm entfernen 1250 m2 Entfernen von bauseitig angebrachten Schutzbekleidungen Boden, Treppen, Fe-Bänke 690m2 Herstellen Schutz angrenzender Bauteile - Wände, Sockel, Boden 200 m Trennschnitt Putz 6 St Ausbauen und Entsorgen Fensterbank 25 m² Ausbau Terrazzoplatten, 0,1 bis 2,0 m2 4 St Ausbau und Entsorgung Abtretermatte mit Rahmen 4 St Muster zum Reinigungsverfahren 60 m2 JOS-Verfahren 100 m2 Reinigung Sandsteingewände 55 m Reinigung Werksteingewände 1.100 m2 Reinigung Böden Terrazzo 50 m2 Entfernen von Beschichtungen Terrazzoboden Bestand 30 m2 Reinigung schwerlösliche Kleber 3 t Bauschutt mineralisch, EWC170904, mineralisch, EWC170107 Nachführende Arbeiten nff 50 m Bauteilfuge abdichten Fugendichtstoff Silicon B 10mm 500 m Bauteilfuge abdichten Fugendichtstoff Acrylatdispersion B 10mm 350 m2 Imprägnierung Sandstein 150 m2 Imprägnierung Terrazzo 100 m2 Vorhalt Reinigung 600 m2 Schutzabdeckung Böden 100 m2 Zulage Rutschfestigkeit an Stufen 50 m2 Hartfaserplatten liefern 1 St Dokumentation Natur- und Werksteinarbeiten nff Sandstein Aufarbeitung nff 40 St Löcher schließen 50 m Fugen und Risse schließen 300 St Sandsteinersatz bis 50 cm3 40 St Sandstein-Vierung bis 250 cm3 80 St Sandstein-Vierung bis 750 cm3 200 m2 Sandstein schleifen 3 St Gewände versetzen Sandstein Neu nff 1 St Herstellen und Liefern neues Türgewände 194x232cm 3 St Einbau neues Türgewände 194x320 2 St Herstellen und Liefern neues Gewände 174x239 1 St Herstellen und Liefern neues Gewände 159x218 4 St Einbau neues Öffnungsgewände 1 St Ausbau und Wiedereinbau Türgewände 136x232 Terrazzoarbeiten ff/nff 1 St Prüfung und Kartierung Schadstellen Terrazzobelag 100 m2 Fensterbänke aufarbeiten 400 m Entfernen von Beschichtung auf Sockelplatten 50 m2 Entfernen von Beschichtungen Terrazzo-Bodenbeläge 250 m Fugen auskratzen 200 St Löcher schließen 100 m Risse schließen 100 St Terrazzo-Vierung bis 50 cm3 10 St Terrazzo-Vierung bis 250 cm3 150 St Terrazzo-Vierung bis 750 cm3 10 St Neuverlegung Altterrazzo Platte 300 m Nachverfugen Terr. Neuverlegung ff/nff 20 m2 Terrazzo-Platte nach Vorbild Bestand herstellen und liefern, sw 25 m2 Terrazzo-Platte nach Vorbild Bestand herstellen und liefern, rot 47 m2 Terrazzo-Platte verlegen rot, schwarz 31 m2 Zulage 1 cm Mörtelbett Ausgleich 60 m Terrazzo-Sockelplatte herstellen und liefern und verlegen 100 m Verfugung Bodenlag 12 St Fensterbank Terrazzo schwarz, i. M. 170x40x4cm herstellen und liefern ff 2 m Zulage Wasserrinne - ff 10 St Fensterbank einbauen - ff 5 St Einbau Sauberlaufzone 160-240 x 160-200 cm ff Sicherung Sandsteinstürze und Gewände nff 6 St Herstellen und Montieren Lehrgerüst und einrüsten 2 m³ Entfernen und Entsorgen der Füllungen über den Stürzen 18 St Ausbau und Wiedereinbau der Sandsteinstürze 110 St Vernadeln von Gewänden Risse und Fugen schließen nff 60 m Schließen von Rissen bei Fensterbänken aus Terrazzo 100 m Fugen und Risse schließen 2 m3 Steinmetzmäßiges Ausarbeiten von Bereichen 10 St Herstellen, Liefern, Versetzen neue Fensterbank; Granit schwarz, L ca. 122 bis ca. 171 cm

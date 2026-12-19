@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 54066-2026
+Notice type: can-standard
+Publication date: 2026-01-26+01:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – E_02 Elektrotechnik
+Notice title [ENG]: Germany – Electrical wiring and fitting work – E_02 Elektrotechnik
+Procedure title [DEU]: E_02 Elektrotechnik
+Buyer [DEU]: Landratsamt Landshut Kreiseigener Hochbau
+Winner [DEU]: Bachner Elektro GmbH & Co.KG
+CPV: 45311000, 45311100, 45311200, 45312100, 45312310, 45314000, 45316000
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Total value: 5506565 EUR
+Result value: 5506565 EUR
+Procedure identifier: f2c76a4a-01c5-4db5-ab8a-9da32d18adfb
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Neubau handelt es sich um einen Massivbau mit Flachdecken, mit tragenden Trennwänden innen und Stahlbetonstützen/ bzw. -wänden mit einer vorgehängten, hinterlüfteten Holz-Element-Fassade. Die Außenwände und die Bodenplatte in den unterirdischen Geschossen werden aus Stahlbeton errichtet. In dieser Anlage werden für den Schulbetrieb, Niederspannungsinstallationen, Beleuchtungs-, Such- und Signal, Gefahrenanlagen, Daten- und Übertragungsnetze, Rauch und Wärmeabzugsanlagen, wie auch Starkstrom- und Fernmeldeinformationstechnische Anlagen errichtet. - Eigenstromanlagen Zentrale 1St - Eigenstromanlagen Unterzentrale 12St - Eigenstromanlagen Elemente 380St - Niederspannungsschaltanlagen AV 8St - Niederspannungsschaltanlagen PV 2St - Stromverteiler 10St - Verlegesysteme Trassen 2.000m - Kabel und Leitungen Starkstrom 13.000m - Kable und Leitungen Schwachstrom 6.000m - Kable und Leitungen MSR 9.000m - Rauch und Wärmeabzugsanlagen 5St - BOS-Funkanlage Zentrale 1St - BOS-Kabel und Leitungen 2.000m - Zugangskontrollsystem Zentrale 1St - Zugangskontrollsystem Elemente 180St - Datenverteiler 11St - Datenserververteiler 4St - Datenleitungen 58.000m - Beleuchtungsanlagen einzeln 2.000St - Beleuchtungsanlagen Laufmeter 950m - Außenbeleuchtung Mast 33St - Außenbeleuchtung Wand 65St
+Lot title [DEU]: E_02 Elektrotechnik
+
+Lot description [DEU]:
+Bei dem Neubau handelt es sich um einen Massivbau mit Flachdecken, mit tragenden Trennwänden innen und Stahlbetonstützen/ bzw. -wänden mit einer vorgehängten, hinterlüfteten Holz-Element-Fassade. Die Außenwände und die Bodenplatte in den unterirdischen Geschossen werden aus Stahlbeton errichtet. In dieser Anlage werden für den Schulbetrieb, Niederspannungsinstallationen, Beleuchtungs-, Such- und Signal, Gefahrenanlagen, Daten- und Übertragungsnetze, Rauch und Wärmeabzugsanlagen, wie auch Starkstrom- und Fernmeldeinformationstechnische Anlagen errichtet. - Eigenstromanlagen Zentrale 1St - Eigenstromanlagen Unterzentrale 12St - Eigenstromanlagen Elemente 380St - Niederspannungsschaltanlagen AV 8St - Niederspannungsschaltanlagen PV 2St - Stromverteiler 10St - Verlegesysteme Trassen 2.000m - Kabel und Leitungen Starkstrom 13.000m - Kable und Leitungen Schwachstrom 6.000m - Kable und Leitungen MSR 9.000m - Rauch und Wärmeabzugsanlagen 5St - BOS-Funkanlage Zentrale 1St - BOS-Kabel und Leitungen 2.000m - Zugangskontrollsystem Zentrale 1St - Zugangskontrollsystem Elemente 180St - Datenverteiler 11St - Datenserververteiler 4St - Datenleitungen 58.000m - Beleuchtungsanlagen einzeln 2.000St - Beleuchtungsanlagen Laufmeter 950m - Außenbeleuchtung Mast 33St - Außenbeleuchtung Wand 65St

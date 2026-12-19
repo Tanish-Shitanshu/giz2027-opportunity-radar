@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 231411-2026
+Notice type: cn-standard
+Publication date: 2026-04-03+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Neubau einer Mehrzweckhalle in Mühlhausen - Zimmerer-und Fassadenarbeiten
+Notice title [ENG]: Germany – Facade work – Neubau einer Mehrzweckhalle in Mühlhausen - Zimmerer-und Fassadenarbeiten
+Procedure title [DEU]: Neubau einer Mehrzweckhalle in Mühlhausen - Zimmerer-und Fassadenarbeiten
+Buyer [DEU]: Bauherrengemeinschaft Gemeinde Mühlhausen mit Kegelclub Mühlhausen e.V.
+CPV: 45443000
+Place of performance (NUTS): DE236
+Procedure type: open
+Contract nature: works
+Total value: 520000 EUR
+Estimated value: 520000 EUR
+Tender deadline: 2026-05-06+02:00
+Procedure identifier: f68a0af0-876e-4cee-84fc-9a7cc779e86a
+Official language: DEU
+
+Procedure description [DEU]:
+Ausgeführt werden Zimmerer- und Fassadenarbeiten im Zuge des Neubaus einer Mehrzweckhalle. Die Leistungen umfassen die Planung, Vorfertigung und Montage von Holzrahmenkonstruktionen sowie die Herstellung und Montage einer vorgehängten, hinterlüfteten Holzfassade einschließlich Unterkonstruktion, Dämmung, Beplankung und Oberflächenbehandlung.
+Lot title [DEU]: Neubau einer Mehrzweckhalle in Mühlhausen - Zimmerer-und Fassadenarbeiten
+
+Lot description [DEU]:
+Ausgeführt werden Zimmerer- und Fassadenarbeiten für den Neubau einer Mehrzweckhalle in Mühlhausen. Die Leistungen umfassen die Baustelleneinrichtung sowie die Erstellung von Werk- und Montageplanungen. Schwerpunkt ist die Planung, Vorfertigung, Lieferung und Montage von Holzrahmen-Fassadenelementen auf Stahlbeton-Fertigteilwänden. Der Fassadenaufbau beinhaltet Holzrahmenkonstruktionen aus Konstruktionsvollholz, Gefachdämmung aus Mineralwolle, aussteifende Gipsfaserplatten, Unterspannbahnen sowie eine hinterlüftete Unterkonstruktion mit abschließender Holzfassade aus Lärchenprofilen inklusive Oberflächenbehandlung. Ergänzend sind vorgehängte Fassadenelemente, Fassadenabschlüsse, Attikaausbildungen, Installationsöffnungen sowie Sonderkonstruktionen auszuführen. Zudem umfasst der Auftrag Holzdecken im Eingangsbereich sowie Arbeiten an auskragenden Bauteilen. Die Bauteile sind überwiegend vorzufertigen und fachgerecht zu montieren.

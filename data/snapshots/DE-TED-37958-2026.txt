@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 37958-2026
+Notice type: can-standard
+Publication date: 2026-01-19+01:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Anbau und Sanierung Sachsenhalle Hirschberg
+Notice title [ENG]: Germany – Concrete work – Anbau und Sanierung Sachsenhalle Hirschberg
+Procedure title [DEU]: Anbau und Sanierung Sachsenhalle Hirschberg
+Buyer [DEU]: Gemeinde Hirschberg
+Winner [DEU]: Bauunternehmung Streib GmbH & Co. KG
+CPV: 45262300, 45262310, 45262500, 44163110, 45112420
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Total value: 932643.66 EUR
+Result value: 932643.66 EUR
+Procedure identifier: 15159b8d-fafd-4111-bf4f-d1beb7617882
+Official language: DEU
+
+Procedure description [DEU]:
+Erd-, Beton-, Stahlbeton-, Entwässerungskanalarbeiten
+Lot title [DEU]: Anbau und Sanierung Sachsenhalle Hirschberg
+
+Lot description [DEU]:
+Erdbau : Bäume roden 5 St. Vegetationsschicht entfernen 350 qm Abbruch befestigter Flächen 2.200 qm Betontiefbord aufnehmen und entsorgen 600 m Baugrubenaushub 3.500 Tonnen Fundamentaushub 225 qm KFT Schottertragschicht 2350 qm Entwässerungsarbeiten: 240 lm Rohre DN 150 170 lm Rohre DN 200 8 Stück Kontroll- und Übergabeschächte DN 1000 Druckprüfung Grundleitungen Revisionsunterlagen Rohbau: Sauberkeitsschicht 1950 qm Füllbeton Erdsolespeicher 329 m3 Bodenplatte WU-Beton 410 m3 Schalung für Wände 950 qm Betonstabstahl 95,5 Tonnen Betonmattenstahl 10,3 Tonnen Dämmung Bodenplatte 1860 m3 Perimeterdämmung 388 qm

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 409507-2026
+Notice type: can-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Ludwig-Uhland-Gymnasium Generalsanierung BT C und D
+Notice title [ENG]: Germany – Plastering work – Ludwig-Uhland-Gymnasium Generalsanierung BT C und D
+Procedure title [DEU]: Ludwig-Uhland-Gymnasium Generalsanierung BT C und D
+Buyer [DEU]: Stadtverwaltung Kirchheim unter Teck
+Winner [DEU]: Gottfried Mack Stuckateurbetrieb GmbH
+CPV: 45410000
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Total value: 288432 EUR
+Result value: 288432 EUR
+Procedure identifier: b9b9e31f-1c0d-45d4-921b-0848eebc6c3c
+Official language: DEU
+
+Procedure description [DEU]:
+Das Ludwig-Uhland-Gymnasium ist ein fünfzügiges Gymnasium mit ca. 1050 Schüler*innen und befindet sich im Wohngebiet auf dem Milcherberg, südlich der historischen Altstadt Kirchheim u. Teck. Das Grundstück mit der Flurstücksnummer 4671 ist im Besitz der Stadt Kirchheim u. Teck und wird nordwestlich vom Dürerweg, südwestlich von der Straße Milcherberg und südöstlich von der Hahnweidstraße umgrenzt. Nordöstlich befindet sich ein Fußweg. Das Gymnasium besteht aus fünf Gebäuden (Bauteile A, B, C, D und E).
+Lot title [DEU]: Brandschutzputz Ludwig-Uhland-Gymnasium
+
+Lot description [DEU]:
+Die Leistung umfasst in der Hauptsache die Ertüchtigung der Stahlbeton-Rippendecken mit Brandschutzputz in der Dicke von 30 mm, um eine Feuerwiderstandsklasse F90 zu erreichen. Es handelt sich um eine Gebäudeklasse 5 / Sonderbau. Bauabschnitt 1 - Bauteil C Bauabschnitt 2 - Bauteil D Bauabschnitt 3 - Bereiche der Treppenhäuser und Übergängen Ausführungsfristen: Planungsbeginn: unmittelbar nach Auftragsvergabe Beginn der Bauarbeiten: BA 1 (BT C) = ca. Juli 2026, BA 2 (BT D) = ca. Juli 2027, BA 3 = ca. Okt. 2028 Fertigstellung der Bauarbeiten: BA 1 (BT C) = Sommer 2027, BA 2 (BT D) = Frühsommer 2029, BA 3 = ca. Sep. 2029 Brandschutzputzarbeiten: Die Brandschutzputzarbeiten sind in drei Bauabschnitten getrennt: BA 1: hauptsächlich Bauteil C BA 2: Bauteil D + teilweise Bauteil C BA 3: Arbeiten am Treppenhaus / Foyer zwischen BA1 und BA 2 nach Fertigstellung des BA 2. Mit Brandschutzputz zu ertüchtigende Flächen: Flächen gesamt: BA 1 - zu ertüchtigende Flächen BA 2 - zu ertüchtigende Flächen BA 3 - zu ertüchtigende Flächen ca. 5905 m² ca. 2260 m² ca. 3025 m² ca. 620 m²

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 496751-2026
+Notice type: cn-standard
+Publication date: 2026-07-17+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Holzbauarbeiten (VE 06)
+Notice title [ENG]: Germany – Woodwork – Holzbauarbeiten (VE 06)
+Procedure title [DEU]: Holzbauarbeiten (VE 06)
+Buyer [DEU]: Gemeinde Rosengarten
+CPV: 45422100
+Place of performance (NUTS): DE11A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-24+02:00
+Procedure identifier: 1e4414fa-bad8-4232-8e50-f3acb1458f1c
+Official language: DEU
+
+Procedure description [DEU]:
+Holzbauarbeiten (VE 06)
+Lot title [DEU]: Holzbauarbeiten (VE 06)
+
+Lot description [DEU]:
+VE06 Holzbauarbeiten Vorgehängte Fassade als Vertikallücken-Schalung aus Weißtanne, vorvergraut, inkl. Dämmarbeiten. Standardmäßig auf Stahlbeton geankert inkl. Aluminium-Unterkonstruktion und Traglattung aus Lärche. Teilbereiche mit Sonder-Abmessungen der Holzprofile auf bauseitiger Stahlkonstruktion mit Traglattung aus Aluminium-Hohlprofilen (Umwehrungen Dachterrasse und Freitreppe). Leistung inkl. Integration/Anarbeiten an bauseitige Leistungen u.a. der TGA, der Dachentwässerung, sowie der Glaser- und Schlosserarbeiten.

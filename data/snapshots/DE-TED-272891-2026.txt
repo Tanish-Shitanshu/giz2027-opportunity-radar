@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 272891-2026
+Notice type: can-standard
+Publication date: 2026-04-21+02:00
+Notice title [DEU]: Deutschland – Bau von Fahrradwegen – Modernisierung des Fernradwegenetzes im Landkreis Oberspreewald-Lausitz - Stadt Vetschau, Brücke Dubkow-Mühle Los 8.1
+Notice title [ENG]: Germany – Cycle path construction work – Modernisierung des Fernradwegenetzes im Landkreis Oberspreewald-Lausitz - Stadt Vetschau, Brücke Dubkow-Mühle Los 8.1
+Procedure title [DEU]: Modernisierung des Fernradwegenetzes im Landkreis Oberspreewald-Lausitz - Stadt Vetschau, Brücke Dubkow-Mühle Los 8.1
+Buyer [DEU]: Landkreis Oberspreewald-Lausitz
+Winner [DEU]: Bauunternehmen Gerd Müller GmbH
+CPV: 45233162, 45221100, 45221250
+Place of performance (NUTS): DE40B
+Procedure type: open
+Contract nature: works
+Total value: 199168.53 EUR
+Result value: 199168.53 EUR
+Procedure identifier: 6927584e-95e9-4c65-b755-f97b3144a7ce
+Official language: DEU
+
+Procedure description [DEU]:
+Modernisierung Brücke Dubkow-Mühle
+Lot title [DEU]: Modernisierung des Fernradwegenetzes im Landkreis Oberspreewald-Lausitz - Stadt Vetschau, Brücke Dubkow-Mühle Los 8.1
+
+Lot description [DEU]:
+Das vorhandene Brückenbauwerk über das Gewässer Hauptspree ist stark geschädigt. Der Holzbohlenbelag und die Holzträger weisen erhebliche Schäden durch Verwitterung auf und können nicht instandgesetzt werden. Die Auflager und die Gründung aus Stahlbetonrammpfählen sind gut erhalten werden weiter für den Neuaufbau des Bauwerkes genutzt. Durch den Errichter des Überbaus sind die Planunterlagen zu prüfen und in eine Werkplanung zu ergänzen. Die Werkplanung ist dem Auftraggeber zur Prüfung und Freigabe vorzulegen. Weiterhin ist durch den Errichter des Überbaus die De- und Montagetechnologie unter der Berücksichtigung der vorhandenen Bedingungen zu erstellen und zur Freigabe vorzulegen. Der vorhandene Überbau aus Holz wird komplett zurückgebaut und ist zu entsorgen. Durch den Planer wird folgender Rückbauablauf vorgeschlagen. - Rückbau der Brückengeländer - Rückbau des Brückenbelages - Rückbau der Überbauträger - Rückbau der Treppen - Rückbau des südlich gelegenen Fundamentes aus Stahlbeton. Die Rammpfähle bleiben erhalten. Alle Stoffe sind transportgerecht zu zerkleinern und fachgemäß zu entsorgen. Der Nachweis der Entsorgung ist dem Auftraggeber zu übergeben Das Fundament auf der Südseite wird auf den vorhandenen Rammpfahlköpfen neu errichtet. Das neue Fundament umschließt die Rammpfahlköpfe und wird in der Betonqualität C30/37 hergestellt. Der Bodenaushub wird wieder verwendet bzw. der Überschuss entsorgt. Der Überbau des Bauwerkes wird als Stahltragwerk ausgeführt. Die Herstellung in der Stahl-bauweise wird gewählt, um zu einem die vorhandenen Unterbauten weiter zu verwenden und um unnötige Transporte zu Baustelle zu verringern. Weitere Informationen finden Sie in den beigefügten Dateien.

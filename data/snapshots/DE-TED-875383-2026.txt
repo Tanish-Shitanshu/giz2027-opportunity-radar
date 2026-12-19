@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 875383-2026
+Notice type: cn-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Geschwister-Scholl-Gymnasium Erweiterungsbau - PR-Fassade + Oberlicht
+Notice title [ENG]: Germany – Facade work – Geschwister-Scholl-Gymnasium Erweiterungsbau - PR-Fassade + Oberlicht
+Procedure title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - PR-Fassade + Oberlicht
+Buyer [DEU]: Stadt Garbsen Fachbereich 3 Abteilung 30 Zentrale Vergabestelle
+CPV: 45443000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-03+01:00
+Procedure identifier: 7e9590a5-6e63-41e5-aabe-8a2f32f67f2d
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Garbsen plant die Erweiterung des Geschwister-Scholl-Gymnasiums mittels Anbau auf der ehemaligen Sportplatzfläche des TSV Berenbostel, welche sich nördlich des Bestandsgebäudes des Geschwister-Scholl-Gymnasiums befindet. Das Gebäude wird in der Bauweise eines Holzhybrid-Skelettbaus ausgebildet. Das bedeutet, dass vornehmlich Stahlverbundstützen an den Fassaden und Holzstützen im Innenraum den Lastabtrag übernehmen, wodurch eine größere Grundrissflexibilität erreicht wird. In Teilbereichen übernehmen Stahlbetonkerne die Aussteifung des Gebäudes. Auf der Gebäudelänge ist eine Brandwand nach 60 m über alle Geschosse mit einzuziehen. Die Bodensohle ist aus Stahlbeton, Decken und Dachkonstruktionen werden aus Stahlbetondecken in den Kernen und an den Innenhöfen sowie Holzhybridelementen erstellt, die über holzverkleidete Stahlverbundträgern abgetragen werden. Im Zuge dieser Maßnahme werden PR-Fassaden + Oberlicht ausgeschrieben.
+Lot title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - PR-Fassade + Oberlicht
+
+Lot description [DEU]:
+PR-Fassaden + Oberlicht u.a.: Baustelleneinrichtung Dokumentaion Planung Gerüste Statik Pfosten-Riegel-Fassaden Glasdach Wartung gemäß beigefügtem Leistungsverzeichnis

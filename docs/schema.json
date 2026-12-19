@@ -1,0 +1,756 @@
+{
+  "$defs": {
+    "Assessment": {
+      "properties": {
+        "relevance": {
+          "title": "Relevance",
+          "type": "number"
+        },
+        "opportunity": {
+          "title": "Opportunity",
+          "type": "number"
+        },
+        "confidence": {
+          "title": "Confidence",
+          "type": "number"
+        },
+        "confidence_band": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Confidence Band",
+          "type": "string"
+        },
+        "breakdown": {
+          "additionalProperties": true,
+          "title": "Breakdown",
+          "type": "object"
+        },
+        "config_version": {
+          "title": "Config Version",
+          "type": "string"
+        },
+        "config_sha256": {
+          "title": "Config Sha256",
+          "type": "string"
+        },
+        "models": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Models",
+          "type": "object"
+        },
+        "scored_at": {
+          "title": "Scored At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "relevance",
+        "opportunity",
+        "confidence",
+        "confidence_band",
+        "breakdown",
+        "config_version",
+        "config_sha256",
+        "models",
+        "scored_at"
+      ],
+      "title": "Assessment",
+      "type": "object"
+    },
+    "Derived": {
+      "properties": {
+        "stage": {
+          "enum": [
+            "direct_open",
+            "award",
+            "tender_open",
+            "tender_expired",
+            "planning"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "demand_type": {
+          "enum": [
+            "direct",
+            "indirect"
+          ],
+          "title": "Demand Type",
+          "type": "string"
+        },
+        "procurement_access": {
+          "enum": [
+            "open",
+            "unknown",
+            "domestic"
+          ],
+          "title": "Procurement Access",
+          "type": "string"
+        },
+        "segment": {
+          "$ref": "#/$defs/Segment"
+        },
+        "value_eur": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value Eur"
+        },
+        "fx_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fx Rate"
+        },
+        "age_days": {
+          "title": "Age Days",
+          "type": "integer"
+        },
+        "deadline_passed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Deadline Passed"
+        },
+        "rules": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Rules",
+          "type": "object"
+        }
+      },
+      "required": [
+        "stage",
+        "demand_type",
+        "procurement_access",
+        "segment",
+        "age_days"
+      ],
+      "title": "Derived",
+      "type": "object"
+    },
+    "EvidenceSpan": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "integer"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "supports": {
+          "title": "Supports",
+          "type": "string"
+        },
+        "char_start": {
+          "default": -1,
+          "title": "Char Start",
+          "type": "integer"
+        },
+        "char_end": {
+          "default": -1,
+          "title": "Char End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "supports"
+      ],
+      "title": "EvidenceSpan",
+      "type": "object"
+    },
+    "Facts": {
+      "properties": {
+        "publication_date": {
+          "title": "Publication Date",
+          "type": "string"
+        },
+        "notice_type": {
+          "title": "Notice Type",
+          "type": "string"
+        },
+        "title_original": {
+          "title": "Title Original",
+          "type": "string"
+        },
+        "title_en": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TitleEn"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "buyer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Buyer"
+        },
+        "winners": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Winners",
+          "type": "array"
+        },
+        "location": {
+          "$ref": "#/$defs/Location"
+        },
+        "value": {
+          "$ref": "#/$defs/Value"
+        },
+        "deadline": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Deadline"
+        },
+        "cpv_codes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cpv Codes",
+          "type": "array"
+        },
+        "procurement_method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Procurement Method"
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference"
+        },
+        "project": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Project"
+        },
+        "contract_nature": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contract Nature"
+        },
+        "procurement_group": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Procurement Group"
+        },
+        "fact_quote": {
+          "$ref": "#/$defs/Quote"
+        },
+        "evidence_spans": {
+          "items": {
+            "$ref": "#/$defs/EvidenceSpan"
+          },
+          "title": "Evidence Spans",
+          "type": "array"
+        },
+        "related_notices": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Related Notices",
+          "type": "array"
+        }
+      },
+      "required": [
+        "publication_date",
+        "notice_type",
+        "title_original",
+        "location",
+        "fact_quote"
+      ],
+      "title": "Facts",
+      "type": "object"
+    },
+    "GateCheck": {
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        },
+        "warning": {
+          "default": "",
+          "title": "Warning",
+          "type": "string"
+        },
+        "skipped": {
+          "default": false,
+          "title": "Skipped",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "code",
+        "passed"
+      ],
+      "title": "GateCheck",
+      "type": "object"
+    },
+    "GateResult": {
+      "properties": {
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "mode": {
+          "enum": [
+            "offline",
+            "live",
+            "ingest"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "verified_at": {
+          "title": "Verified At",
+          "type": "string"
+        },
+        "checks": {
+          "items": {
+            "$ref": "#/$defs/GateCheck"
+          },
+          "title": "Checks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "passed",
+        "mode",
+        "verified_at",
+        "checks"
+      ],
+      "title": "GateResult",
+      "type": "object"
+    },
+    "HistoryEntry": {
+      "properties": {
+        "status": {
+          "enum": [
+            "new",
+            "reviewed",
+            "discarded"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "at": {
+          "title": "At",
+          "type": "string"
+        },
+        "reviewer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewer"
+        }
+      },
+      "required": [
+        "status",
+        "at"
+      ],
+      "title": "HistoryEntry",
+      "type": "object"
+    },
+    "Location": {
+      "properties": {
+        "country": {
+          "title": "Country",
+          "type": "string"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Region"
+        }
+      },
+      "required": [
+        "country"
+      ],
+      "title": "Location",
+      "type": "object"
+    },
+    "Quote": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "lang": {
+          "title": "Lang",
+          "type": "string"
+        },
+        "char_start": {
+          "default": -1,
+          "title": "Char Start",
+          "type": "integer"
+        },
+        "char_end": {
+          "default": -1,
+          "title": "Char End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "text",
+        "lang"
+      ],
+      "title": "Quote",
+      "type": "object"
+    },
+    "Segment": {
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "derived_from": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Derived From",
+          "type": "array"
+        }
+      },
+      "required": [
+        "label"
+      ],
+      "title": "Segment",
+      "type": "object"
+    },
+    "SourceInfo": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "notice_id": {
+          "title": "Notice Id",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "licence": {
+          "title": "Licence",
+          "type": "string"
+        },
+        "licence_url": {
+          "title": "Licence Url",
+          "type": "string"
+        },
+        "attribution": {
+          "title": "Attribution",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "url_check": {
+          "$ref": "#/$defs/UrlCheck"
+        },
+        "snapshot_sha256_raw": {
+          "title": "Snapshot Sha256 Raw",
+          "type": "string"
+        },
+        "snapshot_sha256_redacted": {
+          "title": "Snapshot Sha256 Redacted",
+          "type": "string"
+        },
+        "snapshot_path": {
+          "title": "Snapshot Path",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "notice_id",
+        "url",
+        "licence",
+        "licence_url",
+        "attribution",
+        "retrieved_at",
+        "snapshot_sha256_raw",
+        "snapshot_sha256_redacted",
+        "snapshot_path"
+      ],
+      "title": "SourceInfo",
+      "type": "object"
+    },
+    "TitleEn": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "provenance": {
+          "title": "Provenance",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "provenance"
+      ],
+      "title": "TitleEn",
+      "type": "object"
+    },
+    "UrlCheck": {
+      "properties": {
+        "status": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Status"
+        },
+        "checked_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Checked At"
+        },
+        "method": {
+          "default": "",
+          "title": "Method",
+          "type": "string"
+        },
+        "content_confirmed": {
+          "default": false,
+          "title": "Content Confirmed",
+          "type": "boolean"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "title": "UrlCheck",
+      "type": "object"
+    },
+    "Value": {
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount"
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Currency"
+        },
+        "basis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Basis"
+        }
+      },
+      "title": "Value",
+      "type": "object"
+    },
+    "Workflow": {
+      "properties": {
+        "status": {
+          "default": "new",
+          "enum": [
+            "new",
+            "reviewed",
+            "discarded"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "history": {
+          "items": {
+            "$ref": "#/$defs/HistoryEntry"
+          },
+          "title": "History",
+          "type": "array"
+        }
+      },
+      "title": "Workflow",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "market": {
+      "enum": [
+        "DE",
+        "IN"
+      ],
+      "title": "Market",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceInfo"
+    },
+    "facts": {
+      "$ref": "#/$defs/Facts"
+    },
+    "derived": {
+      "$ref": "#/$defs/Derived"
+    },
+    "gate": {
+      "$ref": "#/$defs/GateResult"
+    },
+    "assessment": {
+      "$ref": "#/$defs/Assessment"
+    },
+    "workflow": {
+      "$ref": "#/$defs/Workflow"
+    }
+  },
+  "required": [
+    "id",
+    "market",
+    "source",
+    "facts",
+    "derived",
+    "gate",
+    "assessment"
+  ],
+  "title": "Opportunity record (Global Business Opportunity Radar)",
+  "type": "object"
+}

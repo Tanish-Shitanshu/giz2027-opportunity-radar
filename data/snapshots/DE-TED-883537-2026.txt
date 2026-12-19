@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883537-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Gymnasium Christian Wolff - Spezialtiefbau
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Gymnasium Christian Wolff - Spezialtiefbau
+Procedure title [DEU]: Gymnasium Christian Wolff - Spezialtiefbau
+Buyer [DEU]: Stadt Halle (Saale), Fachbereich Recht, Team Vergabe Bauleistungen/Bauplanungen
+CPV: 45200000, 45262000, 45262211, 45262340
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 94b970f3-aeb7-4c74-8867-bb09c504a3bd
+Official language: DEU
+
+Procedure description [DEU]:
+Los 05 Spezialtiefbau
+Lot title [DEU]: Gymnasium Christian Wolff - Spezialtiefbau
+
+Lot description [DEU]:
+- 92 Stück senkrechte Verdrängungspfähle - 8 Stück schräge Verdrängungspfähle - 100 Stück Pfahlköpfe - 10 m grobe Pfahllängen senkrecht - 11 m grobe Pfahllänge schräg - Ausführung in 2 Phasen; Leistungen sind verträglich mit dem Schulbetrieb durchzuführen; Baustellenzufahrt im Bereich eines Schulwegs

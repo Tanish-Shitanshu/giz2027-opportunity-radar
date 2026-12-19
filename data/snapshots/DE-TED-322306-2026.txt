@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 322306-2026
+Notice type: cn-standard
+Publication date: 2026-05-11+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Militärgebäude und -einrichtungen – Erdarbeiten, Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for military buildings and installations – Erdarbeiten, Rohbauarbeiten
+Procedure title [DEU]: Erdarbeiten, Rohbauarbeiten
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr
+CPV: 45216200
+Place of performance (NUTS): DEG0R
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: 6ea6e5af-7d11-45f9-9c4b-ea5c1b4fe558
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Unterkunftsgebäude 117 / 118 in der Liegenschaft Werratal-Kaserne Bad Salzungen, Hersfelder Straße in 36433 Bad Salzungen
+Lot title [DEU]: Erdarbeiten, Rohbauarbeiten
+
+Lot description [DEU]:
+. 4.000 m² - Baugelände abräumen 5.400 m³ - Bodenaushub für Streifenfundamente und Grundleitungen, bis 4,00 m Tiefe 2.300 m³ - Verfüllen von Arbeitsräumen 520 m³ - Kiespolsterschicht 1.900 m² - Ortbeton Sauberkeitsschicht C25/30 1.800 m² - Wärmedämmung unter Bodenplatte 1.500 m³ - Ortbeton Betonpolster C25/30, h 1,20 bis 2,80 m 250 m³ - Ortbeton Streifenfundament C30/37, h 0,90 m 670 m³ - Ortbeton der Bodenplatte C30/37, WU, d=30 cm 2.200 m² - Ortbeton der Außenwände C30/37, d= 24 bis 30 cm 1.800 m² - Ortbeton der Innenwände C25/30, d= 20 bis 30 cm 4.700 m² - Betonfertigteilwände C35/45, d= 20 cm 20 m - Ortbeton der Stützen 60 m Unterzüge 6.000 m² - HFT-Deckenplatten, d= 22 cm 2.000 m² - HFT-Deckenplatten, d= 30 cm 270 m² - Ortbeton der Deckenplatten, d=20 bis 28 cm 32 St - Fertigteiltreppenläufe 2.100 m² - Mauerwerk der Innenwände, d= 24 cm 100 m² - Mauerwerk der Innenwände, d= 11,5 bis 17,5 cm 2.400 m² - Horizontale Abdichtung von Bodenplatten 400 m² - Vertikale Abdichtung von Außenwänden 400 m² - Vertikale Perimeterdämmung, Dicke 140 mm 1.700 m² - Filterschicht, Radongasdrainage 370 m - Regen- und Schmutzwasserleitungen 5.700 m - Elektroinstallationsleerrohr 1.900 m - Ring- und Fundamenterder .

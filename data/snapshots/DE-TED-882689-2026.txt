@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882689-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – Baustelleneinrichtung
+Notice title [ENG]: Germany – Siteworks – Baustelleneinrichtung
+Procedure title [DEU]: Baustelleneinrichtung
+Buyer [DEU]: Stadt Kempen
+CPV: 45113000, 79710000
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: cf18df65-918d-4f15-8474-aca79a5472fb
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung / Baustellenlogistik
+Lot title [DEU]: Baustelleneinrichtung
+
+Lot description [DEU]:
+Baustelleneinrichtung - Sanierung Turnhalle und Aula de LvD Gymnasiums

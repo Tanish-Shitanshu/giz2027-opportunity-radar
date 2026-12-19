@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 277422-2026
+Notice type: cn-standard
+Publication date: 2026-04-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Modernisierung und Attraktivierung Kyffhäusertherme - Rohbau
+Notice title [ENG]: Germany – Structural shell work – Modernisierung und Attraktivierung Kyffhäusertherme - Rohbau
+Procedure title [DEU]: Modernisierung und Attraktivierung Kyffhäusertherme - Rohbau
+Buyer [DEU]: Stadt Bad Frankenhausen
+CPV: 45223220
+Place of performance (NUTS): DEG0A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-22+02:00
+Procedure identifier: 019db001-c1d7-4623-aa5e-3df27679acc1
+Official language: DEU
+
+Procedure description [DEU]:
+Modernisierung und Attraktivierung Kyffhäusertherme - Rohbau
+Lot title [DEU]: VE02.1 - Rohbau
+
+Lot description [DEU]:
+105 Stk Kernbohrungen, 60 Stk Deckenöffnungen schließen, 61 m² Wandöffnungen schließen, 14 Skt Wanddurchbrüche/ -Schlitze erstellen (TGA), 16 Stk Türdurchbrüche erstellen, 176 m² MW Wände KS/ HLZ; teilweise gerundet, 36 m³ Ortbeton Wände/ Sockel/ Decken C35/45; teilweise gerundet; teilweise erhöhte Anforderungen Ebenheit, 2 Stk Treppenläufe aus Stahlbeton Fertigteilen C35/45; 7 Stg / 4 Stg, 17 m³ Auffüllung Leichtbeton, 3.385 kg Bewehrung Stahlbeton, 22 m³ Abbruch und Entsorgung Stahlbetonkonsolen, 42 m Beton Schneidearbeiten,

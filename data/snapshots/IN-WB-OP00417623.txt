@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00417623
+Notice type: Contract Award
+Notice date: 23-Dec-2025
+Country: India
+Project: P510002 - Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Bid reference: IN-PWRD, ASSAM-493437-CW-RFB
+Bid description: Upgradation and 4-year maintenance of Corridor-1 (Thongikro – Bonkhai - kolaidisa – Khejurbond – Dehangi - New Sangbar - Umrongso – khandong Section in Dima Hasao District): Dikrangso (km. 122/000) to Umrangso (Km 158/000) (Length – 36.00 kms) under Assam
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P510002-Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-PWRD, ASSAM-493437-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation and 4-year maintenance of Corridor-1: Dikrangso (km. 122/000) to to Umrangso (Km 158/000) (Length – 36.00 kms) under (ADRHARDP),Length = 36 Km, Package No. CE/EAP/ADRHARDP/Corr-1/Pkg1
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/10/27
+Duration of Contract
+36 Month(s)
+Awarded Bidder(s):
+SHREE GAUTAM CONSTRUCTION CO. (585581)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1555493234.00
+Signed Contract price
+INR 1623651422.00
+[REDACTED]

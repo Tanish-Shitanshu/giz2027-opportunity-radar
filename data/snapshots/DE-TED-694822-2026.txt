@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 694822-2026
+Notice type: cn-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Solarzellendachdeckarbeiten – Photovoltaikanlage
+Notice title [ENG]: Germany – Solar panel roof-covering work – Photovoltaikanlage
+Procedure title [DEU]: Photovoltaikanlage
+Buyer [DEU]: Kreis Schleswig-Flensburg - Der Landrat
+CPV: 45261215
+Place of performance (NUTS): DEF0C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-09+01:00
+Procedure identifier: b1000000-c0de-4000-a000-00d463074401
+Official language: DEU
+
+Procedure description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Photovoltaikanlage: 1. Photovoltaikanlage, 2. Eigenstromversorgung, 3. Niederspannungsschaltanlagen, 4. Blitzschutz und Erdungsanlagen, 5. Sonstiges, 6. Datenübertragungsnetze, 7. Stundenlohnarbeiten
+Lot title [DEU]: Photovoltaikanlage
+
+Lot description [DEU]:
+Der Kreis Schleswig-Flensburg ist Bauherr für ein dreigeschossiges Verwaltungsgebäude mit Tiefgarage in der Wassermühlenstraße 43 in Kappeln. Grundfläche: 2.053 m², Nettoraumfläche (NRF): 2.637 m², Grundfläche (GRF): 668 m², Grundfläche Tiefgarage: 1.136 m². Das Gebäude wird als Stahlbeton-Skelettbau erstellt. Streifenfundamente, Stahlbeton-Außenwände der Tiefgarage und die auskragende Stahlbetondecke werden in Ortbeton hergestellt. Die aufgehenden Geschosse EG und OG werden mit Stahlbeton-Fertigteilen, Systemriegeln aus Stahl und Spannbeton-Hohldielendecken hergestellt. Die Außenwände sind nicht tragend und werden aus Holz-Rahmenbau-Fertigteilwänden hergestellt. Das Staffelgeschoss und die Dachdecke werden demzufolge als Holzkonstruktion gebaut. Die ausgeschriebene Leistung umfasst die Photovoltaikanlage: 1. Photovoltaikanlage, 2. Eigenstromversorgung, 3. Niederspannungsschaltanlagen, 4. Blitzschutz und Erdungsanlagen, 5. Sonstiges, 6. Datenübertragungsnetze, 7. Stundenlohnarbeiten

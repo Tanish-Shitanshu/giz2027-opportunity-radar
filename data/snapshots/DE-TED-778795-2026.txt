@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 778795-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Rohbauarbeiten_Generalsanierung und Erweiterung der Grund- und Mittelschule Bayerisches Vogtland in Feilitzsch
+Notice title [ENG]: Germany – Construction work – Rohbauarbeiten_Generalsanierung und Erweiterung der Grund- und Mittelschule Bayerisches Vogtland in Feilitzsch
+Procedure title [DEU]: Rohbauarbeiten_Generalsanierung und Erweiterung der Grund- und Mittelschule Bayerisches Vogtland in Feilitzsch
+Buyer [DEU]: Verwaltungsgemeinschaft Feilitzsch
+CPV: 45000000, 45223220
+Place of performance (NUTS): DE249
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-08+01:00
+Procedure identifier: 0483405f-76bf-4076-82ab-2caf0155626d
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung für die Rohbauarbeiten im 2. Bauabschnitt sind die folgenden wesentlichen Leistungen: - Erweiterung der bestehenden Pausenhalle in Ortbetonbauweise (Fundamente, Bodenplatte, Rund- und Rechteckstützen, Massivdecke, Anbindung an bestehende Stahlbetondecke) einschließlich Erdarbeiten - Errichtung einer neuen aussteifenden Stahlbetonwand im Erdgeschoss des Bestandsgebäudes - Ergänzung von Stahlbeton-Bodenplatten im Erdgeschoss des Bestandsgebäudes - Errichtung von Ortbeton-Brüstungen im Obergeschoss mit Anschluss an die bestehende Stahlbetondecke - Ergänzung einer Außenwandplatte aus Stahlbeton in der Turnhalle - Errichtung von Wänden aus Kalksandstein-Mauerwerk - Errichtung Gebäudedrainage - Abdichtung erdberührter Bauteile - Betonstützensanierung von Außenstützen - Bewehrungsergänzung im Bereich von Durchbrüchen durch Kohlefaserlamellen (Klebebewehrung) - Rohrleitungen und Leerrohre einschl. Erdarbeiten - verschiedene Ausbesserungs- und Anpassungsarbeiten
+Lot title [DEU]: Rohbauarbeiten_Generalsanierung und Erweiterung der Grund- und Mittelschule Bayerisches Vogtland in Feilitzsch
+
+Lot description [DEU]:
+Schule: - ca. 300 m³ Bodenaushub (Baugrube, Fundamente) - ca. 300 m² Bodenplatten - ca. 85 m² Beton-Deckenplatte - ca. 95 m² Beton-Wände und Brüstungen - ca. 43 m Beton-Stützen - ca. 170 m² Kalksandstein-Mauerwerk - ca. 180 m² Gebäudeabdichtung - ca. 20 m² Betonstützensanierung - ca. 180 Stck. Verschließen von Auflagertaschen in Stahlbetondecke - ca. 300 m Kohlefaserlamellen Turnhalle: - Ca. 150 m³ Bodenaushub (Baugrube, Fundamente) - Ca. 75 m² Gebäudeabdichtung - ca. 35 m² Kalksandstein-Mauerwerk - ca. 20 m² Wandflächensanierung - ca. 80 Stck. Verschließen von Auflagertaschen in Stahlbetondecke

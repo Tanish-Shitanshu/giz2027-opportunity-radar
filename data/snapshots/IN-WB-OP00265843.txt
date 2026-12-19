@@ -1,0 +1,34 @@
+Source: World Bank procurement notices
+Notice: OP00265843
+Notice type: Contract Award
+Notice date: 30-Sep-2026
+Country: India
+Project: P165129 - Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture in Himachal
+Bid reference: IN-DPO, KULLU-287489-CW-RFQ
+Bid description: Construction of Cement Concrete Primary Water Harvesting Structure/Cement concrete Gravity  Check Dams in three units of this Division at different locations, comprising of multiple small contracts for F.Y. 2022-23.
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P175588-Ghana Productive Safety Net Project 2
+Loan/Credit/TF Info:IDA-68590
+Bid/Contract Reference No:GH-MLGRD-RCU-336591-CW-RFQ
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Rehabilitation of Dika - Ahamansu Feeder Road (4.0km) Ph2 in Kadjebi District Assembly.
+Notice Version No:3
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2023/06/13
+Duration of Contract
+1 Year(s)
+Awarded Bidder(s):
+VIANKWAF ENTERPRISE (763924)
+[REDACTED]
+Country: Ghana
+Bid Price at Opening
+GHS 573962.01
+Evaluated Bid Price
+GHS 487622.10
+Signed Contract price
+GHS 487622.10

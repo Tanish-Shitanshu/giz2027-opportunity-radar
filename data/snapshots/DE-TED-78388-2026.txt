@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 78388-2026
+Notice type: cn-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ingenieurbauwerke Lärmschutzwände (Los 5)
+Notice title [ENG]: Germany – Construction work – Ingenieurbauwerke Lärmschutzwände (Los 5)
+Procedure title [DEU]: Ingenieurbauwerke Lärmschutzwände (Los 5)
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA1F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-11+01:00
+Procedure identifier: c9161c34-9434-4f6f-953b-3e7584632896
+Official language: DEU
+
+Procedure description [DEU]:
+Erneuerung der Lärmschutzwände im Zuge der Erhaltungsmaßnahme AS Alpen bis AS Kamp-Lintfort.
+Lot title [DEU]: Ingenieurbauwerke Lärmschutzwände (Los 5)
+
+Lot description [DEU]:
+LSW 1 (BW 4405 875)  Technische Bearbeitung (Ingenieurleistungen) ca. 200 m Bohrungen für Kampfmittelsondierungen ca. 400 m Kontaktbohrungen für Kampfmittelsondierungen ca. 400 m Erdarbeiten inkl. Oberbodenarbeiten ca. 50 m³ Schotterschicht einbauen ca. 174 m² alte Alu-Wandelemente ausbauen ca. 88 m² alte Stahlbeton-Sockelelemente ausbauen ca. 27 Stk. alte Stahlpfosten ausbauen ca. 1 Stk. alte Servicetür ausbauen ca. 27 Stk. vorhandene Pfostensockel inkl. Schaft von Stahlrohrpfahl zurückbauen ca. 90 m Entwässerungsmulden herstellen ca. 100 m Stahlrohr-Verdrängungspfähle ø 457 einbringen ca. 28 Stk. Köcher herstellen ca. 28 Stk. Wandpfosten (Stahlprofile bis 4,5m) einbauen ca. 73 m² Sockelelemente (Stahlbeton) einbauen ca. 328 m² Wandelemente (Aluminium, einseitig hochabsorbierend) einbauen ca. 1 Stk. Servicetür einbauen ca. 10 m² Pflasterflächen herstellen LSW 2 (BW 4405 890)  Technische Bearbeitung (Ingenieurleistungen) ca. 400 m Bohrungen für Kampfmittelsondierungen ca. 400 m Kontaktbohrungen für Kampfmittelsondierungen ca. 1.300 m³ Erdarbeiten inkl. Oberbodenarbeiten ca. 120 m³ Schotterschicht einbauen ca. 377 m² alte Alu-Wandelemente ausbauen ca. 175 m² alte Stahlbeton-Sockelelemente ausbauen ca. 52 Stk. alte Stahlpfosten ausbauen ca. 1 Stk. alte Servicetür ausbauen ca. 52 Stk. vorhandene Pfostensockel inkl. Schaft von Stahlrohrpfahl zurückbauen ca. 233 m Stahlrohr-Verdrängungspfähle ø 610 einbringen ca. 55 Stk. Köcher herstellen ca. 55 Stk. Wandpfosten (Stahlprofile bis 4,5m) einbauen ca. 403 m² Sockelelemente (Stahlbeton) einbauen ca. 741 m² Wandelemente (Aluminium, einseitig hochabsorbierend) einbauen ca. 1 Stk. Servicetür einbauen ca. 5 m² Pflasterflächen herstellen ca. 4 m Winkelstützwände bis 1,5m Höhe herstellen ca. 8 Stk. Beton-Blockstufen (Breite 1m) herstellen ca. 2 m Stahlrohrgeländer herstellen

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 875726-2026
+Notice type: can-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Umbau Alte Weberei zum KreativCampus - Los 03 Gerüst
+Notice title [ENG]: Germany – Construction work – Umbau Alte Weberei zum KreativCampus - Los 03 Gerüst
+Procedure title [DEU]: Umbau Alte Weberei zum KreativCampus - Los 03 Gerüst
+Buyer [DEU]: Stadt Finsterwalde
+Winner [DEU]: Haufe Gerüstbau GmbH
+CPV: 45000000
+Place of performance (NUTS): DE407
+Procedure type: open
+Contract nature: works
+Total value: 72942.12 EUR
+Result value: 72942.12 EUR
+Procedure identifier: 9e491908-2f6c-4e6d-b754-83047ac65460
+Official language: DEU
+
+Procedure description [DEU]:
+LOS 3 Gerüstbauarbeiten: - Metallgerüst als Fassadengerüst Breite 90 cm GKL 4, 1761 m2 - Dachdecker-Fanggerüst, 138 m - wandseitige Konsolen Belagsverbreiterung 0,30 m, 216 m - Verstärkung Gitterträger ,12 m - Stützgerüst / Lehrgerüst mit Ballastierung (Stirnseiten), 340 m3 - Rollrüstung Arbeitshöhe 2,0 m , 2 Stück - Fanggerüst, 67 m
+Lot title [DEU]: Umbau Alte Weberei zum KreativCampus - Los 03 Gerüst
+
+Lot description [DEU]:
+LOS 3 Gerüstbauarbeiten: - Metallgerüst als Fassadengerüst Breite 90 cm GKL 4, 1761 m2 - Dachdecker-Fanggerüst, 138 m - wandseitige Konsolen Belagsverbreiterung 0,30 m, 216 m - Verstärkung Gitterträger ,12 m - Stützgerüst / Lehrgerüst mit Ballastierung (Stirnseiten), 340 m3 - Rollrüstung Arbeitshöhe 2,0 m , 2 Stück - Fanggerüst, 67 m

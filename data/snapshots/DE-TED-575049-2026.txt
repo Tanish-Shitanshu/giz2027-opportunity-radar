@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 575049-2026
+Notice type: can-standard
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeister 70-00371-3850-302 - PR1199271/PR1199288-3850-B
+Notice title [ENG]: Germany – Structural shell work – Baumeister 70-00371-3850-302 - PR1199271/PR1199288-3850-B
+Procedure title [DEU]: Baumeister 70-00371-3850-302 - PR1199271/PR1199288-3850-B
+Buyer [DEU]: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau
+Winner [DEU]: Mader Bau GmbH
+CPV: 45223220, 45200000
+Place of performance (NUTS): DE223
+Procedure type: open
+Contract nature: works
+Procedure identifier: 06643064-7cfc-4cac-b4b4-d4fbd27caca6
+Official language: DEU
+
+Procedure description [DEU]:
+Baumeister, Rohbau
+Lot title [DEU]: Baumeister 70-00371-3850-302
+
+Lot description [DEU]:
+* Termine zur Durchführung der Hauptleistung auf der Baustelle: Ausführungsbeginn 12 WT nach Zugang der Aufforderung durch den AG (Werktage gem. gesetzl. Regelungen) §5 Abs. 2 VOB/B - Aufforderung voraussichtlich bis zum 04.09.2026. Fertigung/ Arbeitsvorbereitung: 6 Werktage Leistungszeitraum Baustelle: 430 Werktage * Beschreibung der Beschaffung: Stahlbetonarbeiten Hochbau Gebäudeabmessung: L/B ca. 40,0 x 16,0 m / Höhe ca. 13,50 m Geschosse: EG- 3.OG Bauart: Massivbau aus Stahlbeton, teilweise Sichtbeton - Frostschutzplanie unter Bodenplatte erstellen 240m² - Aufzugsunterfahrt herstellen - Grundleitungen unter Bodenplatte ca. 30 m - Stb. Bodeplatten mit Dämmung ca. 570m² - Stb. Aussenwände ca.1.000m² - Stb. Innenwände ca. 1.500m² - Stb. Decken ca. 1.500m² - Mineralische Abdichtung von Stb. Flächen wie Aufzugsunterfahrt u. Sockelbereiche inkl. Dämmung der Flächen ca. 120m² - Ringdrainage ca. 35m Zwei Stahlbetonbodenplatten im Freibereich mit Pflasterarbeiten - Abmessungen Bodenplatten B/L 6,30 x 25,30 und 4,30 x 25,30m - Zwischen Bodenplatten Pflasterfläche aus Betonplaster ca. 350m²

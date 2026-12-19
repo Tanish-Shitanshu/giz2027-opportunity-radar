@@ -1,0 +1,28 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 834237-2026
+Notice type: cn-standard
+Publication date: 2026-12-01+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Erich Kästner-Grundschule mit integr. Kindergarten St. Theresia - 321_L1+L2 Erd- u. Rohbauarbeiten; Los 1 Erdarbeiten, Los 2 Rohbau-, Beton-, Maurer-, Abdichtungs- und Verfüllarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Erich Kästner-Grundschule mit integr. Kindergarten St. Theresia - 321_L1+L2 Erd- u. Rohbauarbeiten; Los 1 Erdarbeiten, Los 2 Rohbau-, Beton-, Maurer-, Abdichtungs- und Verfüllarbeiten
+Procedure title [DEU]: Neubau Erich Kästner-Grundschule mit integr. Kindergarten St. Theresia - 321_L1+L2 Erd- u. Rohbauarbeiten; Los 1 Erdarbeiten, Los 2 Rohbau-, Beton-, Maurer-, Abdichtungs- und Verfüllarbeiten
+Buyer [DEU]: Gemeinde Graben-Neudorf, vertr. durch Bürgermeister Christian Eheim
+CPV: 45223220, 45112000, 45112200, 45112400, 45112500, 45262210, 45262300, 45262310, 45262311, 45262500, 45262522, 45261420
+Place of performance (NUTS): DE123
+Procedure type: open
+Contract nature: works
+Total value: 1202372.27 EUR
+Estimated value: 1202372.27 EUR
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: bf940a52-454c-4353-b2c8-3d4379bdee95
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- u. Rohbauarbeiten; Los 1 Erdarbeiten, Los 2 Rohbau-, Beton-, Maurer-, Abdichtungs- und Verfüllarbeiten
+Lot title [DEU]: Erdarbeiten
+Lot title [DEU]: Rohbau-, Beton-, Maurer-, Abdichtungs- und Verfüllarbeiten
+
+Lot description [DEU]:
+Gegenstand der Beschaffung sind Ausführungsleistungen für den Neubau der Erich Kästner-Grundschule mit Kindergarten St. Theresia im Rahmen einer EU-weiten Ausschreibung nach der Vergaberichtlinie der Europäischen Union (2014/24/EU), der VOB/A EU (Vergabe- und Vertragsordnung für Bauleistungen, Teil A Abschnitt 2) und der Vergabeverordnung (VgV). Die Leistung umfasst das Los 1 Erdarbeiten und ist gemäß den geltenden technischen und baurechtlichen Bestimmungen sowie den Vorgaben des Auftraggebers auszuführen. Die Ausführung erfolgt unter anderem auf Grundlage der Allgemeine Vertragsbedingungen für die Ausführung von Bauleistungen (VOB/B Ausgabe 2016) und Vergabe- und Vertragsordnung für Bauleistungen - Teil C: Allgemeine Technische Vertragsbedingungen für Bauleistungen (ATV) (VOB/C), insbesondere gelten ATV DIN 18299 Allgemeine Regelungen für Bauarbeiten jeder Art, ATV DIN 18300 Erdarbeiten. Die Leistung umfasst mitunter: 650 m² Baustraße herstellen aus RC-Material, 550 m² Parkplätze und Lagerflächen herstellen aus RC-Material, 1.200 m² Flächen hergestellt aus RC-Material gesamt, 150 m² Oberbodenabtrag, 3.256 m³ Baugrubenaushub Homogenbereich 1, 1.400 m³ Baugrubenaushub Homogenbereich 2, 4.656 m³ Baugrubenaushub gesamt, 2.000 m³ Bodenaustausch im Gründungsbereich
+
+Lot description [DEU]:
+Gegenstand der Beschaffung sind Ausführungsleistungen für den Neubau der Erich Kästner-Grundschule mit Kindergarten St. Theresia im Rahmen einer EU-weiten Ausschreibung nach der Vergaberichtlinie der Europäischen Union (2014/24/EU), der VOB/A EU (Vergabe- und Vertragsordnung für Bauleistungen, Teil A Abschnitt 2) und der Vergabeverordnung (VgV). Die Leistung umfasst das Los 2 Rohbau-, Beton-, Maurer-, Abdichtungs- und Verfüllarbeiten und ist gemäß den geltenden technischen und baurechtlichen Bestimmungen sowie den Vorgaben des Auftraggebers auszuführen. Die Ausführung erfolgt unter anderem auf Grundlage der Allgemeine Vertragsbedingungen für die Ausführung von Bauleistungen (VOB/B Ausgabe 2016) und Vergabe- und Vertragsordnung für Bauleistungen - Teil C: Allgemeine Technische Vertragsbedingungen für Bauleistungen (ATV) (VOB/C), insbesondere gelten ATV DIN 18299 Allgemeine Regelungen für Bauarbeiten jeder Art, ATV DIN 18300 Erdarbeiten, ATV DIN 18305 Wasserhaltungsarbeiten, ATV DIN 18306 Entwässerungskanalarbeiten, ATV DIN 18330 Mauerarbeiten, ATV DIN 18331 Betonarbeiten, DIN 18336 Abdichtungsarbeiten. Die Leistung umfasst mitunter: 390 m² Stahlbetonwand als WU-Konstruktion, d = 25 cm, 1.255 m² Stahlbetonbodenplatte als WU-Konstruktion, d = 30 cm, 300 m² Stahlbetoninnenwand, d = 20 cm, 380 m² Stahlbetondecke. d = 22cm, 850 m² Frischbetonverbundsystem, 17.500 kg Stabstahl in verschiedenen Größen, 59.500 kg Baustahlmatten in verschiedenen Größen

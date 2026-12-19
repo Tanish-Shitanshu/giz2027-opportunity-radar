@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 247887-2026
+Notice type: can-standard
+Publication date: 2026-04-13+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 264_2 KIZBA2 - kbo Kinderzentrum München - 3110-01 Baumeister
+Notice title [ENG]: Germany – Structural shell work – 264_2 KIZBA2 - kbo Kinderzentrum München - 3110-01 Baumeister
+Procedure title [DEU]: 264_2 KIZBA2 - kbo Kinderzentrum München - 3110-01 Baumeister
+Buyer [DEU]: kbo-Kinderzentrum München gemeinnützige GmbH
+Winner [DEU]: August Spreng GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 6b0f8013-df2b-4cbc-b996-d96ba7c6574f
+Official language: DEU
+
+Procedure description [DEU]:
+kbo Kinderzentrum München - Erweiterung, Neustrukturierung, Integration, Behandlungseinheit f. Kinder u. Jugendpsychiatrie
+Lot title [DEU]: 264_2 KIZBA2 - kbo Kinderzentrum München - 3110-01 Baumeister
+
+Lot description [DEU]:
+2000 m³ Schachtaushub, lösen, seitlich lagern, verfüllen, Restaushub lagern 250 m³ Fundamentaushub, lösen, seitlich lagern, anfüllen 2000 m² Baugrubensohle planieren / verdichten 600 m³ Boden, seitlich gelagert, schichtenweise einbauen 1000 m³ Boden, Flächendränschicht, liefern, schichtenweise einbauen 5600 m³ Hinterfüllung Bauwerke, Liefermaterial Kiessand 400 m³ Bodenplatte, nicht tragend, Ortbeton 200 m³ Bodenplatte, tragend, Ortbeton 900 m³ Einzel- und Streifenfundamente 8000 m² Decke, Ortbeton, 6500 m² Wand, Ortbeton 400 m Stütze, Ortbeton, rechteckig 24 Stck FT-Treppenlauf, Innen, 1-läufig, gerade, 12 -14 Stg. 800 t Betonstahl BSt 500 S, Ortbeton 1500 m² "Nicht tragende Innenwand, KS 12 - 1,6, d = 17,5 cm " 100 m² Gipsputz, 1-lagig, Q2, Wand 1500 m² Kalk-Zement-Putz, Innenwand Mauerwerk, gefilzt, Q3 1700 m² Abdichtungsbahn, W2.1-E, PYE-G 200 S4, 2-lagig 1700 m² Perimeterdämmung XPS, PB-dx, 040, Bodenplatte 1500 m² Perimeterdämmung XPS, PW-dh, 040, Wände 2000 m² Noppenschutzbahn, vlieskaschiert, Aussenwände 12 Stck "Schachtbauten aus Beton-Fertigteilen " 26 Stck Bodenablauf Geruchverschluss Guss DN100 860 m "1 PP-Rohr SN 8, DN 110 - 250 " 2000 Stck Versickerungsbox Grundelement PP SRR 95-100% 200-250l 780 m Erdung Ringerder Stahl niro Rd10 720 m Ableitung verzinkten Stahl Rd 10, in Bewehrung 1250 m Elektroinstallationsrohr halogenfr.Kunststoff AD

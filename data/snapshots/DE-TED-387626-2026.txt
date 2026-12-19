@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 387626-2026
+Notice type: cn-standard
+Publication date: 2026-06-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Estricharbeiten - Erweiterungsneubau Grundschule Bungerhof
+Notice title [ENG]: Germany – Construction work – Estricharbeiten - Erweiterungsneubau Grundschule Bungerhof
+Procedure title [DEU]: Estricharbeiten - Erweiterungsneubau Grundschule Bungerhof
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45000000, 45262320
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-30+02:00
+Procedure identifier: 80275b08-56e0-4578-ac43-b27a4816f717
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Bungerhof soll erweitert werden. Hierzu wird ein freistehender Neubau errichtet. Wesentliche Konstruktionsmerkmale des Neubaus Anordnung: freistehend Geschosse: 2 Geschosse, EG-1.OG Gründung: Flachgründung Tragwerk: tragende Wände als Stahlbeton-/Mauerwerksbau, Betonstützen/-pfeiler Decken als Spannbeton-Hohldielen Fundament: Streifenfundamente, Einzelfundamente, Bodenplatte. Außenwände: Beton, innenseitig geputzt Innenwände: Beton, Mauerwerk, Trockenbauwände, Massivwände mit Putz Treppen: Betonpodeste, Fertigteiltreppenläufe. Böden: schwimmende Zementestriche mit verschiedenen Belägen/Oberböden (elastische Beläge, Fliesen, Betonwerkstein) Decken: Unterdecken als Akustik-Rasterdecken, teilweise Hygienedecken, untergeordnete Bereiche ohne Unterdecken Dach: flach geneigtes Dach, Warmdachaufbau, einschl. Gefälledämmschicht mit bituminöser Dachabdichtung, extensive Dachbegrünung Fassade: Wärmedämmschicht mit Verblenderfassade, Aluminium-Fenster, Türen als verglaste Aluminium-Rahmentüren Dachzentrale: Tragkonstruktion aus Stahlprofilen, Dach und Fassade aus Sandwichpaneelen (Deckschalen aus Stahlblech mit Kern aus Wärmedämmung) Gebäudeeckdaten des Neubaus max. Höhe Attika: ca. 9,30 m über OK Gelände Höhe First Dachzentrale: ca. 12,20 m über OK Gelände max. Breite: ca. 30 m (ohne außenliegende Fluchttreppe) max. Länge: ca. 41 m
+Lot title [DEU]: Estricharbeiten - Erweiterungsneubau Grundschule Bungerhof
+
+Lot description [DEU]:
+Ausgleichsschicht Schüttung EPS-Leichtzuschlag D 20 mm ca. 370 m2 Ausgleichsschicht Schüttung EPS-Leichtzuschlag D 30 mm ca. 200 m2 Ausgleichsschicht Schüttung EPS-Leichtzuschlag D 35 mm ca. 430 m2 Ausgleichsschicht Schüttung EPS-Leichtzuschlag D 40 mm ca. 900 m2 Trittschalldämmschicht EPS 5kN/m2 40-2mm 20MN/m3 0,040W/(mK) DES, D 40 mm ca. 1.900 m2 Abdeck PE-Folie D 0,2mm ca. 1.900 m2 Zementestrich Estrich auf Dämmschicht, 5kN/m2 C35 F5, D 70 mm ca. 1.900 m2 Zusatzmittel Estrichbeschleuniger, Estrich, C30-F5, D bis 70 mm ca. 1.900 m2 Estrichbewehrung Betonstahlgitter ca. 430 m2 Eingangsmatte, 215 x 200 cm 1 Stck. Eingangsmatte, 176 x 130 cm 1 Stck. Eingangsmatte, 156 x 146 cm 2 Stck. Untergrund ausgleichen, Nivelliermasse D bis 20 mm ca. 200 m2

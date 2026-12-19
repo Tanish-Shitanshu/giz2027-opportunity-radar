@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 607156-2026
+Notice type: can-standard
+Publication date: 2026-09-03+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Bonifatiusschule Ganztagsausbau - Mensa
+Notice title [ENG]: Germany – Structural shell work – Bonifatiusschule Ganztagsausbau - Mensa
+Procedure title [DEU]: Bonifatiusschule Ganztagsausbau - Mensa
+Buyer [DEU]: Vergabestelle der Stadt Fulda
+Winner [DEU]: Josef Bindrum & Sohn GmbH
+CPV: 45223220
+Place of performance (NUTS): DE732
+Procedure type: open
+Contract nature: works
+Procedure identifier: fe76d02d-971a-4ef5-b771-e7ddbfd9d2f2
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten / Erd-, Kanal, u. Betonarbeiten
+Lot title [DEU]: Bonifatiusschule Ganztagsausbau - Mensa
+
+Lot description [DEU]:
+Rohbauarbeiten - Erd-, Kanal- und betonarbeiten Gegenstand der Ausschreibung sind die Rohbauarbeiten für den Neubau eines Erweiterungsgebäudes der Bonifatiusschule in Fulda. Er wird in Massivbauweise (Stahlbeton) als zweigeschossiger, längsgerichteter Riegel errichtet und bildet künftig den Ausbau zur Ganztagsschule mit Mensa (Gebäudeklasse 3). Die Abmessungen des Neubaus betragen ca. L x B : 59,40m x 10,60 bis 16,50m. Die Grundfläche beträgt ca. 770m². Die Gebäudehöhe beträgt talseitig 9,50m über OK Gelände. Das Gebäude dient künftig als Ganztagsschule mit Mensa und wird als nicht unterkellerter - teilweise im Hang eingebundener- Massivbau mit Flachdach ausgeführt. Die Leistungen umfassen unter anderem Erd-, Grundleitungs-, Beton-, Schlosser- und Mauerwerksarbeiten einschließlich Baustelleneinrichtung und erforderlicher Infrastruktur. Bodenaushub laden und entsorgen 2522 m³ Ortbeton 1233,7 m³ Stahl 113,5 t Stahltreppe im EG 1 Stk Turmdrehkran 53 Wo Schutzzaun 130 m Fettabscheider NS 4 1 Stk Kabelschutzrohr liefern einbauen 425 m Abwasserkanal PP OD 160 42 m Abwasserkanal PP OD 110 64 m Elektroinstallationsrohr DN 32 280 m Elektroinstallationsrohr DN 25 430 m Abwasserkanal PP MD DN 100 - 150 90 m

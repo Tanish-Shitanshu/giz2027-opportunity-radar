@@ -1,0 +1,38 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 879434-2026
+Notice type: can-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Rohrleitungen, Fernmelde- und Stromleitungen, für Autobahnen, Straßen, Flugplätze und Eisenbahnen; Nivellierungsarbeiten – Breitbandausbau Allmendingen Cluster A Abschnitt 2
+Notice title [ENG]: Germany – Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork – Breitbandausbau Allmendingen Cluster A Abschnitt 2
+Procedure title [DEU]: Breitbandausbau Allmendingen Cluster A Abschnitt 2
+Buyer [DEU]: EnBW Energie Baden-Württemberg AG
+Winner [DEU]: alb-elektric Huber GmbH
+CPV: 45230000
+Place of performance (NUTS): DE122
+Procedure type: neg-wo-call
+Contract nature: works
+Procedure identifier: bcb7670c-dfe5-4bed-b172-7ce87634aee5
+Official language: DEU
+
+Procedure description [DEU]:
+Die Netze BW GmbH beabsichtigt die Errichtung moderner FTTB-Glasfasernetze in Zusammenarbeit mit der NetCom BW GmbH und sucht leistungsstarke Partner für die Realisierung des Bauvorhabens in 89604 Allmendingen (Tiefbau, KM Strom, Glasarbeiten).
+Lot title [DEU]: Tiefbau Allmendingen Cluster A, BA 2
+Lot title [DEU]: Kabelmontage Allmendingen Cluster A, BA 2
+Lot title [DEU]: Glasarbeiten Allmendingen Cluster A, BA 2
+Lot title [DEU]: Bündel 1: Los 1 und 2 TB und KM Strom Allmendingen
+Lot title [DEU]: Bündel 2: Los 1, 2 und 3 Gesamtprojekt Allmendingen
+
+Lot description [DEU]:
+Dieses Los umfasst Tiefbau- und Verlegearbeiten und Sonderbau für den Breitbandausbau inkl. Strom-Mitverlegung gemäß den Netze BW Leistungsbüchern und technischen Handreichungen der Netze BW. Der Bieter muss innerhalb des vorgeschalteten Qualifizierungssystems "EnBW_QS-2023-0012" die Qualifizierungsstufe "1. Tief- und Straßenbauarbeiten" erfolgreich durchlaufen haben. Die Abgrenzung der zu bauenden Trassen finden Sie in den der Ausschreibung angehängten Trassenplänen (siehe Anhang). Gewerke: Tiefbau-, Verlegearbeiten und Herstellung von Hausanschlüssen für den Breitbandausbau inkl. Strom-Mitverlegung. - Grundlagen: Leistungsbuch L00, Stand 01.03.2024 - Tiefbau und Verlegung: Leistungsbuch L31, Stand 01.04.2019 - Sonderbau L32, Stand 01.03.2022 - Herstellung von Hausanschlüssen: Leistungsbuch L75, Stand 01.03.2021 - Regie: Leistungsbuch L20, Stand 01.03.2022 Die Leistungsbücher und eine Handreichung zur Anwendung des L75 sind in den der Ausschreibung angehangenen Dokumenten zu finden. Die über die Ausschreibung abgefragten Einheitspreise (Basispreise mit Ab-/Zuschläge) sind Festpreise für die Dauer des Rahmenvertrages und behalten auch dann ihre Gültigkeit, wenn Massenänderungen im Sinne des § 2 Abs. 3 VOB/B eintreten. Projektangaben Siehe Anhang A20. Termine Baustart Bauende Monate Hausan-schlüsse HAs pro Monat Cluster A (Bauabschnitt 2) 01.02.2027 31.03.2028 14 Monate 320 23 Die vorgegebenen Termine der Baumaßnahme sind von Seiten des Auftragnehmers (AN) verbindlich einzuhalten und werden über die Abrufbestellungen definiert. Der Auftraggeber behält sich aber eine Terminverschiebung vor, wenn berechtigte Gründe dafür der Anlass sind (Koordination mit anderen Leitungsträgern oder Institutionen etc.).
+
+Lot description [DEU]:
+Dieses Los umfasst die Kabelmontage Strom für den Breitbandausbau inkl. Strom-Mitverlegung gemäß den Netze BW Leistungsbüchern und technischen Handreichungen der Netze BW. Der Bieter muss innerhalb des vorgeschalteten Qualifizierungssystems "EnBW_QS-2023-0012" die Qualifizierungsstufe "5. Nieder- und Mittelspannungskabelmontage erfolgreich durchlaufen haben. Die Abgrenzung der zu bauenden Trassen finden Sie in den der Ausschreibung angehängten Trassenplänen (Anhang A20). Gewerke: Kabelmontage Strom für den Breitbandausbau inkl. Strom-Mitverlegung. - Grundlagen: Leistungsbuch L00, Stand 01.03.2024 - Herstellung von Hausanschlüssen: Leistungsbuch L75, Stand 01.03.2021 - Kabelmontage Strom: Leistungsbuch L05, Stand 01.03.2022 - Regie: Leistungsbuch L20, Stand 01.03.2022 Die über die Ausschreibung abgefragten Einheitspreise (Basispreise mit Ab-/Zuschläge) sind Festpreise für die Dauer des Rahmenvertrages und behalten auch dann ihre Gültigkeit, wenn Massenänderungen im Sinne des § 2 Abs. 3 VOB/B eintreten. Projektangaben Siehe Anhang A20. Termine Baustart Bauende Cluster A (Bauabschnitt 2) 01.02.2027 31.03.2028 Die vorgegebenen Termine der Baumaßnahme sind von Seiten des Auftragnehmers (AN) verbindlich einzuhalten und werden über die Abrufbestellungen definiert. Der Auftraggeber behält sich aber eine Terminverschiebung vor, wenn berechtigte Gründe dafür der Anlass sind (Koordination mit anderen Leitungsträgern oder Institutionen etc.).
+
+Lot description [DEU]:
+Dieses Los umfasst LWL-Arbeiten für den Breitbandausbau inkl. Strom-Mitverlegung gemäß den Netze BW Leistungsbüchern und technischen Handreichungen der Netze BW. Der Bieter muss innerhalb des vorgeschalteten Qualifizierungssystems "EnBW_QS-2023-0012" die Qualifizierungsstufe "6. Telekommunikationsmontage" erfolgreich durchlaufen haben. Die Abgrenzung der zu bauenden Trassen finden Sie in den der Ausschreibung angehängten Trassenplänen (Anhang A20). Gewerke: Tiefbau-, Verlegearbeiten, Herstellung von Hausanschlüssen, LWL-Arbeiten und Kabelmontage Strom für den Breitbandausbau inkl. Strom-Mitverlegung. - Grundlagen: Leistungsbuch L00, Stand 01.03.2024 - LWL-Arbeiten: Leistungsbuch L75, Stand 01.03.2021 Die Leistungsbücher und eine Handreichung zur Anwendung des L75 sind in den der Ausschreibung angehangenen Dokumenten zu finden. Die über die Ausschreibung abgefragten Einheitspreise (Basispreise mit Ab-/Zuschläge) sind Festpreise für die Dauer des Rahmenvertrages und behalten auch dann ihre Gültigkeit, wenn Massenänderungen im Sinne des § 2 Abs. 3 VOB/B eintreten. Projektangaben Siehe Anhang A20. Termine Baustart Bauende Cluster A (Bauabschnitt 2) 01.02.2027 30.04.2028 Die vorgegebenen Termine der Baumaßnahme sind von Seiten des Auftragnehmers (AN) verbindlich einzuhalten und werden über die Abrufbestellungen definiert. Der Auftraggeber behält sich aber eine Terminverschiebung vor, wenn berechtigte Gründe dafür der Anlass sind (Koordination mit anderen Leitungsträgern oder Institutionen etc.).
+
+Lot description [DEU]:
+Bieter sind berechtigt, neben Angeboten auf einzelne Lose auch Bündelungsangebote abzugeben. Ein Bündelungsangebot ist ein Angebot, das für vom Auftraggeber vorgegebene Loskombinationen Rabatte/Preisnachlässe oder alternative Gesamtpreise gegenüber der Summe der Einzelpreise vorsieht. Folgende Bündelkombinationen sind möglich: In den Bündeln beinhaltete Lose Bündel 1 Los 1 und 2 TB und KM Strom Allmendingen
+
+Lot description [DEU]:
+Bieter sind berechtigt, neben Angeboten auf einzelne Lose auch Bündelungsangebote abzugeben. Ein Bündelungsangebot ist ein Angebot, das für vom Auftraggeber vorgegebene Loskombinationen Rabatte/Preisnachlässe oder alternative Gesamtpreise gegenüber der Summe der Einzelpreise vorsieht. Folgende Bündelkombinationen sind möglich: In den Bündeln beinhaltete Lose Bündel 2 Los 1, 2 und 3 Gesamtprojekt Allmendingen

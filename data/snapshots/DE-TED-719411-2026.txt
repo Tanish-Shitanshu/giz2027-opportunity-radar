@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 719411-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – ABW gGmbH - Fischerstr. - Gesamtstandort - VE M01 Bauhauptgewerbe (Multispace)
+Notice title [ENG]: Germany – Structural shell work – ABW gGmbH - Fischerstr. - Gesamtstandort - VE M01 Bauhauptgewerbe (Multispace)
+Procedure title [DEU]: ABW gGmbH - Fischerstr. - Gesamtstandort - VE M01 Bauhauptgewerbe (Multispace)
+Buyer [DEU]: Berliner Wasserbetriebe
+CPV: 45223220, 45112000, 45262310
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-16+01:00
+Procedure identifier: d2246096-cbee-4214-bc31-d4c66177fcd5
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung der Rohbau- und Erdarbeiten inkl. Gerüst für die Errichtung des Neubaus "Multispace" DIN 18300 Erdarbeiten DIN 18331 Betonarbeiten
+Lot title [DEU]: ABW gGmbH - Fischerstr. - Gesamtstandort - VE M01 Bauhauptgewerbe (Multispace)
+
+Lot description [DEU]:
+Errichtung eines eingeschossigen Rohbaus und die dazu notwendigen Erdarbeiten mit Bodenaustausch und Verlegung von Grundleitungen mit den Abmaßen von 26m x 19,2m in Stahlbeton inkl. umlaufend Stellung Gerüst - Aufbruch vorhandener großformatiger Betonplattenbefestigung - Teilabbruch der Betontragschicht - Teilabbruch des Pflasterbelages außen aus Betonverbundpflaster Dicke 100 mm - Abtragen des vorhandenen Oberbodens (Mutterboden) im Bereich der Rasenflächen - Teilabbruch der Borde aus Beton - Handaushub im Bereich von Bestandsleitungen oder Hindernissen - Boden, liefern, profilgerecht einbauen und verdichten in Baugruben - Arbeitsraum profilgerecht verfüllen, Einbauhöhe bis 1,00 m - Liefern und verlegen von Regenwasser-Grundleitungen aus Kunststoffrohrsystem für erdverlegte Leitungen unterhalb der Bodenplatte - Liefern und verlegen von Schmutzwasser-Grundleitungen aus Kunststoffrohrsystem für erdverlegte Leitungen unterhalb der Bodenplatte - Stahlbetonarbeiten an Fundamenten und Fundamentplatten, Wände, Stützen, Decken und Balken

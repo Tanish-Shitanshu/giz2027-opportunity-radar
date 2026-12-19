@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 132900-2026
+Notice type: cn-standard
+Publication date: 2026-02-25+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Wärmeversorgungsanlagen
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Wärmeversorgungsanlagen
+Procedure title [DEU]: Wärmeversorgungsanlagen
+Buyer [DEU]: Sprinkenhof GmbH
+CPV: 45331000, 45331100
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-26+01:00
+Procedure identifier: d9fb1cbc-a935-4d2c-abba-fb9952e26fcb
+Official language: DEU
+
+Procedure description [DEU]:
+Die Sprinkenhof GmbH errichtet im Auftrag der Sozialbehörde eine spezialisierte Einrichtung mit rd. 2.825 m² BGF für Kinder mit besonderem pädagogischen und psychiatrischen Betreuungsbedarf. Es entsteht ein sichelförmig gebogener 2,5 geschossiger Gebäudekomplex in Mischbauweise aus Stahlbeton, Mauerwerk und vorgehängter Holz-Außenwandfassade. In diesem sind Räumlichkeiten für drei Wohngruppen, Unterrichts-, Büro-, Sozial- und Therapieräume untergebracht. Im teilunterkellerten Untergeschoss befinden sich der Bewegungsraum und der Technikbereich. Das 4.746 m² große Grundstück wird so gestaltet, dass der natürliche Charme des Areals bewahrt bleibt. Ein zentraler Innenhof dient als Begegnungsort. Im südl. Teil des Grundstückes ist Platz für Spiel- und Freizeitflächen. Auf einem der Dächer wird eine Erlebnisfläche entstehen. Passend zur Nachbarbebauung wird die Casa Luna ein sehr grüner, erholsamer Ort sein, der den Kindern Platz zur Entfaltung und Heilung bietet. Für ein gutes Stadtklima sorgen künftig PV-Anlagen, extensive und intensive Dachbegrünung, eine Wärme-pumpe, Regenwassernutzung und eine rd. 108 m³ große Regenwasserrückhalterigole. ________________________________________________________________________________________________ Beschreibung der Leistung: Das Leistungsverzeichnis der Heizungs/Wärmeversorgungsanlagen umfasst im Groben: - 1 Stück Wärmepumpe Raumheizung Wärmequelle Luft 40 kW (Luftwasserwärmepumpe) - 1 Stück 2er Kaskade Frischwasserstation - 1 Stück Pufferspeicher 1500l (NT) - 5 Stück Diverse Umwälz-Kreiselpumpen - ca. 2200 m² Fußbodenheizung für Gussasphalt
+Lot title [DEU]: Wärmeversorgungsanlagen
+
+Lot description [DEU]:
+Die Sprinkenhof GmbH errichtet im Auftrag der Sozialbehörde eine spezialisierte Einrichtung mit rd. 2.825 m² BGF für Kinder mit besonderem pädagogischen und psychiatrischen Betreuungsbedarf. Es entsteht ein sichelförmig gebogener 2,5 geschossiger Gebäudekomplex in Mischbauweise aus Stahlbeton, Mauerwerk und vorgehängter Holz-Außenwandfassade. In diesem sind Räumlichkeiten für drei Wohngruppen, Unterrichts-, Büro-, Sozial- und Therapieräume untergebracht. Im teilunterkellerten Untergeschoss befinden sich der Bewegungsraum und der Technikbereich. Das 4.746 m² große Grundstück wird so gestaltet, dass der natürliche Charme des Areals bewahrt bleibt. Ein zentraler Innenhof dient als Begegnungsort. Im südl. Teil des Grundstückes ist Platz für Spiel- und Freizeitflächen. Auf einem der Dächer wird eine Erlebnisfläche entstehen. Passend zur Nachbarbebauung wird die Casa Luna ein sehr grüner, erholsamer Ort sein, der den Kindern Platz zur Entfaltung und Heilung bietet. Für ein gutes Stadtklima sorgen künftig PV-Anlagen, extensive und intensive Dachbegrünung, eine Wärme-pumpe, Regenwassernutzung und eine rd. 108 m³ große Regenwasserrückhalterigole. ________________________________________________________________________________________________ Beschreibung der Leistung: Das Leistungsverzeichnis der Heizungs/Wärmeversorgungsanlagen umfasst im Groben: - 1 Stück Wärmepumpe Raumheizung Wärmequelle Luft 40 kW (Luftwasserwärmepumpe) - 1 Stück 2er Kaskade Frischwasserstation - 1 Stück Pufferspeicher 1500l (NT) - 5 Stück Diverse Umwälz-Kreiselpumpen - ca. 2200 m² Fußbodenheizung für Gussasphalt

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 862548-2026
+Notice type: cn-standard
+Publication date: 2026-12-11+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 26E70320: TUC, verschiedene Institute Leibnizstraße, Campus Chemie - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 26E70320: TUC, verschiedene Institute Leibnizstraße, Campus Chemie - Rohbauarbeiten
+Procedure title [DEU]: 26E70320: TUC, verschiedene Institute Leibnizstraße, Campus Chemie - Rohbauarbeiten
+Buyer [DEU]: Land Niedersachsen vertreten durch das Staatliche Baumanagement Niedersachsen
+CPV: 45223220
+Place of performance (NUTS): DE916
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-11+01:00
+Procedure identifier: d552965e-f5c8-4ad6-899a-4d97ddbf949c
+Official language: DEU
+
+Procedure description [DEU]:
+TUC, verschiedene Institute Leibnizstraße Campus Chemie Rohbauarbeiten
+Lot title [DEU]: 26E70320: TUC, verschiedene Institute Leibnizstraße, Campus Chemie - Rohbauarbeiten
+
+Lot description [DEU]:
+TUC, verschiedene Institute Leibnizstraße Campus Chemie Rohbauarbeiten Sanierung eines Laborgebäudes (Geb. 1800) in zwei Bauabschnitten, Chemie-Campus TU Clausthal Umfang Sanierung 1 & 2 Bauabschnitt 4-geschossiges Laborgebäude (4.640 m² NRF), Erdarbeiten ca. 250 m³, Stahlbeton 80 m³, Bewehrungsstahl 23 t, Abdichtung ca. 200 m², Perimeterdämmung 150 m², KS-Mauerwerk 300 m², Innenputz 4.000 m², Einbau von Stahlträgern im Gebäude ca. 6 t, Herstellen von großen Durchbrüchen in Stb-Decken für Treppenhäuser 40 m², Partielles Öffnen und Schließen der Sohlplatte (60 m²) und Verlegung neuer Grundleitungen, Abbruch Fenster 33 Stk, Abbruch Gitterrostebenen in Versorgungsschächten 100 m², Diverse Kernbohrungen und Durchbrüche in Stb.Wänden und Decken und MW-Wänden herstellen und verschließen

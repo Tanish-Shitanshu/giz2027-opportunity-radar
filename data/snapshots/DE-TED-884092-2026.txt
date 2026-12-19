@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884092-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau eines Bürogebäudes B900 / Los 22 ‐ Lüftung
+Notice title [ENG]: Germany – Construction work – Neubau eines Bürogebäudes B900 / Los 22 ‐ Lüftung
+Procedure title [DEU]: Neubau eines Bürogebäudes B900 / Los 22 ‐ Lüftung
+Buyer [DEU]: KTE Kerntechnische Entsorgung Karlsruhe GmbH
+CPV: 45000000, 45331000
+Place of performance (NUTS): DE123
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 88cdadd4-1072-4153-8a88-8f04fb8f316b
+Official language: DEU
+
+Procedure description [DEU]:
+Lieferung und Ausführung der Lüftungsanlage für den Neubau Bürogebäude B900
+Lot title [DEU]: Neubau eines Bürogebäudes B900 / Los 22 ‐ Lüftung
+
+Lot description [DEU]:
+Lieferung und Ausführung der Lüftungsanlage für den Neubau Bürogebäude B900

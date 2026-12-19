@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 869927-2026
+Notice type: can-standard
+Publication date: 2026-12-15+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Hochschulen – 26E40214; Hochschule Hannover; Sanierung Teilbereich Bauteil 1A; Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for college buildings – 26E40214; Hochschule Hannover; Sanierung Teilbereich Bauteil 1A; Rohbauarbeiten
+Procedure title [DEU]: 26E40214; Hochschule Hannover; Sanierung Teilbereich Bauteil 1A; Rohbauarbeiten
+Buyer [DEU]: Land Niedersachsen vertreten durch das Staatliche Baumanagement Niedersachsen
+Winner [DEU]: THEODOR WELLIEHAUSEN Bauunternehmen GmbH
+CPV: 45214300, 45223220
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 962500 EUR
+Result value: 962500 EUR
+Estimated value: 789170.1 EUR
+Procedure identifier: 1164e074-c58a-4b19-9055-6da03d20927c
+Official language: DEU
+
+Procedure description [DEU]:
+26 E 40214; Hochschule Hannover; Sanierung Teilbereich Bauteil 1A; Rohbauarbeiten
+Lot title [DEU]: 26E40214; Hochschule Hannover; Sanierung Teilbereich Bauteil 1A; Rohbauarbeiten
+
+Lot description [DEU]:
+-Herstellung von 4 neuen Versorgungsschächten vom UG bis zum 4. OG, inkl. Gründungsarbeiten (Sohlplatte öffnen/schließen) innerhalb des Gebäudes. 530 qm Schachtfläche. -Bodenaushub innerhalb des Gebäudes lösen, lagern, entsorgen rd. 100 m³. - Bewehrungsanschlüsse einkleben verschiedene Durchmesser ca. 1.600 St. -Einschließlich Schneidarbeiten und Abbruch der Leichtkassettendecken im Schachtbereich, Fläche 200 m². -Grundleitungsarbeiten im UG, Sohlplatte öffnen inkl. Bodenaushub 120 m². -Rohbauarbeiten über alle Geschosse herstellen von Durchbrüchen und Kernbohrungen in unterschiedlicher Größe in Summe von rd. 150 Stück. -Oberlichter und Türöffnungen zumauern ca. 300 m². -Durchbrüche in Wänden und Decken verschließen 300 St. - Ausbetonieren von einzelnen Kassetten in den Leichtkassettendecken 65 St. -Abbruch bzw. Herstellung von Öffnungen in bestehende Stahlbetoninnenwände 50 m². -Einbau von Profilstahl und Bewehrungsstahl rd. 20 to. -Stahlbeton- und Mauerarbeiten im 5. OG ca. 150 m². -Putzarbeiten über alle Geschosse rd. 1.100 m².

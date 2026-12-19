@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 657620-2026
+Notice type: can-standard
+Publication date: 2026-09-24+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Kreativareal Stadtlagerhaus - 3321 Baumeister Kopfbau II
+Notice title [ENG]: Germany – Structural shell work – Kreativareal Stadtlagerhaus - 3321 Baumeister Kopfbau II
+Procedure title [DEU]: Kreativareal Stadtlagerhaus - 3321 Baumeister Kopfbau II
+Buyer [DEU]: das Stadtwerk Regensburg GmbH
+Winner [DEU]: Wittl Bau GmbH
+CPV: 45223220, 45262310, 45262311, 45262522, 45262300, 45000000
+Place of performance (NUTS): DE232
+Procedure type: neg-wo-call
+Contract nature: works
+Total value: 197593.26 EUR
+Result value: 197593.26 EUR
+Procedure identifier: 56414c8e-6a24-4a96-983d-20bfe6ee2b96
+Official language: DEU
+
+Procedure description [DEU]:
+Der Auftraggeber, die das Stadtwerk Regensburg GmbH, plant die Umnutzung der ehemaligen Getreidelagerhallen im Auweg in Regensburg in ein sogenanntes Kreativareal. Die Nutzung des Kreativareals ist vielfältig geplant und speziell für die Bedürfnisse der Kreativwirtschaft der Stadt Regensburg zugeschnitten. Im Detail werden Flächen für Handwerksbetriebe, Co-Working, Büroflächen sowie ein Veranstaltungsbereich mit Gastronomie umgesetzt. Dieses Gewerk beinhaltet die Baumeisterarbeiten im Kopfbau, insbesondere dort anfallende Ortbeton- und KS-Mauerwerksarbeiten.
+Lot title [DEU]: Kreativareal Stadtlagerhaus - 3321 Baumeister Kopfbau II
+
+Lot description [DEU]:
+Der Auftraggeber, die das Stadtwerk Regensburg GmbH, plant die Umnutzung der ehemaligen Getreidelagerhallen im Auweg in Regensburg in ein sogenanntes Kreativareal. Die Nutzung des Kreativareals ist vielfältig geplant und speziell für die Bedürfnisse der Kreativwirtschaft der Stadt Regensburg zugeschnitten. Im Detail werden Flächen für Handwerksbetriebe, Co-Working, Büroflächen sowie ein Veranstaltungsbereich mit Gastronomie umgesetzt. Dieses Gewerk beinhaltet die Baumeisterarbeiten im Kopfbau, insbesondere dort anfallende Ortbeton- und KS-Mauerwerksarbeiten.

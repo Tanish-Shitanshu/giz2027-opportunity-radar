@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 600898-2026
+Notice type: cn-standard
+Publication date: 2026-09-01+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 41EU/26 Erd-, und Rohbauarbeiten - IGS Trier_Sanierung und Erweiterung Geb. L
+Notice title [ENG]: Germany – Structural shell work – 41EU/26 Erd-, und Rohbauarbeiten - IGS Trier_Sanierung und Erweiterung Geb. L
+Procedure title [DEU]: 41EU/26 Erd-, und Rohbauarbeiten - IGS Trier_Sanierung und Erweiterung Geb. L
+Buyer [DEU]: Stadt Trier
+CPV: 45223220, 45112000, 45232450
+Place of performance (NUTS): DEB21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-01+02:00
+Procedure identifier: b4fb99c2-2a66-4345-8111-959f28bd6890
+Official language: DEU
+
+Procedure description [DEU]:
+Bei den ausgeschriebenen Arbeiten handelt es sich um Erdarbeiten (ca. 1.450 m3 Aushub), Entwässerungsarbeiten im und außerhalb des Baufeldes (ca. 200 m Grundleitungen), Ertüchtigung der Treppen im Bestand, sowie Mauerwerksarbeiten im Bestand (ca. 760 m2). Beton- und Stahlbetonarbeiten sowie Mauerwerksarbeiten zur Errichtung des Anbau (3-geschossigen Baukörpers Abmessungen ca. 33,80m x 8,60m, auf einer tragenden Bodenplatte und Außen- ,Innenwände sowie Decken aus Ortbeton, bzw. Mauerwerk und Arbeiten an den Übergängen zum Bestandsbaukörper.
+Lot title [DEU]: 41EU/26 Erd-, und Rohbauarbeiten - IGS Trier_Sanierung und Erweiterung Geb. L
+
+Lot description [DEU]:
+Bei den ausgeschriebenen Arbeiten handelt es sich um Erdarbeiten (ca. 1.450 m3 Aushub), Entwässerungsarbeiten im und außerhalb des Baufeldes (ca. 200 m Grundleitungen), Ertüchtigung der Treppen im Bestand, sowie Mauerwerksarbeiten im Bestand (ca. 760 m2). Beton- und Stahlbetonarbeiten sowie Mauerwerksarbeiten zur Errichtung des Anbau (3-geschossigen Baukörpers Abmessungen ca. 33,80m x 8,60m, auf einer tragenden Bodenplatte und Außen- ,Innenwände sowie Decken aus Ortbeton, bzw. Mauerwerk und Arbeiten an den Übergängen zum Bestandsbaukörper.

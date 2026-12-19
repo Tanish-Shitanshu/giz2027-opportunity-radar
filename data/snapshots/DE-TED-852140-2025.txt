@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 852140-2025
+Notice type: pin-only
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Generalsanierung der Dreifachsporthalle Weißenburg
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Generalsanierung der Dreifachsporthalle Weißenburg
+Procedure title [DEU]: Generalsanierung der Dreifachsporthalle Weißenburg
+Buyer [DEU]: Landkreis Weißenburg-Gunzenhausen
+CPV: 45111000, 45214000
+Place of performance (NUTS): DE25C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die Dreifachsporthalle Weißenburg wird ab voraussichtlich April 2026 kernsaniert.

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884759-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – VE51_Lüftung-MSR
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – VE51_Lüftung-MSR
+Procedure title [DEU]: VE51_Lüftung-MSR
+Buyer [DEU]: Magistrat der Stadt Lorsch
+Winner [DEU]: Ing. Elmar Bey GmbH & Co. KG
+CPV: 45331000, 45331200, 45331210
+Place of performance (NUTS): DE715
+Procedure type: open
+Contract nature: works
+Total value: 772158.73 EUR
+Result value: 772158.73 EUR
+Procedure identifier: 07a2c964-1c6e-48ff-83ae-df14e596ae9a
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Nibelungenhalle Lorsch Hier: Ausschreibung "Lüftung-MSR"
+Lot title [DEU]: VE51_Lüftung-MSR
+
+Lot description [DEU]:
+Raumlufttechnische Anlagen, Lüftungsgeräte mit Wärmerückgewinnung, Innenaufstellung. Fortluft über Dach, Außenluft über Fassade oder Dach. Zu- und Abluftkanäle und -leitungen unter den Geschossdecken. 1 St. Lüftungsgerät 16.750m³/h 3 St. Lüftungsgerät ca. 1.700 bis 2.100 m³/h jeweils zum RLT-Gerät gehörende Regelung, Kanalrauchschalter. 1 St. Lamellenhaube ca. 2.000 m³/h 2 St. Ausblasbogen 135° ca. 3.750 m³/h und 16.700 m³/h 3 St. gedämmte Flachdachdurchführung 2 St. Wetterschutzgitter Fassade ca. 4.000 m³/h und 17.000 m³/h ca. 420 m Wickelfalzrohr NW 100 - 315 mm, ca. 400 Formstücke ca. 30 St. Einbaugeräte / Volumenstromregler ca. 40 St. Rohrschalldämpfer ca. 20 St. Brandschutzklappen / Federrücklauf NW 100 - 250 mm, einschl. Vermörtelung ca. 1.000 m² Luftkanal verzinkt L1 - L4 ca. 750 m² Formteile F1 - F5 ca. 14 St. Jalousieklappen mit Antrieb ca. 20 St. Kulissenschalldämpfer ca. 40 St. Brandschutzklappen / Federrücklauf, einschl. Vermörtelung ca. 600 m² Kanaldämmung Mineralfaser ca. 10 m² brandschutztechn. Verkleidung Calcium-Silikat ca. 20 m² brandschutztechn. Verkleidung Mineralwolle ca. 90 St. Zu- und Ablufttellerventile ca. 30 St. Zu- und Abluftdeckenauslässe ca. 40 St. Zu- und Abluftlamellengitter ca. 20 St. Schlitzauslässe mit Anschlusskästen 1 St. Klima-Splitanlage 5 kW, Innen Deckenkassette Dichtheitsprüfung an 10 Kanalnetzabschnitten Durchführung Hygiene-Erstinspektion je Anlage. Gebäudeautomation, Automationseinrichtung zur Ansteuerung einer Wärmepumpenanlage sowie von vier Lüftungsgeräten. Die Kaskaden-Wärmepumpenanlage sowie die Lüftungsgeräte verfügen über jeweils eigene Grundregelungen, an diese wird angebunden. 1 St. Installationsschwerpunkt DDC, Touchscreen 8 St. Anlagenbilder ca. 375 Datenpunkte (BA, AA, BE, AE) ca. 1.700 Datenpunkte (Verarbeitungsfunktionen) 2 St. Schaltschränke bodenstehend 6 St. Schaltkästen wandhängend ca. 85 Kanäle in lokaler Vorrangbedieneinheit 4 St. Drehstromzähler ca. 350 Kabelanschlüsse NYM 3x1,5 bis 5x10mm², J-Y(ST)Y 2x2x0,8 bis 10x2x08 ca. 45 Temperatur- und Feuchte-Messwertgeber ca. 6 St. Heizungsventile mit Stellantrieb 4 St. Lokale Bedientableau 8 St. Differenzdruck-Messwertgeber Lüftung ca. 2.200 m Kabel NYM 3x1,5 bis 5x10mm² ca. 2.500 m Kabel J-Y(ST)Y 2x2x0,8 bis 10x2x0 ca. 10 Brandschottungen Massivwand ca. 90 m Kabelrinne

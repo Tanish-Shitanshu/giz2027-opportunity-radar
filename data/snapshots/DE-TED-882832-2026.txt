@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882832-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Zentralheizungen – Heizungsarbeiten
+Notice title [ENG]: Germany – Central-heating installation work – Heizungsarbeiten
+Procedure title [DEU]: Heizungsarbeiten
+Buyer [DEU]: Der Kreisausschuss, Hochbau- und Liegenschaftsamt
+Winner [DEU]: Bott Heizung Lüftung Sanitär GmbH
+CPV: 45331100
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 370073.77 EUR
+Result value: 370073.77 EUR
+Procedure identifier: aa809e56-10e9-4310-b934-5b7c1f5329d7
+Official language: DEU
+
+Procedure description [DEU]:
+Heizungsarbeiten für die Erweiterung der Paul-Maar-Schule in Flörsheim am Main Viergeschossiger Neubau (3 Vollgeschosse und 1 Staffelgeschoss mit Technikraum für Heiz- und Raumlufttechnik) befinden sich überwiegend Klassen- und Gruppenräume, eine Aufbereitungsküche, eine Mensa, eine Bibliothek sowie die üblichen Nebenräume wie Toiletten, Lager, Geräteräume sowie Putzmittelräume.
+Lot title [DEU]: Heizungsarbeiten
+
+Lot description [DEU]:
+-Heizungswasseraufbereitung -Warmwassererzeugung -Heizflächen, Fußbodenheizung -Heizungsleitungen -Armaturen -Umwälzpumpen -Wärme- und Brandschutzdämmung für Heizungs u. Leitungskomponenten -Brandschottungen etc.

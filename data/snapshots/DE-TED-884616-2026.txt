@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884616-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – LOS 06 Betonkernaktivierung
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – LOS 06 Betonkernaktivierung
+Procedure title [DEU]: LOS 06 Betonkernaktivierung
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Rostock, die Bundesrepublik Deutschland vertretend
+CPV: 45331000
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-22+01:00
+Procedure identifier: d4b33a68-123b-4dd6-8d0e-78dd36b0e392
+Official language: DEU
+
+Procedure description [DEU]:
+Betonkernaktivierung einer Bodenplatte für ein Werkstattgebäude ca. 0,8 Meter stark (1870 m² Grundfläche, 11.500 m Rohrlänge). Die Verlegung erfolgt unter erschwerten Bedingungen.
+Lot title [DEU]: LOS 06 Betonkernaktivierung
+
+Lot description [DEU]:
+Betonkernaktivierung einer Bodenplatte für ein Werkstattgebäude ca. 0,8 Meter stark (1870 m² Grundfläche, 11.500 m Rohrlänge). Die Verlegung erfolgt unter erschwerten Bedingungen.

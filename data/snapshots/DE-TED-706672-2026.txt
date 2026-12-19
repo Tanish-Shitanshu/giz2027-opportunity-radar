@@ -1,0 +1,14 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 706672-2026
+Notice type: pin-only
+Publication date: 2026-10-13+02:00
+Notice title [DEU]: Deutschland – Reparatur und Wartung von Messgeräten – Mechanische Fertigungs- und Montagearbeiten von wissenschaftlichen Geräten und Apparaturen im JRC Karlsruhe
+Notice title [ENG]: Germany – Repair and maintenance services of measuring apparatus – Mechanische Fertigungs- und Montagearbeiten von wissenschaftlichen Geräten und Apparaturen im JRC Karlsruhe
+Procedure title [DEU]: Mechanische Fertigungs- und Montagearbeiten von wissenschaftlichen Geräten und Apparaturen im JRC Karlsruhe
+Buyer [DEU]: Europäische Kommission, Gemeinsame Forschungsstelle (JRC)
+CPV: 50411000, 45255400, 71334000, 71350000, 45351000, 45223800
+Contract nature: services
+Official language: DEU
+
+Procedure description [DEU]:
+Mechanische Fertigungs- und Montagearbeiten von wissenschaftlichen Geräten, Handschuhkästen und Heißen Zellen und Apparaturen im JRC Karlsruhe

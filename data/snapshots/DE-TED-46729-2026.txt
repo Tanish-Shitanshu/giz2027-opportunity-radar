@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 46729-2026
+Notice type: cn-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung GS Deichhorst / Waldorfkindergaten - Stahlbau
+Notice title [ENG]: Germany – Construction work – Erweiterung GS Deichhorst / Waldorfkindergaten - Stahlbau
+Procedure title [DEU]: Erweiterung GS Deichhorst / Waldorfkindergaten - Stahlbau
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45000000, 45262410
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Estimated value: 0.01 EUR
+Tender deadline: 2026-03-19+01:00
+Procedure identifier: a1c274b0-0a8a-4714-8c52-26950b4cc7aa
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Deichhorst entsteht als kompakter, dreigeschossiger Neubau im KfW-40-Standard mit Bauteilen im Passivhausstandard. Die tragende Konstruktion besteht überwiegend aus Stahlbeton, das extensiv begrünte Flachdach ist großflächig mit Photovoltaikmodulen belegt. Das zurückspringende Technikgeschoss als Stahlleichtbau auf dem Dach, ist mit Sandwichelementen verkleidet und nimmt die Lüftungstechnik auf. Die Fassade wird als Klinkerfassade mit Pfosten-Riegel-Fenstern aus Holz-Aluminium und farbigen Glaselementen ausgeführt. Im Inneren sind zwei Hauptnutzungsbereiche vorgesehen: ein Kitabereich im Erdgeschoss für 2 Gruppen, mit dazugehörigen Nebenräumen, sowie Mensa, eine Ausgabeküche, Musikraum und ein multifunktional nutzbarer Raum. Im 1. OG sind der Schulbereich mit einem Jahrgangsclustern, sowie Lehrerbüros, Therapieraum und Bibliothek.
+Lot title [DEU]: Erweiterung GS Deichhorst / Waldorfkindergaten - Stahlbau
+
+Lot description [DEU]:
+Stahlbauarbeiten Hallenbau Fassadenarbeiten Herstellen und Montage einer Stahlhallen-Konstruktion, als Technikgeschoss einschl. der Fassadenbekleidung

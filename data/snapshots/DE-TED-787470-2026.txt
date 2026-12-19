@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 787470-2026
+Notice type: cn-standard
+Publication date: 2026-11-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fernstraßen und Straßen – 26E Strassenbauarbeiten
+Notice title [ENG]: Germany – Construction work for highways, roads – 26E Strassenbauarbeiten
+Procedure title [DEU]: 26E Strassenbauarbeiten
+Buyer [DEU]: Staatliches Bauamt Bayreuth
+CPV: 45233100
+Place of performance (NUTS): DE249
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-15+01:00
+Procedure identifier: 823bceec-1dd5-499e-8b5d-3037f3dda646
+Official language: DEU
+
+Procedure description [DEU]:
+Oberbodenabtrag: ca. 48.000 m³ Oberbodenauftrag: ca. 20.000 m³ Rasenansaat ca. 54.100 m² Fläche mähen (mehrfach) ca. 225.000 m² Vegetationsfläche bearbeiten ca. 225.000 m² Bauzeitl. EW-Gräben ca. 4.500 m Erdabtrag: ca. 180.000 m³ Erdauftrag: ca. 225.000 m³ Boden des AG einbauen ca. 40.000 m³ Boden liefern ca. 5.000 m³ Planum herstellen: ca. 47.000 m² RRB inkl. Absetzbecken + Ein- und Auslaufbauwerke, Zaunanlagen etc. 2 St Bindiger Boden liefern (RRB’s): ca. 500 m³ Frostschutz: ca. 21.500 m³ Füllmasse Bankett: ca. 4.000 m³ Deckschicht Splitt Sand: ca. 7.500 m² Schacht Kunststoff: ca. 80 st. Schacht Beton: ca. 60 st. Straßensinkkasten: ca. 30 st. Durchlässe ca. 15 st. Rohrleitungen Kunststoff: ca. 4.000 m Rohrleitungen Stahlbeton: ca. 660 m Sickerleitung: ca. 2.600 m Asphalt ausbauen + wiederherstellen ca. 2.950 m² Asphalt neu: ca. 7.500 m² Geh- und Radweg ca. 550 m² Bordsteine herstellen: ca. 1.150 m Bankett: ca. 4.200 m² Mulden 1 bis 5: ca. 2.250 m Graben 1 bis 4: ca. 2.400 m Versickerungsmulde: ca. 1.250 m Amphibiendurchlass: ca. 150 m Amphibienleiteinrichtungen: ca. 565 m
+Lot title [DEU]: 26E Strassenbauarbeiten
+
+Lot description [DEU]:
+Oberbodenabtrag: ca.48.000 m³;Oberbodenauftrag: ca.20.000 m³;Rasenansaat ca.54.100 m²;Fläche mähen (mehrfach) ca. 225.000 m²;Vegetationsfl bearbeiten ca.225.000 m²;Bauzeitl. EW-Gräben ca. 4.500 m;Erdabtrag:ca.180.000 m³;Erdauftrag ca. 225.000 m³;Boden des AG einb ca.40.000 m³;Boden liefern ca. 5.000 m³;Planum herst ca.47.000 m²;RRB inkl. Absetzbecken + Ein- u Auslaufbauwerke, Zaunanlagen etc. 2 St;Bindiger Boden liefern (RRBs): ca.500 m³;Frostschutz: ca.21.500 m³;Füllmasse Bankett: ca.4.000 m³;Deckschicht Splitt Sand: ca.7.500 m²;Schacht Kunststoff: ca. 80 st.;Schacht Beton: ca.60 st.;Straßensinkkasten: ca.30 st.;Durchlässe ca.15 St.;Rohrl.Kunststoff: ca.4.000 m;Rohrleitungen Stahlbeton: ca. 660 m;Sickerleitung: ca.2.600 m;Asphalt ausbauen+wiederherstellen ca. 2.950 m²;Asphalt neu: ca.7.500 m²;Geh- und Radweg ca. 550 m²;Bordsteine herstellen: ca. 1.150 m;Bankett: ca. 4.200 m²;Mulden 1 bis 5: ca. 2.250 m;Graben 1 bis 4: ca. 2.400 m;Versickerungsm ca. 1250 m;Amphibiendurchlass ca. 150m;

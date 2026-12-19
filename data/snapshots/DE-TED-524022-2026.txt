@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 524022-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Dachabdichtung und -begrünung Haus 3
+Notice title [ENG]: Germany – Roof insulation work – Dachabdichtung und -begrünung Haus 3
+Procedure title [DEU]: Dachabdichtung und -begrünung Haus 3
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45261410, 45112713
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-04+02:00
+Procedure identifier: 2a8b91c2-8e37-47d8-82a9-ad8f15f5343e
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung beeinhaltet die Dachabdichtungs-, Klempnerarbeiten und Dachbegrünungsarbeiten am Haus 3
+Lot title [DEU]: Dachabdichtung und -begrünung Haus 3
+
+Lot description [DEU]:
+ca. 2.700 m2 gedämmter Flachdachaufbau (Steinwolle) mit 2-lagiger bituminöser Abdichtung 13 Stk Lichtbänder ca. 200 m Mauer- und Attikaabdeckungen Aluminiumblech ca. 2.700 m2 Dachbegrünung incl. Fertigstellungspflege / Entwicklungspflege ca. 473 m Kiesstreifen auf Dachflächen

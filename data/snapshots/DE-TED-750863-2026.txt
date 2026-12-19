@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 750863-2026
+Notice type: pin-only
+Publication date: 2026-10-29+01:00
+Notice title [DEU]: Deutschland – Oberflächenbeschichtungsarbeiten – Ersatzneubauten für den Müllabfuhrbetrieb Raubling - Bodenbeschichtungen für Gebäude 2
+Notice title [ENG]: Germany – Surface coating construction work – Ersatzneubauten für den Müllabfuhrbetrieb Raubling - Bodenbeschichtungen für Gebäude 2
+Procedure title [DEU]: Ersatzneubauten für den Müllabfuhrbetrieb Raubling - Bodenbeschichtungen für Gebäude 2
+Buyer [DEU]: Landkreis Rosenheim - Kreiseigener Hochbau
+CPV: 45233228
+Place of performance (NUTS): DE21K
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Bodenbeschichtungen für Gebäude 2: 1. Kugelstrahlen - 500m² 2. Ausgleichen u. Abschleifen v. Bodenoberfläche 1-3mm - 480m² 3. Ausgleichen u. Abschleifen v. Bodenoberfläche 3-5mm - 480m² 4. Ausgleichen u. Abschleifen v. Sockelbereichen h=15-50cm - 350m 5. Wand-/Bodenanschlüssen Hohlkehlen - 400m 6. Grundierung Estrich- und Betonbodenflächen 2K-Epoxidharz - 500m² 7. Grundierung Holzhypriddecke 2K-Epoxidharz - 450m² 8. Grundierung Sockelbereiche h=15-50cm - 350m 9. Lunker in der grundierten Flächen verschließen - 900m² 10. Beschichtung, 2K-Epoxidharz, R10 - 200m² 11. Beschichtung, 2K-Epoxidharz, Holzhypriddecke R10 - 450m² 12. Beschichtung, 2K-Epoxidharz, R10, LKW-befahrbar - 270m² 13. Beschichtung, 2K-Epoxidharz, R12 V6 - 60m² 14. Beschichtung, 2K-Epoxidharz, Waschhalle, R10 - 45m² 15. Beschichtung, 2K-Epoxidharz, Sockelbereiche - 350m 16. Beschichtung, 2K-Epoxidharz, Stützen - 7 Stk. 17. Abschlussprofil für 2K-Epoxidharz Abdichtung - 10m 18. Schlussreinigung und Einpflege der Bodenbeschichtung - 970m² 19. Anarbeiten an Bodendurchbrüche versch, Größen - 70 Stk.

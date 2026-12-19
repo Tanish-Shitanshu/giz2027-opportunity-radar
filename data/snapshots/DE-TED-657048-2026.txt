@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 657048-2026
+Notice type: cn-standard
+Publication date: 2026-09-23+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Feuerwehrgerätehaus der Freiwilligen Feuerwehr Berggießhübel / Los 302 Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau Feuerwehrgerätehaus der Freiwilligen Feuerwehr Berggießhübel / Los 302 Rohbau
+Procedure title [DEU]: Neubau Feuerwehrgerätehaus der Freiwilligen Feuerwehr Berggießhübel / Los 302 Rohbau
+Buyer [DEU]: Stadt Bad Gottleuba - Berggießhübel
+CPV: 45223220
+Place of performance (NUTS): DED2F
+Procedure type: open
+Contract nature: works
+Total value: 600000 EUR
+Estimated value: 600000 EUR
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: 01a0c3f4-b7e2-4aac-b691-1403bd6bd64e
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Feuerwehrgerätehaus der Freiwilligen Feuerwehr Berggießhübel / Los 302 Rohbau
+Lot title [DEU]: Neubau Feuerwehrgerätehaus der Freiwilligen Feuerwehr Berggießhübel / Los 302 Rohbau
+
+Lot description [DEU]:
+Gegenstand des Loses sind die Erd-, Entwässerungs- und Rohbauarbeiten für den Neubau. Die Leistung umfasst im Wesentlichen das Aufbrechen und Entsorgen vorhandener bituminöser Befestigungen (rd. 526 m²), den Baugruben- und Schachtaushub in Lehmböden mit Abtransport und Entsorgung (rd. 213 m³) sowie den Einbau der Frostschutzschicht (rd. 131 m³). Im Bereich Entwässerung ist eine Grundleitung aus KG-2000-Rohren DN 150 und DN 300 (rd. 205 m) herzustellen. Der Rohbau umfasst Ortbetonarbeiten für Streifenfundamente und die Fundamentplatte in C25/30 (XC2, d = 25 cm; rd. 466 m² zzgl. 53 m³ Streifenfundamente) einschließlich Perimeterdämmung (100 mm, rd. 416 m²), tragende und nichttragende Wände aus Kalksandstein-Planelementen (KS-XL, t = 17,5/20/24 cm; rd. 571 m²) sowie eine Filigrandecke C25/30 (d = 22 cm, rd. 243 m²). Ergänzend sind Fertigteile zu liefern und zu montieren: 14 Stahlbeton-Stützen (30/50 cm) mit angeformten Fundamenten sowie rd. 256 m² Sandwich-Fassadenplatten (SWP1, d = 38 cm) als Hallenfassade.

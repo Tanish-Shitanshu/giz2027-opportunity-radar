@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 308980-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Ederhof / Planung u. Errichtung schlüsselfertig + betriebsbereit durch TU auf Grundlage einer FLB
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Ederhof / Planung u. Errichtung schlüsselfertig + betriebsbereit durch TU auf Grundlage einer FLB
+Procedure title [DEU]: Ederhof / Planung u. Errichtung schlüsselfertig + betriebsbereit durch TU auf Grundlage einer FLB
+Buyer [DEU]: Rudolf-Pichlmayr-Stiftung
+CPV: 45215100, 45200000, 45215140, 71200000, 71320000
+Place of performance (NUTS): AT333
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: e8d0a554-db14-4f3d-995a-5dcdd8ecdaf3
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand des Vergabeverfahrens ist die Erbringung von Planungs- und Bauleistungen für die bauliche Erweiterung des Rehabilitationszentrums Ederhof in Stronach/Osttirol. Das Zentrum richtet sich an Kinder und Jugendliche vor oder nach Organtransplantation sowie deren Familien. Es handelt sich um eine investive, von der Bundesrepublik Deutschland geförderte Maßnahme mit hohen Anforderungen an Nachhaltigkeit und Energieeffizienz. Nach einem Architektenwettbewerb wurde ein Architekturbüro mit der Objektplanung nach HOAI (LPH 1–4, bis Genehmigungsplanung) beauftragt; erste Leitdetails der LPH 5 liegen vor. Die Fachplanungen wurden gesondert ausgeschrieben und vergeben. Ein Totalunternehmer soll nun auf Basis einer Funktionalen Leistungsbeschreibung und der Leitdetails die Ausführungsplanung erstellen und das Bauvorhaben realisieren.
+Lot title [DEU]: Ederhof / Planung u. Errichtung schlüsselfertig + betriebsbereit durch TU auf Grundlage einer FLB
+
+Lot description [DEU]:
+Vorgesehen ist die Errichtung eines siebengeschossigen (vier Obergeschosse, drei Untergeschosse) Neubaus in Hanglage im direkten Kontext der historischen Bestandsbebauung des Ederhofs. Das Bauvolumen lässt sich in zwei grundsätzliche Nutzungsbereiche einteilen: Der fünfgeschossige vertikale Turmbau beinhaltet sämtliche verwaltungstechnische, therapeutische und pädagogische Nutzungen. Diese Ebenen verfügen über einen umlaufenden Austritt. Der zweigeschossige Wohnriegel erstreckt sich horizontal unterhalb des Turmes und dient als Beherbergungsstätte für Patient/innen und begleitende Familienmitglieder für den jeweiligen Aufenthaltszeitraum. Das Gebäude wird freistehend in Holzskelettbauweise geplant. Aus Gründen der Hangsicherung/-abfangung, der Erdbebensicherheit sowie des Brandschutzes werden alle dafür relevanten sowie erdberührenden Bauteile aus Stahlbeton hergestellt. Die Fassade besteht hauptsächlich aus einer hinterlüfteten Holzkonstruktion mit vertikaler Lattung. Die Maßnahme umfasst rund 3.000 m² NUF. Die Stiftung sucht nunmehr einen leistungsstarken und verlässlichen Partner zur Umsetzung der für das ausgeschriebene Bauvorhaben benötigten weiteren Planungs- sowie Bauleistungen. Die bauliche Realisierung des Erweiterungsbaus soll durch einen Totalunternehmer durchgeführt werden. Für die Stiftung ist dabei die Einhaltung ihres Kostenziels unabdingbar. Für den Fall, dass nach Ende der Verhandlungsphase ein wirtschaftliches Pauschalfestpreisangebot nicht abgegeben werden kann, behält sich die Stiftung vor, die Ausschreibung aufzuheben oder optional zunächst eine sog. Planungsvertiefungsphase durchzuführen, wobei dieser Schritt in der freien Entscheidung der Stiftung liegt. In diesem Fall würde der Bieter mit dem nach Prüfung wirtschaftlichsten finalen Angebot zunächst nur damit beauftragt, eine Überprüfung der bereits vorliegenden Planung vorzunehmen und Möglichkeiten einer Optimierung aufzuzeigen, mit denen das Kostenziel der Stiftung erreicht werden und ein, das Kostenziel einhaltendes, finales Pauschalpreisangebot abgegeben werden kann. Nähere Einzelheiten sind den Vergabeunterlagen zu entnehmen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 694175-2026
+Notice type: cn-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Vorhangfassade (VHF) Holz Relief Schalung
+Notice title [ENG]: Germany – Facade work – FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Vorhangfassade (VHF) Holz Relief Schalung
+Procedure title [DEU]: FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Vorhangfassade (VHF) Holz Relief Schalung
+Buyer [DEU]: Stadt Nürnberg vertreten durch WBG KOMMUNAL GmbH
+CPV: 45443000, 45422000
+Place of performance (NUTS): DE259
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-11+01:00
+Procedure identifier: 55953ac3-6d21-414c-82fb-9f86c410a38f
+Official language: DEU
+
+Procedure description [DEU]:
+Der Leistungsumfang umfasst sämtliche Liefer- und Montageleistungen für die Außenwandverkleidung als VHF-Holz Relief Fassade, einschl. Unterkonstruktion, Befestigungsmittel, Holzfaserdämmung, Anschlüsse an Laibungsbekleidungen und durchgehende Fensterbänke, Nebenleistungen (Werkplanung, Terminplanung, Bemusterung, Herstellung, Lieferung, abschnittweise Montage). Menge: 1.300m2, Ausführungsort: 1.OG
+Lot title [DEU]: FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Vorhangfassade (VHF) Holz Relief Schalung
+
+Lot description [DEU]:
+Der Leistungsumfang umfasst sämtliche Liefer- und Montageleistungen für die Außenwandverkleidung als VHF-Holz Relief Fassade, einschl. Unterkonstruktion, Befestigungsmittel, Holzfaserdämmung, Anschlüsse an Laibungsbekleidungen und durchgehende Fensterbänke, Nebenleistungen (Werkplanung, Terminplanung, Bemusterung, Herstellung, Lieferung, abschnittweise Montage). Menge: 1.300m2, Ausführungsort: 1.OG

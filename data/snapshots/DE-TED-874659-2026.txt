@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 874659-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Rohbauarbeiten Neubau Sport- und Festhalle Tennenbronn
+Notice title [ENG]: Germany – Construction work – Rohbauarbeiten Neubau Sport- und Festhalle Tennenbronn
+Procedure title [DEU]: Rohbauarbeiten Neubau Sport- und Festhalle Tennenbronn
+Buyer [DEU]: Große Kreisstadt Schramberg, Fachbereich Umwelt und Technik
+CPV: 45000000, 45200000, 45223220
+Place of performance (NUTS): DE135
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-27+01:00
+Procedure identifier: b355d646-7532-4e4e-8c11-4a1302cd7c80
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Schramberg plant am Ortsrand von Tennenbronn eine neue Sport- und Festhalle, welche den Vereinen für diverse Veranstaltungen dienen soll. Die Gründung der Halle erfolgt über Streifenfundamente mit einzelnen Brunnengründungen. Die Bodenplatte wird aus Stahlbeton errichtet. Die Decke über den Sanitärräumen wird als Stahlbetondecke ausgebildet. Die erdberührten Außenwände werden in Massivbauweise aus Beton errichtet. Alle weiteren Außenwände sind in Holzrahmenbauweise geplant. Der Großteil der tragenden Innenwände ist ebenfalls in Holzrahmenbauweise und als Brettsperrholzwände geplant. Hallengröße ca. 53 m x 30 m
+Lot title [DEU]: Rohbauarbeiten Neubau Sport- und Festhalle Tennenbronn
+
+Lot description [DEU]:
+Erd- und Tiefbauarbeiten mit Grundleitungen für Schmutz- und Regenwasser, sowie eine Geothermieleitung. Beton- und Stahlbetonarbeiten für Bodenplatte. Erdberührende Wände und Decken mit zum Teil Einlegearbeiten. Drän- und Abdichtungsarbeiten. Offene Wasserhaltung Bodenaushub lagern, wiedereinbauen und teilweise entsorgen

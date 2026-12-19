@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 730293-2026
+Notice type: can-standard
+Publication date: 2026-10-22+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – 2026-1004973_Flughafen München_Fußgängerunterführung Knoten West Null
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – 2026-1004973_Flughafen München_Fußgängerunterführung Knoten West Null
+Procedure title [DEU]: 2026-1004973_Flughafen München_Fußgängerunterführung Knoten West Null
+Buyer [DEU]: Flughafen München GmbH
+CPV: 45221000, 45111100, 45221211
+Place of performance (NUTS): DE21B
+Procedure type: open
+Contract nature: works
+Procedure identifier: fa823946-6fad-48b1-8f7b-f6efe5ca3848
+Official language: DEU
+
+Procedure description [DEU]:
+Beim Knoten West Eins am Flughafen München ist der Ersatzneubau einer bestehenden Fußgängerunterführung geplant.
+Lot title [DEU]: 2026-1004973_Flughafen München_Fußgängerunterführung Knoten West Null
+
+Lot description [DEU]:
+Die bestehende Fußgängerunterführung aus Stahlbeton beim Knoten West Eins hat die Abmessungen LxBxH von 2,50mx2,50mx35,00m. Die neue Fußgängerunterführung ist in monolithischer Ortbetonbauweis mit den Abmessungen LxBxH i. M. von 36,70mx10,30mx3,20m i.M. zu errichten. Die Bauarbeiten sind in offener Bauweise geplant. Im Zuge der Abbrucharbeiten muss zunächst die bestehende fünfstreifige Straße einschließlich Beleuchtungs- und Schutzeinrichtungen zurückgebaut werden. Im Zuge der Abbruch- und Wiederherstellungsarbeiten sind die bestehenden Kanäle für die Straßenentwässerung zu sichern und teilweise umzuverlegen. Nach Fertigstellung der neuen Unterführung ist die Straße wie im Bestand vorhanden wieder herzustellen.

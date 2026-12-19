@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00462332
+Notice type: Contract Award
+Notice date: 13-Aug-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-346495-CW-RFB
+Bid description: Protection work Between New Choki to VIP Aproch Road of Ukai Dam And other Misscellaneous work in VIP Rest house at Ukai Ta.Songadh Dist.Tapi
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-346495-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Protection work Between New Choki to VIP Aproch Road of Dam And other Misscellaneous work in VIP Rest house.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/10/29
+Duration of Contract
+9 Month(s)
+Awarded Bidder(s):
+MESARS JAYSHREE NYU CHAMUNDA CONSRUCTION COMPANY (1111613)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 9568471.00
+Signed Contract price
+INR 9568471.00
+[REDACTED]

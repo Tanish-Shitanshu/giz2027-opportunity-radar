@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882074-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Photovoltaik-Anlage
+Notice title [ENG]: Germany – Electrical fitting work – Photovoltaik-Anlage
+Procedure title [DEU]: Photovoltaik-Anlage
+Buyer [DEU]: Zweites Deutsches Fernsehen
+Winner [DEU]: Solar Conze GmbH
+CPV: 45311200
+Place of performance (NUTS): DEB35
+Procedure type: open
+Contract nature: works
+Total value: 260.23 EUR
+Result value: 260.23 EUR
+Procedure identifier: 383ebb56-eb30-4867-ac82-83da06bbb57f
+Official language: DEU
+
+Procedure description [DEU]:
+Schlüsselfertige Lieferung, Montage, Inbetriebnahme und Dokumentation einer Photovoltaikanlage auf der Multifunktionshalle des ZDF in Mainz einschließlich elektrotechnischer Anbindung an die bestehende Niederspannungshauptverteilung. Leistungsumfang • PV-Anlage mit mindestens 320 kWp • Unterkonstruktion und Ballastierung • Wechselrichteranlage • AC-/DC-Verkabelung • Datenlogger und GLT-Anbindung • Blitzschutz, Potentialausgleich und Brandschutz • Planung, Nachweise, Dokumentation und Inbetriebnahme. Standort • ZDF Mainz, Lerchenberg • Neubau Multifunktionshalle • Dachfläche ca. 120 m × 42 m. Besondere Anforderungen • Eigenverbrauchsanlage ohne Netzeinspeisung • Einhaltung aller einschlägigen VDE-, DIN- und Brandschutzvorschriften • Vorlage aller erforderlichen statischen, Windlast-, Ballastierungs- und Blitzschutznachweise.
+Lot title [DEU]: Photovoltaik-Anlage
+
+Lot description [DEU]:
+Schlüsselfertige Lieferung, Montage, Inbetriebnahme und Dokumentation einer Photovoltaikanlage auf der Multifunktionshalle des ZDF in Mainz einschließlich elektrotechnischer Anbindung an die bestehende Niederspannungshauptverteilung. Leistungsumfang • PV-Anlage mit mindestens 320 kWp • Unterkonstruktion und Ballastierung • Wechselrichteranlage • AC-/DC-Verkabelung • Datenlogger und GLT-Anbindung • Blitzschutz, Potentialausgleich und Brandschutz • Planung, Nachweise, Dokumentation und Inbetriebnahme. Standort • ZDF Mainz, Lerchenberg • Neubau Multifunktionshalle • Dachfläche ca. 120 m × 42 m. Besondere Anforderungen • Eigenverbrauchsanlage ohne Netzeinspeisung • Einhaltung aller einschlägigen VDE-, DIN- und Brandschutzvorschriften • Vorlage aller erforderlichen statischen, Windlast-, Ballastierungs- und Blitzschutznachweise.

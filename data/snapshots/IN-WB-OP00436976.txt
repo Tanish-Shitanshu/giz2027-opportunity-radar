@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00436976
+Notice type: Contract Award
+Notice date: 07-Apr-2026
+Country: India
+Project: P178418 - Tripura Rural Economic Growth and Service Delivery Project
+Bid reference: IN-PWD(B)-403658-CW-RFB-2
+Bid description: Re-bidding: Infrastructure development of Girish Chandra Karbari Para H.S. School under Raishyabari Block, Dhalai District, Tripura.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P178418-Tripura Rural Economic Growth and Service Delivery Project
+Loan/Credit/TF Info:IBRD-95680
+Bid/Contract Reference No:IN-PWD(B)-403658-CW-RFB-2
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Re-bidding: Infrastructure development of Girish Chandra Karbari Para H.S. School under Raishyabari Block, Dhalai District, Tripura.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/04/08
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+OVAL PROJECTS ENGINEERING PRIVATE LIMITED (805411)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 114101240.00
+Signed Contract price
+INR 114101240.00
+[REDACTED]

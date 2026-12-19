@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 674349-2026
+Notice type: can-standard
+Publication date: 2026-10-01+02:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – Erweiterung Waldstadt-GS (27), Los 14.7 - RLT-Anlagen - Neubau, Potsdam
+Notice title [ENG]: Germany – Ventilation installation work – Erweiterung Waldstadt-GS (27), Los 14.7 - RLT-Anlagen - Neubau, Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.7 - RLT-Anlagen - Neubau, Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+Winner [DEU]: REIMA Reinhardt, Markl & Co. GmbH
+CPV: 45331210, 45331200
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Total value: 519460 EUR
+Result value: 519460 EUR
+Procedure identifier: 2fd79be4-2336-4075-a33d-0e60765bd00a
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.7 - RLT-Anlagen - Neubau, Potsdam
+
+Lot description [DEU]:
+Installation von 4 RLT-Anlagen inkl. Kanalnetz mit sämtlichen Einbauteilen wie Brandschutzklappen, Volumenstromregler, Luftauslässe etc. Abluftanlagen für WC-Räume (2 Dachventilatoren)

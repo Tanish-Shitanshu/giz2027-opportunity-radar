@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 88908-2026
+Notice type: can-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KiTA Beindersheim - Los 07 - Heizungsbauarbeiten
+Notice title [ENG]: Germany – Construction work – KiTA Beindersheim - Los 07 - Heizungsbauarbeiten
+Procedure title [DEU]: KiTA Beindersheim - Los 07 - Heizungsbauarbeiten
+Buyer [DEU]: Verbandsgemeindeverwaltung Lambsheim-Heßheim Verwaltungsstelle Heßheim
+Winner [DEU]: Ronald Christ GmbH
+CPV: 45000000, 45331000, 45331100
+Place of performance (NUTS): DEB3I
+Procedure type: open
+Contract nature: works
+Total value: 94281.05 EUR
+Result value: 94281.05 EUR
+Estimated value: 186715.12 EUR
+Procedure identifier: fcf3c159-2a00-49e0-a627-e6eb31133d8d
+Official language: DEU
+
+Procedure description [DEU]:
+Am Pfalzweg 2 in Beindersheim soll eine 6 - gruppige Kindertagesstätte (ein- und zweigeschossig, nicht unterkellert) für insgesamt 150 Kinder entstehen. Das komplette Gebäude ist als Holzkonstruktion mit Gründach geplant.Tragende Innenwände werden in Holzständerbauweise ausgeführt, nicht tragende Wände in Trockenbauweise. Die Zwischendecke wird als Brettstapeldecke ausgebildet, ebenso die Dachdecke. Die Bodenplatte mit 30 cm- Sockelaufkantung ist aus Stahlbeton. Auf eine Frostschürze kann mittels ausreichend hoher und drainierter Schotterschicht verzichtet werden. Der Laubengang, eine verzinkte - Stahlkonstruktion, wird von der Dachdecke abgehängt und ist zudem an der Zwischendecke befestigt. Jedem Gruppenraum ist ein Intensivraum sowie ein eigener Sanitärbereich zugeordnet. Über ein zentrales Treppenhaus erfolgt der Zugang zum Obergeschoss. Ein Plattformlift gewährleistet hier den barrierefreien Zugang. Über vorgeschaltete Schmutzschleusen bzw. direkte Ausgänge kann jede OG -Gruppe via Laubengang und zwei Außentreppen in das Außengelände gelangen. Auftraggeber ist die Ortsgemeinde Beindersheim.
+Lot title [DEU]: KiTA Beindersheim - Los 07 - Heizungsbauarbeiten
+
+Lot description [DEU]:
+Neubau einer sechsgruppigen KITA in Beindersheim Los 07 - Heizungsbauarbeiten - Luft-Wasser-Wärmepumpe, 2 Stück - Pufferspeicher 720 L, 1 Stück - Wärmepumpensystem mit u.a. Anbindeleitung DN40, zugehörigen Pumpengruppen etc. - C-Stahl Systemrohrleitung (außen verzinkt), DN 32, ca. 104 Meter - C-Stahl Systemrohrleitung (außen verzinkt), DN 40, ca. 28 Meter - C-Stahl Systemrohrleitung (außen verzinkt), DN 50, ca. 35 Meter - C-Stahl Bögen, T-Stücke, Reduzierstücke, sonstige Armaturen - Mineralwollfaserdämmung 100% DN32-DN40, ca. 167 Meter - Brandschutz-Rohrabschottung um nichtbrennbare Rohre; Einbau in Brettsperrholz-/Brettstapeldecken,14 Stück - Raumheizflächen: Fußbodenheizung und -kühlung, ca. 9.500 Meter; Heizkreisverteiler, 7 Stück; Elektro-Flachheizkörper, 1 Stück

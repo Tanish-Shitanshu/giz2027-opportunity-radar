@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 845045-2026
+Notice type: pin-only
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Baufertigstellung – Innenputzarbeiten
+Notice title [ENG]: Germany – Building completion work – Innenputzarbeiten
+Procedure title [DEU]: Innenputzarbeiten
+Buyer [DEU]: Stadt Rüthen
+CPV: 45400000
+Place of performance (NUTS): DEA5B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Kalkzementputz, in Teilbereichen sowie Kleinflächen, Stärke 15mm-30mm ca. 210m²

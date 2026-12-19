@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 301308-2026
+Notice type: cn-standard
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Malerarbeiten
+Notice title [ENG]: Germany – Painting work of buildings – Malerarbeiten
+Procedure title [DEU]: Malerarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+CPV: 45442110, 45214200
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-03+02:00
+Procedure identifier: eadeb3cb-0222-417c-a502-cc686e3c607e
+Official language: DEU
+
+Procedure description [DEU]:
+Grund- und Mittelschule und Haus für Kinder Zielstattstraße, Neubau
+Lot title [DEU]: Malerarbeiten
+
+Lot description [DEU]:
+Grund- und Mittelschule und Haus für Kinder Zielstattstraße, Neubau Ausführung sämtlicher Malerarbeiten im Innenbereich der Neubauten in der Zielstattstraße. Glattspachteln von Stahlbetonwänden/ - Decken als Grundlage für späteren Anstrich in der Oberflächenqualität Q3. Anstriche auf verschiedenen Untergründen: Stahlbetonwänden/ - Decken, Putz und Trockenbauwänden/- Deckenbekleidungen, einschl. Untergrundvorbereitung Eingangsbereich und Haupttreppenhäuser der Schulen/Haus für Kinder, sowie Sport- und Schwimmbadhalle werden in der jeweiligen Leitfarbe der Nutzung in einem RAL-Farbton gestrichen. Fahrbahn- und Stellplatzmarkierungen der gepflasterten Tiefgarage Malerarbeiten: - ca. 12.100 m² Anstrich unbehandelter Oberflächen, Erstbeschichtung Wandflächen mit Dispersionsfarbe - ca. 4.900 m² Anstrich unbehandelter Oberflächen, Erstbeschichtung Deckenflächen mit Silikatfarbe - ca. 9.200 m² Glattspachteln der Ortbetonwände/-Decken Q3, Spachtelmasse auf Silikatbasis, Anstrich Silikatfarbe - ca. 6450 m² Glattspachteln unbehandelter Stahlbetonwände/-decken, sowie Brüstungen/Unterzüge aus Ortbeton in den Treppenhäusern mit Spachtelmasse auf Silikat Basis, Anstrich Silikatfarbe bzw. Latexfarbe - ca. 1670 m² Anstrich verputztes Kalksandstein-Mauerwerk, Silikatfarbe - ca. 13.950 m² Anstrich Trockenbauwände (Q3) mit Silikatfarbe - ca. 4550 m² Anstrich Trockenbaudecken/-Lochdecken (Q3) mit Silikatfarbe - ca. 600 lfm Fahrbahn- und Stellplatzmarkierung in der PKW Tiefgarage, 22 Stück Nummerierung der Stellplätze, 3 Stück Sondersymbole

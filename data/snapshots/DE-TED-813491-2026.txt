@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 813491-2026
+Notice type: cn-standard
+Publication date: 2026-11-23+01:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Erweiterung Kläranlage in Dannstadt-Schauernheim - 2.BA - Erweiterter Rohbau
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Erweiterung Kläranlage in Dannstadt-Schauernheim - 2.BA - Erweiterter Rohbau
+Procedure title [DEU]: Erweiterung Kläranlage in Dannstadt-Schauernheim - 2.BA - Erweiterter Rohbau
+Buyer [DEU]: Verbandsgemeindeverwaltung Dannstadt-Schauernheim
+CPV: 45252100, 45000000
+Place of performance (NUTS): DEB3I
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-28+01:00
+Procedure identifier: ae94f801-562b-49f8-9bb4-34520c2ed260
+Official language: DEU
+
+Procedure description [DEU]:
+VE 11 - Erweiterter Rohbau (insbesondere Abbrucharbeiten, Erdarbeiten, Neubau, Leitungsbau, Außenanlagen)
+Lot title [DEU]: Erweiterung Kläranlage in Dannstadt-Schauernheim - 2.BA - Erweiterter Rohbau
+
+Lot description [DEU]:
+Neubau von 2 Nachklärbecken mit Durchmesser 20 m, einem Maschinenhaus mit ca. 1.200 m³ umbautem Raum und div. Fertigteil- und Ortbetonschächten und Rohrtrassen, einschl. ca. 10.000 m³ Erdaushub, ca. 1.900 m² Stundwandverbau mit Gurtung, ca. 1.000 m³ UW-Betonsohle mit 150 Mirkropfählen, Wasserhaltung mit Vakuumlanzen, ca. 1.150 m³ Stahlbeton WU, 7 Stb.-Fertigteilschächte, ca. 280 m PE-Rohr DN 500-600, ca. 90 m PE-Rohr DN 300-400, ca. 650 m Rohrleitung DN 100-200, ca. 2.500 m Kabelleerrohre DA 110 einschl. Kabelzugschächten, ca. 2.100 m² Fahrbahn aus Asphalt, ca. 1.600 m² Verbundpflaster, 37 m² WHG-Abfüllfläche, dirverse Abbrucharbeiten an Fundamenten, ca. 1.700 Aufbruch Pflasterflächen, ca. 1.000 m² Abbruch Asphalt, sonstige Arbeiten

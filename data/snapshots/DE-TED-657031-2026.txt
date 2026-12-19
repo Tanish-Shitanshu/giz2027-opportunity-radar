@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 657031-2026
+Notice type: can-standard
+Publication date: 2026-09-23+02:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Heizungs- und Sanitärarbeiten
+Notice title [ENG]: Germany – Plumbing and sanitary works – Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Heizungs- und Sanitärarbeiten
+Procedure title [DEU]: Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Heizungs- und Sanitärarbeiten
+Buyer [DEU]: Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -
+Winner [DEU]: Bosold GmbH
+CPV: 45330000, 45331100, 45332400, 45332200, 45332300
+Place of performance (NUTS): DE718
+Procedure type: open
+Contract nature: works
+Procedure identifier: dec092ff-d0aa-47f0-9ff3-d4e7a3b0b47f
+Official language: DEU
+
+Procedure description [DEU]:
+Heizungs- und Sanitärarbeiten
+Lot title [DEU]: Vilbeler Straße 38, Feuerwehr Ober-Erlenbach - Heizungs- und Sanitärarbeiten
+
+Lot description [DEU]:
+Die Stadt Bad Homburg v. d. Höhe plant den Neubau eines Feuerwehrhauses in Bad Homburg - Ober-Erlenbach, Vilbeler Straße 38, 61352 Bad Homburg vor der Höhe. ALLGEMEINE KONSTRUKTIONSBESCHREIBUNG Das geplante Gebäude gliedert sich in drei zusammenhängende Gebäudeteile. - einem zweigeschossigen Riegel, - einem eingeschossigen Verbindungsbau, - Fahrzeughalle mit zweigeschossigem Technikbereich. Das Gebäude ist in Massivbauweise geplant. Tragende und aussteifende Bauteile werden in Stahlbeton und Mauerwerk ausgeführt. Nichttragende Innenwände sind als Leichtbauwände geplant. Die Geschossdecken und die Decken über dem Obergeschoss (Dach) des Riegels, des Verbindungsbaus und der Technikspange in der Fahrzeughalle sind Stahlbetondecken. Das Dach der Fahrzeughalle wird als Holzkonstruktion ausgeführt. Gegründet wird das Gebäude über eine elastisch gebettete Stahlbetonfundamentplatte auf einem entsprechend vorbereiteten tragfähigen Baugrund. Bei den Dachkonstruktionen handelt es sich um Flachdächer, die als Warmdächer mit einer oberseitigen extensiven Begrünung ausgeführt werden. VERTIKALE ERSCHLIEßUNG, AUFZÜGE und HEBEZEUGE Die vertikale Erschließung vom Erdgeschoss bis in das 1. Obergeschoss erfolgt über einen Erschließungstreppenraum im Bereich der Gebäudeachse E12-H13 im südlichen Bereich des Riegelgebäudes. In der zweigeschossigen Technikspange im hinteren Teil der Fahrzeughalle steht eine weitere Erschließungstreppe zur Verfügung. Wesentlicher Leistungsumfang: - 1x Wärmeübergabestation, - 1x Pufferspeicher, - 1x Ausdehnungsgefäß, - 30x Heizkörper, - 5 Heizkreisverteiler, - 4 Verteilerschränke, - ca. 900 lfm Rohrleitungen, - 9 Tiefspüler, - ca. 800 lfm Rohrisolierungen, - 12 Waschtische, - 1x Stiefelwaschanlage, - 6 Duschanlagen, - 5x Urinalanlagen, - ca. 650 lfm Edelstahlrohrleitungen, - ca. 150 lfm Abwasserrohre, - ca. 650 lfm Rohrisolierung, - 1x Industriekolbenkompressoranlage, - 1x Schalldämmhaube, - ca. 150 lfm C-Stahl-Systemrohr.

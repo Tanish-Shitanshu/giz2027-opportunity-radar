@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 489606-2026
+Notice type: can-standard
+Publication date: 2026-07-15+02:00
+Notice title [DEU]: Deutschland – Dachdeckarbeiten – Sanierung Hermann-Greiner-Realschule 5. BA - Zimmermannsarbeiten
+Notice title [ENG]: Germany – Roof-covering work – Sanierung Hermann-Greiner-Realschule 5. BA - Zimmermannsarbeiten
+Procedure title [DEU]: Sanierung Hermann-Greiner-Realschule 5. BA - Zimmermannsarbeiten
+Buyer [DEU]: Stadtverwaltung Neckarsulm
+CPV: 45261210
+Place of performance (NUTS): DE118
+Procedure type: open
+Contract nature: works
+Procedure identifier: aaaefd4c-017c-4f56-b3d3-82101c23eba5
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Hermann-Greiner-Realschule 5. BA - Zimmermannsarbeiten
+Lot title [DEU]: Sanierung Hermann-Greiner-Realschule 5. BA - Zimmermannsarbeiten
+
+Lot description [DEU]:
+Aufnehmen und Entsorgen von Ziegeldeckung - ca. 600m², Abbruch Lattung/Konterlattung - ca. 1200m², Teilabbruch Dachkonstruktion/Organgschalung/Kastenrinne - ca.235 lfm., Bohlen/Schalungen/Lattungen - ca.1315 lfm. Bodenbelag Galerie - ca. 75m², Dachflächenfenster ca. 2 St, Dachfläche Deckung - ca. 550m²

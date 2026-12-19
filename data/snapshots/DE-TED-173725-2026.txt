@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 173725-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Gruppenkläranlage Meerfeld - Stahlbeton
+Notice title [ENG]: Germany – Reinforced-concrete work – Gruppenkläranlage Meerfeld - Stahlbeton
+Procedure title [DEU]: Gruppenkläranlage Meerfeld - Stahlbeton
+Buyer [DEU]: Verbandsgemeinde Wittlich-Land
+CPV: 45262310
+Place of performance (NUTS): DEB22
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-14+02:00
+Procedure identifier: 0541deec-dfc7-4740-8ac1-a9ff4ad79ad0
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbetonarbeiten
+Lot title [DEU]: Gruppenkläranlage Meerfeld - Stahlbeton
+
+Lot description [DEU]:
+- Kombibecken mit 6.300 m³ Beckenvolumen - 2 Schlammspeicher mit einem Beckenvolumen von 3.500 m³ - Verteilerbauwerk mit 64 m³ Beckenvolumen

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 559922-2026
+Notice type: cn-standard
+Publication date: 2026-08-12+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – HEGY - Erweiterungsbau Helfenstein-Gymnasium: VE 3.013 - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – HEGY - Erweiterungsbau Helfenstein-Gymnasium: VE 3.013 - Rohbauarbeiten
+Procedure title [DEU]: HEGY - Erweiterungsbau Helfenstein-Gymnasium: VE 3.013 - Rohbauarbeiten
+Buyer [DEU]: Stadt Geislingen an der Steige
+CPV: 45223220
+Place of performance (NUTS): DE114
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-25+02:00
+Procedure identifier: 5c0de122-bb76-47f0-b015-2e60367d46cf
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung der Rohbaubauarbeiten für das Helfenstein-Gymnasium in Geislingen an der Steige. Im Wesentlichen beinhalten diese: ca. 43.000m³ BRI (Rohbaukonstruktion) ca. 3.000m³ Erdarbeiten ca. 1.700 lfm Entwässerungsleitung ca. 185 lfm Lüftungsleitung ca. 6.000m³ Ortbeton ca. 900 To Betonstahl
+Lot title [DEU]: HEGY - Erweiterungsbau Helfenstein-Gymnasium: VE 3.013 - Rohbauarbeiten
+
+Lot description [DEU]:
+Ausführung der Rohbaubauarbeiten für das Helfenstein- Gymnasium in Geislingen an der Steige. Im Wesentlichen beinhalten diese: ca. 43.000m³ BRI (Rohbaukonstruktion) ca. 3.000m³ Erdarbeiten ca. 1.700 lfm Entwässerungsleitung ca. 185 lfm Lüftungsleitung ca. 6.000m³ Ortbeton ca. 900 To Betonstahl

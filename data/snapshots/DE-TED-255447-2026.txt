@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 255447-2026
+Notice type: pin-only
+Publication date: 2026-04-15+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – BAU - VOB - LV27 Fenster - Schule WLD
+Notice title [ENG]: Germany – Construction work – BAU - VOB - LV27 Fenster - Schule WLD
+Procedure title [DEU]: BAU - VOB - LV27 Fenster - Schule WLD
+Buyer [DEU]: BBS Bau- und Betriebsservice GmbH
+CPV: 45000000
+Place of performance (NUTS): DE126
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Fensterelemente und Pfosten-Riegel-Fassade, Holz-Aluminium: 380,00 m² Holz-Aluminium-Fensterelemente 120,00 m Fensterbänke innen Multiplex 120,00 m Fensterbänke außen LM-eloxiert 105,00 m² Holz-Aluminium-Pfosten-Riegel-Fassade mit 2 Außentüren 5 St Tapetentüren, Holz-Bekleidung bauseits

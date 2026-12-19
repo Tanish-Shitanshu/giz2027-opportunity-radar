@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 141605-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 404 Förderanlagen
+Notice title [ENG]: Germany – Lift installation work – Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 404 Förderanlagen
+Procedure title [DEU]: Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 404 Förderanlagen
+Buyer [DEU]: Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock
+CPV: 45313100
+Place of performance (NUTS): DE803
+Procedure type: open
+Contract nature: works
+Total value: 166770000 EUR
+Estimated value: 166770000 EUR
+Tender deadline: 2026-04-09+02:00
+Procedure identifier: c9b037d0-907c-46f7-b111-4fb94f41084c
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Baufeld zwischen "Lange Straße", "Am Kanonsberg" und dem Parkplatz "Am Bussebart" in Rostock lässt der Auftraggeber den Neubau des Volkstheaters Rostock errichten. Der Standort des geplanten Theaters befindet sich innerhalb des historischen Stadtkerns nahe der ehemaligen Stadtmauer / Kröpeliner Tor. Benachbart liegt das städtebaulich markante „Haus der Schifffahrt“, das im Jahr 1962 fertiggestellt worden ist. Der Theater-Neubau ist als Stahlbetonbau geplant; teilweise kommen aber auch Stahl- und Verbundträger/-stützen zur Ausführung. Der Lastabtrag erfolgt teilweise über wandartige Träger und Flachdecken in Ortbeton. Der Theater-Neubau ist als 4-Sparten-Theater mit einem Großen Saal (ca. 650 Sitzplätze), einer Raumbühne (ca. 200 Sitzplätze) sowie zwei großen und zwei kleinen Probebühnen konzipiert. Darüber hinaus werden im Theater-Neubau noch Räumlichkeiten für öffentliche Gastronomie in den Ebenen E3 und E7 angeboten. Das Theater verfügt über drei Untergeschosse; in der untersten Ebene (E-3) wird eine öffentliche Tiefgarage mit ca. 100 Kfz-Stellplätzen vorgesehen. Die Zu- und Ausfahrtsrampe ist auf der Nordseite zum Parkplatz "Am Bussebart" angeordnet. Auch die Ver- und Entsorgungsanfahrt liegt auf der Nordseite des Theater-Neubaus.
+Lot title [DEU]: Neubau Volkstheater Rostock, Am Bussebart, 18055 Rostock - Los 404 Förderanlagen
+
+Lot description [DEU]:
+Die Leistung beinhaltet im Einzelnen u.a. - 1 St. Lastenaufzug 7.000 kg - 3 St. Personenaufzüge 1.600 kg - 4 St. Personenaufzüge 1.300 kg - 2 St. Personenaufzüge 630 kg

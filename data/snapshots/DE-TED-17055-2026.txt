@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 17055-2026
+Notice type: cn-standard
+Publication date: 2026-01-12+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Neubau Rathaus Gemeinde Kabelsketal - LOS 05 Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Neubau Rathaus Gemeinde Kabelsketal - LOS 05 Erd- und Rohbauarbeiten
+Procedure title [DEU]: Neubau Rathaus Gemeinde Kabelsketal - LOS 05 Erd- und Rohbauarbeiten
+Buyer [DEU]: Gemeinde Kabelsketal
+CPV: 45210000, 45410000
+Place of performance (NUTS): DEE0B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-09+01:00
+Procedure identifier: a4eeacd0-64ac-4723-9788-4d732c1c5ebc
+Official language: DEU
+
+Procedure description [DEU]:
+Erd und Rohbauarbeiten
+Lot title [DEU]: Neubau Rathaus Gemeinde Kabelsketal - LOS 05 Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Grobmengen Los 5 Erd- und Rohbauarbeiten Titel 1: Baustelleneinrichtung - Baustelleneinrichtung Hauptposition - Planungs- und Dokumentationsaufgaben - Bauvermessungsmaßnahmen - Sicherungs- und Schutzmaßnahmen - Baustrom, Baubeleuchtung, Bauwasser, Bauheizung Titel 2: Erd- und Leitungsbau - 1.000 m³ Erdaushub - 600 m² Schottertragschicht unter Fundamenten - 2.000 m² Geotextil liefern und verlegen Titel 3: Beton- und Stahlbetonarbeiten - 620 m² Ortbeton Bodenplatte Gebäude, Stahlbeton C30/37 D 45cm - 600 m² Ortbeton Decke über EG, Stahlbeton C30/37 D 28cm - 600 m² Ortbeton Decke über 1.OG, Stahlbeton C30/37 D 28cm - 600 m² Ortbeton Decke über 2.OG, Stahlbeton C30/37 D 24cm - 4 Stk. Fertigteiltreppen 3-läufig mit 2 Zwischenpodesten - 1 Stk. Aufzugsschacht Stahlbeton - 105 t Betonstabstahl B500 alle Durchmesser Titel 4: Maurerarbeiten - 950 m² Außenwand KS-XL-PE Planelemente (20 - 2,0 - 240 mm) - 1.100 m² Tragende Innenwand KS-XL-PE Planelemente (20 - 2,0 - 240 mm) - 60 m² Nicht tragende Innenwand - KS-L-R Planstein (12 - 1,4 - 175 mm) Titel 5: Abdichtung und Dämmung im Erdreich - 35 m² Abdichtung Bodenpl./Wand Polymerbitumenbahn, 2-lagig, W2.1-E - 8 m² Bitumendickbeschichtung, W2.1-E - 155 m² Bitumendickbeschichtung, W4-E - 120 m Querschnittsabdichtung (t=240mm) - 500 m² Abdichtung Bodenpl. Bitumenbahn, 1-lagig, W1.1-E Titel 6: Innenputz - 1.530 m² Kalk-Zement-Leichtputz, 2-lagig - 2.200 m² Kalk-Gips-Putz, 1-lagig - 650 m Putzabschlusskanten an Türen und Ecken durch Putzen - 2.000 m Leitungsschlitze / Montageschlitze verputzen

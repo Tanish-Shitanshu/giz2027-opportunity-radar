@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 758789-2026
+Notice type: pin-only
+Publication date: 2026-11-02+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Innenputz Innendämmung KD, KGE
+Notice title [ENG]: Germany – Plastering work – Innenputz Innendämmung KD, KGE
+Procedure title [DEU]: Innenputz Innendämmung KD, KGE
+Buyer [DEU]: Stiftung Katholische Universität Eichstätt-Ingolstadt
+CPV: 45410000
+Place of performance (NUTS): DE219
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Es sind in den Innenräumen verschiedene Putzsysteme vorgesehen Die Gesamt-Beschichtungsfläche für das Gebäude D beträgt: ca. 470 m2 Die Gesamt-Beschichtungsfläche für das Gebäude E beträgt: ca. 1070 m2 Innenputz neu auf Stahlbeton und Mauerwerk, Kalkzementputz ca. 15 mm Innendämmsystem Mineralschaumplatten, d= ca.8 cm, WLS <= 042 Innendämmsystem Mineralschaumplatten Brüstung, d= ca. 5 cm, WLS <= 045 Innendämmsystem Mineralschaumplatten Laibung /Brüstung d= 3 bzw. 2 cm, WLS <= 0,47 Oberflächen teilweise endfertig, teilweise abgegittert für Bauseitige Endbeschichtung. Geringfügige Flächen Erstanstrich (Technikräume)

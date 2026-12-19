@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 845926-2025
+Notice type: cn-standard
+Publication date: 2025-12-19+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum - Abbrucharbeiten BA 2
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum - Abbrucharbeiten BA 2
+Procedure title [DEU]: Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum - Abbrucharbeiten BA 2
+Buyer [DEU]: Bauherrengemeinschaft Stadt Cham / Bürgerspitalstiftung Cham, Marktplatz 2, 93413 Cham
+CPV: 45110000
+Place of performance (NUTS): DE235
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-20+01:00
+Procedure identifier: 84435991-a2d3-4112-ab12-997f6fce97ea
+Official language: DEU
+
+Procedure description [DEU]:
+1.) Abbruch eines bis zu 6 Geschosse umfassenden Gebäudes mit 17.000 m³ umbauten Raum. 2.) Die Gebäudehöhe liegt bei max. 19,2 m. 3.) Der Hauptbau ist teilunterkellert und weist insg. 6 Geschosse auf. Die Grundrissabmessungen betragen 51,57 m x 14,25 m. Die Unterkellerung betrifft die gesamte Länge des Hauptbaus auf einer Breite von 7,65 m. 4.) Zusätzlich zum Hauptbau besteht das Gebäude aus einem zweigeschossigen Zwischentrakt mit den Grundrissabmessungen 10,7 m x 16,1 m und einem zweigeschossigen Wirtschaftstrakt mit den Abmessungen 19,74 m x 19,86 m. Die Traufhöhen der zweigeschossigen Gebäudetrakte liegen bei ca. 6,4 m über Geländeoberkante. 5.) Die Bausubstanz besteht überwiegend aus Stahlbeton, Kalksandstein- und Ziegelmauerwerk.
+Lot title [DEU]: Neubau Pflegeheim Begegnungszentrum St. Michael / Stadtparkanbindung Begegnungszentrum - Abbrucharbeiten BA 2
+
+Lot description [DEU]:
+1.) Abbruch eines bis zu 6 Geschosse umfassenden Gebäudes mit 17.000 m³ umbauten Raum. 2.) Die Gebäudehöhe liegt bei max. 19,2 m. 3.) Der Hauptbau ist teilunterkellert und weist insg. 6 Geschosse auf. Die Grundrissabmessungen betragen 51,57 m x 14,25 m. Die Unterkellerung betrifft die gesamte Länge des Hauptbaus auf einer Breite von 7,65 m. 4.) Zusätzlich zum Hauptbau besteht das Gebäude aus einem zweigeschossigen Zwischentrakt mit den Grundrissabmessungen 10,7 m x 16,1 m und einem zweigeschossigen Wirtschaftstrakt mit den Abmessungen 19,74 m x 19,86 m. Die Traufhöhen der zweigeschossigen Gebäudetrakte liegen bei ca. 6,4 m über Geländeoberkante. 5.) Die Bausubstanz besteht überwiegend aus Stahlbeton, Kalksandstein- und Ziegelmauerwerk.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 871962-2026
+Notice type: cn-standard
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Installateurarbeiten – Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Lüftungstechnik
+Notice title [ENG]: Germany – Plumbing and sanitary works – Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Lüftungstechnik
+Procedure title [DEU]: Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Lüftungstechnik
+Buyer [DEU]: Stadt Oelde
+CPV: 45330000, 45331210
+Place of performance (NUTS): DEA38
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-03+01:00
+Procedure identifier: 794ddab4-6d9a-410b-8cb2-41b066baf53b
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Oelde beabsichtigt, die Albert-Schweitzer-Schule durch einen barrierefreien Neubau zu erweitern, das neue Schulgebäude als ganztägigen Lebens- und Lernort auszurichten und die Klassenräume multifunktional für den Ganztag einzurichten. Es ist beabsichtigt, die Leistungen für die Lüftungstechnik im Rahmen eines offenen Verfahrens zu beauftragen. Diese Ausschreibung besteht aus sechs Titeln, auf die nur insgesamt angeboten werden kann: 01 Lüftungsgeräte und Zubehör 02 Lüftungsnetz 03 Luftdurchlässe, Klappen und Zubehör 04 Stundenlohnarbeiten 05 Sonstiges 06 Wartungsarbeiten Titel 06 (Wartungsarbeiten) ist Bestandteil der ausgeschriebenen Leistung und von den Bietenden vollständig zu bepreisen. Die hierfür angebotenen Preise werden nach Maßgabe der in diesen Vergabeunterlagen genannten Wertungskriterien bei der Ermittlung des wirtschaftlichsten Angebots berücksichtigt. Ungeachtet der gemeinsamen Angebotswertung erfolgt die Beauftragung der Leistungen im Titel 06 (Wartungsarbeiten) aus haushalterischen Gründen in einem gesonderten Auftrag.
+Lot title [DEU]: Umbau und Erweiterung der Albert-Schweitzer-Schule - hier: Lüftungstechnik
+
+Lot description [DEU]:
+Das Neubaugebäude ist als Holzbau konzipiert. Die vorgesehene leichte Bauweise des Gebäudes mit vorgefertigten innovativen Holzbauelementen erlaubt eine gleichzeitig sehr nachhaltige Bauweise. Gegründet wird mit einer Stahlbetonflächengründung. Die Albert-Schweitzer-Grundschule wurde 1958 in Massivbauweise errichtet und erhält im Zuge der Maßnahme eine Gebäudeerweiterung auf der Nordseite in Holzbauweise. Der Aufzug wird im Bereich der Erweiterung errichtet. Gründung: Flachgründung mit Stahlbetonsohle als WU-Konstruktion Außenwände: Holzrahmenbau Decken: Holzbalkendecken Dach: Pultdach in Holzbauweise mit Aluminiumdeckung Aufzugsschacht: Wände in Stahlbeton d=20 cm Unterfahrt als WU-Konstruktion mit Stb-Sohle d= 25 cm Die Leistungen umfassen insbesondere folgende Arbeiten: - Lieferung und Montage der erforderlichen Lüftungsgeräte - Installation der Zu- und Abluftleitungen einschließlich Form- und Verbindungsstücke - Montage der Zu- und Abluftauslässe sowie Lüftungsgitter - Erforderliche Dämmung und Befestigung der Lüftungsleitungen - Herstellung der Wand- und Deckendurchführungen - Anschluss, Einregulierung und Inbetriebnahme der Lüftungsanlage

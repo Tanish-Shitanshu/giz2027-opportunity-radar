@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 549183-2026
+Notice type: cn-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – Baustelleneinrichtung Übungsgebäude
+Notice title [ENG]: Germany – Siteworks – Baustelleneinrichtung Übungsgebäude
+Procedure title [DEU]: Baustelleneinrichtung Übungsgebäude
+Buyer [DEU]: Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe
+CPV: 45113000
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-07+02:00
+Procedure identifier: 473b89a8-36f7-442c-a7e3-ceaddd25547b
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung;
+Lot title [DEU]: Baustelleneinrichtung Übungsgebäude
+
+Lot description [DEU]:
+Baustelleneinrichtung für das Bauvorhaben "Energetische Sanierung Übungsgebäude" der Justus-Liebig-Universität, Campus Sport, Kugelberg 62, 35394 Gießen. Wesentliche Leistungen: - Baustellenverkehrsflächen: Herstellung Zufahrtsstraße mit Planum, Geotextil-Trennlage und Schottertragschicht, temporäre Schrankenzaun, Leitungsüberstiege - Baustellensicherung: Bauzaun inkl. Vorhaltung, Tore und Türen, einschließlich Vorhaltung und Instandhaltung - Abbruch und Rückbau: Abbruch Holzhütte, Abbruch Hochbeetwand aus Stahlbeton, Roden der Hochbeet-Bepflanzung, Entfernen Füllmaterial - Büro- und Sanitärcontainer inkl. Vorhaltung, Reinigung und Betrieb - Medienversorgung: Wasser- und Abwasseranschlüsse (DN 25 / DN 100) sowie Anschlussleitungen inkl. Vorhaltung

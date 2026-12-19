@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 159562-2026
+Notice type: can-standard
+Publication date: 2026-03-06+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Neubau Feuerwehr-Technisches-Zentrum in 15344 Strausberg, Los 51 - Außenanlagen
+Notice title [ENG]: Germany – Landscaping work – Neubau Feuerwehr-Technisches-Zentrum in 15344 Strausberg, Los 51 - Außenanlagen
+Procedure title [DEU]: Neubau Feuerwehr-Technisches-Zentrum in 15344 Strausberg, Los 51 - Außenanlagen
+Buyer [DEU]: Landkreis Märkisch-Oderland / Amt für Digitalisierung, Organisation und Personal
+Winner [DEU]: Tief-, Kanal- und Verkehrswegebau Frank Borchert
+CPV: 45112700, 44113120, 45112000, 45112720, 45112723, 45212200, 45223200, 45233222, 45340000, 45342000
+Place of performance (NUTS): DE409
+Procedure type: open
+Contract nature: works
+Procedure identifier: 271d6c78-1902-436f-8e82-ccb70eb2108c
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Feuerwehr-Technisches-Zentrum (FTZ) Am Biotop, 15344 Strausberg Los 51 - Außenanlagen
+Lot title [DEU]: Neubau Feuerwehr-Technisches-Zentrum in 15344 Strausberg, Los 51 - Außenanlagen
+
+Lot description [DEU]:
+WESENTLICHE BAUTEILE: Schmutzwasseranlagen: - ca. 60 m Kanal PP DN 160 - 3 St. Stahlbetonschächte DN 1000 - 1 St. Ölabscheider Regenwasseranlagen: - ca. 27 m Kanal PP DN 125 - ca. 80 m Kanal PP DN 160 - ca. 75 m Kanal PP DN 200 - ca. 26 m Kanal PP DN 250 - ca. 40 m Kanal PP DN 315 - 12 St. Kunststoffschächte DN 600/800 - 1 St. Rigole ca. 170 m3 - 1 St. Rigole ca. 130 m3 Trinkwasseranlagen: - ca. 50 m PE DN 40 - ca. 300 m PE DN 50 Löschwasserbehälter: - ca. 100 m3 Stahlbetonbehälter Rettungsgrube: - 1 St. Rettungsgrube ca. 2,50 m tief - 1 St. Winkelstützwand in Ortbeton als Böschungssicherung - 1 St. Kriechstrecke 12,00 m lang mit Stahlbetonrohren DN 1200 - 1 St. Tangentialschacht DN 1000 - 1 St. Schachtbauwerk DN 2000 Gleisanlage: - ca. 34 m Übungsbahngleisanlage mit einem querenden Straßen-Bahnübergang Übungsteich: - ca. 250 m2 abgedichtetes Erdbecken als Teich, i. M. 2,00 m tief Brandplatz: - 1 St. Abbrandplatz inkl. freistehender Winkelstützwand aus Stahlbetonfertigteilen Übungsturm: - 1 St. Sicherheitspolstergrube Verkehrsanlagen: - ca. 4650 m3 Boden lösen und verwerten - ca. 740 m Sickerstrang herstellen - ca. 10 St. Straßenabläufe einbauen - ca. 245 m Kastenrinne einbauen - ca. 5400 m3 Frostschutzschicht herstellen - ca. 1100 m2 Schottertragschicht herstellen - ca. 1000 m2 wassergebundene Wegedecke herstellen - ca. 8550 m2 Asphalttragschicht herstellen - ca. 8550 m2 Asphaltdeckschicht herstellen - ca. 765 m2 Betonpflaster herstellen - ca. 375 m2 Dränpflaster herstellen - ca. 1245 m Betonbord setzen - ca. 410 m Pflasterstreifen herstellen - ca. 485 m Stahlmattenzaun herstellen - 1 St. elektrisches Seitenschiebetor - 1 St. elektrisches Drehflügeltor - ca. 75 m2 Stellflächenüberdachungen herstellen - ca. 2400 m2 Oberboden andecken - ca. 5 St. Hochstamm pflanzen - ca. 600 St. Kleingehölze pflanzen - ca. 220 St. Stauden pflanzen

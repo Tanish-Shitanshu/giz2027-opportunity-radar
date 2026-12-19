@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 684727-2026
+Notice type: cn-standard
+Publication date: 2026-10-05+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – ABS 46/2 BA 4a Neubau SÜ Kikenheckweg
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – ABS 46/2 BA 4a Neubau SÜ Kikenheckweg
+Procedure title [DEU]: ABS 46/2 BA 4a Neubau SÜ Kikenheckweg
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45221000
+Place of performance (NUTS): DEA1F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-08+02:00
+Procedure identifier: f4a71a04-9f51-4cec-9ee5-973fce3e6ac7
+Official language: DEU
+
+Procedure description [DEU]:
+ABS 46/2 BA 4a Neubau SÜ Kikenheckweg
+Lot title [DEU]: ABS 46/2 BA 4a Neubau SÜ Kikenheckweg
+
+Lot description [DEU]:
+ABS 46/2 BA 4a Neubau SÜ Kikenheckweg

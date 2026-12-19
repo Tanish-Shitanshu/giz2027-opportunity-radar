@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 743947-2026
+Notice type: can-standard
+Publication date: 2026-10-27+01:00
+Notice title [DEU]: Deutschland – Bau von Museen – Los 18 - Rohbau Neubau; Lindenau-Museum Altenburg, Gabelentzstraße 5, 04600 Altenburg, Grundsanierung und Restaurierung
+Notice title [ENG]: Germany – Museum construction work – Los 18 - Rohbau Neubau; Lindenau-Museum Altenburg, Gabelentzstraße 5, 04600 Altenburg, Grundsanierung und Restaurierung
+Procedure title [DEU]: Los 18 - Rohbau Neubau; Lindenau-Museum Altenburg, Gabelentzstraße 5, 04600 Altenburg, Grundsanierung und Restaurierung
+Buyer [DEU]: Landkreis Altenburger Land
+Winner [DEU]: GMW - Solidbau GmbH
+CPV: 45212313, 45223220, 45262520, 45262300, 45231300
+Place of performance (NUTS): DEG0M
+Procedure type: open
+Contract nature: works
+Total value: 1450885.01 EUR
+Result value: 1450885.01 EUR
+Procedure identifier: 5f0a7bc0-5371-467c-b5b2-be63337debb2
+Official language: DEU
+
+Procedure description [DEU]:
+Los 18 - Rohbau Neubau; Lindenau-Museum Altenburg, Gabelentzstraße 5, 04600 Altenburg, Grundsanierung und Restaurierung --- Art und Umfang des Loses: siehe 5.1 Aus verfahrenstechnischen Gründen wird jedes Los in einer separaten Auftragsbekanntmachung veröffentlicht.
+Lot title [DEU]: Los 18 - Rohbau Neubau; Lindenau-Museum Altenburg, Gabelentzstraße 5, 04600 Altenburg, Grundsanierung und Restaurierung
+
+Lot description [DEU]:
+Los 18 - Rohbau Neubau; Lindenau-Museum Altenburg, Gabelentzstraße 5, 04600 Altenburg, Grundsanierung und Restaurierung: - 200 m² Gerüst - 3100 m³ Baugrubenaushub - 300 m³ Rohrgrabenaushub - 1500 m³ Verfüllen Arbeitsraum - 625 m³ Schottertragschicht - 20 m³ Unterfangungskörper - 350 m² Mauerwerk KS - 2 St. Lichtgitterroste - 450 m³ Ortbeton Gründung - 600 m² Ortbeton Wand - 900 m² Ortbeton Decke - 160 t Bewehrungsstahl - 1 psch Überwachungsklasse 2 - 1800 m² Abdichtung horizontal - 30 m L-Elemente - 250 m Grundleitung KG2000 - 35 m Lüftungsleitung DN800, erdverlegt - 6000 t Entsorgung Boden div. --- Die vorliegende Bauleistung wird nicht weiter in Lose aufgeteilt. Weitere Lose zur Gesamtbaumaßnahme werden separat veröffentlicht. Angebote sind für ein oder mehrere Lose der Gesamtbaumaßnahme möglich.

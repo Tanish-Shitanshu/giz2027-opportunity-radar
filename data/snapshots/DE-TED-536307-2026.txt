@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 536307-2026
+Notice type: cn-standard
+Publication date: 2026-08-03+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – JPHS_2101_Erweiterung Schulgebäude-3.016
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – JPHS_2101_Erweiterung Schulgebäude-3.016
+Procedure title [DEU]: JPHS_2101_Erweiterung Schulgebäude-3.016
+Buyer [DEU]: Landkreis Tuttlingen
+CPV: 45111000
+Place of performance (NUTS): DE137
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-02+02:00
+Procedure identifier: efea3d0a-80b7-496d-81ae-89bf0de3486d
+Official language: DEU
+
+Procedure description [DEU]:
+HOLZBAUARBEITEN Decken Rippendecke mit Rippen 2.315,00 m2 Dachvorsprung 805,00 m2 Dachelement 717,00 m2 Außenwand-Elemente Außenwände Holzrahmenbauweise 190,00 m2 Außenwand EG + OG, Holzrahmen 586,00 m2 Holzattika-Aufkantung, aus bestehenden BSH-Trägern 250,00 m Innenwand-Elemente Innenwände, Holzrahmenbauweise 1.141,00 m2 Innenwände, Holzrahmenbauweise mit Brandschutzanforderungen 190,00 m2 Wände CLT 5-lagig 297,00 m2 Vorhangfassade Holzvorhangfassade, Nut-Feder-Schalung Fensterbereich 140,00 m2 Holzvorhangfassade, Nut-Feder-Schalung Brüstungsbereich 400,00 m2 Lisenen 146,00 St SONNENSCHUTZARBEITEN Fensterelemente Fensterelemente, verschiedene Formate 118,00 St SONNENSCHUTZSARBEITEN Sonnenschutzelemente Markisen-Anlage, verschiedene Formate 100,00 St DACHABDICHTUNGSARBEITEN Abdichtung Hauptdach Einlagige EPDM Dachabdichtung 1.595,00 m2 Gefälledämmung, Holzfaserdämmung, zweischalig 1.450,00 m2 Dacheinläufe- und Entwässerung Dacheinläufe 22,00 St Regenfallrohr aus Polypropylen, verschiedene DN 168,00 m Dachbegrünung Extensive Fachbegrünung, Holz-Dächer 1.650,00 m2 PV-Unterkonstruktion für Extensivebegrünung 1.400,00 m2 Metallarbeiten und sonstiges Flaschner-Arbeiten Attika 255,00 m Sanierung Vordächer EPDM Dachabdichtung 110,00 m2 Vordächer Gefälledämmung, Holzfaserdämmung 110,00 m2 Auladach EPDM Dachabdichtung 160,00 m2
+Lot title [DEU]: JPHS_2101_Erweiterung Schulgebäude-3.016
+
+Lot description [DEU]:
+siehe Kurzbeschreibung

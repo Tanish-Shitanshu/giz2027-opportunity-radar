@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 123494-2026
+Notice type: cn-standard
+Publication date: 2026-02-20+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Malerarbeiten Bauteil Süd
+Notice title [ENG]: Germany – Painting work – Malerarbeiten Bauteil Süd
+Procedure title [DEU]: Malerarbeiten Bauteil Süd
+Buyer [DEU]: Klinikverbund Südwest gGmbH im Namen und auf Rechnung für den Eigenbetrieb Gebäudemanagement des Landkreises Böblingen
+CPV: 45442100, 45442110, 45233228
+Place of performance (NUTS): DE112
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-23+01:00
+Procedure identifier: e5c03790-6df7-4b8e-8eab-afe43ba9bb1f
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand des Vergabeverfahrens sind Maler- und Tapezierarbeiten im Bauteil Süd.
+Lot title [DEU]: Malerarbeiten Bauteil Süd
+
+Lot description [DEU]:
+Für die wirtschaftliche Neuordnung des Klinikverbundes Südwest werden die Klinikstandorte Böblingen und Sindelfingen in einem Neubau auf dem Flugfeldgelände in Böblingen zusammengelegt. Gemäß Aufgabenstellung galt es, die medizinischen Belange eines Großklinikums mit seinen engen Funktionsbeziehungen mit dem städtebaulichen Kontext, aufbauend auf den Ergebnissen des städtebaulichen Ideen-Wettbewerbs zu vereinen. Dabei sollen die Bezüge zum Bahnhof Böblingen / Stadtkern, sowie die städtebauliche Leitidee und Stadtentwicklung nahtlos an das Planungsgebiet in der Planung berücksichtigt und integriert werden. Es wird ein Haus mit ca. 700 Betten und 15 OP-Sälen (davon 2 Reserveflächen) geplant. Der Auftraggeber ist die Klinikverbund Südwest gGmbH im Namen und auf Rechnung für den Eigenbetrieb Gebäudemanagement des Landkreises Böblingen. Gegenstand der Beschaffung sind Maler- und Tapezierarbeiten im Bauteil Süd mit den folgenden Massen: - Malervlies: ~ 26.000 qm - Glasgewebe: ~ 15.000 qm - Dispersions-Anstrich auf Wänden: ~ 40.000 qm - Dispersions-Anstrich auf Decken: ~ 10.000 qm - 2K-PU Anstrich auf Wänden: ~ 7.000 qm - 2K-PU Anstrich auf Decken: ~ 2.200 qm - Hydrophobierung Stahlbeton: ~ 600 qm - Lackierung von Stahlzargen: ~ 760 Stk - Lackierung von Stahlblechtüren: ~ 211 Stk - Lackierung von Staketengeländer: ~ 260 m - Lackierung Leitungen Heizkörper: ~ 400 m - Dauerelastische Fugen: ~ 17.000 m

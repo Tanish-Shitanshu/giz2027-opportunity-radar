@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 174826-2026
+Notice type: cn-standard
+Publication date: 2026-03-13+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – A14, Los 1 BW 16 inkl. Rampe
+Notice title [ENG]: Germany – Road bridge construction work – A14, Los 1 BW 16 inkl. Rampe
+Procedure title [DEU]: A14, Los 1 BW 16 inkl. Rampe
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45221111, 45233124
+Place of performance (NUTS): DE40F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-21+02:00
+Procedure identifier: 2114ca7a-c88a-4344-8a13-b24300493967
+Official language: DEU
+
+Procedure description [DEU]:
+A14, Los 1 BW 16 inkl. Rampe
+Lot title [DEU]: A14, Los 1 BW 16 inkl. Rampe
+
+Lot description [DEU]:
+Neubau des BW 16Ü (einschl. Erstellung der Ausführungsplanung) Stahlverbundbauwerk über die Autobahn A 14 mit einer maximalen Sperrung der L 12 von 8 Monaten Folgenden Abmessungen: Stützweiten: 41,024 m Breite zw. Gel.: 12,30 m Kl. lichte Höhe: 4,70 m Flachgründung mit folgenden Hauptmassen: ca. 14.000 m³ Erdarbeiten (Boden lösen u. einbauen) ca. 100 t Stahl

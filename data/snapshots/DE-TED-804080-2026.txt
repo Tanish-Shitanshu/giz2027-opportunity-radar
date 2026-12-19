@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 804080-2026
+Notice type: can-standard
+Publication date: 2026-11-19+01:00
+Notice title [DEU]: Deutschland – Verkleidungsarbeiten – Gymnasium im Schloss - Neubau Entlastungsbau II - Holzlamellen-Vorhangfassaden
+Notice title [ENG]: Germany – Panelling work – Gymnasium im Schloss - Neubau Entlastungsbau II - Holzlamellen-Vorhangfassaden
+Procedure title [DEU]: Gymnasium im Schloss - Neubau Entlastungsbau II - Holzlamellen-Vorhangfassaden
+Buyer [DEU]: Stadt Wolfenbüttel
+CPV: 45451200
+Place of performance (NUTS): DE91B
+Procedure type: open
+Contract nature: works
+Procedure identifier: ff6f470c-ee7e-401c-91be-eab0239c656d
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Wolfenbüttel beabsichtigt für den Entlastungsbau II des Gymnasiums im Schloss Fassadenarbeiten zu vergeben.
+Lot title [DEU]: Gymnasium im Schloss - Neubau Entlastungsbau II - Holzlamellen-Vorhangfassaden
+
+Lot description [DEU]:
+Erweiterungsbau an das bestehende Gymnasium im Schloss, Schlossplatz 13, in Wolfenbüttel. Erweiterungsbau mit tragenden Elementen aus Stahlbeton, mit Innen- und Außenwänden aus Holztafelwänden und Decken als Holzverbunddecken, in der Sanitärmittelzone mit Stahlbetonkern. Folgende Leistungen sollen ausgeführt werden: Fassadenarbeiten Holzlamellen

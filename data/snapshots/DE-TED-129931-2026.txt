@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 129931-2026
+Notice type: can-standard
+Publication date: 2026-02-24+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Umbau Kolpinghaus als Interimsgebäude: Metallbauarbeiten 2 - Fluchtwege und Unterfangungen
+Notice title [ENG]: Germany – Building construction work – Umbau Kolpinghaus als Interimsgebäude: Metallbauarbeiten 2 - Fluchtwege und Unterfangungen
+Procedure title [DEU]: Umbau Kolpinghaus als Interimsgebäude: Metallbauarbeiten 2 - Fluchtwege und Unterfangungen
+Buyer [DEU]: Landkreis Regen
+Winner [DEU]: Metallbau Weiderer GmbH
+CPV: 45210000, 45262670
+Place of performance (NUTS): DE229
+Procedure type: open
+Contract nature: works
+Procedure identifier: 10650cd6-1cd6-4c91-b52b-dfa1b5166d27
+Official language: DEU
+
+Procedure description [DEU]:
+Lage der Baustelle: Maria-Ward-Str. 6 94227 Zwiesel Zufahrt: Zufahrt über B11, links abbiegen Kreuzung Netto Marken-Discount, bei nächster Kreuzung rechts abbiegen in [REDACTED]äußler-Straße, links abbiegen auf Augustinerstraße, links abbiegen auf Maria-Ward-Straße, in 90 m rechts abbiegen, die Baustelle befindet sich rechts Gebäudebeschreibung: Bestand - rechteckiger Baukörper mit mehreren, Rücksprüngen 3-geschoßig als UG, EG und OG - Gebäudehöhe bis 12,70 m - L x B ca. 73,80 m x 17,40 m - Bauart: Massivbau aus Stahlbeton und Mauerwerk - Fassaden: Putz - Dachkonstruktion: Satteldach - Estrich: Zementestrich - Bodenbeläge: Naturstein, Teppich, Fliesen Die zusätzlichen Baustelleneinrichtungen wie Gerüste, Bauzaun, usw. dürfen nicht zum Zweck der Werbung benutzt werden. Öffentliche Straßen, Wege, Plätze, usw. sind gemäß Art. 16 des Bayer. Straßen- und Wegegesetzes sauber zu halten. Lagerflächen für die Baustelleneinrichtung sind auf dem beiliegenden Lageplan dargestellt. Die ausgewiesenen Zufahrten für Feuerwehr- und Rettungsfahrzeuge sind ständig frei zu halten. Auch der Lieferverkehr der Subunternehmer ist dementsprechend zu koordinieren.
+Lot title [DEU]: Umbau Kolpinghaus als Interimsgebäude: Metallbauarbeiten 2 - Fluchtwege und Unterfangungen
+
+Lot description [DEU]:
+Metallbauarbeiten 2 - Fluchtwege und Unterfangungen: - 2 Stk. Stahlträgerunterfangung-Eingangspodeste - 1 Stk. Fluchttreppe - 1 Stk. Treppenturm-Fluchtweg

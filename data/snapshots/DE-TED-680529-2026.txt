@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 680529-2026
+Notice type: cn-standard
+Publication date: 2026-10-02+02:00
+Notice title [DEU]: Deutschland – Bau von Brücken – B19 Brueckeninstandsetzung
+Notice title [ENG]: Germany – Bridge construction work – B19 Brueckeninstandsetzung
+Procedure title [DEU]: B19 Brueckeninstandsetzung
+Buyer [DEU]: Staatliches Bauamt Würzburg
+CPV: 45221110
+Place of performance (NUTS): DE26C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-05+01:00
+Procedure identifier: 3ba531da-cdc0-4611-a081-5faead3a4470
+Official language: DEU
+
+Procedure description [DEU]:
+435 m3 Stahlbeton C30/37 (Kappen); 57 t Betonstahl B 500 B (Kappen); 21 m3 HDW-Abtrag; 21,0 m3 Spritzbeton-Auftrag; 5.860 m2 Bauwerksabdichtung; 380 t GA-Schutzschicht; 910 m Füllstabgeländer; 5.680 m2 Asphalt fräsen; 520 m2 Asphalttragschicht AC 32 TS; 1.270 m2 Asphaltbinderschicht AC 16 BS; 5.310 m2 Asphaltdeckschicht AC 11 DS; 465 m GA-Rinne; 29 m mehrprofilige Übergangskonstruktionen; 12 St Lagerwechsel (Kalottensegmentlager).
+Lot title [DEU]: B19 Brueckeninstandsetzung
+
+Lot description [DEU]:
+435 m3 Stahlbeton C30/37 (Kappen); 57 t Betonstahl B 500 B (Kappen); 21 m3 HDW-Abtrag; 21,0 m3 Spritzbeton-Auftrag; 5.860 m2 Bauwerksabdichtung; 380 t GA-Schutzschicht; 910 m Füllstabgeländer; 5.680 m2 Asphalt fräsen; 520 m2 Asphalttragschicht AC 32 TS; 1.270 m2 Asphaltbinderschicht AC 16 BS; 5.310 m2 Asphaltdeckschicht AC 11 DS; 465 m GA-Rinne; 29 m mehrprofilige Übergangskonstruktionen; 12 St Lagerwechsel (Kalottensegmentlager).

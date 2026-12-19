@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 48191-2026
+Notice type: cn-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Erweiterung Julius-Leber-Schule Breisach am Rhein- Estricharbeiten VE 033
+Notice title [ENG]: Germany – Concrete work – Erweiterung Julius-Leber-Schule Breisach am Rhein- Estricharbeiten VE 033
+Procedure title [DEU]: Erweiterung Julius-Leber-Schule Breisach am Rhein- Estricharbeiten VE 033
+Buyer [DEU]: Stadt Breisach am Rhein
+CPV: 45262300, 45262320, 45262321
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-25+01:00
+Procedure identifier: 95f589f4-7b79-4fa5-8d3e-1c2a29826041
+Official language: DEU
+
+Procedure description [DEU]:
+Im nächsten Zuge stehen die Estricharbeiten zur Ausschreibung an.
+Lot title [DEU]: Erweiterung Julius-Leber-Schule Breisach am Rhein- Estricharbeiten VE 033
+
+Lot description [DEU]:
+Das Bauvorhaben befindet sich in der Stadt Breisach am Rhein. Die Adresse der Baustelle lautet: Breisgaustraße 4, 79206 Breisach am Rhein. Die Julius-Leber-Schule soll in den kommenden Jahren in mehreren Bauabschnitten umfassend saniert und erweitert werden. Gegenstand dieser Ausschreibung sind die Bauabschnitte 1 und 2, die ab dem Sommer 2025 in rund zwei Jahren umgesetzt werden sollen: • Vorgezogene Maßnahmen: Leitungsumverlegungen • Bauabschnitt 1: Aufstockung und Erweiterung GTS (Ganztagesschule mit Mensa) • Bauabschnitt 2: Neubau Sekundarstufe mit Anbindung an das Bestandsgebäude In einem weiteren 3. Bauabschnitt (nicht Gegenstand dieser Ausschreibung) erfolgt der Neubau der Primarstufe. Aus abrechnungstechnischen Gründen werden die Bauabschnitte 1 und 2 in getrennten Titeln ausgeschrieben, auch wenn die Leistungen identisch sind. Dadurch kommt es zu Wiederholungen von Leistungen bzw. Positionen in dieser Ausschreibung. Der vorhandene Schulcampus wurde in den 1960er-Jahren nach Entwürfen des städtischen Bauamts errichtet. Die ursprüngliche Bebauung umfasst von Nord nach Süd ein zweigeschossiges, unterkellertes Gebäude an der Breisgaustraße („AES-Gebäude"), das dreigeschossige unterkellerte Hauptgebäude und daran angrenzend und mit überdachten Umgängen verbunden drei zweigeschossige Klassengebäude („Pavillons 1 bis 3") mit Kriechkeller. Östlich angrenzend wurde die Breisgauhalle als Sporthalle errichtet, westlich das mittlerweile in Privatbesitz befindliche ehemalige Hausmeisterhaus. AES-Gebäude und die Pavillons sind als abgewandelter „Schuster-Typ" mit zentralem Treppenhaus und daran angrenzenden Klassenräumen ausgeführt. Vom zentralen Heizungsraum und den Hausanschlussräumen im Hauptgebäude verläuft ein unterirdischer Versorgungsgang zu den drei Pavillons, in Richtung Breisgauhalle und zur Hugo-Höfler-Realschule. Konstruktiv sind die Gebäude als flach gegründete Stahlbeton-Skelettbauten mit aussteifenden Stahlbetonwänden, Mauerwerksausfachungen und Flachdächern errichtet. Im Laufe der Zeit fanden partielle Instandhaltungsmaßnahmen wie der Austausch von Fenstern, neue Schutzdachkonstruktionen, teilweise Erneuerung der TGA-Installationen und dergleichen statt. Weitgehend befinden sich die Gebäude noch im bauzeitlichen Zustand. In den späten 1990er-Jahren wurde eine Aula und ein eingeschossiger Trakt mit Technikräumen angebaut. In den 2010er-Jahren wurde schließlich das freistehende Gebäude der Ganztagsschule (GTS) und eine Bewegungshalle auf dem Grundstück errichtet. Aufgrund stetig steigender Schülerzahlen wurden in den letzten Jahren ergänzend noch verschiedene Modulgebäude zur Unterbringung von Klassenräumen und ähnlichem errichtet.

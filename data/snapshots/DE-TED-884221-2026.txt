@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884221-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Elektroanlagen – Elektroinstallation Zentraltower
+Notice title [ENG]: Germany – Electrical wiring and fitting work – Elektroinstallation Zentraltower
+Procedure title [DEU]: Elektroinstallation Zentraltower
+Buyer [DEU]: Staatliches Bauamt Ingolstadt
+CPV: 45311000
+Place of performance (NUTS): DE21J
+Procedure type: neg-wo-call
+Contract nature: works
+Procedure identifier: b24fcc79-f54e-4f78-8929-9da926f4e057
+Official language: DEU
+
+Procedure description [DEU]:
+Grobmengen: Demontagen: 1 x Niederspannungshauptverteilung / 3 Felder 1 x Zentralbatterieanlage einschl. Batterien 1 x Kompensationsanlage Diverse Unterverteilungen Bestandsleitungen/Bestandskabel ca. 8.600 kg Brandschutzbekleidung Schächte Treppenhaus ca. 285 qm Neumontagen: 1 x Sicherheitsbeleuchtungsanlagen bestehend aus vier Gruppenbatterieanlagen 1 x Niederspannungshauptverteilung AV/SV / 7 Felder Kabeltrassen ca. 120 m Kabelkanäle/Leerrohre ca. 300m/1.000m Versorgungsleitungen ca. 1.000 m Steuerleitungen ca. 800 m 4 x Unterverteilungen Installationsleitungen ca. 16.000 m FM-Leitungen ca. 3.500 m Installationsgeräte ca. 950 St Brandschutzbekleidung Schächte Treppenhaus ca. 300 qm Leuchten ca. 250 St. Baustrom und Baubeleuchtung
+Lot title [DEU]: Elektroinstallation Zentraltower
+
+Lot description [DEU]:
+Grobmengen: Demontagen: 1 x Niederspannungshauptverteilung / 3 Felder 1 x Zentralbatterieanlage einschl. Batterien 1 x Kompensationsanlage Diverse Unterverteilungen Bestandsleitungen/Bestandskabel ca. 8.600 kg Brandschutzbekleidung Schächte Treppenhaus ca. 285 qm Neumontagen: 1 x Sicherheitsbeleuchtungsanlagen bestehend aus vier Gruppenbatterieanlagen 1 x Niederspannungshauptverteilung AV/SV / 7 Felder Kabeltrassen ca. 120 m Kabelkanäle/Leerrohre ca. 300m/1.000m Versorgungsleitungen ca. 1.000 m Steuerleitungen ca. 800 m 4 x Unterverteilungen Installationsleitungen ca. 16.000 m FM-Leitungen ca. 3.500 m Installationsgeräte ca. 950 St Brandschutzbekleidung Schächte Treppenhaus ca. 300 qm Leuchten ca. 250 St. Baustrom und Baubeleuchtung

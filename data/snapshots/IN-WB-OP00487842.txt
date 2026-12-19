@@ -1,0 +1,25 @@
+Source: World Bank procurement notices
+Notice: OP00487842
+Notice type: Invitation for Bids
+Notice date: 16-Dec-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - BANKURA-583341-CW-RFB
+Bid description: Excavation of Keliapathar 21 WDS, Keliapathar 403 WDS & Keliapathar 582 WDS Scheme under Ranibandh block in the district of Bankura under WBADMI Project Phase-II
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2027-01-08T00:00:00Z
+Contact organization: SPMU, WBADMIP
+
+Notice text:
+PERIOD OF AVAILABILITY OF BIDDING
+DOCUMENT ON WEBSITE
+https://tenders.wb.gov.in : DATE FROM 10/12/2026 11:00 HOURS TO
+08/01/2027 14:00 HOURS
+ONLINE BID SUBMISSION START DATE & TIME : DATE 13/12/2026 TIME 18.00 HOURS
+SEEK CLARIFICATION START DATE & TIME : DATE 13/12/2026 TIME 11.00 HOURS
+SEEK CLARIFICATION END DATE & TIME : DATE 18/12/2026 TIME 11.00 HOURS
+PRE-BID MEETING DATE & TIME : DATE 23/12/2026 TIME 14.00 HOURS
+LAST DATE FOR ONLINE RECEIPT OF BIDS : DATE 08/01/2027 TIME 14.00 HOURS
+TIME AND DATE OF OPENING OF TECHNICAL BID : DATE 11/01/2027 TIME 14.00 HOURS ONWARDS
+OFFICER INVITING BIDS : Executive Engineer (A-M), Procurement, SPMU, WBADMIP

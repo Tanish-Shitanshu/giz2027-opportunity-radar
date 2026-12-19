@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883111-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – OB_Bau_GE+WE+PSS+BÜ Rissen-Wedel und Blankenese (S-Bahn)
+Notice title [ENG]: Germany – Railway construction works – OB_Bau_GE+WE+PSS+BÜ Rissen-Wedel und Blankenese (S-Bahn)
+Procedure title [DEU]: OB_Bau_GE+WE+PSS+BÜ Rissen-Wedel und Blankenese (S-Bahn)
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234100, 45222000, 45234116, 45236000
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-05+01:00
+Procedure identifier: af115519-a80d-4feb-b85e-22e1c1b0b114
+Official language: DEU
+
+Procedure description [DEU]:
+Oberbauleistung WE Wedel W38, W39, W40; GE Rissen-Wedel; GE Blankenese Gleis 1,2,3,13 in der S-Bahn Hamburg
+Lot title [DEU]: OB_Bau_GE+WE+PSS+BÜ Rissen-Wedel und Blankenese (S-Bahn)
+
+Lot description [DEU]:
+Oberbauleistung WE Wedel W38, W39, W40; GE Rissen-Wedel; GE Blankenese Gleis 1,2,3,13 in der S-Bahn Hamburg

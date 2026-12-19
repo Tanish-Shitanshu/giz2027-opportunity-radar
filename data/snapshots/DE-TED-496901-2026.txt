@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 496901-2026
+Notice type: cn-standard
+Publication date: 2026-07-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – KN,Uni,WA,(N),Neubau Forum Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – KN,Uni,WA,(N),Neubau Forum Erweiterte Rohbauarbeiten
+Procedure title [DEU]: KN,Uni,WA,(N),Neubau Forum Erweiterte Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Konstanz
+CPV: 45223220
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Total value: 22567226.89 EUR
+Estimated value: 22567226.89 EUR
+Tender deadline: 2026-09-15+02:00
+Procedure identifier: b7cd3188-64d9-4106-9a40-e7f074d50df7
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+ca. 3.000 m3 Bodenaushub Homogenbereich Grundmoräne, incl. Entsorgung ca. 4.600 m2 Planum herstellen ca. 3.000 m Einbau Litzenanker incl. Herstellen der Bohrungen 188 Stück Ankerköpfe Litzenanker, incl. Stahlbau der Ankertöpfe ca. 3.800 m3 Bodenplatte, Stahlbeton, WU- Beton, incl. Schalung ca. 1.400 m3 Außenwände, Stahlbeton, WU- Beton, incl. Schalung ca. 700 m3 Decken, Stahlbeton, WU- Beton, incl. Schalung ca. 2.800 m3 Innenwände und Schächte, Stahlbeton, incl. Schalung ca. 2.300 m2 Sichtbetonflächen SB3 ca. 1.800 m3 Innenstützen, Stahlbeton, incl. Schalung ca. 1.800 m3 Innenstützen, Stahlbeton, incl. Schalung ca. 200 m3 Unterzüge und Wandträger, Stahlbeton, incl. Schalung ca. 2.500 m3 Innendecken, Stahlbeton, incl. Schalung ca. 100 m3 Innentreppen, Stahlbeton, incl. Schalung ca. 400 t Stahlbau für Verbundträger ca. 50 t konstr. Stahlbauarbeiten Dachaufbauten, Gitterroste, Träger ca. 100 t Stahlbauarbeiten Unterkonstruktion Fassade ca. 3.700 m2 Abdichtungssystem schwarze Wanne, Bodenplatte ca. 3.200 m2 Abdichtungssystem schwarze Wanne, Wände ca. 2.000 m2 Abdichtung Decke Vorplatz ca. 1.900 m2 Dämmung Schaumglas d=200mm, Wände ca. 1.300 m2 Dämmung XPS d=200mm, Wände ca. 2.0000 m2 Dämmung Schaumglas d=160-200mm, Decke Vorplatz 1 St offene Wasserhaltung / Drainage mit Verrohrung ca. 600 m Abwasserleitung heißwasserbest., in Bodenplatte ca. 23.000 m Leerrohrsystem Elt ca. 100 m Abwasserkanal DN 300 bis 600, incl. Erdarbeiten, Schächte

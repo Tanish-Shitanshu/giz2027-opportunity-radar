@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 4839-2026
+Notice type: can-standard
+Publication date: 2026-01-06+01:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Bertha-von-Suttner Realschule, Erweiterung zur Oberschule; Außenanlagen Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Landscaping work – Bertha-von-Suttner Realschule, Erweiterung zur Oberschule; Außenanlagen Landschaftsbauarbeiten
+Procedure title [DEU]: Bertha-von-Suttner Realschule, Erweiterung zur Oberschule; Außenanlagen Landschaftsbauarbeiten
+Buyer [DEU]: Stadt Osnabrück - FD Öffentliche Aufträge
+Winner [DEU]: Hachmann GmbH&Co.KG Garten- u. Landschaftsbau
+CPV: 45112700, 44114200, 45112723, 45233222
+Place of performance (NUTS): DE944
+Procedure type: open
+Contract nature: works
+Total value: 724831.1 EUR
+Result value: 724831.1 EUR
+Procedure identifier: c4e5f09c-103f-42a8-a874-b0e01caf0a54
+Official language: DEU
+
+Procedure description [DEU]:
+Landschaftsbauarbeiten
+Lot title [DEU]: Bertha-von-Suttner Realschule, Erweiterung zur Oberschule; Außenanlagen Landschaftsbauarbeiten
+
+Lot description [DEU]:
+Wegebau (2.280 m2), EPDM-Spielfl. (190 m2) L-Stein-Mauern (ca. 140 m) und Betonstein-Treppen, Stahlbeton-Rampe, Pflanz-+Saat-Arbeiten (735 m2)

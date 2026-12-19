@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 530255-2026
+Notice type: can-standard
+Publication date: 2026-07-31+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – 76760 Konstruktiver Abbruch/Rohbauarbeiten, Gesamtkomplex Ruhrstraße, 1. BA BT F
+Notice title [ENG]: Germany – Construction work – 76760 Konstruktiver Abbruch/Rohbauarbeiten, Gesamtkomplex Ruhrstraße, 1. BA BT F
+Procedure title [DEU]: 76760 Konstruktiver Abbruch/Rohbauarbeiten, Gesamtkomplex Ruhrstraße, 1. BA BT F
+Buyer [DEU]: DRV Bund Einkaufsmanagement Bauleistungen
+Winner [DEU]: AUGUST REINERS Bauunternehmung GmbH
+CPV: 45000000, 45111000, 45200000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Procedure identifier: cc0b5b4b-74f8-41fe-8fbe-4866706262c3
+Official language: DEU
+
+Procedure description [DEU]:
+Modernisierung Gesamtkomplex Ruhrstraße in Berlin 1. Bauabschnitt Gebäudeteil F 76760 Konstruktiver Abbruch/Rohbauarbeiten
+Lot title [DEU]: 76760 Konstruktiver Abbruch/Rohbauarbeiten, Gesamtkomplex Ruhrstraße, 1. BA BT F
+
+Lot description [DEU]:
+Modernisierung Gesamtkomplex Ruhrstraße in Berlin 1. Bauabschnitt, Gebäudeteil F 76760 Konstruktiver Abbruch/Rohbauarbeiten Das Auftragsvolumen umfasst u.a.: - 1.200m3 Erdaushub, - 430m2 Trägerbohlwand, - 175m3 HDI-Wandunterfangung, - 190m Mikropfähle, - 2.360m3 Ortbeton, - 12.900m2 Schalung, - 362t Betonstabstahl, - 3.535m2 Mauerwerk, - 14 t Stahlbau innen, - 58 t Stahlbau Dach, - 6.000m2 Abdichtungen Bitumen, - 550m2 Dämmungen, - 8.500m2 Kalk-Zementputz, - 4.000 m2 Betonsanierung Wände/Stützen/Decken - 630m Abwasserleitungen, - 6.800t Konstruktiver Abbruch einschl. Entsorgung Beton, Bauschutt, Baumischabfälle etc. - Kampfmittelsondierung - Schutzmaßnahmen

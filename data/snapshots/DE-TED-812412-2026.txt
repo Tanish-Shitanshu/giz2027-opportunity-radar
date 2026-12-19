@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 812412-2026
+Notice type: cn-standard
+Publication date: 2026-11-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Rohbau, Erdbau, Abbruch
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Rohbau, Erdbau, Abbruch
+Procedure title [DEU]: Rohbau, Erdbau, Abbruch
+Buyer [DEU]: Schulverband Grundschule Babenhausen
+CPV: 45214000
+Place of performance (NUTS): DE27C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-12+01:00
+Procedure identifier: 213858fa-18a5-4701-8db5-c553e843cd5a
+Official language: DEU
+
+Procedure description [DEU]:
+Abbrucharbeiten:Zementestrich, schwimmend, d= 60-80 mm, abbrechen und entsorgen100 m2Fenster, 10-tlg, ausbauen u. entsorgen, Holz, ca. 2,50 x 3,00 m4 StBetonpflaster aufnehmen, aus Hofflächen, bis 10 cm1.385 m2Erdarbeiten:Boden f. Baugrube lösen, laden, auf zugel. Deponie entsorgen, T über 1,00 m bis 1,50 m2.085 m3Entwässerungsarbeiten:Abbruch von bestehenden Entwässerungsleitungen SW / RW, Steinzeug od. Kunststoff PVC/PP, t= bis 1,8 m bzw. 3,0 m160 mPP-Rohr DN 100 – DN 300335 mBetonarbeiten:Bodenplatte, C25/30, XC1, XC2-WF, d= 25 cm, Ortbeton1.150 m2Stb.-Innenwand, Aufzugsschacht, C25/30, XC1, Ortbeton, d= 24 cm80 m2Betonstahlmatten25,2 tMauerarbeiten:Fenster-/Türöffnung ausmauern,HLz,36,5 cm, Drahtanker,Anschl.-Schiene,EG+OG.9,2 m2Außenwandaufmauerung, HLz, 36,5 cm, Dübelankeranschluss, EG+OG.33,5 m2
+Lot title [DEU]: Rohbau, Erdbau, Abbruch
+
+Lot description [DEU]:
+Abbrucharbeiten:Zementestrich, schwimmend, d= 60-80 mm, abbrechen und entsorgen100 m2Fenster, 10-tlg, ausbauen u. entsorgen, Holz, ca. 2,50 x 3,00 m4 StBetonpflaster aufnehmen, aus Hofflächen, bis 10 cm1.385 m2Erdarbeiten:Boden f. Baugrube lösen, laden, auf zugel. Deponie entsorgen, T über 1,00 m bis 1,50 m2.085 m3Entwässerungsarbeiten:Abbruch von bestehenden Entwässerungsleitungen SW / RW, Steinzeug od. Kunststoff PVC/PP, t= bis 1,8 m bzw. 3,0 m160 mPP-Rohr DN 100 – DN 300335 mBetonarbeiten:Bodenplatte, C25/30, XC1, XC2-WF, d= 25 cm, Ortbeton1.150 m2Stb.-Innenwand, Aufzugsschacht, C25/30, XC1, Ortbeton, d= 24 cm80 m2Betonstahlmatten25,2 tMauerarbeiten:Fenster-/Türöffnung ausmauern,HLz,36,5 cm, Drahtanker,Anschl.-Schiene,EG+OG.9,2 m2Außenwandaufmauerung, HLz, 36,5 cm, Dübelankeranschluss, EG+OG.33,5 m2

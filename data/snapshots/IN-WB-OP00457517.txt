@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00457517
+Notice type: Contract Award
+Notice date: 18-Jul-2026
+Country: India
+Project: P154990 - Jhelum and Tawi Flood Recovery Project
+Bid reference: BRIDGE WAZMOHALLA
+Bid description: Construction of  1 X 50.0 m span Trussed Girder Bridge with Approaches at WazMohalla (Balance Work)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P154990-Jhelum and Tawi Flood Recovery Project
+Loan/Credit/TF Info:IDA-56950
+Bid/Contract Reference No:BRIDGE WAZMOHALLA
+Procurement Method:RFB-Request for Bids
+Scope of Contract:CONSTRUCTION OF 1X50m TRUSSED GIRDER BRIDGE WITH APPROACHES AT WAZA MOHALLA ( BALANCE PORTION)
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/03/06
+Duration of Contract
+180 Day(s)
+Awarded Bidder(s):
+J.K ENGINEERING CONSTRUCTION CO (1107093)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 42111651.00
+Signed Contract price
+INR 42111651.00
+[REDACTED]

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883939-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Elektrische Anlagen - Neubau Kreissporthalle Lörrach
+Notice title [ENG]: Germany – Electrical fitting work – Elektrische Anlagen - Neubau Kreissporthalle Lörrach
+Procedure title [DEU]: Elektrische Anlagen - Neubau Kreissporthalle Lörrach
+Buyer [DEU]: Landratsamt Lörrach, - Vergabestelle -
+CPV: 45311200
+Place of performance (NUTS): DE139
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-03+01:00
+Procedure identifier: 96e6b215-c13b-40f5-b73c-a7253819fcc6
+Official language: DEU
+
+Procedure description [DEU]:
+Elektrische Anlagen - Neubau Kreissporthalle Lörrach
+Lot title [DEU]: Elektrische Anlagen - Neubau Kreissporthalle Lörrach
+
+Lot description [DEU]:
+Der Landkreis Lörrach baut eine neue Kreissporthalle in Lörrach. Gegenstand der Elektrischen Anlagen sind: 2 Hauptverteilungen 1 Unterverteiler 1 Netzwerkschrank ca. 150m Kabelrinne ca. 1.000 Stck Sammelhalter ca. 2.300m NYM 3x1,5 ca. 3.450m NYM 3x2,5 ca. 850m NYM 5x2,5 ca. 750m Brandmeldeleitung ca. 1.390m 2x2x0,8 KNX-Kabel grün ca. 550m Netzwerkleitung 4x2xAWG22 ca. 24 Stck Hallenleuchten ca. 25 Stck Feuchtraumleuchten ca. 100 Stck Downlights 1 SiBe-Anlage mit ca. 70 SiBe-Leuchten 1 BMA mit RAS System mit ca. 50 Melder 1 Stck RWA-Anlage 1 Stck ELA-Anlage mit ca. 50 Lautsprecher KNX-Anlage inkl. Programmierung Baustrom / Baubeleuchtung

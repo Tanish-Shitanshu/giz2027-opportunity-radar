@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 310864-2026
+Notice type: can-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Kanalbauarbeiten – GS Stöckheim (Kanalbau)-UW
+Notice title [ENG]: Germany – Canal construction – GS Stöckheim (Kanalbau)-UW
+Procedure title [DEU]: GS Stöckheim (Kanalbau)-UW
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+Winner [DEU]: Bauunternehmung Ing. Dieter Benckendorf GmbH
+CPV: 45247110
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 9d18f62c-bff4-4da7-90be-da250d9342ce
+Official language: DEU
+
+Procedure description [DEU]:
+Kanalbauarbeiten
+Lot title [DEU]: GS Stöckheim (Kanalbau)-UW
+
+Lot description [DEU]:
+Im Wesentlichen zu erbringende Leistungen: ca. 180 m2 Asphaltfläche (aufbrechen, entsorgen) ca. 500 m3 Bodenaushub (Baugruben/ Rohrgraben, t 3,5-4,25 m) ca. 250 m2 Graben- und Baugrubenverbau mit Verbaugerät oder Kanaldielen 2 Stck Regenwasserschacht DN 1200 StB (FBS Qualität). 1 Stck Regenwasser-Doppelpumpwerk, t 3,7 m, betriebsfertig herstellen ca.14,5 lfdm Regenwasserstaukanal, DN 800 Stahlbeton (FBS), ca. 20 lfdm Regenwasseranschlussleitung bis DN200 verlegen. ca. 60 lfdm Kabelleerohre DN/OD bis 125 mm PE, wasserdicht verlegen Inkl. Asphalt und Bodenentsorgung. Grundwasserabsenkung nach Bedarf geplante Ausführungszeit: Mitte 27.KW - Mitte 33. KW 2026 (Sommerferien Niedersachsen)

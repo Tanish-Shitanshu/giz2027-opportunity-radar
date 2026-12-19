@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 95926-2026
+Notice type: cn-standard
+Publication date: 2026-02-10+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung Rathaus mit Kulturzentraum: Rohbauarbeiten 2
+Notice title [ENG]: Germany – Structural shell work – Sanierung Rathaus mit Kulturzentraum: Rohbauarbeiten 2
+Procedure title [DEU]: Sanierung Rathaus mit Kulturzentraum: Rohbauarbeiten 2
+Buyer [DEU]: Stadt Bocholt
+CPV: 45223220
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 1000000 EUR
+Estimated value: 1000000 EUR
+Tender deadline: 2026-03-17+01:00
+Procedure identifier: ade25002-9ace-4e58-b94c-75fc52e9ebc1
+Official language: DEU
+
+Procedure description [DEU]:
+Das 1977 fertiggestellte, architektonisch herausragende und unter Denkmalschutz stehende Rathaus mit Kulturzentrum ist in die Jahre gekommen und muss dringend saniert werden. Das Gebäude entspricht nicht mehr den Anforderungen an ein modernes Rathaus.
+Lot title [DEU]: Sanierung Rathaus mit Kulturzentraum: Rohbauarbeiten 2
+
+Lot description [DEU]:
+Der Leistungsbereich beinhaltet alle weiteren Rohbaumaßnahmen in Form von Beton- und Mauerarbeiten, Sanierungsarbeiten an den Gebäudeaußenstützen, diversen Rückbauarbeiten und Deckenverstärkungen im Rahmen der Sanierung des Rathaus Bocholt. Hauptmengen - Betonsägearbeiten Wände und Decken ca. 160 m2 - Kernbohrungen Wände und Decken, unterschiedliche Durchmesser ca. 500 St. - Deckenverstärkungen Profilstahl ca. 10,5 to - Rückbauarbeiten Klinkerboden ca. 150 m2 - Rückbau Mauerwerk ca. 17 m3 - Mauerwerksarbeiten Porenbeton ca. 1.435 m2 - Mauerarbeiten Kalksandstein ca. 235 m2 - Mauerwerksarbeiten Klinkerziegel (Ziegel Bestand) ca. 260 m2 - Rückbauarbeiten Stahlbeton ca. 50 m3 - Ortbeton in Kleinmengen ca. 60 m3 - Bodenaushub im Gebäude ca. 40 m3 - Sanierung Außenstützen, Bestandsbrandschutzputz ca. 1.100 m2 - Außenstützen, Brandschutzputz neu ca. 600 m2 - Sanierung Außenstützen, Stahlflächen ca. 360 m2 - Brandschutzputz unter Geschossdecken, innen ca. 355 m2

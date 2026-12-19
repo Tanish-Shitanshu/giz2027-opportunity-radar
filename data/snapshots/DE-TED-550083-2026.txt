@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 550083-2026
+Notice type: can-standard
+Publication date: 2026-08-07+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Fernstraßen und Straßen – L 1081 Baldenhain - Abzw. Bethenhaus, 4. TP; Umbau/Ausbau Straße
+Notice title [ENG]: Germany – Construction work for highways, roads – L 1081 Baldenhain - Abzw. Bethenhaus, 4. TP; Umbau/Ausbau Straße
+Procedure title [DEU]: L 1081 Baldenhain - Abzw. Bethenhaus, 4. TP; Umbau/Ausbau Straße
+Buyer [DEU]: Thüringer Landesamt für Bau und Verkehr, Referat 44 - Region Ost
+Winner [DEU]: Max Bögl Stiftung & Co. KG
+CPV: 45233100
+Place of performance (NUTS): DEG0L
+Procedure type: open
+Contract nature: works
+Total value: 5265282 EUR
+Result value: 5265282 EUR
+Estimated value: 10127731 EUR
+Procedure identifier: 468af1b0-4b03-4f63-b3de-6828241f0305
+Official language: DEU
+
+Procedure description [DEU]:
+Verkehrsführungen für 2 Hauptbauphasen während der Bauzeit und 1 Umleitung (großräumig) - Asphalt fräsen: Deckschicht ca. 16.000 m² - Asphalt fräsen: Tragschicht ca. 16.000 m² - Oberbodenabtrag ca. 9.800 m³ - Oberbodenandeckung ca. 22.200 m² - Bodenabtrag ca. 50.850 m³ - Boden einbauen ca. 43.700 m³ - Bodenverbessserung ca. 42.500 m² - Rasenansaat / Nassansaat ca. 36.000 m² - Frostschutzschicht abtragen ca. 6.800 m³ - Entwässerungsrohrleitungen verschiedene Nennweiten und Material herstellen, einschließlich Erdarbeiten ca. 660 m - Fertigteil - Kontrollschächte ca. 23 St - Sickerrohrleitung herstellen ca. 2.200 m - Dränagekontrollschächte ca. 33 St - Frostschutzschicht herstellen ca. 12.700 m³ - Asphalttragschicht herstellen ca. 21.670 m² - Asphaltbinderschicht herstellen ca. 18.550 m² - Gussasphaltdeckschicht herstellen ca. 1.800 m² - Asphaltdeckschicht SMA 8 S herstellen ca. 17.050 m² - Asphaltdeckschicht AC 8 N herstellen ca. 3.100 m² - Borde setzen ca. 275 m - Bankette herstellen ca. 5.650 m - Markierung durchgehend ca. 6.550 m - Markierung unterbrochen ca. 970 m - Verkehrsschilder mit Aufstellvorrichtung aufstellen ca. 30 St - Wegweiser mit Aufstellvorrichtung aufstellen ca. 9 St - Fahrzeugrückhaltesysteme herstellen ca. 1.640 m - Regenrückhaltebecken - Volumen Erdbau (ca. 3.000 m³) 1 St - Ein- / Auslaufbauwerk RRB, Stahlbeton 2 St - Ortbetonpfähle herstellen, L = 6 - 10m ca. 15 St - Kappe Stirnwand herstellen ca. 50 m³ - Ungebundene Befestigung Wirtschaftsweg sanieren ca. 500 m² - Asphalttragdeckschicht für Sanierung Umleitungsstrecke herstellen ca. 3.200 m²
+Lot title [DEU]: L 1081 Baldenhain - Abzw. Bethenhaus, 4. TP; Umbau/Ausbau Straße
+
+Lot description [DEU]:
+Verkehrsführungen für 2 Hauptbauphasen während der Bauzeit und 1 Umleitung (großräumig) - Asphalt fräsen: Deckschicht ca. 16.000 m² - Asphalt fräsen: Tragschicht ca. 16.000 m² - Oberbodenabtrag ca. 9.800 m³ - Oberbodenandeckung ca. 22.200 m² - Bodenabtrag ca. 50.850 m³ - Boden einbauen ca. 43.700 m³ - Bodenverbessserung ca. 42.500 m² - Rasenansaat / Nassansaat ca. 36.000 m² - Frostschutzschicht abtragen ca. 6.800 m³ - Entwässerungsrohrleitungen verschiedene Nennweiten und Material herstellen, einschließlich Erdarbeiten ca. 660 m - Fertigteil - Kontrollschächte ca. 23 St - Sickerrohrleitung herstellen ca. 2.200 m - Dränagekontrollschächte ca. 33 St - Frostschutzschicht herstellen ca. 12.700 m³ - Asphalttragschicht herstellen ca. 21.670 m² - Asphaltbinderschicht herstellen ca. 18.550 m² - Gussasphaltdeckschicht herstellen ca. 1.800 m² - Asphaltdeckschicht SMA 8 S herstellen ca. 17.050 m² - Asphaltdeckschicht AC 8 N herstellen ca. 3.100 m² - Borde setzen ca. 275 m - Bankette herstellen ca. 5.650 m - Markierung durchgehend ca. 6.550 m - Markierung unterbrochen ca. 970 m - Verkehrsschilder mit Aufstellvorrichtung aufstellen ca. 30 St - Wegweiser mit Aufstellvorrichtung aufstellen ca. 9 St - Fahrzeugrückhaltesysteme herstellen ca. 1.640 m - Regenrückhaltebecken - Volumen Erdbau (ca. 3.000 m³) 1 St - Ein- / Auslaufbauwerk RRB, Stahlbeton 2 St - Ortbetonpfähle herstellen, L = 6 - 10m ca. 15 St - Kappe Stirnwand herstellen ca. 50 m³ - Ungebundene Befestigung Wirtschaftsweg sanieren ca. 500 m² - Asphalttragdeckschicht für Sanierung Umleitungsstrecke herstellen ca. 3.200 m²

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 106947-2026
+Notice type: cn-standard
+Publication date: 2026-02-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 10 - Fenster und Außentüren
+Notice title [ENG]: Germany – Construction work – Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 10 - Fenster und Außentüren
+Procedure title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 10 - Fenster und Außentüren
+Buyer [DEU]: Stadt Schwedt/Oder
+CPV: 45000000, 45210000, 45262670, 45421140, 45223210
+Place of performance (NUTS): DE40I
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-19+01:00
+Procedure identifier: 30a21a40-11b0-458e-bfd3-7627e0877612
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahme: Neubau Service- und Transformationsgebäude in 16303 Schwedt/Oder, Handelsstraße 3a Leistung: Los 10 - Fenster und Außentüren
+Lot title [DEU]: Neubau Service- und Transformationsgebäude in Schwedt/Oder, Handelsstraße 3a, Los 10 - Fenster und Außentüren
+
+Lot description [DEU]:
+Die Stadt Schwedt/Oder plant den Neubau eines Service- und Transformationsgebäudes im Westbereich des bisherigen Omnibusbahnhofes in Schwedt (ZOB). Der Neubau soll als viergeschossiger Strukturbau aus Stahl mit den Außenabmessungen von ca. 39 Metern mal 31,5 Metern realisiert werden. Die Bruttogrundfläche des Neubaus wird über alle Geschosse ca. 4200 Quadratmeter betragen. Baukonstruktiv ist der Neubau in einem Tragwerksraster von 3,75 x 7,00 - 8,00 m geplant. Das flexible Stahlskelett aus Stützen und Trägern wird durch elementierte Brettsperrholzdecken ergänzt. Die vertikale Aussteifung des Gebäudes erfolgt durch diagonal angeordnete Träger. Ortbeton kommt für die Gründung zum Einsatz. Die hochelementierte Pfosten-Riegel Fassade erhält Fensterelemente mit einer Dreifachverglasung. Alle geschlossenen Flächen bestehen aus demontablen, hochgedämmten Holzständerwänden mit Fassadenblechen. Die Innenwände werden hauptsächlich in Trockenbauweise ausgeführt. Eine Geothermieanlage mit Wärmepumpe versorgt das Gebäude im Winter mit Wärme und sorgt im Sommer für moderate Kühlung. Die Geothermieanlage wird durch eine grundlastoptimierte PV-Anlage auf dem Dach ergänzt. Eine mechanische Lüftungsanlage belüftet sowohl die großen Veranstaltungs- und Seminarräume im Erdgeschoss als auch die innenliegenden Räume in der Kernzone. LOS 10 - Fenster und Außentüren Das Leistungsbild umfasst die Herstellung, Lieferung und Montage einer Pfosten-Riegelkonstruktion aus Holz-Alu mit Fenstertüren, Außentüren, Festverglasungen, einer Hebe-Schiebe-Tür Anlage und Alu-Blech-Bekleidungen als Einsatzelemente. Die Fläche der Fassadenelemente beträgt insgesamt ca. 812m2. Die Fläche der Alu-Blech-Bekleidungen beträgt ca. 87 m2. Die PR-Fassade ist in bauseits hergestellte Holztafelelemente einzubauen. Des Weiteren sind Sonnenschutzmarkisen mit Führungsschienen vorgesehen, geeignet zur Montage auf einer PR-Fassade. Der Sonnenschutz hat insgesamt eine Fläche von ca. 683 m2.

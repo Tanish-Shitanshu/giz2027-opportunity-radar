@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884296-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Ersatzneubau Johann-Heinrich-von-Thünen Schiule
+Notice title [ENG]: Germany – Building construction work – Ersatzneubau Johann-Heinrich-von-Thünen Schiule
+Procedure title [DEU]: Ersatzneubau Johann-Heinrich-von-Thünen Schiule
+Buyer [DEU]: Amt Mecklenburgische Schweiz -Der Amtsvorsteher-
+CPV: 45210000
+Place of performance (NUTS): DE80K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-01+01:00
+Procedure identifier: 5d3b34c8-9ac0-4d2b-beaa-ab40cf4b2a57
+Official language: DEU
+
+Procedure description [DEU]:
+Los 20 Fliesen
+Lot title [DEU]: Los 20 Fliesen
+
+Lot description [DEU]:
+Baustelleneinrichtung, Wandfliesen, Bodenfliesen, Treppenläufe und Podeste, Eingangsmatten

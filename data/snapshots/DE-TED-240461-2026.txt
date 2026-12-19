@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 240461-2026
+Notice type: can-standard
+Publication date: 2026-04-09+02:00
+Notice title [DEU]: Deutschland – Bautischlerei-Einbauarbeiten – VE 3.10 Tischlerarbeiten: Innentüren und Innenfenster (Holz, Metall, Kunststoff), Trennwände, Allgemeine Einbauten
+Notice title [ENG]: Germany – Joinery and carpentry installation work – VE 3.10 Tischlerarbeiten: Innentüren und Innenfenster (Holz, Metall, Kunststoff), Trennwände, Allgemeine Einbauten
+Procedure title [DEU]: VE 3.10 Tischlerarbeiten: Innentüren und Innenfenster (Holz, Metall, Kunststoff), Trennwände, Allgemeine Einbauten
+Buyer [DEU]: Ausbildungszentrum Gesundheit und Pflege Havelland GmbH
+CPV: 45420000, 45214800, 45421100, 45421141, 45421153
+Place of performance (NUTS): DE408
+Procedure type: open
+Contract nature: works
+Procedure identifier: 14f211a4-590d-4413-8927-c9e1e947030a
+Official language: DEU
+
+Procedure description [DEU]:
+Die AGP Havelland GmbH, eine Tochtergesellschaft der Havelland Kliniken GmbH und des Landkreises Havelland für die Aus- und Fortbildung in Gesundheitsberufen, plant den 2. Bauabschnitt für die Errichtung einer beruflichen Schule am Standort Nauen. Die Schule ist insgesamt 4-zügig auszulegen, in einem ersten Bauabschnitt (Fertigstellung 2019) sind bereits die ersten zwei Züge errichtet worden. Insgesamt werden rund 1.340 qm Nutzfläche im 2. Bauabschnitt realisiert. Daraus ergibt sich eine Bruttogrundfläche BGF von etwa 1.850 qm. Für die Realisierung steht das Grundstück im Neubaugebiet "Ketziner Straße" in Nauen mit einer Größe von etwa 4.735 qm zur Verfügung, das innerhalb eines rechtsgültigen Bebauungsplans liegt. Verbunden mit dem Grundstück ist die Wärmeversorgung über ein bestehendes Nahwärmenetz. Das Gebäude soll für eine 4-zügige generalistische Pflegeausbildung konzipiert werden. Nach den ersten beiden Zügen aus dem 1.BA werden jetzt der dritte und vierte Zug in einem Erweiterungsbau realisiert. Zentrale Einrichtungen des ersten Bauabschnitts (Raumprogramm, Haustechnik) sind bereits für die Erweiterung bzw. die Erweiterbarkeit ausgelegt. Es handelt sich um einen dreigeschossigen Erweiterungsbau, der auf der Nordseite über einen "Verbinder" an die Giebelwand des dreigeschossigen Bestandsbaus angeschlossen wird. Der Anbau wird in Massivbauweise mit Massivdach ausgeführt und ist nicht unterkellert. Abmessungen des Erweiterungsbaus, inkl. Verbinder: Grundfläche: ca. 42 x 16m - Erweiterungsbau: ca. 36m x 16m - Verbinder: 6m x 12m Höhe: bis ca. 13,2m über Gelände
+Lot title [DEU]: VE 3.10 Tischlerarbeiten: Innentüren und Innenfenster (Holz, Metall, Kunststoff), Trennwände, Allgemeine Einbauten
+
+Lot description [DEU]:
+Die Errichtung des Erweiterungsbaus erfolgt im laufenden Lehrbetrieb. Tragende Bauteile: überwiegend Stahlbeton-Halbfertigteile Leistungen: 1. Einbau von Innentüren für ein Schulgebäude (ca. 60 Stück) 2. Ausbauleistungen Tischler Fensterbretter (ca. 100 lfm) und Brüstungskanalabdeckungen (ca. 32 lfm) 3. Laibungsrahmen Fenster aus Holzwerkstoff, sowie Sitzbänke (ca. 310 lfm) 4. Sitznischen und Küchenausgabe als Tischlerausbau aus Holzwerkstoff (11 Stück) 5. Flex. Trennwand (1 Stück) 6. WC-Trennwandanlagen (3 Stück)

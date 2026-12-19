@@ -1,0 +1,37 @@
+Source: World Bank procurement notices
+Notice: OP00486254
+Notice type: Contract Award
+Notice date: 08-Dec-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-PWD (HP)-568845-CW-RFB
+Bid description: ACTIVITY 114 (BANGANA)
+Periodic Maintenance on link road to Village Bhaloh (SH: Providing and Laying 25mm thick Bituminous Concrete in Km. 0/000 to 1/000).
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P513815-Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Loan/Credit/TF Info:IBRD-99280
+Bid/Contract Reference No:IN-PWD (HP)-568845-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:114 (BANGANA) Periodic Maintenance on link road to Village Bhaloh (SH: Providing and Laying 25mm thick Bituminous Concrete in Km. 0/000 to 1/000).
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/06/04
+Duration of Contract
+3 Month(s)
+Awarded Bidder(s):
+TC CONSTRUCTION (1151098)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1151953.94
+Signed Contract price
+INR 1463728.00
+[REDACTED]

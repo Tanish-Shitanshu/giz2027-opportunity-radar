@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 720565-2026
+Notice type: can-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Umbau und Sanierung Rathaus Gengenbach - Metallbau- und Schlosserarbeiten
+Notice title [ENG]: Germany – Metalworking – Umbau und Sanierung Rathaus Gengenbach - Metallbau- und Schlosserarbeiten
+Procedure title [DEU]: Umbau und Sanierung Rathaus Gengenbach - Metallbau- und Schlosserarbeiten
+Buyer [DEU]: Stadt Gengenbach
+Winner [DEU]: Bazle Stahlbau-Schlosserei GmbH
+CPV: 45262670, 45223210
+Place of performance (NUTS): DE134
+Procedure type: open
+Contract nature: works
+Total value: 304498.8 EUR
+Result value: 304498.8 EUR
+Procedure identifier: aabbc199-1585-46c2-90df-73a0668d0217
+Official language: DEU
+
+Procedure description [DEU]:
+Metallbau- und Schlosserarbeiten
+Lot title [DEU]: Umbau und Sanierung Rathaus Gengenbach - Metallbau- und Schlosserarbeiten
+
+Lot description [DEU]:
+Rathaus: - 1St. Treppenerweiterung Haupttreppenhaus 2.OG-4.OG: dreiläufige Stahl-Faltwerktreppe mit tragenden Wangen aus geschweißten Hohlprofilen, mit Geländer und Handläufen, 36 Stg. - 1St. Fluchttreppe als Stahl-Faltwerktreppen mit tragenden Wangen aus geschweißten Hohlprofilen, 15 Stg. - 1St. Ausgleichstreppe als Stahl-Faltwerktreppen mit tragenden Wangen aus geschweißten Hohlprofilen, 8Stg. - Handläufe aus Rundstahl, ca. 6m - Anschlagsicherung 9kN zur Montage Adventskalender Zwischenbau / Keller: - Handläufe aus Rundstahl, ca. 21m - Stabgeländer + Handlauf für den Außenbereich, ca. 10m Bauamt: - 2St. Außentreppe aus zwei HEB180 Trägern mit Stahlbeton-Fertigteilstufen - Stabgeländer für den Außenbereich - Handlauf mit Bodenbefestigung für den Außenbereich - 1St. Ausgleichstreppe als Stahl-Faltwerktreppen mit tragenden Wangen aus geschweißten Hohlprofilen, 6Stg. - 1St. Nebentreppe zu Technikraum, 6Stg. - Gittertür für den Außenbereich, ca. 1,65x3,35m - Dammbalken für den Hochwasserschutz, ca. 1,05x2,85m

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 330152-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Abbruch- und Erdarbeiten
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Abbruch- und Erdarbeiten
+Procedure title [DEU]: Abbruch- und Erdarbeiten
+Buyer [DEU]: Landeshauptstadt München, Baureferat
+Winner [DEU]: Sauer Bau und Projektentwicklung GmbH
+CPV: 45110000, 45111100
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Total value: 784539.44 EUR
+Result value: 784539.44 EUR
+Procedure identifier: a0da60bf-18ed-40db-8058-3d25216bb4e3
+Official language: DEU
+
+Procedure description [DEU]:
+LV 001, Neubau Erweiterung Grundschule 3 Lernhäuser mit THV-Wohnung Umbau Bestandsschule zu 2 Lernhäusern und Mensa 2 Sporthallen 1-fach Freiflächen Gewerk: Abbruch- und Erdarbeiten
+Lot title [DEU]: Abbruch- und Erdarbeiten
+
+Lot description [DEU]:
+Neubau Erweiterung Grundschule 3 Lernhäuser mit THV-Wohnung Umbau Bestandsschule zu 2 Lernhäusern und Mensa 2 Sporthallen 1-fach Freiflächen -- Gewerk: Abbruch, Erd- und Verbauarbeiten Abbruch Flachheizkörper Stahl bis BL 1,0 m BH 0,6 m: 6 St Rückbau und Entsorgung Bodenbeläge alle Gebäudeteile: 345 m2 Estrich auf Trennlage separieren: 245 m2 Rückbau Bodenaufbau Turnhalle: 418 m2 Nassräume/ WC abbrechen: 10 St Rückbau Dacheindeckung Turnhalle: 460 m2 Rückbau Dachaufbau Hausmeister und Nebenräume: 535 m2 Rückbau Fassaden Turnhalle: 180 m2 Rückbau Fassade Hausmeister: 180 m2 Abbruch Decke über EG: 90 m3 Abbruch Stützen und Wände EG: 65 m3 Abbruch Stützen und Wände KG: 30 m3 Bauschutt Z1.1 nach LVGBT: 200 t Bauschutt Z1.2 nach LVGBT: 300 t Bauschutt Z2 nach LVGBT: 100 t DK 0 – Material: 100 t Träger, Pos. TBW 1 - HEB 400, L = 7,70 m, mit Lockerungsbohrung: 12 St Träger, Pos. TBW 2 - HEB 400, L = 9,80 m, mit Lockerungsbohrung: 7 St Kanaldiele einbringen T 5-6m, mit Lockerungsbohrung: ca. 5500 m2 Bohrung Bohrpfahl Durchm. 750mm T 10-12m Boden Drehbohrung: 323,7 m Ortbeton Bohrpfahl Stahlbeton C25/30 XC3 XF1 Durchm. 750mm T 10-12m L 10-12m: 323,7 m Bohrung Bohrpfahl Durchm. 500mm T 6-8m Boden Drehbohrung: 383,4 m Bewehrungskorb Bohrpfahl B500: 42 t Leichtprofil Pos. BW2 S275JRC einbringen T 6-7m, mit Lockerungsbohrung: 192 m2 Auffüllung lösen, Gelände lagern Homogenbereich A Oberboden/Auffüllungen T bis 0,8 m: 1830 m3 Elastischer Sportflächenbelag m. Asphaltunterbau, d=2+7 cm, separiert ausbauen: 300 m2 Aufffüllen, verdichten Unebenheiten Verbaubereich Liefermaterial: 300 m3 Boden Baugrube lösen, Gelände lagern Homogenber. B4 Grenzbereich zu B3: 4000 m3 Mehrpreis Abfahren, ext. Zwischenlager Homogenbereich B4 Grenzbereich zu B3: 4000 m3 Mehrpreis für Aushub Boden Homogenbereich B1 bei BK 6/ 7: 1000 m3 Entsorgen/ Verwerten Material Homogenbereich O1 Z0 von Baustelle: 500 t Entsorgen/ Verwerten Material Homogenbereich O1 Z0 von extern. Zwischenlager: 8000 t Entsorgen/ Verwerten Material Homogenbereich O1 Z1.1 von extern. Zwischenlager: 1000 t Entsorgen/ Verwerten Material Homogenbereich O1 Z1.2 von extern. Zwischenlager: 400 t

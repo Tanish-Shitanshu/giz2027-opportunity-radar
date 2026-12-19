@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 503865-2026
+Notice type: cn-standard
+Publication date: 2026-07-21+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Unteroffizier Friederike Krüger Kaserne Munster, Neubau Wirtschaftsgebäude mit Mannschaftsheim, Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Unteroffizier Friederike Krüger Kaserne Munster, Neubau Wirtschaftsgebäude mit Mannschaftsheim, Erweiterte Rohbauarbeiten
+Procedure title [DEU]: Unteroffizier Friederike Krüger Kaserne Munster, Neubau Wirtschaftsgebäude mit Mannschaftsheim, Erweiterte Rohbauarbeiten
+Buyer [DEU]: Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen
+CPV: 45223220, 45000000
+Place of performance (NUTS): DE938
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: ff0d5888-3024-4825-9cf4-0adcecf55f88
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Wirtschaftsgebäudes (Mensa) mit integriertem Mannschaftsheim (Bistro) der Bundeswehr. Zweischenkliges Gebäude in Massivbau mit Teilunterkellerung und zwei Technikzentralen auf dem Dach (Stahlbau) sowie einem Arkadengang auf der Eingangsseite.
+Lot title [DEU]: Unteroffizier Friederike Krüger Kaserne Munster, Neubau Wirtschaftsgebäude mit Mannschaftsheim, Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Erweiterte Rohbauarbeiten mit folgenden Angaben: Gebäudeabmessungen L = 53,60 m, B = 55,40 m, H = +6,00 m, mit einem rückseitigen offenen Innenhof (L = 25,80 m, B = 9,90 m). Die Teilunterkellerung mit Pumpensümpfen und einer Treppenanlage besteht aus WU-Beton (Außenmaße L = 12,80 m, B = 11,70 m, T = -4,60 m unter Gelände). Flachgründung mit Stahlbetonbodenplatte und tragenden Streifenfundamenten. Außenwände werden in zweischaliger Bauweise mit Kerndämmung und umlaufender Klinkervorsatzschale errichtet. Die Decken der Gastbereiche werden als Spannbetonhohldielendecken ausgeführt, die weiteren Decken der Betriebsraumbereiche werden aus Ortbeton hergestellt. Grobmengen der Rohbauarbeiten: Erdarbeiten 710 m³, Gerüstarbeiten 1.700 m², Stahlbeton 1.600 m³ (Ortbeton), 1.150 m² Hohldielendecken, Mauerwerk 2.100 m², Verblendmauerwerk 1.400 m².

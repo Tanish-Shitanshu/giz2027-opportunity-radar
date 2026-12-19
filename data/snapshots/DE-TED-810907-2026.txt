@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 810907-2026
+Notice type: pin-only
+Publication date: 2026-11-20+01:00
+Notice title [DEU]: Deutschland – Bau von Straßenbrücken – B 19, Ersatzneubau Kochertalbrücke bei Unterkochen
+Notice title [ENG]: Germany – Road bridge construction work – B 19, Ersatzneubau Kochertalbrücke bei Unterkochen
+Procedure title [DEU]: B 19, Ersatzneubau Kochertalbrücke bei Unterkochen
+Buyer [DEU]: Regierungspräsidium Stuttgart, Referat 47.2, Außenstelle Ellwangen
+CPV: 45221111, 71320000
+Place of performance (NUTS): DE11D
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Ersatzneubau einer 13-feldrigen Talbrücke im Zuge der Bundesstraße B 19 im Ostalbkreis bei Aalen-Unterkochen inkl. Erstellung eines RKB.

@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 522034-2026
+Notice type: can-standard
+Publication date: 2026-07-28+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – KN, Uni, Geb.L, (S), Sanierung Fluchtbalkonanlage & allg. BU Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – KN, Uni, Geb.L, (S), Sanierung Fluchtbalkonanlage & allg. BU Rohbauarbeiten
+Procedure title [DEU]: KN, Uni, Geb.L, (S), Sanierung Fluchtbalkonanlage & allg. BU Rohbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Konstanz
+Winner [DEU]: Kurt Motz Baubetriebsgesellschaft Hoch- Tief- Straßen- u. Speziatiefbau GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE138
+Procedure type: open
+Contract nature: works
+Total value: 259531.01 EUR
+Result value: 259531.01 EUR
+Estimated value: 247219.66 EUR
+Procedure identifier: 92884f2a-a452-4f85-ace2-cd364e2f65b0
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung sind Rohbauarbeiten im Zuge der Dachsanierung sowie der baulichen Anpassungen im Bereich des Chemikalienlagers des Laborgebäudes der Chemie (Baujahr 1969-1972), Uni Konstanz. Das Gebäude ist Bestandteil eines denkmalgeschützten Ensembles und wird während der gesamten Bauzeit im laufenden Forschungs- und Lehrbetrieb genutzt. Die Leistungen erfolgen unter beengten Baustellenverhältnissen, mit eingeschränkten Lagerflächen sowie unter Berücksichtigung schadstoffbelasteter Bestandsbauteile (u. a. Asbest, PCB, PAK) und erhöhter Anforderungen an Arbeits-, Brand- und Explosionsschutz (Teilbereiche mit EX-Zonen). Hauptmengen und Bauteile: • ca. 20 m3 Attikaerhöhung aus Stahlbeton C30/37 • Bewehrung ca. 2.400 kg Betonstahl B500B • ca. 3.200 Stück Bewehrungsanschlüsse (Klebeanker) • ca. 130 Stück Kernbohrungen in Stahlbeton • 10 Stück Verschluss von Fenster- und Dachöffnungen • Überwachungsklasse 2 Besondere Anforderungen: • Arbeiten im laufenden Universitätsbetrieb. • Koordination mit Parallelgewerken und Nachbarbaustellen. • Arbeiten in sensiblen Bereichen mit Explosionsschutzanforderungen (EX-Zonen).

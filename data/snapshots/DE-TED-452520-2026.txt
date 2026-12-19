@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 452520-2026
+Notice type: cn-standard
+Publication date: 2026-07-01+02:00
+Notice title [DEU]: Deutschland – Installation von Schaltanlagen – GS Lüne, Umbau und Sanierung der Bestandsgebäude, BA 2
+Notice title [ENG]: Germany – Switching station installation work – GS Lüne, Umbau und Sanierung der Bestandsgebäude, BA 2
+Procedure title [DEU]: GS Lüne, Umbau und Sanierung der Bestandsgebäude, BA 2
+Buyer [DEU]: Hansestadt Lüneburg
+CPV: 45315700
+Place of performance (NUTS): DE935
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-18+02:00
+Procedure identifier: c6615d55-020c-473f-bc85-5e5119ccbb6a
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäude- und Anlagenautomatik
+Lot title [DEU]: Gebäude- und Anlagenautomatik
+
+Lot description [DEU]:
+15 Stück Schul-CO2-Sensoren mit Ampelanzeige und Netzteil 1 Stück Schaltschrank mit diversen Einbauten 1 Stück DDC für 64 BE/BA umschaltbar und Zubehör 1 Stück Dienstleistung der 64 BE/BA 10 m Kabel NHXMH-J 3x1,5 und Befestigungsmaterial 860 m Kabel J-H(St)H 2x2x0.8mm bis 4x2x0.8mm und Befestigungsmaterial 10 Stück Kernbohrungen 60 mm, Stahlbeton

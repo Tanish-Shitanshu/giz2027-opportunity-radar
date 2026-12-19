@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00475111
+Notice type: Contract Award
+Notice date: 14-Oct-2026
+Country: India
+Project: P166020 - West Bengal Inland Water Transport, Logistics and Spatial Development Project
+Bid reference: IN-WBTIDCL-529817-CW-RFB
+Bid description: Construction of Terminal at Howrah
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P166020-West Bengal Inland Water Transport, Logistics and Spatial Development Project
+Loan/Credit/TF Info:IBRD-91760
+Bid/Contract Reference No:IN-WBTIDCL-529817-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Design and Construction of Passenger Terminal, including Riverine Infrastructure on the river Hooghly at Howrah in KMA, West Bengal
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/30
+Duration of Contract
+540 Day(s)
+Awarded Bidder(s):
+L & T GEOSTRUCTURE PRIVATE LIMITED (1009913)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1111100000.00
+Signed Contract price
+INR 1111100000.00
+[REDACTED]

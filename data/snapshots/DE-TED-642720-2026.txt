@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 642720-2026
+Notice type: can-standard
+Publication date: 2026-09-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Pflegeschule am ukb - Rohbauarbeiten, erweiterter Rohbau, VB
+Notice title [ENG]: Germany – Structural shell work – Pflegeschule am ukb - Rohbauarbeiten, erweiterter Rohbau, VB
+Procedure title [DEU]: Pflegeschule am ukb - Rohbauarbeiten, erweiterter Rohbau, VB
+Buyer [DEU]: BG Klinikum Unfallkrankenhaus Berlin gGmbH
+Winner [DEU]: Pluspunkt Ingenieurbau GmbH
+CPV: 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 1237081.44 EUR
+Result value: 1237081.44 EUR
+Estimated value: 1237081.44 EUR
+Procedure identifier: 3e85cef3-45ee-4f12-9b5b-8b0f69c8c7aa
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand der Ausschreibung sind die erweiterten Rohbauarbeiten für den Neubau einer Pflegeschule auf dem Gelände des Unfallkrankenhauses Berlin (ukb), Blumberger Damm 2, 12683 Berlin.
+Lot title [DEU]: Pflegeschule am ukb - Rohbauarbeiten, erweiterter Rohbau, VB
+
+Lot description [DEU]:
+Erweiterte Rohbauarbeiten für den Neubau der Pflegeschule am Unfallkrankenhaus Berlin (ukb). Die Leistungen umfassen Erd-, Gründungs- und Stahlbetonarbeiten einschließlich Baugrubenherstellung, Bodenaustausch, Entsorgungsleistungen, Herstellung der Bodenplatte, Fundament- und Kernbauwerke aus Stahlbeton, Abdichtungs- und Dämmarbeiten, Grundleitungen sowie vorbereitende Arbeiten für die nachfolgende Errichtung eines Holzbaugebäudes.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882577-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Starkstromleitungen – Medienanbindung in Außenanlagen Elt, Fm
+Notice title [ENG]: Germany – Construction work for electricity power lines – Medienanbindung in Außenanlagen Elt, Fm
+Procedure title [DEU]: Medienanbindung in Außenanlagen Elt, Fm
+Buyer [DEU]: Staatliches Bau- und Liegenschaftsamt Neubrandenburg
+CPV: 45231400, 45221250
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-25+01:00
+Procedure identifier: bd5cf4f4-b652-44a1-a4bf-81d8a4462d1e
+Official language: DEU
+
+Procedure description [DEU]:
+Verlegesysteme, Kabel, Leitungen, Gebäudeeinführungen, Tiefbauarbeiten
+Lot title [DEU]: Medienanbindung in Außenanlagen Elt, Fm
+
+Lot description [DEU]:
+Verlegesysteme, Kabel, Leitungen, Gebäudeeinführungen, Tiefbauarbeiten

@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 773843-2026
+Notice type: pin-only
+Publication date: 2026-11-06+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Klär-, Reinigungs- und Müllverbrennungsanlagen – WVS_Verbesserung der Energieeffizienz durch Neustrukturierung der Abwasservorbehandlung der Kläranlage Könnern - Umbau Rechengebäude (Abluft-, Sandabscheider und Containerverschiebeanlag
+Notice title [ENG]: Germany – Construction works for sewage treatment plants, purification plants and refuse incineration plants – WVS_Verbesserung der Energieeffizienz durch Neustrukturierung der Abwasservorbehandlung der Kläranlage Könnern - Umbau Rechengebäude (Abluft-, Sandabscheider und Containerverschiebeanlag
+Procedure title [DEU]: WVS_Verbesserung der Energieeffizienz durch Neustrukturierung der Abwasservorbehandlung der Kläranlage Könnern - Umbau Rechengebäude (Abluft-, Sandabscheider und Containerverschiebeanlag
+Buyer [DEU]: Wasserzweckverband Saale-Fuhne-Ziethe
+CPV: 45252000
+Place of performance (NUTS): DEE0C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+- Erneuerung, Sanierung Zulaufrechenanlage (Austausch) - Erneuerung Anlagen Sandfang (Austausch) - Neubau Containerverschiebeanlage (Neubau) - Optimierung Abluftbehandlung (Austasch)

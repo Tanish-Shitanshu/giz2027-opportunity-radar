@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 223415-2026
+Notice type: cn-standard
+Publication date: 2026-04-01+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Staatliches Bauamt München 2
+CPV: 45000000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-04+02:00
+Procedure identifier: 15afd5c2-54bb-4fcf-86f9-87000e4b61bb
+Official language: DEU
+
+Procedure description [DEU]:
+LTG MUC MPL1 Sanierung FBH Gegenstand der Leistungsbeschreibung sind Baumeisterarbeiten für die Sanierung der Friedrich-Bürklein-Halle im Bayerischen Landtag. - Baustelleneinrichtung, 1x Sanitär- und Bürocontainer, Bauzaun - Baustellenabtrennung Trockenbauwand - Abbruch Stahlkonstruktion - Abbruch Innenwand Mauerziegel 24 – 36,5 - Schutt räumen mit Saugbagger Innenbereich - Wanddurchbrüche erstellen in Bestandswänden - Kernbohrungen div. Durchmesser und Längen - Doppel-T-Träger in Bestandswände einbauen - Brandschutzbeschichtung an Doppel-T-Trägern - Trapezprofil als verlorene Schalung - Stahlbetondecke, -Rampe und – Treppe betonieren, Ortbeton auf verlorener Trapezblech-schalung - Stahlbetonsturz in bestehende Mauerwerkswand abschnittsweise einbauen, als Rundbogen - Biegesteifen Stahlbetonrahmen in bestehende Mauerwerkswand abschnittsweise erstellen - Mauerwerk Innenwand herstellen - Putzarbeiten an Innenwänden - Betonsanierung in Kleinfläche - Brandschutzputz an Stahlbetondecken
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+LTG MUC MPL1 Sanierung FBH Gegenstand der Leistungsbeschreibung sind Baumeisterarbeiten für die Sanierung der Friedrich-Bürklein-Halle im Bayerischen Landtag. - Baustelleneinrichtung, 1x Sanitär- und Bürocontainer, Bauzaun - Baustellenabtrennung Trockenbauwand - Abbruch Stahlkonstruktion - Abbruch Innenwand Mauerziegel 24 – 36,5 - Schutt räumen mit Saugbagger Innenbereich - Wanddurchbrüche erstellen in Bestandswänden - Kernbohrungen div. Durchmesser und Längen - Doppel-T-Träger in Bestandswände einbauen - Brandschutzbeschichtung an Doppel-T-Trägern - Trapezprofil als verlorene Schalung - Stahlbetondecke, -Rampe und – Treppe betonieren, Ortbeton auf verlorener Trapezblech-schalung - Stahlbetonsturz in bestehende Mauerwerkswand abschnittsweise einbauen, als Rundbogen - Biegesteifen Stahlbetonrahmen in bestehende Mauerwerkswand abschnittsweise erstellen - Mauerwerk Innenwand herstellen - Putzarbeiten an Innenwänden - Betonsanierung in Kleinfläche - Brandschutzputz an Stahlbetondecken

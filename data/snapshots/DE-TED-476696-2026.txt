@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 476696-2026
+Notice type: cn-standard
+Publication date: 2026-07-10+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 10 - Tischlerarbeiten Innentüren
+Notice title [ENG]: Germany – Carpentry installation work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 10 - Tischlerarbeiten Innentüren
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 10 - Tischlerarbeiten Innentüren
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45422000
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-12+02:00
+Procedure identifier: 2e92f28b-c2c8-4860-8336-cba378ccc5e0
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 10 - Tischlerarbeiten Innentüren
+
+Lot description [DEU]:
+Kurzbeschreibung/Grobmengen der ausgeschriebenen Leistungen dieses Loses: Lieferung und Montage von insgesamt 39 Innentürelementen und einem Festverglasungselement inklusive Werk- und Montageplanung sowie Zubehör (Türstopper, Markierungen). Leistungsumfang im Überblick: 27 Holz-/Stahlelemente: 25 Stk. 1-flg. und 2 Stk. 2-flg. Holztüren mit Stahlumfassungszargen. Sieben Brandschutzelemente (Stahl): 4 Stk. 1-flg. T30-RS und 3 Stk. 2-flg. T90-RS. Sechs Aluminiumelemente: 5 Stk. 2-flg. Türen (Alu-Rahmen/Zarge) und 1 Stk. Festverglasung (VSG, Alu-Rahmen).

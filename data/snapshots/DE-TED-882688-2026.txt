@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882688-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Geothermieprojekt Pullach Süd - Los 12: Flachdach
+Notice title [ENG]: Germany – Roof insulation work – Geothermieprojekt Pullach Süd - Los 12: Flachdach
+Procedure title [DEU]: Geothermieprojekt Pullach Süd - Los 12: Flachdach
+Buyer [DEU]: Innovative Energie für Pullach GmbH (IEP)
+CPV: 45261410
+Place of performance (NUTS): DE21H
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: dae46461-d081-4b4e-9f0b-34dbc6973bf8
+Official language: DEU
+
+Procedure description [DEU]:
+PTH - Los 12: Flachdach
+Lot title [DEU]: Geothermieprojekt Pullach Süd - Los 12: Flachdach
+
+Lot description [DEU]:
+Die Innovative Energie für Pullach GmbH betreibt seit 2005 die Fernwärme-Versorgung der Gemeinde Pullach im Isartal durch Wärmegewinnung aus Tiefengeothermie, sowie den Ausbau und Betrieb eines Verteilnetzwerkes zur Lieferung der Wärme an Haushalte, Gemeinde- und Gewerbebetriebe. Aktuell sind circa 1.300 Haushalte und Betriebe an das Netz angeschlossen. Zusätzlich zu den bestehenden drei Betriebsbohrungen und dem dazugehörigen Kraftwerk sind neue Bohrungen geplant, um Pullach bis zum Jahr 2027 vollständig und lückenlos mit erneuerbarer Wärme zu versorgen, aber auch um einen Teil des gestiegenen Bedarfs in den umliegenden Regionen von Pullach zu decken. Daher plant die IEP im Süden von Pullach mindestens 3 plus optional 2 Tiefbohrungen mit jeweils ca. 4.500 m MD. Für die termin- und fachgerechte Errichtung des dazugehörigen Heiz(kraft)werkes ist das Los 12: Flachdach unerlässlich.

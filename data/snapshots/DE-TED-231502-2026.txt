@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 231502-2026
+Notice type: cn-standard
+Publication date: 2026-04-03+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – Neubau Kriminalpolizeidirektion und Polizeirevier Calw Zimmer- und Holzbauarbeiten - Konstruktiver Holzbau; DIN 18334
+Notice title [ENG]: Germany – Carpentry installation work – Neubau Kriminalpolizeidirektion und Polizeirevier Calw Zimmer- und Holzbauarbeiten - Konstruktiver Holzbau; DIN 18334
+Procedure title [DEU]: Neubau Kriminalpolizeidirektion und Polizeirevier Calw Zimmer- und Holzbauarbeiten - Konstruktiver Holzbau; DIN 18334
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Pforzheim
+CPV: 45422000
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Total value: 3300000 EUR
+Estimated value: 3300000 EUR
+Tender deadline: 2026-05-04+02:00
+Procedure identifier: c2175574-39db-433d-9e26-e4b3ab30e6be
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmer- und Holzbauarbeiten - Konstruktiver Holzbau; DIN 18334
+Lot title [DEU]: Zimmer- und Holzbauarbeiten - Konstruktiver Holzbau; DIN 18334
+
+Lot description [DEU]:
+Die Leistung umfasst die gesamte Holzbaukonstruktion des 4-geschossigen Neubaus "Kriminalpolizeidirektion und Polizeirevier" in Calw. Es handelt sich bei dem Hauptgebäude um einen Hybridbau aus Stahlbeton und Holz. In Holz werden insbesondere die außenliegenden Bürospangen ausgeführt (Wände + Decken), während sämtliche Treppenhäuser und die zu den Innenhöfen orientierten Räume aus Stahlbeton hergestellt werden. Das Nebengebäude und die Carports sind ebenso reine Stahlbetonkonstruktionen. Nahezu alle umlaufenden Flure sind einseitig, zu den außenliegenden Büros hin, mit größtenteils sichtbaren Brettsperrholzwänden geplant. Die Außenwände bestehen größtenteils aus Holzrahmenbau-Elementen, mit Ausnahme des Erdgeschosses, der notwendigen Treppenhäuser, der Brandwandbereiche, sowie der Außenwände rund um den großen Innenhof. Die Aussteifung sämtlicher "Holzbereiche" erfolgt über die Anschlusspunkte der Brettsperrholzdecke an die angrenzenden Stahlbetonbereiche. Da es sich um ein Gebäude der Gebäudeklasse 4 handelt, sind ein Großteil der Holzoberflächen mit nicht brennbaren Baustoffen bekleidet. Das zentral gelegene Atrium mit großem Oberlicht ist eine reine, unbekleidete Holzkonstruktion, ein symmetrisches, offenes Tragwerk aus Stützen und Unterzügen, darüber ein Holzträgerrost, als aussteifende Konstruktion, für die Oberlichtkuppeln. Umlaufend vor den Dachrändern bzw. Attiken sind auskragende Vordächer geplant, welche als KVH-Trägerkonstruktionen geplant sind, unterseitig mit Bretterschalungen verkleidet. Das LV beinhaltet folgende übergeordnete Maßnahmen / Massen: Innenwände/Brüstungen BSP: ca. 1.300 m2 Decken/Dächer BSP: ca. 3600 m2 Träger/Unterzüge/Stützen BSH: ca. 100 m3 Vordächer Dachrand KVH: ca. 320 lfm Außenwände Holzrahmenbau: ca. 1300 m2 Dämmebene vor Holzrahmenbau/Stahlbeton: ca. 2900 m2 Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

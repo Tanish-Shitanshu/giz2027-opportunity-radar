@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883405-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – EU, Zuschka 25-39, Putz- und WDVS_BA 2_HNr. 34-39_Innenhofseite , 18.01.2027
+Notice title [ENG]: Germany – Facade work – EU, Zuschka 25-39, Putz- und WDVS_BA 2_HNr. 34-39_Innenhofseite , 18.01.2027
+Procedure title [DEU]: EU, Zuschka 25-39, Putz- und WDVS_BA 2_HNr. 34-39_Innenhofseite , 18.01.2027
+Buyer [DEU]: Gebäudewirtschaft Cottbus GmbH
+CPV: 45443000
+Place of performance (NUTS): DE402
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: a428992e-63c8-4b0a-8b60-67d8148cd090
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüst: 1890 Fassadengerüst mit Bekleidung, 1 Stk Gerüststatik, 2 Stk Gerüsttreppen, 1 Stk Bauaufzug | Abbrucharbeiten: 93 m² Teilrückbau WDVS, 186 Stk Alu Fensterbank |Abfall- entsorgung | vorbereitende Arbeiten: 805 m² WDVS-Bestand nachverkleben, 1609 m² Dämmplatten dübeln, 461 m² Untergrundvorbereitung, 1609 m² Untergrund prüfen | 186 Stk Fensterbänke | Putzgrundvorbereitung: 1609 m² Reinigung Fassade, Moos-, Algenbefall behandeln, 403 m² Abkratzen Leichtputz, 324 Stk Ausbesserungen Oberputz, 805 m² Abkratzen Leichtputz inkl. Armierung, 444 Stk Ausbesserung Armierung/Oberputz | Profile, Kanten, Abschlüsse: 735 m Kantenprofil WDVS, 695 m WDVS anschließen, 348 m Anschluss- fuge WDVS | Putz und Wärmedämmung Fassade: 461 m Brandriegel WDVS Mineralwolle, 1609 m² Dämmschicht PS-Hartschaum, 695 m WDVS Leibung, 1609 m² Armierungsputz AW, 721 m Armierungsputz Leibung, 1609 m² Außenputz AW, 721 m Außenputz Leibung | Beschichtungen: 1609 m² Erstbeschichtung Wand Silikonfarbe, 659 m Erstbeschichtung Leibung | Dacharbeiten: 96m Abdeckungsprofil Stahl Abbruch, Dachrandabschlussprofil, 96 m² Dachabdichtung Bitumenbahn Abbruch, Untergrundreinigung, Voranstrich, Dachab- dichtung Polymerbitumenbahn | Vordächer | Vordächer Anlieferungen | Sonstiges
+Lot title [DEU]: EU, Zuschka 25-39, Putz- und WDVS_BA 2_HNr. 34-39_Innenhofseite , 18.01.2027
+
+Lot description [DEU]:
+Gerüst: 1890 Fassadengerüst mit Bekleidung, 1 Stk Gerüststatik, 2 Stk Gerüsttreppen, 1 Stk Bauaufzug | Abbrucharbeiten: 93 m² Teilrückbau WDVS, 186 Stk Alu Fensterbank |Abfall- entsorgung | vorbereitende Arbeiten: 805 m² WDVS-Bestand nachverkleben, 1609 m² Dämmplatten dübeln, 461 m² Untergrundvorbereitung, 1609 m² Untergrund prüfen | 186 Stk Fensterbänke | Putzgrundvorbereitung: 1609 m² Reinigung Fassade, Moos-, Algenbefall behandeln, 403 m² Abkratzen Leichtputz, 324 Stk Ausbesserungen Oberputz, 805 m² Abkratzen Leichtputz inkl. Armierung, 444 Stk Ausbesserung Armierung/Oberputz | Profile, Kanten, Abschlüsse: 735 m Kantenprofil WDVS, 695 m WDVS anschließen, 348 m Anschluss- fuge WDVS | Putz und Wärmedämmung Fassade: 461 m Brandriegel WDVS Mineralwolle, 1609 m² Dämmschicht PS-Hartschaum, 695 m WDVS Leibung, 1609 m² Armierungsputz AW, 721 m Armierungsputz Leibung, 1609 m² Außenputz AW, 721 m Außenputz Leibung | Beschichtungen: 1609 m² Erstbeschichtung Wand Silikonfarbe, 659 m Erstbeschichtung Leibung | Dacharbeiten: 96m Abdeckungsprofil Stahl Abbruch, Dachrandabschlussprofil, 96 m² Dachabdichtung Bitumenbahn Abbruch, Untergrundreinigung, Voranstrich, Dachab- dichtung Polymerbitumenbahn | Vordächer | Vordächer Anlieferungen | Sonstiges

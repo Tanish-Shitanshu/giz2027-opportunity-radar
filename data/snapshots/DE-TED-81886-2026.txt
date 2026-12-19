@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 81886-2026
+Notice type: cn-standard
+Publication date: 2026-02-04+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Sanierung Lessingstraße 1, Zwickau
+Notice title [ENG]: Germany – Construction work – Sanierung Lessingstraße 1, Zwickau
+Procedure title [DEU]: Sanierung Lessingstraße 1, Zwickau
+Buyer [DEU]: Stadtverwaltung Zwickau, Liegenschafts- und Hochbauamt
+CPV: 45000000
+Place of performance (NUTS): DED45
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-12+01:00
+Procedure identifier: 019c2276-5031-4a9c-9f98-24babea686b3
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung Lessingstraße 1, Zwickau
+Lot title [DEU]: Los 304 - Erweiterte Rohbauarbeiten - Anbau
+
+Lot description [DEU]:
+Beim Gebäudekomplex Lessingstraße 1 in 08058 Zwickau wird der Brandschutz verbessert, die technische Gebäudeausrüstung erneuert und die Gebäudehülle saniert. Die Arbeiten im hier ausgeschriebenen Los 304 - Erweiterte Rohbauarbeiten - Anbau umfassen u.a.: Betonstabstahl, B500B 18,15 t Außenwand, C25/30, Stahlbeton, Sichtbeton, SB 3, Dicke 25 cm 212,75 m² Zusätzliche Schalungsplatten 254,41 m² Innenwand, C25/30, Stahlbeton, Sichtbeton, SB 3, Dicke 30 cm 112,21 m² Schalung, Einseitig, SB 3, Außenwände Innenseite 165,83 m² Hinterfüllung Bauwerke, Liefermaterial 198,00 m³ Schalung, Einseitig, glatt, Außenwände Außenseite 162,60 m³ Fertigteiltreppe mit abgewinkeltem Podest, 6. St. 16/30, B 140 1 Stück Deckenschalung, SB 3, UK H bis 6,50 m 91,00 m² Schalung, Einseitig, SB 3, W.-Aufzugsschacht Außenseite 81,28 m² Bodenplatte, C25/30, Stb., WU, d=30cm 75,00 m² Bewehrung, Betonstahlmatten, B500A 3,25 t Schalung, Einseitig, glatt, W.-Aufzugsschacht Innenseite 81,09 m² Schalung gekrümmt, Einseitig, glatt, r 0,90 m 36,90 m² Traggerüst mit Trägerlage, bis 9,00 m, Auf- / Abbau, Vorhalten 330,00 m³ Deckenplatte OG, C25/30, Stahlbeton, Sichtbeton, Dicke 22 cm 53,00 m² Baugrubenaushub 245,00 m³ Betonsteinpflaster, 600/300/80 mm, N3, versickerungsfähig 33,00 m² Dämmung, XPS 160 mm, unter Bodenplatte 75,00 m²

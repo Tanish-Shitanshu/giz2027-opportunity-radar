@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 748454-2026
+Notice type: cn-standard
+Publication date: 2026-10-28+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeister
+Notice title [ENG]: Germany – Structural shell work – Baumeister
+Procedure title [DEU]: Baumeister
+Buyer [DEU]: LA-Regio Kliniken gKU AdöR des Landkreises und der Stadt Landshut Standort Klinik Landshut-Achdorf
+CPV: 45223220
+Place of performance (NUTS): DE227
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-26+01:00
+Procedure identifier: 88c1ab01-b19a-42bb-ba12-782486490e76
+Official language: DEU
+
+Procedure description [DEU]:
+- Baustelleneinrichtung ca. 10 Monate - Schutz- und Sicherungsmaßnahmen - Entkernung ca. 360 m² Grundfläche - Schadstoffsanierung inkl. Schwarz-Weiß-Bereich - Erstellen von Staubschutzwänden ca. 200 m² - Erstellen von Wand- und Deckendurchbrüchen ca. 45 Stk. - Betonschneidearbeiten - Abbruch von tragenden Bauteilen ca. 30 m² - Rückbau Fensterelementen und Fassadenbekleidungen ca. 110 m² - Erstellen von tragenden Wänden in Stahlbeton ca. 40 m² - Erstellen von nichttragenden Wänden in Mauerwerk ca. 20 m² - Putzarbeiten Innen ca. 40 m² - Abdichtungs- und Dämmarbeiten im Sockelbereich ca. 40 m²
+Lot title [DEU]: Baumeister
+
+Lot description [DEU]:
+- Baustelleneinrichtung ca. 10 Monate - Schutz- und Sicherungsmaßnahmen - Entkernung ca. 360 m² Grundfläche - Schadstoffsanierung inkl. Schwarz-Weiß-Bereich - Erstellen von Staubschutzwänden ca. 200 m² - Erstellen von Wand- und Deckendurchbrüchen ca. 45 Stk. - Betonschneidearbeiten - Abbruch von tragenden Bauteilen ca. 30 m² - Rückbau Fensterelementen und Fassadenbekleidungen ca. 110 m² - Erstellen von tragenden Wänden in Stahlbeton ca. 40 m² - Erstellen von nichttragenden Wänden in Mauerwerk ca. 20 m² - Putzarbeiten Innen ca. 40 m² - Abdichtungs- und Dämmarbeiten im Sockelbereich ca. 40 m²

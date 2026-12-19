@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882709-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Rohrleitungen – Druckrohrleitungsarbeiten außerhalb von Gebäuden, Trinkwasserleitungen, Elektroleitungen/Leerrohre, Pumpstationen - IGA 2027 Zukunftsinsel mit Nordsternpark, Grothusstraße 201, 45883 Gelsenkirchen
+Notice title [ENG]: Germany – General construction work for pipelines – Druckrohrleitungsarbeiten außerhalb von Gebäuden, Trinkwasserleitungen, Elektroleitungen/Leerrohre, Pumpstationen - IGA 2027 Zukunftsinsel mit Nordsternpark, Grothusstraße 201, 45883 Gelsenkirchen
+Procedure title [DEU]: Druckrohrleitungsarbeiten außerhalb von Gebäuden, Trinkwasserleitungen, Elektroleitungen/Leerrohre, Pumpstationen - IGA 2027 Zukunftsinsel mit Nordsternpark, Grothusstraße 201, 45883 Gelsenkirchen
+Buyer [DEU]: Stadt Gelsenkirchen
+Winner [DEU]: DGW GmbH
+CPV: 45231100, 45231110, 45232150, 45310000
+Place of performance (NUTS): DEA32
+Procedure type: open
+Contract nature: works
+Total value: 2479810.8 EUR
+Result value: 2479810.8 EUR
+Procedure identifier: c029e584-a48d-48e3-862f-94b043174a37
+Official language: DEU
+
+Procedure description [DEU]:
+Druckrohrleitungsbauarbeiten außerhalb von Gebäuden, Trinkwasserleitungen, Elektroleitungen/Leerrohre, Pumpstationen
+Lot title [DEU]: Druckrohrleitungsarbeiten außerhalb von Gebäuden, Trinkwasserleitungen, Elektroleitungen/Leerrohre, Pumpstationen - IGA 2027 Zukunftsinsel mit Nordsternpark, Grothusstraße 201, 45883 Gelsenkirchen
+
+Lot description [DEU]:
+Druckrohrleitungsbauarbeiten außerhalb von Gebäuden, Trinkwasserleitungen, Elektroleitungen/Leerrohre, Pumpstationen

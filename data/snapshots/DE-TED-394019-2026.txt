@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 394019-2026
+Notice type: cn-standard
+Publication date: 2026-06-09+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Arbeiten – Pommernstr. 10 - Neubau Schulzentrum Südwest / 2. BA Teil 2 - B5.1000 Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Landscaping work – Pommernstr. 10 - Neubau Schulzentrum Südwest / 2. BA Teil 2 - B5.1000 Landschaftsbauarbeiten
+Procedure title [DEU]: Pommernstr. 10 - Neubau Schulzentrum Südwest / 2. BA Teil 2 - B5.1000 Landschaftsbauarbeiten
+Buyer [DEU]: Stadt Nürnberg - Servicebetrieb Öffentlicher Raum
+CPV: 45112700, 45232120
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-14+02:00
+Procedure identifier: cb56faa5-2cc9-4d5b-858c-168a730995f6
+Official language: DEU
+
+Procedure description [DEU]:
+Pommernstr. 10 - Neubau Schulzentrum Südwest / 2. BA Teil 2 ca. 4.350 m² Betonpflaster, Mehrsteinsystem, Flächenbefestigung zur Behandlung, Versickerung und Verdunstung von Niederschlagsabflüssen. ca. 190 m² Rasenliner-Platte ca. 195 m² Fallschutzbelag Holzschnitzel ca. 450 m² Kunststoffbelag Allwetterplatz ca. 135 m² Fallschutzbelag Allwetterplatz ca. 250 m² Fallschutzbelag Spielhof ca. 250 m² Kunststoffbelag Spielhof ca. 200 m Fassadenrinnen ca. 735 m² Pflanzflächen ca. 56 St. Baumpflanzungen ca. 5 m³ Wurzelschutzmauer aus Ortbeton ca. 300 m Wurzelschutztrennwand aus HDPE ca. 1.840 m³ Rückbau temporäre Überfüllungen (RC-Material) ca. 1.000 m³ Rückbau temporäre Überfüllungen (FSS) automatische Bewässerung
+Lot title [DEU]: Pommernstr. 10 - Neubau Schulzentrum Südwest / 2. BA Teil 2 - B5.1000 Landschaftsbauarbeiten
+
+Lot description [DEU]:
+Pommernstr. 10 - Neubau Schulzentrum Südwest / 2. BA Teil 2 ca. 4.350 m² Betonpflaster, Mehrsteinsystem, Flächenbefestigung zur Behandlung, Versickerung und Verdunstung von Niederschlagsabflüssen. ca. 190 m² Rasenliner-Platte ca. 195 m² Fallschutzbelag Holzschnitzel ca. 450 m² Kunststoffbelag Allwetterplatz ca. 135 m² Fallschutzbelag Allwetterplatz ca. 250 m² Fallschutzbelag Spielhof ca. 250 m² Kunststoffbelag Spielhof ca. 200 m Fassadenrinnen ca. 735 m² Pflanzflächen ca. 56 St. Baumpflanzungen ca. 5 m³ Wurzelschutzmauer aus Ortbeton ca. 300 m Wurzelschutztrennwand aus HDPE ca. 1.840 m³ Rückbau temporäre Überfüllungen (RC-Material) ca. 1.000 m³ Rückbau temporäre Überfüllungen (FSS) automatische Bewässerung

@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00418910
+Notice type: Contract Award
+Notice date: 01-Jan-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-UP SPMU-442984-CW-RFB
+Bid description: Rehabilitation and Improvement of Lower Khajuri weir under DRIP-II in Mirzapur District of Uttar Pradesh
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-UP SPMU-442984-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Bid documents submitted by M/s Dynasoure
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/11/03
+Duration of Contract
+15 Month(s)
+Awarded Bidder(s):
+DYNASOURE CONCRETE TREATMENT LTD, MUMBAI (926992)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 38577175.00
+Signed Contract price
+INR 77154349.93

@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00481599
+Notice type: Contract Award
+Notice date: 14-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-PWD (HP)-569099-CW-RFB
+Bid description: ACTIVITY NO 319 ( SANGRAH)Periodic renewal (SH: Repair of pot holes and 25 mm thick bituminous concrete on Nahan dadahu Haripurdhar Road from km. 42/00 to 45/00,Haripurdhar kupvi Road km.0/00to1/00 and on Nohra Bogdhar methli Road from Km. 13/0to15/0
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P513815-Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Loan/Credit/TF Info:IBRD-99280
+Bid/Contract Reference No:IN-PWD (HP)-569099-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Annual Maintenance Plan 2024-25 using Single layer Bituminious Concrete 25mm thickness Nahan dadahu Haripurdhar Road from km. 42/00 to 45/00,Haripurdhar kupvi Road km. 0/00 to 1/00
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2024/10/09
+Duration of Contract
+3 Month(s)
+Awarded Bidder(s):
+CHAUHAN CONSTRUCTION (1145131)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 8175268.21
+Signed Contract price
+INR 8175268.21

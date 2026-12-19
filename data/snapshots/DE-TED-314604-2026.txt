@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 314604-2026
+Notice type: cn-standard
+Publication date: 2026-05-07+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Regens-Wagner-Stiftung Erlkam als Rechtsträger von Regens Wagner Rottenbuch vertreten durch die Direktion der Regens-Wagner-Stiftungen
+CPV: 45223220
+Place of performance (NUTS): DE21N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-09+02:00
+Procedure identifier: dc9cf0d5-fd2f-4c35-8833-f468803bd1e5
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahmennummer DBR_RB03 Neubau Don-Bosco-Schule Rottenbuch 2500m² Herstellen von Verdrängungssäulen,2400m²Bodenplatte, tragend, Ortbeton, WU, C35/45, 35 cm,2200 m² Decke, Ortbeton, C30/37 - XC1; W0, d = 30cm,2250m² Schalung Decke, bis 3,55m, Typ C,1300m² Wand, Ortbeton, IW, C25/30, XC1; W0, d = 25 cm,2000m² Schalung, IW, bis 3,55m1100m² Schalung, IW, bis 5,75 m200 m² FT-Gesims, Außen, 12,5 x 9,5 cm, Sichtbeton, sandgestrahlt270 Betonstabstahl BSt 500 (B), Ortbeton, D = 8 - 12mm,50t Betonstabstahl BSt 500 (B), Ortbeton, D = 14 - 18mm,2740m²FPO-Frischbetonverbundsystem (FBVS) Gründungsbauteile,600 m² Mauerwerk TYP 1.1, PHLz, 0,75 - 10, d=42,5cm, gedämmt340 m² Vormauerschale TYP 2.1, d=18cm, gedämmt250 m² Tragende Innenwand, KS 20 - 2,0, d = 24,0 cm1300m Leerrohr in Schüttbeton FFKuS EM- F- LSOH 25206 m Rohr (PP) mit Muffe, DN 10033m² Bodenplatte, tragend, Ortbeton, Innenbereich Bestand UG, C25/30, 25 cm
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+2500m² Herstellen von Verdrängungssäulen, 2400m²Bodenplatte, tragend, Ortbeton, WU, C35/45, 35 cm, 2200 m² Decke, Ortbeton, C30/37 - XC1; W0, d = 30cm, 2250m² Schalung Decke, bis 3,55m, Typ C, 1300m² Wand, Ortbeton, IW, C25/30, XC1; W0, d = 25 cm, 2000m² Schalung, IW, bis 3,55m 1100m² Schalung, IW, bis 5,75 m 200 m² FT-Gesims, Außen, 12,5 x 9,5 cm, Sichtbeton, sandgestrahlt 270 Betonstabstahl BSt 500 (B), Ortbeton, D = 8 - 12mm, 50t Betonstabstahl BSt 500 (B), Ortbeton, D = 14 - 18mm, 2740m²FPO-Frischbetonverbundsystem (FBVS) Gründungsbauteile, 600 m² Mauerwerk TYP 1.1, PHLz, 0,75 - 10, d=42,5cm, gedämmt 340 m² Vormauerschale TYP 2.1, d=18cm, gedämmt 250 m² Tragende Innenwand, KS 20 - 2,0, d = 24,0 cm 1300m Leerrohr in Schüttbeton FFKuS EM- F- LSOH 25 206 m Rohr (PP) mit Muffe, DN 100 33m² Bodenplatte, tragend, Ortbeton, Innenbereich Bestand UG, C25/30, 25 cm

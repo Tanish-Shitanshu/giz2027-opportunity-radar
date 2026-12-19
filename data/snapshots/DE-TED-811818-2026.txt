@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 811818-2026
+Notice type: cn-standard
+Publication date: 2026-11-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Thomas Wimmer Haus_Baumeisterarbeiten_DFr
+Notice title [ENG]: Germany – Construction work – Thomas Wimmer Haus_Baumeisterarbeiten_DFr
+Procedure title [DEU]: Thomas Wimmer Haus_Baumeisterarbeiten_DFr
+Buyer [DEU]: Münchner Wohnen GmbH
+CPV: 45000000, 45210000, 45200000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-21+01:00
+Procedure identifier: 8ef37f25-6f7e-42f6-adf4-92163457c9c8
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten: restliche Aushubarbeiten sowie Betonarbeiten (Ortbeton und Betonfertigteile), einschl. der Leistungen im Bereich UG
+Lot title [DEU]: Thomas Wimmer Haus_Baumeisterarbeiten_DFr
+
+Lot description [DEU]:
+Rohbauarbeiten: restliche Aushubarbeiten sowie Betonarbeiten (Ortbeton und Betonfertigteile), einschl. der Leistungen im Bereich UG: Abdichtung und Dämmung, Bodenbeschichtung. Grundleitungen ca. 30 m Restaushub teilweise wiederverwendbar / zu entsorgen ca. 100 m³ Hinterfüllung und Verdichtung ca. 9.850 m³ Stb-Bodenplatten inkl. Schalung ca. 1.000 m³ Stb-Wände, innen, inkl. Schalung ca. 1.600 m² Stb-Decken, innen, inkl. Schalung ca. 2.600 m³ Bewehrung Ortbeton-, Fertigteil- und Halbfertigteilca. 1.260 t STB-FT-Treppenläufe ca. 28 St STB-FT- Balkonplatte ca. 160 St STB-FT- Balkonstütze, rund ca. 440 St STB-FT-Lichtschächte ca. 12 St Filigrandecke ca. 8.410 m² Doppelwandelemente (Filigranwände) ca. 3.800 m² Bitumenabdichtungsbahn ca. 710 m² Perimeterdämmung ca. 1.410m² Bodenbeschichtung OS-Beschichtung, inkl. Sockel ca. 300 m² Bodenanstrich Acryl ca. 1.650 m² Pflaster in Tiefgarage ca. 460 m² Holzwolle-Mehrschichtplatten, Decke,- und Wandfläche, UG ca. 460 m²

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 410948-2026
+Notice type: cn-standard
+Publication date: 2026-06-16+02:00
+Notice title [DEU]: Deutschland – Landschaftsgärtnerische Bauleistungen für Spielplätze – Neubau Kita in der Carl-Villinger-Straße - Landschaftsbauarbeiten
+Notice title [ENG]: Germany – Landscaping work for playgrounds – Neubau Kita in der Carl-Villinger-Straße - Landschaftsbauarbeiten
+Procedure title [DEU]: Neubau Kita in der Carl-Villinger-Straße - Landschaftsbauarbeiten
+Buyer [DEU]: Stadtverwaltung Worms, Abt. 6.4 Zentrale Ausschreibungsstelle und Dienste
+CPV: 45112723
+Place of performance (NUTS): DEB39
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-28+02:00
+Procedure identifier: ebe35561-63ff-46dc-808c-8c7ebc604650
+Official language: DEU
+
+Procedure description [DEU]:
+Landschaftsbauarbeiten
+Lot title [DEU]: Neubau Kita in der Carl-Villinger-Straße - Landschaftsbauarbeiten
+
+Lot description [DEU]:
+01.02.20 Lage-und Höhenvermessung 4.770 m² 01.03.160 Vorhandene Bauschuttmieten/-haufen, nicht gefährlich AVV17 460 t 03.01.20 Haufwerksbeprobung nach EBV und nach LAGA 8 St 03.02.10 Boden Suchgraben lösen laden fördern lagern in Handarbeit f. 45 m3 03.03.190 Auffüllmaterial für Außengelände liefern 1.504 m³ 03.03.200 Bearbeitungsfläche planieren D 30-40cm 3.770 m2 03.03.210 Rohplanum 3.770 m² 03.04.10 Abfall nicht gefährlich AVV170504 nicht schadstoffbelastet 810 t 03.06.20 Vegetationstragschicht Substrat für Rasenflächen, D 15cm 30 1.100 m2 04.02.40 DRR LH 200-20 7x7 VA -HYDRA LINEARIS- 87 m 04.03.40 Kunststoffblockrigolenfüllkörper 420 L, Farbe grau 58 St 04.03.130 Reinigungsschacht u. Muffenschieber- DN/OD1200-Leiter 1 St 04.04.100 Kabelschacht als Topfschacht 100 x 100 x 100 cm im Lichten 4 St 05.01.50 Einkornfilterbeton, Fallschutzbereich 68 m³ 05.01.90 Einfassung Spielplatz Holz Bohle 100 m 07.01.60 Pflasterdecke Betonpflaster L/B 200/100mm D 80mm Terrass... 435 m2 07.02.110 Randeinfassung einzeilig Natursteinpflaster Granit L/B/H 116/... 185 m 08.03.80 Handlauf Rampe Stahl-Rundrohr, 20 m 09.01.90 2-Turm-Spielanlage 1 St 09.01.130 Spielplatzpumpe mit Drehrad 1 St 10.01.130 Zaunmatte/Gitter 1600mm 205 m 10.01.170 Drehflügeltor, B: 3,0m, H: 1,6m, 2-flgl., (Torflügel asymmetr.) 1 St 10.02.50 Ortbeton Fundament Stützwand Stahlbeton C25/30 120 m3 10.02.180 Mauerelemente Maße 200 / 125 / 25 / 60 cm 20 St 11.01.10 Bodentiefenlockerung 2.516 m² 12.01.90 Prunus padus Schloss Tiefurt H 3xv mDb StU.18-20cm liefern 11 St 13.01.20 Hochstamm pflanzen gem. DIN 18916 11 St 14.01.140 Fertigstellungspflege -Rasenfläche wässern 15.420 m² 15.01.20 Entwicklungspflege -Wässern der Bäume 1.128 St

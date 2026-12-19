@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 76481-2026
+Notice type: can-standard
+Publication date: 2026-02-03+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Universität Stuttgart, HLRS, III. Ausbaustufe Metallbauarbeiten, Pfosten-Riegel Fassade
+Notice title [ENG]: Germany – Building construction work – Universität Stuttgart, HLRS, III. Ausbaustufe Metallbauarbeiten, Pfosten-Riegel Fassade
+Procedure title [DEU]: Universität Stuttgart, HLRS, III. Ausbaustufe Metallbauarbeiten, Pfosten-Riegel Fassade
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Universitätsbauamt Stuttgart und Hohenheim
+CPV: 45210000, 45262670, 44000000
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Total value: 878577.08 EUR
+Estimated value: 878577.08 EUR
+Procedure identifier: e4dec85c-4b66-4b35-bfb9-da6d433eaa57
+Official language: DEU
+
+Procedure description [DEU]:
+Metallbauarbeiten, Pfosten-Riegel Fassade
+Lot title [DEU]: Metallbauarbeiten, Pfosten-Riegel Fassade
+
+Lot description [DEU]:
+Auf dem Campus Vaihingen der Universität plant das Land Baden-Württemberg, vertreten durch Universitätsbauamt Stuttgart und Hohenheim die III. Ausbaustufe des Höchstleistungsrechenzentrums (HLRS III). Das Gebäude beinhaltet Server-, Technik- und Büroflächen für die Forschung und Lehre. Der geplante Neubau HLRS III ist als freistehendes Gebäude mit Außenabmessungen von L= 77,75m, B= 37,50m und H= 12,50m bzw. 16,50m inkl. Technikaufbau als Stahlbeton- bzw. Holz-Beton- Hybridkonstruktion geplant. BGF 12.700m2. Die Leistung des AN umfasst die kompletten Metallbau- und Rollladenarbeiten für die Herstellung von: Pfosten-Riegel-Fassade (Alu) Bürobereich 1.OG-2.OG: 225 m2 Einsatzelemente (Alu) für P-R-Fassade Bürobereich: Einfachfenster B 1200 mm H 1185 mm: 56 Stück Paneele H 600mm B 1200 mm: 98 Stück Lamellenfenster H 410 mm B 1200 mm: 72 Stück Festverglasungen H 1185 mm B 1200 mm: 16 Stück Festverglasungen H 410 mm B 853 mm: 8 Stück Festverglasungen H 1185 mm B 853mm: 8 Stück Pfosten-Riegel-Fassade (Alu) EG: 70 m2 Einsatzelemente (Alu) für P-R-Fassade EG: Fenstertür H 3250 mm B 1200 mm: 3 Stück Festverglasungen H 3250 mm B 1555 mm: 6 Stück Festverglasungen H 3250 mm B 2400 mm: 3 Stück Festverglasungen H 3250 mm B 2735 mm: 1 Stück Festverglasungen H 3250 mm B 2760 mm: 1 Stück Sonnenschutzsystem Vorbau-Markise mit textiler ZIP-Führung: 230 m2 Fenster und Außentüren Eingangstür als Stahl-Rohrrahmentür mit Verglas. 2fl gB 2550mm H 3275mm: 1Stück Anlieferungstür als Stahl-Rohrrahmentür opak 2flg B 2670 mm H 3140 mm: 2 Stück Notausgangstüren als Stahl-Rohrrahmentür opak 1flg B 1400 mm H 2320 mm: 4Stück Entrauchungsklappe: Entrauchungsklappen aus Stahlblech in div. Abmessungen: 7 Stück Außentürelement einfl., als Metalltür: Drehflügeltür B 1305 mm H 2300mm: 9 Stück Außentürelement zweifl., als Metalltür, Drehflügeltür B 3850 mm H 2760 mm: 2 Stück RWA-Entrauchungsfenster (Alu): Einfachaußenfenster in div. Abmessungen mit Motorantrieben: 9 Stück Ergänzend ist die Vergabe von 'Instandhaltungsleistungen' Gegenstand des Verfahrens.

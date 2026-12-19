@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 595704-2026
+Notice type: cn-standard
+Publication date: 2026-08-28+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VWR43_Erweiterung Jugendmaßregelvollzug - Außenputz-/WDVS-Arbeiten
+Notice title [ENG]: Germany – Construction work – VWR43_Erweiterung Jugendmaßregelvollzug - Außenputz-/WDVS-Arbeiten
+Procedure title [DEU]: VWR43_Erweiterung Jugendmaßregelvollzug - Außenputz-/WDVS-Arbeiten
+Buyer [DEU]: Pfalzklinikum für Psychiatrie und Neurologie AdöR - Bau- und Flächenmanagement
+CPV: 45000000, 45443000, 45410000, 45320000, 45321000
+Place of performance (NUTS): DEB3H
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-28+02:00
+Procedure identifier: ca230883-5a19-4324-b840-059e43962031
+Official language: DEU
+
+Procedure description [DEU]:
+Das Pfalzklinikum plant die Erweiterung des Jugendmaßregelvollzuges im südlichen Bereich des Klinikgeländes in 76889 Klingenmünster, Weinstraße 100. Gegenstand der vorliegenden EU-weiten Ausschreibung ist das Fachlos Außenputz-/WDVS-Arbeiten (Fassade). Die Erweiterung ist mit einem 2-geschossigen Neubau (mit Teilunterkellerung als WU-Konstruktion) inkl. Zugangsbereich und Sporthalle vorgesehen. Das Gebäude ist als Ortbeton-, Halbfertigteil- (Wände/Decken) und Mauerwerkskonstruktion konzipiert. Eine separate Werkhalle für den Bereich Arbeitstherapie mit Anbindung an das bestehende Gebäude 50 gehört ebenfalls zum Erweiterungsumfang. Die vorliegende Ausschreibung betrifft das Fachlos Außenputz-/WDVS-Arbeiten (Wärmedämm-Verbundsystem mit Oberputz sowie Sockeldämmung an den Fassaden von Haus 49N und der Werkhalle). Die maßgeblichen Hauptmengen sind der nachfolgenden Beschreibung der Beschaffung zu entnehmen (Leistungsverzeichnis VWR43-300-05).
+Lot title [DEU]: Außenputz-/WDVS-Arbeiten
+
+Lot description [DEU]:
+Gegenstand dieser Ausschreibung sind die Außenputz-/WDVS-Arbeiten (Fassade) für die o. g. Baumaßnahme (Wärmedämm-Verbundsystem einschließlich Sockeldämmung sowie Ober-/Silikonharzputz). Die Arbeiten umfassen insbesondere die Ausführung des WDVS und der Putzoberflächen an den Fassaden von Haus 49N und der Werkhalle. Die wesentlichen Leistungspositionen gemäß Leistungsverzeichnis VWR43-300-05 sind: ca. 2.000 m² Wärmedämm-Verbundsystem (WDVS) Fassade. ca. 2.200 m² Silikonharzputz. ca. 250 m² Schaumglasplatte als Sockeldämmung. ca. 1.900 m² Oberputz KR 2. ca. 150 m² Oberputz KR 1. Hinsichtlich der Einzelheiten wird auf das Leistungsverzeichnis Bezug genommen.

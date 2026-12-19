@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884008-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – AB31 Absberg, Neubau eines Wohnheims
+Notice title [ENG]: Germany – Structural shell work – AB31 Absberg, Neubau eines Wohnheims
+Procedure title [DEU]: AB31 Absberg, Neubau eines Wohnheims
+Buyer [DEU]: Regens-Wagner-Stiftung Zell, als Rechtsträger von Regens Wagner Dillingen vertreten durch die Direktion der Regens-Wagner-Stiftungen
+CPV: 45223220
+Place of performance (NUTS): DE25C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-01+01:00
+Procedure identifier: 4c977c66-8d87-45d5-8816-e0291a97c276
+Official language: DEU
+
+Procedure description [DEU]:
+ABSB1133 Absberg, Neubau eines Wohnheims
+Lot title [DEU]: AB31 Absberg, Neubau eines Wohnheims
+
+Lot description [DEU]:
+ABSB1133 Absberg, Neubau eines Wohnheims

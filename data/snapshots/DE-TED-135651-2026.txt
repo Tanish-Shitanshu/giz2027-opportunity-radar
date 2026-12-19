@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 135651-2026
+Notice type: can-standard
+Publication date: 2026-02-26+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – VE 3.09 Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – VE 3.09 Trockenbauarbeiten
+Procedure title [DEU]: VE 3.09 Trockenbauarbeiten
+Buyer [DEU]: Ausbildungszentrum Gesundheit und Pflege Havelland GmbH
+Winner [DEU]: Burck, Bau und Verwaltung e. K.
+CPV: 45324000, 45214800, 45000000, 45323000
+Place of performance (NUTS): DE408
+Procedure type: open
+Contract nature: works
+Total value: 159566.83 EUR
+Result value: 159566.83 EUR
+Procedure identifier: bbaacd7a-b30f-464b-ad39-36fac3ce170b
+Official language: DEU
+
+Procedure description [DEU]:
+Die AGP Havelland GmbH, eine Tochtergesellschaft der Havelland Kliniken GmbH und des Landkreises Havelland für die Aus- und Fortbildung in Gesundheitsberufen, plant den 2. Bauabschnitt für die Errichtung einer beruflichen Schule am Standort Nauen. Die Schule ist insgesamt 4-zügig auszulegen, in einem ersten Bauabschnitt (Fertigstellung 2019) sind bereits die ersten zwei Züge errichtet worden. Insgesamt werden rund 1.340 qm Nutzfläche im 2. Bauabschnitt realisiert. Daraus ergibt sich eine Bruttogrundfläche BGF von etwa 1.850 qm. Für die Realisierung steht das Grundstück im Neubaugebiet "Ketziner Straße" in Nauen mit einer Größe von etwa 4.735 qm zur Verfügung, das innerhalb eines rechtsgültigen Bebauungsplans liegt. Verbunden mit dem Grundstück ist die Wärmeversorgung über ein bestehendes Nahwärmenetz. Das Gebäude soll für eine 4-zügige generalistische Pflegeausbildung konzipiert werden. Nach den ersten beiden Zügen aus dem 1.BA werden jetzt der dritte und vierte Zug in einem Erweiterungsbau realisiert. Zentrale Einrichtungen des ersten Bauabschnitts (Raumprogramm, Haustechnik) sind bereits für die Erweiterung bzw. die Erweiterbarkeit ausgelegt. Es handelt sich um einen dreigeschossigen Erweiterungsbau, der auf der Nordseite über einen "Verbinder" an die Giebelwand des dreigeschossigen Bestandsbaus angeschlossen wird. Der Anbau wird in Massivbauweise mit Massivdach ausgeführt und ist nicht unterkellert. Abmessungen des Erweiterungsbaus, inkl. Verbinder: Grundfläche: ca. 42 x 16m - Erweiterungsbau: ca. 36m x 16m - Verbinder: 6m x 12m Höhe: bis ca. 13,2m über Gelände
+Lot title [DEU]: VE 3.09 Trockenbauarbeiten
+
+Lot description [DEU]:
+Neubau aus Stahlbeton mit Ausbaudecken und -wänden aus Trockenbau. Ca. 1.030m² GK-Wände, Oberfläche Q3, Ca. 725m² Akustikdecken F0, Ca. 388m² Akustikdecken F30 in Fluren, ca. 75m² Nass-/Feuchtraumdecken ca. 32m² Rasterdecken sowie sonstige Zulagen. Die Errichtung des Erweiterungsbaus erfolgt im laufenden Lehrbetrieb. Tragende Bauteile: überwiegend Stahlbeton-Halbfertigteile

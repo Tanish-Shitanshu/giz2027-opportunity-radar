@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 505259-2026
+Notice type: cn-standard
+Publication date: 2026-07-22+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Notice title [ENG]: Germany – Building construction work – Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Procedure title [DEU]: Sanierung Grundschule Theodor Eckert mit Neubau Dreifachturnhalle
+Buyer [DEU]: Große Kreisstadt Deggendorf
+CPV: 45210000, 45261410
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-02+02:00
+Procedure identifier: 0233959a-4ee7-497a-9f14-799769e536e0
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudebeschreibung: Rechteckiger Baukörper mit Vor- u.Rücksprüngen Lage sh. beiliegenden Lageplan bzw. BaustelleneinrichtungsplanGebäudeabmessung: Zwei Baukörper, durch den Abbruch des Turnhallenbereichsräumlich getrennt. Baukörper Ost: L/B ca. 21 m x 24,5 m Höhe ca. 15,20 m Anbaueingeschossig: L/B ca. 12,5 m x 13 m Höhe ca. 4,00 m Baukörper Nord: L/B ca. 21 mx 14 m Höhe ca. 15,20 m Anbau: L/B ca. 10,5m x 8 m Höhe ca. 15,20 m Baujahr1970 Bauart Massivbau aus Stahlbeton, Wände, Treppen und Stützen in Beton,Aussen- und Innenwände in Mauerwerk teilweise mit Glasbausteinen Außenwändeteilweise doppelschalig Innenwände teilweise aus GKB oder mit TrockenputzDachkonstruktion: - Flachdach , Bitumendach mit darunterliegenderBitumenabdichtung und Wärmedämmung, Gasbetonplatten Fenster- und Aussentüren:-Holz- und Metallfenster und -türen Abgehängte Decken: - Aus GK-Bauplattenteilweise als GK-Lochdecken und Metalldecken mit darüberliegenden InstallationenInnentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: -Zement- und Gussasphaltestrich und Beläge aus PVC, Teppich und Fliesen BefestigteFreiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Dachabdichtungsarbeiten Schulgebäude
+
+Lot description [DEU]:
+Baugrubenaushub für den Neubau einer Turnhalle-1800 m² Flachdachaufbau mit Folienabdichtung und Kiesschüttung und Begrünung-230 m² Flachdachaufbau mit Bitumenabdichtung und erdüberschüttet

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 875369-2026
+Notice type: cn-standard
+Publication date: 2026-12-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wasser- und Abwasserrohrleitungen – Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Notice title [ENG]: Germany – Construction work for water and sewage pipelines – Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Procedure title [DEU]: Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45231300, 45233200, 45232300
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-22+01:00
+Procedure identifier: 378e74d7-8ff4-498b-939f-72e446301957
+Official language: DEU
+
+Procedure description [DEU]:
+Erschließung Teil 1
+Lot title [DEU]: Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+
+Lot description [DEU]:
+Neubau Regenwasserkanal -Hochlast-Vollwand-PP-Kanalrohr DN 150 -500 ca. 540 m, Tiefe Rohrgraben bis 4 m; inkl. Anschlussleitungen -18 Einstiegsschächte DN 1000, Tiefe bis 3 m -3 Inspektionsschächte DN 400, Tiefe bis 1, 6 m Neubau Schmutzwasserkanal -Hochlast-Vollwand-PP-Kanalrohr DN 150 - 200, ca. 460 m, Tiefe Rohrgraben bis 4 m -12 Einstiegsschächte DN 1000, Tiefe bis 3,6 m -1 Inspektionsschacht DN 400, Tiefe 1, 67 m Neubau Trinkwasseranschluss -Trinkwasserdruckrohr PE 100 aus PE-HD 32 x 2,9 bis 75 x 6,8, ca. 260 m, Tiefe Rohrgraben bis 2,5 m -Trinkwasserzählerschacht als Stahlbeton-Fertigschacht ca. 2,9 x 1,75 x 1,7 m inkl. Armaturen Tiefbauarbeiten Elektro -Herstellung Kabelgraben, Breite bis 0,6 m, Tiefe bis 1 m Oberflächen -Aufnahme und Wiederherstellung einer Asphaltstraße, ca. 230 m²

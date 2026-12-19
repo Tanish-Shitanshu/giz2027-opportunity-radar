@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 785588-2026
+Notice type: can-standard
+Publication date: 2026-11-11+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Rohbauarten - 2. BA
+Notice title [ENG]: Germany – Construction work – Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Rohbauarten - 2. BA
+Procedure title [DEU]: Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Rohbauarten - 2. BA
+Buyer [DEU]: Magistrat der Universitätsstadt Gießen - Hochbauamt -
+Winner [DEU]: Jökel Bau GmbH & Co.KG
+CPV: 45000000, 45223220, 45232000, 45100000, 45112000, 45262310
+Place of performance (NUTS): DE721
+Procedure type: open
+Contract nature: works
+Total value: 4948646.11 EUR
+Result value: 4948646.11 EUR
+Estimated value: 6000000 EUR
+Procedure identifier: 6cb69b9f-6480-463c-8018-d5bcd4f3a21e
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+2.500 m3 Bodenaushub / 5.300 m3 Beton davon 1.600 m3 WU-Beton / 7.900 m2 Wandschalung davon 950 m2 SB3 Bretterschalung; 650 m2 SB3 glatt und 2.200 m2 SB 2 / 9.000 m2 Decken und UZ-schalung davon ca. 2.000 m2 SB2 und 1000m2 SB2 / ca. 950 to Bewehrungsstahl /ca. 2000 m2 Frischbetonverbundfolie / 850 m2 KS Mauerwerk; 350 m2 Lehmstein / Infrastrukturarbeiten ua. 2 Blockriegolen, Zisternen, Schächte, Grund-, Lösch- und Trinkwasser und Wäremversorgungsleitungen / haustechnische Wanddruchdringungen Blitzschutz- und Einlegearbeiten

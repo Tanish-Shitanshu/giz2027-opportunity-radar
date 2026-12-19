@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00482824
+Notice type: Invitation for Bids
+Notice date: 20-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569628-CW-RFB
+Bid description: Removal of debris constituting of grits/pebbles/wooden pieces/silt etc from the intake tunnel face to desilting tank drain valve No.5 of 2x11.25MW Ganvi  Power House Stage-1 deposited due to heavy flood in Ganvi khad on dated  13/08/2025
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-20T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+NOT FOR PUBLISHING
+Removal of debris of desilting tank of stage-1

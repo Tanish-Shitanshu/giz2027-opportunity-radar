@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 172719-2026
+Notice type: cn-standard
+Publication date: 2026-03-12+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Wasser- und Abwasserrohrleitungen – Neubau Eichsfeld-Klinikum - Äußere Erschließung
+Notice title [ENG]: Germany – Construction work for water and sewage pipelines – Neubau Eichsfeld-Klinikum - Äußere Erschließung
+Procedure title [DEU]: Neubau Eichsfeld-Klinikum - Äußere Erschließung
+Buyer [DEU]: Landkreis Eichsfeld - Zentrale Vergabestelle
+CPV: 45231300, 45000000
+Place of performance (NUTS): DEG06
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-10+02:00
+Procedure identifier: 1a3cfc27-2815-4123-818e-987e777c0973
+Official language: DEU
+
+Procedure description [DEU]:
+Äußere Erschließung
+Lot title [DEU]: Neubau Eichsfeld-Klinikum - Äußere Erschließung
+
+Lot description [DEU]:
+Bauteil 1 - Trinkwasserversorgung - ca. 512 m Druckrohr DN 150 GGG-ZM liefern, verlegen, Rohrgraben herstellen, verfüllen - ca. 1 St Keilovalschieber DN 80 liefern und einbauen - ca. 3 St Keilovalschieber DN 150 liefern und einbauen - ca. 2 St Keilovalschieber DN 200 liefern und einbauen - ca. 2 St Unterflurhydrant DN 80 liefern und einbauen - ca. 50 m Druckrohr DA 63 PE 100 SDR 11 liefern, als Anschlussleitung verlegen, Rohrgraben herstellen und verfüllen Bauteil 2 - Abwasserentsorgung - ca. 291 m Kanalrohr DA 250 PE100 SDR 11 liefern, als Hauptkanal verlegen, Rohrgraben herstellen und verfüllen - ca. 224 m Kanalrohr DN 300 SB liefern, als Hauptkanal verlegen, Rohrgraben herstellen und verfüllen - ca. 9 St Schächte DN 1000 PP liefern, einbauen, Schachtbaugruben herstellen und verfüllen - ca. 5 St Schächte DN 1000 SB liefern, einbauen, Schachtbaugruben herstellen und verfüllen - ca. 1 St Böschungskaskade aus Stahlbeton-Fertig-teilen herstellen

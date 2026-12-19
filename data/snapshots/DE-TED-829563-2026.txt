@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 829563-2026
+Notice type: cn-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Errichtung von Dachstühlen – Zimmerer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Roof-framing work – Zimmerer- und Holzbauarbeiten
+Procedure title [DEU]: Zimmerer- und Holzbauarbeiten
+Buyer [DEU]: Gemeinnütziges Berufsförderungswerk des thüringischen Dachdeckerhandwerks e.V. Dachdeckerschule Lehesten
+CPV: 45261100, 45422000, 45443000
+Place of performance (NUTS): DEG0U
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-22+01:00
+Procedure identifier: 636ac7ae-e949-4f19-acde-5406fb9c4a15
+Official language: DEU
+
+Procedure description [DEU]:
+Auftragsgegenstand sind die Zimmerer- und Holzbauarbeiten in der Dachdeckerschule Lehesten, Friedensbruch 3 in 07349 Lehesten. Der konkrete Leistungsumfang ergibt sich aus der Leistungsbeschreibung. Mit der Sanierung des Hauptgebäudes und dem Erweiterungsbau mit Internat der Dachdeckerschule Lehesten soll der hohen Nachfrage in der Dachdeckerausbildung nachgekommen werden. Das zu sanierende 2-geschossige verschieferte Hauptgebäude steht unter Denkmalschutz. Die Dämmung des Hauptgebäudes und die Erneuerung der Haustechnik sind Bestandteil der Sanierung. Aufgrund der Neuverteilung der Räume des Gesamtraumprogramms in sinnvolle Funktionseinheiten werden im Hauptgebäude die Internatsplätze der Azubis, sowie die dazugehörende Verwaltung untergebracht. Dafür ist es notwendig, die Raumgeometrien anzupassen. Im Neubau, der an den Bestand anbindet, werden im Erdgeschoss Großküche, Speisesaal, Foyer, Verwaltungsräume und die 2- geschossige Turnhalle angeordnet, im Obergeschoss liegen die beiden Seminarräume und die Übernachtungszimmer der Meisterausbildung. Über einen Aufzug im Neubau und durch die ebenengleiche Anbindung an den Bestand, werden die Anforderungen an Barrierefreiheit erfüllt. Die Dachdeckerschule Lehesten liegt auf einer Anhöhe ca. 0,5km nördlich der Stadt Lehesten. Der Erweiterungsbau wird auf einer freien Fläche innerhalb der Grundstücksflächen der bestehenden Dachdeckerschule errichtet. Der geplante Neubau besteht aus dem ca. 70m langen Hauptbau entlang der Zufahrtsallee und ist über den ca. 16m langen Verbindungsbau direkt mit dem Quergiebel des bestehenden Internats- und Unterrichtsgebäudes verbunden. Nach Fertigstellung des Neubaus wird das historische Schulgebäude saniert.
+Lot title [DEU]: Zimmerer- und Holzbauarbeiten
+
+Lot description [DEU]:
+Zimmerer- und Holzbauarbeiten gemäß Leistungsverzeichnis. Außenwände in Holzrahmenbauweise 812 m2 davon mit Brandschutzanforderungen F60 83 m2 Außenwandstützen BSH 37 St Außenwandstützen KVH-SI 20 St Innenwände in Holzrahmenbauweise 745 m2 davon mit Brandschutzanforderung F30 500 m2 Innenstützen BSH, sichtbar 6 St Gleitender Deckenanschluss 87m Deckenbalken BSH 52 St Deckenbalken KVH 53 St Unterzüge BSH 10 St Sichtschalung Decke 920 m2 OSB Schalung Decke 920 m2 Witterungsschutzbahn Decke 920 m2 Holztreppe aus Dachaufstieg 1 St Sparren 203 St Schiftersparren 21 St. Fachwerkbinder 5 St Querbinder First 1 St. Binder 8 St. Querpfetten 38 St Firstpfette 92 lfm Fußpfette 166 lfm Mittelpfette 110 lfm Stützen Pfettendach44 St Sichtschalung Dach433 m2 Dachschalung OSB785 m2 Schalung Dachüberstand187 m2 Zwischensparrendämmung Zellulosefasern 92m3 Unterdeckplatte Holzfasern1246 m2 Dampfbremsfolie461 m2 Randzarge Dachoberlichter52 lfm Besondere Verbindungsmittel Stahlbauteile 5900kg Besondere Verbindungsmittel Integralträger 76 St Besondere Verbindungsmittel Zuganker84 St Besondere Verbindungsmittel Winkelverbinder 473 St Besondere Verbindungsmittel VGS3072 St Besondere Verbindungsmittel Sparrenpfettenanker 200 St Besondere Verbindungsmittel Bolzenanker 868 St Windverband Flachstahl1116 kg UV-Schutzlasur2867 m2 Vorvergrauungslasur436 m2

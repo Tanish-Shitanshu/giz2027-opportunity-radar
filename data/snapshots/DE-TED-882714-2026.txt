@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882714-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Vordach Drop off
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Vordach Drop off
+Procedure title [DEU]: Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Vordach Drop off
+Buyer [DEU]: Klinikum Nürnberg
+CPV: 45215100, 45215130, 45262670, 45441000
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-25+01:00
+Procedure identifier: 39ff5762-238b-4deb-92eb-0f6d78e6f1c9
+Official language: DEU
+
+Procedure description [DEU]:
+Vordach "Drop off"
+Lot title [DEU]: Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Vordach Drop off
+
+Lot description [DEU]:
+Stahlgetragene polygonale Glasdächer mit bedruckter VSG-Verglasung, in Schirmform mit innenliegender Entwässerung Ø 80 mm, zentraler Edelstahl-Entwässerungsrinne mit Laubschutz und Revisionsmöglichkeiten und LED-Lichtlinien in den Kragarmen.

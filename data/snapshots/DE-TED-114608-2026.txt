@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 114608-2026
+Notice type: cn-standard
+Publication date: 2026-02-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – Neubau Historisches Rathaus Gronau - Fenster- und Fassadenarbeiten
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – Neubau Historisches Rathaus Gronau - Fenster- und Fassadenarbeiten
+Procedure title [DEU]: Neubau Historisches Rathaus Gronau - Fenster- und Fassadenarbeiten
+Buyer [DEU]: Stadt Gronau (Westf.)
+CPV: 45221000, 45421130, 45421132, 45443000, 45262670
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 0.01 EUR
+Estimated value: 0.01 EUR
+Tender deadline: 2026-03-19+01:00
+Procedure identifier: 05b89e5c-79f8-4e3a-9bfb-f1aece7b0015
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäude Außenwände Die Tragkonstruktion der Gebäudeteile wird als Stahlbetonskelettbau mit Klinkervorsatzschale erstellt. Der Außenwandaufbau erfolgt mehrschichtig in Abfolge Stahlbeton, Dicke gemäß statischer Erfordernis, Dämmmaterial gemäß Anforderungen der EnEV und Vormauerschale in Ziegelmauerwerk. Profilierungen erfolgen durch Vor- oder Rücksprünge im Ziegelverband und als vorgefertigte eingefärbte Sichtbetonelemente in Sandsteinoptik oder ggf. aus Naturstein. Die Innenseiten der Außenwände erhalten einen Gipsputz. Die Fenster des Gebäudes werden teilweise als Elementfenster mit Fest- und Flügelelementen und als Alu-Pfostenriegelkonstruktion mit Wärmeschutzverglasung ausgeführt. Der Sonnenschutz auf der Ost-, West- und Südseite des Gebäudes erfolgt in Teilbereichen mit mittels außenliegender, verdeckt angeordneter Aluminiumraffstores, bzw. mit Folierungen. Die nach Norden orientierten Räume erhalten einen innenliegenden Blendschutz.
+Lot title [DEU]: Neubau Historisches Rathaus Gronau - Fenster- und Fassadenarbeiten
+
+Lot description [DEU]:
+Lieferung und Einbau von -2 Aluglas-Rohrrahmentüren, ein- und zweiflügelig, - 3 elektrischen Schiebetüren, - 37 Aluminiumfenstern, - 148 Kunststoff-Fenster, - 12 Kunststoff-Bogenfenstern, - 187 Stück außenliegenden Sonnenschutz Zippscreens, - 6 Stück Pfosten-Riegel-Fassaden (insg. 480 m²) Alle Angaben sind ca.-Angaben.

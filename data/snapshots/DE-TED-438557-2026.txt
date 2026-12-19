@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 438557-2026
+Notice type: can-standard
+Publication date: 2026-06-25+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Oktaviostraße 143 - Estrich
+Notice title [ENG]: Germany – Screed works – Oktaviostraße 143 - Estrich
+Procedure title [DEU]: Oktaviostraße 143 - Estrich
+Buyer [DEU]: SBH | Schulbau Hamburg
+Winner [DEU]: Polat Real Estate GmbH
+CPV: 45262320, 45262321
+Place of performance (NUTS): DE600
+Procedure type: open
+Contract nature: works
+Total value: 41708 EUR
+Result value: 41708 EUR
+Estimated value: 9600000 EUR
+Procedure identifier: 4bd76b97-3b68-4537-9148-c504564ed6fb
+Official language: DEU
+
+Procedure description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Oktaviostraße 143 ist ein Neubau eines Klassenhauses in 3-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- und Mauerwerkswänden und Stahlbetondecken ausgeführt. Die Fußbodenaufbauten erfolgen als schwimmender Zement-Estrich mit konstruktiver Dämmschicht zur Wärmedämmung und zum Verzug von Leitungen und mit Trittschalldämmplatten. Der Estrich dient zur Aufnahme von Fliesen und Linoleum als Bodenbeläge. Das Gebäude soll DGNB / QNG zertifiziert werden. --------------- Hier: Estrich --------------- Fußbodenaufbauten als Schwimmender Zement-Estrich im wesentlichen bestehend aus: - DEO Dämmung - DES Trittschalldämmung - Zementestrich Es kommen ca. 8 unterschiedliche Bodenaufbauten mit insgesamt ca. 2050m2 Fläche zur Ausführung.
+Lot title [DEU]: Oktaviostraße 143 - Estrich
+
+Lot description [DEU]:
+SBH | Schulbau Hamburg hat als Landesbetrieb der Freien und Hansestadt Hamburg (nachstehend SBH genannt) die Aufgabe, die Schulimmobilien unter Berücksichtigung der schulischen Belange nach wirtschaftlichen Grundsätzen zu planen, zu bauen, zu unterhalten und zu bewirtschaften und die mehr als 400 Schulen an die Behörde für Schule und Berufsbildung (BSB) zu vermieten. --------------- Am Standort Oktaviostraße 143 ist ein Neubau eines Klassenhauses in 3-geschossiger Bauweise vorgesehen. Das Gebäude wird als Massivbau mit Stahlbeton- und Mauerwerkswänden und Stahlbetondecken ausgeführt. Die Fußbodenaufbauten erfolgen als schwimmender Zement-Estrich mit konstruktiver Dämmschicht zur Wärmedämmung und zum Verzug von Leitungen und mit Trittschalldämmplatten. Der Estrich dient zur Aufnahme von Fliesen und Linoleum als Bodenbeläge. Das Gebäude soll DGNB / QNG zertifiziert werden. --------------- Hier: Estrich --------------- Fußbodenaufbauten als Schwimmender Zement-Estrich im wesentlichen bestehend aus: - DEO Dämmung - DES Trittschalldämmung - Zementestrich Es kommen ca. 8 unterschiedliche Bodenaufbauten mit insgesamt ca. 2050m2 Fläche zur Ausführung.

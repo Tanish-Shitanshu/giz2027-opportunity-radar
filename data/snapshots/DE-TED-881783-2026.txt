@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881783-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE402 - Wärmeversorgungsanlagen
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE402 - Wärmeversorgungsanlagen
+Procedure title [DEU]: Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE402 - Wärmeversorgungsanlagen
+Buyer [DEU]: Landratsamt München - Zentrale Vergabestelle und Einkauf
+Winner [DEU]: Weigerstorfer GmbH
+CPV: 45331000, 45331100, 45331200, 45232141
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Result value: 1 EUR
+Procedure identifier: 77df6f6d-9e84-4701-a8b7-8b3cb8a0bc0d
+Official language: DEU
+
+Procedure description [DEU]:
+Gewerk Wärmeversorgungsanlagen: • Wasser-Wasser-Wärmepumpen (Grundwasser) • Pufferspeicher, Pumpen, Armaturen • Heizungsrohrleitungen – Industrieedelstahl einschl. Dämmung • Heizungsrohrleitungen – schwarzes Stahlrohr (Zentrale) einschl. Dämmung • Fußbodenheizung • Heizkörper (Nebenräume) • Brunnenpumpe • Klimakaltwasserleitung – Industrieedelstahl genutet einschl. Dämmung • Klimakaltwasserleitung – Industrieedelstahl einschl. Dämmung • Klimakaltwasser-Deckenkassetten ----- mit den Hauptmassen: • Hochtemperatur-Wärmepumpe ca. 190 kW – 1 Stck • Niedertemperatur-Wärmepumpe ca. 305 kW – 1 Stck • Heizungs - Pufferspeicher 2000 l – 2 Stck • Heizungs- Pufferspeicher 3000 l – 2 Stck • Heizungsrohrleitungen Industrieedelstahl, einschl. Dämmung - ca. 4.000 m • Heizungsrohrleitungen schwarzes Stahlrohr, einschl. Dämmung – ca. 350 m • Fußbodenheizung – ca. 10.500 m² • Sportbodenheizung – ca. 480 m² • Heizkörper – ca. 26 Stck • Brunnenpumpe (Grundwasser-Wärmepumpe) – 1 Stck • Klimakaltwasser- Pufferspeicher 2000 l – 3 Stck • Klimakaltwasserleitung Industrieedelstahl genutet, einschl. Dämmung – ca. 90 m • Klimakaltwasserleitung Industrieedelstahl, einschl. Dämmung – ca. 750 m • Klimakaltwasser-Deckenkassetten – ca. 14 Stck
+Lot title [DEU]: Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE402 - Wärmeversorgungsanlagen
+
+Lot description [DEU]:
+Gewerk Wärmeversorgungsanlagen: • Wasser-Wasser-Wärmepumpen (Grundwasser) • Pufferspeicher, Pumpen, Armaturen • Heizungsrohrleitungen – Industrieedelstahl einschl. Dämmung • Heizungsrohrleitungen – schwarzes Stahlrohr (Zentrale) einschl. Dämmung • Fußbodenheizung • Heizkörper (Nebenräume) • Brunnenpumpe • Klimakaltwasserleitung – Industrieedelstahl genutet einschl. Dämmung • Klimakaltwasserleitung – Industrieedelstahl einschl. Dämmung • Klimakaltwasser-Deckenkassetten ------ mit den Hauptmassen: • Hochtemperatur-Wärmepumpe ca. 190 kW – 1 Stck • Niedertemperatur-Wärmepumpe ca. 305 kW – 1 Stck • Heizungs - Pufferspeicher 2000 l – 2 Stck • Heizungs- Pufferspeicher 3000 l – 2 Stck • Heizungsrohrleitungen Industrieedelstahl, einschl. Dämmung - ca. 4.000 m • Heizungsrohrleitungen schwarzes Stahlrohr, einschl. Dämmung – ca. 350 m • Fußbodenheizung – ca. 10.500 m² • Sportbodenheizung – ca. 480 m² • Heizkörper – ca. 26 Stck • Brunnenpumpe (Grundwasser-Wärmepumpe) – 1 Stck • Klimakaltwasser- Pufferspeicher 2000 l – 3 Stck • Klimakaltwasserleitung Industrieedelstahl genutet, einschl. Dämmung – ca. 90 m • Klimakaltwasserleitung Industrieedelstahl, einschl. Dämmung – ca. 750 m • Klimakaltwasser-Deckenkassetten – ca. 14 Stck

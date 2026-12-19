@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 718577-2026
+Notice type: cn-standard
+Publication date: 2026-10-16+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für kommerzielle Gebäude, Lagerhallen und Industriegebäude, Bauten in Verbindung mit dem Transportwesen – Neubau von Abstellanlagen für E-Busse auf dem Betriebshof der PaderSprinter GmbH
+Notice title [ENG]: Germany – Construction work for commercial buildings, warehouses and industrial buildings, buildings relating to transport – Neubau von Abstellanlagen für E-Busse auf dem Betriebshof der PaderSprinter GmbH
+Procedure title [DEU]: Neubau von Abstellanlagen für E-Busse auf dem Betriebshof der PaderSprinter GmbH
+Buyer [DEU]: PaderSprinter GmbH
+CPV: 45213000, 45000000, 45200000
+Place of performance (NUTS): DEA47
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-20+02:00
+Procedure identifier: d1f62253-ea07-4082-9255-8232aae24013
+Official language: DEU
+
+Procedure description [DEU]:
+Der Auftraggeber stellt derzeit seine Busflotte auf umweltfreundliche Elektrobusse um. Für den Betrieb der Elektrobusse müssen die notwendigen Rahmenbedingungen geschaffen werden. Gegenstand der Ausschreibung ist die Errichtung einer Abstellanlage für Elektrobusse auf dem Betriebshof des Auftraggebers. Der genaue Leistungsumfang ergibt sich aus dem Leistungsverzeichnis des jeweiligen Loses. Der Betriebshofstandort befindet sich in der Barkhauser Straße 6, 33106 Paderborn.
+Lot title [DEU]: Tief- und Rohbauarbeiten
+Lot title [DEU]: Dach- und Fassadenbauarbeiten
+
+Lot description [DEU]:
+Die Firma PaderSprinter GmbH plant in Paderborn den Neubau von vier offenen Abstellhallen für Elektrobusse. Die einzelnen Hallen werden durch Brandwände getrennt und verfügen über ein Flachdach mit permanent offenen Rauchabzugshauben. Die Konstruktion ist aus Stahlbetonfertigteilen und Stahlbauteilen geplant. Gegenstand von Los 1 sind Tief- und Rohbauarbeiten. Der genaue Umfang ergibt sich aus der Leistungsbeschreibung.
+
+Lot description [DEU]:
+Die Firma PaderSprinter GmbH plant in Paderborn den Neubau von vier offenen Abstellhallen für Elektrobusse. Die einzelnen Hallen werden durch Brandwände getrennt und verfügen über ein Flachdach mit permanent offenen Rauchabzugshauben. Die Konstruktion ist aus Stahlbetonfertigteilen und Stahlbauteilen geplant. Die Bauteile werden als Sichtbeton erstellt und der Dachrand mit einem Trapezblech eingefasst. Das Flachdach wird auf einer Trapezblechschalung ausgeführt. Gegenstand von Los 3 sind Dach- und Fassadenbauarbeiten. Der genaue Umfang ergibt sich aus der Leistungsbeschreibung.

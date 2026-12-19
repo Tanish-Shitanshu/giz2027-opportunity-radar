@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 117935-2026
+Notice type: can-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Sonnenschutzarbeiten – Neubau Kinderhaus Hohenlinden - Sonnenschutzarbeiten
+Notice title [ENG]: Germany – Sun-protection works – Neubau Kinderhaus Hohenlinden - Sonnenschutzarbeiten
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Sonnenschutzarbeiten
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: Ehr Rolladenbau GmbH
+CPV: 45212190
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 42454 EUR
+Result value: 42454 EUR
+Procedure identifier: 6141bcdb-389a-4397-b288-7cb62f5a30ad
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind außenliegende Textilgewebe-Sonnenschutzanlagen mit Motorantrieb. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: außenlieg. Textilscreen-Sonnenschutzanlagen mit Motorantrieb ca. 200m2
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Sonnenschutzarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind außenliegende Textilgewebe-Sonnenschutzanlagen mit Motorantrieb. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: außenlieg. Textilscreen-Sonnenschutzanlagen mit Motorantrieb ca. 200m2

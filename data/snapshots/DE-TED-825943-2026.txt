@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 825943-2026
+Notice type: can-standard
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Neubau Unterkunftsbereich
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Neubau Unterkunftsbereich
+Procedure title [DEU]: Neubau Unterkunftsbereich
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: Bickhardt Bau SE, NL Sangerhausen
+CPV: 45111000, 45112000, 45221230, 45221250
+Place of performance (NUTS): DED53
+Procedure type: open
+Contract nature: works
+Total value: 468280.05 EUR
+Result value: 468280.05 EUR
+Procedure identifier: b77f9f57-9da7-4816-abf1-00e3c79d108a
+Official language: DEU
+
+Procedure description [DEU]:
+Arbeiten zur Geländeregulierung und Bau einer Ersatzrigole
+Lot title [DEU]: Neubau Unterkunftsbereich
+
+Lot description [DEU]:
+Baufeldfreimachung/Sicherung - Rodung Wurzelstöcke, gestaffelt nach Durchmesser: ca. 400 St. - Suchschachtungen: ca. 150 m3 Rückbauarbeiten - Gasleitung, außer Betrieb: ca. 75 m - Altkabel, Bündel, außer Betrieb: ca. 80 m - Stb.-Fernwärmekanal mit VL/RL, gedämmt, mit KMF-Sanierung: ca. 50 m Geländeregulierung - 5 cm Vegetationsdecke abschälen, verwerten: ca. 35.000 m2 - 25 cm Oberboden abtragen, verwerten: ca. 10.500 m3 - Nachverdichtung Auftragsfläche: ca. 14.500 m2 - Boden lösen, einbauen, cut & fill: ca. 31.000 m3 Versickerungsrigole als Ersatzbauwerk - RW-Vorreinigungsanlage als Sedimentationsschacht, mit Erdarbeiten: 1 St. - RW-Füllkörper-Rigolensystem, ca. 48 m3 Stauvolumen, mit Erdarb.: 1 St. - Rückbau RW-Leitung, DN 300 Steinzeug, mit Erdarbeiten: ca. 60 m - Rückbau RW-Schacht, DN 1000, Stahlbeton, mit Erdarbeiten: 3 St.

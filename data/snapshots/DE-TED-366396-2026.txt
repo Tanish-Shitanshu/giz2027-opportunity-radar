@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 366396-2026
+Notice type: cn-standard
+Publication date: 2026-05-28+02:00
+Notice title [DEU]: Deutschland – Bau von Sporthallen – GS Querum (Holzbauarbeiten) -th
+Notice title [ENG]: Germany – Sports hall construction work – GS Querum (Holzbauarbeiten) -th
+Procedure title [DEU]: GS Querum (Holzbauarbeiten) -th
+Buyer [DEU]: Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle
+CPV: 45212225, 45214200, 45422000, 45422100
+Place of performance (NUTS): DE911
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-29+02:00
+Procedure identifier: d4b0b1fb-fe81-4bb6-a469-1bca58b0ef06
+Official language: DEU
+
+Procedure description [DEU]:
+Querum, Grundschule und Sporthalle Massenzusammenstellung wichtiger Positionen Deckenbalken BSH über EG inkl. Abbund und Einbau (26 Stück, l= 10,40 m, b= 26 cm, h= 80 cm) ca. 56 m3 Schalung Holzverbunddecke, 20 mm ca. 400 m2 Innenwände, Holztafelbau, Höhe ca. 3,65 m, b= 26cm ca. 400 m2 Deckenelemente BSH über OG inkl. Abbund und Einbau (d= 24 cm) ca. 1.150 m2 Satteldachbinder BSH der Deckenkonstruktion Sporthalle (l= 33,70 m, b= 26 cm, h= 2,57 m) ca. 12 Stück Wegstreckenerkundung Lagerungen, Zug- und Druckpfosten, Aussteifungen, Öffnungen, Aussparungen, Schutzbeschichtung, Sonstige Arbeiten, Zubehör etc. Ausführung der Arbeiten und Dokumentation gem. DGNB (Gütesiegel Klasse Gold) mit Qualitätssiegel Nachhaltiges Gebäude (QNG Plus)
+Lot title [DEU]: GS Querum (Holzbauarbeiten) -th
+
+Lot description [DEU]:
+Querum, Grundschule und Sporthalle Massenzusammenstellung wichtiger Positionen Deckenbalken BSH über EG inkl. Abbund und Einbau (26 Stück, l= 10,40 m, b= 26 cm, h= 80 cm) ca. 56 m3 Schalung Holzverbunddecke, 20 mm ca. 400 m2 Innenwände, Holztafelbau, Höhe ca. 3,65 m, b= 26cm ca. 400 m2 Deckenelemente BSH über OG inkl. Abbund und Einbau (d= 24 cm) ca. 1.150 m2 Satteldachbinder BSH der Deckenkonstruktion Sporthalle (l= 33,70 m, b= 26 cm, h= 2,57 m) ca. 12 Stück Wegstreckenerkundung Lagerungen, Zug- und Druckpfosten, Aussteifungen, Öffnungen, Aussparungen, Schutzbeschichtung, Sonstige Arbeiten, Zubehör etc. Ausführung der Arbeiten und Dokumentation gem. DGNB (Gütesiegel Klasse Gold) mit Qualitätssiegel Nachhaltiges Gebäude (QNG Plus)

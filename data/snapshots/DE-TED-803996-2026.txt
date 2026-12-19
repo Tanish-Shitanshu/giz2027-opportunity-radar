@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 803996-2026
+Notice type: pin-only
+Publication date: 2026-11-19+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A)
+Notice title [ENG]: Germany – Construction work – RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A)
+Procedure title [DEU]: RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A)
+Buyer [DEU]: Deutsche Rentenversicherung Braunschweig-Hannover
+CPV: 45000000, 45200000, 45212000, 45215000, 45223200, 45223220, 45260000, 45262100, 45262200, 45262300, 45262310, 45262311, 45262500, 45441000, 45443000, 45261000, 45212200
+Place of performance (NUTS): DE928
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die Deutsche Rentenversicherung Braunschweig-Hannover plant den Umbau des Therapiezentrums im Rehazentrum Bad Eilsen. Vorgesehen sind der schrittweise Neubau von Bewegungsbad und Sporthalle sowie die Schaffung zeitgemäßer Therapie- und Aufenthaltsbereiche. Für diese Aufgabe setzt der Auftraggeber auf Integrierte Projektabwicklung (IPA): In einem Mehrparteienvertrag arbeiten sechs Allianzpartner und der Auftraggeber als siebter Partner gemeinsam an Planung und Umsetzung. Ist-Kosten-Erstattung sowie Chancen- und Risikopool bilden ein faires, anreizorientiertes Abrechnungsmodell. BIM unterstützt die Planung, Lean-Management den Ablauf und ein gemeinsames Projektbüro schafft kurze Wege. Der erweiterte Rohbau und die Gebäudehülle (2A) umfassen voraussichtlich folgende Leistungen: • Allgemeine Baustelleneinrichtung inkl. Bauzaun • Gerüstarbeiten • Abbrucharbeiten (ohne technische Anlagen) • Mauer- und Betonarbeiten • Fassadenarbeiten • Außentüren und Fenster, Verglasungsarbeiten • Blower-Door-test • Dachkonstruktion (Stahlbeton, Holz oder Stahl) • Dachdämmung und -abdichtung, Dichtigkeitsprüfungen, Dachklempnerarbeiten • Erdarbeiten • Freianlagen Zum Zweck der Bieter-/ Bewerberinformation werden das Projekt und die Grundzüge von IPA im Rahmen einer kurzen Online-Infoveranstaltung am Montag, den 30.11.2026 um 15:00 Uhr und am Dienstag, den 08.12.2026 um 10:30 Uhr (Dauer ca. 1 Stunde) vorgestellt. Geplant sind folgende Inhalte: • Vorstellung des Projekts, der Randbedingungen und der vorgesehenen Pakete • Einblick in die kollaborative Arbeitsweise der IPA-Allianz • Erläuterung von Mehrparteienvertrag und anreizorientiertem Abrechnungsmodell • Raum für Fragen, Hinweise und den Austausch mit dem Auftraggeber Bitte fordern sie die Anmeldeinformationen zur Info-Veranstaltung mit Angabe des gewünschten Datums unter folgender Adresse an: [REDACTED] Die Projektpräsentation und die protokollierten Fragen/Antworten der Info-Veranstaltung werden im Rahmen des Vergabeverfahrens Bestandteil der Unterlagen zum Teilnahmewettbewerb. Bei dem vorliegenden Verfahren handelt es sich um eine Markterkundung/Marktinformation im Sinne von §28 Abs. 1 VgV und §2 Abs. 7 VOB/A EU. Das Verfahren stellt noch kein förmliches Vergabeverfahren dar.

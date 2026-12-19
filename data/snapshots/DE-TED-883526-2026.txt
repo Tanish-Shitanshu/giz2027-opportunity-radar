@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883526-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – Erweiterung und Umbau der Roßdorfschule - Raumlufttechnische Anlagen
+Notice title [ENG]: Germany – Ventilation installation work – Erweiterung und Umbau der Roßdorfschule - Raumlufttechnische Anlagen
+Procedure title [DEU]: Erweiterung und Umbau der Roßdorfschule - Raumlufttechnische Anlagen
+Buyer [DEU]: Stadt Nürtingen
+CPV: 45331210, 42520000
+Place of performance (NUTS): DE113
+Procedure type: open
+Contract nature: works
+Procedure identifier: fa65f918-d6a3-47b3-909f-782ece5d50e6
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterung und Umbau der Roßdorfschule - Raumlufttechnische Anlagen
+Lot title [DEU]: Erweiterung und Umbau der Roßdorfschule - Raumlufttechnische Anlagen
+
+Lot description [DEU]:
+Raumlufttechnische Anlagen im Zuge der Erweiterung und Sanierung der Roßdorfschule Nürtingen mit Demontage bestehender Anlagenteile, Errichtung und Erweiterung von Lüftungsanlagen einschließlich Luftkanalnetz, Luftdurchlässen und Regelungstechnik sowie Inbetriebnahme und Einregulierung der Gesamtanlagen.

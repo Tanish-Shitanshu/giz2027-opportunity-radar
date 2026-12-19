@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882273-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erweiterte Rohbauarbeiten / 300.313
+Notice title [ENG]: Germany – Structural shell work – Erweiterte Rohbauarbeiten / 300.313
+Procedure title [DEU]: Erweiterte Rohbauarbeiten / 300.313
+Buyer [DEU]: Zweckverband Abfallwirtschaft Region Hannover
+CPV: 45223220, 45262310, 45262500, 45262100
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-17+01:00
+Procedure identifier: b1000000-c0de-4000-a000-00d462864147
+Official language: DEU
+
+Procedure description [DEU]:
+Für ihren Hauptsitz in der Karl-Wiechert-Allee 60 C, 30625 Hannover plant die Abfallwirtschaft Region Hannover (aha) auf dem eigenen Betriebsgelände den Neubau eines Sozial- und Bürogebäudes (Kurzbezeichnung: KWA-Z02). Das Grundstück befindet sich im Gewerbegebiet südlich des Messeschnellweges im Stadtbezirk Groß-Buchholz. Das Baufeld wird an der westlichen Grenze des betriebseigenen Grundstücks durch die Karl-Wiechert-Allee im Westen, das PKW-Parkdeck im Norden, das abgängige Bestandsgebäude im Osten sowie die Hauptzufahrt auf Betriebsgelände im Süden an der Neue-Land-Straße begrenzt. Die Kubatur sieht einen 4-geschossigen Baukörper vor, der an der östlichen Stirnseite einen großzügigen Fassadenrücksprung über alle Geschosse aufweist, mit einer großen, zentralen 4-seitig umschlossenen Dachterrasse im 1. OG, sowie eines durch einen weiteren Fassadenrücksprung entstehenden Gründachs an der westlichen Stirnseite oberhalb des 2. OG und der auf dem Dach angeordneten Technikzentralen. Der 1. BA erhält eine Teilunterkellerung zur Aufnahme notwendiger Technikräume und -zentralen. In dem Neubau wird u. a. ein Sozialbereich für ca. 490 Mitarbeiter mit Großküche und Speiseraum, ein Verwaltungsbereich für Geschäftsführung und Mitarbeiter, verschiedene Besprechungsräume sowie alle notwendigen Räume, die für die erforderliche Infrastruktur eines modernen, komplexen Verwaltungsgebäudes erforderlich sind, untergebracht werden. Das Konzept bindet die vorhandene Verkehrsstruktur mit ein, sieht aber auch die Neuschaffung eines barrierefreien Eingangsbereiches an der Südfassade, sowie eines differenzierten Einfahrtsbereiches für betriebseigene Fahrzeuge, Besucherfahrzeuge und Anlieferungen vor. Die Realisierung erfolgt in zwei Bauabschnitten, die nacheinander fertiggestellt werden. Der 1. BA ist bereits fertiggestellt und wurde im Frühjahr 2026 der Nutzung übergeben. Abriss und Geländevorbereitung erfolgen bevor der hier gegenständliche 2. Bauabschnitt begonnen wird.
+Lot title [DEU]: Erweiterte Rohbauarbeiten / 300.313
+
+Lot description [DEU]:
+Gegenstand dieses Vergabeverfahrens sind die Leistungen bzgl. der erweiterten Rohbauarbeiten des 2. Bauabschnitts: Erdarbeiten • ca. 165 m Rohrgraben herstellen • ca. 1.850 m² Planum herstellen Abbruch und Rückbauarbeiten • Abbruch provisorische Verbindungswände zum 1. BA • Staubschutzmaßnahmen Maurerarbeiten • Ca. 135 m²Außenwände als KS – Mauerwerk Betonarbeiten Ortbeton • Ca. 1.450 m² Schaumglasschotter • Ca. 1.450 m² Ortbeton Sauberkeitsschicht • Ca. 1.590 m² Ortbeton Bodenplatte inkl. Schalung • Ca. 1.775 m² StB.-Wände und Brüstungen inkl. Schalung • Ca. 4.925 m² StB-Deckenplatten inkl. Schalung • Ca. 680 m Ortbetonstützen rund und eckig inkl. Schalung • Kernbohrungen, Aussparungen • Ca. 480 t Betonstahl Betonarbeiten Fertigteile • 15 Stück Fertigteiltreppenläufe • 60 Stück Attika-Wandplattenelemente aus Porenbeton • Ca. 32 m² Halbfertigteilwand Abdichtungsarbeiten • Ca. 1.450 m² Abdichtung Bodenplatte • Ca. 190 m² Abdichtung Wandsockel Gerüstbauarbeiten • Ca. 3.400 m² Arbeits- und Schutzgerüst aufbauen, vorhalten und abbauen Grundleitungen Versorgungsleitungen • Ca. 270 m Abflussrohr inkl. Bögen, Abzweige, Reduktionsstücke, Muffen und dgl. Grundleitungen Kabelschutzrohrtrasse • Ca. 780 m Kabelschutzrohr in Graben verlegt Schächte / Sonstiges • 3 Stück Kabelschacht aus Stahlbetonfertigteilen Grundwasserhaltung • Temporäre Vakuumentwässerung bis H=1 m, 1,5 m, 2, m Leitungsgräben und Baugruben • Ca. 360 m³ Leitungsgraben ausheben • Ca. 200 m³ Baugrube bis Tiefe 3-4 m • Auffüllungen

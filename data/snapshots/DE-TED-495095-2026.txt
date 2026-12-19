@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 495095-2026
+Notice type: cn-standard
+Publication date: 2026-07-17+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Lagerhallen – SM Gadebusch - Los 77 - Materialboxen
+Notice title [ENG]: Germany – Construction work for warehouses – SM Gadebusch - Los 77 - Materialboxen
+Procedure title [DEU]: SM Gadebusch - Los 77 - Materialboxen
+Buyer [DEU]: Straßenbauamt Schwerin
+CPV: 45213220
+Place of performance (NUTS): DE80M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-18+02:00
+Procedure identifier: 03d892d1-c0f4-4fb9-847d-56dafa692b9f
+Official language: DEU
+
+Procedure description [DEU]:
+- 18 Stück Winkelstützelemente aus Stahlbeton h = 1,75 - 2,25 m - 60 m² Ortbetonplatten in unterschiedlichen Stärken (25 - 40 cm) - Sonstiges: Erdbau, Schottertragschicht, diverse Tiefbauarbeiten
+Lot title [DEU]: SM Gadebusch - Los 77 - Materialboxen
+
+Lot description [DEU]:
+- 18 Stück Winkelstützelemente aus Stahlbeton h = 1,75 - 2,25 m - 60 m² Ortbetonplatten in unterschiedlichen Stärken (25 - 40 cm) - Sonstiges: Erdbau, Schottertragschicht, diverse Tiefbauarbeiten

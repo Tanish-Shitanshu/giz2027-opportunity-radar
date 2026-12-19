@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 166832-2026
+Notice type: cn-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Betonarbeiten – Anpassung AStände einschl nSAK Beton- und Stahlbetonarbeiten
+Notice title [ENG]: Germany – Concrete work – Anpassung AStände einschl nSAK Beton- und Stahlbetonarbeiten
+Procedure title [DEU]: Anpassung AStände einschl nSAK Beton- und Stahlbetonarbeiten
+Buyer [DEU]: Staatl. Hochbauamt Stuttgart
+CPV: 45262300, 45262310
+Place of performance (NUTS): DE143
+Procedure type: open
+Contract nature: works
+Total value: 3228392 EUR
+Estimated value: 3228392 EUR
+Tender deadline: 2026-03-18+01:00
+Procedure identifier: 31944d41-1e4c-4a4e-b235-d0e91d6b9884
+Official language: DEU
+
+Procedure description [DEU]:
+Beton- und Stahlbetonarbeiten
+Lot title [DEU]: Beton- und Stahlbetonarbeiten
+
+Lot description [DEU]:
+Die vorliegende Ausschreibung umfasst die Beton- und Stahlbetonarbeiten der Zielgeländeflächen von den Schießständen Typ A I bis A III, sowie in den Standflächen und Aussenbereichen der Geschossfangkammern der Standortschießanlage auf dem TrÜbPl Heuberg in Stetten a.k.M. Schießstand Typ A I bis A III: 3600 m2 Wände Fertigteil Vollwandplatte 2000 m2 Wände Fertigteil Elementwandplatte 120 m3 Betonplatte Fertigteil 700 m Stützen Fertigteil 1 St Betonraumzelle Fertigteil 980 m3 Ortbeton Fundamente, Bodenplatten, Wände 2300 m2 Schalung Fundamente, Bodenplatten, Wände 260 t Bewehrung Betonstabstahl 1200 m Ankerschienen 400 m2 Geschädigten Beton abtragen HDWS 400 m2 Reprofilieren Spritzbeton 750 m2 Minderfeste Schichten entfernen Hochdruckwasserstrahlen 750 m2 Dünnputz 750 m2 Beschichtung OS2

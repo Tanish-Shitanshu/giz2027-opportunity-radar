@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00463649
+Notice type: Contract Award
+Notice date: 20-Aug-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNSHORE-444409-CW-RFB
+Bid description: comprehensive Restoration and Conservation of Pallikaranai Marshland by Removal of impediments, clearing waterways, Eradicating aquatic and Terrestrial weeds, forming protection bunds, construction of walkpaths and cross bridges for ecological health
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600; IBRD-98610
+Bid/Contract Reference No:IN-TNSHORE-444409-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Comprehensive Restoration and Conservation of Pallikaranai Marshland by Removal of Impediments, Clearing waterways, Eradicating Aquatic and Terrestrial weeds, Forming Protective Bunds
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/01/13
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+THIRUMALAGIRI INFRA PROJECTS PVT. LTD (1117302)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 211459767.00
+Signed Contract price
+INR 211459767.00
+[REDACTED]

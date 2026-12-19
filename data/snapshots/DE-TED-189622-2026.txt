@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 189622-2026
+Notice type: cn-standard
+Publication date: 2026-03-19+01:00
+Notice title [DEU]: Deutschland – Dachdeck- und Dachanstricharbeiten – Dachabdichtungs- und Dachdeckungsarbeiten
+Notice title [ENG]: Germany – Roof-covering and roof-painting work – Dachabdichtungs- und Dachdeckungsarbeiten
+Procedure title [DEU]: Dachabdichtungs- und Dachdeckungsarbeiten
+Buyer [DEU]: Gemeinde Leiblfing
+CPV: 45261200, 45112713, 45261300, 45261410, 45421100
+Place of performance (NUTS): DE22B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-29+02:00
+Procedure identifier: a20c2c8c-389c-404b-96e9-78b8eafd49c0
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gesamtabmessungen des Vorhabens beträgt ca. 39,00 x 44,00 mDas Vorhaben ist in 2 zweigeschossige Gebäudeteile und einen 1-geschossigen Verbindungsbau gegliedert.-HauptgebäudeAbmessung: ca. 39,00 x 44,00FOK EG = ± 0,00 – 365,35 ü. NN (ca. 10 cm über Bestand)-Zwischenbau an den bestehenden Mittel- und OsttraktAbmessung: ca. 8,50 x 19 mFOK EG = ± 0,00 – 365,35 ü. NN (ca. 10 cm über Bestand)-Verbindungsbau an die bestehende SporthalleAbmessung: ca. 3,50 x 16,50FOK EG = ± 0,00 bis +0,20 – 365,35 bis 365,55 ü. NN (ca. 10 bzw. 30 cm über Bestand)GrobmassenHauptgebäude: Ca. 1200 m²Kunststoff-Flachdachabdichtung auf Stahlbeton mit DachbegrünungZwischenbau: ca. 96 m² Kunststoff-Flachdachabdichtung auf StahlbetonVerbindungsbau: ca. 47 m² Kunststoff-Flachdachabdichtung auf Stahlbeton1 Stück Dachausstieg11 Stück Lichtkuppeln1 Stück Bedachung für Einbringöffnung Lüftungsgerät (Metalldach)Dachentwässerung: Kastenrinnen ca. 172 m, Fallrohre ca. 112 mAbsturzsicherung:Ca. 120 m SeilsicherungsystemCa. 12 m Sicherheitsgeländer ballastiert1 Stück Wartungleitern
+Lot title [DEU]: Dachabdichtungs- und Dachdeckungsarbeiten
+
+Lot description [DEU]:
+Die Gesamtabmessungen des Vorhabens beträgt ca. 39,00 x 44,00 mDas Vorhaben ist in 2 zweigeschossige Gebäudeteile und einen 1-geschossigen Verbindungsbau gegliedert.-HauptgebäudeAbmessung: ca. 39,00 x 44,00FOK EG = ± 0,00 – 365,35 ü. NN (ca. 10 cm über Bestand)-Zwischenbau an den bestehenden Mittel- und OsttraktAbmessung: ca. 8,50 x 19 mFOK EG = ± 0,00 – 365,35 ü. NN (ca. 10 cm über Bestand)-Verbindungsbau an die bestehende SporthalleAbmessung: ca. 3,50 x 16,50FOK EG = ± 0,00 bis +0,20 – 365,35 bis 365,55 ü. NN (ca. 10 bzw. 30 cm über Bestand)GrobmassenHauptgebäude: Ca. 1200 m²Kunststoff-Flachdachabdichtung auf Stahlbeton mit DachbegrünungZwischenbau: ca. 96 m² Kunststoff-Flachdachabdichtung auf StahlbetonVerbindungsbau: ca. 47 m² Kunststoff-Flachdachabdichtung auf Stahlbeton1 Stück Dachausstieg11 Stück Lichtkuppeln1 Stück Bedachung für Einbringöffnung Lüftungsgerät (Metalldach)Dachentwässerung: Kastenrinnen ca. 172 m, Fallrohre ca. 112 mAbsturzsicherung:Ca. 120 m SeilsicherungsystemCa. 12 m Sicherheitsgeländer ballastiert1 Stück Wartungleitern

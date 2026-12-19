@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 144359-2026
+Notice type: cn-standard
+Publication date: 2026-03-02+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – SMD_BTC: Metallbauarbeiten - Innentüren, Innenfenster
+Notice title [ENG]: Germany – Metalworking – SMD_BTC: Metallbauarbeiten - Innentüren, Innenfenster
+Procedure title [DEU]: SMD_BTC: Metallbauarbeiten - Innentüren, Innenfenster
+Buyer [DEU]: KMG Klinikum Thüringen Brandenburg GmbH
+CPV: 45262670
+Place of performance (NUTS): DEG0D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-04+01:00
+Procedure identifier: 019bbbca-b2f0-412c-9b38-b2e1210c0e5b
+Official language: DEU
+
+Procedure description [DEU]:
+SMD_BTC: Metallbauarbeiten - Innentüren, Innenfenster
+Lot title [DEU]: Metallbau - Innentüren, Innenfenster
+
+Lot description [DEU]:
+Die KMG Kliniken Thüringen-Brandenburg GmbH errichtet am Standort Sömmerda den Ersatzneubau „Bauteil C“ für das dortige Klinikum. Gegenstand des Verfahrens ist das Gewerk Metallbauarbeiten - Innentüren, Innenfenster: Lieferung, Montage, betriebsfertige Inbetriebnahme und dokumentierte Abnahme von Innen-Türanlagen, Flucht-/Rettungswegtüren, Feuerschutzabschlüssen (T30/T90), Rauchschutzabschlüssen (RS), automatischen Antrieben, Glas-Schiebetüren, Durchblick-/Brandschutzfenstern (F30/F90) sowie Sichtschutz- und Durchlaufschutzfolien einschließlich aller erforderlichen Nebenleistungen, Beschläge, Dichtungen, Schwellen/Bodendichtungen, Zargen, Seitenteile, Oberlichter, Anker/Verankerungen, Profile, Schnittstellenkoordination (Elektro, MSR, Trockenbau, Metallbau) und Nachweise gemäß den einschlägigen Normen und bauaufsichtlichen Forderungen. Leistungsumfang umfasst vorwiegend Neulieferung, Montage in Mauerwerk/Stahlbeton/Trockenbau, Justage, Funktionsprüfung, Dokumentation, Schulung

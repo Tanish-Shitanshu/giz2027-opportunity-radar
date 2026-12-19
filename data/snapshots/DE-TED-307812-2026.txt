@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 307812-2026
+Notice type: can-standard
+Publication date: 2026-05-05+02:00
+Notice title [DEU]: Deutschland – Boden- und Fliesenarbeiten – GAZ - Los 29 (Fliesen- und Betonwerksteinarbeiten)
+Notice title [ENG]: Germany – Tiling work – GAZ - Los 29 (Fliesen- und Betonwerksteinarbeiten)
+Procedure title [DEU]: GAZ - Los 29 (Fliesen- und Betonwerksteinarbeiten)
+Buyer [DEU]: Landkreis Vorpommern-Greifswald - Der Landrat
+Winner [DEU]: Becker & Partner Baugesellschaft mbH
+CPV: 45431000, 45000000, 45431100, 45431200
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 96780.75 EUR
+Result value: 96780.75 EUR
+Procedure identifier: 19707862-be0b-4cef-8c14-73203e1f182c
+Official language: DEU
+
+Procedure description [DEU]:
+Fliesen- und Betonwerksteinarbeiten im Rahmen der Errichtung des Neubaus des Gefahrenabwehrzentrums des Landkreis Vorpommern-Greifswald am Standort Greifswald. (Details s. Leistungsbeschreibung).
+Lot title [DEU]: GAZ - Los 29 (Fliesen- und Betonwerksteinarbeiten)
+
+Lot description [DEU]:
+Es wird ein 3-geschossiges, rechteckiges Gebäude aus Stahlbeton errichtet. Das EG und das 1.OG erhalten eine kerngedämmte Fassade mit Verblendmauerwerk, das 2.OG erhält eine hinterlüftete Metallfassade. Das 2.OG kragt auf der Nordseite um ca. 2,5m aus. Das Dach besteht aus einem Flachdach auf dem Haustechnikgeräte verortet sind und einem Satteldach mit geringer Neigung unter 5 Grad. Beide Dächer sind mit PV-Modulen belegt und erhalten eine extensive Dachbegrünung. - BGF: ca. 4.550 qm - Gebäudeabmessung: ca. 62,5 m x 24,0 m

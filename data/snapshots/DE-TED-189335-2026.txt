@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 189335-2026
+Notice type: cn-standard
+Publication date: 2026-03-19+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-10 Trockenbauarbeiten
+Notice title [ENG]: Germany – Plasterboard works – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-10 Trockenbauarbeiten
+Procedure title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-10 Trockenbauarbeiten
+Buyer [DEU]: Burgenlandkreis
+CPV: 45324000, 45421146
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 1295975.15 EUR
+Estimated value: 1295975.15 EUR
+Tender deadline: 2026-04-23+02:00
+Procedure identifier: 6a9cb783-3b87-4e68-9e4a-54ecf481f60c
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis als Bauherr beabsichtigt die Errichtung eines neuen Schulcampus auf dem Areal „ Stadtquartier Schönburger Straße “, bestehend aus Schulgebäude und 3 - Felder - Sporthalle. Das ebenfalls auf dem Gelände geplante Zentrum für das Berufsvorbereitende Jahr ( BVJ ) ist nicht Gegenstand dieser Ausschreibung. Das Baufeld für den geplanten Campusneubau befindet sich östlich des Naumburger Zentrums im Geltungsbereich eines rechtsgültigen Bebauungsplanes ( B - Plan Nr . 62 “ Stadtquartier Schönburger Straße" ). Die ehemalige Bebauung sowie die Oberflächenbeläge wurden bereits zurückgebaut. Das Schulgrundstück selbst liegt an der südlich verlaufenden Schönburger Straße sowie an der östlich verlaufenden, im Zuge des B- Plan- Verfahrens neu geplanten und errichteten Dr. - Wilhelm- Kniest- Straße zwischen der Schönburger Straße und der Grochlitzer Straße an. Zum Campus gehört noch das Grundstück mit der Flurstücksnummer 692. Das Straßenquartier zwischen Schönburger- , Rosa-Luxemburg und Grochlitzer Straße ist gekennzeichnet durch eine weitgehend homogen wirkende Bebauung durch meist dreigeschossige Wohngebäude. Das Grundstück ist weitgehend eben und umfasst eine Fläche von 25.196m2. Die baulichen Anlagen des neuen Schulcampus werden auf drei Gebäudebereiche verteilt . In der Angebotsaufforderung sind die Gebäudeteile des Bauvorhabens wie folgt bezeichnet: Teilobjekt A Schulgebäude Das Gebäude, d as die Schulräume der Förderschule, d er Sekundarschule und Teile des BVJ beherbergt, bildet als größte Baumasse das Zentrum der Anlage und ist selbst in drei „ Gebäudekuben“ gegliedert, höhenmäßig gestaffelt zwischen zwei und vier Obergeschossen. D ie drei Baukörperbereiche sind jeweils um einen Innenhofkern gegliedert. Die Gebäude werden in Massivbauweise mit tragenden Wänden und Stützen aus Stahlbeton sowie Stahlbetondecken mit Flachdach errichtet. Die Gründung erfolgt auf Stahlbetonbodenplatten . Der mittlere Gebäudeteil ( A 1) ist unterkellert, d ie nördlichen und südlichen Gebäudeteile ( A2 und A3 ) sind nicht unterkellert. Teilobjekt B Sporthalle Die Drei -Feld-Sporthalle ist im Anschluss an das Schulgebäude nördlich angeordnet . An dem großen Hallenraum mit DIN- Maßen ( 4 5 x 2 7 m ) schließt sich an der südlichen Längsseite ein zweigeschossiger Funktionstrakt an. Die Gebäudegründung für den Sozialtrakt erfolgt als Plattengründung mit bewehrten Stahlbeton- Bodenplatten, die Halle wird mit Einzelfundamenten und Fundamentstreifen unter den Außenwänden gegründet. Die tragenden Wände, Stützen sowie die Geschossdecken im Sozialtrakt werden in Stahlbetonbauweise errichtet. Das Hallendach wird mit Leimholzbindern und einer Tragschale aus Stahltrapezblech ausgebildet. Werkstattgebäude des BVJ (Bauteil C) nicht Gegenstand dieser Ausschreibung
+Lot title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-10 Trockenbauarbeiten
+
+Lot description [DEU]:
+Teilobjekt A: Schulgebäude - ca. 2.370 m² Trockenbaumetallständerwände (Einfach-/Doppelständerwerk), - z. T. mit Schallschutz- und Brandschutzanforderungen - ca. 590 m² Trockenbauvorsatzschalen und -verkofferungen - ca. 4.850 m² Akustik-Lochplattenunterdecken - ca. 485 m² geputzte Akustik-Lochplattenunterdecken - ca. 1.030 m² freitragende Akustik-Lochplattenunterdecken, davon ca. 30 m² geputzt - ca. 350 m² Hygiene-Akustikunterdecken als Einlegesystem - ca. 800 m² Trockenbauunterdecken, glatt - ca. 700 lfm Deckenkoffer, glatt Teilobjekt B: Sporthalle - ca. 600 m² Trockenbaumetallständerwände (Einfach-/Doppelständerwerk), z. T. mit Brandschutzanforderungen - ca. 150 m² Trockenbauvorsatzschalen und -verkofferungen - ca. 485 m² Akustik-Lochplattenunterdecken - ca. 285 m² Deckenkoffer mit Akustik-Lochplatten. - ca. 225 m² Trockenbauunterdecken, glatt

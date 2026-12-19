@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 416967-2026
+Notice type: can-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Gruppenkläranlage Meerfeld - Stahlbeton
+Notice title [ENG]: Germany – Reinforced-concrete work – Gruppenkläranlage Meerfeld - Stahlbeton
+Procedure title [DEU]: Gruppenkläranlage Meerfeld - Stahlbeton
+Buyer [DEU]: Verbandsgemeinde Wittlich-Land
+Winner [DEU]: UVB Universal-Bau GmbH
+CPV: 45262310
+Place of performance (NUTS): DEB22
+Procedure type: open
+Contract nature: works
+Total value: 727090 EUR
+Result value: 727090 EUR
+Procedure identifier: 0541deec-dfc7-4740-8ac1-a9ff4ad79ad0
+Official language: DEU
+
+Procedure description [DEU]:
+Stahlbetonarbeiten
+Lot title [DEU]: Gruppenkläranlage Meerfeld - Stahlbeton
+
+Lot description [DEU]:
+Überschnittene Bohrpfahlwand Kombibecken ca. 245 m³ Entsorgung Bohrgut Boden ca. 370 m³ Entsorgung Bohrgut Fels ca 980 m³ Beton Einbau ca. 80 t Bewehrungsstahl (94 Bohrpfähle, 47 mit Bewehrung, 47 ohne Bewehrung, Durchmesser 0,88 m, 10 m lang) Überschnittene Bohrpfahlwand Verteilergebäude ca. 90 m³ Entsorgung Bohrgut Boden ca. 140 m ³Entsorgung Bohrgut Fels ca. 230 m³ Beton Einbau ca. 22 t Bewehrungsstahl (34 Bohrpfähle, 17 mit Bewehrung, 17 ohne Bewehrung, Durchmesser 0,88 m, 11 m lang

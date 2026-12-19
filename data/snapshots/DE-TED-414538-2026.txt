@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 414538-2026
+Notice type: cn-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Erw. Rohbauarbeiten - Neubau Truppenküche, V0352/2026, Delmetal-Kaserne
+Notice title [ENG]: Germany – Structural shell work – Erw. Rohbauarbeiten - Neubau Truppenküche, V0352/2026, Delmetal-Kaserne
+Procedure title [DEU]: Erw. Rohbauarbeiten - Neubau Truppenküche, V0352/2026, Delmetal-Kaserne
+Buyer [DEU]: Performa Nord - Eigenbetrieb des Landes Bremen, Geschäftsbereich Bundesbau
+CPV: 45223220
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-17+02:00
+Procedure identifier: e3218b84-7ea0-4265-8a6f-1e8c4a44f2eb
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten
+Lot title [DEU]: Erw. Rohbauarbeiten - Neubau Truppenküche, V0352/2026, Delmetal-Kaserne
+
+Lot description [DEU]:
+- ca. 2500 m2 Mauerwerk - ca. 560 m2 Verblend-Mauerwerk - Betonarbeiten (Ortbeton) o ca. 418 m3 WU-Bauteile o ca. 486 m3 Gründungsbauteile o ca. 64 m2 Wände o ca. 84 m Stützen o ca. 203 m Unterzüge/Überzüge/Balken o ca. 1885 m2 Decken o ca. 185 t Bewehrungsstahl - ca. 4480 m3 Erdarbeiten - geschlossene Wasserhaltung für Baugrube Unterkellerung - ca. 2900 m2 Perimeterdämmung - Abdichtung o ca. 800 m2 Bitumenbahn auf Bodenplatte o ca. 714 m2 Bitumendickbeschichtung o ca. 900 m2 Frischbetonverbundfolie - ca. 2072 m2 Fassadengerüst - ca. 200 m Grundleitungen

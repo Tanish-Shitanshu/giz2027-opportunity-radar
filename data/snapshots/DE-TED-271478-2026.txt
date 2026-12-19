@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 271478-2026
+Notice type: cn-standard
+Publication date: 2026-04-21+02:00
+Notice title [DEU]: Deutschland – Mauerarbeiten – Max-Planck-Forschungsstelle für die Wissenschaft der Pathogene, Neubau und Umbau: Baumeister
+Notice title [ENG]: Germany – Bricklaying work – Max-Planck-Forschungsstelle für die Wissenschaft der Pathogene, Neubau und Umbau: Baumeister
+Procedure title [DEU]: Max-Planck-Forschungsstelle für die Wissenschaft der Pathogene, Neubau und Umbau: Baumeister
+Buyer [DEU]: Max-Planck-Gesellschaft Abt.III
+CPV: 45262520, 45262522, 45422000, 45422100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Estimated value: 1 EUR
+Tender deadline: 2026-05-22+02:00
+Procedure identifier: c5863c39-df4a-4ac4-afbc-53988b47bfb1
+Official language: DEU
+
+Procedure description [DEU]:
+div. Leistungen zu Boden-, Abbruch-, Mauer-, Stahlbau-, Zimmer, Beton-, Abdichtungsarbeiten, z.B.: Boden lösen/ Bauwerk anschütten - ca. 260m3 Mauerwerk Innenwand - ca. 60m2 Wandnische herstellen - ca. 65St Unterzug Stahlträger - ca. 2.400kg Ortbeton Bodenplatte - ca. 50m3 Öffnungen Holzbalkendecke herstellen - ca. 100.000cm2 Balkenkopfsanierung - ca. 65St Abdichtung Injektionsverfahren - ca. 40m; sowie Arbeiten zu KG 410 und KG 440. Besonderer Hinweis betr. Bieterfragen aufgrund besonderer äußerer Ereignisse (z.B. Sars-COV-2 oder Ukraine Krieg): Bitte berücksichtigen Sie bei Ihrer Angebotserstellung etwaige mögliche bzw. erkennbare Beeinträchtigungen, z.B. in Bezug auf die Verfügbarkeit von Materialien und Produkten, Arbeitskräften, eine evtl. verzögerte Beibringung von geforderten Nachweisen, Auswirkungen auf etwaige Nachunternehmer etc. Fragen, die in diesem Zusammenhang auftreten, bitten wir rechtzeitig vor Angebotsfrist über das Nachrichtensystem der eVergabe zu stellen.
+Lot title [DEU]: Max-Planck-Forschungsstelle für die Wissenschaft der Pathogene, Neubau und Umbau: Baumeister
+
+Lot description [DEU]:
+div. Leistungen zu Boden-, Abbruch-, Mauer-, Stahlbau-, Zimmer, Beton-, Abdichtungsarbeiten, z.B.: Boden lösen/ Bauwerk anschütten - ca. 260m3 Mauerwerk Innenwand - ca. 60m2 Wandnische herstellen - ca. 65St Unterzug Stahlträger - ca. 2.400kg Ortbeton Bodenplatte - ca. 50m3 Öffnungen Holzbalkendecke herstellen - ca. 100.000cm2 Balkenkopfsanierung - ca. 65St Abdichtung Injektionsverfahren - ca. 40m; sowie Arbeiten zu KG 410 und KG 440. Besonderer Hinweis betr. Bieterfragen aufgrund besonderer äußerer Ereignisse (z.B. Sars-COV-2 oder Ukraine Krieg): Bitte berücksichtigen Sie bei Ihrer Angebotserstellung etwaige mögliche bzw. erkennbare Beeinträchtigungen, z.B. in Bezug auf die Verfügbarkeit von Materialien und Produkten, Arbeitskräften, eine evtl. verzögerte Beibringung von geforderten Nachweisen, Auswirkungen auf etwaige Nachunternehmer etc. Fragen, die in diesem Zusammenhang auftreten, bitten wir rechtzeitig vor Angebotsfrist über das Nachrichtensystem der eVergabe zu stellen.

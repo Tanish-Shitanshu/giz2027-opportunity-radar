@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 342562-2026
+Notice type: cn-standard
+Publication date: 2026-05-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – EMB Arbeiten - Neubau Festhalle Saarwellingen
+Notice title [ENG]: Germany – Structural shell work – EMB Arbeiten - Neubau Festhalle Saarwellingen
+Procedure title [DEU]: EMB Arbeiten - Neubau Festhalle Saarwellingen
+Buyer [DEU]: Gemeinde Saarwellingen
+CPV: 45223220
+Place of performance (NUTS): DEC04
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-19+02:00
+Procedure identifier: 7cafc47e-fb17-45ce-9eca-896392194433
+Official language: DEU
+
+Procedure description [DEU]:
+EMB Arbeiten für den Neubau der Festhalle Saarwellingen
+Lot title [DEU]: EMB Arbeiten - Neubau Festhalle Saarwellingen
+
+Lot description [DEU]:
+Die Gemeinde Saarwellingen plant derzeit den Neubau einer Festhalle an einem exponierten Standort im Zentrum der Gemeinde. Dieser befindet sich unmittelbar angrenzend an das historische Schloss und den Schlossplatz. Näheres siehe LV

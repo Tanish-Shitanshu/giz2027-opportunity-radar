@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 797107-2026
+Notice type: cn-standard
+Publication date: 2026-11-17+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ausbau Kläranlage Dresden-Kaditz Baufeld A/ Baufeld D, VE 32 - Hauptbaugrube Baufeld A Erdbau
+Notice title [ENG]: Germany – Construction work – Ausbau Kläranlage Dresden-Kaditz Baufeld A/ Baufeld D, VE 32 - Hauptbaugrube Baufeld A Erdbau
+Procedure title [DEU]: Ausbau Kläranlage Dresden-Kaditz Baufeld A/ Baufeld D, VE 32 - Hauptbaugrube Baufeld A Erdbau
+Buyer [DEU]: Stadtentwässerung Dresden GmbH
+CPV: 45000000
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: 01a1c9f5-613f-4716-a6bb-ab2b58cc2b2e
+Official language: DEU
+
+Procedure description [DEU]:
+Ausbau Kläranlage Dresden-Kaditz Baufeld A/ Baufeld D, VE 32 - Hauptbaugrube Baufeld A Erdbau
+Lot title [DEU]: Ausbau Kläranlage Dresden - Kaditz Baufeld A/ Baufeld D, VE 32 – Hauptbaugrube Baufeld A Erdbau
+
+Lot description [DEU]:
+Die Stadtentwässerung Dresden GmbH plant den Ausbau der mechanischen und biologischen Abwasserbehandlung der Kläranlage Dresden-Kaditz. Um die Belebungsbecken zu ergänzen werden umfangreiche Erdbaumaßnahmen erforderlich. Leistungsinhalt Hauptbaugrube: • Herstellung der Arbeitsebene für die Erstellung der Schlitzwand • Voraushub der Baugrube bis auf Niveau der Rückverankerung • Herstellung einer Zufahrtsrampe • Umsetzen der Zufahrtsrampe während der Gurtungsarbeiten • Endaushub der Baugrube • Teilrückbau Bestandsverbau inkl. Rückverankerung im Rahmen des Erdaushubs • Abbruch unterirdisches Zulaufgerinne aus Stahlbeton im Bereich des Ablaufgerinnes des Belebungsbecken 10 im Rahmen des Baugrubenaushubs • Herstellen eines Zugangs zur in Betreib verbleibenden NSV6 mit Systemgerüst (H= 6,5 m) Leistungsinhalt Baugrube Kombibauwerk: • Herstellung der Arbeitsebene für die Erstellung der Schlitzwand • Voraushub der Baugrube bis auf Niveau der Rückverankerung • Endaushub der Baugrube Leistungsinhalt Erdstoffmiete Baufeld C: • Oberboden abschieben und auf Miete aufsetzen • Aushub als Miete, getrennt nach den EBV-Bodenklassen aufsetzen Leistungsinhalt Labor: • Herstellung eines Gerüstes mit Abplanung um die Luftansaugöffnungen des Labors zum Schutz vor Staub • Errichtung einer mobilen Lärmschutzwand

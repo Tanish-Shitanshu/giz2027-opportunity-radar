@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 294872-2026
+Notice type: cn-standard
+Publication date: 2026-04-29+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Los 302: Rohbau-, Erd-, Stahlbeton-, Mauerarbeiten - Neubau Ärztehaus 2.0 in der Hansestraße in Barleben
+Notice title [ENG]: Germany – Construction work – Los 302: Rohbau-, Erd-, Stahlbeton-, Mauerarbeiten - Neubau Ärztehaus 2.0 in der Hansestraße in Barleben
+Procedure title [DEU]: Los 302: Rohbau-, Erd-, Stahlbeton-, Mauerarbeiten - Neubau Ärztehaus 2.0 in der Hansestraße in Barleben
+Buyer [DEU]: Zentrale Vergabestelle der Gemeinde Barleben
+CPV: 45000000, 45223220, 45262500, 45223210, 45262310
+Place of performance (NUTS): DEE07
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-02+02:00
+Procedure identifier: f54d3ed6-d051-4763-9393-4960a7897b7c
+Official language: DEU
+
+Procedure description [DEU]:
+Los 302: Rohbau-, Erdbau-, Stahlbeton-, Mauerarbeiten
+Lot title [DEU]: Los 302: Rohbau-, Erd-, Stahlbeton-, Mauerarbeiten - Neubau Ärztehaus 2.0 in der Hansestraße in Barleben
+
+Lot description [DEU]:
+Der Bauherr, die Gemeinde Barleben, plant den Neubau eines Ärztehauses mit 5 Praxen in der Hansenstraße 42 in 39179 Barleben. Im Dachgeschoss befinden sich zudem Abstellräume für die Mieter. Das Gebäude aus einem Erd-, Ober- und einem Dachgeschoss. Es wird nicht unterkellert. Das Gebäude steht frei auf dem Grundstück. Der Neubau wird als konventioneller Mauerwerksbau mit Stahlbetondecken und Satteldach errichtet. Das Dach wird als traditionelles Holztragwerk mit Ziegel- eindeckung und Wärmedämmung ausgeführt. Die Aussteifung des Gebäudes wird über ausreichend zu dimensionierende Wand- und Deckenscheiben sichergestellt. Die Gründung erfolgt über eine Stahlbetonsohlplatte mit umlaufenden Streifen-fundamenten / Frostschürzen. Die Baustelle wird über die über die Ernst-Thälmann-Straße und die Hansenstraße erreichbar. Die Baustellenzufahrten erfolgen über südöstlich gelegene, künftige Grundstückszufahrt. DIE ÖRTLICHKEITEN SIND VOR ANGEBOTSABGABE ANZUSEHEN! Achtung: Bitte die entsprechende Bescheinigung mit Angebot vorlegen! Adresse: Hansenstraße 42 · 39179 Barleben Das Betreten des Grundstücks muss vorher telefonisch abgestimmt werden. Lager- und Personalräume stehen nur beschränkt zur Verfügung. Baustrom- und Bauwasser werden vom Auftraggeber gegen eine Umlage, gem. den Besonderen Vertragsbedingungen zur Verfügung gestellt. Weitere Details sind dem beigefügten Leistungsverzeichnis zu entnehmen! GROBMENGEN: Los 302 - Rohbauarbeiten - Erd-, Stahlbeton-, Mauerarbeiten Erdarbeiten 790 m2 Betonpflasterdecke abbrechen u. entsorgen 50 m2 Asphaltfläche abbrechen u. entsorgen 3 St Straßenlaternen demontieren, sichern und nach Beendigung der Bauarbeiten wieder montieren 5 m Aushub, Schlitzgraben/Suchgraben 105 m3 Oberboden abtragen, lagern 2.000 m3 Baugrubenaushub, bis 3,50m, GK1, davon 1.000 m3 Aushub abfahren 8 m3 Baugrubenaushub, Handschachtung 7 m3 Streifenfundamentaushub, bis 1,25 m 690 m2 Planum Baugrube, Gründungssohle verdichten 680 m3 Arbeitsräume verfüllen, verdichten 250 m2 Baustraße anlegen, anschließend aufnehmen und entsorgen optionale offene Wasserhaltung (Tauchpumpe, 30 m Saugleitung, 30 h Betrieb Saugpumpe) Spezialtiefbauarbeiten - Verbauarbeiten 130 m2 Berliner Verbau anlegen, anschließend rückbauen und entsorgen 50 m2 Asphaltfläche abbrechen u. entsorgen Betonarbeiten 1 St Schnurgerüst inkl. Einmessen 41 m3 Betonfundamente, Ortbeton 25/30 177 m3 Ortbetonbodenplatten, C25/30 265 m2 Stahlbetonbodenplatten 1.100 m2 Elementdecken 5 m3 Stahlbetondecken, davon 3,6 m² Sichtbeton SB2 20 m3 Stahlbetonwände, davon 5,3 m² Sichtbeton SB2 1 m3 Ortbeton-Torbogen (Korbbogen) 5 m3 Ortbeton für Ringanker, Attika, Über-, Unterzüge 8 St Stahlbetonfertigteile (Treppen, Podest) 5 m3 Ortbetontreppenlauf, Sichtbeton SB2 14 St Winkelstützelemente, h bis 3,0 m, liefern und einbauen inkl. Schalungen und Bewehrungen Grundleitungen / Drainage 170 m Grundleitungen, inkl. Grundleitungsgräben, Bögen, Abzweige 3 St Übergabeschächte 135 m Drainageleitungen 3 St Spülschächte Blitzschutz 250 m Fundamenterder 350 m Ringerder Maurerarbeiten 1.680 m2 KS-Mauerwerk, 11,5 - 24 cm, incl. Querschnittsabdichtung, Türen-/Fensteröffnungen anlegen Abdichtungsarbeiten 520 m2 bituminöse Bodenabdichtung 162 m2 Perimeterdämmung, Wand, XPS, 160 mm 162 m2 Abdichtung von Außenwänden gegen nichtdr. Wasser

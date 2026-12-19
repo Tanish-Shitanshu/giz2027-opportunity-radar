@@ -1,0 +1,28 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 476666-2026
+Notice type: can-standard
+Publication date: 2026-07-10+02:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Hochbauarbeiten - Stahlbeton-, Mauwerks-, Fassadenarbeiten, 3 Lose
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Hochbauarbeiten - Stahlbeton-, Mauwerks-, Fassadenarbeiten, 3 Lose
+Procedure title [DEU]: Hochbauarbeiten - Stahlbeton-, Mauwerks-, Fassadenarbeiten, 3 Lose
+Buyer [DEU]: Abwasserentsorgung Südheide GmbH & Co. KG
+Winner [DEU]: Konrad Leymann GmbH & Co. KG
+Winner [DEU]: I-Bau Behringen GmbH
+Winner [DEU]: Bauunternehmen Oelkers GmbH & Co. KG
+CPV: 45252100, 45262310, 45262500, 45443000, 45332400
+Place of performance (NUTS): DE931
+Procedure type: open
+Contract nature: works
+Total value: 1752746.48 EUR
+Result value: 1752746.48 EUR
+Procedure identifier: b9d4714e-d2f9-4fd8-aa3a-8bccc1e5a89c
+Official language: DEU
+
+Procedure description [DEU]:
+Die Abwasserentsorgung Südheide GmbH & Co. KG beabsichtigt die Kläranlage Winsen (A.) zu erweitern und die Schlammstabilisierung umzustellen. Die Ausschreibung beinhaltet die wesentlichen Teil der Hochbauarbeiten mit folgendem Leistungsumfang: Los 1: Stahlbetonarbeiten einschl. Fundamenterdung für - Herstellung Maschinengebäude ca. 100 m³ Stahlbeton Wände und Bodenplatte - Herstellung Faulturm (einschl. Innenauskleidung PEHD) ca. 250 m³ Stahlbeton Wand und Bodenplatte - Herstellung Treppenturm ca. 25 m³ Stahlbeton Bodenplatte - Herstellung WHG-Fläche ca. 20 m³ Stahlbeton Bodenplatte - Herstellung Sohlplatte Gasspeicher und Vorschacht ca. 25 m³ Stahlbeton Bodenplatte - Herstellung Primärschlammpumpwerk ca. 50 m³ Stahlbeton Wände, Decke und Bodenplatte - Herstellung Abzugstrichter im Anaerobbecken ca. 60 m³ Stahlbeton Bodenplatte, Stützen und Deckenplatte Los 2: Maurer- und Putzarbeiten Maschinengebäude - ca. 80 m² Kalksandsteinmauerwerk und ca. 240 m² Verblendmauerwerk - ca. 550 m² Innenputzarbeiten Los 3: Fassaden- und Stahlbauarbeiten Faulbehälter - Außenverkleidung Faulbehälter ca. 500 m² aus Aluminium mit Trapezprofil Stahlbauarbeiten Treppentrum und Bedienpodest Faulbehälter bestehend aus Stahlbühne über Faulbehälter und ca. 40 m Schutzgeländer
+Lot title [DEU]: Stahlbetonbauarbeiten
+Lot title [DEU]: Maurer- und Putzarbeiten
+Lot title [DEU]: Fassaden- und Schlosserarbeiten
+
+Lot description [DEU]:
+Die Abwasserentsorgung Südheide GmbH & Co. KG beabsichtigt die Kläranlage Winsen (A.) zu erweitern und die Schlammstabilisierung umzustellen. Die Ausschreibung beinhaltet die wesentlichen Teil der Hochbauarbeiten mit folgendem Leistungsumfang: Los 1: Stahlbetonarbeiten einschl. Fundamenterdung für - Herstellung Maschinengebäude ca. 100 m³ Stahlbeton Wände und Bodenplatte - Herstellung Faulturm (einschl. Innenauskleidung PEHD) ca. 250 m³ Stahlbeton Wand und Bodenplatte - Herstellung Treppenturm ca. 25 m³ Stahlbeton Bodenplatte - Herstellung WHG-Fläche ca. 20 m³ Stahlbeton Bodenplatte - Herstellung Sohlplatte Gasspeicher und Vorschacht ca. 25 m³ Stahlbeton Bodenplatte - Herstellung Primärschlammpumpwerk ca. 50 m³ Stahlbeton Wände, Decke und Bodenplatte - Herstellung Abzugstrichter im Anaerobbecken ca. 60 m³ Stahlbeton Bodenplatte, Stützen und Deckenplatte Los 2: Maurer- und Putzarbeiten Maschinengebäude - ca. 80 m² Kalksandsteinmauerwerk und ca. 240 m² Verblendmauerwerk - ca. 550 m² Innenputzarbeiten Los 3: Fassaden- und Stahlbauarbeiten Faulbehälter - Außenverkleidung Faulbehälter ca. 500 m² aus Aluminium mit Trapezprofil Stahlbauarbeiten Treppentrum und Bedienpodest Faulbehälter bestehend aus Stahlbühne über Faulbehälter und ca. 40 m Schutzgeländer

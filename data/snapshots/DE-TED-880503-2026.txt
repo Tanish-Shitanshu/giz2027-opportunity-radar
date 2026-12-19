@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 880503-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Zentralheizungen – HS MW, Neubau-Bibliothek
+Notice title [ENG]: Germany – Central-heating installation work – HS MW, Neubau-Bibliothek
+Procedure title [DEU]: HS MW, Neubau-Bibliothek
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+Winner [DEU]: Berthold SHK GmbH
+CPV: 45331100
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Total value: 664870.38 EUR
+Result value: 664870.38 EUR
+Procedure identifier: 812d7f7a-3e55-424a-901f-e6fc8ab2b509
+Official language: DEU
+
+Procedure description [DEU]:
+Heizungs- und Kältetechnik
+Lot title [DEU]: HS MW, Neubau-Bibliothek
+
+Lot description [DEU]:
+- 5 Stk. Pumpen - 2 Stk. Plattenwärmeübertrager Betonkerntemperierung, Wärme/Kälte ca. 83/103 kW - 1 Stk. Sprührohr-Vakuumentgaser - 2 Stk. Verteiler/Sammler - ca. 1.754 m Rohrleitungen Heizungswasser aus Stahl inkl. Formstücke - ca. 360 m Rohrleitungen Heizungswasser aus Mehrschichtverbundrohr inkl. Formstücke - ca. 1.364 m Rohrleitungen Klimakaltwasser aus Stahl inkl. Formstücke und Korrosionsschutz - ca. 700 Stk. Armaturen, Schmutzfänger und Rohreinbauten - ca. 2.074 m Wärmedämmung an Rohrleitungen - ca. 1.364 m Kältedämmung an Rohrleitungen - ca. 252 Stk. Übergabesysteme (Unterflurkonvektoren, Heizkörper, Türluftschleier, Umluftgeräte) - 16 Stk. Heizkreisverteiler Betonkerntemperierung

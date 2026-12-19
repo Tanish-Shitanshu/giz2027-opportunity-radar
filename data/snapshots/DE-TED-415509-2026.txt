@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 415509-2026
+Notice type: can-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Erweiterung und Sanierung GS Ichenhausen Zimmerer- und Holzbauarbeiten - Erweiterungsbau
+Notice title [ENG]: Germany – Woodwork – Erweiterung und Sanierung GS Ichenhausen Zimmerer- und Holzbauarbeiten - Erweiterungsbau
+Procedure title [DEU]: Erweiterung und Sanierung GS Ichenhausen Zimmerer- und Holzbauarbeiten - Erweiterungsbau
+Buyer [DEU]: Stadt Ichenhausen
+Winner [DEU]: Baur & Wagner GmbH & Co. KG
+CPV: 45422100
+Place of performance (NUTS): DE278
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 839ef64e-27d0-4e8b-b863-19a64da38e06
+Official language: DEU
+
+Procedure description [DEU]:
+An der Grundschule Ichenhausen wird eine Generalsanierung in mehreren Teilmaßnahmen durchgeführt. In einer ersten Teil-Baumaßnahme erfolgt die Erstellung eines eingeschossigen Erweiterungsbaus in Holzmassivbauweise auf betonierter Bodenplatte, in zwei weiteren Bauabschnitten wird das Bestandsgebäude saniert. Hier ist neben der Modernisierung der technischen Ausstattung der Umbau hinsichtlich moderner Lernformen maßgebend, sowie die Barrierefreiheit. Zu diesem Zweck wird ein Aufzug realisiert. Die Außenanlagen werden überarbeitet und an die neue Gebäudesituation angepasst. Die gesamte Maßnahme findet bei laufendem Schulbetrieb statt
+Lot title [DEU]: Erweiterung und Sanierung GS Ichenhausen Zimmerer- und Holzbauarbeiten - Erweiterungsbau
+
+Lot description [DEU]:
+Neubau Der Bauabschnitt1 wird als eingeschossiger Holzbau mit der Option einer späteren Aufstockung realisiert. Während die Außenwände in Holzrahmenbauweise auf einen, bauseits vorhandenen, StB-Sockel errichtet werden, gründen die Innenwände auf der Bodenplatte. Das massive BSP-Dach (Brettsperrholz) wird als Flachdach einschließlich aller erforderlichen Bauteilfügungen für eine spätere Aufstockung ausgeführt. Die Außenwände werden mit einer offenen Schalung ausgeführt. Im Bereich der Öffnungen wird die Schalung meist zur Hälfte der Öffnungsbreite über die Fensterflächen geführt. Durchführungen für Verschattungselemente sind zu berücksichtigen. • Baustelleneinrichtung inkl. 1 Kranstellung • Außenwand; Holzrahmenbau bestehend aus: - Holzrahmenbau - ca. 240 m2; 24 mm Schalung (Fassade) + UK 30 mm + Unterspannbahn + 100 mm Holzfaserdämmung + 240 mm Wärmedämmung + Holzwerkstoffplatte 18 mm + Dampfsperre + GK 2x 12,50 mm / Holzwerkstoffplatte (Weißtanne) ca. 21 mm - Unterzüge über Öffnungen; 240/320 mm (BSH) ca. 50 m • Attika; Holzrahmenbau bestehend aus: - Holzrahmenbau - ca. 85 m2; 24 mm Schalung (Fassade) + UK 30 mm + Unterspannbahn + 100 mm Holzfaserdämmung + 160 mm Wärmedämmung + Holzwerkstoffplatte 18 mm + Notabdichtung Die Innenwände werden größtenteils in Holzrahmenbauweise nichttragend ausgebildet, ausgenommen der Nasszellen erstellt. Die Lastabtragung wird über Holzstützen und HEM-Trägern ausgebildet. • Innenwand; Holzrahmenbau bestehend aus: - Holzrahmenbau - ca. 125 m2; 1 x 12,5 mm Gipskarton + 18mm Holzwerkstoffplatte+ 160 mm Dämmung (Ständerebene) + 18 mm Holzwerkstoffplatte + 63 mm Vorsatzschale, gedämmt + 18 mm 3-Schichtplatt/Gipskarton - Holzstützen 2x 240/240 mm+ 4x 260/260 mm • Geschossdecke; Brettsperrholz (BSP) bestehend aus: - 400 mm - ca. 424 m2 BSP + 200 mm – ca. 92 m2 BSP; - Inkl. Notabdichtung; ca. 550 m2 - Inkl. Stahlträger HEM 400; ca. 25 m

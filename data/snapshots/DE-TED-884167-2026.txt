@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884167-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Generalsanierung Kreiskrankenhaus Heppenheim - BOS-Anlage ELT-Komponente
+Notice title [ENG]: Germany – Construction work – Generalsanierung Kreiskrankenhaus Heppenheim - BOS-Anlage ELT-Komponente
+Procedure title [DEU]: Generalsanierung Kreiskrankenhaus Heppenheim - BOS-Anlage ELT-Komponente
+Buyer [DEU]: Kreiskrankenhaus Bergstraße GmbH eine Einrichtung des Universitätsklinikums Heidelberg
+CPV: 45000000, 45316200, 45314300
+Place of performance (NUTS): DE715
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-10+01:00
+Procedure identifier: e72f310a-7d99-43bf-87ab-f0289f2193a5
+Official language: DEU
+
+Procedure description [DEU]:
+Im Kreiskrankenhaus Bergstraße (abgekürzt KKB) in Heppenheim werden im Zuge der Maßnahme "Generalsanierung KKB" zahlreiche Maßnahmen durchgeführt. Der Pflegeflügel J wird entkernt und saniert, dort wird sich die neue Intensivpflege sowie eine Allgemeinpflege befinden. Bauteil G wird abgerissen, dort wird ein Ersatzneubau mit Zentraler Notaufnahme, Radiologie und Operationsabteilung verortet. Weitere Teilmaßnahmen sind: Fassadensanierung; Trinkwassersanierung, Ertüchtigung TGA-Zentralen, Teilumsetzung Basisbrandschutzkonzept und Errichtung eines neuen Haus-Übergabe-Punktes. Aufgrund vorhandener Schadstoffbelastung werden viele der Räumlichkeiten erst weitestgehend fachgerecht entkernt und rückgebaut.
+Lot title [DEU]: Generalsanierung Kreiskrankenhaus Heppenheim - BOS-Anlage ELT-Komponente
+
+Lot description [DEU]:
+Für dieses LV gilt die Einhaltung der Pflichtehefte des KKB (UKHD) für Elektroanlagen sowie der Allgemeinen Grundsätze und Standards für EDV. Dies gilt insbesondere für die Ausführung der Anlagen und Systeme der DV/TK-Infrastruktur, Patientenruf, Sprechanlagen, Uhren, TV. Die Pflichtenhefte sind bindend für die Vertragsparteien und sind als Anlage beigefügt. Gegenstand dieser Ausschreibung ist die Errichtung der BOS-Anlage im gesamten KKB einschließlich des Neubaus des Bauteils BT-G, in dem künftig die Zentrale Notaufnahme, die Radiologie sowie die Operationsabteilung untergebracht werden. Hierzu sind Kabel und Leitungen durch bestehende Gebäudestrukturen zu führen.

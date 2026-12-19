@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 491284-2026
+Notice type: cn-standard
+Publication date: 2026-07-16+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Instandsetzung / Modernisierung / Umbau (Sanierung) mit Gebäudeneubau des Objektes Gemeinschaftsschule "Erich Mäder", Erich-Mäder-Str. 41, 04600 Altenburg
+Notice title [ENG]: Germany – Building construction work – Instandsetzung / Modernisierung / Umbau (Sanierung) mit Gebäudeneubau des Objektes Gemeinschaftsschule "Erich Mäder", Erich-Mäder-Str. 41, 04600 Altenburg
+Procedure title [DEU]: Instandsetzung / Modernisierung / Umbau (Sanierung) mit Gebäudeneubau des Objektes Gemeinschaftsschule "Erich Mäder", Erich-Mäder-Str. 41, 04600 Altenburg
+Buyer [DEU]: Stadt Altenburg - Stadtverwaltung Altenburg
+CPV: 45210000
+Place of performance (NUTS): DEG0M
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-18+02:00
+Procedure identifier: c3ed4e67-4679-406a-86e2-65c00a507407
+Official language: DEU
+
+Procedure description [DEU]:
+Los 26-18 N - Beton- und Stahlbetonarbeiten
+Lot title [DEU]: Los 26-18 N - Beton- und Stahlbetonarbeiten
+
+Lot description [DEU]:
+Gründung und Stahlbetonarbeiten für den Neubau Kabinettgebäude ca. 1 St Komplettabbruch Garagen mit ca. 129 m3 umbauten Raum ca. 298 m3 Aushub Baugrube ca. 695 m3 Aushub Rohrgräben für Grund- und Verbindungsleitungen ca. 78 m KG-Leitung in unterschiedlichen Durchmessern incl. aller Form- und Passstücke ca. 45 m Heiztrasse incl. alle Formstücke und Hauseinführungen ca. 45 m TW-Leitung DN 50 incl. aller Formstücke und Hauseinführungen ca. 110 m Kabelschutzrohr mit Zugdraht und Formstücken ca. 200 m3 Beton für Stb-Fundamente und Bodenplatte incl. Schalung und Bewehrung ca. 86 m3 Beton für Stb-Wände, incl. Schalung und Bewehrung ca. 36 m3 Beton für Stb-Decken, Unterzüge und Ringbalken, incl. Schalung und Bewehrung ca. 43 m2 KS-Mauerwerk, d= 17,5 cm, als Sichtmauerwerk ca. 115 m2 Abdichtungsarbeiten mit bituminösem Abdichtungssystem

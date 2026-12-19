@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882971-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – MHH - I02 - Mod. Fenster/Türen Fassade - Gewerk: Dachabdichtungsarbeiten I04
+Notice title [ENG]: Germany – Roof insulation work – MHH - I02 - Mod. Fenster/Türen Fassade - Gewerk: Dachabdichtungsarbeiten I04
+Procedure title [DEU]: MHH - I02 - Mod. Fenster/Türen Fassade - Gewerk: Dachabdichtungsarbeiten I04
+Buyer [DEU]: Medizinische Hochschule Hannover
+CPV: 45261410
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-23+01:00
+Procedure identifier: f1ca1d7b-a50b-4ebe-89c3-643249fcbeb4
+Official language: DEU
+
+Procedure description [DEU]:
+MHH - I02 - Mod. Fenster/Türen Fassade - Gewerk: Dachabdichtungsarbeiten I04
+Lot title [DEU]: MHH - I02 - Mod. Fenster/Türen Fassade - Gewerk: Dachabdichtungsarbeiten I04
+
+Lot description [DEU]:
+Gegenstand der Beschaffung ist die energetische Dachsanierung des Gebäudes I04 der Medizinischen Hochschule Hannover (MHH). Der Leistungsumfang umfasst insbesondere folgende Arbeiten: - **Baustelleneinrichtung und Sicherung:** Einrichtung, Vorhaltung und Rückbau der Baustelle, Gerüstbauarbeiten sowie erforderliche Schutz- und Sicherungsmaßnahmen. - **Abbruch und Rückbau:** Rückbau der bestehenden Dachabdichtung, schadhafter Dämmstoffe, Dachaufbauten, Oberlichter und RWA-Anlagen einschließlich fachgerechter Entsorgung. - **Dachabdichtungsarbeiten:** Erneuerung der Wärmedämmung und Herstellung einer neuen Dachabdichtung einschließlich Anschlüssen, Durchdringungen und Attiken. - **Technische Dachaufbauten:** Montage neuer Oberlichter und RWA-Anlagen, Erneuerung bzw. Instandsetzung der Dachentwässerung, Montage einer neuen Blitzschutzanlage sowie Anpassung und Wiedereinbau vorhandener technischer Dachaufbauten. - **Sicherungssysteme und Dokumentation:** Herstellung der vorgesehenen Anschlagkonstruktionen sowie Durchführung der erforderlichen Prüfungen und Dokumentationsarbeiten. Die Ausführung erfolgt abschnittsweise bei laufendem Gebäudebetrieb. Die dauerhafte Dach- und Gebäudedichtheit sowie der Schutz der darunterliegenden Bereiche und vorhandenen technischen Anlagen sind sicherzustellen. Sämtliche Arbeiten müssen unter Einhaltung der geltenden technischen Regelwerke sowie der hygienischen, sicherheits- und betrieblichen Anforderungen der MHH ausgeführt werden.

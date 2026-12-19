@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00471159
+Notice type: Contract Award
+Notice date: 25-Sep-2026
+Country: India
+Project: P179749 - Uttarakhand Disaster Preparedness and Resilience Project
+Bid reference: 01/RFB/RFB-EPC/U-PREPARE/2026
+Bid description: Road Protection/treatment works of slope from Ch. 12.000Km-Ch. 12.200Km along Narendranagar-Ranipokhari Road (SH-77)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179749-Uttarakhand Disaster Preparedness and Resilience Project
+Loan/Credit/TF Info:IBRD-96540
+Bid/Contract Reference No:01/RFB/RFB-EPC/U-PREPARE/2026
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Road Protection/Treatment Work of Slope from Ch. 12.000 KM  Ch. 12.200 KM Narendranagar Ranipokhri Road (SH-77) in district Tehri Garhwal.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/09/07
+Duration of Contract
+18 Month(s)
+Awarded Bidder(s):
+EVERGREEN ENTERPRISES (1128249)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 83615092.00
+Signed Contract price
+INR 83615092.00
+[REDACTED]

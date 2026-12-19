@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00473970
+Notice type: Contract Award
+Notice date: 08-Oct-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN TNWRD SEDIMENTATION WORKS PKG.3
+Bid description: Conducting  Sedimentation Study in Pykara Reservoir (Third Capacity Survey) in Nilgiris District
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN TNWRD SEDIMENTATION WORKS PKG.3
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Conducting Sedimentation Study in Pykara Reservoir (Third Capacity Survey) in Nilgiris District
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/06/11
+Duration of Contract
+11 Month(s)
+Awarded Bidder(s):
+JSS BUILDERS & DEVELOPERS (1133967)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 1193035.00
+Evaluated Bid Price
+INR 1193035.00
+Signed Contract price
+INR 1193035.00
+[REDACTED]

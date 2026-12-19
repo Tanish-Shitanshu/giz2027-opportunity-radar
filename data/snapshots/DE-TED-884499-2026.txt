@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884499-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – H8VER VE17 Baustelleneinrichtung
+Notice title [ENG]: Germany – Siteworks – H8VER VE17 Baustelleneinrichtung
+Procedure title [DEU]: H8VER VE17 Baustelleneinrichtung
+Buyer [DEU]: Messe Berlin GmbH
+CPV: 45113000, 45000000
+Place of performance (NUTS): DE300
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 292abc02-b143-437d-bff4-fab45f215421
+Official language: DEU
+
+Procedure description [DEU]:
+Die Messe Berlin beabsichtigt, Bauleistungen für H8VER (Verbinder Halle 8) VE (Vergabeeinheit) 17 Baustelleneinrichtung durchführen zu lassen.
+Lot title [DEU]: H8VER VE17 Baustelleneinrichtung
+
+Lot description [DEU]:
+Die Messe Berlin GmbH (nachfolgend "Messe Berlin" oder "Auftraggeberin") schreibt diese Bauleistung betreffend den Verbinder zwischen den Hallen 8 und 9 aus. Gegenstand der Ausschreibung sind Leistungen der Baustelleneinrichtung und Baulogistik einschließlich Lieferung, Aufstellung, Vorhaltung, Unterhaltung und Rückbau der erforderlichen Baustelleninfrastruktur über einen Zeitraum von ca. 18 Monaten. Die Leistungen umfassen insbesondere die Bereitstellung und den Betrieb mehrerer, teilweise zweigeschossiger Containeranlagen mit Büro-, Mannschafts-, Sanitär- und Lagercontainern einschließlich Ausstattung, Medienanschlüssen, Reinigung und Verbrauchsmaterialien. Weiterhin sind die Herstellung, Vorhaltung und der Rückbau von Bauzäunen und Baustellentoren sowie erforderliche Anpassungen während der Bauzeit Bestandteil der Leistungen.

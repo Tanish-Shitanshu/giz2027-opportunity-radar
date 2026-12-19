@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 407711-2026
+Notice type: cn-standard
+Publication date: 2026-06-15+02:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – Erweiterung Waldstadt-GS (27), Los 14.5 - Heizung - Neubau, Potsdam
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – Erweiterung Waldstadt-GS (27), Los 14.5 - Heizung - Neubau, Potsdam
+Procedure title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.5 - Heizung - Neubau, Potsdam
+Buyer [DEU]: Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam
+CPV: 45331000
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-22+02:00
+Procedure identifier: 1531bdc9-ce37-4dcf-9273-111975f04636
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem Schulgelände der Waldstadt-Grundschule soll ein bis zu 5-geschossiger Erweiterungsneubau (Bauteil A, B, C) mit gesamt ca. 7.960 m² BGF / ca. 38.100 m³ BRI in Stahlbeton-Skelettbauweise, mit einer 2-Feld-Sporthalle im Untergeschoss und 2 Obergeschossen mit Unterrichtsräumen errichtet werden. Der Neubau erfolgt mit ebenengleichem Anschluss an ein, in Schulnutzung befindlichem, Bestandsgebäude.
+Lot title [DEU]: Erweiterung Waldstadt-GS (27), Los 14.5 - Heizung - Neubau, Potsdam
+
+Lot description [DEU]:
+Errichtung der gesamten Heizungsanlage für den Neubau mit Anbindung an den Fernwärmeanschluss im Bestand. - Verteiler, Rohrnetz, Heizkörper, Fußbodenheizung, Anschlüsse der Heizregister für RLT-Anlage

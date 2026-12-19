@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 461581-2026
+Notice type: can-standard
+Publication date: 2026-07-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Anbau MRT/CT Klinikum Mutterhaus der Borromäerinnen gGmbH
+Notice title [ENG]: Germany – Construction work – Anbau MRT/CT Klinikum Mutterhaus der Borromäerinnen gGmbH
+Procedure title [DEU]: Anbau MRT/CT Klinikum Mutterhaus der Borromäerinnen gGmbH
+Buyer [DEU]: Klinikum Mutterhaus der Borromäerinnen gGmbH
+Winner [DEU]: MR-Herlach Bauunternehmen GmbH
+CPV: 45000000, 45262300
+Place of performance (NUTS): DEB21
+Procedure type: open
+Contract nature: works
+Total value: 657435 EUR
+Result value: 657435 EUR
+Procedure identifier: 081569cd-d081-44c5-abd5-53bba5c3771d
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau, Gründung, Erd-/Entwässerung sowie Rückbauarbeiten für den Anbau MRT/CT zwischen Gebäude N und B des Klinikums Mutterhaus der Borromäerinnen in Trier.
+Lot title [DEU]: Anbau MRT/CT Klinikum Mutterhaus der Borromäerinnen gGmbH
+
+Lot description [DEU]:
+ca. 800 to. Bodenmaterial abfahren; ca. 240 m Umverlegen von Grundleitungen div. Querschnitte; ca. 40 Stk. Gussrammpfähle; diverse Betonarbeiten: 120 m² Bodenplatte 60 cm, 280 m² Ortbetondecken, 460 m² Betonwände als Ortbeton und Fertigteile; kleinteilige Mauerarbeiten: 215 m² verschiedener Formate; Rückbauarbeiten zur Rohbauanbindung: ca. 50 m² Einschneiden und Abtransport von Betonbauteilen, diverse Kernbohrungen, Staubwände, Rückbau 41 m² Flachdach und 82 m² WDVS;

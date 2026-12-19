@@ -1,0 +1,16 @@
+Source: World Bank procurement notices
+Notice: OP00482962
+Notice type: Invitation for Bids
+Notice date: 20-Nov-2026
+Country: India
+Project: P513815 - Resilient Action for Development and Disaster Recovery Himachal Pradesh
+Bid reference: IN-DOE (HP)-569491-CW-RFB
+Bid description: Removal of debris constituting of boulders, stones, muck, sand etc. from the original course of Ganvi khad upstream of bailey bridge RD 0.00 to150.00m  intake for restoration of approach road to intake  which was damaged/deposited due to heavy flood in Ga
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+Submission deadline: 2026-11-21T00:00:00Z
+Contact organization: Department of Energy
+
+Notice text:
+Not For Publishing
+Removal of Debris RD 0 to 100 mtr Ganvi 2

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 9406-2026
+Notice type: can-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 118 KliPrien_RoMed Klinik Prien am Chiemsee – Erneuerung Funktionsbau_3111-01 Baumeister I
+Notice title [ENG]: Germany – Structural shell work – 118 KliPrien_RoMed Klinik Prien am Chiemsee – Erneuerung Funktionsbau_3111-01 Baumeister I
+Procedure title [DEU]: 118 KliPrien_RoMed Klinik Prien am Chiemsee – Erneuerung Funktionsbau_3111-01 Baumeister I
+Buyer [DEU]: Kliniken der Stadt und des Lkr. Rosenheim GmbH
+Winner [DEU]: Hans Holzner Baugesellschaft m.b.H
+CPV: 45223220
+Place of performance (NUTS): DE21K
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: d2a7bed1-7e2c-4877-aa43-9357e04fa6a3
+Official language: DEU
+
+Procedure description [DEU]:
+Klinik Prien am Chiemsee – Erneuerung Funktionsbau
+Lot title [DEU]: 118 KliPrien_RoMed Klinik Prien am Chiemsee – Erneuerung Funktionsbau_3111-01 Baumeister I
+
+Lot description [DEU]:
+Insgesamt werden an drei Bereichen Neubau und Umbaumaßnahmen durchgeführt. Diese drei Bereiche werden in folgende Bauteile untergliedert: Neubau BTA - Neuer Funktionsbau mit Operationssälen, Büros, Werkstätten, Lager und Logistik sowie neue Haustechnik und Notstromaggregat. Geschossübergreifender Anbau an den Bestand im Bereich des neuen Aufzugs. BTB - Verbindungsgang, während des Neubaus BTA wird entsprechend des Baufortschritts der Verbindungsgang im Norden des Seebettenhauses für die Stahlbauarbeiten vorbereitet, im Inneren müssen Trockenbauwände gestellt werden und Stahlbeton Decken an den Bestand hergestellt werden . GHZ - Gesundheitszentrum mit Röntgenanbau, Entkernung von Büroräumen aus Trockenbaukonstruktionen sowie ein Anbau als Neubau für die zukünftige Röntgenabteilung im Erdgeschoss mit Mehreren Anschlüssen an den Bestand." 18000 m³ Bruttorauminhalt BTA, 5 Etagen mit insgesamt ca. 5000m² Grundfläche 1400 m³ Bruttorauminhalt GHZ bei ca. 400m² Grundfläche 8750 m³ Bruttorauminhalt Bestand 400 t Betonstahl insgesamt

@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 749941-2026
+Notice type: pin-only
+Publication date: 2026-10-29+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Vorinformation Gemeinschaftsschule Dietenbach, Holzbauerstellung
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Vorinformation Gemeinschaftsschule Dietenbach, Holzbauerstellung
+Procedure title [DEU]: Vorinformation Gemeinschaftsschule Dietenbach, Holzbauerstellung
+Buyer [DEU]: Stadt Freiburg i. Br. - Vergabemanagement
+CPV: 45214000
+Place of performance (NUTS): DE131
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Erstellung Gebäudehülle in Holzbauweise für ein Schulgebäude, eine Mensa und eine Sporthalle.

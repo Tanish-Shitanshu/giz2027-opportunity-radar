@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 483256-2026
+Notice type: cn-standard
+Publication date: 2026-07-13+02:00
+Notice title [DEU]: Deutschland – Bodenverlege- und Bodenbelagsarbeiten – Fliesenarbeiten H7
+Notice title [ENG]: Germany – Floor laying and covering work – Fliesenarbeiten H7
+Procedure title [DEU]: Fliesenarbeiten H7
+Buyer [DEU]: Handwerkskammer Dortmund
+CPV: 45432100, 45431000, 45431100
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-17+02:00
+Procedure identifier: ac047dcc-284b-40a7-9a35-b8e1a4d5c312
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung erfasst die notwendigen Arbeiten für die Fliesenarbeiten.
+Lot title [DEU]: Fliesenarbeiten H7
+
+Lot description [DEU]:
+Fliesenarbeiten: ca. 92 m2 Wandfliesen ca. 86 m2 Bodenfliesen, verschiedene Formate ca. 43 m2 Abdichtung Flüssigkunststoff, Wand und Boden ca. 45 lfm Fensterbänke, Quarzkompositstein

@@ -1,0 +1,31 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 564584-2026
+Notice type: cn-standard
+Publication date: 2026-08-14+02:00
+Notice title [DEU]: Deutschland – Bau von Mehrfamilienhäusern – 301 Abbrucharbeiten, 302 Gerüstarbeiten, 303 erw. Rohbauarbeiten
+Notice title [ENG]: Germany – Multi-dwelling buildings construction work – 301 Abbrucharbeiten, 302 Gerüstarbeiten, 303 erw. Rohbauarbeiten
+Procedure title [DEU]: 301 Abbrucharbeiten, 302 Gerüstarbeiten, 303 erw. Rohbauarbeiten
+Buyer [DEU]: Grundstücks-Gesellschaft TRAVE mbH
+CPV: 45211340
+Place of performance (NUTS): DEF03
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-14+02:00
+Tender deadline: 2026-08-13+02:00
+Procedure identifier: b1000000-c0de-4000-a000-00d462093266
+Official language: DEU
+
+Procedure description [DEU]:
+Modernisierung von 2 Mehrfamilienhäusern mit insgesamt 120 Wohneinheiten
+Lot title [DEU]: Abbrucharbeiten
+Lot title [DEU]: Gerüstbauarbeiten
+Lot title [DEU]: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+BE + Herrichten Baufeld: - 2 St Baustellenüberfahrt, ca. 2x10m; 2 St Baustellenüberfahrt, ca. 2x5m - Einbau, Vorhaltung + Rückbau von ca. 4.800m² Baustraße - ca. 10 St Bäume fällen, Durchmesser ca. 20-80cm - 680m² Plattenbelag abbrechen + entsorgen Abbruch- u. Entkernungsarbeiten: - Abbruch von 64 St Balkonanlagen inkl. Trennschnitte - Abbruch von 64 St Balkonbrüstungen - Abbruch u. Entsorgung von ca. 3.400m² KS- und Porenbeton-Mauerwerk - Abbruch u. Entsorgung von ca. 16.500m² Wandputz + ca. 800m² Deckenputz - entfernen u. entsorgen von ca. 3.700m² Tabeten - Ausbau u. Entsorgung von ca. 1.100 Fenster- u. Türelementen - Abbruch u. Entsorgung von ca. 800m Schornsteine - Abbruch u. Entsorgung von ca. 1.900m Installationsschächte - Abbruch u. Entsorgung von ca. 140m³ Heizhaus Schadstoffsanierung: - Abbruch u. Entsorgung von ca. 6.650m² Bodenbelägen + Fliesen inkl. schleifen u. Restfaserbindung - Ausbau u. Entsorgung von ca. 6.650m² Estrich mit KMF-Trittschalldämmung - Abbruch u. Entsorgung von ca. 1.500m Asbestrohrleitung + Asbestschächte - Abbruch u. Entsorgung von ca. 3.000m Ver- und Entsorgungsleitungen (SW, Heizung)
+
+Lot description [DEU]:
+Gerüstarbeiten: - planen, liefern, aufstellen, vorhalten, unterhalten und abbauen eines freistehenden Fassadengerüstes ohne Verankerung am Gebäude, Fassade besteht aus vorgefertigten, gedämmten Holzkonstruktionen mit Putz, - Ausführung und Abstützung des Gerüstes erfolgt nach Wahl des Bieters - ca. 3.200m Seitenschutz - ca. 3.200m Konsolen
+
+Lot description [DEU]:
+Baustelleneinrichtung: - liefern, aufstellen, vorhalten u. abbauen von ca. 400m Bauzaun inkl. dazugehöriger Tore; - liefern, aufstellen, anschließen, vorhalten u. wieder abbauen eines Sanitärcontainers, 1 St Erste-Hilfe-Container, 1 St Bauleitungs-/Baubesprechungscontainer Erdarbeiten: - ca. 800m³ Baugrubenaushub inkl. Entsorgung u. Wiederverfüllung für Herstellung Einzelfundamente u. Kellerabdichtung - ca. 460m vorhandene Drainage abbrechen - ca. 460m neue Drainage liefern u. einbauen Abdichtung: - ca. 1.150m² Kelleraußenwand-Abdichtung als mineralische Dichtschlämme - ca. 510m² Perimeterdämmung + Sockelputz Betonarbeiten: - Einzel- u. Streifenfundamente herstellen: Schalung ca. 200m², Ortbeton ca. 30m³, 2to Bewehrungsstahl Mauerarbeiten: - Herstellen und vergrößern von ca. 250 St Fenster- und Türöffnungen - schließen von ca. 100 St ehem. Tür- und Fensteröffnungen - liefern u. einbauen von ca. 150 St Kunststoff-Kellerfenstern Betoninstandsetzungsmaßnahmen u. Risssanierungen

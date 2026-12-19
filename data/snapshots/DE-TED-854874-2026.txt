@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 854874-2026
+Notice type: pin-only
+Publication date: 2026-12-09+01:00
+Notice title [DEU]: Deutschland – Gerüstarbeiten – Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus, Möwenstr. 40, 26388 Wilhelmshaven
+Notice title [ENG]: Germany – Scaffolding work – Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus, Möwenstr. 40, 26388 Wilhelmshaven
+Procedure title [DEU]: Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus, Möwenstr. 40, 26388 Wilhelmshaven
+Buyer [DEU]: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle
+CPV: 45262100
+Place of performance (NUTS): DE945
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Gerüstbauarbeiten nach ATV DIN 18451 VOB Teil C

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 823008-2026
+Notice type: cn-standard
+Publication date: 2026-11-26+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten - Neubau Kreissporthalle Lörrach
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten - Neubau Kreissporthalle Lörrach
+Procedure title [DEU]: Rohbauarbeiten - Neubau Kreissporthalle Lörrach
+Buyer [DEU]: Landratsamt Lörrach - Vergabestelle -
+CPV: 45223220
+Place of performance (NUTS): DE139
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: 207a334c-eeae-45b0-963c-a04960b623c1
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten - Neubau Kreissporthalle Lörrach
+Lot title [DEU]: Rohbauarbeiten - Neubau Kreissporthalle Lörrach
+
+Lot description [DEU]:
+Der Landkreis Lörrach baut eine neue Kreissporthalle in Lörrach: Fundamentaushub ca. 75 m³, Stahlbetonbodenplatten ca. 375 m³, Stahlbetonwände ca. 480 m³, Stahlbetondecken ca. 235 m³, 3 St. Treppenanlagen in Stahlbeton, Betonstahl ca. 190 t, Verbunddecke ca. 1050 m², Stahlkonstruktion für Verbundträger- und stützen ca. 120 t (23m Spannweite), diverse Entwässerungskanalarbeiten/Gräben (ca. 250 lfm) einschließlich Regenwasserversickerung über Rigolenelemente (ca. 185 St.), diverse Grabarbeiten/Leerrohre für Elektro (ca. 200 lfm).

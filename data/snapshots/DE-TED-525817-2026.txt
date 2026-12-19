@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 525817-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken, Tunnel, Schächte und Unterführungen – U6 Paradestraße - Neue Zugänge, bA und Tunnelsanierung außen
+Notice title [ENG]: Germany – Construction work for bridges and tunnels, shafts and subways – U6 Paradestraße - Neue Zugänge, bA und Tunnelsanierung außen
+Procedure title [DEU]: U6 Paradestraße - Neue Zugänge, bA und Tunnelsanierung außen
+Buyer [DEU]: Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft
+CPV: 45221000
+Place of performance (NUTS): DE300
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 41d4eb00-f5af-47ff-9601-5c072d2acc8e
+Official language: DEU
+
+Procedure description [DEU]:
+Neue Zugänge, GI und bA und Tunnelsanierung außen
+Lot title [DEU]: U6 Paradestraße - Neue Zugänge, bA und Tunnelsanierung außen
+
+Lot description [DEU]:
+Leistungsgruppe Einheit Orientierungsmenge Erdaushub m³ ca. 3.180 Neuer Verfüllboden inkl. Frostschutz m³ ca. 3.095 Entsorgung t ca. 2.720 Ortbeton m³ ca. 120 Bewehrungsstahl t ca. 54 Profilstahl t ca. 11 Schalungsarbeiten m² ca. 1.850 Betoninstandsetzung m² ca. 1.510 Betonabbruch m³ ca. 46 Mauerwerksabbruch m³ ca. 23 Abbruchschalungen m² ca. 1330 Schutzbeton erneuern m² ca. 3.100 Bauwerksabdichtung erneuern m² ca. 3.100 Bahnsteigbelag Estrich + Feinsteinzeug m² ca. 960 Innenputz m² ca. 1.380 Malerarbeiten m² ca. 4.650 Neues Mauerwerk m² ca. 570 Gehweg-/Pflasterflächen m² ca. 1.130 Asphaltflächen m² ca. 1.410 Geländer und Handläufe lfd. m ca. 175 Treppenstufenbeläge lfd. m ca. 305 Kernbohrungen St. ca. 170 Stahlblech-/Brandschutztüren St. 34

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 403250-2026
+Notice type: cn-standard
+Publication date: 2026-06-12+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Bf. Berlin Alexanderplatz, Bauhauptleistung 1, brandschutztechn. Ertüchtigung
+Notice title [ENG]: Germany – Building construction work – Bf. Berlin Alexanderplatz, Bauhauptleistung 1, brandschutztechn. Ertüchtigung
+Procedure title [DEU]: Bf. Berlin Alexanderplatz, Bauhauptleistung 1, brandschutztechn. Ertüchtigung
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)
+CPV: 45210000, 42512300
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-06+02:00
+Procedure identifier: c571f6d1-af25-4440-8236-d9a8a918f151
+Official language: DEU
+
+Procedure description [DEU]:
+Brandschutztechnische Ertüchtigung und Bestandserhalt Empfangsgebäude des Bf. Alexanderplatz. Die Vergabe beinhaltet Maßnahmen im Erd- und Untergeschoss des Bahnhofs und auf der Bahnsteigebene, darunter Rohbaumaßnahmen, Spezialtiefbau im Untergeschoss (HDI-Verfahren und Tieferlegung der Bodenplatte), umfassender Neubau von technischen Anlagen der Kostengruppen 410, 420, 430, 470, Errichtung der Räume für eine Netzersatzanlage sowie einer Trafostation der DB Energie. Des Weiteren werden die Fassaden inner- und außerhalb des Empfangsgebäudes erneuert und ein Ringerder sowie Regenwasser-Entwässerungsleitungen eingebracht und an das Entwässerungsnetz angeschlossen. Die Maßnahme wird im laufenden Bahnbetrieb durchgeführt. AG-seitig werden vor Leistungsbeginn des AN die Mietbereiche freigezogen, die bestehenden technischen Anlagen demontiert sowie nichttragende Bauteile abgebrochen und entsorgt. Darüber hinaus werden Einbringöffnungen in der Decke über U1 hergestellt und ein Personenschutztunnel errichtet, welcher dauerhaft den sicheren Zugang für die Reisenden zu den Bahnsteigen gewährleistet. Der Personenschutztunnel wird dem AN als Arbeitsebene für die Ausführung seiner Leistungen beigestellt.
+Lot title [DEU]: Bf. Berlin Alexanderplatz, Bauhauptleistung 1, brandschutztechn. Ertüchtigung
+
+Lot description [DEU]:
+Brandschutztechnische Ertüchtigung und Bestandserhalt Empfangsgebäude des Bf. Alexanderplatz. Die Vergabe beinhaltet Maßnahmen im Erd- und Untergeschoss des Bahnhofs und auf der Bahnsteigebene, darunter Rohbaumaßnahmen, Spezialtiefbau im Untergeschoss (HDI-Verfahren und Tieferlegung der Bodenplatte), umfassender Neubau von technischen Anlagen der Kostengruppen 410, 420, 430, 470, Errichtung der Räume für eine Netzersatzanlage sowie einer Trafostation der DB Energie. Des Weiteren werden die Fassaden inner- und außerhalb des Empfangsgebäudes erneuert und ein Ringerder sowie Regenwasser-Entwässerungsleitungen eingebracht und an das Entwässerungsnetz angeschlossen. Die Maßnahme wird im laufenden Bahnbetrieb durchgeführt. AG-seitig werden vor Leistungsbeginn des AN die Mietbereiche freigezogen, die bestehenden technischen Anlagen demontiert sowie nichttragende Bauteile abgebrochen und entsorgt. Darüber hinaus werden Einbringöffnungen in der Decke über U1 hergestellt und ein Personenschutztunnel errichtet, welcher dauerhaft den sicheren Zugang für die Reisenden zu den Bahnsteigen gewährleistet. Der Personenschutztunnel wird dem AN als Arbeitsebene für die Ausführung seiner Leistungen beigestellt.

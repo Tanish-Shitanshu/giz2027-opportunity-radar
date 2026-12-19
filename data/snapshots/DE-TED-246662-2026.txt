@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 246662-2026
+Notice type: can-standard
+Publication date: 2026-04-10+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – B25 Strassenbauarbeiten
+Notice title [ENG]: Germany – Road construction works – B25 Strassenbauarbeiten
+Procedure title [DEU]: B25 Strassenbauarbeiten
+Buyer [DEU]: Staatliches Bauamt Ansbach
+Winner [DEU]: Thannhauser Straßen- und Tiefbau GmbH
+CPV: 45233120
+Place of performance (NUTS): DE256
+Procedure type: open
+Contract nature: works
+Total value: 2317191.11 EUR
+Result value: 2317191.11 EUR
+Procedure identifier: 10e5f653-2bb4-4a35-b5ff-8cf12076ca4c
+Official language: DEU
+
+Procedure description [DEU]:
+400 lfm Entwässerungsrohrleitung Kunststoff herstellen 420 lfm Entwässerungsrohrleitung Stahlbeton herstellen 570 lfm Huckepackleitung herstellen 40 m Rohrleitungsquerung Bahn DN800 herstellen 660 lfm Amphibienleiteinrichtung Beton herstellen 400 lfm Schutzplanken herstellen 16.000 m2 Bodenverbesserung herstellen 7.500 m3 FSS und STS herstellen 1.950 m2 Betonfahrbahn im KVP herstellen 7.800 m2 Asphaltdeckschicht lärmtechnisch optimiert
+Lot title [DEU]: B25 Strassenbauarbeiten
+
+Lot description [DEU]:
+400 lfm Entwässerungsrohrleitung Kunststoff herstellen 420 lfm Entwässerungsrohrleitung Stahlbeton herstellen 570 lfm Huckepackleitung herstellen 40 m Rohrleitungsquerung Bahn DN800 herstellen 660 lfm Amphibienleiteinrichtung Beton herstellen 400 lfm Schutzplanken herstellen 16.000 m2 Bodenverbesserung herstellen 7.500 m3 FSS und STS herstellen 1.950 m2 Betonfahrbahn im KVP herstellen 7.800 m2 Asphaltdeckschicht lärmtechnisch optimiert

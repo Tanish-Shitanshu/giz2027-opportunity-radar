@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 126513-2026
+Notice type: cn-standard
+Publication date: 2026-02-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bautechnik HKW Mühlhausen
+Notice title [ENG]: Germany – Construction work – Bautechnik HKW Mühlhausen
+Procedure title [DEU]: Bautechnik HKW Mühlhausen
+Buyer [DEU]: Vergabestelle Landeshauptstadt Stuttgart
+CPV: 45000000
+Place of performance (NUTS): DE111
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-29+02:00
+Procedure identifier: 9cf88471-fb5e-4906-8d46-8c2645fecbde
+Official language: DEU
+
+Procedure description [DEU]:
+Leistungen der Bautechnik und der technischen Gebäudeausrüstung: - Stahlbeton: ca. 1.700 m3 - Schalung: ca. 3.300 m2 - Bewehrung: ca. 335 t - Mauerwerk: ca. 210 m3 - Stahlbau- und Schlosserarbeiten: ca. 100 t - Dacheindeckung und -abdichtung: ca. 820 m2 - Betoninstandsetzung: ca. 500 m2 - Fassadenarbeiten: ca. 1.400 m2 (Kassettenwand, Vorhangfassade, WDV-S) - Dach- und Fassadeneinbauten: ca. 150 m2 (RWA, Dachentlüfter, Fenster, etc.) - Ausbauarbeiten: ca. 16.400 m2 (Estrich, Bodenbeläge, Trockenbau, etc.) - Brandschutzschottungen: ca.100 Stück - SW-/RW-Installation: ca. 285 m - TW-Installation: ca. 110 m - Heizungsinstallation: ca. 450 m (einschl. Verteilung und Regelung, Heizkörper, etc.) - Lüftungstechnik: u.a Dachzentrale für 4.000 m3/h-Fort- und Zuluft - Kühlung: u.a. Dach-Rückkühler etc.
+Lot title [DEU]: Bautechnik HKW Mühlhausen
+
+Lot description [DEU]:
+Leistungen der Bautechnik und der technischen Gebäudeausrüstung: - Stahlbeton: ca. 1.700 m3 - Schalung: ca. 3.300 m2 - Bewehrung: ca. 335 t - Mauerwerk: ca. 210 m3 - Stahlbau- und Schlosserarbeiten: ca. 100 t - Dacheindeckung und -abdichtung: ca. 820 m2 - Betoninstandsetzung: ca. 500 m2 - Fassadenarbeiten: ca. 1.400 m2 (Kassettenwand, Vorhangfassade, WDV-S) - Dach- und Fassadeneinbauten: ca. 150 m2 (RWA, Dachentlüfter, Fenster, etc.) - Ausbauarbeiten: ca. 16.400 m2 (Estrich, Bodenbeläge, Trockenbau, etc.) - Brandschutzschottungen: ca.100 Stück - SW-/RW-Installation: ca. 285 m - TW-Installation: ca. 110 m - Heizungsinstallation: ca. 450 m (einschl. Verteilung und Regelung, Heizkörper, etc.) - Lüftungstechnik: u.a Dachzentrale für 4.000 m3/h-Fort- und Zuluft - Kühlung: u.a. Dach-Rückkühler etc.

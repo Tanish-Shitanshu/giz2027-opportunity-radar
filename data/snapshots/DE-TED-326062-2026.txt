@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 326062-2026
+Notice type: cn-standard
+Publication date: 2026-05-12+02:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Neubau Wohngebäude mit Kinderhaus; Gewerk: Elektroinstallation
+Notice title [ENG]: Germany – Electrical fitting work – Neubau Wohngebäude mit Kinderhaus; Gewerk: Elektroinstallation
+Procedure title [DEU]: Neubau Wohngebäude mit Kinderhaus; Gewerk: Elektroinstallation
+Buyer [DEU]: Wohnbau Pfullingen
+CPV: 45311200
+Place of performance (NUTS): DE141
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-18+02:00
+Procedure identifier: 25954915-5a59-4411-84a9-cc1bc82a6cab
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Wohngebäude mit Kinderhaus; Gewerk: Elektroinstallation
+Lot title [DEU]: Neubau Wohngebäude mit Kinderhaus; Gewerk: Elektroinstallation
+
+Lot description [DEU]:
+Der Neubau in der Großen Heerstraße in Pfullingen umfasst 40 Wohnungen sowie eine dreigruppige Kindertageseinrichtung. Auf einem massiven Erdge- schoss in Stahlbeton entstehen vier unterschiedlich hohe Wohngebäude in Massiv-Holzbauweise. Die Architektur setzt auf einfache, effiziente Grundrisse, übereinanderliegende Modulbäder und eine klare konstruktive Struktur. Die hinterlüfteten Holzfassaden erhalten eine Lasur, welche zur innenhofzuge- wandten Seite eine stärkere Farbgebung erhält. Ein aufgeständerter Lauben- gang erschließt alle Wohnungen und bietet durch Öffnungen und Begrünung Erschließungsfläche und Aufenthaltsfläche zugleich. Die Kindertageseinrich- tung im Erdgeschoss verfügt über einen geschützten Außenbereich zum 3/8 Kanal. Das Projekt verbindet funktionale, nachhaltige Holzbauweise mit einer klaren architektonischen Haltung und einem starken Fokus auf gemeinschaftli- che Räume und natürliche Materialien. Für das Gewerk Elektroinstallation fällt die Installation der Wohnungen als auch die in der Kindertagesstätte im EG. Die Installation der Wohnungen erfolgt in Holzständerwänden oder Installationsebenen vor Massivholzwänden. Die Bäder werden als Modulbäder eingebracht und sind nur mit einer Dose als Übergabe an das Stromnetz anzuschließen. Die Leitungsführung erfolgt in Leerrohren auf der Massivholzdecke. Auf dem Dach ist eine PV Anlage und eine SAT-Anlage zu installieren. Die Versorgungsschächte der Wohnungen sind im Bereich der Unterverteiler, über diese werden die Zuleitungen für Strom, Sat, Telefon und Sprechanlage verlegt. In den Wohnungen werden nur Kabelauslässe für Beleuchtung vorgesehen, die Leuchten müssen vom Mieter montiert werden. Die Kindertagesstätte wird über Kabelrinnen in den Abhangdecken versorgt. Die Schalter und Steckdosen in den Sichtbetonwänden werden über eingelegte Rohre versorgt. Für die Kindertagesstätte ist ein KNX System vorgesehen. Die Beleuchtung wird über Dali angesteuert. Es gibt beim Projekt einen Technikraum für Elektro, in dem die Zählerschränke der Wohnungen als auch der der Kindertagesstätte sitzen. Der UV wird im Abstellraum EG sein. Die Außenbeleuchtung vom gesamten Projekt wird über Leerrohre zum Technikraum verzogen und dort in einem extra Verteiler angesteuert.

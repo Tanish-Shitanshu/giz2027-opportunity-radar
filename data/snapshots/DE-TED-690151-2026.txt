@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 690151-2026
+Notice type: pin-only
+Publication date: 2026-10-07+02:00
+Notice title [DEU]: Deutschland – Installation von Rolltreppen – Rahmenvertrag Fahrtreppen
+Notice title [ENG]: Germany – Escalator installation work – Rahmenvertrag Fahrtreppen
+Procedure title [DEU]: Rahmenvertrag Fahrtreppen
+Buyer [DEU]: DB InfraGO AG
+CPV: 45313200, 42416400
+Place of performance (NUTS): DE300
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Fahrtreppen, deren Herstellung, Lieferung, Montage und Inbetriebnahme inklusive Baubegleitarbeiten sowie ggf. Rückbau von Altanlagen (Laufzeit 5 Jahre mit der Option auf Kündigung durch den Auftraggeber nach zwei, drei oder vier Jahren) aufgeteilt in zwei Regionallosen Los 1 Nord und Los 2 Süd. Zum Los 1 Nord gehören die Regionalbereiche Nord, West und Ost. Zum Los 2 Süd gehören die Regionalbereiche Mitte, Südwest, Süd und Südost. Die Rahmenvertragspreise fix. Insbesondere sind folgende Anforderungen zu berücksichtigen: • Beeinträchtigungen durch Einsatz von Streugut, Sand, Salzen und Reinigungswasser • Erhöhte Korrosionsbeanspruchungen • Starke Verschmutzung durch Bremsstaub (Eisenbahnverkehr) • Eindringen von Körperflüssigkeiten (z.B. Urin vor allem in einer Umkehrstation) • Starke Sonneneinstrahlung (z.B. UV-Licht) • Extreme Witterungsverhältnisse (Sturm, Hagel, Blitzeinschlag etc.) • Hohes Verkehrsaufkommen • Hohe Einschaltdauer • Vandalismusresistenz

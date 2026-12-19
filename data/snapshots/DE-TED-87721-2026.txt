@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 87721-2026
+Notice type: cn-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Gipskartonarbeiten – Trockenbau Decken
+Notice title [ENG]: Germany – Plasterboard works – Trockenbau Decken
+Procedure title [DEU]: Trockenbau Decken
+Buyer [DEU]: Stadt Kassel Immobilien GmbH & Co. KG
+CPV: 45324000, 45421146
+Place of performance (NUTS): DE731
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-13+01:00
+Procedure identifier: 98329f0f-d62f-4144-8e19-dafa7a08cbcf
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um ein neu zu errichtendes Schulgebäude, das als bauliche Anlage besonderer Art oder Nutzung (Sonderbau) einzuordnen ist. Das Gebäude ist baurechtlich in die Gebäudeklasse 5 einzustufen. Das Gebäude ist als hybride Holzkonstruktion geplant, nur die Bauteile, die der horizontalen Aussteifung dienen, sind in Stahlbeton geplant. Das Holztragwerk ist als Skelettbau und die Geschossdecken sind als Holzrippenkonstruktion geplant und bestehen aus Hauptunterzügen, die in Ost-West-Richtung verlaufen sowie aus einer Brettsperrholzdecke. Angrenzend an das Baugrundstück besteht bereits eine Schule, bestehend aus Hauptgebäude, Pavillons, Mensa / Ottoneum und Sporthalle. Das in die Jahre gekommene Ensemble wird aufgegeben und durch den Neubau auf dem östlich an die Schule angrenzenden Baugrundstück ersetzt. Die bestehende Sporthalle, die Mensa und das sogenannte Ottoneum (Musikpavillon) werden saniert und in das Gesamtkonzept integriert.
+Lot title [DEU]: Trockenbau Decken
+
+Lot description [DEU]:
+Trockenbau-Decken mit unterschiedlichen Anforderungen: Abhangdecke Gipskarton - 315 m², Abhangdecke Holzwolle, glatt - 7.613 m², Deckenbekleidung Holzwolle, glatt - 325 m², Abhangdecke Holzwolle, profiliert - 1.565 m², Abhangdecke Metall - 315 m² Der AG behält sich vor, die Kostengruppen 200 und 400 teilweise oder ganz an einen städtischen Versorger als Auftraggeber zu übertragen.

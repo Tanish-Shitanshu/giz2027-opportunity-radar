@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 719689-2026
+Notice type: cn-standard
+Publication date: 2026-10-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Umbau Werkstatt, Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Umbau Werkstatt, Rohbauarbeiten
+Procedure title [DEU]: Umbau Werkstatt, Rohbauarbeiten
+Buyer [DEU]: Hallesche Verkehrs-AG
+CPV: 45223220
+Place of performance (NUTS): DEE02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-17+01:00
+Procedure identifier: 65e99c77-3d8b-4fd5-9c28-a0828f9d4124
+Official language: DEU
+
+Procedure description [DEU]:
+Umbau Werkstatt, Rohbauarbeiten
+Lot title [DEU]: Umbau Werkstatt, Rohbauarbeiten
+
+Lot description [DEU]:
+Innerhalb des Straßenbahnbetriebsgebäudes Freiimfelder Straße 74 06112 Halle (Saale) ist im Hallenabschnitt Gleise 8-10 der Einbau von Arbeitsgruben und von Dacharbeitsständen geplant. Grobmengen: Ca. 1.100 m² Abbruch Betonpflaster, Dicke bis 14 cm Ca. 315 m Demontage Gleisanlage aus Rillenschienen Ca. 2.500 m³ Baugrubenaushub ohne Entsorgung Ca. 120 m² temporärer Baugrubenverbau als Berliner Verbau Ca. 300 m³ Tragschicht unter Bodenplatte Ca. 80 Stk. Stahrolzylinder Dm. 300 mm, L bis 2,60m, lotrecht in den Baugrund einbringen Ca. 900 m² Bodenplatte Stahlbeton 30-40 cm Ca. 30 m³ Köcherfundamente Stahlbeton Ca. 620 m² Schalung und Stahlbeton für Grubenwände Ca. 270 m Abwasserleitungen DN 100 und DN 160 Ca. 400 m² Verfüllen Arbeitsräume Ca. 1.000 m² Bodenplatte Stahlbeton 25 cm

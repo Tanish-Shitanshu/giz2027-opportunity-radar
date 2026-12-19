@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883053-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Starkstromleitungen – SV-JWA-261215-003 - TW - 110 kV Kabelbau - Projekt HUW FO – UW MSF K2_Neubau
+Notice title [ENG]: Germany – Construction work for electricity power lines – SV-JWA-261215-003 - TW - 110 kV Kabelbau - Projekt HUW FO – UW MSF K2_Neubau
+Procedure title [DEU]: SV-JWA-261215-003 - TW - 110 kV Kabelbau - Projekt HUW FO – UW MSF K2_Neubau
+Buyer [DEU]: SWM Infrastruktur GmbH & Co. KG
+CPV: 45231400, 45232200
+Place of performance (NUTS): DE212
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: bd344f0b-c6c5-4c5b-8443-850c512ef628
+Official language: DEU
+
+Procedure description [DEU]:
+TW - 110 kV Kabelbau - Projekt HUW FO – UW MSF K2_Neubau
+Lot title [DEU]: SV-JWA-261215-003 - TW - 110 kV Kabelbau - Projekt HUW FO – UW MSF K2_Neubau
+
+Lot description [DEU]:
+Dieser Ausschreibung umfasst das 110kV Kabelbau Neubau-Projekt Hauptumspannwerk Föhring – Umspannwerk Moosfeld (HUW FO - UW MSF K2). Dieser Ausschreibung beinhaltet: 1) die Materiallieferung von 9350m 110-kV-Stadtkabel vom Hauptumspannwerk Föhring bis zum Umspannwerk Moosfeld, 19x Verbindungsmuffen, 3x 110kV Freiluftendverschluss FEV, 3x KSEV Size 4, 2x Aufteilkopf 2) den Kabelzug von 20 Teillängen 110-kV-Dreileiterkabel 3) die Montage

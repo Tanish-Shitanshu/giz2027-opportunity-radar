@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883643-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Betontechnische Sanierung der Belebungbecken BB02TB01 + 02 auf dem Klärwerk Düsseldorf-Nord
+Notice title [ENG]: Germany – Construction work – Betontechnische Sanierung der Belebungbecken BB02TB01 + 02 auf dem Klärwerk Düsseldorf-Nord
+Procedure title [DEU]: Betontechnische Sanierung der Belebungbecken BB02TB01 + 02 auf dem Klärwerk Düsseldorf-Nord
+Buyer [DEU]: Landeshauptstadt Düsseldorf, Der Oberbürgermeister, Stadtentwässerungsbetrieb
+CPV: 45000000
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-18+01:00
+Procedure identifier: 0ef95ca9-e49c-4722-b4ce-e8f4b8ab63bc
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistung
+Lot title [DEU]: Betontechnische Sanierung der Belebungbecken BB02TB01 + 02 auf dem Klärwerk Düsseldorf-Nord
+
+Lot description [DEU]:
+Betontechnische Sanierung der Belebungsbecken 1 + 2 auf dem Klärwerk Düsseldorf-Nord.

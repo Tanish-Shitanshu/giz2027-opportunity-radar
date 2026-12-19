@@ -1,0 +1,17 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 872298-2026
+Notice type: pin-only
+Publication date: 2026-12-16+01:00
+Notice title [DEU]: Deutschland – Ampeln – Technische Anlagen Hochhalde Schkopau
+Notice title [ENG]: Germany – Traffic lights – Technische Anlagen Hochhalde Schkopau
+Procedure title [DEU]: Technische Anlagen Hochhalde Schkopau
+Buyer [DEU]: MDSE Mitteldeutsche Sanierungs- und Entsorgungsgesellschaft mbH
+CPV: 34996100, 45316212
+Place of performance (NUTS): DEE0B
+Contract nature: supplies
+Total value: 260000 EUR
+Estimated value: 260000 EUR
+Official language: DEU
+
+Procedure description [DEU]:
+Lieferung, Montage, Integration und Inbetriebnahme eines verkehrstechnischen Gesamtsystems bestehend aus Lichtsignalanlagen, Kameraüberwachung, Schranken- und Toranlage, LED-Anzeige sowie zentraler Bedienungs- und Überwachungstechnik einschließlich der erforderlichen Energie- und Kommunikationsinfrastruktur.

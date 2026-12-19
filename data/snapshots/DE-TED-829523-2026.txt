@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 829523-2026
+Notice type: can-standard
+Publication date: 2026-11-30+01:00
+Notice title [DEU]: Deutschland – Estricharbeiten (Fußboden) – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-11A Estricharbeiten, Teilobjekt Schule
+Notice title [ENG]: Germany – Floor-screed works – Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-11A Estricharbeiten, Teilobjekt Schule
+Procedure title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-11A Estricharbeiten, Teilobjekt Schule
+Buyer [DEU]: Burgenlandkreis
+Winner [DEU]: NISSA Fußbodenbau
+CPV: 45262321, 45262320
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 254370.9 EUR
+Result value: 254370.9 EUR
+Estimated value: 282868 EUR
+Procedure identifier: 6f9b552b-7eae-41b7-b120-dd3405e9f54b
+Official language: DEU
+
+Procedure description [DEU]:
+Der Burgenlandkreis als Bauherr beabsichtigt die Errichtung eines neuen Schulcampus auf dem Areal „ Stadtquartier Schönburger Straße “, bestehend aus Schulgebäude und 3 - Felder - Sporthalle. Das ebenfalls auf dem Gelände geplante Zentrum für das Berufsvorbereitende Jahr ( BVJ ) ist nicht Gegenstand dieser Ausschreibung. Das Baufeld für den geplanten Campusneubau befindet sich östlich des Naumburger Zentrums im Geltungsbereich eines rechtsgültigen Bebauungsplanes ( B - Plan Nr . 62 “ Stadtquartier Schönburger Straße" ). Die ehemalige Bebauung sowie die Oberflächenbeläge wurden bereits zurückgebaut. Das Schulgrundstück selbst liegt an der südlich verlaufenden Schönburger Straße sowie an der östlich verlaufenden, im Zuge des B- Plan- Verfahrens neu geplanten und errichteten Dr. - Wilhelm- Kniest- Straße zwischen der Schönburger Straße und der Grochlitzer Straße an. Zum Campus gehört noch das Grundstück mit der Flurstücksnummer 692. Das Straßenquartier zwischen Schönburger- , Rosa-Luxemburg und Grochlitzer Straße ist gekennzeichnet durch eine weitgehend homogen wirkende Bebauung durch meist dreigeschossige Wohngebäude. Das Grundstück ist weitgehend eben und umfasst eine Fläche von 25.196m2. Die baulichen Anlagen des neuen Schulcampus werden auf drei Gebäudebereiche verteilt . In der Angebotsaufforderung sind die Gebäudeteile des Bauvorhabens wie folgt bezeichnet: Teilobjekt A Schulgebäude Das Gebäude, d as die Schulräume der Förderschule, d er Sekundarschule und Teile des BVJ beherbergt, bildet als größte Baumasse das Zentrum der Anlage und ist selbst in drei „ Gebäudekuben“ gegliedert, höhenmäßig gestaffelt zwischen zwei und vier Obergeschossen. D ie drei Baukörperbereiche sind jeweils um einen Innenhofkern gegliedert. Die Gebäude werden in Massivbauweise mit tragenden Wänden und Stützen aus Stahlbeton sowie Stahlbetondecken mit Flachdach errichtet. Die Gründung erfolgt auf Stahlbetonbodenplatten . Der mittlere Gebäudeteil ( A 1) ist unterkellert, d ie nördlichen und südlichen Gebäudeteile ( A2 und A3 ) sind nicht unterkellert. Teilobjekt B Sporthalle Die Drei -Feld-Sporthalle ist im Anschluss an das Schulgebäude nördlich angeordnet . An dem großen Hallenraum mit DIN- Maßen ( 4 5 x 2 7 m ) schließt sich an der südlichen Längsseite ein zweigeschossiger Funktionstrakt an. Die Gebäudegründung für den Sozialtrakt erfolgt als Plattengründung mit bewehrten Stahlbeton- Bodenplatten, die Halle wird mit Einzelfundamenten und Fundamentstreifen unter den Außenwänden gegründet. Die tragenden Wände, Stützen sowie die Geschossdecken im Sozialtrakt werden in Stahlbetonbauweise errichtet. Das Hallendach wird mit Leimholzbindern und einer Tragschale aus Stahltrapezblech ausgebildet. Werkstattgebäude des BVJ (Bauteil C) nicht Gegenstand dieser Ausschreibung
+Lot title [DEU]: Bildungscampus Naumburg, Schönburger Straße, 06618 Naumburg, Los 3-11A Estricharbeiten, Teilobjekt Schule
+
+Lot description [DEU]:
+Los3-11A Estricharbeiten TO A Schule - ca. 8.000 m² gebundene Ausgleichsschicht 15-25 mm - ca. 8.000 m² Wärmedämmschicht in Dicken 10-50 mm - ca. 8.000 m² Trittschalldämmung - ca. 7.000 m² Zementestrich CT- C30-F5 als Heizestrich - ca. 900 m² Zementestrich CT-C30-F5 - ca. 900 m² Zusatzmittel Estrichbeschleuniger - ca. 250 m² Hochfester Zementestrich CT-C35-F6 - ca. 900 m Bewegungsfugen aus Stahl bzw. PVC Beginn Werkplanung: ca. 07.12.2026 Beginn: 11.01.2027 Fertigstellung: 01.06.2027 Gesamtfertigstellung mit Restleistungen: 15.08.2027

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 635033-2026
+Notice type: can-standard
+Publication date: 2026-09-15+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Abbruch- und Rückbauarbeiten BA2
+Notice title [ENG]: Germany – Demolition work – Abbruch- und Rückbauarbeiten BA2
+Procedure title [DEU]: Abbruch- und Rückbauarbeiten BA2
+Buyer [DEU]: Stadt Augsburg
+Winner [DEU]: EMMERR UG
+CPV: 45111100
+Place of performance (NUTS): DE271
+Procedure type: open
+Contract nature: works
+Total value: 1182578.34 EUR
+Result value: 1182578.34 EUR
+Procedure identifier: 08b6ff18-0e07-4ba6-8c50-3025ba3c390f
+Official language: DEU
+
+Procedure description [DEU]:
+Es kommen folgende Leistungen zu Ausführung: Genehmigung/Koordination Rückbauarbeiten inkl. Baustellengefährdungs- und Belastungsanalyse auf Grundlage von vorliegender Bestandsuntersuchung und vorliegendem Arbeitssicherheitsplan. Rückbau/Entsorgung von: asbestbelastete Metall-Glas Fassadenelemente; Türen; Metall-Glas-Dach/Vordach/Windfang; Trockenbaustürze; asbestbelastete Systemtrennwände; abgh. Decken, teils KMF; Metall-Deckenbaffeln mit KMF; Streckmetalldecken; unbelastete Bodenbeläge; asbestbelastete Bodenbeläde; Verbundestrich; schwimmender Estrich; Bodenplatte Stahlbeton + asbestbelastete Abdichtung; asbestbelastete Fliesenbeläge; Einbaumöbel; Lüftungsanlagen; Platten-Heizkörper; Rohrleitungen; Verkabelung; Kabelkanäle; Langfeldleuchten; Sanitärgegenstände Zusätzlich: Holzzaun Baumschutz + Wurzelschutz erstellen; Rückbau/Entsorgung Pflaster-/Plattenbeläge; Entfernung/Entsorgung Würzelstöcke; Kronenpflege + Lichtraumprofilschnitt
+Lot title [DEU]: Abbruch- und Rückbauarbeiten BA2
+
+Lot description [DEU]:
+Es kommen folgende Leistungen zu Ausführung: Genehmigung/Koordination Rückbauarbeiten inkl. Baustellengefährdungs- und Belastungsanalyse auf Grundlage von vorliegender Bestandsuntersuchung und vorliegendem Arbeitssicherheitsplan. Rückbau/Entsorgung von: asbestbelastete Metall-Glas Fassadenelemente; Türen; Metall-Glas-Dach/Vordach/Windfang; Trockenbaustürze; asbestbelastete Systemtrennwände; abgh. Decken, teils KMF; Metall-Deckenbaffeln mit KMF; Streckmetalldecken; unbelastete Bodenbeläge; asbestbelastete Bodenbeläde; Verbundestrich; schwimmender Estrich; Bodenplatte Stahlbeton + asbestbelastete Abdichtung; asbestbelastete Fliesenbeläge; Einbaumöbel; Lüftungsanlagen; Platten-Heizkörper; Rohrleitungen; Verkabelung; Kabelkanäle; Langfeldleuchten; Sanitärgegenstände Zusätzlich: Holzzaun Baumschutz + Wurzelschutz erstellen; Rückbau/Entsorgung Pflaster-/Plattenbeläge; Entfernung/Entsorgung Würzelstöcke; Kronenpflege + Lichtraumprofilschnitt

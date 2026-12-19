@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 30586-2026
+Notice type: can-standard
+Publication date: 2026-01-15+01:00
+Notice title [DEU]: Deutschland – Schalldämmungsarbeiten – Neubau mit Erweiterung der Realschule Heilsbronn - Akustikelemente
+Notice title [ENG]: Germany – Sound insulation work – Neubau mit Erweiterung der Realschule Heilsbronn - Akustikelemente
+Procedure title [DEU]: Neubau mit Erweiterung der Realschule Heilsbronn - Akustikelemente
+Buyer [DEU]: Späh GmbH & Co. KG, 72516 Scheer
+Winner [DEU]: Landratsamt Ansbach
+CPV: 45323000, 45421000
+Place of performance (NUTS): DE256
+Procedure type: open
+Contract nature: works
+Total value: 276036 EUR
+Result value: 276036 EUR
+Procedure identifier: 7aef9d5f-a35e-4d26-8b4b-264114fea97e
+Official language: DEU
+
+Procedure description [DEU]:
+Zweigeschossiges Schulgebäude Konstruktion Stahlbeton BRI 19.924,28 m³ BGF 4.981,15 m²
+Lot title [DEU]: Neubau mit Erweiterung der Realschule Heilsbronn - Akustikelemente
+
+Lot description [DEU]:
+Zweigeschossiges Schulgebäude Konstruktion Stahlbeton BRI 19.924,28 m³ BGF 4.981,15 m²

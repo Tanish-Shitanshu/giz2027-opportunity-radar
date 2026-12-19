@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 838663-2026
+Notice type: cn-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Neubau u. Sanierung Grund- u. Mittelschule Laufen - Abbrucharbeiten
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Neubau u. Sanierung Grund- u. Mittelschule Laufen - Abbrucharbeiten
+Procedure title [DEU]: Neubau u. Sanierung Grund- u. Mittelschule Laufen - Abbrucharbeiten
+Buyer [DEU]: Stadt Laufen
+CPV: 45111000
+Place of performance (NUTS): DE215
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-14+01:00
+Procedure identifier: 8a27a374-78c9-4ac8-94fa-30c41fc77021
+Official language: DEU
+
+Procedure description [DEU]:
+Baumaßnahme: Neubau und Sanierung Grund- und Mittelschule Laufen Abbrucharbeiten Turnhalle mit Nebenräumen und Verbindungsbau, Lagergebäude mit Pausenhalle sowie Sportplatz mit Tartanbelag und Aushub- bzw. Erdarbeiten. Bauort: Kohlhaasstraße 4, 83410 Laufen Geplanter Ausführungszeitraum: 05.04.2027 bis 30.07.2027 Der Rückbau / Abbruch umfasst die Schadstoffsanierung und Ausbau der nichtmineralischen Bausubstanz sowie den Rückbau / Abbruch der gesamten Gebäudekonstruktion von OK Dachhaut bis UK Fundamenten bzw. UK Kellersohle in unterkellerten Bereichen. Insgesamt sind 9.050 m³ umbauter Raum an Bauwerken und ca. 2.000m² an Freiflächen zurückzubauen. Die Fertigstellung der beschriebenen Leistungen ist bis spätestens 30.07.2027 vorgesehen.
+Lot title [DEU]: Neubau u. Sanierung Grund- u. Mittelschule Laufen - Abbrucharbeiten
+
+Lot description [DEU]:
+Gegenstand der Beschaffung sind Schadstoffsanierung-, Entkernungs-, Abbrucharbeiten sowie Erdarbeiten zur Freimachung des Baufeldes für den Neubau einer Sporthalle mit Verbindungsbau. Die Leistung umfasst im Wesentlichen folgende Hauptmassen: Entkernung und Schadstoffsanierung in 2 Geschossen mit insgesamt ca. 2.000m² Fläche. Ausbau von ca. 200m² Bodenaufbauten mit asbesthaltige Trennlage sowie von ca. 290lfm asbesthaltiger Fensterkitt nach TRGS 519 (schwach gebundener Asbest). Ausbau von ca. 1.500m² KMF-Dämmung nach TRGS 521. Abbruch von ca. 2.500m³ Gebäudekonstruktion aus Beton, Stahlbeton und Mauerwerk. Abbruch von ca. 1.200m² Tartanbelag mit Drainasphaltschicht. Erdarbeiten mit Freilegung von Gebäuden und Aushubarbeiten von ca. 2.000m³. Ausführungszeitraum und Rahmenbedingungen: Die Ausführung der Arbeiten erfolgt im Zeitraum vom 05.04.2027 bis zum 30.07.2027. Die Baumaßnahme findet parallel zum laufenden Schulbetrieb statt, was eine entsprechende Baustellensicherung, Abstimmung der Anlieferungszeiten sowie besondere Rücksichtnahme auf den Schulbetrieb erfordert - dies betrifft insbesondere Einschränkungen bei lärmintensiven Arbeiten während Prüfungen. In Teilbereichen (Sportplatzfläche) kann mit den Abbruchmaßnahmen nicht bereits im April 2027 begonnen werden, sondern erst in den Pfingstferien 2027.

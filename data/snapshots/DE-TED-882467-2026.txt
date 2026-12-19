@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882467-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Sanitäreinrichtungen – Sanitärarbeiten
+Notice title [ENG]: Germany – Sanitary fixture installation work – Sanitärarbeiten
+Procedure title [DEU]: Sanitärarbeiten
+Buyer [DEU]: Der Kreisausschuss, Hochbau- und Liegenschaftsamt
+Winner [DEU]: Bott Heizung Lüftung Sanitär GmbH
+CPV: 45332400
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 250904.02 EUR
+Result value: 250904.02 EUR
+Procedure identifier: be7cf4fb-2e70-46c9-8fa6-96b742c5550f
+Official language: DEU
+
+Procedure description [DEU]:
+Sanitärarbeiten für die Erweiterung der Paul-Maar-Schule in Flörsheim am Main Viergeschossiger Neubau (3 Vollgeschosse und 1 Staffelgeschoss mit Technikraum für Heiz- und Raumlufttechnik) befinden sich überwiegend Klassen- und Gruppenräume, eine Aufbereitungsküche, eine Mensa, eine Bibliothek sowie die üblichen Nebenräume wie Toiletten, Lager, Geräteräume sowie Putzmittelräume.
+Lot title [DEU]: Sanitärarbeiten
+
+Lot description [DEU]:
+-Wasserversorgung -Enthärtungsanlage -Sanitärobjekte und Einrichtungen -Regenwassernutzung (Nicht-Trinkwasser) und Leitungen -Warmwassererzeugung -Bodenabläufe -Trinkwasserarmaturen und Leitungen -Wärme- und Brandschutzdämmung für Sanitär -Brandschottungen -Sanitärobjekte, etc.

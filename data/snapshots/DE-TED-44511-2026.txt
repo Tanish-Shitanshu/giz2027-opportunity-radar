@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 44511-2026
+Notice type: can-standard
+Publication date: 2026-01-21+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Neubau Kinderhaus Hohenlinden - Metallbauarbeiten
+Notice title [ENG]: Germany – Metalworking – Neubau Kinderhaus Hohenlinden - Metallbauarbeiten
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Metallbauarbeiten
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: MF Metallbau Fassadentechnik
+CPV: 45262670
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 84884 EUR
+Result value: 84884 EUR
+Procedure identifier: 07ee2745-a1ff-4493-95a9-7e55b0f84f3f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Metallbau-Leistungen in Form von Aluminium-Rahmentüren, vorgehängten Aluminium-Wandbekleidungen und Stahlblechtüren zur Ausstattung des Gebäudes. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Außentüren Aluminium-Rahmen 1-flg. teils mit Seitenteil ca. 11 Stk. Vorgehängte Wandverkleidungen Aluminium-Blech ca. 15 m2 Stahlblechtüren ca. 4 Stk.
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Metallbauarbeiten
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton-Bodenplatte. Gegenstand der Vergabeeinheit sind Metallbau-Leistungen in Form von Aluminium-Rahmentüren, vorgehängten Aluminium-Wandbekleidungen und Stahlblechtüren zur Ausstattung des Gebäudes. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche ca. 1100 m2 Geschossfläche ca. 1830 m2 Gebäudehöhe bis ca. 8,6 m Wesentliche Leistungen: Außentüren Aluminium-Rahmen 1-flg. teils mit Seitenteil ca. 11 Stk. Vorgehängte Wandverkleidungen Aluminium-Blech ca. 15 m2 Stahlblechtüren ca. 4 Stk.

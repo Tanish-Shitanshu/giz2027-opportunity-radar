@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 701522-2026
+Notice type: cn-standard
+Publication date: 2026-10-12+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Schutz- Traggerüst (Gründungsarbeiten)
+Notice title [ENG]: Germany – Construction work – Schutz- Traggerüst (Gründungsarbeiten)
+Procedure title [DEU]: Schutz- Traggerüst (Gründungsarbeiten)
+Buyer [DEU]: Landesbetrieb Straßenbau NRW - Regionalniederlassung Münsterland
+CPV: 45000000, 45262426
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-17+01:00
+Procedure identifier: 8ff8f281-9f3a-4635-acd4-5f3f4ec39b16
+Official language: DEU
+
+Procedure description [DEU]:
+Gründung Schutz- Traggerüst (Mikropfähle)
+Lot title [DEU]: Schutz- Traggerüst (Gründungsarbeiten)
+
+Lot description [DEU]:
+Gründung Schutz- Traggerüst als Tiefgründung aus Mikropfählen und Pfahlkopfplatte

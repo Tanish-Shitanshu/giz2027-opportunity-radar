@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 489536-2026
+Notice type: can-standard
+Publication date: 2026-07-15+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Auftragsbekanntmachung Sanierung 3-fach Sporthalle Gescher - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Auftragsbekanntmachung Sanierung 3-fach Sporthalle Gescher - Rohbauarbeiten
+Procedure title [DEU]: Auftragsbekanntmachung Sanierung 3-fach Sporthalle Gescher - Rohbauarbeiten
+Buyer [DEU]: Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher
+Winner [DEU]: Herbert GmbH & Co.KG
+CPV: 45223220, 45212225, 45112400, 45262500, 45262300, 45410000
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 1546589.61 EUR
+Result value: 1546589.61 EUR
+Procedure identifier: 3cd71476-a22f-4319-bf06-c9cbe53a3cd0
+Official language: DEU
+
+Procedure description [DEU]:
+Die Dreifachsporthalle in Gescher soll im Zuge einer umfassenden Sanierung modernisiert und funktional erweitert werden. Geplant sind unter anderem barrierefreie Zugänge, moderne Sanitärbereiche, zusätzliche Aufenthalts- und Funktionsräume sowie die bessere Einbindung in das städtische Umfeld. Ein Schwerpunkt liegt auf der energetischen Sanierung zur deutlichen Reduzierung des Energieverbrauchs durch moderne Gebäudehülle, effiziente Heiz- und Lüftungstechnik sowie LED-Beleuchtung. Ergänzend wird der Umkleidetrakt aufgestockt, um neue Nutzungen zu ermöglichen, ohne zusätzliche Flächen zu versiegeln.
+Lot title [DEU]: Auftragsbekanntmachung Sanierung 3-fach Sporthalle Gescher - Rohbauarbeiten
+
+Lot description [DEU]:
+Sanierung 3-fach Sporthalle Gescher - Rohbauarbeiten Baustelleneinrichtung: Baustelleneinrichtung 1 St Baukräne 1 St Bauzaun ca. 450 m Herstellen Schotterflächen ca. 100 m3 Baubürocontainer 1 St Sanitärcontainer 2 St Baustrom und Bauwasserversorgung: Baustromanschluss 1 St Bauwasseranlage 1 St Erdarbeiten: Bodenaushub ca. 1.400 m3 Bodenmaterial Neulieferung ca. 250 m3 Offene Wasserhaltung ca. 280 m2 Entwässerungskanalarbeiten: PP Kanalrohre DN 100 - DN 300 ca. 220 m Verblendarbeiten: Verblendmauerwerk ca. 530 m2, Mauerarbeiten: KS- Mauerwerk 11,5 bis 24 cm, ca. 1.480 m2 Beton- und Stahlbetonarbeiten: Schalung für Fundamente, Decken, Balken, Stützen und Wände ca. 3.400 m2 Betonstahl ca. 87 t, Beton für Fundamente, Sohlplatten, Decken, Balken, Stützen und Wände ca. 870 m3 Dämmung / Abdichtung Dämmung unter Sohlplatten ca. 1.000 m2 Abdichtung Kellerwände ca. 220 m2 Innenputzarbeiten: Innenwandputz aus Gipsputz ca. 1.410 m2 Innenwandputz aus Kalkzementputz ca. 1.920 m2 und andere baustellenbedingte Tätigkeiten

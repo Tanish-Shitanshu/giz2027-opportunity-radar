@@ -1,0 +1,23 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 227970-2026
+Notice type: can-standard
+Publication date: 2026-04-02+02:00
+Notice title [DEU]: Deutschland – Holzarbeiten – HD, Uni, UB Geb. 2130, San. Dachgeschoss mit Fassade sowie TA (2. Teil) (6.BA) Zimmerer- und Holzbauarbeiten
+Notice title [ENG]: Germany – Woodwork – HD, Uni, UB Geb. 2130, San. Dachgeschoss mit Fassade sowie TA (2. Teil) (6.BA) Zimmerer- und Holzbauarbeiten
+Procedure title [DEU]: HD, Uni, UB Geb. 2130, San. Dachgeschoss mit Fassade sowie TA (2. Teil) (6.BA) Zimmerer- und Holzbauarbeiten
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Heidelberg
+CPV: 45422100
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 504201.68 EUR
+Estimated value: 504201.68 EUR
+Procedure identifier: 36dc4d4d-a6e6-442a-be75-9e44337855d1
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmerer- und Holzbauarbeiten
+Lot title [DEU]: Zimmerer- und Holzbauarbeiten
+
+Lot description [DEU]:
+- 1800m²Aufbau hinterlüftete Schalung, - 1800m²Montage von Sandwichpaneelen, - 1800m²Dämmen, Abdichten und Vordecken der Dachflächen auf bestehender Stahl-, Beton- und Holzdachkonstruktion - 4 Dachflächenfenster

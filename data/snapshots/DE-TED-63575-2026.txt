@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 63575-2026
+Notice type: cn-standard
+Publication date: 2026-01-28+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten - Erweiterung und Aufstockung Anne-Frank-Berufskolleg Münster - Bauwerke Münster GmbH
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten - Erweiterung und Aufstockung Anne-Frank-Berufskolleg Münster - Bauwerke Münster GmbH
+Procedure title [DEU]: Rohbauarbeiten - Erweiterung und Aufstockung Anne-Frank-Berufskolleg Münster - Bauwerke Münster GmbH
+Buyer [DEU]: Bauwerke Münster GmbH
+CPV: 45223220, 45112000, 45214200, 45262500
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-26+01:00
+Procedure identifier: 8b676245-f8c9-46d6-a11f-7a207e7b72d7
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung, Erdarbeiten, Wasserhaltung, Stahlbetonarbeiten, Mauerwerksarbeiten, Verblendmauerwerk, Rückbauarbeiten
+Lot title [DEU]: Rohbauarbeiten - Erweiterung und Aufstockung Anne-Frank-Berufskolleg Münster - Bauwerke Münster GmbH
+
+Lot description [DEU]:
+Neubau: Erdarbeiten ca. 5.700 m3 inkl. Wasserhaltung + Verbau Stahlbetonarbeiten, ca. 3.000 m3, inkl. Hohlwandelemente und Fertigteiltreppen, Mauerwerksarbeiten, Verblendmauerwerk ca. 1.500 m2, Bestand: diverse Abbrucharbeiten im Bestand (u. a. ca. 700 m2 Decke inkl. Dachaufbau), diverse Stahlbeton- und Mauerwerksarbeiten, Verblendmauerwerk inkl. Stahlbetonfertigteilen, ca. 400 m2

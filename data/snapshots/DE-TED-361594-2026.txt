@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 361594-2026
+Notice type: cn-standard
+Publication date: 2026-05-27+02:00
+Notice title [DEU]: Deutschland – U-Bahnhof – U3, Görlitzer Bahnhof, 2 Aufzüge
+Notice title [ENG]: Germany – Underground railway station – U3, Görlitzer Bahnhof, 2 Aufzüge
+Procedure title [DEU]: U3, Görlitzer Bahnhof, 2 Aufzüge
+Buyer [DEU]: Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft
+CPV: 45234125
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-30+02:00
+Procedure identifier: 6074d927-fd9b-4404-ae7e-1842b2a60992
+Official language: DEU
+
+Procedure description [DEU]:
+Bauleistungen für Anbau von 2 Aufzügen
+Lot title [DEU]: U3, Görlitzer Bahnhof, 2 Aufzüge
+
+Lot description [DEU]:
+Boden lösen 165 m³ Trägerbohlwand 145 m² Stahlbeton 40,5 m³ Granit-Verkleidung 50 m² Aufzugsschachtgerüst 9.000 kg Podest mit Stütze, Stahl 4.300 kg Pfosten-Riegel-Fassade 230 m² Verglasung PR-Fassade 165 m² Bordstein, Granit 230 m Entwässerung Straße 280 m Belag Gehweg 825 m² Asphaltbelag 970m² Verkehrsschutzgitter 92 m

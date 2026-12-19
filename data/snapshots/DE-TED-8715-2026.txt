@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 8715-2026
+Notice type: can-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 302 - Erweiterter Rohbau (BT 1+5)
+Notice title [ENG]: Germany – Structural shell work – Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 302 - Erweiterter Rohbau (BT 1+5)
+Procedure title [DEU]: Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 302 - Erweiterter Rohbau (BT 1+5)
+Buyer [DEU]: Landkreis Ludwigslust-Parchim - Der Landrat
+Winner [DEU]: Hermann Schütt Hoch- u. Tiefbau Schwerin GmbH & Co. KG
+CPV: 45223220, 45000000
+Place of performance (NUTS): DE80O
+Procedure type: open
+Contract nature: works
+Procedure identifier: 533b5536-bdf2-43a1-acca-97a945e7a139
+Official language: DEU
+
+Procedure description [DEU]:
+Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 302 - Erweiterter Rohbau (BT 1+5)
+Lot title [DEU]: Landkreis Ludwigslust-Parchim - Neubau Feuerwehr-Service-Zentrum in Neustadt-Glewe - Los 302 - Erweiterter Rohbau (BT 1+5)
+
+Lot description [DEU]:
+Die Planung des Feuerwehr-Service-Zentrums erfolgt in Neustadt-Glewe. Durch den Landkreis Ludwigslust-Parchim wird ab Februar 2026 der Rohbau für die Bauteile 1 & 5 (Schlauchwerkstatt, Durchfahrt intern, Atemschutzwerkstatt, Übungsturm) erstellt. Leistungsinhalt des Loses sind die ergänzenden Erdarbeiten für Auf-/Anfüllung der Baugrube und des Baukörpers, die Stahlbetonarbeiten für Gründung, Wände, Decken und Fertigteile, die Abdichtungsarbeiten, die Mauerwerksarbeiten für Innen- und Außenwände, die Dachbinder aus Brettschichtholz so-wie die Trapezblechdeckenschalen für die Dacheindeckung. Erdarbeiten: ca. 300 m3 Bodenverfüllung Stahlbetonarbeiten ca. 700m3 Stahlbeton für Gründungssohle, ca. 150m3 Stahlbeton für Außenwände, Stützen, Unterzüge etc. ca. 400m3 Stahlbeton für Decken Abdichtungsarbeiten ca. 1200m2 Innenabdichtung Mauerwerksarbeiten ca. 1800m2 Innenwände ca. 700m2 Außenwände Dachkonstruktion ca. 530m2 Trapezblechdeckenschale ca. 30m3 Brettschichtholzbinder

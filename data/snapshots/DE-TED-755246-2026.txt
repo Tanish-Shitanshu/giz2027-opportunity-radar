@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 755246-2026
+Notice type: cn-standard
+Publication date: 2026-10-30+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Neubau Grundschule Dinschede mit Bürgerzentrum und OGS im Stadtbezirk Oeventrop - Rohbauarbeiten
+Notice title [ENG]: Germany – Building construction work – Neubau Grundschule Dinschede mit Bürgerzentrum und OGS im Stadtbezirk Oeventrop - Rohbauarbeiten
+Procedure title [DEU]: Neubau Grundschule Dinschede mit Bürgerzentrum und OGS im Stadtbezirk Oeventrop - Rohbauarbeiten
+Buyer [DEU]: Stadt Arnsberg
+CPV: 45210000, 45223220
+Place of performance (NUTS): DEA57
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-07+01:00
+Procedure identifier: 44404adc-a44a-47ec-94d5-fb2bcae307d2
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau Grundschule Dinschede mit Bürgerzentrum und OGS im Stadtbezirk Oeventrop, Rohbauarbeiten
+
+Lot description [DEU]:
+Hauptmassen: ca. 3.750 t Kies-Schotter-Tragschicht, Liefermaterial, d bis 83 cm unter Sohlplatte / Bodenplattenverstärkungen ca. 1.250 t Kies-Schotter-Tragschicht, Lagermaterial ca. 415 m³ Aushub Bodenplattenverstärkungen / Fundamente in Tragschicht ca. 360 m³ Rohrgrabenaushub unter Sohle in Tragschicht ca. 395 t Baugrubenverfüllung mit Liefermaterial ca. 455 m Grundleitungen unter Gebäude (bis 1 m vor Gebäudeaußenkante) ca. 910 m³ Bodenplatte inkl. Bodenplattenverstärkungen ca. 470 m³ Wände aus RC-Beton ca. 8 m³ Stützen aus RC-Beton ca. 700 m³ Decken aus RC-Beton ca. 25 m³ Ortbeton-Sitztreppenanlage aus RC-Beton 8 St. Fertigteil-Treppenläufe ca. 290 t Bewehrung ca. 230 m² Sockelabdichtung, MDS, W1.1-E

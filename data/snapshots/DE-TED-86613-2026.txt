@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 86613-2026
+Notice type: cn-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Installation von Heizungs-, Lüftungs- und Klimaanlagen – DLR-LA-Erweiterung Nord / Hydrogenium-Heizung, Lüftung, Klimaanlagen
+Notice title [ENG]: Germany – Heating, ventilation and air-conditioning installation work – DLR-LA-Erweiterung Nord / Hydrogenium-Heizung, Lüftung, Klimaanlagen
+Procedure title [DEU]: DLR-LA-Erweiterung Nord / Hydrogenium-Heizung, Lüftung, Klimaanlagen
+Buyer [DEU]: Deutsches Zentrum für Luft-und Raumfahrt e. V. | TI-ZVM
+CPV: 45331000
+Place of performance (NUTS): DE118
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-09+01:00
+Procedure identifier: 3121c867-be00-4357-a093-bf586ff82272
+Official language: DEU
+
+Procedure description [DEU]:
+Das DLR Lampoldshausen erweitert das Hydrogenium – also die Forschungs- und Infrastruktur für Wasserstofftechnologien – und dafür werden zusätzliche TGA-Gewerke benötigt, insbesondere: Heizung, Lüftung und Klimaanlagen.
+Lot title [DEU]: Heizung, Lüftung, Klimaanlagen
+
+Lot description [DEU]:
+Das Technikgebäude besteht im Wesentlichen aus kerngedämmten Stahlbeton-Halbfertigteil-Außenwänden und Stahlbeton-Halbfertigteil-Innenwänden. Außeneinheit mit 3,6–9,5 KW 5,0 Stk Wandgerät mit Fernbedienung 3,6–9,5 KW 6,0 Stk Verbindungsleitungen 6x10, 10x10, 12x10, 16x10 85,0 m Inbetriebnahme Geräte 5,0 Stk Flächenheizung 140-306 W 5,0 Stk Druckentlastungsgitter 1,0 Stk Wickelfalzrohr DN 355-1600 10,0 m Luftmengenmesser 1,0 Stk Bestandsunterlagen 1,0 psch Wartungsvertrag 4,0 Jahre

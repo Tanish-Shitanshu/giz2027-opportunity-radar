@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 619567-2026
+Notice type: cn-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 26E0316 BIMA Landau, Dienstgebäude - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – 26E0316 BIMA Landau, Dienstgebäude - Rohbauarbeiten
+Procedure title [DEU]: 26E0316 BIMA Landau, Dienstgebäude - Rohbauarbeiten
+Buyer [DEU]: Bundesanstalt für Immobilienaufgaben, vertreten durch das Amt für Bundesbau, vertreten durch den Landesbetrieb Liegenschafts- und Baubetreuung, Niederlassung Landau, vertreten durch den Niederlassungsleiter
+CPV: 45223220
+Place of performance (NUTS): DEB33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-14+02:00
+Procedure identifier: 49ed100f-3a32-4b97-b92a-e1b5413b38fa
+Official language: DEU
+
+Procedure description [DEU]:
+Erdarbeiten ca. 175 m3 Baugrube Abbrucharbeiten: 18 m3 Stahlbeton-Lichtschächte Herstellung neuer Türöffnungen, ca. 13 m3 Betonabbruch Betonarbeiten: ca. 60 m3 Einbau neuer Stahlträger: ca. 2100 kg Mauerwerksarbeiten: ca. 135 m2 KS-Mauerwerk
+Lot title [DEU]: 26E0316 BIMA Landau, Dienstgebäude - Rohbauarbeiten
+
+Lot description [DEU]:
+siehe Vergabeunterlagen

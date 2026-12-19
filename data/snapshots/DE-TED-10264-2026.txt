@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 10264-2026
+Notice type: can-standard
+Publication date: 2026-01-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – VE011 Erweiterter Rohbau Krananlagen
+Notice title [ENG]: Germany – Construction work – VE011 Erweiterter Rohbau Krananlagen
+Procedure title [DEU]: VE011 Erweiterter Rohbau Krananlagen
+Buyer [DEU]: Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen, V M 1 - Vergabestelle für den Öffentlichen Hochbau - Referat V D
+Winner [DEU]: A.M.M.A.R Bau GmbH
+CPV: 45000000, 45223220
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 4177418.17 EUR
+Result value: 4177418.17 EUR
+Procedure identifier: f814169c-7760-48b5-be5b-504dd04e04c8
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau der Teilanstalt 1 (TA I) als kreuzförmiges Zellengebäude mit 4-flügeligem und 4-geschossigem Baukörper ohne Unterkellerung; Ausführung als Stahlbetonkonstruktion in Halbfertigteilbauweise im regelmäßigen Achsratersystem. Gliederung des Gebäudes in die Bauteile A-D (Flügel). Das Gebäude erstreckt sich über eine max. Länge von rund 77 m und eine Breite von rund 82 m. Geschosshöhe im EG bei 3,765, in den oberen Geschossen redzuziert sich die Geschosshöhe auf 2,98 m. Die Erschließung erfolgt über drei Treppenhäuser und einen Aufzug.
+Lot title [DEU]: VE011 Erweiterter Rohbau Krananlagen
+
+Lot description [DEU]:
+Neubau der Teilanstalt 1 (TA I) als kreuzförmiges Zellengebäude mit 4-flügeligem und 4-geschossigem Baukörper ohne Unterkellerung; Ausführung als Stahlbetonkonstruktion in Halbfertigteilbauweise im regelmäßigen Achsratersystem. Gliederung des Gebäudes in die Bauteile A-D (Flügel). Das Gebäude erstreckt sich über eine max. Länge von rund 77 m und eine Breite von rund 82 m. Geschosshöhe im EG bei 3,765, in den oberen Geschossen redzuziert sich die Geschosshöhe auf 2,98 m. Die Erschließung erfolgt über drei Treppenhäuser und einen Aufzug. Ausgeschrieben sind hier die Stahlbetonarbeiten in Ortbeton oder Halbfertig- und Vollfertigteile. Die Baustelleneinrichtung beinhaltet dabei auch Aufstellung zweier Kräne und Gerüstarbeiten (Arbeits - und Schutzgerüst) sowohl für eigene Zwecke, als auch nach Fertigstellung des Rohbaus zur Gebrauchsüberlassung für sämtliche andere am Bau Beteiligte.

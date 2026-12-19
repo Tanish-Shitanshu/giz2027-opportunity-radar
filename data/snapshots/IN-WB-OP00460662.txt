@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00460662
+Notice type: Contract Award
+Notice date: 05-Aug-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNSHORE-526853-CW-RFB
+Bid description: Site Development and Basic Infrastructure Works for Biodiversity Conservation Park at Kadambur, Chengalpattu District, Tamil Nadu, India
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600
+Bid/Contract Reference No:IN-TNSHORE-526853-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Site Development and Basic Infrastructure Works for Biodiversity Conservation Park at Kadambur, Chengalpattu District, Tamil Nadu, India
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/16
+Duration of Contract
+12 Month(s)
+Awarded Bidder(s):
+M/S. P&C PROJECTS (P) LTD., (1062645)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 1095841220.00
+Signed Contract price
+INR 928679000.00
+[REDACTED]

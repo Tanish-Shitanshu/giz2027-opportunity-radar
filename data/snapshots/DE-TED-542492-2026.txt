@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 542492-2026
+Notice type: can-standard
+Publication date: 2026-08-05+02:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Tiefbau - Vorabmassnahmen und Schleuse
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – Tiefbau - Vorabmassnahmen und Schleuse
+Procedure title [DEU]: Tiefbau - Vorabmassnahmen und Schleuse
+Buyer [DEU]: Staatliches Bauamt Würzburg
+Winner [DEU]: Burger Bau GmbH
+CPV: 45221250, 45112000, 45232410, 45262520, 45262300, 45223210, 45261300, 45262670, 45340000, 45112700, 45113000
+Place of performance (NUTS): DE263
+Procedure type: open
+Contract nature: works
+Total value: 3259012.33 EUR
+Result value: 3259012.33 EUR
+Procedure identifier: 2a8e001b-5c25-4e3c-b7f3-6c023d54345d
+Official language: DEU
+
+Procedure description [DEU]:
+2 St Bodenlaufende Schiebetore m. Antrieb, 4,50 x 4,50m, je 1x m. Anpral 12 to, RC 4 DIN1627, FB 4 u. 1x m. Gitterstäben Schoneneder Rückbau vorh. Sicherheitsmauer, h=5m, l= 12m, inkl. Fundamente, Herstellen Toröffnung 4,50 x 4,50m, aus Stahlbeton tlw Fertigteile; 40 m Rück- u Neubau Sicherheitszaunanlage m. Stahlbetonfundamenten; 280 m Tiefbau f. Kabelverlegung m. Leerrohren u. Schächten; 200 m Rück- u. Neubau Regen- u. Schmutzwasserkanal inkl. Provisorien; 600 m2 Oberflächenherstellung Asphalt f. Schleuse u. Zufahrt, Aufenthaltscontainer f. Wachpersonal; 6.000 m2 Baustraßen wassergebunden; 600 m Sondierungsbohrungen Kampfmittel; 450 m2 Berliner Verbau, gebohrte Träger u. Rückverankerung; 1.240 m2 Sicherheitsmauer, gebohrte Stahlträger m. StB-Fertigteilausfachung; 300 St Betonstapelsteine m. Verzahnung/Noppen, 1,60 x 0,80 x 0,80m; 10.000 m3 Baugrubenaushub; div Elektroarbeiten u. Bauwasseranschlüsse; Fett- und Stärkeabscheider m. Hebeanlage.
+Lot title [DEU]: Tiefbau - Vorabmassnahmen und Schleuse
+
+Lot description [DEU]:
+2 St Bodenlaufende Schiebetore m. Antrieb, 4,50 x 4,50m, je 1x m. Anpral 12 to, RC 4 DIN1627, FB 4 u. 1x m. Gitterstäben Schoneneder Rückbau vorh. Sicherheitsmauer, h=5m, l= 12m, inkl. Fundamente, Herstellen Toröffnung 4,50 x 4,50m, aus Stahlbeton tlw Fertigteile; 40 m Rück- u Neubau Sicherheitszaunanlage m. Stahlbetonfundamenten; 280 m Tiefbau f. Kabelverlegung m. Leerrohren u. Schächten; 200 m Rück- u. Neubau Regen- u. Schmutzwasserkanal inkl. Provisorien; 600 m2 Oberflächenherstellung Asphalt f. Schleuse u. Zufahrt, Aufenthaltscontainer f. Wachpersonal; 6.000 m2 Baustraßen wassergebunden; 600 m Sondierungsbohrungen Kampfmittel; 450 m2 Berliner Verbau, gebohrte Träger u. Rückverankerung; 1.240 m2 Sicherheitsmauer, gebohrte Stahlträger m. StB-Fertigteilausfachung; 300 St Betonstapelsteine m. Verzahnung/Noppen, 1,60 x 0,80 x 0,80m; 10.000 m3 Baugrubenaushub; div Elektroarbeiten u. Bauwasseranschlüsse; Fett- und Stärkeabscheider m. Hebeanlage.

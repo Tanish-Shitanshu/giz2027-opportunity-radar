@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 851133-2026
+Notice type: pin-only
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – United Heat-Generalunternehmer-Solarthermieanlage mit Erdbeckenspeicher, Wärmepumpe, Power-to-Heat-Anlage
+Notice title [ENG]: Germany – Construction work – United Heat-Generalunternehmer-Solarthermieanlage mit Erdbeckenspeicher, Wärmepumpe, Power-to-Heat-Anlage
+Procedure title [DEU]: United Heat-Generalunternehmer-Solarthermieanlage mit Erdbeckenspeicher, Wärmepumpe, Power-to-Heat-Anlage
+Buyer [DEU]: Stadtwerke Görlitz AG
+CPV: 45000000, 45251000, 09331100, 42511110, 45331000
+Place of performance (NUTS): DED2D
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Projekt: United Heat Teilprojekte: WP 11 - Solarthermieanlage mit saisonalem Erdbeckenspeicher (PTES), Wärmepumpe und Power-to-Heat-Anlage am Standort Görlitz Nord Das Projekt United Heat verbindet die bisherigen Fernwärmesysteme von Görlitz und Zgorzelec zu einem gemeinsamen, grenzüberschreitenden Wärmenetz. Es wird zusätzlich eine thermische Kopplung zwischen dem deutschen und polnischen Fernwärmenetz erfolgen, so dass die Wärme künftig in beide Rich-tungen übertragen werden kann. Die Projektwebsite informiert zum geplanten Energiemix und zum Erzeugungskonzept: https://united-heat.com/de/. Zweck der Vorinformation: Mit dieser Vorinformation sollen geeignete Unternehmen rechtzeitig auf ein vorgesehenes Vergabeverfahren für das folgende Arbeitspakete aufmerksam gemacht werden. Die Vo-rinformation dient der Marktansprache und der frühzeitigen Vorbereitung interessierter Unternehmen. Die verbindlichen Anforderungen ergeben sich erst aus den späteren Vergabeunterlagen. Beschreibung: Am Standort Görlitz Nord entsteht eine großflächige solarthermische Erzeugungsanlage mit saisonalem Wärmespeicher und ergänzenden Wärmeerzeugungstechnologien. Ziel ist es, erneuerba-re Wärme bereitzustellen, saisonal zu speichern und bedarfsgerecht in das Fernwärmenetz einzuspeisen. vollständige Vorinformation kann unter folgenden Link abgerufen werden: https://dreso-my.sharepoint.com/:f:/p/alina_rosche/IgD5RenPEmXqSImAWni3XMwHAeM3TBQwHYAQ3tve7am58gU?e=LdP0XB

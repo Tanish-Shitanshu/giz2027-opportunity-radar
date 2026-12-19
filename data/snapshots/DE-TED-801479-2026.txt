@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 801479-2026
+Notice type: cn-standard
+Publication date: 2026-11-18+01:00
+Notice title [DEU]: Deutschland – Baustelleneinrichtung – ZMT Neubau
+Notice title [ENG]: Germany – Siteworks – ZMT Neubau
+Procedure title [DEU]: ZMT Neubau
+Buyer [DEU]: Leibniz-Zentrum für Marine Tropenforschung (ZMT) GmbH
+CPV: 45113000
+Place of performance (NUTS): DE501
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-17+01:00
+Procedure identifier: d681a822-dcc5-4f87-a039-e7e1f97a0fb0
+Official language: DEU
+
+Procedure description [DEU]:
+Das Leibniz-Zentrums für Marine Tropenforschung (ZMT) beabsichtigt im Technologiepark der Universität Bremen, Otto-Hahn-Allee, 28359 Bremen ein neues interdisziplinäres Forschungsinstitut zu errichten. Die Baumaßnahme umfasst ein viergeschossiges Hauptgebäude bestehend aus Büro-, Besprechungs- und Seminarbereichen mit umfangreichen Labor- und Forschungsflächen sowie ein westlich angeordnetes Nebengebäude in Containerbauweise. Zwischen den Gebäuden wird ein Betriebshof hergestellt. Ergänzend sind Nebenanlagen für Fahrradstellplätze, Lager- und Müllflächen sowie technische Anlagen vorgesehen. Das Hauptgebäude weist eine Nutzfläche von ca. 3.171 m² auf, das Nebengebäude ca. 527 m² und die Nebenanlagen ca. 222 m². Die Gesamtnutzfläche beträgt ca. 3.920 m² und ist für rund 100 gleichzeitig anwesende Mitarbeiterinnen und Mitarbeiter ausgelegt. Eine barrierefreie Ausgestaltung ist für das Hauptgebäude geplant. Das Hauptgebäude wird entsprechend der unterschiedlichen Nutzungsbereiche in Stahlbeton- und Holzkonstruktion errichtet. Es erhält eine hinterlüftete Holzfassade mit Verglasungen; die Dachflächen werden überwiegend begrünt und teilweise mit Photovoltaikanlagen ausgestattet. Das Nebengebäude wird aus modifizierten Seecontainern errichtet und ebenfalls mit einem Gründach und Photovoltaikanlagen versehen. Beide Gebäude sind nicht unterkellert. Die technische Gebäudeausrüstung umfasst unter anderem Fernwärmeversorgung, Kälte- und Lüftungsanlagen, Druckluft sowie umfangreiche nutzungsspezifische Medienversorgungen für die Labor- und Forschungsbereiche. Für die Stromversorgung ist zusätzlich ein Netzersatzaggregat vorgesehen. Die Freianlagen gliedern sich in den funktionalen Betriebshof und einen begrünten Institutsgarten mit Aufenthalts- und Erholungsbereichen. Die Grundstücksentwässerung erfolgt im Trennsystem. Niederschlagswasser wird teilweise auf dem Grundstück versickert. Baustart und Bauende des Gewerkes gem. beiliegendem Terminplan.
+Lot title [DEU]: ZMT Neubau
+
+Lot description [DEU]:
+Für das Bauvorhaben ZMT Neubau sollen die Leistungen der Baustelleneinrichtung erbracht werden. erbracht werden.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 301190-2026
+Notice type: cn-standard
+Publication date: 2026-05-04+02:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 09: Estrich- und Bodenlegerarbeiten
+Notice title [ENG]: Germany – Screed works – Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 09: Estrich- und Bodenlegerarbeiten
+Procedure title [DEU]: Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 09: Estrich- und Bodenlegerarbeiten
+Buyer [DEU]: Stadt Großräschen
+CPV: 45262320, 45262321, 45432100
+Place of performance (NUTS): DE40B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-01+02:00
+Procedure identifier: a0f13168-4953-48b5-a04d-c4056d547f4d
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Großräschen beabsichtigt im Rahmen des mehrteilig angelegten Strukturwandelprojekts "CAMPUS IBA-Terrassen" Großräschen im 2. Bauabschnitt Teil 2 die Errichtung einer sog. Energiewerkstatt unter Einbeziehung der zugehörigen Freiflächen und technischen Ver- und Entsorgungsanlagen am Standort Seestraße 100 in 01983 Großräschen. Die vorliegende Ausschreibung betrifft das Los 09: Estrich- und Bodenlegerarbeiten
+Lot title [DEU]: Campus IBA-Terrassen - 2. BA/Teil 2 - Neubau Energiewerkstatt - Los 09: Estrich- und Bodenlegerarbeiten
+
+Lot description [DEU]:
+1. Abdichtungsarbeiten - ca. 630 m2 Abdichtung WU-Bodenplatte C25/30 mit FPD/PMBC (Reaktivabdichtung) 2. Estrichlegerarbeiten - ca. 610 m2 Heizestrich Typ A als Calciumsulfat-Fließestrich (CAF-C35-F7) (auf Trägersystem Noppenmatte mit FBH-Heizrohren, Wärmedämmung, Randdämmstreifen und Dehnungsfugenprofile, diese Leistungen bauseits von AN 18 Heizung) -> hiervon ca. 40 m2 Rampen- und Podestbereich, inkl. Estrichabstellung -> hiervon ca. 50 m2 Nenndicke 45 mm in den WC-Bereichen (FB-Belag Steinzeug-Bodenfliesen, AN 10 Fliesenarbeiten) -> hiervon ca. 560 m2 Nenndicke 50 mm in den restlichen Bereichen (FB-Belag Kautschukfliesen, eigene Leistung) - 21 Stück Aussparungen Bodentanks ELT, Anarbeitung an 2x Rohrdurchführungen etc. - ca. 50 m Trennschienen Belagswechsel / Dehnungsfugen, Estrichabstellung - 9 x CM-Messungen, Messprotokolle - ca. 25 m2 Schwimmender Zementestrich (CT C50 F5) auf Dämmschicht und WU-Bodenplatte (Windfänge, Sauberlaufzonen, kein Heizestrich) 3. Bodenbelagsarbeiten Flächen - Kautschukbodenbelag mit Zubehör - ca. 25 m2 Sauberlaufzonen auf Zementestrich (zwei Windfänge) - ca. 560 m2 Untergrundvorbereitung Calciumsulfat-Estrich als Unterlage für Kautschukfliesen - ca. 560 m2 Bodenbelag aus Kautschukfliesen (d=3,5 mm) liefern und verlegen -> inkl. Erstreinigung, Erstpflege und Schutzabdeckung -> hiervon ca. 390 m2 in hellgrau und ca. 180 m2 in dunkelgrau - Anschlüsse und Abschlüsse, Fugenausbildung - 21 Stück Bodentanks anarbeiten, 2 Stück Rohrdurchführungen - ca. 100 m Trennschienen Bodenbelagwechsel / Fugenprofile - ca. 80 m Anarbeiten Kautschukbodenbelag an Bauteilen ohne Sockelleisten - ca. 10 m2 Ableitungsfähiger Kautschukbodenbelag (d=2mm) im System (mit Kupferbändern im Ausgleich, R 11 ELT und R103 SiBeLe) 3. Bodenbelagsarbeiten Treppen - Kautschukbodenbelag - ca. 50 m2 Untergrundvorbereitung Stahlbeton-Fertigteil-Treppenstufen und Podeste (zwei Stahlbeton-Fertigteil-Treppen mit jeweils 13 Steigungen, eine gerade und eine L-förmig) - ca. 50 m2 Treppenstufen und Podeste mit Kautschukbelag (d=3,5 mm) belegen, inkl. Treppenkantenprofilen, Treppenwinkel und Anschlussprofilen 4. Sockelleisten - ca. 150 m PVC-Hartschaum Sockelleisten 60 mm hoch für Technikräume, Abstellräume, Treppenräume - ca. 180 mm Kautschuk-Sockelleisten 100 mm mit Dichtlippe - ca. 80 m gebogene Sockelleiste - Zulage

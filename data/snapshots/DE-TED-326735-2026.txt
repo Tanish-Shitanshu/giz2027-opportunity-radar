@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 326735-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 23 - Putzarbeiten (SHL 623-24)
+Notice title [ENG]: Germany – Plastering work – Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 23 - Putzarbeiten (SHL 623-24)
+Procedure title [DEU]: Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 23 - Putzarbeiten (SHL 623-24)
+Buyer [DEU]: Landesbetrieb Bau- und Liegenschaftsmanagement Sachsen-Anhalt (BLSA)
+Winner [DEU]: Komplett Bau Ringleben GmbH
+CPV: 45410000, 45262511, 45453100, 45214200
+Place of performance (NUTS): DEE08
+Procedure type: open
+Contract nature: works
+Total value: 120583.19 EUR
+Result value: 120583.19 EUR
+Procedure identifier: ae826f66-aa8f-40d5-ac88-9f2fc2224222
+Official language: DEU
+
+Procedure description [DEU]:
+Los 23 - Putzarbeiten
+Lot title [DEU]: Landesschule Pforta - Sanierung Schulgebäude, 2. TM Zentrales Schulgebäude; Teil 2 - Los 23 - Putzarbeiten
+
+Lot description [DEU]:
+Los 23 - Putzarbeiten: Baustelleneinrichtung ca. 400 m² Tapete entfernen ca. 400 m² Putz abstemmen, Teilflächen bis 2,5 m² ca. 1.500 m² Tiefengrund, saugende Untergründe ca. 1.500 m² Spritzbewurf, volldeckend, Bestand uneben ca. 1.500 m² Innenputz 2-lagig Kalkputzmörtel, Leibungen in unterschiedl. Tiefen ca. 300 m² Kalk-Dämmputz Fensterlaibung ca. 150 m² Calciumsilikat-Platte, d=40mm, HK-Nischen ca. 350 m² Kalkzementputz als Fliesen - Untergrund ca. 400 m Putzrisse aufweiten, verschließen ca. 300 m Schlitze verputzen ca. 60 St Schließen von Wanddurchführungen ca. 315 m² Schalung, Rauspund, Decke ca. 315 m² Putzträger Rippenstreckmetall ca. 315 m² Deckenputz 2-lagig Kalkputzmörtel Putzschäden ausbessern in Kleinstflächen Decke / Wände in unterschiedl. Größen ca. 120 m² Putz Giebel Nord Außenbereich 3-lagig Kalkputz HSNA herstellen

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 838687-2026
+Notice type: cn-standard
+Publication date: 2026-12-02+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau des Gästezentrums "Heimathafen" Kellenhusen - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau des Gästezentrums "Heimathafen" Kellenhusen - Rohbauarbeiten
+Procedure title [DEU]: Neubau des Gästezentrums "Heimathafen" Kellenhusen - Rohbauarbeiten
+Buyer [DEU]: Tourismus-Service Ostseebad Kellenhusen
+CPV: 45223220, 45262310, 45262311, 45262520, 45112000
+Place of performance (NUTS): DEF08
+Procedure type: open
+Contract nature: works
+Total value: 2341262.97 EUR
+Estimated value: 2341262.97 EUR
+Tender deadline: 2027-01-15+01:00
+Procedure identifier: 0bc600f8-e9f0-421c-be84-ca199aa5ff58
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten für den Neubau des nichtunterkellerten, zweigeschossigen Gästezentrums "Heimathafen" in Massivbauweise (Stahlbeton- und Kalksandsteinkonstruktion) im Deichvorland von Kellenhusen.
+Lot title [DEU]: Neubau des Gästezentrums "Heimathafen" Kellenhusen - Rohbauarbeiten
+
+Lot description [DEU]:
+Die Leistung umfasst im Wesentlichen: - Baustelleneinrichtung & -sicherung: Einrichtung und Vorhaltung für ca. 10 Monate (voraussichtlich April 2027 bis Januar 2028) inkl. Turmdrehkran (Ausladung bis 60 m), Absturzsicherungen sowie Einhaltung der LKN-Hochwasserschutzauflagen im Vordeichgelände. - Erdarbeiten & Wasserhaltung: Oberbodenabtrag, geböschter Baugrubenaushub (Bkl. 3), offene Wasserhaltung bis -3,00 m u. GOK, Herstellung von Schottertragschicht und Kiessand-Bettungsschicht, Einbau von Perimeterdämmung sowie Arbeitsraumverfüllung und Leitungsgräben. - Beton- und Stahlbetonarbeiten: Flachgründung auf unbewehrter Frostschürze, Streifen- und Einzelfundamenten, druckwasserdichter Aufzugsunterfahrt (WU-Beton) sowie tragender Stahlbetonsohle mit Sohlverdickungen. Tragende Stahlbeton-Innen- und Außenwände (inkl. geschossübergreifender Freiform-Wandscheiben mit Schrägausführung und runden Bullaugen-Aussparungen), Stahlbetonstützen, Unterzüge, wandartige Träger sowie Stahl-Beton-Verbundträger. Ortbetondecke über EG, Decke über 1. OG aus Ortbeton und Spannbeton-Hohldielen sowie Stahlbeton-Dachdecken und umlaufende Attika. Fertigteil-Stahlbetontreppenläufe sowie umfangreiche Innen- und Außentribünen-/Freitreppenanlagen. - Maurerarbeiten: Tragende und nichttragende Innenwände im EG und 1. OG aus Kalksandstein-Plansteinen (Wandstärken 11,5 cm bis 24,0 cm). - Abdichtungs- & Rohbau-Installationsarbeiten: Bituminöse Bauwerksabdichtung (KMB) mit Noppenbahnschutz an erdberührten Bauteilen, Entwässerungsgrundleitungen (PP-MD DN 110-150) unter/in der Sohle, Mehrsparten- und Fernwärme-Hauseinführungen, Blitzschutz-/Erdungsanlage sowie Aussparungen, Kernbohrungen und Betonsägearbeiten für die TGA. Hauptmassen aus den Ausschreibungsunterlagen: 1.750 m² Baugrubenaushub 5.300 m² Ortbeton Bauteilflächen 177 t Gesamtbewehrung Ortbeton 865 m² Mauerwerksfläche 360m² Außenwandabdichtung

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 655029-2026
+Notice type: can-standard
+Publication date: 2026-09-23+02:00
+Notice title [DEU]: Deutschland – Installation von Lüftungsanlagen – AES-SH -Raumlufttechnik_EX-Post
+Notice title [ENG]: Germany – Ventilation installation work – AES-SH -Raumlufttechnik_EX-Post
+Procedure title [DEU]: AES-SH -Raumlufttechnik_EX-Post
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+Winner [DEU]: AHD Lüftungsbau GmbH
+CPV: 45331210, 45331000, 45331200
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Total value: 318145.42 EUR
+Result value: 318145.42 EUR
+Procedure identifier: ef8d9eed-ec52-46a1-ae70-ea29a8f3718c
+Official language: DEU
+
+Procedure description [DEU]:
+Sanierung der Sporthalle der Albert-Einstein-Schule, 65824 Schwalbach am Taunus; Hauptgewerk: Raumlufttechnik
+Lot title [DEU]: AES-SH -Raumlufttechnik_EX-Post
+
+Lot description [DEU]:
+Der Main-Taunus-Kreis beabsichtigt die Sanierung der Sporthalle der Albert-Einstein-Schule, Ober der Röth 1-5 in 665824 Schwalbach am Taunus. Im Einzelnen sind folgende Arbeiten zu verrichten: Raumlufttechnik: - Demontage von 12 Zu- bzw. Abluftgeräten mit bis zu 20.000 m³/h - Demontage von 14 Kulissenschalldämpfern bis zu einer Größe von 1500/1500/1000 mm - Demontage von 6 Telefonieschalldämpfern bis DN 160 - Demontage von 12 Dachdurchführungen bis zu einer Größe von 1500/1500 mm inkl. Ansaug-/Ausblasbogen - Demontage von 12 Jalousieklappe für Luftkanal bis zu einer Größe 600 x 150 - Demontage von ca. 415 m² rechteckigen Lüftungskanälen aus verzinktem Kanalblech - Demontage von ca. 75 m Wickelfalzrohr aus verz. Stahlblech bis DN 160 - Demontage von ca. 20 m Alu-Flexrohr bis DN 160 - Demontage von ca. 43 rechteckigen Lüftungsgittern bis zu einer Größe von 825 x 225 mm - Demontage von ca. 38 St. Tellerventilen bis DN 160 - Erstellung von 2 Anschlüssen an bauseitige Nahwärmeleitung DN 65 - L+M von 1 St. Wetterfestes Zu-/Abluftgerät (+7.800/-7.800 m³/h) inkl. Kranbeistellung für Aufstellung auf Flachdach über EG und inkl. Zubehör - L+M von 1 St. Zu-/Abluftgerät (+2.470/-2.650 m³/h) inkl. Zubehör - L+M von 1 St. Zu-/Abluftgerät (+500/-500 m³/h) inkl. Zubehör - L+M von 6 St. Kanalrauchmeldern - L+M von ca. 525 m² rechteckigen Lüftungskanälen aus verz. Stahlblech inkl. Montage- und Befestigungsmaterial - L+M von ca. 395 m runden Wickelfalzrohren aus verz. Stahlblech (DN 125 - DN 450) inkl. Form- und Verbindungsstücken sowie Montage- und Befestigungsmaterial - L+M von ca. 60 St. Revisionsdeckel für Wickelfalzrohre - L+M von ca. 24 St. Ballwurfsichere Weitwurfdüsengitter bis zu einer Größe von 1.025 x 115 mm - L+M von ca. 9 St. Ballwurfsichere Lüftungsgitter bis zu einer Größe von 825 x 225 mm - L+M von ca. 24 St. Deckenluftdurchlässe für Zu- und Abluft inkl. Anschlusskasten - L+M von ca. 20 St. Tellerventilen bis DN 200 - L+M von 2 St. Dachdurchführungen für runde Lüftungsleitungen DN 250 inkl. Deflektorhaube - L+M von 1 St. Wetterschutzgitter aus Aluminium bis 1.197 x 347 mm - L+M von 4 St. Dachdurchführungen für rechteckige Lüftungsleitungen bis zu einer Größe von 600 x 500 mm inkl. Deflektorhaube - L+M von 2 St. rechteckigen Brandschutzklappen mit Motorantrieb bis 900 x 200 mm inkl. Vermörtelung von Ringspalten in Wänden - L+M von 5 St. runden Brandschutzklappen mit Motorantrieb bis DN 200 - L+M von 9 St. rechteckigen Konstant-Volumenstromreglern bis 600 x 300 mm - L+M von 17 St. runden Konstant-Volumenstromreglern bis DN 250 - L+M von 7 St. rechteckigen Kulissenschalldämpfern bis 900 x 500 x 2000 mm - L+M von 4 St. runden Rohrschalldämpfern bis DN 250 - L+M von 27 St. Telefonieschalldämpfern bis DN 250 - L+M von ca. 315 m² wetterfester Wärmedämmung an runden und eckigen Lüftungsleitungen im Außenbereich - L+M von ca. 40 m² Wärmedämmung aus Armaflex an runden und eckigen Lüftungsleitungen - Erstellung von ca. 30 Kernbohrungen in Wänden aus Mauerwerk oder Stahlbeton bis d300 mm Ausführungsfristen (§ 5 VOB/B): innerhalb von 12 Werktagen nach Zugang der Aufforderung durch den Auftraggeber (§ 5 Absatz 2 Satz 2 VOB/B). Die Aufforderung wird Ihnen voraussichtlich bis zum 31.08.2026 zugehen; Ihr Auskunftsrecht gemäß § 5 Absatz 2 Satz 1 VOB/B bleibt hiervon unberührt.

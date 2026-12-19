@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 849076-2026
+Notice type: cn-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Putzarbeiten – Neubau Verwaltungsgebäude 09.26a | Kreis Recklinghausen - VE 23.1 Putz- und Stuckarbeiten
+Notice title [ENG]: Germany – Plastering work – Neubau Verwaltungsgebäude 09.26a | Kreis Recklinghausen - VE 23.1 Putz- und Stuckarbeiten
+Procedure title [DEU]: Neubau Verwaltungsgebäude 09.26a | Kreis Recklinghausen - VE 23.1 Putz- und Stuckarbeiten
+Buyer [DEU]: Kreis Recklinghausen, Der Landrat
+CPV: 45410000
+Place of performance (NUTS): DEA36
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-04+01:00
+Procedure identifier: c393df0d-3cee-4b9b-923d-b4af56bef383
+Official language: DEU
+
+Procedure description [DEU]:
+Art und Umfang der Leistung: Ausführung von Innenputzarbeiten im Neubau eines dreigeschossigen Verwaltungsgebäudes mit Technikgeschoss. Die Leistungen umfassen die Untergrundvorbereitung von Stahlbeton- und Mauerwerksflächen sowie die Herstellung einlagiger Gips- und Kalkzementputzsysteme mit geglätteter Oberflächenqualität Q3 einschließlich Leibungen, Bauteilanschlüssen und ergänzender Nebenarbeiten. Im Wesentlichen bestehend aus: - Untergrundreinigung von Stahlbeton- und Mauerwerksflächen, ca. 4.240 m2 - Organische und mineralische Haftbrücken, ca. 4.045 m2 - Gipsputz B7, d = 15 mm, Q3, ca. 2.640 m2 - Kalkzementputz CS II, d = 15 mm, Q3, ca. 1.595 m2 - Putzarbeiten an Leibungen, Wandenden und Stützen, ca. 655 m - Kanten- und Putzabschlussprofile, ca. 1.430 m - Anputz- und Schlitzarbeiten, ca. 220 m - Schutzabdeckungen angrenzender Bauteile, ca. 1.770 m2 Besonderheiten der Maßnahme - Erhöhte Anforderungen an Oberflächenqualität und Ebenheit - Ausführungshöhen teilweise bis 8,50 m einschließlich erforderlicher Arbeitsgerüste - Schutz angrenzender Sichtbetonflächen SB3 sowie fertiggestellter Fenster- und Fassadenelemente - Abschnittsweise Ausführung in Abstimmung mit weiteren Gewerken Ausführungsfrist: Mit der Ausführung ist zu beginnen innerhalb von 12 Werktagen nach Zugang der Aufforderung durch den Auftraggeber (§ 5 Absatz 2 Satz 2 VOB/B), die innerhalb eines Zeitraums von drei Monaten nach Zuschlagserteilung ergeht. Die Aufforderung wird Ihnen unter diesen Voraussetzungen voraussichtlich bis zum 02.03.2027 zugehen; Ihr Auskunftsrecht gemäß § 5 Absatz 2 Satz 1 VOB/B bleibt hiervon unberührt. Die Leistung ist zu vollenden (abnahmereif fertig zu stellen) innerhalb von 30 Werktagen nach vorstehend angekreuzter Frist für den Ausführungsbeginn. Für die Berechnung dieser Ausführungsfrist gelten ausschließlich die Tage Montag bis Freitag als Werktage. Gesetzliche Feiertage am Ausführungsort werden nicht mitgerechnet. Weitere Einzelheiten entnehmen Sie der Leistungsbeschreibung.
+Lot title [DEU]: Neubau Verwaltungsgebäude 09.26a | Kreis Recklinghausen - VE 23.1 Putz- und Stuckarbeiten
+
+Lot description [DEU]:
+Art und Umfang der Leistung: Ausführung von Innenputzarbeiten im Neubau eines dreigeschossigen Verwaltungsgebäudes mit Technikgeschoss. Die Leistungen umfassen die Untergrundvorbereitung von Stahlbeton- und Mauerwerksflächen sowie die Herstellung einlagiger Gips- und Kalkzementputzsysteme mit geglätteter Oberflächenqualität Q3 einschließlich Leibungen, Bauteilanschlüssen und ergänzender Nebenarbeiten. Im Wesentlichen bestehend aus: - Untergrundreinigung von Stahlbeton- und Mauerwerksflächen, ca. 4.240 m2 - Organische und mineralische Haftbrücken, ca. 4.045 m2 - Gipsputz B7, d = 15 mm, Q3, ca. 2.640 m2 - Kalkzementputz CS II, d = 15 mm, Q3, ca. 1.595 m2 - Putzarbeiten an Leibungen, Wandenden und Stützen, ca. 655 m - Kanten- und Putzabschlussprofile, ca. 1.430 m - Anputz- und Schlitzarbeiten, ca. 220 m - Schutzabdeckungen angrenzender Bauteile, ca. 1.770 m2 Besonderheiten der Maßnahme - Erhöhte Anforderungen an Oberflächenqualität und Ebenheit - Ausführungshöhen teilweise bis 8,50 m einschließlich erforderlicher Arbeitsgerüste - Schutz angrenzender Sichtbetonflächen SB3 sowie fertiggestellter Fenster- und Fassadenelemente - Abschnittsweise Ausführung in Abstimmung mit weiteren Gewerken Weitere Einzelheiten entnehmen Sie der Leistungsbeschreibung.

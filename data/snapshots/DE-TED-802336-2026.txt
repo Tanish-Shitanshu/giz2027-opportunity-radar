@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 802336-2026
+Notice type: pin-only
+Publication date: 2026-11-18+01:00
+Notice title [DEU]: Deutschland – Gleisbauarbeiten – Rahmenvereinbarung für die Schraubenlochsanierung an Holzschwellen der DB InfraGO AG (RV HSS 2027ff)
+Notice title [ENG]: Germany – Track construction works – Rahmenvereinbarung für die Schraubenlochsanierung an Holzschwellen der DB InfraGO AG (RV HSS 2027ff)
+Procedure title [DEU]: Rahmenvereinbarung für die Schraubenlochsanierung an Holzschwellen der DB InfraGO AG (RV HSS 2027ff)
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+CPV: 45234116
+Place of performance (NUTS): DE712
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Rahmenvereinbarung für Schraubenlochsanierung von Holzschwellen in Gleisen und Weichen der DB InfraGO AG

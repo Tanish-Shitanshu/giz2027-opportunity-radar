@@ -1,0 +1,38 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 458845-2026
+Notice type: can-standard
+Publication date: 2026-07-03+02:00
+Notice title [DEU]: Deutschland – Bau von Eisenbahnbrücken – Vorabmaßnahmen Frankfurt - Heidelberg 2027
+Notice title [ENG]: Germany – Railway bridge construction work – Vorabmaßnahmen Frankfurt - Heidelberg 2027
+Procedure title [DEU]: Vorabmaßnahmen Frankfurt - Heidelberg 2027
+Buyer [DEU]: DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)
+Winner [DEU]: Adolf Lupp GmbH & Co. KG
+Winner [DEU]: STRABAG Rail GmbH
+Winner [DEU]: Hering Bahnbau GmbH
+CPV: 45221112, 45234100
+Place of performance (NUTS): DE711
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: c3270301-8c2c-455f-97a0-fc4636a06816
+Official language: DEU
+
+Procedure description [DEU]:
+Inhalt dieser Vergabe sind vorgezogene Vorabmaßnahmen im Jahr 2027 für die Generalsanierung des Hochleistungskorridors (GSH) Frankfurt-Heidelberg, der sogenannten „Main-Neckar-Bahn“ (Strecke 3601), im Jahr 2030. Diese Vorabmaßnahmen sind aufgrund dringender, technischer Bedarfe bereits frühzeitig durchzuführen, um die Betriebssicherheit der Strecke bis zur Realisierung des GSH-Projekts zu gewährleisten. Die Leistungen erstrecken sich über die Streckenabschnitte von Langen im Norden bis Heppenheim im Süden. Für die Leistungserbringung stehen in diesen Streckenabschnitten eine dreiwöchige Totalsperrung der Strecke 3601 sowie eine Wochenend-Totalsperrung der Strecke 3688 („S-Bahn-Strecke“) zur Verfügung. In dieser Zeit sollen die folgenden Maßnahmen durchgeführt werden: - 1:1 – Ersatz einer Dickblechbrücke (54 m²) - Arbeiten an insg. sechs Durchlässen (3x 1:1 – Ersatz, 2x Verrohrung, 1x Rückbau) - 1:1 – Ersatz von ca. 700 m Oberbau sowie Instandhaltungsarbeiten an drei Brücken, 4,1 km Gleisen und sechs Weichen.
+Lot title [DEU]: Los 1 - Durchlässe Nord
+Lot title [DEU]: Los 2 - Durchlässe Süd
+Lot title [DEU]: Los 3 - Dickblechbrücke EÜ km 54,362
+Lot title [DEU]: Los 4 - Oberbauarbeiten
+
+Lot description [DEU]:
+- Erneuerung eines Durchlasses, Verrohrung eines Durchlasses und Rückbau eines Durchlasses zwischen Streckenkilometer 15 und 23 - Instandhaltungsarbeiten an einer EÜ bei km 21,030
+
+Lot description [DEU]:
+- Erneuerung von zwei Durchlässen und Verrohrung eines Durchlasses zwischen km 45 und 46 - Instandhaltungsarbeiten an zwei EÜ‘en (km 46,110 und 49,611)
+
+Lot description [DEU]:
+- 1:1-Ersatz der Dickblechbrücke EÜ km 54,362
+
+Lot description [DEU]:
+- 1:1-Ersatz des Oberbaus im Bahnhof Darmstadt (zw. km 27 und 29) - Durcharbeitung von vier Weichen zw. km 12,5 und 13,7 - Durcharbeitung von zwei Weichen zw. km 49,3 und 52,5 - Durcharbeitung von 4,1 km Oberbau (zw. km 50,7 und 52,5)

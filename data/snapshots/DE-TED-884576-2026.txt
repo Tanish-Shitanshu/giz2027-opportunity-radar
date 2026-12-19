@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 884576-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauinstallationsarbeiten – Dämmarbeiten Schule
+Notice title [ENG]: Germany – Building installation work – Dämmarbeiten Schule
+Procedure title [DEU]: Dämmarbeiten Schule
+Buyer [DEU]: Regens-Wagner-Stiftung Erlkam als Rechtsträger von Regens Wagner Rottenbuch, vertreten durch die Direktion der Regens-Wagner-Stiftungen
+CPV: 45300000, 45320000, 45321000, 45330000
+Place of performance (NUTS): DE21N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-03-09+01:00
+Procedure identifier: 66f2b528-8778-4867-93b3-b3b751dce8ef
+Official language: DEU
+
+Procedure description [DEU]:
+Maßnahmennummer: DBR_RB03 Neubau Don-Bosco-Schule Rottenbuch
+Lot title [DEU]: Dämmung Schule und Schwimmbad
+
+Lot description [DEU]:
+RB 03 Schule-Wärmedämmung von Trinkwasserleitungen DN 15 bis DN 40 aus Mineralfaserschalen: 973 m-Wärmedämmung von Heizungsleitungen aus DN 15 bis DN 65 Mineralfaserschalen: 464 m-Dämmung von Armaturen Trinkwasser DN 15 bis DN 40: 79 St-Dämmung von Armaturen Heizung DN 25 bis DN 50: 27 St-Dämmung von Lüftungskanälen aus FEF: 68 m²-Dämmung von Lüftungskanälen aus Mineralfasermatten: 290 m²-R90 Brandschutzdurchführungen für metallische Rohre DN 15 bis DN 65: 21 StRB 16 Schwimmbad-Wärmedämmung von Trinkwasserleitungen DN 15 bis DN 80 aus Mineralfaserschalen: 170 m-Wärmedämmung von Heizungsleitungen DN 10 bis DN 150 aus Mineralfaserschalen: 469 m-Dämmung von Armaturen Trinkwasser DN 15 bis DN 50: 36 St-Dämmung von Armaturen Heizung DN 15 bis DN 150: 107 St-Dämmung von Lüftungskanälen aus FEF: 95 m²-Dämmung von Lüftungskanälen aus Mineralfasermatten: 140 m²-R90 Brandschutzdurchführungen für metallische Rohre DN 15 bis DN 65: 21 StGetrennte Rechnungsstellung für RB03 und RB16

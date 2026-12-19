@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 72994-2026
+Notice type: cn-standard
+Publication date: 2026-02-02+01:00
+Notice title [DEU]: Deutschland – Stahlbetonkonstruktionen – Neubau Bauhof Grimma; Stahlbeton Fertigteile
+Notice title [ENG]: Germany – Reinforced-concrete structures – Neubau Bauhof Grimma; Stahlbeton Fertigteile
+Procedure title [DEU]: Neubau Bauhof Grimma; Stahlbeton Fertigteile
+Buyer [DEU]: Stadtverwaltung Grimma
+CPV: 45223500
+Place of performance (NUTS): DED52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-05+01:00
+Procedure identifier: b07f0144-7c6b-4156-9d23-948d3832396a
+Official language: DEU
+
+Procedure description [DEU]:
+Fachlos - Stahlbeton-Fertigteile
+Lot title [DEU]: Neubau Bauhof Grimma; Stahlbeton Fertigteile
+
+Lot description [DEU]:
+Lieferung und Montage von Stahlbeton- Fertigteilstützen mit angeformten Fundamenten, für 2 Hallen, insgesamt ca. 45 Stück, Element- Gesamtlängen bis ca. 7,30 m. Lieferung und Montage von Sockelplatten (Stahlbetonfertigteile) für die beiden Hallen.

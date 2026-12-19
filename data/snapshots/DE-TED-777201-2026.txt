@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 777201-2026
+Notice type: cn-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus
+Notice title [ENG]: Germany – Structural shell work – Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus
+Procedure title [DEU]: Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus
+Buyer [DEU]: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle
+CPV: 45223220
+Place of performance (NUTS): DE945
+Procedure type: open
+Contract nature: works
+Total value: 8444130 EUR
+Estimated value: 8444130 EUR
+Tender deadline: 2026-12-15+01:00
+Procedure identifier: 4979512e-78b1-4f69-ad29-cf54e1040807
+Official language: DEU
+
+Procedure description [DEU]:
+Der Bauherr beabsichtigt den Neubau der Marion-Dönhoff-Schule mit Stadtteilhaus an der Möwenstraße 40 in 26388 Wilhelmshaven zu errichten. Es sind drei rechteckige Gebäude in konventioneller Betonbauweise, Stahlbetondecken (außer Sporthallendach, dort Trapezblech auf Holzbindern) und genutzten Flachdächern geplant, die mit Verbindungsgängen verbunden sind. Haus 1: Abmessung B/L ca. 31,5/ 45 m, 3-geschossig Haus 2: Abmessung B/L ca. 31,5/ 50 m, 3-geschossig Haus 3: Abmessung B/L ca. 45,5/ 69 m, 1- u. 2-geschossig Zunächst erfolgt ausschließlich die Ausführung der Rohbauarbeiten. Ca. ab Juli 2027 bis November 2028 werden Rohbau- und Ausbauarbeiten parallel durchgeführt. Das Baustellenumfeld ist durch Wohnbebauung, Bildungs- und Kinderbetreuungseinrichtungen, Sportanlagen und weitere öffentliche Nutzungen geprägt. Hieraus ergeben sich erhöhte Anforderungen an die Organisation des Baustellenverkehrs sowie an die Sicherung gegenüber unbeteiligten Dritten. Baustellen-, Liefer-, Fahrrad-, Fußgänger- und Individualverkehr überlagern sich im unmittelbaren Umfeld der Baumaßnahme. Die Zufahrt zur Baustelle erfolgt über die im Baustelleneinrichtungsplan ausgewiesenen Zufahrten und das bestehende öffentliche Straßennetz. Im Bereich der Möwenstraße bestehen verkehrliche Beschränkungen für Fahrzeuge über 7,5 t. Für den Baustellenverkehr liegt eine entsprechende Ausnahmegenehmigung des Bauherrn vor.
+Lot title [DEU]: Rohbauarbeiten - Erd-, Wasserhaltungs-, Entwässerungskanal-, Drän- und Versicker-, Mauer-, Beton-, Abdichtungsarbeiten, Entwässerungsanlagen, Elektrotechnische Anlagen nach ATV DIN 18300, 18305, 18306, 18308, 18330, 18331, 18336, 18381 und 18382 VOB Teil C
+
+Lot description [DEU]:
+Umfang der Leistung (ca.): Baustelleneinrichtung - Einrichten, Vorhalten, Räumen inkl. Kräne; 19900 m² Erd-Planum herstellen; 2700 m³ Bodenaushub; 3750 m³ Arbeitsräume verfüllen; 1060 t Bodenentsorgung; 1280 m Dränleitungen; 1080 Std. Betrieb Wasserhaltung (Vakuumanlage); 580 m Abwasserleitungen PP-MD; 480 Stk. Formstücke; 530 Stk. Rohraufhängungen; 7300 m² Sauberkeitsschicht; 6200 m² Stahlbeton-Bodenplatte; 6100 m² Abdichtung Bodenplatte; 1440 m³ Streifen- und Einzelfundamente; 580 Stk. Anschluss an vorhandene Bohrpfähle; 3370 m³ Ortbeton-Decken; 1960 m³ Ortbeton-Wände; 630 m³ Ortbeton Unterzüge, Stützen, Attiken; 30700 m² Schalung, überwiegend Sichtbeton SB 2 / SB 3; 1270 t Betonstahl B500; 330 Stk. Durchstanzbewehrung; 20 Stk. Fertigteil-Stützen; 20 Stk. Fertigteil-Treppenläufe und Podeste; 620 m² Fertigteil-Wandtafeln; 530 m² Mauerwerk Innenwände; 540 Stk. Einbaudosen und -tüllen; 370 m Installationsrohre

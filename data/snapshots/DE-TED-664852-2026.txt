@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 664852-2026
+Notice type: cn-standard
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten, Baureifmachung und Abräumung – Ersatzneubau Dreifeldsporthalle 100. Schule; Los 1 Abbrucharbeiten
+Notice title [ENG]: Germany – Demolition, site preparation and clearance work – Ersatzneubau Dreifeldsporthalle 100. Schule; Los 1 Abbrucharbeiten
+Procedure title [DEU]: Ersatzneubau Dreifeldsporthalle 100. Schule; Los 1 Abbrucharbeiten
+Buyer [DEU]: LESG Gesellschaft der Stadt Leipzig zur Erschließung, Entwicklung und Sanierung von Baugebieten mbH
+CPV: 45111000
+Place of performance (NUTS): DED51
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-26+01:00
+Procedure identifier: 48d343fe-6f8b-46d5-b756-377f45ebec0b
+Official language: DEU
+
+Procedure description [DEU]:
+Los 1 Abbrucharbeiten
+Lot title [DEU]: Ersatzneubau Dreifeldsporthalle 100. Schule; Los 1 Abbrucharbeiten
+
+Lot description [DEU]:
+Gegenstand der Ausschreibung ist der vollständige und selektive Rückbau der bestehenden Sporthalle einschließlich Anbauten sowie des ehemaligen Jugendtreffs. Die Leistungen umfassen die Baustelleneinrichtung, Entkernung und Schadstoffsanierung, insbesondere von Asbest- und KMF-haltigen Baustoffen, sowie den anschließenden konstruktiven Rückbau. Die Sporthalle ist als Stahlbeton-Fertigteilkonstruktion ausgeführt. Besondere Anforderungen bestehen beim abschnittsweisen Rückbau der vorgespannten VT-Faltendachkonstruktion sowie der Riegel und Stützen. Weiterhin sind Bodenplatten, Fundamente, nicht mehr benötigte Grundleitungen und befestigte Freianlagen zurückzubauen. Die anfallenden Materialien sind getrennt zu erfassen, zu deklarieren und fachgerecht zu verwerten bzw. zu entsorgen. Die Arbeiten erfolgen in unmittelbarer Nähe zur bestehenden Schule und unter Berücksichtigung des laufenden Schulbetriebes.

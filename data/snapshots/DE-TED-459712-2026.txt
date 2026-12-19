@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 459712-2026
+Notice type: cn-standard
+Publication date: 2026-07-03+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Autobahnen – RWBA Kortelbach
+Notice title [ENG]: Germany – Motorway construction works – RWBA Kortelbach
+Procedure title [DEU]: RWBA Kortelbach
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Westfalen
+CPV: 45233110
+Place of performance (NUTS): DEA5C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-09+02:00
+Procedure identifier: 894231fd-36f2-4fab-bf0c-6dc23b9f9e71
+Official language: DEU
+
+Procedure description [DEU]:
+Bau der RWBA Kortelbach - Errichtung einer Regenwasserbehandlungsanlage an der A44 und Ableitung über einen neuen Ablaufkanal in den Kortelbach
+Lot title [DEU]: RWBA Kortelbach
+
+Lot description [DEU]:
+Bodenaushub - ca. 5.610 m³ Bodeneinbau - ca. 1.200 m³ Rohrleitungen DN 900 - ca. 220 m, verlegen Rohrleitungen SWU DN 200 - ca. 40 m, verlegen Schottertragschicht 0/45 - ca. 870 m² Asphalttragschicht AC 32 TS - ca. 870 m² Asphaltbinderschicht AC 16 B S - ca. 870 m² Asphaltdeckschicht AC 11 D S - ca. 870 m² RWBA in Ortbeton - 1 Stk., ca. 40 m × 17 m × 6 m Schächte R1 / R2 / R4 in Ortbeton- 3 Stk.

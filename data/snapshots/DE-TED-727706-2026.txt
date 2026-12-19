@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 727706-2026
+Notice type: pin-only
+Publication date: 2026-10-21+02:00
+Notice title [DEU]: Deutschland – Bau von Fernstraßen – Verfügbarkeitsmodell A61, A65, A650 – Ausbau A61 AK Frankenthal - Speyer
+Notice title [ENG]: Germany – Trunk road construction work – Verfügbarkeitsmodell A61, A65, A650 – Ausbau A61 AK Frankenthal - Speyer
+Procedure title [DEU]: Verfügbarkeitsmodell A61, A65, A650 – Ausbau A61 AK Frankenthal - Speyer
+Buyer [DEU]: Bundesrepublik Deutschland (Bundesstraßenverwaltung), vertreten durch Die Autobahn GmbH des Bundes, diese vertreten durch die DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45233124
+Place of performance (NUTS): DEB34
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Planung, Bau, Erhaltung, Betrieb und anteilige Finanzierung der Bundesautobahn A61 vom Autobahnkreuz (AK) Frankenthal bis Speyer, der Bundesautobahn A65 vom Autobahndreieck (AD) Ludwigshafen bis zur Anschlussstelle (AS) Haßloch sowie der A650 von der AS Ludwigshafen-Stadt bis zur AS Friedelsheim

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 347073-2026
+Notice type: can-standard
+Publication date: 2026-05-21+02:00
+Notice title [DEU]: Deutschland – Bautischlerei-Einbauarbeiten – VE-305 Fenster, Pfosten-Riegel-Fassade
+Notice title [ENG]: Germany – Joinery and carpentry installation work – VE-305 Fenster, Pfosten-Riegel-Fassade
+Procedure title [DEU]: VE-305 Fenster, Pfosten-Riegel-Fassade
+Buyer [DEU]: Stadt Roth
+Winner [DEU]: Recal fensterbau GmbH
+CPV: 45420000, 45421000, 45421100, 45421144
+Place of performance (NUTS): DE25B
+Procedure type: open
+Contract nature: works
+Total value: 408802 EUR
+Result value: 408802 EUR
+Procedure identifier: d3ff0269-b51f-41f3-aa2a-80e01b4bf784
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau eines Hortgebäudes in einer Größe von ca. 43,50 m x 16,00 m. DasGesamtgebäude wird in Hybridbauweise errichtet. Die Geschossdecken und tragenden Wände bestehen aus Stahlbeton, die Außenwände aus Holzständerwänden mit Dämmung und Fassadenbekleidung und das Dach aus einer Holzkonstruktion mit Dämmung, Abdichtungund einer Aluminium-Stehfalzeindeckung. Die Ebenen weisen folgende Geschosshöhen auf:R O H B A U Seite 4 von 151 Hort Gartenstraße Roth 2022 VE-302 Rohbau PositionBeschreibung Menge Einh EP GP - Ebene E00 ca. 3,30 m Geschossdeckenhöhe OKRohfußboden zu UK Rohdecke Bruttogrundfläche: ca. 648 m² - Ebene E+1 ca. 3,33 mGeschossdeckenhöhe OK Rohfußboden zu UK Rohdecke Bruttogrundfläche ca. 677 m² -Ebene E+2 ca. 7,345 m Geschossdeckenhöhe OK Rohfußboden zu OK Wand Achse B (~UKDach) Bruttogrundfläche ca. 677 m².
+Lot title [DEU]: VE-305 Fenster, Pfosten-Riegel-Fassade
+
+Lot description [DEU]:
+-ca. 220 m² Aluminium-Rohrrahmenelemente als Fensterbänder, Türen -ca. 80 m² Aluminium Pfosten-Riegel-Fassade-ca. 250 m² Fenstermarkise-ca. 30 m² Glasabsturzsicherung

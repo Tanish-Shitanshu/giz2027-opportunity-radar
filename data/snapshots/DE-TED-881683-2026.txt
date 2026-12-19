@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 881683-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Estricharbeiten – Abbruch und Neubau Personalwohnheim Thoraxklinik Heidelberg gGmbH
+Notice title [ENG]: Germany – Screed works – Abbruch und Neubau Personalwohnheim Thoraxklinik Heidelberg gGmbH
+Procedure title [DEU]: Abbruch und Neubau Personalwohnheim Thoraxklinik Heidelberg gGmbH
+Buyer [DEU]: Thoraxklinik am Universitätsklinikum Heidelberg gGmbH
+Winner [DEU]: ESB Bau GmbH
+CPV: 45262320, 45262321, 45320000
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 39426.16 EUR
+Result value: 39426.16 EUR
+Procedure identifier: 6b1b35f5-5e66-47b4-97d4-cf36d50f0145
+Official language: DEU
+
+Procedure description [DEU]:
+Estricharbeiten
+Lot title [DEU]: Estricharbeiten
+
+Lot description [DEU]:
+- ca. 250 qm Ausgleichsschüttung Mineralstoff, d. ca. 20 mm - ca. 270 qm Trittschalldämmung EPS, d. ca. 30 mm - ca. 270 qm PE-Folie - ca. 270 qm Zementestrich, d. ca. 60 mm - ca. 1.300 qm ZE Heizestrich, d. ca. 65 mm - ca. 370 lfdm Randdämmstreifen PE-Schaum - ca. 170 lfdm Randdämmstreifen Mineralwolle

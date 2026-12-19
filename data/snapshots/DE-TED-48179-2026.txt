@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 48179-2026
+Notice type: can-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Hochschulen – Universität Regensburg - Neubau Vorklinikum
+Notice title [ENG]: Germany – Construction work for college buildings – Universität Regensburg - Neubau Vorklinikum
+Procedure title [DEU]: Universität Regensburg - Neubau Vorklinikum
+Buyer [DEU]: Staatliches Bauamt Regensburg
+Winner [DEU]: Teubl Bau- u. Zimmerei GmbH
+CPV: 45214300, 45223220
+Place of performance (NUTS): DE232
+Procedure type: open
+Contract nature: works
+Total value: 409557.62 EUR
+Result value: 409557.62 EUR
+Procedure identifier: de87b106-fa05-4df1-8a21-15c7d981740f
+Official language: DEU
+
+Procedure description [DEU]:
+25ERohbaurestarbeiten Rohbaurestarbeiten für den Neubau der Vorklinischen Medizin an der Universität Regensburg Schließen von Aussparungen und Einbringöffnungen Versetzten von bauseitigen Betonfertigteilen Erstellen von Maschinenfundamenten im Untergeschoss und Dachzentralen Ausheben und Verfüllen kleinerer Baugruben für Fundamente Ortbeton Maschinenfundamente inkl. Schalung und Bewehrung (36 Stück verschiedene Abmessungen) 55 m³ Schließen von Einbringöffnungen mit bauseitigen Betonfertigteilen 5 Stück Nicht tragende Mauerwerkswände 130 m² Aussparungen schließen in MW- und Stahlbetonwänden rechteckig und rund (anarbeiten Installation) 1.000 Stück Aussparungen schließen in Stahlbetondecken rechteckig und rund (anarbeiten Installation) 650 Stück Hinterfüllarbeiten 475 m³
+Lot title [DEU]: Universität Regensburg - Neubau Vorklinikum
+
+Lot description [DEU]:
+25ERohbaurestarbeiten Rohbaurestarbeiten für den Neubau der Vorklinischen Medizin an der Universität Regensburg Schließen von Aussparungen und Einbringöffnungen Versetzten von bauseitigen Betonfertigteilen Erstellen von Maschinenfundamenten im Untergeschoss und Dachzentralen Ausheben und Verfüllen kleinerer Baugruben für Fundamente Ortbeton Maschinenfundamente inkl. Schalung und Bewehrung (36 Stück verschiedene Abmessungen) 55 m³ Schließen von Einbringöffnungen mit bauseitigen Betonfertigteilen 5 Stück Nicht tragende Mauerwerkswände 130 m² Aussparungen schließen in MW- und Stahlbetonwänden rechteckig und rund (anarbeiten Installation) 1.000 Stück Aussparungen schließen in Stahlbetondecken rechteckig und rund (anarbeiten Installation) 650 Stück Hinterfüllarbeiten 475 m³

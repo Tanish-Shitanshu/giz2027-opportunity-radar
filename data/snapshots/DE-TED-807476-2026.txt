@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 807476-2026
+Notice type: cn-standard
+Publication date: 2026-11-20+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Estricharbeiten
+Notice title [ENG]: Germany – Construction work – Estricharbeiten
+Procedure title [DEU]: Estricharbeiten
+Buyer [DEU]: Bundesanstalt für Immobilienaufgaben, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe
+CPV: 45000000
+Place of performance (NUTS): DE737
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-21+01:00
+Procedure identifier: 8fd655b2-cec2-4632-b410-217a22c1df78
+Official language: DEU
+
+Procedure description [DEU]:
+Estricharbeiten (DIN 18 353);
+Lot title [DEU]: Estricharbeiten
+
+Lot description [DEU]:
+Vorbereitende Arbeiten Untergrund reinigen (Stahlbeton- Stahlsteindecken) 4.000 m² PE-Folie 0,2 mm als Trennlage 7.100 m² Randdämmstreifen 2.670 m Dämmschichten Trittschalldämmung EPS, 25-2 mm, WLG 040 3.550 m² Dämmung XPS, d = 25 mm, druckfest (> 200 bzw. > 500 kPa) 123 m² Ausgleichsschichten, zementgebundener Porenleichtmörtel Dicke 20 mm 535 m² Dicke über 20 bis 40 mm 870 m² Dicke über 40 bis 60 mm 640 m² Dicke über 60 bis 80 mm 1.070 m² Dicke über 80 bis 120 mm 430 m² Estrich Calciumsulfatfließestrich auf Dämmschicht, 3 kN/m², d = 40 mm 2.700 m² Calciumsulfatfließestrich auf Dämmschicht, 4 kN/m², d = 45 mm 80 m² Calciumsulfatfließestrich auf Dämmschicht, 5 kN/m², d = 50 mm 670 m² Calciumsulfatfließestrich auf Dämmschicht, 6 kN/m², d = 65 mm 95 m² Zementestrich CT-C30-F5 als Rampe 6 ,5 m² Anarbeiten an Durchdringungen, Aussparungen an Deckenöffnungen 28 St Randabstellungen, Abstellungen für Sauberlaufmatten 44 m Fugen Bewegungsfugen als Feldbegrenzung 180 m Bewegungsfugen verdübelt, mit Stahlprofil 8 m Sonstiges Schutzabdeckung Estrich 100 m² Güteprüfungen Estrich 8 St Feuchtigkeitsmessungen 12 St Dokumentation, Nachweisführung BNB

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 12512-2026
+Notice type: cn-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Bautischlerarbeiten – Stadt Cottbus - OV 04-2026 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 15: Tischlerarbeiten Innentüren
+Notice title [ENG]: Germany – Joinery work – Stadt Cottbus - OV 04-2026 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 15: Tischlerarbeiten Innentüren
+Procedure title [DEU]: Stadt Cottbus - OV 04-2026 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 15: Tischlerarbeiten Innentüren
+Buyer [DEU]: Stadtverwaltung Cottbus
+CPV: 45421000, 45000000, 45421100
+Place of performance (NUTS): DE402
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-02-03+01:00
+Procedure identifier: 5d787f13-85ac-42a8-8a82-5d563529c639
+Official language: DEU
+
+Procedure description [DEU]:
+Los 15: Tischlerarbeiten Innentüren
+Lot title [DEU]: Stadt Cottbus - OV 04-2026 - Neubau einer Trampolinhalle im Sportzentrum Cottbus - Los 15: Tischlerarbeiten Innentüren
+
+Lot description [DEU]:
+Insgesamt 23 Stück Innentürelemente, Objektbereich, Beanspruchungsklasse S, davon 11 Stück mit verglastem Oberlicht VSG, Farbe anthrazit, Stahlzarge beschichtet, Türblatt aus Holz-Vollspanplatte, Oberfläche HPL, Befestigung an Stahlbeton- und Trockenbauwänden, teilweise mit bauphysikalischen Anforderungen, einschließlich aller Beschläge und Anbauteile In Bauberatungen festgelegte und / oder in fortlaufend geführtem Bauablaufplan festgeschriebene Termine sind bindend.

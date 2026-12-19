@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 747686-2026
+Notice type: cn-standard
+Publication date: 2026-10-28+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Neubau der Nuthebrücke am Horstweg in Potsdam
+Notice title [ENG]: Germany – Construction work – Neubau der Nuthebrücke am Horstweg in Potsdam
+Procedure title [DEU]: Neubau der Nuthebrücke am Horstweg in Potsdam
+Buyer [DEU]: Landeshauptstadt Potsdam, Bereich Vergabemanagement
+CPV: 45000000, 45221000, 45221111, 45221113, 45221119, 45233120
+Place of performance (NUTS): DE404
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-30+01:00
+Procedure identifier: 19a09ee0-0d87-434a-8ac1-f9b9806bd1ec
+Official language: DEU
+
+Procedure description [DEU]:
+Die ausgeschriebene Bauleistung umfasst den Rückbau, Neubau einer überbrückenden Behelfsbrücke, den dazugehörigen Straßenbau und Neubau der Nuthebrücke inkl. Straßen- und Leitungsbau.
+Lot title [DEU]: Neubau der Nuthebrücke am Horstweg in Potsdam
+
+Lot description [DEU]:
+Wesentliche Bauhauptleistungen aus dem Teil-LV Behelfsbrücken: - Erschließung des Baufeldes - Baufeldfreimachung - Herstellung von Widerlagergründungen (Spundwandkonstruktion mit Verankerungen) - Anfüllen der Straßendämme, Hinterfüllung der Widerlagerbereiche - Lieferung, Einbau und Vorhaltung der Überbauten - Straßenausbau vor und hinter Bauwerk inkl. seitlicher Abfahrt zur Nuthe - Rückbau der Überbauten und der Widerlager- und Gründungselemente - Rückbau der Straßenbefestigungen und des Erdbaus - Renaturierung der in Anspruch genommenen Bereiche Wesentliche Bauhauptleistungen zur Straßenbrücke mit Zuordnung zu den entsprechenden Teil-LV Nuthebrücke - Erschließung des Baufeldes im Bauwerksbereich - Abbruch Straßenbereich bis UK Straßenoberbau und HK Widerlager (auf beiden Seiten) - Abbruch Brückenbauwerk inkl. Asphalt auf Bauwerk - Herstellung von Arbeitsebenen und Baugruben mit Spund-wandverbau - Herstellung von Bohrebenen und Tiefgründungsarbeiten - Herstellung der Widerlager und der Pfeiler - Anfüllen der Baugruben und Wiederausbau der Verbauten - Anfüllen bis UK Straßenoberbau - Herstellung der kombinierten Stahlbeton-/Verbundüberbau-ten - Abdichtung und Belagsarbeiten, Ausstattung - Decksicht auf Bauwerk in Gussasphalt - Geländeprofilierung im Brückenbereich - Anschlussarbeiten Straßenbau inkl. Planum

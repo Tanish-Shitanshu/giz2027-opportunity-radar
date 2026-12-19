@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 595828-2026
+Notice type: cn-standard
+Publication date: 2026-08-28+02:00
+Notice title [DEU]: Deutschland – Installation von Aufzügen – Errichtung eines Aufzugs zur Herstellung der Barrierefreiheit, Sicherung des 2. baulichen Rettungsweges und Erweiterung durch einen Ersatzneubau des Ernst-Abbe-Gymnasiums, Wartburgallee 60 in 99817 Eisenach
+Notice title [ENG]: Germany – Lift installation work – Errichtung eines Aufzugs zur Herstellung der Barrierefreiheit, Sicherung des 2. baulichen Rettungsweges und Erweiterung durch einen Ersatzneubau des Ernst-Abbe-Gymnasiums, Wartburgallee 60 in 99817 Eisenach
+Procedure title [DEU]: Errichtung eines Aufzugs zur Herstellung der Barrierefreiheit, Sicherung des 2. baulichen Rettungsweges und Erweiterung durch einen Ersatzneubau des Ernst-Abbe-Gymnasiums, Wartburgallee 60 in 99817 Eisenach
+Buyer [DEU]: Stadtverwaltung Eisenach
+CPV: 45313100, 50750000
+Place of performance (NUTS): DEG0R
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-30+02:00
+Procedure identifier: 84677d17-8852-45fa-b31b-687f25b02d0f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Eisenach beabsichtigt die Erweiterung des Ernst-Abbe-Gymnasiums am Standort Wartburgallee 60 durch einen massiven Erweiterungsneubau. Der Neubau wird parallel zur Grimmelgasse errichtet und schließt zweiseitig an die bestehende Sporthalle an. Das Gebäude hat folgende Hauptmaße: Länge: 55 m, Breite: 23 m, Höhe: 14 m, Anzahl der Geschosse: 3.Die Gründung erfolgt über Bohrpfähle, auf denen ein Tragrost aus Stahlbeton liegt. Die Baugrube wird mit einem Trägerbohlwandverbau gesichert. Die Konstruktion besteht hauptsächlich aus Stahlbeton, die Decken- und Wandbauteile werden in Ortbeton ausgeführt, ebenso der neue Aufzugsschacht. Treppenläufe und Podeste werden aus Fertigteilen bzw. Halbfertigteilen aus Stahlbeton hergestellt. Das Dach wird als Flachdach aus einer Stahlbetondecke mit umlaufender Attika ausgeführt.
+Lot title [DEU]: 2. BA Neubau Erweiterungsbau - Los 02: Personenaufzug
+
+Lot description [DEU]:
+- 1 Stück Personenaufzug, Bauart: Durchlader- Förderhöhe: ca. 11 m- Traglast: 680 kg- Anzahl Schachttüren: 7 Stück- Schachtmaße: B x T: 2.060 mm x 2.150 mm- Schachtkopf: 2.830 mm- Unterfahrt: 1.100 mm

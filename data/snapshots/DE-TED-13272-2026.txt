@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 13272-2026
+Notice type: can-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Brücken – L 121 OD Coswig (Anhalt) BW 0012 Ersatzneubau über die DB AG
+Notice title [ENG]: Germany – Construction work for bridges – L 121 OD Coswig (Anhalt) BW 0012 Ersatzneubau über die DB AG
+Procedure title [DEU]: L 121 OD Coswig (Anhalt) BW 0012 Ersatzneubau über die DB AG
+Buyer [DEU]: Landesstraßenbaubehörde Sachsen-Anhalt RB Ost
+Winner [DEU]: BiGe Hentschke Bau GmbH und KEMNA BAU Ost GmbH und Co. KG
+Winner [DEU]: Hentschke Bau GmbH
+Winner [DEU]: KEMNA BAU Ost GmbH & Co.KG
+CPV: 45221100
+Place of performance (NUTS): DEE0E
+Procedure type: open
+Contract nature: works
+Total value: 7133088.27 EUR
+Result value: 7133088.27 EUR
+Procedure identifier: da18a769-7fce-4049-bdcf-7bd7f50b8535
+Official language: DEU
+
+Procedure description [DEU]:
+L 121 OD Coswig (Anhalt) BW 0012 Ersatzneubau über die DB AG
+Lot title [DEU]: L 121 OD Coswig (Anhalt) BW 0012 Ersatzneubau über die DB AG
+
+Lot description [DEU]:
+L 121 BW 0012 OD Coswig Anhalt Ersatzneubau über die DB AG Brücken- und Ingenieurbau, Straßenbau Einfeldbauwerk, Spannbetonfertigteile lichte Weite: 25,44m, Breite zw. den Geländern: 12,50m, Bahnseitige Anpassungsmaßnahmen, Herstellung Verbauten, Stützwände, Straßenanschlüsse, Rückbau Bestandsbauwerk ca. 1700 m3 Stahlbeton ca. 140 m3 Spannbetonfertigteile 5 Stück ca. 220 m2 Gußasphalt 14 OLA-Maste erneuern, ca. 450 m Gleis stopfen ca. 2150 m Fahrdrahttausch

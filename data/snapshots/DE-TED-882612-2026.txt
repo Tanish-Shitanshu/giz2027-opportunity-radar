@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882612-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Gemeinde Nufringen - Investorenwettbewerb über die Errichtung von Doppelhäusern
+Notice title [ENG]: Germany – Construction work – Gemeinde Nufringen - Investorenwettbewerb über die Errichtung von Doppelhäusern
+Procedure title [DEU]: Gemeinde Nufringen - Investorenwettbewerb über die Errichtung von Doppelhäusern
+Buyer [DEU]: Gemeinde Nufringen
+CPV: 45000000, 71000000
+Place of performance (NUTS): DE112
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: f7176aa2-9ac7-4d3d-9620-a09810a13b9f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Nufringen hat die Baugebiete "Hinterer Steig Süd" und "Gansäcker" erschlossen. Die Baugebiete dienen Wohnzwecken und sind als allgemeines Wohngebiet festgesetzt. Im Rahmen eines Investorenwettbewerbs sucht die Gemeinde Nufringen einen Investor, der die Grundstücke Gansäcker 2 und 3 kauft und hierauf Wohnraum in Form von Doppelhäusern errichtet.
+Lot title [DEU]: Gemeinde Nufringen - Investorenwettbewerb über die Errichtung von Doppelhäusern
+
+Lot description [DEU]:
+Gegenstand des vorliegenden Vergabeverfahrens ist daher die Auswahl eines Investors für die Flurstücke 1554/1 und 1554/2 im Wohngebiet Gansäcker im Rahmen einer Konzeptvergabe. Der auszuwählende Investor soll die angebotene Fläche von insgesamt 1190,86 m² kaufen und nach näherer Maßgabe seines Konzepts bebauen. Hierbei hat der Investor insbesondere die Vorgaben der Gemeinde Nufringen aus dem Bebauungsplan sowie die Satzung über den Bebauungsplan zu beachten. Der Investor hat überdies folgende städtebauliche Kennwerte und Vorgaben insbeson-dere zu beachten: - Auf dem Grundstück sind Doppelhäuser zu errichten. Die von den Investoren eingereichten Konzepte werden verpflichtender Bestandteil des notariell zu beurkundeten Kaufvertrags. Dabei gelten folgende Ziele: - ein zukunfts- und sozialorientiertes innovatives Wohnbauvorhaben zu schaffen, - nachhaltige und ökologische Standards einzuhalten, Vorgesehener Vertragsschluss ist bis spätestens Frühjahr 2027 vorgesehen. Die bezugsfertige Fertigstellung der Neubauten muss spätestens drei Jahre nach Vertragsschluss erfolgen. Der Mindestkaufpreis beträgt 830 Euro je m2 Grundstücksfläche und daher 988.530,00 Euro.

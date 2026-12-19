@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 244160-2026
+Notice type: can-standard
+Publication date: 2026-04-10+02:00
+Notice title [DEU]: Deutschland – Installation von Jalousien – GAZ - Los 32 (Blendschutzanlagen, innen)
+Notice title [ENG]: Germany – Installation work of blinds – GAZ - Los 32 (Blendschutzanlagen, innen)
+Procedure title [DEU]: GAZ - Los 32 (Blendschutzanlagen, innen)
+Buyer [DEU]: Landkreis Vorpommern-Greifswald - Der Landrat
+Winner [DEU]: Henningsen GmbH & Co. KG
+CPV: 45421143, 45000000, 45421145
+Place of performance (NUTS): DE80N
+Procedure type: open
+Contract nature: works
+Total value: 65942.93 EUR
+Result value: 65942.93 EUR
+Procedure identifier: 73a73be5-fbf7-4347-8bf6-d6312efda23b
+Official language: DEU
+
+Procedure description [DEU]:
+Installation von Blendschutzanlagen (innen) im Rahmen der Errichtung des Neubaus des Gefahrenabwehrzentrums des Landkreis Vorpommern-Greifswald am Standort Greifswald. (Details s. Leistungsbeschreibung).
+Lot title [DEU]: GAZ - Los 32 (Blendschutzanlagen, innen)
+
+Lot description [DEU]:
+Es wird ein 3-geschossiges, rechteckiges Gebäude aus Stahlbeton errichtet. Das EG und das 1.OG erhalten eine kerngedämmte Fassade mit Verblendmauerwerk, das 2.OG erhält eine hinterlüftete Metallfassade. Das 2.OG kragt auf der Nordseite um ca. 2,5m aus. Das Dach besteht aus einem Flachdach auf dem Haustechnikgeräte verortet sind und einem Satteldach mit geringer Neigung unter 5 Grad. Beide Dächer sind mit PV-Modulen belegt und erhalten eine extensive Dachbegrünung. - BGF: ca. 4.550 qm - Gebäudeabmessung: ca. 62,5 m x 24,0 m

@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00484619
+Notice type: Contract Award
+Notice date: 30-Nov-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN TAMILNADU AED CAT VAIGAI SMS PKG.2
+Bid description: Construction of Silt monitoring station in Myladumparai Village and Kadamaligundu block of Theni District
+Procurement group: CW
+Procurement method: RFQ - Request for Quotations
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN TAMILNADU AED CAT VAIGAI SMS PKG.2
+Procurement Method:RFQ-Request for Quotations
+Scope of Contract:Construction of Silt monitoring station in Myladumparai Village and Kadamaligundu block of Theni District
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/19
+Duration of Contract
+4 Month(s)
+Awarded Bidder(s):
+S MURUGAN SME CONSTRUCTION EARTH MOVERS (1146685)
+[REDACTED]
+Country: India
+Bid Price at Opening
+INR 3262998.00
+Evaluated Bid Price
+INR 3262998.00
+Signed Contract price
+INR 3262998.00
+[REDACTED]

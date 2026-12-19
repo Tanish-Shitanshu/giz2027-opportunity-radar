@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 573073-2026
+Notice type: cn-standard
+Publication date: 2026-08-19+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – ANS33 - Studierendenwohnheim Schwetzingen, August-Neuhaus-Straße
+Notice title [ENG]: Germany – Structural shell work – ANS33 - Studierendenwohnheim Schwetzingen, August-Neuhaus-Straße
+Procedure title [DEU]: ANS33 - Studierendenwohnheim Schwetzingen, August-Neuhaus-Straße
+Buyer [DEU]: Studierendenwerk Heidelberg AöR
+CPV: 45223220
+Place of performance (NUTS): DE128
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-01+02:00
+Procedure identifier: a83bd2a9-8245-43bb-8ee4-363d8a80d182
+Official language: DEU
+
+Procedure description [DEU]:
+Studierendenwerk Heidelberg AöR plant den Neubau eines Studierendenwohnheims in Schwetzingen. Das Studierendenwerk Heidelberg AöR investiert kontinuierlich in den Neubau, die Erweiterung und die Modernisierung studentischen Wohnraums in Heidelberg und der Region. Das Studierendenwerk Heidelberg AöR freut sich über das Interesse leistungsfähiger und engagierter Unternehmen und lädt diese ein, sich an den jeweiligen Vergabeverfahren zu beteiligen.
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau eines Studierendenwohnheims für das Studierendenwerk Heidelberg AöR in der August-Neuhaus-Straße 33, Schwetzingen, mit 96 Wohnplätzen (89 Einzelapartments, eine Dreier- sowie zwei Zweier-Wohngemeinschaften) auf vier Ebenen. Das drei- bis viergeschossige Gebäude (BGF ca. 3.390 m², davon ca. 657 m² Sockelgarage; BRI ca. 9.864 m³) wird in Stahlbeton- und Mauerwerksbauweise überwiegend auf Streifenfundamenten errichtet. Die Sockelgarage bietet 22 PKW- und ca. 34 Fahrradstellplätze; im Außenbereich entstehen zusätzlich 9 PKW- und ca. 64 Fahrradstellplätze. Gegenstand dieser Ausschreibung sind die Rohbauarbeiten mit im Wesentlichen folgenden Leistungsbereichen: - Baustelleneinrichtung (u. a. Bauzaun/Schnurgerüste, Container, Baustraße/Lagerplätze, Bauwasser- und Baustromversorgung, Entwässerung Baustellen-WC) - Verbauarbeiten - Erdarbeiten (inkl. Rohrgräben) - Entwässerungskanalarbeiten (Schmutzwasser, Kontrollschächte Außenbereich) - Mauerarbeiten - Stahlbetonarbeiten (Gründung, Bodenplatten, Wände, Decken, Stützen, Treppen und Podeste, Unter- und Überzüge, Bewehrung, Betoneinlegearbeiten, Einbauteile, Perimeterdämmung) - Abdichtungsarbeiten (Sockelgeschoss, gegen Tausalze, Notabdichtung Flachdächer) - Pflasterarbeiten Sockelgeschoss - Leerrohrverlegung Elektro - Wasseranschluss

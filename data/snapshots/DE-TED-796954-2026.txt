@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 796954-2026
+Notice type: cn-standard
+Publication date: 2026-11-17+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – 2. Bauabschnitt Sanierung und Erweiterung der Pavillons - Wilhelm-Leuschner-Schule, Wiesbaden Kostheim
+Notice title [ENG]: Germany – Structural shell work – 2. Bauabschnitt Sanierung und Erweiterung der Pavillons - Wilhelm-Leuschner-Schule, Wiesbaden Kostheim
+Procedure title [DEU]: 2. Bauabschnitt Sanierung und Erweiterung der Pavillons - Wilhelm-Leuschner-Schule, Wiesbaden Kostheim
+Buyer [DEU]: Landeshauptstadt Wiesbaden - Der Magistrat - Hochbauamt
+CPV: 45223220
+Place of performance (NUTS): DE714
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-18+01:00
+Procedure identifier: f733d4ff-557c-453f-a77a-a9c47194b3e2
+Official language: DEU
+
+Procedure description [DEU]:
+Los A43 Rohbau-, Erd-und Abbrucharbeiten
+Lot title [DEU]: 2. Bauabschnitt Sanierung und Erweiterung der Pavillons - Wilhelm-Leuschner-Schule, Wiesbaden Kostheim
+
+Lot description [DEU]:
+Umfang der wesentlichen Arbeiten: ca. 2.300 m³ Boden lösen, lagern/ transportieren, entsorgen ca. 750 m³ Flächenfilter/Arbeitsraumverfüllung, Schotter 0/32 ca. 180 m³ Ortbeton Streifenfundament Stahlbeton C20/25 XC2 ca. 1015 m² Ortbeton Bodenpl. Stahlbeton C20/25 XC2 D 18cm ca. 20 m² Ortbeton Innenwand Stahlbeton C 25/30 XC1 W0 D 25cm ca. 900 m² Perimeterdämmung PS-Hartschaum ca. 20 m³ Streifenfundament Fertigteil C25/30 (15 St) ca. 45 t Bewehrung, Kleineisenteile, Bewehrungsanschlüsse ca. 100 m² MW-Wänden aus Porenbetonsteinen, d=30 cm ca. 90 St Betonsanierung: Entrosten, Korrosionsschutz, Haftbrücke ca. 160 m² Abbruch Bestandsbauteile aus Beton und Bimsplatten ca. 30 St Wandöffnungen/ Fensteröffnungen, Türöffnungen erweitern ca. 47 St Ertüchtigung vorh. Fensteröffnung mit Stahlrundstütze L 3,00 m, S235 ca. 470 m² Abbruch Fensterelemente, prov. Verschließen ca. 28 St Öffnungen im Dach je ca. 1m² und Abfangung ca. 60 m² Bodenplatte öffnen und wieder zu betonieren ca. 50 m² Öffnungen ausmauern mit Kalksandstein 1 psch Nahwärmeleitung Anbindung Gebäude H: Demontage / Außerbetriebnahme ca. 90 m Abbruch / Demontage Wasserleitungen ca. 25 m² Abbruch Bodenplatte ca. 250 m³ Erdarbeiten / Rohrgräben ca. 52 m Nahwärmeleitung ca. 130 m Schmutzwasserleitung ca. 120 kg Aufhänge- und Stützkonstruktion aus verzinktem Stahl ca. 3 St Kontrollschächte ca. 180 t Entsorgung / Transport ca. 700 m Ringerder, Edelstahl V4A ca. 350 m Fundamenterder waagrecht/senkrecht FL30x3,5 St/tZn ca. 804 m Kabelschutzrohre / Leerrohrtrasse ca. 100 St Gebäudeeinführung durch Bestandskellerwand 1 St Kabelschacht

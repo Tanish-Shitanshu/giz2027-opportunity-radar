@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 415680-2026
+Notice type: cn-standard
+Publication date: 2026-06-17+02:00
+Notice title [DEU]: Deutschland – Bau von Mehrzweck-Sportanlagen – MZH - Metall-/Glas-Fassade
+Notice title [ENG]: Germany – Multi-purpose sports facilities construction work – MZH - Metall-/Glas-Fassade
+Procedure title [DEU]: MZH - Metall-/Glas-Fassade
+Buyer [DEU]: Stadt Baunach
+CPV: 45212220, 45212225, 45421132, 45421131, 45421130, 45421100, 45443000, 45223110, 45262670, 45441000, 45261400
+Place of performance (NUTS): DE245
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-31+02:00
+Procedure identifier: da629bb6-4f3e-414a-9f17-8dec96dec7c0
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand des Beschriebs sind die Arbeiten zu Metall-/Glasfassaden, Außen- und Innentüren aus Metall bzw. Metallfenster inkl. RWA-Öffnungen und deren Steuerungen für den geplanten Neubau der Mehrzweckhalle Baunach, mit allen dazugehörigen Maßnahmen. Das Grundstück liegt am östlichen Ortsrand von Baunach. Es wird über die Bahnhofstraße angefahren. Eingegrenzt wird das Gelände im Norden vom Bahnhof Baunach, im Nordwesten von der Bahnhofstraße, im Osten von der Bahnlinie und im Süden vom Sportplatz. Adresse: Bamberger Str. 1, 96148 Baunach Grundstück: Flur Nr. 2240 Grundstücksfläche: 7653 m² Grundfläche geplantes Gebäude: 2394 m² Grundfläche geplantes Gebäude + befestigte Außenanlagen: 5096 m² BGF: 3045 m² BRI: 19.400 m³ Fassadenfläche ca. 120 m² Anzahl der Einzelfenster-Elemente ca. 45 Stk. Anzahl der Außen- und Innentüren ca. 13 Stk. Das Gebäude ist eine Stahlbetonkonstruktion mit je einer Stahlkonstruktion für die Mehrzweckhalle und das Foyer (Fassaden-, Fenster- und Türanschlüsse an Stahlbeton mit WDVS).
+Lot title [DEU]: MZH - Metall-/Glas-Fassade
+
+Lot description [DEU]:
+Gegenstand des Beschriebs sind die Arbeiten zu Metall-/Glasfassaden, Außen- und Innentüren aus Metall bzw. Metallfenster inkl. RWA-Öffnungen und deren Steuerungen für den geplanten Neubau der Mehrzweckhalle Baunach, mit allen dazugehörigen Maßnahmen. Das Grundstück liegt am östlichen Ortsrand von Baunach. Es wird über die Bahnhofstraße angefahren. Eingegrenzt wird das Gelände im Norden vom Bahnhof Baunach, im Nordwesten von der Bahnhofstraße, im Osten von der Bahnlinie und im Süden vom Sportplatz. Adresse: Bamberger Str. 1, 96148 Baunach Grundstück: Flur Nr. 2240 Grundstücksfläche: 7653 m² Grundfläche geplantes Gebäude: 2394 m² Grundfläche geplantes Gebäude + befestigte Außenanlagen: 5096 m² BGF: 3045 m² BRI: 19.400 m³ Fassadenfläche ca. 120 m² Anzahl der Einzelfenster-Elemente ca. 45 Stk. Anzahl der Außen- und Innentüren ca. 13 Stk. Das Gebäude ist eine Stahlbetonkonstruktion mit je einer Stahlkonstruktion für die Mehrzweckhalle und das Foyer (Fassaden-, Fenster- und Türanschlüsse an Stahlbeton mit WDVS).

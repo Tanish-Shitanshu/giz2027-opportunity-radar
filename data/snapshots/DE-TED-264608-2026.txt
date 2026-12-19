@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 264608-2026
+Notice type: can-standard
+Publication date: 2026-04-17+02:00
+Notice title [DEU]: Deutschland – Bau von Kläranlagen – Klärwerk - Bauleistungen
+Notice title [ENG]: Germany – Sewage-treatment plant construction work – Klärwerk - Bauleistungen
+Procedure title [DEU]: Klärwerk - Bauleistungen
+Buyer [DEU]: Landeshauptstadt Erfurt, Stadtverwaltung, Stadtkämmerei, Verdingungsstelle
+Winner [DEU]: B & V Hoch-, Kabel- und Tiefbau GmbH
+CPV: 45252100
+Place of performance (NUTS): DEG01
+Procedure type: open
+Contract nature: works
+Total value: 5192269.89 EUR
+Result value: 5192269.89 EUR
+Procedure identifier: aa747764-4fcb-4bb5-82e2-ed31696a46a3
+Official language: DEU
+
+Procedure description [DEU]:
+Klärwerk Erfurt-Kühnhausen Ersatzneubau NKB 1-4 BA 2: Neubau NKB 3 und 4 Los 1 – Bauleistungen Ca. 13.750 m³ Erdarbeiten Ca. 2.550 m³ Beton-/Stahlbetonabbruch 2 St Demontage Ausrüstung NKB (Räumerbrücke, Rinne, Armaturen, sonstiges) Ca. 3.570 m² Verbau, Spundwand, tw. mit Vorbohren Ca. 1.850 m² Verbau Gräben Ca. 1.350 m Mikropfähle (174 St) Ca. 9 m Kanal-/Rohrleitungsbau, DN 1200 Ca. 45 m Kanal-/Rohrleitungsbau, DN 1000 Ca. 21 m Kanal-/Rohrleitungsbau, DN 900 Ca. 96 m Kanal-/Rohrleitungsbau, DN 800 Ca. 89 m Kanal-/Rohrleitungsbau, DN 700 Ca. 105 m Kanal-/Rohrleitungsbau, DN 400 Ca. 170 m Rohrleitungsbau, DN 80-250 Ca. 1 St Fertigteilschacht, Kanal, D=1.500 mm Ca. 1 St Fertigteil-Polygonschacht Ca. 1 St Ortbeton-Polygonschacht Ca. 150 m Kabelschutzrohre Ca. 3.040 m³ Stahlbetonarbeiten Ca. 2 t Stahlbauarbeiten Ca. 15 m Edelstahlleitung DN 400 mit diversen Formstücken und Flanschen Ca. 10 m Edelstahlleitung DN 800 mit diversen Formstücken und Flanschen Ca. 2 St Absperrschieber DN 700 Ca. 2 St Absperrschieber DN 400 Ca. 2 St Regelschieber DN 400 einschl. E-Antrieb und Steuerung Ca. 1 St Absperrschieber 2000 x 2000 mm Ca. 1.025 m² Betonoberbau für Gehwege, Fahrbahnen und sonstige Flächen Ca. 310 m Bordsteine, verschiedene Ausführungen Ca. 5.500 m² Rasenansaat sowie Abbruch-, Betonschneide-, Oberboden-, Abdichtungs-, sonstige Metallbau-, Maler-, Fugen-, Sichtbetonarbeiten, Werksplanungen
+Lot title [DEU]: Klärwerk - Bauleistungen
+
+Lot description [DEU]:
+Klärwerk Erfurt-Kühnhausen Ersatzneubau NKB 1-4 BA 2: Neubau NKB 3 und 4 Los 1 – Bauleistungen Ca. 13.750 m³ Erdarbeiten Ca. 2.550 m³ Beton-/Stahlbetonabbruch 2 St Demontage Ausrüstung NKB (Räumerbrücke, Rinne, Armaturen, sonstiges) Ca. 3.570 m² Verbau, Spundwand, tw. mit Vorbohren Ca. 1.850 m² Verbau Gräben Ca. 1.350 m Mikropfähle (174 St) Ca. 9 m Kanal-/Rohrleitungsbau, DN 1200 Ca. 45 m Kanal-/Rohrleitungsbau, DN 1000 Ca. 21 m Kanal-/Rohrleitungsbau, DN 900 Ca. 96 m Kanal-/Rohrleitungsbau, DN 800 Ca. 89 m Kanal-/Rohrleitungsbau, DN 700 Ca. 105 m Kanal-/Rohrleitungsbau, DN 400 Ca. 170 m Rohrleitungsbau, DN 80-250 Ca. 1 St Fertigteilschacht, Kanal, D=1.500 mm Ca. 1 St Fertigteil-Polygonschacht Ca. 1 St Ortbeton-Polygonschacht Ca. 150 m Kabelschutzrohre Ca. 3.040 m³ Stahlbetonarbeiten Ca. 2 t Stahlbauarbeiten Ca. 15 m Edelstahlleitung DN 400 mit diversen Formstücken und Flanschen Ca. 10 m Edelstahlleitung DN 800 mit diversen Formstücken und Flanschen Ca. 2 St Absperrschieber DN 700 Ca. 2 St Absperrschieber DN 400 Ca. 2 St Regelschieber DN 400 einschl. E-Antrieb und Steuerung Ca. 1 St Absperrschieber 2000 x 2000 mm Ca. 1.025 m² Betonoberbau für Gehwege, Fahrbahnen und sonstige Flächen Ca. 310 m Bordsteine, verschiedene Ausführungen Ca. 5.500 m² Rasenansaat sowie Abbruch-, Betonschneide-, Oberboden-, Abdichtungs-, sonstige Metallbau-, Maler-, Fugen-, Sichtbetonarbeiten, Werksplanungen

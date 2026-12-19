@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 207144-2026
+Notice type: cn-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Rathaus Erbach - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Neubau Rathaus Erbach - Rohbauarbeiten
+Procedure title [DEU]: Neubau Rathaus Erbach - Rohbauarbeiten
+Buyer [DEU]: Stadt Erbach
+CPV: 45223220
+Place of performance (NUTS): DE145
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-29+02:00
+Procedure identifier: c1fe705e-407a-4aad-8a2e-d01a6791a877
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Neubau Rathaus Erbach - Rohbauarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung AN mit Kran, Kranvorhaltung für Folgegewerke. Erdarbeiten: ca. 1150 cbm Fundament-, Rohrleitungs- und Restaushub incl. Abfuhr und Verwertung ca. 1380 cbm Verfüllen Arbeitsraum Entwässerungsarbeiten: ca. 250 m Grundleitungen ca. 110 m Druckleitungen ca. 130 m Entwässerungsrinnen Abdichtung ca. 300 m2 Dämmarbeiten ca. 165 m2 Asphaltschicht Tiefgaragenrampe Betonbauteile ca. 130 cbm Fundamentbeton ca. 1200 m2 Sauberkeitsschicht ca. 1200 m2 Bodenplatte25 cm, WU Integration bauseitige Geothermie ca. 190 cbm Wände WU / 625 m2 Schalung ca. 500 cbm Wände / 1250 m2 Schalung / 600 m2 SB3 ca. 650 cbm Decken / 2250 m2 Schalung ca. 165 cbm Stützen und Unterzüge SB3 Betonfertigteile 16 St Treppenläufe 6 St Lichtschächte Baustahl ca. 360 to Mauerwerk ca. 40 m2 Einlegearbeiten für Elektro und Blitzschutz

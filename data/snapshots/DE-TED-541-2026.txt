@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 541-2026
+Notice type: pin-only
+Publication date: 2026-01-02+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Schulen oder Forschungsanstalten – Generalsanierung der Dreifachsporthalle Weißenburg
+Notice title [ENG]: Germany – Construction work for buildings relating to education and research – Generalsanierung der Dreifachsporthalle Weißenburg
+Procedure title [DEU]: Generalsanierung der Dreifachsporthalle Weißenburg
+Buyer [DEU]: Landkreis Weißenburg-Gunzenhausen
+CPV: 45214000, 45262310, 45262500, 45262212
+Place of performance (NUTS): DE25C
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Die Dreifachsporthalle Weißenburg wird ab voraussichtlich April 2026 kernsaniert.

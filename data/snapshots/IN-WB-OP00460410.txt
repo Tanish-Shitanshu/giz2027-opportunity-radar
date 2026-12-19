@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00460410
+Notice type: Contract Award
+Notice date: 04-Aug-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-266651-CW-RFB
+Bid description: Protection Work of Damaged Portion near RT Wall of Diversion Channel of Ukai Dam.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-266651-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Protection work to damaged portion near the Right Training (RT) wall of the diversion channel of Ukai Dam.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2021/12/31
+Duration of Contract
+11 Month(s)
+Awarded Bidder(s):
+MESARS JAYSHREE NYU CHAMUNDA CONSRUCTION COMPANY (1111613)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 20795992.20
+Signed Contract price
+INR 20795992.20
+[REDACTED]

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 327682-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Modernisierung GS Dorschbergschule - Rohbauarbeiten
+Notice title [ENG]: Germany – Demolition work – Modernisierung GS Dorschbergschule - Rohbauarbeiten
+Procedure title [DEU]: Modernisierung GS Dorschbergschule - Rohbauarbeiten
+Buyer [DEU]: Stadtverwaltung Wörth am Rhein
+CPV: 45111100, 45223220
+Place of performance (NUTS): DEB3E
+Procedure type: open
+Contract nature: works
+Procedure identifier: a568b599-38fa-4c6d-9957-965c84ea1615
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Dorschberg in Wörth a. Rh. wurde 1966 baulich errichtet und liegt hinter dem Mittelbau der Carl–Benz–Gesamtschule in Wörth am Rhein Die Grundschule besteht aus vier Gebäudeteilen, zu welchen ein ein- bzw. zweigeschossiger Gebäudeteil mit Verbindungsgängen gehört sowie eine Pausenhalle mit einem Verwaltungstrakt und einem eingeschossigen Pavillonbau mit vier Pavillongebäuden. Die Gebäude sind mit Pausengängen verbunden und verfügen über zwei Toilettengebäude. Die ein- bis zweigeschossigen Gebäude wurden in massiver Bauweise mit Beton-Fertigteilen errichtet und weisen Flachdächer in unterschiedlichen Höhenlagen mit umlaufender Attika auf und wurden bis heute mehrfach saniert und modernisiert. Mitte der 1990er Jahre fand eine Betonsanierung statt. In diesem Zuge wurde ein Wärmedämm-Verbundsystem und die Alucobond-Verkleidungen der Attiken und der Fertigteilstützen angebracht. Wesentliche bauliche Maßnahmen - Der bestehende eingeschossige Klassentrakt wird aufgestockt und der bisherige Innenhofbereich zwischen den beiden bestehenden Klassentrakten wird geschlossen und überdacht. Hierzu wird die nicht ausreichend tragfähige Spannbetondecke über dem nördlichen Klassentakt zurück gebaut und durch eine neue Stahlbeton-Massivdecke ersetzt. - Das neue Obergeschoss wird in vorgefertigter Holzbauweise mit tragenden Wänden als Massivholzkonstruktion bzw. Holzständerkonstruktion und oberster Geschossdecke als Brettsperrholzkonstruktion errichtet. - Die zentrale Aula wird mit einer Glasdachkonstruktion versehen. - Die Spannbetondecke im Flurbereich über dem bestehenden Kriechkeller des Nordtraktes muss durch Stahlträger ertüchtigt werden. - Kleinteilige Grundrissänderungen im Bestand - Die Pavillons werden entkernt und zur erweiterten überdachten Pausenhoffläche - Verbesserung des Wärmeschutzes sämtlicher Gebäudehüllflächen (Dachflächen, Fenster, hinterlüftete Holzfassaden, Kellerdeckendämmung) - Modernisierung der technischen Gebäudeausrüstung inkl. kontrollierten Lüftungseinrichtung mit Wärmerückgewinnung, energiesparender Beleuchtungssysteme, Gebäudeautomation, einschließlich der digitalen Anforderungen an Schulgebäude - Optimierung des Brandschutzes und Umsetzung des schulischen Schutzkonzepts
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Baustelleneinrichtung (Schutzzaun, Turmdrehkran, Sanitärcontainer stellen); Erdarbeiten (Vorbereitung Baustellenverkehrsfläche, Baugrube); 90 m Entwässerungskanalarbeiten (Erdarbeiten und erdverlegte Leitungen); 161 t konstruktiver Betonrückbau (Spannbeton-Fertigteildecke, Verbindungsgänge und Kamin); 175 Stk. Durchbrüche und Kernbohrungen Bestand; 150 m² Mauerarbeiten; 16 Stk. Ertüchtigung Bestandsdecke KG (Stahlträger HEB 160 mm inkl. Bohrungen); 150 m Fundamente und Unterfangungen inkl. Abdichtungsarbeiten; 242 m² Bodenplatte inkl. Abdichtungsarbeiten; 1.579 m² Filigrandecke 5cm und Aufbeton 11 - 15 cm; 377 m Unterzüge und 42 Stk. Stützen aus Stahlbeton SB4 (Sichtbeton); je 2 Stk. Betonfertigteiltreppe (B 1,30 m) mit Sitztreppe (B 2,50 m); 217 m² Wände EG.

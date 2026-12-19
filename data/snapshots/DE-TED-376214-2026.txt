@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 376214-2026
+Notice type: cn-standard
+Publication date: 2026-06-02+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Structural shell work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Montessori Bamberg e.V.
+CPV: 45223220
+Place of performance (NUTS): DE245
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-07+02:00
+Procedure identifier: 6d19a83e-5be2-48a4-827f-163d3a2a9a1b
+Official language: DEU
+
+Procedure description [DEU]:
+Decken Stahlbeton ca. 150m² mit Schalung und Bewehrung, Stahlbetonunterzüge in Kleinmengen Türöffnungen in Bestandswänden herstellen, vergrößern, verschließen, ca. 20 St. Wandöffnungen und Durchbrüche herstellen und schließen, Rückbau ...
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+Decken Stahlbeton ca. 150m² mit Schalung und Bewehrung, Stahlbetonunterzüge in Kleinmengen Türöffnungen in Bestandswänden herstellen, vergrößern, verschließen, ca. 20 St. Wandöffnungen und Durchbrüche herstellen und schließen, Rückbau ...

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 865973-2026
+Notice type: cn-standard
+Publication date: 2026-12-14+01:00
+Notice title [DEU]: Deutschland – Aushub- und Erdbewegungsarbeiten – Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Notice title [ENG]: Germany – Excavating and earthmoving work – Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Procedure title [DEU]: Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+Buyer [DEU]: Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement
+CPV: 45112000, 45112420
+Place of performance (NUTS): DED21
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: f913e227-b417-47f6-861b-f7437c2af148
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefenenttrümmerung und Baufeldberäumung
+Lot title [DEU]: Bereitschaftspolizei, Unterbringung Polizeireiterstaffel, Großerkmannsdorf
+
+Lot description [DEU]:
+1) Rückbau unterirdischer Einbauten, abschnittsweise Tiefenenttrümmerung im Bereich von Altgebäuden auf einer Fläche von ca. 4000 m², Abbruch Gebäudefundamentierung in Gemischtbauweise (Separierung Naturstein, Ziegelmauerwerk) ,Abbruchtiefe ca. 1,5 m, Aushub/Beräumung von Auffüllungen ca. 4200 m³; Beräumung Kohlelagerplatz/ Kohlegrusablagerung ca. 300 m³; Abbruch Oberflächenbefestigung Beton/Stahlbeton ca. 4800 m²; Abbruch Altoberflächen (Pflaster/Packlager) zur Wiederverwendung ca. 2500 m²; Oberbodenabtrag ca. 1000 m²; Abtrag Vegetationsnarbe ca. 1500 m²; Beräumung Vegetationsreste ca. 4250 m²; Abbruch Hindernisse bewehrt/unbewehrt Beton/ Abschnittsweise Geländeregulierung/Einebnung der Beräumungsbereiche nach Tiefenenttrümmerung mit Verdichtung: ca. 8100 m²; rückbaubegleitende Kampfmittelprüfung (Einsatz Befähigungsscheininhaber § 20 SprengG); 2) Separierung und Entsorgung: AVV 170101 Beton ca. 1900 t; AVV 170107 Gemische, Ziegel ca. 500 t; AVV 170107 Gemische, Ziegel Z2/ >W2/ >RC3, DK II DepV, ca. 100 t; AVV 170107 Gemische, Boden-Bauschuttgemische (mit Bauschuttanteil größer 50%) Z1.2/W1.2/RC 2, ca. 700 t; AVV 170107 Gemische, Boden-Bauschuttgemische (mit Bauschuttanteil 10 bis 50%) Z1.2/W1.2/RC 2, ca. 1500 t; AVV 170107 Gemische, Boden-Bauschuttgemische (mit Bauschuttanteil größer 50%) Z2/>W2/>RC 3, DK II DepV, ca. 800 t; AVV 170107 Gemische, Boden-Kohlegrus-Bauschuttgemische Kohlengrus Ziegel-, Schlacke- und kohlige Reste) >DK III DepV (Brennwert kleiner 6000 kJ/kg TM), ca. 2880 t; AVV 170504 Boden und Steine, Oberboden Z 2, ca. 200 t; AVV 170504, Boden und Steine, Natursteinmaterial (Pflaster), ca. 100 t; Boden und Steine, Natursteinmaterial (Sandstein), ca. 750 t; AVV 170904 gemischten Bau- und Abbruchabfälle; AVV 170904 gemischten Bau- und Abbruchabfälle >DK III DepV (Brennwert größer 6000 kJ/kg TM) Kohlegrusauffüllung (Kohlegrus, Sand, schwach kiesig, schwach schluffig, Vegetationsbestandteile), ca. 420 t; AVV 200201 biologisch abbaubare Abfälle, ca. 250 t; AVV 170106* Gemische, die gefährliche Stoffe enthalten, ca. 250 t; AVV 170204* Bau- und Abbruchholz (A IV-Holz), ca. 2 t; AVV 170301* Kohlenteerhaltige Bitumengemische, ca. 10 t;

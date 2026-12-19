@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 843169-2026
+Notice type: pin-only
+Publication date: 2026-12-04+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten – Maler- und Lackierarbeiten
+Notice title [ENG]: Germany – Painting work – Maler- und Lackierarbeiten
+Procedure title [DEU]: Maler- und Lackierarbeiten
+Buyer [DEU]: Stadt Rüthen
+CPV: 45442100
+Place of performance (NUTS): DEA5B
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Farbiger Anstrich vorhandene Deckenflächen, Stb.- Stützen und Unterzüge ca. 160 m² 3- Fach Spachtelung und Anstrich in Gewebeeinlage 780 m²

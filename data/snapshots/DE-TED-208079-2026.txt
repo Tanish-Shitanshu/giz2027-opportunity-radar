@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 208079-2026
+Notice type: cn-standard
+Publication date: 2026-03-26+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ausbau Zehentstadel - Baumeister Ost
+Notice title [ENG]: Germany – Construction work – Ausbau Zehentstadel - Baumeister Ost
+Procedure title [DEU]: Ausbau Zehentstadel - Baumeister Ost
+Buyer [DEU]: Markt Haag i. OB
+CPV: 45000000
+Place of performance (NUTS): DE21G
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-06+02:00
+Procedure identifier: b71a3cd0-6b86-43e0-a655-950def8ebbc3
+Official language: DEU
+
+Procedure description [DEU]:
+Baustelleneinrichtung, Abbrucharbeiten, Gründungsmaßnahmen, Fundamente, Herstellen neuer Bodenplatte, Herstellen neuer Mauerwerkswände, Herstellen und Schließen von Öffnungen im Bestandsmauerwerk, Herstellen von Stahlbeton- und Ziegelstürzen, Mauerwerksergänzungen der Bestandswände, AbdichtungsarbeitenBauarbeiten
+Lot title [DEU]: Ausbau Zehentstadel - Baumeister Ost
+
+Lot description [DEU]:
+Baustelleneinrichtung, Abbrucharbeiten, Gründungsmaßnahmen, Fundamente, Herstellen neuer Bodenplatte, Herstellen neuer Mauerwerkswände, Herstellen und Schließen von Öffnungen im Bestandsmauerwerk, Herstellen von Stahlbeton- und Ziegelstürzen, Mauerwerksergänzungen der Bestandswände, Abdichtungsarbeiten

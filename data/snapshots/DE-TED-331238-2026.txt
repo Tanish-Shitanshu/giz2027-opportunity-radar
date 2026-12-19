@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 331238-2026
+Notice type: can-standard
+Publication date: 2026-05-15+02:00
+Notice title [DEU]: Deutschland – Abbrucharbeiten – Berlin / Abbruch beschädigter Deckenplatten
+Notice title [ENG]: Germany – Demolition work – Berlin / Abbruch beschädigter Deckenplatten
+Procedure title [DEU]: Berlin / Abbruch beschädigter Deckenplatten
+Buyer [DEU]: BG BAU - Berufsgenossenschaft der Bauwirtschaft
+Winner [DEU]: DARE Baudienstleistungen GmbH
+CPV: 45111100
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Total value: 162034 EUR
+Result value: 162034 EUR
+Procedure identifier: 253fb291-eb31-43ce-b268-a180b2375c27
+Official language: DEU
+
+Procedure description [DEU]:
+Die Hauptverwaltung der BG BAU wird derzeit umgebaut und modernisiert. Im Zuge der Baumaßnahme wurden im Gebäudeteil Neubau (NB) nach Öffnungsarbeiten nicht mehr tragfähige Stahlarmierungen entdeckt, so dass alle Holzwolle-Leichtbau-(HWL-)Platten in insgesamt 5 Etagen entfernt werden müssen. Zusätzlich sind Staubtrennwände
+Lot title [DEU]: Abbruch beschädigter Holzwolle-Leichtbau-(HWL-)Platten
+
+Lot description [DEU]:
+Rückbau und vollständiges Entfernen der vorhandenen Holzwolle-Leichtbau-(HWL-)-Platten von der Unterseite der bestehenden Stahlbeton-Rippendecken inkl. der Rippen an den Rippenseiten und dazwischen vom Erdgeschoss bis ins 4. OG. Die HWL-Platten dienten als verlorene Schalung und sind direkt mit dem Beton verbunden. Sie sind gemäß vorliegender Untersuchung schadstofffrei und können als nicht gefährlicher Bauabfall entsorgt werden. Die Rippen mit einer Höhe von 50 cm und einer Breite von 20 cm sind in den Einheitspreis einzukalkulieren. Die Dicke der HWL-Platten beträgt 5 bis 14 cm. Der Rippenabstand beträgt in der Achse 90 cm. Nettogrundfläche bzw. Ansichtsfläche der Decke 3.500 m². Während der Abbrucharbeiten sind 4 Staubtrennwände als zusätzliche staubmindernde Einrichtung einzubauen. Auftretender Staub ist sowohl in der Luft als auch an der Entstehungsstelle durch entsprechende Gerätetechnik minimieren. Dazu Installation von RFA-Anlagen mit einem 3-stufigen Filtersytem zur Aufnahme von Stäuben aus der Luft und Herstellung einer geregelten Luftführung und eines bis zu 3-fachen Luftwechsels in den Arbeitsbereichen. Die Abluft der Anlagen wird über Lutten nach außen abgeleitet und die Nachströmung erfolgt über entsprechende Nachströmöffnungen. - Ausführungsbeginn: innerhalb von 3 Werktagen nach Zugang des Auftragschreibens / Abnahmereife Fertigstellung: innerhalb von 60 Werktagen (10 Wochen) nach Ausführungsbeginn.

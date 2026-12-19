@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 799047-2026
+Notice type: can-standard
+Publication date: 2026-11-17+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – Spezialtiefbau- und Abbrucharbeiten - Neubau Kreissporthalle Lörrach
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – Spezialtiefbau- und Abbrucharbeiten - Neubau Kreissporthalle Lörrach
+Procedure title [DEU]: Spezialtiefbau- und Abbrucharbeiten - Neubau Kreissporthalle Lörrach
+Buyer [DEU]: Landratsamt Lörrach, - Vergabestelle -
+Winner [DEU]: BERB GmbH & Co. KG
+CPV: 45110000
+Place of performance (NUTS): DE139
+Procedure type: open
+Contract nature: works
+Procedure identifier: 9b97f23a-fb93-4371-814d-0b519f75fe5e
+Official language: DEU
+
+Procedure description [DEU]:
+Spezialtiefbau- und Abbrucharbeiten Neubau Kreissporthalle Lörrach
+Lot title [DEU]: Spezialtiefbau- und Abbrucharbeiten - Neubau Kreissporthalle Lörrach
+
+Lot description [DEU]:
+Baugrubensicherung mittels Rückverankerungen: (ca. 250 Bodennägel, ca. 80 Verpressanker, ca. 330 m² Spritzbetonwände, ca. 255 m² Betonwand, ca. 53 m Bohrpfahlwand). Kompletter Abbruch der alten Tiefgarage (Entkernung komplette Haustechnik, Selektiver Gebäuderückbau (überwiegend Stahlbeton). Abmessungen L / B / H: 36,0 m / 54,0 m / ca. 6,0 m, Umbauter Raum: ca. 11.000 m³). Rückbaumassen ca.: Beton 4.500 t, KS/Ziegel ca. 300 t, Stahl ca. 60-70 t.

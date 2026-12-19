@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 189253-2026
+Notice type: can-standard
+Publication date: 2026-03-19+01:00
+Notice title [DEU]: Deutschland – Bautischlerei-Einbauarbeiten mit Metall, außer Türen und Fenstern – LLA - Neubau eines Gästehauses für 60 Betten - Tischlerarbeiten - Innenwandverkleidungen Zimmer
+Notice title [ENG]: Germany – Installation of metal joinery except doors and windows – LLA - Neubau eines Gästehauses für 60 Betten - Tischlerarbeiten - Innenwandverkleidungen Zimmer
+Procedure title [DEU]: LLA - Neubau eines Gästehauses für 60 Betten - Tischlerarbeiten - Innenwandverkleidungen Zimmer
+Buyer [DEU]: Bezirk Mittelfranken - Liegenschaftsreferat
+Winner [DEU]: Weinhardt Fenster und Türen
+CPV: 45421140, 45421000, 45422000, 45421110, 45421131, 45430000, 45432000
+Place of performance (NUTS): DE256
+Procedure type: open
+Contract nature: works
+Procedure identifier: 5368572a-4d0b-4b5f-90c8-150e071d9a55
+Official language: DEU
+
+Procedure description [DEU]:
+Tischlerarbeiten - Innenwandverkleidungen Zimmer
+Lot title [DEU]: LLA - Neubau eines Gästehauses für 60 Betten - Tischlerarbeiten - Innenwandverkleidungen Zimmer
+
+Lot description [DEU]:
+Für das Gästehaus sind die Trennwände der Gästezimmer mit einer Wandvertäfelung aus Dreischichtplatten zu bekleiden. Hierbei werden die Holztafeln direkt auf den Gipskartonwänden befestigt. Die Außenwand besteht in den beiden Obergeschossen aus Trockenbau und erhält auf der Innenseite ebenso eine Holzverkleidung im Bereich der Fenster. Die Außenwand des Untergeschosses aus Stahlbeton erhält innenseitig eine Holzverkleidung mit einer Unterkonstruktion als einfacher Holzlattung. Für die Fenster ist auf der Innenseite eine vierseitig umlaufende Leibung zu erstellen, die als Sitznische im Gastraum fungiert.

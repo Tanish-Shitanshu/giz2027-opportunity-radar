@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 525200-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Dachdecker- und Spenglerarbeiten
+Notice title [ENG]: Germany – Construction work – Dachdecker- und Spenglerarbeiten
+Procedure title [DEU]: Dachdecker- und Spenglerarbeiten
+Buyer [DEU]: Rheingau-Taunus-Kreis
+CPV: 45000000, 45261200, 45261210, 45261213, 45261214
+Place of performance (NUTS): DE71D
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-01+02:00
+Procedure identifier: 1bc53cf6-c3b5-4ebd-a14d-d9342e9db47f
+Official language: DEU
+
+Procedure description [DEU]:
+Dachdecker- und Spenglerarbeiten
+Lot title [DEU]: Dachdecker- und Spenglerarbeiten
+
+Lot description [DEU]:
+Der Bauherr plant eine Umstrukturierung, Generalsanierung und Erweiterung, der Rheingauschule in Geisenheim für mehrere Bauteile. Die Ausführung findet in den Bauteilen B,F,C und D statt. ei Bauteil B handelt es sich um einen unterkellerten, dreigeschossigen Stahlbeton-Skelettbau mit Flachdach. Im Rahmen der geplanten Maßnahme erfolgt eine umfassende Sanierung des Gebäudes. Mit Bauteil F entsteht einen dreigeschossigen Neubau als teilunterkellerten Anbau an Bauteil B. Dieser wird als Massivbau, mit Beton + Mauerwerk, ausgeführt. Die Bauteile C und D sind eingeschossige Pavillons in Massivbauweise mit Pultdächern. Die Dachdecker- und Spenglerarbeiten sind entsprechend den Ausführungsplänen, den statischen und bauphysikalischen Anforderungen sowie den anerkannten Regeln der Technik auszuführen. Sämtliche Anschlüsse an angrenzende Bauteile sowie die Einbindung der Dachentwässerung sind dauerhaft dicht und funktionsgerecht herzustellen. Besondere Rücksicht ist auf den Bauablauf innerhalb eines Schulstandortes sowie die abschnittsweise Ausführung der Baumaßnahme zu nehmen.

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 619702-2026
+Notice type: cn-standard
+Publication date: 2026-09-09+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Häfen – Neubau eines Hafens für die Fahrgastschifffahrt (Hafen Steinmole) - Los 02: Ingenieurbauwerke
+Notice title [ENG]: Germany – Harbour construction works – Neubau eines Hafens für die Fahrgastschifffahrt (Hafen Steinmole) - Los 02: Ingenieurbauwerke
+Procedure title [DEU]: Neubau eines Hafens für die Fahrgastschifffahrt (Hafen Steinmole) - Los 02: Ingenieurbauwerke
+Buyer [DEU]: Stadt Waren (Müritz)
+CPV: 45241000, 45000000, 45200000, 45240000
+Place of performance (NUTS): DE80J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-22+02:00
+Procedure identifier: 18327f93-f925-4156-9604-2bc34f3d480d
+Official language: DEU
+
+Procedure description [DEU]:
+Los 02: Ingenieurbauwerke
+Lot title [DEU]: Neubau eines Hafens für die Fahrgastschifffahrt (Hafen Steinmole) - Los 02: Ingenieurbauwerke
+
+Lot description [DEU]:
+Die Stadt Waren beabsichtigt die Planung und Realisierung zum Neubau eines Hafens für die Fahrgastschifffahrt und Freiflächengestaltung an der Steinmole in Waren (Müritz). Der Neubau, der Hafenanlagen besteht darin durch eine vorgestreckte Mole auf der westlichen Seite das vorhandene Hafenbecken zu erweitern und die Anlegebedingungen zu verbessern, gleichzeitig damit die Anlegekapazität für die Fahrgastschifffahrt zu erhöhen, um den Stadthafen von der Fahrgastschifffahrt zu entlasten. Dafür sind die Kaianlagen zu ertüchtigen bzw. zu erneuern und deren Ver- und Entsorgungseinrichtungen komplett neu aufzubauen. Die Oberfläche der Geh- und Flanierbereiche sowie die Gestaltung der Funktionsräume und der Freianlagen im gesamten Hafengebiet sind umfassend zu erneuern und damit neu zu prägen. Auszuführende Leistungen: - Teilrückbau bestehender Stahlspundwände - Rückbau Wasserstahlbauteile (Dalben, ...) - Stahlspundwände herstellen - Passive Rückhaltekonstruktion für Stahlspundwände - Nassbaggerarbeiten und Bodenverdichtung - Pfahlbauwerk (Stahlpfähle, Fertigteile, Ortbeton, ...) - Gehwegbrücke (Fertigteile, Ortbeton, ...) - Spundwandholm - Granitsitzblockreihe mit Geländer

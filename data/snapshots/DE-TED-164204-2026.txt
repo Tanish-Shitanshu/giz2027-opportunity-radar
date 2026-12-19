@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 164204-2026
+Notice type: cn-standard
+Publication date: 2026-03-10+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Baumeisterarbeiten_roa
+Notice title [ENG]: Germany – Construction work – Baumeisterarbeiten_roa
+Procedure title [DEU]: Baumeisterarbeiten_roa
+Buyer [DEU]: Münchner Wohnen GmbH
+CPV: 45000000, 45210000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-24+01:00
+Procedure identifier: e637b133-e55e-453d-bfc2-765d6b5fa227
+Official language: DEU
+
+Procedure description [DEU]:
+Erschütterungsschutz ca. 3200 m2 Ortbeton ca. 7.900 m3 Baustahl ca. 1.250 to Mauerwerksarbeiten ca. 3.500 m2 Innenputzarbeiten ca. 20.000 m2 Fertigteilbalkone (20 Stck) und -loggien (80 Stck) in unterschiedlichen Abmessungen Fertigteiltreppen (25 Stck ) in unterschiedlichen Abmessungen ELT-Einlegearbeiten/Kanalbauarbeiten/Grundleitungen
+Lot title [DEU]: Baumeisterarbeiten_roa
+
+Lot description [DEU]:
+Erschütterungsschutz ca. 3200 m2 Ortbeton ca. 7.900 m3 Baustahl ca. 1.250 to Mauerwerksarbeiten ca. 3.500 m2 Innenputzarbeiten ca. 20.000 m2 Fertigteilbalkone (20 Stck) und -loggien (80 Stck) in unterschiedlichen Abmessungen Fertigteiltreppen (25 Stck ) in unterschiedlichen Abmessungen ELT-Einlegearbeiten/Kanalbauarbeiten/Grundleitungen

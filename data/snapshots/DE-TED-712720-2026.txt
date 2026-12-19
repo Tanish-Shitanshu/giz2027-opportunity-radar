@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 712720-2026
+Notice type: can-standard
+Publication date: 2026-10-15+02:00
+Notice title [DEU]: Deutschland – Installation von Brandmeldeanlagen – Um- und Neubau Rathaus Grefrath - Sicherheitstechnische Anlagen (BMA + EMA)
+Notice title [ENG]: Germany – Fire-alarm system installation work – Um- und Neubau Rathaus Grefrath - Sicherheitstechnische Anlagen (BMA + EMA)
+Procedure title [DEU]: Um- und Neubau Rathaus Grefrath - Sicherheitstechnische Anlagen (BMA + EMA)
+Buyer [DEU]: Gemeinde Grefrath
+Winner [DEU]: Göbel Manfred & Kompagnon Elektrotechnik GmbH
+CPV: 45312100, 45312200
+Place of performance (NUTS): DEA1E
+Procedure type: open
+Contract nature: works
+Procedure identifier: d9805c1b-772c-4c91-922d-5cc3aa939879
+Official language: DEU
+
+Procedure description [DEU]:
+Sicherheitstechnische Anlagen (BMA + EMA)
+Lot title [DEU]: Um- und Neubau Rathaus Grefrath - Sicherheitstechnische Anlagen (BMA + EMA)
+
+Lot description [DEU]:
+Die Gemeinde Grefrath plant die Modernisierung und Neugestaltung des Rathauses - hierzu wird der denkmalwürdige Altbestand modernisiert und durch einen neuen zwei- bzw. dreigeschossigen (Splitlevel), nicht unterkellerten Neubau erweitert. Dieser schließt mittels eines kleinen Verbindungsbaus barrierefrei an den bestehenden Altbau an. Der Neubau besteht aus einem Stahlbeton-Kern in überwiegend Ortbetonbauweise sowie aus einschaligem Mauerwerk der Außenwände (Nordfassade und beide Giebelseiten). Die Zimmerarbeiten ergänzen den Rohbau durch ein zweigeschossiges Holz-Tragwerk und einen vorgelagerten Balkon auf der Südseite sowie das Dachtragwerk auf Nord- und Südseite. Gegenstand der Ausschreibung sind u.a. folgende Leistungen inkl. Dokumentation: Brandmeldeanlage, bestehend aus - 1 Zentrale in Ringbustechnik mit Aufschaltung auf die FW - 1 Übertragungseinrichtung - 1 Feuerwehr-Informations + Bediensystem - 1 Feuerwehr-Schlüsseldepot - 170 automatisch und nichtautomatische Melder - 114 Alarmierungseinrichtungen - 150 Laufkarten Einbruchmeldeanlage nach VDS Klasse C, bestehend aus - 1 Zentrale in Bustechnik für 4 Sicherungsbereiche - 1 Übertragungseinrichtung - 3 Auswerteeinheiten - 4 PIN-Code-Bedieneinheiten für Scharf- / Unscharfschaltung - 4 IR-Bewegungsmelder - 4 Sperrelemente, Magnet- und Riegelkontakte

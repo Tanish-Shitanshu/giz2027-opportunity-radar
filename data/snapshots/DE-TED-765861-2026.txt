@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 765861-2026
+Notice type: cn-standard
+Publication date: 2026-11-04+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Dachabdichtungsarbeiten
+Procedure title [DEU]: Dachabdichtungsarbeiten
+Buyer [DEU]: Stadt Ulm - Zentrale Vergabestelle VOB (ZVOB)
+CPV: 45200000, 45214000
+Place of performance (NUTS): DE144
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-04+01:00
+Procedure identifier: 7fc66e64-8eff-48a1-a39d-d950a7f7af27
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau einer zweizügigen Grundschule mit Mensa und Gymnastikhalle. Die Grundschule wird als dreigeschossiger Holzbau auf einer Stahlbeton-Bodenplatte mit Teilunterkellerung auf Perimeterdämmung errichtet. Das Gebäude erhält eine hochwärmegedämmte Hülle (Effizienzgebäude 40 - Standard). Die Leistung des AN umfasst die kompletten Flachabdichtungsarbeiten, einschl. Dachbegrünung, Dachoberlicht und Dachausstieg, Dachentwässerungspunkte, Dachsicherungssystem und Unterkonstruktion PV-Anlage, sowie alle damit verbundenen Dämm- und Abdichtungsarbeiten. Ca. 845 m2 Holzfaserdämmung und bituminöse Abdichtung, mit Dachbegrünung Ca. 1 Stk Flachdachfenster Ca. 1 Stk Dachausstieg Ca. 140 Stk PV-Unterkonstrukt Der Neubau wird nach den Kriterien der Deutschen Gesellschaft für Nachhaltiges Bauen (DGNB Version 2023) zertifiziert. Darüber hinaus wird eine Zertifizierung nach QNG durchgeführt. Dies erfordert die Einhaltung von Vorgaben zur Qualität hinsichtlich Umwelt, Ökonomie und Soziokulturellen Themen.
+Lot title [DEU]: Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Neubau einer zweizügigen Grundschule mit Mensa und Gymnastikhalle. Die Grundschule wird als dreigeschossiger Holzbau auf einer Stahlbeton-Bodenplatte mit Teilunterkellerung auf Perimeterdämmung errichtet. Das Gebäude erhält eine hochwärmegedämmte Hülle (Effizienzgebäude 40 - Standard). Der Neubau wird nach den Kriterien der Deutschen Gesellschaft für Nachhaltiges Bauen (DGNB Version 2023) zertifiziert. Darüber hinaus wird eine Zertifizierung nach QNG durchgeführt. Dies erfordert die Einhaltung von Vorgaben zur Qualität hinsichtlich Umwelt, Ökonomie und Soziokulturellen Themen.

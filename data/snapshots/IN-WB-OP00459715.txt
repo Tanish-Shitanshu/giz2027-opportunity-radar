@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00459715
+Notice type: Contract Award
+Notice date: 30-Jul-2026
+Country: India
+Project: P170873 - Second Dam Rehabilitation and Improvement Project
+Bid reference: IN-GUJARAT SPMU-294283-CW-RFB
+Bid description: Turfing work for D/s slope protection at RBED Section of Ukai Dam
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P170873-Second Dam Rehabilitation and Improvement Project
+Loan/Credit/TF Info:IBRD-91810
+Bid/Contract Reference No:IN-GUJARAT SPMU-294283-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Turfing work for D/S slope protection at RBED Section of Ukai Dam
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2022/04/19
+Duration of Contract
+11 Month(s)
+Awarded Bidder(s):
+ROYAL INFRASTURE PVT LTD (1044389)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 27203172.20
+Signed Contract price
+INR 27203172.20

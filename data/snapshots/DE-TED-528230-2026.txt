@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 528230-2026
+Notice type: cn-standard
+Publication date: 2026-07-30+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BKE - Erweiterungsbau - Erdbau-, Beton- und Abdichtungsarbeiten nach DIN 18 300, 18 331, 18 336 - Vergabe 1816/2026
+Notice title [ENG]: Germany – Structural shell work – BKE - Erweiterungsbau - Erdbau-, Beton- und Abdichtungsarbeiten nach DIN 18 300, 18 331, 18 336 - Vergabe 1816/2026
+Procedure title [DEU]: BKE - Erweiterungsbau - Erdbau-, Beton- und Abdichtungsarbeiten nach DIN 18 300, 18 331, 18 336 - Vergabe 1816/2026
+Buyer [DEU]: Bundesamt für Bauwesen und Raumordnung, in Vertretung für die Bundesrepublik Deutschland
+CPV: 45223220, 45111000
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-28+02:00
+Procedure identifier: 64baffc1-2e4f-4a0d-8157-c8245e789102
+Official language: DEU
+
+Procedure description [DEU]:
+siehe Abschnitt 5
+Lot title [DEU]: BKE - Erweiterungsbau - Erdbau-, Beton- und Abdichtungsarbeiten nach DIN 18 300, 18 331, 18 336 - Vergabe 1816/2026
+
+Lot description [DEU]:
+VE 21084-04 Anbindung an Bestand - Rohbauarbeiten Folgende Leistungen sind Bestandteil der VE 21084-04: ca. 720 m3 Baugrube Aushub ca. 690 m3 Boden liefern/einbauen ca. 200 m3 Stahlbeton als Ortbeton ca. 125 m2 Halbfertigteil Wände diverse Einbauteile zum Einbetonieren sowie Kabelaufbauschächte, ca. 100 m2 Dämmarbeiten ca. 350 m2 Abdichtungsarbeiten mit zugehörigen Anschlüssen Ausführungsbeginn technische Vorbereitung: 12.11.2026 Ausführungsbeginn auf der Baustelle: 12.11.2026 Ende der kompletten Leistungserbringung: 28.05.2027 Verbindliche Einzelfristen

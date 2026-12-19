@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 295184-2026
+Notice type: can-standard
+Publication date: 2026-04-29+02:00
+Notice title [DEU]: Deutschland – Installation von Zentralheizungen – Heizung GS Buggingen
+Notice title [ENG]: Germany – Central-heating installation work – Heizung GS Buggingen
+Procedure title [DEU]: Heizung GS Buggingen
+Buyer [DEU]: Gemeinde Buggingen
+Winner [DEU]: Martin Stoll Heizungsbau
+CPV: 45331100
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Procedure identifier: 66900333-3467-4d56-ba04-beaee915c3d0
+Official language: DEU
+
+Procedure description [DEU]:
+Heizungsarbeiten nach DIN 18380
+Lot title [DEU]: Heizung GS Buggingen
+
+Lot description [DEU]:
+Bei dem Bauvorhaben handelt es sich um die Sanierung und Erweiterung der Grundschule in der Gemeinde Buggingen. Der Bestand ist ein Massivbau mit einem Satteldach und hat 3 Geschosse, Untergeschoss, Erdgeschoss und Obergeschoss. Der Neubau wird direkt am Bestand angeschlossen sodass sich ein U-förmiger Baukörper ergibt. Der Neubau wird als zweigeschossiger Bau errichtet ohne Untergeschoss und das Dach wird als begrüntes Flachdach ausgeführt. Als erster Bauabschnitt wird der Neubau errichtet, der zweite Bauabschnitt ist die Sanierung des Bestandsbaus, wobei dieser sich in zwei weitere Bauabschnitte unterteilt. Bei diesem Leistungsverzeichnis handelt es sich lediglich um die Errichtung des Neubaus und die Sanierung des Heizungsverteilers im Bestandsbau. Die Gesamtsanierung des Bestands wird in einem weiteren Ausschreibungspaket und zu einem späteren Zeitpunkt ausgeschrieben. Der Neubau wird als Massivbauweise mit Kalksandstein errichtet. Die Geschossdecken werden in Stahlbeton ausgeführt. Vorwände werden in Trockenbauweise errichtet. Grundfläche Neubau: Erdgeschoss: 670 m² Obergeschoss: 505 m² Der Neubau wird über den Bestand von der bestehenden Technikzentrale mit Wärme versorgt. Die Nahwärmeleitung wird durch den AN Tiefbau verlegt. Zur Wärmeübertragung wird im Neubau eine Fußbodenheizung eingesetzt. Die Fußbodenheizung wird als Noppenplatte ausgeführt. Die Raumregelung erfolgt über die Gebäudeleittechnik. Zur hydraulischen Trennung wird im Neubau ein Wärmetauscher vorgesehen. Verrohrt wird die Anlage mit Stahlrohr, vorallem der Aufbau vom Verteiler sowie Rohrdimensionen über DN 50. Rohrleitungen in DN 50 und kleiner werden in Edelstahl ausgeführt. In sichtbaren Bereichen werden die Leitungen bis 2 Meter Höhe mit Mineralwolle und Blechmantel verkleidet in nicht sichtbaren Bereichen und über 2 Meter Höhe werden die Leitungen lediglich mit alukaschierter Mineralwolle gedämmt. Zusätzlich wird im ersten Bauabschnitt der Heizungsverteiler im Bestand saniert um den Neubau versorgen zu können.

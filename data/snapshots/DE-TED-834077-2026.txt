@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 834077-2026
+Notice type: can-standard
+Publication date: 2026-12-01+01:00
+Notice title [DEU]: Deutschland – Tiefbauarbeiten, außer Tunneln, Schächten und Unterführungen – Neubau Psychotraumazentrum Tiefbauarbeiten - Herstellung Baugrube und vorbereitende Tiefbauarbeiten - BWK Berlin
+Notice title [ENG]: Germany – Underground work other than tunnels, shafts and subways – Neubau Psychotraumazentrum Tiefbauarbeiten - Herstellung Baugrube und vorbereitende Tiefbauarbeiten - BWK Berlin
+Procedure title [DEU]: Neubau Psychotraumazentrum Tiefbauarbeiten - Herstellung Baugrube und vorbereitende Tiefbauarbeiten - BWK Berlin
+Buyer [DEU]: Staatl. Hochbauamt Ulm
+Winner [DEU]: Bietergemeinschaft Baugrube BWK Scharnh. Meyer Erdbau GmbH
+CPV: 45221250
+Place of performance (NUTS): DE144
+Procedure type: open
+Contract nature: works
+Total value: 2798869.85 EUR
+Result value: 2798869.85 EUR
+Procedure identifier: 3d3725b5-f6e9-4295-bd96-b62ca2212ed5
+Official language: DEU
+
+Procedure description [DEU]:
+Tiefbauarbeiten - Herstellung Baugrube und vorbereitende Tiefbauarbeiten - BWK Berlin
+Lot title [DEU]: Tiefbauarbeiten - Herstellung Baugrube und vorbereitende Tiefbauarbeiten - BWK Berlin
+
+Lot description [DEU]:
+Herstellung Baugrube und vorbereitende Tiefbauarbeiten Abbrucharbeiten: Abbruch Wände: 585 m³ Abbruch Streifenfundamente (Stahlbeton/Beton): 470,00 m Abbruch Bodenplatte (Stahlbeton/ Beton): 100 m³ Erdarbeiten: Erdaushub: 17.701,20 m³ Baugrubenverbau: Trägerbohlwand (Berliner Verbau): 3.618,02 m²

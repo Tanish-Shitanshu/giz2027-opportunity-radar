@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 823971-2026
+Notice type: pin-only
+Publication date: 2026-11-26+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Forschungsgebäude – Markterkundung Neubau Tierhaus & Pflanzenanzuchtfacility an der Ruhr-Universität Bochum
+Notice title [ENG]: Germany – Construction work for research buildings – Markterkundung Neubau Tierhaus & Pflanzenanzuchtfacility an der Ruhr-Universität Bochum
+Procedure title [DEU]: Markterkundung Neubau Tierhaus & Pflanzenanzuchtfacility an der Ruhr-Universität Bochum
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Dortmund
+CPV: 45214600, 45214610, 45214000, 45214400, 45214620, 45214630, 45214631
+Place of performance (NUTS): DEA51
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Der BLB NRW führt eine Markterkundung zur Suche nach Interessenten für das Neubauprojekt Tierhaus und Pflanzenanzuchtfacility an der Ruhr-Universität Bochum durch. Bei dem Vergabeverfahren könnte es sich um einen Generalplaner mit anschließender Fachlosvergabe oder eine schlüsselfertige Errichtung/ einen Totalunternehmer (SEP/ TU) nach VOB/A §3 handeln. Es handelt sich nicht um eine Angebotsaufforderung im Rahmen eines (förmlichen) Vergabeverfahrens. Aus der Markterkundung geht keine unmittelbare Beschaffung hervor. Es entstehen Ihnen durch eine Rückmeldung keine Verpflichtungen oder Ansprüche. Der BLB NRW beabsichtigt voraussichtlich Ende 2027 ein Vergabeverfahren zur Beschaffung eines Totalunternehmers oder eines Generalplaners durchzuführen. Alle interessierten Unternehmen werden hierüber rechtzeitig informiert.

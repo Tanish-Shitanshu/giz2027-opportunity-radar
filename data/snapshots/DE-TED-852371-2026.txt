@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 852371-2026
+Notice type: can-standard
+Publication date: 2026-12-08+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – RV Tiefbauarbeiten
+Notice title [ENG]: Germany – Construction work – RV Tiefbauarbeiten
+Procedure title [DEU]: RV Tiefbauarbeiten
+Buyer [DEU]: Flughafen Berlin Brandenburg GmbH
+Winner [DEU]: STRABAG AG, Direktion Nord-Ost, Bereich Brandenburg West
+Winner [DEU]: Matthäi Bauunternehmen Berlin Brandenburg GmbH & Co. KG
+Winner [DEU]: Johann Bunte Bauunternehmung SE & Co. KG
+CPV: 45000000, 45235200, 45235320, 45235310, 45112000, 45232450, 45233120, 45233200, 45231100, 45232453, 45111100, 34997200
+Place of performance (NUTS): DE406
+Procedure type: open
+Contract nature: works
+Procedure identifier: 2bfe9f85-de84-4277-a060-1b380899882f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Flughafen Berlin Brandenburg GmbH beabsichtigt einen Rahmenvertrag Tiefbau auszuschreiben. Die Leistungen sind im Zuge der Instandsetzung bestehender Anlagen und bei Neubaumaßnahmen zu erbringen. Die Leistungen des Rahmenvertrages werden in folgende Gewerken strukturiert: Allgemeine Leistungen der Baustelleneinrichtung - Baustelleneinrichtung - Baustraßen - Tor- und Zaunanlagen - Kampfmitteluntersuchungen - Ökologische Maßnahmen - Tiefbauleistungen - Abbruch- und Demontagearbeiten - Erdarbeiten, - Entwässerungsanlagen - Ver- und Entsorgungsleitungen - Kabeltrassen und -schächte - Flächenbefestigung (Tragschichten, Betonflächen, Asphaltflächen, Pflasterflächen und Plat-tenbeläge, Borde, Markierungsarbeiten und Beschilderung) Technische Ausrüstung - Beschilderung - Befeuerungsanlagen (Befeuerung, Absperreinrichtungen, Feuer, Trafos und Verkabelung, Außerbetriebnahme und Inbetriebnahme Feuerkreise)
+Lot title [DEU]: RV Tiefbauarbeiten
+
+Lot description [DEU]:
+Die Flughafen Berlin Brandenburg GmbH beabsichtigt einen Rahmenvertrag Tiefbau auszuschreiben. Die Leistungen sind im Zuge der Instandsetzung bestehender Anlagen und bei Neubaumaßnahmen zu erbringen. Die Leistungen des Rahmenvertrages werden in folgende Gewerken strukturiert: • vorbereitende Arbeiten, incl. Abbruch und Kampfmittelsondierung • Erdbauleistung • Herstellung von befestigten Verkehrsflächen (Schichtenaufbau als Oberbau [Beton und Asphalt], Unterbau und Untergrund) • Entwässerungsanlagen • Tiefbauleistung für Ver- und Entsorgungsanlagen • Technische Ausrüstung Der Rahmenvertrag ist als Einheitspreisvertrag bestehend aus Einheitspreisen (ggf. Teilpauschalen) auf der Basis eines Leistungsverzeichnisses ohne Preisgleitklausel für Stoffe und Lohn vorgesehen. Folgende Hauptbauleistungen sind Gegenstand des Rahmenvertrages: Tiefbauleistungen: - Verkehrs- und Baustellensicherungsmaßnahmen - Errichtung und Umbau/Sanierung von Flugbetriebs- und Verkehrsflächen, sonstigen Betriebs- und Lagerflächen sowie von Kabel- und Entwässerungsanlagen, - Errichtung von Beschilderungen incl. Fundamenten und Befeuerungsanalgen - Markierungsarbeiten auf Flugbetriebsflächen und Betriebsstraßen - vorgezogene Einrichtung sowie Rückbau von Zugangskontrollstellen (z.B. temporäre Baustellenzufahrten), - Errichtung von Baustraßen in unterschiedlichen Bauqualitäten, Erzeugung von vorgezogenen Bauzuständen, z.B. vorgezogener witterungsabhängiger Erdbau, - Abbrucharbeiten von befestigten Flächen einschließlich Entsorgung, - Rückbau und Entsorgung von Leitungen, Schächten und sonstigen Entwässerungsanlagen - Erdbauarbeiten für Oberboden, Flächen- und Grabenaushub inkl. dazugehörigen Wasserhaltung - Grabenlose Rohrverlegungen - Bau von Freispiegel- und Druckrohrleitungen insbesondere aus Stahlbeton, Grauguss und Kunststoff inkl. Schächten und Armaturen - Durchführung von Vermessungsleistungen - Kampfmittelsondierungen Technische Anlagen und Ausrüstungstechnik - Rückbauarbeiten an Anlagen der Technischen Ausrüstung - Kabelverlegearbeiten für Elt -Anlagen wie z.B. Befeuerungskabel - Lieferung und Montage von Technischer Ausrüstung wie z.B. Feuer

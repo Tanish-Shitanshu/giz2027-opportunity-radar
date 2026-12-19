@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 817284-2026
+Notice type: cn-standard
+Publication date: 2026-11-24+01:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – Sanierung Grundschule Theodor Eckert mit Neubau einer Dreifachturnhalle
+Notice title [ENG]: Germany – Building construction work – Sanierung Grundschule Theodor Eckert mit Neubau einer Dreifachturnhalle
+Procedure title [DEU]: Sanierung Grundschule Theodor Eckert mit Neubau einer Dreifachturnhalle
+Buyer [DEU]: Große Kreisstadt Deggendorf
+CPV: 45210000, 45443000, 44221100, 45421132
+Place of performance (NUTS): DE224
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-22+01:00
+Procedure identifier: 40ef753c-91e0-452a-b236-1453f7aa08e6
+Official language: DEU
+
+Procedure description [DEU]:
+Gebäudebeschreibung: Rechteckiger Baukörper mit Vor- u.Rücksprüngen Lage sh. beiliegenden Lageplan bzw. BaustelleneinrichtungsplanGebäudeabmessung: Zwei Baukörper, durch den Abbruch des Turnhallenbereichsräumlich getrennt. Baukörper Ost: L/B ca. 21 m x 24,5 m Höhe ca. 15,20 m Anbaueingeschossig: L/B ca. 12,5 m x 13 m Höhe ca. 4,00 m Baukörper Nord: L/B ca. 21 mx 14 m Höhe ca. 15,20 m Anbau: L/B ca. 10,5m x 8 m Höhe ca. 15,20 m Baujahr1970 Bauart Massivbau aus Stahlbeton, Wände, Treppen und Stützen in Beton,Aussen- und Innenwände in Mauerwerk teilweise mit Glasbausteinen Außenwändeteilweise doppelschalig Innenwände teilweise aus GKB oder mit TrockenputzDachkonstruktion: - Flachdach , Bitumendach mit darunterliegenderBitumenabdichtung und Wärmedämmung, Gasbetonplatten Fenster- und Aussentüren:-Holz- und Metallfenster und -türen Abgehängte Decken: - Aus GK-Bauplattenteilweise als GK-Lochdecken und Metalldecken mit darüberliegenden InstallationenInnentüren: - Stahlzargen mit Holztürblatt - Alu-Glas-Konstruktion Bodenbeläge: -Zement- und Gussasphaltestrich und Beläge aus PVC, Teppich und Fliesen BefestigteFreiflächen: Asphaltbelag und Betonpflaster
+Lot title [DEU]: Tischlerarbeiten 1_PR-Fassade
+
+Lot description [DEU]:
+Liefern und Einbau von P-R-Elementen mit Fensterelementen15 Stück im Turnhallenbereich47 Stück im Neubaubereich Schule158 Stück im Sanierungsbereich Schule

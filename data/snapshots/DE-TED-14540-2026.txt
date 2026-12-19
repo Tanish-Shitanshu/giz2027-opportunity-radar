@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 14540-2026
+Notice type: can-standard
+Publication date: 2026-01-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KiTA Beindersheim - Los 04 - Trockenbauarbeiten
+Notice title [ENG]: Germany – Construction work – KiTA Beindersheim - Los 04 - Trockenbauarbeiten
+Procedure title [DEU]: KiTA Beindersheim - Los 04 - Trockenbauarbeiten
+Buyer [DEU]: Verbandsgemeindeverwaltung Lambsheim-Heßheim Verwaltungsstelle Heßheim
+Winner [DEU]: Antonesi Trockenbau GmbH
+CPV: 45000000, 45324000
+Place of performance (NUTS): DEB3I
+Procedure type: open
+Contract nature: works
+Total value: 241138.4 EUR
+Result value: 241138.4 EUR
+Estimated value: 372986.6 EUR
+Procedure identifier: f27f0262-9942-4283-a05a-a8161b58ac7f
+Official language: DEU
+
+Procedure description [DEU]:
+Am Pfalzweg 2 in Beindersheim soll eine 6 - gruppige Kindertagesstätte (ein- und zweigeschossig, nicht unterkellert) für insgesamt 150 Kinder entstehen. Das komplette Gebäude ist als Holzkonstruktion mit Gründach geplant.Tragende Innenwände werden in Holzständerbauweise ausgeführt, nicht tragende Wände in Trockenbauweise. Die Zwischendecke wird als Brettstapeldecke ausgebildet, ebenso die Dachdecke. Die Bodenplatte mit 30 cm- Sockelaufkantung ist aus Stahlbeton. Auf eine Frostschürze kann mittels ausreichend hoher und drainierter Schotterschicht verzichtet werden. Der Laubengang, eine verzinkte - Stahlkonstruktion, wird von der Dachdecke abgehängt und ist zudem an der Zwischendecke befestigt. Jedem Gruppenraum ist ein Intensivraum sowie ein eigener Sanitärbereich zugeordnet. Über ein zentrales Treppenhaus erfolgt der Zugang zum Obergeschoss. Ein Plattformlift gewährleistet hier den barrierefreien Zugang. Über vorgeschaltete Schmutzschleusen bzw. direkte Ausgänge kann jede OG -Gruppe via Laubengang und zwei Außentreppen in das Außengelände gelangen.
+Lot title [DEU]: KiTA Beindersheim - Los 04 - Trockenbauarbeiten
+
+Lot description [DEU]:
+Neubau einer sechsgruppigen KITA in Beindersheim Los 04 - Trockenbauarbeiten - Neubau einer 6-gruppigen Kita in Holzbauweise (L-Form, zweigeschossig; Flach und Satteldach) - Platten zur Montage an Bestandbauteile (Neubau) ca 2.256 m2 - Wände und Vorsatzschalen ca 810 m2 - Abhangdecken: Holzleistendecke (Akustik), verschiedenen GK gelocht, glatt (Akustik), Hygienedecke (Metallkasetten)= ca 1.463 m2 - BGF: 1790,74 m² - BRI: 7058,60 m³

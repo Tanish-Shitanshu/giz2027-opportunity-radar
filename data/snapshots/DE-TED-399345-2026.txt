@@ -1,0 +1,26 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 399345-2026
+Notice type: cn-standard
+Publication date: 2026-06-11+02:00
+Notice title [DEU]: Deutschland – Mittelspannungsanlagen – Neubau GUW Wendeschleife - hier: Mittelspannungsschaltanlage und Betongebäude
+Notice title [ENG]: Germany – Medium-voltage equipment – Neubau GUW Wendeschleife - hier: Mittelspannungsschaltanlage und Betongebäude
+Procedure title [DEU]: Neubau GUW Wendeschleife - hier: Mittelspannungsschaltanlage und Betongebäude
+Buyer [DEU]: MV Mannheimer Verkehr GmbH
+CPV: 31682300, 45232220
+Place of performance (NUTS): DE126
+Procedure type: open
+Contract nature: supplies
+Tender deadline: 2026-06-24+02:00
+Procedure identifier: 3ef5dd67-de71-4c57-a4c8-8b63cfa79049
+Official language: DEU
+
+Procedure description [DEU]:
+Der Auftraggeber plant die Erreichung eines neuen Gleichrichterunterwerks in Mannheim. Vergabegegenstand ist die Herstellung eines Gleichrichterunterwerks als monolithisches Betonfertiggebäude aus Stahlbeton in typgeprüfter Ausführung nach DIN EN 62271-202 (Los 1) sowie die Herstellung und Lieferung einer 9-feldrigen 20-kV-Metall-gekapselte-gasisolierte Mittelspannungsschaltanlage (Los 2).
+Lot title [DEU]: Gebäude Wendeschleife Los 1
+Lot title [DEU]: Mittelspannungsschaltanlage
+
+Lot description [DEU]:
+Herstellung und Lieferung eines Gleichrichterunterwerks als monolithisches Betonfertiggebäude aus Stahlbeton in typgeprüfter Ausführung nach DIN EN 62271-202.
+
+Lot description [DEU]:
+Herstellung und Lieferung einer 9-feldrigen 20-kV-Metall-gekapselte-gasisolierte Mittelspannungsschaltanlage

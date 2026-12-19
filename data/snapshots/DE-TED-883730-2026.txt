@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883730-2026
+Notice type: can-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Installation von Sanitäreinrichtungen – Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE401- Sanitäranlagen
+Notice title [ENG]: Germany – Sanitary fixture installation work – Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE401- Sanitäranlagen
+Procedure title [DEU]: Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE401- Sanitäranlagen
+Buyer [DEU]: Landratsamt München - Zentrale Vergabestelle und Einkauf
+Winner [DEU]: Weigerstorfer GmbH
+CPV: 45332400, 45332200, 45332300, 45330000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Total value: 1 EUR
+Result value: 1 EUR
+Procedure identifier: 77903128-688a-4c25-a494-3c8a91b05d2c
+Official language: DEU
+
+Procedure description [DEU]:
+Gewerk Sanitäranlage: • Schmutzwasserleitungen – PP einschl. Dämmung • Fettabscheider • Hebeanlagen • Trinkwasserleitungen – Edelstahl einschl. Dämmung • Enthärtungsanlage • Warmwasserbereitung zentral (Küche) • Warmwasserbereitung Frischwasserstationen (Duschen) • Sanitärgegenstände mit den Hauptmassen: • Abwasserleitungen – ca. 1.400 m • Fettabscheider – 1 Stck • Hebeanlagen – 2 Stck • Enthärtungsanlage - 1 Stck • Trinkwasserleitungen – ca. 3.000 m • Warmwasserbereitung zentral – 2 Stck • Warmwasserbereitung dezentral (Frischwasserstationen) – 24 Stck • Sanitärgegenstände – ca. 180 Stck
+Lot title [DEU]: Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen VE401 - Sanitäranlagen
+
+Lot description [DEU]:
+Gewerk Sanitäranlagen: • Schmutzwasserleitungen – PP einschl. Dämmung • Fettabscheider • Hebeanlagen • Trinkwasserleitungen – Edelstahl einschl. Dämmung • Enthärtungsanlage • Warmwasserbereitung zentral (Küche) • Warmwasserbereitung Frischwasserstationen (Duschen) • Sanitärgegenstände mit den Hauptmassen: • Abwasserleitungen – ca. 1.400 m • Fettabscheider – 1 Stck • Hebeanlagen – 2 Stck • Enthärtungsanlage - 1 Stck • Trinkwasserleitungen – ca. 3.000 m • Warmwasserbereitung zentral – 2 Stck • Warmwasserbereitung dezentral (Frischwasserstationen) – 24 Stck • Sanitärgegenstände – ca. 180 Stck

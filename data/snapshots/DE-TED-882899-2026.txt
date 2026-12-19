@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 882899-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Eisenbahnlinien – Sanierung Zellertalbahn
+Notice title [ENG]: Germany – Railway construction works – Sanierung Zellertalbahn
+Procedure title [DEU]: Sanierung Zellertalbahn
+Buyer [DEU]: Kreisverwaltung Donnersbergkreis
+CPV: 45234100, 45234116
+Place of performance (NUTS): DEB3D, DEB3B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-02-03+01:00
+Procedure identifier: 5091349c-da6c-4aac-bd80-ba70d3597da5
+Official language: DEU
+
+Procedure description [DEU]:
+Grunderneuerung Oberbau
+Lot title [DEU]: Sanierung Zellertalbahn
+
+Lot description [DEU]:
+33.942 keilförmige Zwischenlagen (Austausch oder Neueinbau),12.164 Schwellen (Austausch), 2.460 t Schotter (Einbauen), 21.586 m maschinelle DUA (plus Stopfen usw. der in Einzel-/Gruppenlage getauschten Schwellen), 500 m Bahngraben (Reprofilierung)

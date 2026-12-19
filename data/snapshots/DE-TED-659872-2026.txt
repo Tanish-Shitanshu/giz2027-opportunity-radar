@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 659872-2026
+Notice type: can-standard
+Publication date: 2026-09-24+02:00
+Notice title [DEU]: Deutschland – Solarzellendachdeckarbeiten – Erzeugungsanlage (PV-Anlage)
+Notice title [ENG]: Germany – Solar panel roof-covering work – Erzeugungsanlage (PV-Anlage)
+Procedure title [DEU]: Erzeugungsanlage (PV-Anlage)
+Buyer [DEU]: Universitätsklinikum Düsseldorf
+Winner [DEU]: EnKL Elektrotechnik GmbH
+CPV: 45261215, 45311000, 45311100, 45311200, 45314000, 45314300, 45314310, 45315300, 45315600, 45315700
+Place of performance (NUTS): DEA11
+Procedure type: open
+Contract nature: works
+Total value: 119016.51 EUR
+Result value: 119016.51 EUR
+Procedure identifier: fc6c2a17-fa29-4511-a65e-d85a3868e770
+Official language: DEU
+
+Procedure description [DEU]:
+Das Universitätsklinikum Düsseldorf plant den Bau einer zentralen Abfallsammelstelle, diese wird an der Stelle des heute bestehenden Gebäudes 18.15 errichtet werden. Die Zentrale Abfallsammelstelle (kurz ZAS) besteht aus einem rechteckigen Baukörper mit einer Kantenlänge von 56 x 56,50 m, welcher von einer Lochblechfassade allseitig eingefasst wird. Der Baukörper unterteilt sich in einen nach oben offenem Innenhof, um den ein L-förmiger zweigeschossiger Einbau angeordnet ist. Das Bauwerk wird in Stahlbeton Massivbauweise errichtet, das Tragwerk des teilüberdachten Hofes wird in Stahlbauweise errichtet. Die Erschließung für Fahrzeuge erfolgt über großes Ein- und Ausfahrtstore, die Erschließung für Personen erfolgt über ein, im zweigeschossigen Einbau verorteten Treppenkern mit Hydraulikaufzug. Das Bauwerk wird im Untergrund von Kanälen gekreuzt (ein Medientunnel und ein Kanal für den automatischen Warentransport), sowie auf einer in Teilen abgebrochene Bunkeranlage errichtet. Hieraus resultiert eine komplexe Gründungssituation über ein System aus Stützen, wandartigen Trägern und Bodenplatten. Das Gebäude erhält im UG einen Anschluss an den Kanal für automatischen Warentransport, sowie einen Entladungsbahnhof im EG. Alle tragenden Wände werden in Stahlbeton ausgeführt, nichttragende Innenwände werden aus 24er Porenbeton, Innenwände in Sanitärbereichen in Leichtbauweise errichtet.
+Lot title [DEU]: Erzeugungsanlage (PV-Anlage)
+
+Lot description [DEU]:
+Das Gebäude erhält eine PV-Anlage auf dem Dach, unterteilt in 2 Anlagenteile 1. Anlageteil: Ost-, Westausrichtung begrünte Dachfläche. - Lieferung und Montage der UK (Zinco Solar, Variante Schmetterling") bauseits - Lieferung PV-Klemmen bauseits - Montage PV-Module inkl. vorgelagerter Arbeiten wie Verkabelung, Wechselrichter etc. durch Bieter 2. Anlageteil: Südausrichtung Sheddach - Stahl-UK bauseits - Lieferung Montageschiene PV inkl. Befestigung an Stahl - Montage PV-Module inkl. vorgelagerter Arbeiten wie Verkabelung, Wechselrichter etc. durch Bieter 292 Stk. PV-Solarmodul 440W 120 Stk. PV-Solarmodul 710W 288 Stk. Montageprofil 2 Stk. Wechselrichter 96 m Kabelrinne 60x 200 2.150 m. Gummischlauchleitung

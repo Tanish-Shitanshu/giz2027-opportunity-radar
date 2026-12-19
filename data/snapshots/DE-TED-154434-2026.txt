@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 154434-2026
+Notice type: cn-standard
+Publication date: 2026-03-05+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Abwasserkanäle – Grundleitungen außerhalb des Gebäudes, Michael-Poeschke-Schule, Erlangen
+Notice title [ENG]: Germany – Sewer construction work – Grundleitungen außerhalb des Gebäudes, Michael-Poeschke-Schule, Erlangen
+Procedure title [DEU]: Grundleitungen außerhalb des Gebäudes, Michael-Poeschke-Schule, Erlangen
+Buyer [DEU]: Stadt Erlangen - Amt 24
+CPV: 45232400, 45112000
+Place of performance (NUTS): DE252
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-03-31+02:00
+Procedure identifier: 2bd7e1d7-c61c-49df-bff7-47ef83eb1440
+Official language: DEU
+
+Procedure description [DEU]:
+ca. 30 m Abwasserkanal DN 200 PP ca. 70 m Abwasserkanal DN 100 PP 4 St. Schachtbauwerke aus Stahlbeton DN 1000 1 St. Fettabscheider ca. 50 m Wasserleitung (Material bauseits)
+Lot title [DEU]: Grundleitungen außerhalb des Gebäudes, Michael-Poeschke-Schule, Erlangen
+
+Lot description [DEU]:
+ca. 30 m Abwasserkanal DN 200 PP ca. 70 m Abwasserkanal DN 100 PP 4 St. Schachtbauwerke aus Stahlbeton DN 1000 1 St. Fettabscheider ca. 50 m Wasserleitung (Material bauseits)

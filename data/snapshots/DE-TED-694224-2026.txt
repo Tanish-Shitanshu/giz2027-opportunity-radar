@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 694224-2026
+Notice type: can-standard
+Publication date: 2026-10-08+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – KWM / St. Marien-Krankenhaus Ahaus, Umbau und Erweiterung - Rohbauarbeiten 3.BA
+Notice title [ENG]: Germany – Structural shell work – KWM / St. Marien-Krankenhaus Ahaus, Umbau und Erweiterung - Rohbauarbeiten 3.BA
+Procedure title [DEU]: KWM / St. Marien-Krankenhaus Ahaus, Umbau und Erweiterung - Rohbauarbeiten 3.BA
+Buyer [DEU]: Klinikum Westmünsterland GmbH
+Winner [DEU]: Heinrich Temmink GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DEA34
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 8a07508c-39a7-44aa-9e8d-d958f565a443
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausschreibung umfasst Rohbauarbeiten im 3. Bauabschnitt für den Umbau und die Erweiterung am St. Marien-Krankenhaus in Ahaus. Betroffen von den Baumaßnahmen sind folgende Unterabschnitte im Bauteil 400 auf dem Klinikgelände: 3.1 Kardiologie im Erdgeschoss 3.2 Zentral OP im 1. Obergeschoss 3.2 Technikzentrale im 1. Obergeschoss 1.4.2 Geriatrische Bettenstation im 2. Obergeschoss Die Baustelle liegt im Stadtbereich von 48683 Ahaus, Wüllener Straße 101. Die Bauarbeiten müssen im lau-fenden Klinikbetrieb durchgeführt werden.
+Lot title [DEU]: KWM / St. Marien-Krankenhaus Ahaus, Umbau und Erweiterung - Rohbauarbeiten 3.BA
+
+Lot description [DEU]:
+Die Rohbauarbeiten umfassen folgende Leistungen: Baustelleneinrichtung: - Baukräne 1 St - Bauzaun ca. 130 m - Staubschutzwände ca. 480 m2 - Baubürocontainer 1 St Baustrom und Bauwasserversorgung: - Baustromanschluss inkl. Verteiler 4 St - Baubeleuchtung ca. 3 St - Bauwasseranlage 1 St Gerüstbauarbeiten: - Arbeits-, Schutzgerüst und Fassadengerüste ca. 2.075 m2 - Gerüsttreppe 2 St - Absetzgerüst 2 St - Bauaufzug 1 St Abbrucharbeiten am Bestand: - Abbruch Mauerwerk ca. 108 m3 - Abbruch Stahlbeton ca. 20 m3 - Abbruch Wärmedämmverbundsystem ca. 50 m2 - Abbruch Betonfassaden ca. 200 m2 - Abbruch Fenster ca. 19 St - Abbruch Trockenbauwände ca. 427 m2 - Abbruch Bodenbeläge ca. 807 m2 - Abbruch Abhangdecken ca. 668 m2 Mauerarbeiten: - KS- Mauerwerk 11,5 bis 24 cm, ca. 70 m2, Beton- und Stahlbetonarbeiten: - Schalung für Fundamente, Decken, Balken, Stützen und Wände ca. 40 m2 - Betonstahl ca. 1 t, - Beton für Fundamente, Sohlplatten, Decken, Balken, Stützen und Wände ca. 13 m3, - Porenbeton Wandelemente ca. 550 m2, Dämmung / Abdichtung: - Außendämmung Sockel/Kellerwände ca. 10 m2, - Abdichtung Kellerwände ca. 10 m2 Innenputzarbeiten: - Innenwandputz aus Gipsputz-/ Kalkzementputz ca. 300 m2, Weitere Angaben sind den Vergabeunterlagen zu entnehmen.

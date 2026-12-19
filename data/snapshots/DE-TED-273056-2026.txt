@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 273056-2026
+Notice type: cn-standard
+Publication date: 2026-04-22+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – 13b Trockenbauarbeiten
+Notice title [ENG]: Germany – Building construction work – 13b Trockenbauarbeiten
+Procedure title [DEU]: 13b Trockenbauarbeiten
+Buyer [DEU]: Städtisches Krankenhaus Kiel GmbH
+CPV: 45210000, 45215130
+Place of performance (NUTS): DEF02
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: b1000000-c0de-4000-a000-00d461202022
+Official language: DEU
+
+Procedure description [DEU]:
+Los 1 (KG - 1. OG) und Los 2 (2. OG - 6. OG)
+Lot title [DEU]: Trockenbauarbeiten (KG - 1. OG)
+Lot title [DEU]: Trockenbauarbeiten (2. OG - 6. OG)
+
+Lot description [DEU]:
+Los 1: • - Montagewände komplett mit Brandschutzqualität F90: ca. 530 m2 • - Montagewände und Vorsatzschalen komplett ohne Brandschutzanspruch: ca. 5.560 m2 • - Montagewände und Vorsatzschalen schließen, einschl. Dämmung: ca. 6.100 m2 • - Abgehängte GK-Decken: ca. 1.130 m2 • - Abgehängte GK-Decken mit Brandschutzqualität F30: ca. 320 m2 • - Abgehängte Mineralfaser-Rasterdecken: ca. 2.880 m2 • - Abgehängte klappbare Metallkassettendecken mit Brandschutzqualität F30: ca. 540 m2 • - Abgehängte klappbare Metallkassettendecken ohne Brandschutzqualität: ca. 1.490 m2 • - Abgehängte Metallkassettendecken: ca. 560 m2
+
+Lot description [DEU]:
+Los 2: • - Montagewände komplett mit Brandschutzqualität F90: ca. 0 m2 • - Montagewände und Vorsatzschalen komplett ohne Brandschutzanspruch: ca. 450 m2 • - Montagewände und Vorsatzschalen schließen, einschl. Dämmung: ca. 11.500 m2 • - Abgehängte GK-Decken: ca. 1.970 m2 • - Abgehängte GK-Decken mit Brandschutzqualität F30: ca. 900 m2 • - Abgehängte Mineralfaser-Rasterdecken: ca. 2.980 m2 • - Abgehängte klappbare Metallkassettendecken mit Brandschutzqualität F30: ca. 930 m2 • - Abgehängte klappbare Metallkassettendecken ohne Brandschutzqualität: ca. 1.060 m2 • - Abgehängte Metallkassettendecken: ca. 780 m2

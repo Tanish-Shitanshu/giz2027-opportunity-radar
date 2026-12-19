@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 850801-2025
+Notice type: cn-standard
+Publication date: 2025-12-22+01:00
+Notice title [DEU]: Deutschland – Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten – B90, Rückbau Bestandsbauwerk
+Notice title [ENG]: Germany – Building demolition and wrecking work and earthmoving work – B90, Rückbau Bestandsbauwerk
+Procedure title [DEU]: B90, Rückbau Bestandsbauwerk
+Buyer [DEU]: DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH
+CPV: 45110000, 45221100, 45221111, 45240000, 45223210, 45233124
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-22+01:00
+Procedure identifier: 216d1fac-c66b-4e48-bd0d-b392fd13349d
+Official language: DEU
+
+Procedure description [DEU]:
+B90, Rückbau Bestandsbauwerk
+Lot title [DEU]: B90, Rückbau Bestandsbauwerk
+
+Lot description [DEU]:
+Rückbau Bestandsbauwerk über die Bleilochtalsperre 4-feldrige, durchlaufende Balkenbrücke aus Stahl mit folgenden Abmessungen: Gesamtlänge: 190 m Stützweiten: 45 m - 50 m - 50 m - 45 m Brückenbreite: 9,40 m / Fahrbahnbreite: 7,00 m / Gehwegbreiten: 1,60 m und 0,80 m Konstruktionshöhe: 3,40 m Haupttragwerk: genietete Vollwandträger, zweistegig Fahrbahndeck: Geschweißte Orthotrope Stahlplatte mit Querträgern Lagerung: Festlager, Linienkipplager und Rollenlager Unterbauten: Stampfbeton mit Natursteinmauerwerk Flachgründung auf Fels mit folgenden Hauptmassen: ca. 1.750 m³ Erdarbeiten (Abtrag) ca. 770 m³ Erdarbeiten (Auftrag) ca. 2.000 m³ Abbruch Unterbauten (Beton / Verblendung) ca. 635 t Abbruch Überbau (Stahl) ca. 56 m² Verbau Komplettierung Neubau BW 03 (Kragflügel / Kappe / etc.) ca. 37 m³ Beton ca. 5,5 t Betonstahl ca. 17 m² Natursteinverblendung ca. 30 m² Pflasterarbeiten Herstellung eines Exponates ca. 10,5 m³ Beton ca. 1,5 t Betonstahl ca. 9 m² Natursteinverblendung ca. 120 m² Plattenbelagsarbeiten

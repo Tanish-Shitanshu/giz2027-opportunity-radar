@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 161024-2026
+Notice type: cn-standard
+Publication date: 2026-03-09+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau Feuerwehrgerätehaus Oppenheim - Rohbau
+Notice title [ENG]: Germany – Structural shell work – Neubau Feuerwehrgerätehaus Oppenheim - Rohbau
+Procedure title [DEU]: Neubau Feuerwehrgerätehaus Oppenheim - Rohbau
+Buyer [DEU]: Verbandsgemeinde Rhein-Selz
+CPV: 45223220
+Place of performance (NUTS): DEB3J
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-13+02:00
+Procedure identifier: 2996394a-90d3-4d87-ab39-9b1d8a057520
+Official language: DEU
+
+Procedure description [DEU]:
+Grobmassen Rohbau: • Baugrube: 476 m³ • Leitungsgräben: 329 m³ • Beton Bodenplatte inkl. Fundamente: 327 m³ • Beton Außenwände als Halbfertigteil: 825 m² • Beton Innenwände als Halbfertigteil: 646 m² • Ortbeton Decken: 235 m³ • Schalung Decken mit Halbfertigteilen: 667 m² • Ortbeton Unterzug: 54 m³
+Lot title [DEU]: Rohbau
+
+Lot description [DEU]:
+Grobmassen Rohbau: • Baugrube: 476 m³ • Leitungsgräben: 329 m³ • Beton Bodenplatte inkl. Fundamente: 327 m³ • Beton Außenwände als Halbfertigteil: 825 m² • Beton Innenwände als Halbfertigteil: 646 m² • Ortbeton Decken: 235 m³ • Schalung Decken mit Halbfertigteilen: 667 m² • Ortbeton Unterzug: 54 m³

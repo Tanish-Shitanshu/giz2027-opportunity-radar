@@ -1,0 +1,408 @@
+{
+ "DE-TED-807261-2026": {
+  "checked_at": "2026-12-19T09:31:34+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-834077-2026": {
+  "checked_at": "2026-12-19T09:31:30+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-838588-2026": {
+  "checked_at": "2026-12-19T09:31:25+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-840511-2026": {
+  "checked_at": "2026-12-19T09:31:21+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-842580-2026": {
+  "checked_at": "2026-12-19T09:31:28+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-842731-2026": {
+  "checked_at": "2026-12-19T09:31:23+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-843802-2026": {
+  "checked_at": "2026-12-19T09:31:15+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-848991-2026": {
+  "checked_at": "2026-12-19T09:31:17+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-849724-2026": {
+  "checked_at": "2026-12-19T09:31:18+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-850226-2026": {
+  "checked_at": "2026-12-19T09:31:32+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-851081-2026": {
+  "checked_at": "2026-12-19T09:31:13+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-859074-2026": {
+  "checked_at": "2026-12-19T09:31:26+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-861020-2026": {
+  "checked_at": "2026-12-19T09:31:11+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-863056-2026": {
+  "checked_at": "2026-12-19T09:31:10+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-867147-2026": {
+  "checked_at": "2026-12-19T09:31:03+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-868113-2026": {
+  "checked_at": "2026-12-19T09:31:04+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-870721-2026": {
+  "checked_at": "2026-12-19T09:30:57+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-871354-2026": {
+  "checked_at": "2026-12-19T09:31:01+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-872708-2026": {
+  "checked_at": "2026-12-19T09:30:57+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-873990-2026": {
+  "checked_at": "2026-12-19T09:31:07+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-875688-2026": {
+  "checked_at": "2026-12-19T09:31:05+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-879704-2026": {
+  "checked_at": "2026-12-19T09:31:19+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-880750-2026": {
+  "checked_at": "2026-12-19T09:31:09+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-881389-2026": {
+  "checked_at": "2026-12-19T09:31:20+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "DE-TED-883086-2026": {
+  "checked_at": "2026-12-19T09:30:59+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "website answered with an AWS WAF browser challenge; notice confirmed via the official API",
+  "status": 202
+ },
+ "IN-WB-OP00229912": {
+  "checked_at": "2026-12-19T09:31:37+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00265843": {
+  "checked_at": "2026-12-19T09:31:49+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00400595": {
+  "checked_at": "2026-12-19T09:31:44+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00457517": {
+  "checked_at": "2026-12-19T09:35:16+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00463279": {
+  "checked_at": "2026-12-19T09:31:48+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00463649": {
+  "checked_at": "2026-12-19T09:35:17+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00465728": {
+  "checked_at": "2026-12-19T09:31:46+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00468665": {
+  "checked_at": "2026-12-19T09:31:42+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00469793": {
+  "checked_at": "2026-12-19T09:31:45+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00470191": {
+  "checked_at": "2026-12-19T09:31:36+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00475067": {
+  "checked_at": "2026-12-19T09:31:38+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00475111": {
+  "checked_at": "2026-12-19T09:31:39+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00475340": {
+  "checked_at": "2026-12-19T09:31:36+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00478940": {
+  "checked_at": "2026-12-19T09:31:37+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00479206": {
+  "checked_at": "2026-12-19T09:31:45+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00480531": {
+  "checked_at": "2026-12-19T09:33:33+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484370": {
+  "checked_at": "2026-12-19T09:33:34+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484378": {
+  "checked_at": "2026-12-19T09:31:35+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484379": {
+  "checked_at": "2026-12-19T09:33:33+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484394": {
+  "checked_at": "2026-12-19T09:35:15+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484398": {
+  "checked_at": "2026-12-19T09:33:32+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484625": {
+  "checked_at": "2026-12-19T09:31:49+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00484826": {
+  "checked_at": "2026-12-19T09:31:50+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00485591": {
+  "checked_at": "2026-12-19T09:33:34+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00486179": {
+  "checked_at": "2026-12-19T09:31:42+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00486442": {
+  "checked_at": "2026-12-19T09:31:50+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487396": {
+  "checked_at": "2026-12-19T09:31:39+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487586": {
+  "checked_at": "2026-12-19T09:31:44+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487591": {
+  "checked_at": "2026-12-19T09:31:46+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487834": {
+  "checked_at": "2026-12-19T09:31:39+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487839": {
+  "checked_at": "2026-12-19T09:31:41+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487842": {
+  "checked_at": "2026-12-19T09:31:40+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00487846": {
+  "checked_at": "2026-12-19T09:31:40+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ }
+}

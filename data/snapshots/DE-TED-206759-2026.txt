@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 206759-2026
+Notice type: cn-standard
+Publication date: 2026-03-25+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Dachdecker
+Notice title [ENG]: Germany – Construction work – Dachdecker
+Procedure title [DEU]: Dachdecker
+Buyer [DEU]: Freie Waldorfschule Weilheim
+CPV: 45000000, 45261410
+Place of performance (NUTS): DE21N
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-27+02:00
+Procedure identifier: 1f555308-14b0-498e-8a02-81f2906e41db
+Official language: DEU
+
+Procedure description [DEU]:
+Die Freie Waldorfschule Weilheim, gemeinnützige Genossenschaft eG, baut ein Schulgebäude für 13 Klassen, mit Verwaltung und diversen Fachräumen sowie einer Küche und Mehrzweckräumen. Es handelt sich um einen zweigeschossigen Holzbau in Massivholzbauweise auf einer Bodenplatte aus Stahlbeton. Der Neubau ist nichtunterkellert. Lage und Erschließung: Das Baugrundstück mit einer Gesamtfläche von 14.348m2 befindet sich am Narbonner Ring / Am Hardt auf dem Flurgrundstück Nr. 2297/1 in der Gemarkung Weilheim i. Obb. Gebäudekennzahlen: NRF=3.045m2, BGF=3.793m2, BRI=17.235m3. Geschossigkeit: Zwei Geschosse. Bauart: Sonderbau Schule. Gebäudeklasse: drei. Dachdeckerarbeiten:Dachneigung 5°: ca. 1.000 m². Dachneigung 15°: ca. 960 m². Wärmedämmung Dach, Steinwolle 180 mm: ca. 1.960 m². Kehlgefälledämmung, Steinwolle 0 – 340 mm: ca. 300 m² . Dachabdichtung 1. Lage, Elastomerbitumen-Schweißbahn: ca. 2.270 m². Dachabdichtung 2. Lage, Polymerbitumen-Schweißbahn: ca. 2.270 m². Flachdach- und Attikaabläufe Rohr-in-Rohr: 4 Stk. Regenstandrohre Rohr-in-Rohr, DN50 – DN100: ca. 28 m. Traufausbildung mit Hängedachrinnen: ca. 20 m. Regenfallrohre: ca. 45 m. Attikableche, Aluminium eloxiert EV1: ca. 315 m. Seilsicherungssystem mit Einzelanschlagpunkten und Seilführungen. PV-Unterkonstruktion, auflastgehalten: ca. 180 Stk. Extensive Dachbegrünung, inkl. Kiesrandstreifen: ca. 1.780 m²
+Lot title [DEU]: Dachdeckerarbeiten
+
+Lot description [DEU]:
+Dachneigung 5°: ca. 1.000 m². Dachneigung 15°: ca. 960 m². Wärmedämmung Dach, Steinwolle 180 mm: ca. 1.960 m². Kehlgefälledämmung, Steinwolle 0 – 340 mm: ca. 300 m² . Dachabdichtung 1. Lage, Elastomerbitumen-Schweißbahn: ca. 2.270 m². Dachabdichtung 2. Lage, Polymerbitumen-Schweißbahn: ca. 2.270 m². Flachdach- und Attikaabläufe Rohr-in-Rohr: 4 Stk. Regenstandrohre Rohr-in-Rohr, DN50 – DN100: ca. 28 m. Traufausbildung mit Hängedachrinnen: ca. 20 m. Regenfallrohre: ca. 45 m. Attikableche, Aluminium eloxiert EV1: ca. 315 m. Seilsicherungssystem mit Einzelanschlagpunkten und Seilführungen. PV-Unterkonstruktion, auflastgehalten: ca. 180 Stk. Extensive Dachbegrünung, inkl. Kiesrandstreifen: ca. 1.780 m²

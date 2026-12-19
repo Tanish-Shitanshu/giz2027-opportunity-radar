@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 521848-2026
+Notice type: cn-standard
+Publication date: 2026-07-28+02:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Schlosserarbeiten
+Notice title [ENG]: Germany – Metalworking – Schlosserarbeiten
+Procedure title [DEU]: Schlosserarbeiten
+Buyer [DEU]: Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt
+CPV: 45262670
+Place of performance (NUTS): DE71A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-31+02:00
+Procedure identifier: 3baa6552-0d91-424b-9d18-3288b7173aca
+Official language: DEU
+
+Procedure description [DEU]:
+Schlosserarbeiten an Erweiterungsgebäude der Lorsbacher Grundschule
+Lot title [DEU]: Schlosserarbeiten
+
+Lot description [DEU]:
+- Lieferung und Herstellung von 19 m² Treppengeländer aus Stahl pulverbeschichtet - Lieferung und Herstellung von 38 m Mauerabdeckungen - Lieferung und Herstellung einer Außentreppe am Gebäude mit 36 Steigungen und zwei Podesten - Lieferung und Herstellung von drei Außentreppe in den Außenanlagen 6, 17 und 18 Steigungen - Herstellung von Einzel- und Streifenfundamente für Geländer und Treppen aus Stahlbeton

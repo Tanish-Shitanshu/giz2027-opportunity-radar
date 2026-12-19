@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00430522
+Notice type: Contract Award
+Notice date: 05-Mar-2026
+Country: India
+Project: P179337 - Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Bid reference: IN-AHIDMS-510275-CW-RFB
+Bid description: “Repair and renovation work under ASSIST project for 200 Bedded [REDACTED], Baksa and 100 Bedded JSB Civil Hospital, Kajalgaon, Chirang, Assam.”
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179337-Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Loan/Credit/TF Info:IBRD-95700
+Bid/Contract Reference No:IN-AHIDMS-510275-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Repair and Renovation work under ASSIST project for [REDACTED], Baksa and 100 Bedded JSB Civil Hospital, Kajalgaon, Chirang, Assam
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/03/05
+Duration of Contract
+24 Month(s)
+Awarded Bidder(s):
+M/S MACROCOSM BUILDERS (592197)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 183199227.46
+Signed Contract price
+INR 183199227.46
+[REDACTED]

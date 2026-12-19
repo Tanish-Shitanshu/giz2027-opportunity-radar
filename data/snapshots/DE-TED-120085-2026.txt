@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 120085-2026
+Notice type: can-standard
+Publication date: 2026-02-19+01:00
+Notice title [DEU]: Deutschland – Elektroinstallationsarbeiten – Neubau Kinderhaus Hohenlinden - Elektroinstallation
+Notice title [ENG]: Germany – Electrical fitting work – Neubau Kinderhaus Hohenlinden - Elektroinstallation
+Procedure title [DEU]: Neubau Kinderhaus Hohenlinden - Elektroinstallation
+Buyer [DEU]: Gemeinde Hohenlinden - Bauamt
+Winner [DEU]: Elektro Ramsauer Netzwerk GmbH & Co.KG
+CPV: 45311200, 45312100, 45317000, 32260000, 45316000, 45311000, 45310000, 45311100, 45314000, 09331200
+Place of performance (NUTS): DE218
+Procedure type: open
+Contract nature: works
+Total value: 381084 EUR
+Result value: 381084 EUR
+Procedure identifier: b3254df0-65d6-41c1-845d-4c00e6b1ab9e
+Official language: DEU
+
+Procedure description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf Stahlbeton Bodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche: ca. 1100 m² Geschossfläche: ca. 1830 m² Gebäudehöhe: bis ca. 8,6 m Gegenstand der Vergabeeinheit sind Elektroleistungen. Kenndaten: • Datennetz • Brandmeldeanlage • Sicherheitsbeleuchtung • Blitzschutzanlage • LED-Beleuchtung
+Lot title [DEU]: Neubau Kinderhaus Hohenlinden - Elektroinstallation
+
+Lot description [DEU]:
+Die Gemeinde Hohenlinden beabsichtigt die Errichtung eines 6-gruppigen Kinderhauses mit 3 Kinderkrippengruppen im Erdgeschoss sowie zwei Kindergartengruppen und einer Wahlgruppe (Kindergarten oder -krippe) im Obergeschoss, in Holzbauweise auf StahlbetonBodenplatte. Gebäudekenndaten: 2 Geschosse, nicht unterkellert Gebäudegrundfläche: ca. 1100 m² Geschossfläche: ca. 1830 m² Gebäudehöhe: bis ca. 8,6 m Gegenstand der Vergabeeinheit sind Elektroleistungen. Kenndaten: • Datennetz • Brandmeldeanlage • Sicherheitsbeleuchtung • Blitzschutzanlage • LED-Beleuchtung

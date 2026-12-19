@@ -1,0 +1,60 @@
+Source: World Bank procurement notices
+Notice: OP00432777
+Notice type: Invitation for Bids
+Notice date: 16-Mar-2026
+Country: India
+Project: P179337 - Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Bid reference: IN-AHIDMS-542332-CW-RFB
+Bid description: Repair and renovation work under ASSIST project for GNM Training Centre, Diphu, Karbi Anglong, Assam
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+Submission deadline: 2026-04-27T00:00:00Z
+Contact organization: Assam Health Infrastructure Development and Management Society
+
+Notice text:
+GOVERNMENT OF ASSAM
+PROJECT: ASSAM STATE SECONDARY HEALTHCARE INITIATIVE FOR SERVICE DELIVERY TRANSFORMATION (ASSIST) PROJECT
+---------------------------------------------------------------------------------------------
+INVITATION FOR BIDS (RFB)
+(Two-Envelope Bidding Process with e-Procurement)
+Name of the work: Repair and renovation work under ASSIST project for GNM Training Centre, Diphu, Karbi Anglong, Assam
+Loan No./Credit No./ Grant No.: 95700-IN
+RFB Reference No.: IN-AHIDMS-542332-CW-RFB
+Date: 16/03/2026
+1. The Government of India has received financing from the World Bank toward the cost of the Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project and intends to apply part of the proceeds toward eligible payments under the contract  for repair and renovation of works as detailed below.
+2. Bidding will be conducted through national Open Competitive Bidding procurement using a Request for Bids (RFB) as specified in the World Bank’s “Procurement Regulations for IPF Borrowers, July 2016, _Revised August 2018”, Revised November 2020 and Revised February 2025 (“Procurement Regulations”), and is open to all Bidders as defined in the Procurement Regulations.
+3. Bidders from India should, however, be registered as Class I Civil Contractor with the Government of Assam or other State Governments/Government of India, or State/Central Government Undertakings.  Bidders from India, who are not registered as above, on the date of bidding, can also participate provided they get themselves registered by the time of contract signing if they become successful bidders.
+4. The Project Director, ASSIST now invites online Bids from eligible Bidders for the following works:
+SN
+Name of The Work
+Estimated Amount
+Bid Security
+1.
+Repair and renovation work under ASSIST project for GNM Training Centre, Diphu, Karbi Anglong, Assam
+INR. 2.25 Crore (excluding Contingency and GST)
+INR 4.50 Lakh
+The bidders may submit bids for all or any of the works indicated therein. Interested bidders may obtain further information and inspect the bidding document at the address given below during office hours. Bidders are advised to note the clauses on eligibility (Section I Clause 4) and minimum qualification criteria (Section III – Evaluation and Qualification Criteria), to qualify for the award of the contract. In addition, please refer to paragraphs 3.14 and 3.15 of the “Procurement Regulations” setting forth the World Bank’s policy on conflict of interest.
+5. The bidding document is available online on https://assamtenders.gov.in (website) from 16.03.2026 to 27.04.2026 for a non-refundable fee as indicated in the above, pay through online in the e-procurement portal (Payment documents are to be submitted as per the procedure described in paragraph 9 below). Bidders will be required to register on the website. The bidders would be responsible for ensuring that any addenda available on the website is also downloaded and incorporated.
+6. For submission of the bid, the bidder is required to have Digital Signature Certificate (Class-3 digital signature) from one of the Certifying Authorities authorized by Government of India for issuing DSC. Aspiring bidders who have not obtained the user ID and password for participating in e-procurement in this Project, may obtain the same from the website:  www.assamtenders.gov.in
+7. Bids comprise two Parts, namely the Technical Part and the Financial Part, and both parts must be submitted simultaneously (in two separate envelopes) online on https://assamtenders.gov.in  (website) on or before 1400 hours on 27.04.2026 and the ‘Technical Part’ of the bids will be publicly opened online on the same day at 1500 hours, in the presence of the bidders designated representatives who wish to attend. The “Financial Part” shall remain unopened in the e-procurement system until the second public Bid opening for the financial part. Any bid or modifications to bid (including discount) received outside e-procurement system will not be considered. If the office happens to be closed on the date of opening of the bids as specified, the bids will be opened on the next working day at the same time and venue. The electronic bidding system would not allow any late submission of bids.
+8. Procedure for submission of bid security is described below:
+Bid Security: The bidders are required to submit ₹ 4,50,000/- (Four Lacs Fifty  Thousand  Only). Bid security will have to be in any one of the forms as specified in the bidding document and shall have to be valid for 45 days beyond the validity of the bid. Procedure for submission of bid security is described in Para 9.
+Cost of Bid Document: ₹ 20000/- (₹ Twenty Thousand Only) (To be deposited through net banking or RTGS/NEFT as per office memorandumno.FEB.269/2017/27 Dtd.21/08/2019)
+9. Bid Security may either be remitted through net banking or RTGS/NEFT as per office memorandum no.FEB.269/2017/27 Dtd.21/08/2019 OR submitted through any of following mode:
+Bank Guarantee/ Fixed Deposit/Time Deposit certificate issued by a Nationalized or Scheduled Bank located in India for equivalent or higher values are acceptable provided it is pledged in favour of Assam Health Infrastructure Development and Management Society (AHIDMS) (Implementing agency) and such pledging has been noted and suitably endorsed by the bank issuing the certificate.
+In case bidder(s) opt to submit bid security in the form of Bank Guarantee/ Fixed Deposit/Time Deposit certificate, please comply the following
+instructions:
+a) Bidder has to submit the ORIGINAL Bank Guarantee/ Fixed Deposit/Term Deposit certificate before the bid submission end date & time, failing to which bid of the bidder shall be rejected outrightly and bid shall not be opened. ORIGINAL Bank Guarantee/ Fixed Deposit/Time Deposit certificate shall be submitted in the address mentioned in ITB/BDS 21.3.
+b) Only to accommodate the submission of Bank Guarantee/ Fixed Deposit/Term Deposit certificate, Option of “BID SECURTY/EMD EXEMPTION” provision is enabled in the e-procurement portal. Bidder has to select/click the 100% exemption option to proceed further for submission of bid. The scanned copy of Bank Guarantee/ Fixed Deposit/Time Deposit certificate needs to be submitted under Technical Folder along with other qualification documents.
+c) Bidder to note that there is otherwise no BID SECURTY/EMD EXEMPTION for any bidder whosoever. This option is only enabled to submit Bank Guarantee/ Fixed Deposit/Term Deposit certificate as bid security. Bidder who does not submit the ORIGINAL Bank Guarantee/ Fixed Deposit/Time Deposit certificate before the bid submission end date & time, bid of the bidder shall be rejected outrightly even if scanned copy of Bank Guarantee/ Fixed Deposit/Term Deposit certificate submitted under Technical Folder along with other qualification documents.
+d) In case bidder(s) opt to submit bid security in the form of Bank Guarantee, the following bank details of AHIDM Society may be used while obtaining Bank Guarantee:
+Account Name -Assam Health Infra Development & Mgt Society World Bank ASSIST Project Account
+Number- 245601002420 IFSC - ICIC0002456
+Bank Name- ICICI Bank Ltd.
+Branch Name- Downtown, Guwahati
+(Bidder should note date this Bank Account should not be used for remitting cost for bid document or for Bid Security may remitted through net banking or RTGS/NEFT as per office memorandum no.FEB.269/2017/27 Dtd.21/08/2019OR. The above-mentioned account details only be used while obtaining Bank Guarantee.).
+10. A pre-bid meeting will be held on 04/04/2026 at 1500 hours at the office of Project Director, Assam Health Infrastructure Development & Management Society, Dept. of Medical Education & Research, GOA, 4th  floor, Nayantara Supermarket Complex, Six Mile , Khanapara, Guwahati, Assam to clarify the issues and to answer questions on any matter that may be raised at that stage as stated in ITB Clause 7.4 of ‘Instructions to Bidders’ of the bidding document. Bidders are advised to download the bidding document prior to the pre-bid meeting for bidders to have a good understanding of the scope of work under this contract for discussion and clarification at the pre-bid meeting
+11. Other details can be seen in the bidding document. The Employer shall not be held liable for any delays due to system failure beyond its control. Even though the system will attempt to notify the bidders of any bid updates, the Employer shall not be liable for any information not received by the bidder. It is the bidders’ responsibility to verify the website for the latest information related to this bid.
+Project Director, AHIDMS
+4th Floor, Nayantara Building,
+Khanapara, Guwahati-22

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 536497-2026
+Notice type: cn-standard
+Publication date: 2026-08-03+02:00
+Notice title [DEU]: Deutschland – Bauleistungen im Hochbau – René-Schickele-Schule, Sanierung und Erweiterung Grundschule
+Notice title [ENG]: Germany – Building construction work – René-Schickele-Schule, Sanierung und Erweiterung Grundschule
+Procedure title [DEU]: René-Schickele-Schule, Sanierung und Erweiterung Grundschule
+Buyer [DEU]: Gemeinde Badenweiler, Bauamt
+CPV: 45210000, 45223220
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-04+02:00
+Procedure identifier: af1ea430-a07d-4348-86bc-28810ec0a421
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau Mensa und Aufzugsanbau in Stahlbeton sowie kleinere Abbruch und Mauerarbeiten im Bestand
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+Neubau Mensa und Aufzugsanbau in Stahlbeton sowie kleinere Abbruch und Mauerarbeiten im Bestand

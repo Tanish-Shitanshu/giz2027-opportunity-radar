@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 653177-2026
+Notice type: cn-standard
+Publication date: 2026-09-22+02:00
+Notice title [DEU]: Deutschland – Straßenbauarbeiten – Thumenberger Weg - Ausbau Straßen- und Ingenieurbau
+Notice title [ENG]: Germany – Road construction works – Thumenberger Weg - Ausbau Straßen- und Ingenieurbau
+Procedure title [DEU]: Thumenberger Weg - Ausbau Straßen- und Ingenieurbau
+Buyer [DEU]: Stadt Nürnberg - Servicebetrieb Öffentlicher Raum
+CPV: 45233120, 45247110, 45262310, 45262426, 45262620, 71320000
+Place of performance (NUTS): DE254
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-02+01:00
+Procedure identifier: c5ea8228-ef89-479b-bc4b-324037868754
+Official language: DEU
+
+Procedure description [DEU]:
+Um- und Ausbau des Thumenberger Wegs zwischen der Erlenstegenstraße und Am Goldhammer mit ca. 1.000 m² Baufeld freimachen ca. 9.000 to Entsorgung und Verwertung Aushub ca. 5.000 m³ Boden lösen und lagern/transportieren ca. 300 m³ Boden liefern ca. 9.000 Planum herstellen ca. 1.900 m³ Frostschutzschicht herstellen ca. 8.500 m² Schottertragschicht herstellen ca. 5.300 m² Asphalt aufbrechen ca. 4.700 m² Asphalttragschicht herstellen ca. 4.200 m² Asphaltbinderschicht herstellen ca. 4.700 m² Asphaltdeckschicht herstellen ca. 3.000 m² Plattenbelag herstellen ca. 1.100 m Rinne Granitgroßstein setzen ca. 1.100 m Granitrandstein setzen ca. 1.500 m Betonleisten setzen ca. 80 m Steinzeugrohre DN150 verlegen ca. 150 m PP-Rohre DN160 verlegen ca. 230 m Kanal DN300-800 StB verlegen ca. 1 St Sedimentationsanlage einbauen ca. 9 St Kanalschächte (Fertigteile und Ortbeton) herstellen Neubau von sechs Stützwänden als Ingenieurbauwerke inklusive Ausführungs- und Tragwerksplanung. - Standsicherheitsnachweise - Ausführungszeichnungen - Bestandsunterlagen ca. 420 m² Bodenverbesserung ca. 140 m² Baugrubensicherung Spritzbeton ca. 1.100 m³ Bauwerkshinterfüllung ca. 75 m³ Gabionenwand ca. 750 m² Bohrpfahlwand ca. 680 m Ortbetonpfähle (einzeln) ca. 40 m³ Betonvorsatzschale ca. 510 m³ Stahlbeton ca. 95 to Pfahlbewehrung ca. 100 to Stahlbewehrung ca. 65 m Stahlgeländer (Holm) ca. 295 m Stahlgeländer (Füllstab)
+Lot title [DEU]: Thumenberger Weg - Ausbau Straßen- und Ingenieurbau
+
+Lot description [DEU]:
+Um- und Ausbau des Thumenberger Wegs zwischen der Erlenstegenstraße und Am Goldhammer mit ca. 1.000 m² Baufeld freimachen ca. 9.000 to Entsorgung und Verwertung Aushub ca. 5.000 m³ Boden lösen und lagern/transportieren ca. 300 m³ Boden liefern ca. 9.000 Planum herstellen ca. 1.900 m³ Frostschutzschicht herstellen ca. 8.500 m² Schottertragschicht herstellen ca. 5.300 m² Asphalt aufbrechen ca. 4.700 m² Asphalttragschicht herstellen ca. 4.200 m² Asphaltbinderschicht herstellen ca. 4.700 m² Asphaltdeckschicht herstellen ca. 3.000 m² Plattenbelag herstellen ca. 1.100 m Rinne Granitgroßstein setzen ca. 1.100 m Granitrandstein setzen ca. 1.500 m Betonleisten setzen ca. 80 m Steinzeugrohre DN150 verlegen ca. 150 m PP-Rohre DN160 verlegen ca. 230 m Kanal DN300-800 StB verlegen ca. 1 St Sedimentationsanlage einbauen ca. 9 St Kanalschächte (Fertigteile und Ortbeton) herstellen Neubau von sechs Stützwänden als Ingenieurbauwerke inklusive Ausführungs- und Tragwerksplanung. - Standsicherheitsnachweise - Ausführungszeichnungen - Bestandsunterlagen ca. 420 m² Bodenverbesserung ca. 140 m² Baugrubensicherung Spritzbeton ca. 1.100 m³ Bauwerkshinterfüllung ca. 75 m³ Gabionenwand ca. 750 m² Bohrpfahlwand ca. 680 m Ortbetonpfähle (einzeln) ca. 40 m³ Betonvorsatzschale ca. 510 m³ Stahlbeton ca. 95 to Pfahlbewehrung ca. 100 to Stahlbewehrung ca. 65 m Stahlgeländer (Holm) ca. 295 m Stahlgeländer (Füllstab)

@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00455086
+Notice type: Contract Award
+Notice date: 07-Jul-2026
+Country: India
+Project: P180932 - Strengthening Coastal Resilience and the Economy Project
+Bid reference: IN-TNSHORE-520569-CW-RFB
+Bid description: Construction of International Dugong Conservation Centre at Manora, Thanjavur District, Tamil Nadu (Package-1)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P180932-Strengthening Coastal Resilience and the Economy Project
+Loan/Credit/TF Info:IBRD-98600
+Bid/Contract Reference No:IN-TNSHORE-520569-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Construction of International Dugong Conservation Centre at Manora, Thanjavur District, Tamil Nadu
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/02/06
+Duration of Contract
+24 Month(s)
+Awarded Bidder(s):
+SHANMATHI CONSTRUCTIONS PRIVATE LIMITED (1103555)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 304578783.7412
+Signed Contract price
+INR 258117613.34
+[REDACTED]

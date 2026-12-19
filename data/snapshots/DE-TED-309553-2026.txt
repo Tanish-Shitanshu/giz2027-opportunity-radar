@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 309553-2026
+Notice type: cn-standard
+Publication date: 2026-05-06+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Erweiterung GS Deichhorst / Waldorfkindergarten - Küchentechnik
+Notice title [ENG]: Germany – Construction work – Erweiterung GS Deichhorst / Waldorfkindergarten - Küchentechnik
+Procedure title [DEU]: Erweiterung GS Deichhorst / Waldorfkindergarten - Küchentechnik
+Buyer [DEU]: Stadt Delmenhorst
+CPV: 45000000, 45421151, 39314000
+Place of performance (NUTS): DE941
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-10+02:00
+Procedure identifier: 66e5f1cc-c380-4dbd-a447-3cecdf487c0f
+Official language: DEU
+
+Procedure description [DEU]:
+Die Grundschule Deichhorst entsteht als kompakter, dreigeschossiger Neubau im KfW-40-Standard mit Bauteilen im Passivhausstandard. Die tragende Konstruktion besteht überwiegend aus Stahlbeton, Das zurückspringende Technikgeschoss als Stahlleichtbau auf dem Dach. Die Fassade wird als Klinkerfassade mit Pfosten-Riegel-Fenstern aus Holz-Aluminium und farbigen Glaselementen ausgeführt. Im Inneren sind zwei Hauptnutzungsbereiche vorgesehen: ein Kitabereich im Erdgeschoss für 2 Gruppen, mit dazugehörigen Nebenräumen, sowie Mensa, eine Ausgabeküche.
+Lot title [DEU]: Erweiterung GS Deichhorst / Waldorfkindergarten - Küchentechnik
+
+Lot description [DEU]:
+Küchentechnische Anlagen für eine Aufwärmküche der Grundschule zur Versorgung von ca. 400 Schülern in 4 Schichten. Die Ausgabe der Speisen erfolgt über eine Ausgabelinie in Bedienung. Ebenso die soll die Versorgung einer KITA mit ca. 115 VT als Frischküche sichergestellt werden. Zusammenstellung der wesentlichen Mengen: Heißluftdämpfer 10 x 1/1 2 Stück Heißluftdämpfer 6 x 1/1 1 Stück Multifunktionskochgerät 1 Stück Herd mit 2 Kochfeldern 1 Stück Umluft-Gewerbekühlmöbel als Standgerät 4 Stück Edelstahlmöbel ca. 15 m Ausgabeanlage als Anfahrwand ca. 4 m Spültechnik als Korbtransportspülmaschine 1 Stück

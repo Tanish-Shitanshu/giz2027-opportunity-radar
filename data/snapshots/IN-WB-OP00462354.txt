@@ -1,0 +1,35 @@
+Source: World Bank procurement notices
+Notice: OP00462354
+Notice type: Contract Award
+Notice date: 13-Aug-2026
+Country: India
+Project: P178418 - Tripura Rural Economic Growth and Service Delivery Project
+Bid reference: IN-PWD(B)-378667-CW-RFB
+Bid description: Re-bidding: Infrastructure Development of Chlakaham H.S. School at Karbook Block, Gomati District, Tripura.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P178418-Tripura Rural Economic Growth and Service Delivery Project
+Loan/Credit/TF Info:IBRD-95680
+Bid/Contract Reference No:IN-PWD(B)-378667-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Re-bidding: Infrastructure Development of Chlakaham H.S. School at Karbook Block, Gomati District, Tripura.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2023/12/26
+Duration of Contract
+780 Day(s)
+Awarded Bidder(s):
+OVAL PROJECTS ENGINEERING PRIVATE LIMITED (805411)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 141238549.07
+Signed Contract price
+INR 141238549.07

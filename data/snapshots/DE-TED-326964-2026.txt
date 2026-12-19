@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 326964-2026
+Notice type: can-standard
+Publication date: 2026-05-13+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Anbau Unesco-Schule, 2. BA - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Anbau Unesco-Schule, 2. BA - Rohbauarbeiten
+Procedure title [DEU]: Anbau Unesco-Schule, 2. BA - Rohbauarbeiten
+Buyer [DEU]: Stadt Kamp-Lintfort
+Winner [DEU]: ESA Bauunternehmung GmbH
+CPV: 45223220
+Place of performance (NUTS): DEA1F
+Procedure type: open
+Contract nature: works
+Total value: 998677.59 EUR
+Result value: 998677.59 EUR
+Procedure identifier: e9770ff9-4b26-4fe8-8c49-7a06ad7c46aa
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Anbau Unesco-Schule, 2. BA - Rohbauarbeiten
+
+Lot description [DEU]:
+Rohbauarbeiten für eine 3- geschossige, nicht unterkellerte Erweiterung der UNESCO Gesamtschule mit einer Gesamt BGF von ca. 2.450qm im Neubau und 400qm im Bestand als Umbau wie folgt: Grobmengen der auszuführenden Arbeiten Abbrucharbeiten: • Stahlbetonabbruch Außenwand incl. Dämmung und Verblender [45 cbm] • Mauerwerkabbruch incl. WDVS Wandöffnungen [12 cbm] • Wanddurchbrüche herstellen Stahlbeton [10 Stk] • Kernbohrungen Stahlbetondecke, Durchmesser bis 35 cm [330 cm] • Kernbohrungen Stahlbetonwände, Durchmesser bis 35 cm [300 cm] Beton- und Stahlbetonarbeiten: Es ist beabsichtigt Stahlbetonwände und -decken in Halbfertigteilbauweise herzustellen • Stahlbeton Einzelfundamente [13 cbm] • Stahlbetonbodenplatte 40cm [320 cbm] • Stahlbetondecken 26cm [600 cbm] • Stahlbetonwände 24cm – 25cm [350 cbm] • Stahlbeton Fertigteiltreppe über zwei Geschosse • Wanddurchbrüche herstellen 40x20 [52 Stk] • Betonstahl [165 t] Stahlrahmenkonstruktion: • Stahlunterzug HEB 300 [7 lfm] • Stahlstütze HEB 400 [23 lfm] • Stahlunterzug HEB 450 [14 lfm] Mauerwerksarbeiten: • Mauerwerkwände 24cm [780 qm] • Wanddurchbrüche herstellen 40x20 [60 Stk] Abdichtungs- und Dämmarbeiten • Gebäudedehnfuge [220 qm] • KMB-Beschichtung Wände [130 qm] • Flächenabdichtung bituminös [790 qm] • Schaumglas Dämmung 10cm horizontal [790 qm] • Perimeterdämmung 14cm vertikal [130 qm]

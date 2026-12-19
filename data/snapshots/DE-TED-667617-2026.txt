@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 667617-2026
+Notice type: can-standard
+Publication date: 2026-09-29+02:00
+Notice title [DEU]: Deutschland – Fassadenarbeiten – Neubau VLZ und Umbau FIT, VHF-Fassade
+Notice title [ENG]: Germany – Facade work – Neubau VLZ und Umbau FIT, VHF-Fassade
+Procedure title [DEU]: Neubau VLZ und Umbau FIT, VHF-Fassade
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Südwest
+Winner [DEU]: FaTec GmbH
+CPV: 45443000
+Place of performance (NUTS): DE115
+Procedure type: open
+Contract nature: works
+Procedure identifier: e8157d98-2cea-412e-a964-2481a8e38c40
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau VLZ und Umbau FIT, VHF-Fassade
+Lot title [DEU]: Neubau VLZ und Umbau FIT, VHF-Fassade
+
+Lot description [DEU]:
+Erstellung von VHF-Fassade umfasst als Hauptpositionen: -UK Alu hinterlüf. Außenwandbekleidung Unterkonstruktion für vorgehängte hinterlüftete Fassade aus Grund- und Tragprofilen und Wandhaltern, Wandhalter aus Aluminium , Traglattung/-profil horiz ontal, Brandverhaltensklasse DIN EN 13501-1 A1 (nichtbrennbar), Profile aus Aluminium , beschichtet, Verankerung der Unterkonstruktion in Stahlbeton, justierbar, zwängungsfrei, den Formaten und der Befestigungsart der Bekleid 1.015,00 m2 -Wärmedämmung hinterlüf. Fassade Wärmedämmung für vorgehängte hinterlüftete Außenwandbekleidung an Außenwand, aus Mineralwolle MW DIN EN 13162, Bemessungswert der Wärmeleitfähigkeit max. 0,035 W/(mK), Nennwert der Wärmeleitfähigkeit max. 0,034 W/(mK), Brandverhaltensklasse DIN EN 13501-1 A1 (nichtbrennbar), 1.700,00 m2 -VHF Faserzementtafel Kat .A Kl.4 Vorgehängte hinterlüftete Außenwandbekleidung aus großformatigen Faserzementtafeln DIN EN 12467, Kategorie A, Klasse 4, an Außenwand, Ausführung horizontal, Dicke 12 mm, Brandverhaltensklasse DIN EN 13501-1 A2 -s1, d0 (nichtbrennbar), Oberfläche glatt 197,00 m2 -VHF Wellproﬁ l Stahl verz recycl. Vorgehängte hinterlüftete Außenwandbekleidung mit Wellprofilen aus verzinktem Stahl, mit recycelten Leitplanken Typ A, wellenförmig, Blechdicke 3 mm, an Außenwand, Profilbreite 306 mm, Profiltiefe 78 mm, 665,00 m2 -Verglasung Vordach linienförmig Verglasung des Vordaches, linienförmig gelagert, 2-seitig, links und rechts, Verbund-Sicherheitsglas (VSG) aus Einscheiben-Sicherheitsglas aus kombinierter Scheibe aus Floatglas DIN EN 572-2 und Drahtglas DIN EN 572-1 und DIN EN 572-6, Gesamtnenndicke 10 mm, 2-scheibig, Rechteck 5 St.

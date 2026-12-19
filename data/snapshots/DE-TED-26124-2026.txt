@@ -1,0 +1,38 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 26124-2026
+Notice type: cn-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Sanierung KA Wermelskirchen
+Notice title [ENG]: Germany – Construction work – Sanierung KA Wermelskirchen
+Procedure title [DEU]: Sanierung KA Wermelskirchen
+Buyer [DEU]: Wupperverband
+CPV: 45000000
+Place of performance (NUTS): DEA1A, DEA2B
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-22+01:00
+Procedure identifier: 9d7dcd40-f5f8-42df-a1c3-2c8569654c72
+Official language: DEU
+
+Procedure description [DEU]:
+Aufgrund des Anlagenalters und der Betriebszeit haben wesentliche Anlagenteile ihre Verschleißgrenze erreicht und müssen im Zuge einer bedarfsgerechten Sanierung der KA Wermelskirchen erneuert werden.
+Lot title [DEU]: BT-A1 Erdarbeiten, Tief- & Leitungsbau & Abbruch
+Lot title [DEU]: TA-A1 Klärtechnische Ausrüstung
+Lot title [DEU]: TA-A1 Räumer Sandfang / Nachklärung
+Lot title [DEU]: EMSR-A1 Trafo Mittelspannung
+Lot title [DEU]: EMSR-A1 Schaltanlage NSV + Hauptverteilung + PLS Programmierung
+
+Lot description [DEU]:
+Los 1 - Erdarbeiten, Rohbau, bestehend aus: - Neubau Maschinenhaus 2 - Neubau NSV Gebäude - neues Zulaufgerinne - Umverlegungsarbeiten Rohrleitungen und Kabelleerrohre - Neubau Kabelschächte - Kernlochbohrungen und Wanddurchbrüche im Bestand - Rückbauarbeiten - Straßen- und Wegebau
+
+Lot description [DEU]:
+Los 2 - klärtechnische Ausrüstung, bestehend aus: - Erneuerung Stellantriebe und Gewindeschieber DN 500 Zulaufgruppe - Erneuerung der Feinrechenanlage, Abbau der Grobrechenanlage - Erneuerung mehrerer Komponenten Sandfanganlage - Erneuerung der Chemikaliendosierung Kalkmilch und Eisen(III)chlorid sowie Eisen(III)chloridlagerung - Erneuerung von Komponenten der Belebung inkl. Rezirkulation -Erneuerung von Komponenten der Nachklärung inkl. Rücklauf- und Überschussschlammpumpen -Erneuerung der Flockungsfiltration -Erneuerung der Betriebswasserversorgung und -aufbereitung
+
+Lot description [DEU]:
+Los 3 - Räumer Sandfang und Nachklärung, bestehend aus: - Erneuerung Sandfangräumer - Erneuerung NKB 1 (Räumer, Ablaufrinne sowie Abdeckung) - Erneuerung NKB 2 (Räumer, Ablaufrinne sowie Abdeckung)
+
+Lot description [DEU]:
+Los 4 - Trafo und Mittelspannung Gegenstand der Ausschreibung sind nachstehende Um-und Neubauten der elektrotechnischen Einrichtungen: - 10 kV Mittelspannungsschaltanlage mit 2 Stück redundanten Transformatoren - Anschlüsse an bauseitige Niederspannungshauptverteilung und NSHVT-Steuerschrank - Elektroinstallation, Beleuchtung + Steckdosen - Blitzschutz, Erdung/ Potentialausgleich - Leistungen auf Nachweis - Demontage und Entsorgung vorhandene Mittelspannungsschalt- und Trafoanlage
+
+Lot description [DEU]:
+Los 5 - Schaltanlagen NSV + Hauptverteilung + PLS Programmierung: Gegenstand der Ausschreibung sind nachstehende Um-und Neubauten der elektrotechnischen Einrichtungen: - Niederspannungshauptverteilung - Niederspannungsschaltanlagen für die Bereiche:Retentionbodenfilter, Regenüberlaufbecken,mechanische Reinigung, Sandfanganlage,Belebungsanlage, Fäll- und Kalkmilchdosierung,RS/ ÜS-Pumpwerk, NKB 1 und 2, Flockungsfilter, Betriebs- und Prozesswasser, Gebäudetechnik -Automatisierungs- und Netzwerktechnik - Siemens PCS7 Prozessleittechnik - Messtechnik - Elektroinstallation, Beleuchtung + Steckdosen Klimaanlagen - Kameraanlage einschl. Netzwerkanbindung - Blitzschutz, Erdung/ Potentialausgleich - Leistungen auf Nachweis - Demontage und Entsorgungsarbeiten

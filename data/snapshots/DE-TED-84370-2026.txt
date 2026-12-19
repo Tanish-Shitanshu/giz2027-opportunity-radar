@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 84370-2026
+Notice type: cn-standard
+Publication date: 2026-02-05+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – KKE 303 Rohbauarbeiten - Baumaßnahmen der Bundeswehr, Elb-Havel-Kaserne, Neubau Werkhalle (NBB-2026-0035)
+Notice title [ENG]: Germany – Structural shell work – KKE 303 Rohbauarbeiten - Baumaßnahmen der Bundeswehr, Elb-Havel-Kaserne, Neubau Werkhalle (NBB-2026-0035)
+Procedure title [DEU]: KKE 303 Rohbauarbeiten - Baumaßnahmen der Bundeswehr, Elb-Havel-Kaserne, Neubau Werkhalle (NBB-2026-0035)
+Buyer [DEU]: Amt für Immobilien- und Baumanagement MD (AIB Magdeburg)
+CPV: 45223220
+Place of performance (NUTS): DEE0D
+Procedure type: restricted
+Contract nature: works
+Procedure identifier: efaae6b1-5593-47f4-a968-2e6395428847
+Official language: DEU
+
+Procedure description [DEU]:
+Baumaßnahme der Bundeswehr, Baumaßnahme der Bundeswehr, Elb-Havel-Kaserne, Neubau Werkhalle KKE 303 Rohbauarbeiten
+Lot title [DEU]: KKE 303 Rohbauarbeiten - Baumaßnahme der Bundeswehr, Elb-Havel-Kaserne, Neubau Werkhalle (NBB-2026-0036)
+
+Lot description [DEU]:
+Es werden folgende ca.-Angaben zu den Rohbauarbeiten aufgeführt: Zur Werkhalle Erdarbeiten: - 1800 m3 Erdaushubarbeiten für Baugrube, Bodenplatte etc., - 1000 m3 Arbeitsraum verfüllen, - 3,5 t Boden, Steine, Baggergut entsorgen, - einzelne Leistungen zu Wasserhaltung und Grundleitungsbau Abdichtungsarbeiten: - 200 m2 abdichten von erdberührten Wänden, einschl. Perimeterdämmung, - 1700 m2 Abdichtung erdberührter Bodenplatten Gerüstarbeiten (zum Teil für AG/andere Unternehmer): - 1600 m2 Arbeits-/Fassadengerüst, Höhe bis 9 m, einschl. Vorhaltezeiten, - einzelne fahrbare Gerüste, Betonarbeiten, einschl. Schalung und Bewehrung: - 417 m3 Köcherfundamente aus Ortbeton, - 1700 m2 Ortbeton Bodenplatte mit Hartstoff in Oberfläche, - 40 St Stützen Betonfertigteile, - 20 St Satteldachbinder Betonfertigteile, - 200 m2 Wandplatten Betontertigteile, - 650 m2 Wandplatten aus Porenbeton, Zum Anbau Erdarbeiten: - 1500 m3 Erdaushubarbeiten für Baugrube, Bodenplatte, Streifenfundamente etc., - 1000 m2 Frostschutzschicht, - 1000 m2 kapillarbrechende Schicht, - 3 t Boden, Steine, Baggergut entsorgen, - einzelne Leistungen zu Wasserhaltung und Grundleitungsbau Abdichtungsarbeiten: - 300 m2 abdichten von erdberührten Wänden, einschl. Perimeterdämmung, - 1700 m2 Abdichtung erdberührter Bodenplatten Gerüstarbeiten (zum Teil für AG/andere Unternehmer): - 2500 m2 Arbeits-/Fassadengerüst, Höhe über 7 bis 10 m, einschl. Vorhaltezeiten, mit Bauaufzug, - 300 m3 flächenorientiertes Standgerüst, - 3800 m3 Traggerüste der Bemessungsklasse B, einschl. Vorhaltezeiten, Mauerarbeiten: - 750 m2 Mauerwerk aus Kalksandstein (hauptsächlich Innenwände), Betonarbeiten, einschl. Schalung und Bewehrungsstahl: - diverse Einzel- und Streifenfundamente aus Ortbeton, - 1300 m2 Ortbeton Bodenplatte, - diverse Unterzüge, Balken und Stützen aus Ortbeton, - 350 m2 Ortbeton Trennwand, - 1300 m2 Betonfertigteilwand aus Elementwandplatten, mit Füllbeton, - 2400 m2 Elementdeckenplatte als Fertigteil, mit Aufbeton, - Fertigteiltreppen für 2 St Treppenhäuser, - diverse Einbauteile für Elektro, Putzarbeiten: - 300 m2 Innenputz an Wände – Kalkzementputz

@@ -1,0 +1,21 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 177933-2026
+Notice type: cn-standard
+Publication date: 2026-03-16+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Bauwerke mit Maschinentechnik und E-Technik
+Notice title [ENG]: Germany – Construction work – Bauwerke mit Maschinentechnik und E-Technik
+Procedure title [DEU]: Bauwerke mit Maschinentechnik und E-Technik
+Buyer [DEU]: Fraport AG
+CPV: 45000000, 45220000, 31000000
+Place of performance (NUTS): DE712
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: e6ffc1d9-700d-48c8-b49c-9aa362f8382a
+Official language: DEU
+
+Procedure description [DEU]:
+Bauwerke mit Maschinentechnik und E-Technik
+Lot title [DEU]: Bauwerke mit Maschinentechnik und E-Technik
+
+Lot description [DEU]:
+Der Nordteil der Startbahn 18 West ist qualifiziert zu entwässern. Dafür sind beidseitig der Startbahn 18 West Entwässerungsrinnen zur Ableitung des anfallenden Niederschlagswassers herzustellen (Primärentwässerung), inkl. notwendiger Arbeiten an Kabelschutzrohrtrassen und Zugschächten, ein Sekundärentwässerungssystem zur Ableitung des gesammelten Niederschlagswassers, ein Speicherbauwerk zum Rückhalt des gefassten und abgeleiteten Niederschlagswassers, eine Hebeanlage sowie eine Kabeltrasse Nordwest unter der Startbahn 18 West. Alle Maßnahmen sind unter laufenden Flugbetrieb zum Teil in Nachtarbeit herzustellen. Dieses Vergabepaket umfasst die Herstellung der Hebeanlage, des Speicherbeckens mit Schieberschacht sowie der dazugehörigen maschinen- und elektrotechnischen Ausrüstung. Das Projekt beinhaltet die Errichtung einer Hebeanlage zur Förderung des Niederschlagswassers aus dem Nordbereich der Startbahn 18 West in den Südbereich sowie die Herstellung eines Speicherbeckens mit Schieberschacht. Übersicht der Leistungen: Herstellung einer Hebeanlage als Ortbetonbauwerk (LxBxT) 4,95 m x 4,95 m x 10,50 m inklusive - je 2 Tauchmotorpumpen für Winter- und Sommerbetrieb - Belüftung, Abdeckungen, Gitterrostzwischenebene - Füllstandsmessung - Erdung und Blitzschutz - Strom- und Datenverbindung Herstellung eines Speicherbeckens als Rundbeckens mit 2 Kammern und einem Gesamtvolumen von 1500 m³, Außendurchmesser 25m als Ortbetonbauwerk Herstellung eines Schieberschachts als Ortbetonbauwerk (LxBxT) 7,40 x 4,70m x 3,30 m Maschinen- und elektrotechnische Ausrüstung für Speicherbecken und Schieberschacht sowie Erdungs- und Blitzschutzanlagen ca. 1.000 m2 Spundwandverbau mit Unterwasserbetonsohle ca. 3.000 m2 Oberboden abtragen, lagern, wieder andecken und ansäen ca. 2.500 m3 Bodenaushub ca. 2.200 m3 Bodenentsorgung Verlegen von Druckrohrleitungen (DN 200, DN 450 und DN 600) Maßnahmen zur Grundwasserhaltung (offene Wasserhaltung) Anpassen des vorhandenen EMSR-Konzeptes und Inbetriebnahme des Gesamtsystems Stahlbauarbeiten (Treppen, Geländer, etc.)

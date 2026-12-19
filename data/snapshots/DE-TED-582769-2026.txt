@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 582769-2026
+Notice type: can-standard
+Publication date: 2026-08-24+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Erweiterung Städt. Wirtschaftsschule zur Integration der Staatl. FOS - Dachdeckungsarbeiten
+Notice title [ENG]: Germany – Roof insulation work – Erweiterung Städt. Wirtschaftsschule zur Integration der Staatl. FOS - Dachdeckungsarbeiten
+Procedure title [DEU]: Erweiterung Städt. Wirtschaftsschule zur Integration der Staatl. FOS - Dachdeckungsarbeiten
+Buyer [DEU]: Stadt Schwabach
+Winner [DEU]: Fuss & Gartenschläger Flachdachbau GmbH
+CPV: 45261410, 45112713
+Place of performance (NUTS): DE255
+Procedure type: open
+Contract nature: works
+Total value: 0 EUR
+Result value: 0 EUR
+Procedure identifier: 2e93c4be-9006-4634-aef0-085320d814a1
+Official language: DEU
+
+Procedure description [DEU]:
+- Flachdachabdichtung: Dampfsperre Bituminös, 2-lagige Bitumenabdichtung; - Dämmarbeiten: PUR/PIR, EPS tlw. als Gefälledämmung - Klempnerarbeiten - Dachentwässerung Haupt und Not - Rauchabzug, Flachdachausstieg, Sattel-Lichtband Komplettsystem, Einzeloberlichter Extensive Dachbegrünung
+Lot title [DEU]: Erweiterung Städt. Wirtschaftsschule zur Integration der Staatl. FOS - Dachdeckungsarbeiten
+
+Lot description [DEU]:
+Allgemeine Leistungen: - Baustelleneinrichtungsplan - Schutzmaßnahmen - W+M-Planung - Statik - Dokumentation Dachdeckungsarbeiten - Flachdachabdichtung: Dampfsperre bituminös auf Stahlbeton ca. 405m², Dampfsperre bituminös auf Hohlkastendecke aus Holz: ca. 280m², 2-lagige Bitumenabdichtung 690m² - Dämmarbeiten: Gefälledämmung PUR/PIR: ca. 310m², Gefälledämmung EPS: ca. 395m² - Kiesschüttung Dachauflast ca. 450m² - Flachdachentwässerung: Hauptentwässerung innenliegend 7 Stk., Notentwässerung Attikaspeier 6 Stk. - Flachdachausstieg wärmegedämmt 1 Stk., Oberlichter festferglast F30 3 Stk., Sattel-Lichtband 7° Komplettsystem mit RWA ca. 10m² - Wartungsgeländer ca. 25lfm - Klempnerarbeiten: Attikaabdeckprofil: ca. 130m, Wandanschlussprofil: ca. 40m, Attikaverblechung ca. 70m - Extensive Dachbegrünung ca. 200m²

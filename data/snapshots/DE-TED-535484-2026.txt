@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 535484-2026
+Notice type: cn-standard
+Publication date: 2026-08-03+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Westfalenpark,WERK in Dortmund, Erd- und Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Westfalenpark,WERK in Dortmund, Erd- und Rohbauarbeiten
+Procedure title [DEU]: Westfalenpark,WERK in Dortmund, Erd- und Rohbauarbeiten
+Buyer [DEU]: Vergabe und Beschaffungszentrum Dortmund
+CPV: 45000000, 45223220
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-05+02:00
+Procedure identifier: a812a02d-0106-4226-88f9-af536d1a7106
+Official language: DEU
+
+Procedure description [DEU]:
+Erd- und Rohbauarbeiten
+Lot title [DEU]: Westfalenpark,WERK in Dortmund, Erd- und Rohbauarbeiten
+
+Lot description [DEU]:
+Bodenaushub, Homogenbereich E1,Schicht A/1, DK0, lösen, laden, entsorgen - 994 m³ Bodenaushub, Homogenbereich E1, Schicht A/2, DK0, lösen, laden, entsorgen - 2.077 m³ Bodenaushub, Homogenbereich E2, Schicht U/1, DK0, lösen, laden, entsorgen - 1.348 m³ Erschwerniszulage, Altleitungen 1 psch Ortbeton, für Bodenplatte, 20cm - 610 m³ Ortbeton, für Bodenplatte, 70cm - 346 m³ Ortbeton, für Stahlbetonaußenwand, 45cm - 305 m³ Schalung für Stahlbetonaußenwand, 45cm - 1.365 m² Stahlbetonaußenwand, 71cm, abgetreppt - 2 St Betonstahl 500 S, Stabstahl - 106 t Betonstahl 500 M, Stahlmatten - 55 t Baubeginn: Spätestens 12 Werktage nach Zugang Auftragsschreiben Bauende: Innerhalb von 180 Werktagen nach Baubeginn

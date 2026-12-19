@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00447194
+Notice type: Contract Award
+Notice date: 26-May-2026
+Country: India
+Project: P179337 - Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Bid reference: IN-AHIDMS-530775-CW-RFB
+Bid description: Repair & Renovation works for DH & MCH have been approved by CM office, Govt. of Assam under ASSIST Project.
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P179337-Assam State Secondary Healthcare Initiative for Service Delivery Transformation (ASSIST) Project
+Loan/Credit/TF Info:IBRD-95700
+Bid/Contract Reference No:IN-AHIDMS-530775-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Repair and Renovation works in Lakhimpur Medical College and Hospital, North Lakhimpur, Assam.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/05/22
+Duration of Contract
+24 Month(s)
+Awarded Bidder(s):
+M/S KHUSHI CONSTRUCTIONS (1084211)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 80595249.00
+Signed Contract price
+INR 80595249.00
+[REDACTED]

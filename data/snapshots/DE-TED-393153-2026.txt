@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 393153-2026
+Notice type: cn-standard
+Publication date: 2026-06-09+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Rohrleitungen, Fernmelde- und Stromleitungen, für Autobahnen, Straßen, Flugplätze und Eisenbahnen; Nivellierungsarbeiten – SV-JWA-260603-003 - TW - Feldmoching Bahnquerung, Rohr-/Tiefbauarbeit FW + Pressung unter DB-Gleisen
+Notice title [ENG]: Germany – Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork – SV-JWA-260603-003 - TW - Feldmoching Bahnquerung, Rohr-/Tiefbauarbeit FW + Pressung unter DB-Gleisen
+Procedure title [DEU]: SV-JWA-260603-003 - TW - Feldmoching Bahnquerung, Rohr-/Tiefbauarbeit FW + Pressung unter DB-Gleisen
+Buyer [DEU]: SWM Infrastruktur GmbH & Co. KG
+CPV: 45230000, 45221250
+Place of performance (NUTS): DE212
+Procedure type: neg-w-call
+Contract nature: works
+Procedure identifier: 687f0e7b-34f2-4ad9-83ea-0f8a0cbe3e86
+Official language: DEU
+
+Procedure description [DEU]:
+Im Stadtteil München Feldmoching planen die SWM den Neubau von KMR-Fernwärmeleitungen (Raheinstraße/Herbergstraße sowie Ratold, Ponkratzstraße) für die Verbindung von zwei Netzgebieten zum Bestandsnetz. Hierfür werden Tief-, Rohrleitungs- und Spezialtiefbauarbeiten erforderlich werden. Insgesamt werden ca. 215m in DN80 (VL/RL) für die nördliche Querung und ca. 300m in DN150 (VL/RL) für die südliche Querung hergestellt, inklusive Formstücke, Dehner und Kabelschutzrohre. Kernleistung ist die Unterquerung zweier DB-Strecken mittels gesteuertem Microtunnelvortrieb (DWA A 125) inkl. Bauüberwachender Tätigkeiten. Hierfür sind je Querung Start- und Zielgruben (ca. 7,8×7,5m bzw. bis 6,55×7,5m oder kleiner) möglichst erschütterungsarm herzustellen, welche teils unterhalb Bemessungswasserspiegels zum Liegen kommen. Die Vortriebe erfolgen in Stahlbeton-Schutzrohren DN500 (Nord, je ca. 46m) bzw. DN600 (Süd, je ca. 69m) inklusive Mitverlegung von Leerrohren und Lecküberwachung. Zusätzlich sind Kontrollschächte mit Pumpensumpf und Absperrarmaturen (im Schacht & erdverlegt) sowie Baustraßen herzustellen. Besondere Herausforderungen bestehen in der Ausführung im Bahnbereich unter laufendem Betrieb, beengten innerstädtischen Verhältnissen, sensiblen Umweltauflagen, Grundwasserverhältnissen sowie der Koordination zahlreicher Gewerke und Fremdsparten bei gleichzeitig hohen Anforderungen an Verformungsbegrenzung, Erschütterungsschutz und Bauablaufkoordination.
+Lot title [DEU]: SV-JWA-260603-003 - TW - Feldmoching Bahnquerung, Rohr-/Tiefbauarbeit FW + Pressung unter DB-Gleisen
+
+Lot description [DEU]:
+Bahnquerung Nord
+
+Lot description [DEU]:
+Bahnquerung Süd

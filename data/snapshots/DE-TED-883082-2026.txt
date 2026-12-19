@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 883082-2026
+Notice type: cn-standard
+Publication date: 2026-12-18+01:00
+Notice title [DEU]: Deutschland – Metallbauarbeiten – Sanierung der Schwimmhalle Schilksee, Hauptbecken; Ersatzneubau eines Lehrschwimmbeckens; Stahl- und Metallbauarbeiten
+Notice title [ENG]: Germany – Metalworking – Sanierung der Schwimmhalle Schilksee, Hauptbecken; Ersatzneubau eines Lehrschwimmbeckens; Stahl- und Metallbauarbeiten
+Procedure title [DEU]: Sanierung der Schwimmhalle Schilksee, Hauptbecken; Ersatzneubau eines Lehrschwimmbeckens; Stahl- und Metallbauarbeiten
+Buyer [DEU]: Landeshauptstadt Kiel - Der Oberbürgermeister
+CPV: 45262670, 45262400
+Place of performance (NUTS): DEF02
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-26+01:00
+Procedure identifier: fb68c61b-e105-48bb-bf8d-4c81cfe10a3b
+Official language: DEU
+
+Procedure description [DEU]:
+Stahl- und Metallbauarbeiten
+Lot title [DEU]: Sanierung der Schwimmhalle Schilksee, Hauptbecken; Ersatzneubau eines Lehrschwimmbeckens; Stahl- und Metallbauarbeiten
+
+Lot description [DEU]:
+Sanierung Schwimmhalle Schilksee Hauptbecken und Ersatzneubau eines Lehrschwimmbeckens Stahl- und Metallbauarbeiten

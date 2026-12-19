@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 605131-2026
+Notice type: cn-standard
+Publication date: 2026-09-02+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KE Plaßstraße/Tiewinkel, Kurler Busch, Kanalbau Teil A & B
+Notice title [ENG]: Germany – Construction work – KE Plaßstraße/Tiewinkel, Kurler Busch, Kanalbau Teil A & B
+Procedure title [DEU]: KE Plaßstraße/Tiewinkel, Kurler Busch, Kanalbau Teil A & B
+Buyer [DEU]: Vergabe und Beschaffungszentrum Dortmund
+CPV: 45000000
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-12+02:00
+Procedure identifier: b8639eec-80c0-4e9d-a41b-49acb554c532
+Official language: DEU
+
+Procedure description [DEU]:
+Kanalbau Teil A & B
+Lot title [DEU]: KE Plaßstraße/Tiewinkel, Kurler Busch, Kanalbau Teil A & B
+
+Lot description [DEU]:
+ca. 9.200 m³ Bodenaushub von 0 bis 5,40 m ca. 620 m³ Boden für offenen Graben ausheben und profilieren ca. 6.800 m² Normverbau ca. 1.500 m² Einfachgleitschienenverbau ca. 50 m² Kanaldielenverbau ca. 310 m² Spundwandverbau bis 7,50 m Bohlenlänge 2 Stück Startgruben mit Spritzbeton, Durchmesser max. 6,00 m, Tiefe ca. 5,10 m und 6,30 m 2 Stück Zielgruben mit Spritzbeton, Durchmesser max. 6,00 m, Tiefe ca. 4,40 m und 5,60 m ca. 100 m KG-Rohre DN 100 bis DN 200 ca. 160 m PP-Rohre DN 160 bis DN 200 ca. 450 m Steinzeugrohre DN 300 und DN 400 ca. 840 m Betonrohre DN 500, DN 600, DN 700 und DN 800 ca. 150 m Stahlbetonrohre DN 800 ca. 95 m Vortriebsrohre Steinzeug DN 400 ca. 95 m Vortriebsrohre Stahlbetonrohre DN 500 ca. 75 m Vortriebsrohre Stahlbeton DN 800 12 Stück Fertigteilschächte DN 1000 7 Stück Fertigteilschächte DN 1200 13 Stück Fertigteilschächte DN 1500 6 Stück Stahlbetonschächte 10 bis 30 m³ 3 Stück Betonrechteckprofile als Trogprofile ca. 8 m Stahlbetonrechteckprofil 1000 x 1000 mm als Durchlass ca. 3.300 m² Straßenwiederherstellung ca. 180 m Horizontalspülverfahren zur Kampfmittelerkundung ca. 70 m Horizontalspülverfahren zur Kampfmittelerkundung unter DB-Strecke ca. 30 Stück Senkrechte KBD-Bohrungen ca. 4.600 m² vegetationstechnische Arbeiten 29 Stück Baumpflanzungen 100 Stück Strauchpflanzungen

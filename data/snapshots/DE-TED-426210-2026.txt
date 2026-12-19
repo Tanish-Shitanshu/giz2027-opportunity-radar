@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 426210-2026
+Notice type: cn-standard
+Publication date: 2026-06-22+02:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Ersatzneubau Bauwerk Ruhrbrücke
+Notice title [ENG]: Germany – Construction work – Ersatzneubau Bauwerk Ruhrbrücke
+Procedure title [DEU]: Ersatzneubau Bauwerk Ruhrbrücke
+Buyer [DEU]: Die Autobahn GmbH des Bundes - NL Rheinland
+CPV: 45000000, 45233124
+Place of performance (NUTS): DEA14
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-07-07+02:00
+Procedure identifier: 6e723053-3507-4898-bfe8-19763fff06ff
+Official language: DEU
+
+Procedure description [DEU]:
+A3, Ersatzneubau Bauwerk Ruhrbrücke, Ersatzneubau Bauwerk Ruhrbrücke Die ausgeschriebenen Leistungen umfassen den Ersatzneubau der Ruhrbrücke im Zuge der A3 einschließlich der Straßenbauarbeiten zur Wiederherstellung der Verkehrsflächen in den durch die Baumaßnahme in Anspruch genommenen Flächen im Bereich der beiden Richtungsfahrbahnen der A3 nördlich und südlich der Brücke. Zusätzlich umfassen die ausgeschriebenen Leistungen die Herstellung der Vorflut für den Regenwasserabfluss aus den Regenwasserbehandlungsanlagen "Hochgebiet" (HG) und "Tiefgebiet" (TG) im Bereich des Autobahnkreuzes Kaiserberg von Bau-km 76+700 bis Bau-km 78+680. Hierbei sind die beiden vorhandenen Einleitungsbauwerke in die Ruhr abzubrechen und durch zwei neue Stahlbetonbauwerke zu ersetzen.
+Lot title [DEU]: Ersatzneubau Bauwerk Ruhrbrücke
+
+Lot description [DEU]:
+Ersatzneubau Bauwerk Ruhrbrücke Rückbau Bestandsbauwerk (Teibauwerk West und Ost) Rückbau Bestandsbauwerk (Teibauwerk West und Ost) Herstellung Ersatzneubau (Teibauwerk West und Ost) Erdbauarbeiten bzw. Bauwerkshinterfüllung Entwässerungsarbeiten Unterbauten und Überbauten (TBW West und TBW Ost) Gründungsarbeiten für Widerlager und Pfeiler (TBW West und TBW Ost) Arbeiten Baugrubenverbau, -sicherung (TBW West und TBW Ost) Schalung- und Betonierarbeiten (TBW West und TBW Ost) Stahlbauarbeiten (TBW West und TBW Ost) Abdichtungs- und Asphaltarbeiten (TBW West und TBW Ost) Ersatzneubau Einleitungsbauwerke Straßenbauarbeiten Erdbauarbeiten Asphalt- und Oberbauarbeiten Entwässerungsarbeiten Straßenbau Sonstige Leistungen

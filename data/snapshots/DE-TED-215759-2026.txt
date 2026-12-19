@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 215759-2026
+Notice type: cn-standard
+Publication date: 2026-03-30+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Rohbauarbeiten
+Procedure title [DEU]: Rohbauarbeiten
+Buyer [DEU]: Staatliches Bauamt München 2
+CPV: 45223220, 45262100, 45210000, 45215100, 45262210, 45262310, 45262420, 45262522, 45261410, 45261214, 45110000
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-30+02:00
+Procedure identifier: 5ab69584-5764-451f-a5c9-b05ecde40023
+Official language: DEU
+
+Procedure description [DEU]:
+MRI Stamm, Erschließung Strahlenbunker Das Staatliche Bauamt München 2 plant die Errichtung eines neuen Strahlenbunkers auf dem Klinikgelände rechts der Isar. Hierfür erfolgt im 1. Bauabschnitt die Erweiterung der Ver- und Entsorgungsanlagen, in unterschiedlichen Bereichen /Geschoßen des Bestandsgebäudes Strahlentherapie. Leistungen im Gewerk Rohbauarbeiten: - Baustelleneinrichtung mit 2-stöck. Containeranlage inkl.2 Sanitärcontainer +1 St Kran - 125 m3 Aushub - 180,0 m2 Teilabbruch Stahlkassettenfassade inkl. KFM-Dämmung - 15m2 Abbruch Gitterostpodest - 21,5 m2 Abbruch Stahlbeton - 25 St Abbruch Fenster und Türen - 240 m2 Abbruch Trockenbauwände - 100 m2 Abbruch FB-Aufbau - 350 m² Abbruch Dämmung/Abdichtung - jeglicher Abbruch inkl. Entsorgung - 120 m2 Perimeterdämmung - 530 m2 bituminöse Abdichtung - 95,0 m2 Mauerwerksarbeiten - 40,5 m3 Stahlbetonarbeiten - 85 kg Stahlelemente
+Lot title [DEU]: Rohbauarbeiten
+
+Lot description [DEU]:
+MRI Stamm, Erschließung Strahlenbunker Das Staatliche Bauamt München 2 plant die Errichtung eines neuen Strahlenbunkers auf dem Klinikgelände rechts der Isar. Hierfür erfolgt im 1. Bauabschnitt die Erweiterung der Ver- und Entsorgungsanlagen, in unterschiedlichen Bereichen /Geschoßen des Bestandsgebäudes Strahlentherapie. Leistungen im Gewerk Rohbauarbeiten: - Baustelleneinrichtung mit 2-stöck. Containeranlage inkl.2 Sanitärcontainer +1 St Kran - 125 m3 Aushub - 180,0 m2 Teilabbruch Stahlkassettenfassade inkl. KFM-Dämmung - 15m2 Abbruch Gitterostpodest - 21,5 m2 Abbruch Stahlbeton - 25 St Abbruch Fenster und Türen - 240 m2 Abbruch Trockenbauwände - 100 m2 Abbruch FB-Aufbau - 350 m² Abbruch Dämmung/Abdichtung - jeglicher Abbruch inkl. Entsorgung - 120 m2 Perimeterdämmung - 530 m2 bituminöse Abdichtung - 95,0 m2 Mauerwerksarbeiten - 40,5 m3 Stahlbetonarbeiten - 85 kg Stahlelemente

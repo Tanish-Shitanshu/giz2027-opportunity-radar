@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00448153
+Notice type: Contract Award
+Notice date: 01-Jun-2026
+Country: India
+Project: P178418 - Tripura Rural Economic Growth and Service Delivery Project
+Bid reference: IN-PWD(B)-496210-CW-RFB
+Bid description: Infrastructure development of Mungiabari H.S. School under Mungiakami Block, Khowai District, Tripura
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P178418-Tripura Rural Economic Growth and Service Delivery Project
+Loan/Credit/TF Info:IBRD-95680
+Bid/Contract Reference No:IN-PWD(B)-496210-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Infrastructure Development of Mungiabari H.S. School under Mungiakami Block, Khowai District, Tripura under World Bank Aided Project namely, TRESP.
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/04/28
+Duration of Contract
+730 Day(s)
+Awarded Bidder(s):
+RADCON TS INDIA PRIVATE LIMITED (805419)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 118088606.00
+Signed Contract price
+INR 118088606.00
+[REDACTED]

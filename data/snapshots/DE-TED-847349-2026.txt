@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 847349-2026
+Notice type: cn-standard
+Publication date: 2026-12-07+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – MHH - I02 - Erneuerung Prosektur - Gewerk: Erweiterte Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – MHH - I02 - Erneuerung Prosektur - Gewerk: Erweiterte Rohbauarbeiten
+Procedure title [DEU]: MHH - I02 - Erneuerung Prosektur - Gewerk: Erweiterte Rohbauarbeiten
+Buyer [DEU]: Medizinische Hochschule Hannover
+CPV: 45223220, 45112000
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Tender deadline: 2027-01-19+01:00
+Procedure identifier: 57bb02aa-033d-45aa-959e-7cf950f697dc
+Official language: DEU
+
+Procedure description [DEU]:
+Ausführung von Erd-, Tiefbau- und Rohbauarbeiten im Rahmen der Baumaßnahme am Gebäude I02 der Medizinischen Hochschule Hannover.
+Lot title [DEU]: MHH - I02 - Erneuerung Prosektur - Gewerk: Erweiterte Rohbauarbeiten
+
+Lot description [DEU]:
+Der Leistungsumfang umfasst insbesondere die erforderlichen vorbereitenden Arbeiten, die Baustelleneinrichtung sowie die Durchführung der Erd- und Tiefbauarbeiten. Hierzu zählen das Lösen, Ausheben und Abfahren von Bodenmaterial, die Herstellung und Vorbereitung des Baugrundes sowie gegebenenfalls erforderliche Verfüll- und Verdichtungsarbeiten. Weiterhin sind die Gründungsarbeiten einschließlich der Herstellung der erforderlichen Fundamente und der Bodenplatte auszuführen. Zum Leistungsumfang gehören zudem die Herstellung der vorgesehenen Stahlbetonbauteile, einschließlich der erforderlichen Schalungs-, Bewehrungs- und Betonierarbeiten. Darüber hinaus sind die erforderlichen Abdichtungs- und Nebenarbeiten sowie die Anpassung und Wiederherstellung der durch die Bauarbeiten betroffenen Flächen zu berücksichtigen. Die Leistungen umfassen sämtliche für eine fachgerechte, vollständige und funktionsfähige Ausführung erforderlichen Nebenleistungen gemäß den Ausschreibungsunterlagen.

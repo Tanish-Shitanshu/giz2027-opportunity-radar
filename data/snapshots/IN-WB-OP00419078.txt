@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00419078
+Notice type: Contract Award
+Notice date: 03-Jan-2026
+Country: India
+Project: P177876 - West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Bid reference: IN-DPMU - PASCHIM-497714-CW-RFB
+Bid description: Lemon Plantation and Allied works at Plot No.- 544,545,546,55, Mouza-Ghitagram, GP- Kusumdanga, Block-Keshiyari under Kusumdanga WUA in the district of Paschim Medinipur under WBADMIP PH-II (2.01 Ha)
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P177876-West Bengal Accelerated Development of Minor Irrigation Project - Phase II
+Loan/Credit/TF Info:IBRD-95430
+Bid/Contract Reference No:IN-DPMU - PASCHIM-497714-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Lemon Plantation and Allied works at Plot No.- 544,545,546,55, Mouza-Ghitagram, GP- Kusumdanga, Block-Keshiyari under Kusumdanga WUA in the district of Paschim Medinipur under WBADMIP PH-II
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2025/07/28
+Duration of Contract
+60 Day(s)
+Awarded Bidder(s):
+ARISH CONSTRUCTION (1049333)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 129470.00
+Signed Contract price
+INR 129470.00
+[REDACTED]

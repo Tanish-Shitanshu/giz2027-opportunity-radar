@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 459042-2026
+Notice type: cn-standard
+Publication date: 2026-07-03+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Neubau freiwillige Ganztagsschule am Standort Grundschule St. Oranna, Berus
+Notice title [ENG]: Germany – Structural shell work – Neubau freiwillige Ganztagsschule am Standort Grundschule St. Oranna, Berus
+Procedure title [DEU]: Neubau freiwillige Ganztagsschule am Standort Grundschule St. Oranna, Berus
+Buyer [DEU]: Gemeinde Überherrn
+CPV: 45223220
+Place of performance (NUTS): DEC04
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-08-03+02:00
+Procedure identifier: c8802fd3-7238-485d-8cc1-b6d67986eeed
+Official language: DEU
+
+Procedure description [DEU]:
+Auf dem bestehenden oberen Schulhof des Schulstandortes entsteht ein 2-geschossiger Neubau ohne Unterkellerung für die Räume der FGTS. Neubau und Altbau sind baulich nicht miteinander verbunden. Der Neubau bildet einen autarken eigenen Baukörper auf dem ehemaligen Schulhof. Das Gebäude erhält eine Aufzugsanlage zur barrierefreien Erschließung Das Gebäude ist konzipiert für 8 Betreuungsgruppen, die im 1. Obergeschoss untergebracht sind. Das Erdgeschoss nimmt die Sonderfunktionen auf. Zum Schulhof hin orientieren sich Speisesaal mit 100 Sitzplätzen, Ausgabeküche sowie Foyer inkl. Garderoben. Der Personalbereich ist im abgewinkelten Bereich des Gebäudes vorgesehen. Das Baugrundstück kann über eine neu anzulegende Feuerwehrzufahrt angefahren werden. Die Feuerwehrzufahrt zweigt vor dem Schulgebäude aus der Straße "Im Pulath" auf das Schulgrundstück ab. Die Baumaßnahme wird im laufenden Schulbetrieb durchgeführt.
+Lot title [DEU]: EMB-Arbeiten
+
+Lot description [DEU]:
+- Bodenaushub ca. 1.900,00m³ - Asphaltabbruch ca. 1.400 m2 - Stahlbeton-Bodenplatte ca. 690,00m² - Stahlbeton-Decken als Ortbetondecke ca. 1.070,00m² - Stahlbetonwände, Ortbeton ca. 80,00 m² - Stahlbeton Stützen ca. 12 m3 - Mauerwerkswände 20/ 24 cm ca. 1.350,00m² - Mauerwerkswände 11,5 cm ca. 370,00m² - Betonstützwand- Winkel; ca. 100 lfdm

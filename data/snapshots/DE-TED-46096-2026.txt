@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 46096-2026
+Notice type: cn-standard
+Publication date: 2026-01-22+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Neubau kbo-Inn-Salzach-Klinikum - Errichtung Pflegegebäude BT C + D - 107_3-3120 Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Neubau kbo-Inn-Salzach-Klinikum - Errichtung Pflegegebäude BT C + D - 107_3-3120 Rohbauarbeiten
+Procedure title [DEU]: Neubau kbo-Inn-Salzach-Klinikum - Errichtung Pflegegebäude BT C + D - 107_3-3120 Rohbauarbeiten
+Buyer [DEU]: kbo-Inn-Salzach Klinikum gGmbH
+CPV: 45215100, 45112000, 45112400, 45223220, 45262300, 45262311
+Place of performance (NUTS): DE21K
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-01-27+01:00
+Procedure identifier: bb9edcbf-2c99-43ca-aa23-f106400d9389
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau kbo-Inn-Salzach-Klinikum - Errichtung Pflegegebäude BT C + D
+Lot title [DEU]: Neubau kbo-Inn-Salzach-Klinikum - Errichtung Pflegegebäude BT C + D - 107_3-3120 Rohbauarbeiten
+
+Lot description [DEU]:
+5.500 m³ Aushubarbeiten Bodenklasse 3-4 4.300 m³ Bodenaustausch unter der Bodenplatte 5.200 m³ Hinterfüllung Arbeitsräume 2.400 t Bewehrungsarbeiten 4.700 m³ Ortbeton Bodenplatte 4.200 m³ Ortbeton Wände und Stützen 6.500 m³ Ortbeton Decken 2.500 m² Mauerwerksarbeiten 8.800 m² Spachtelarbeiten Wände, Decken 800 m² Innenputz Wände 40 St Betonfertigteile - Treppenläufe 12 St Betonfertigteile - Lichtschächte 20.000 lfm Elektroleerrohre 10.000 lfm Erdungsleitungen 3.600 m² Bauteilaktivierung 3.000 lfm erdverlegte Abwasserleitungen

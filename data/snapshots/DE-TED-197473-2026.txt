@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 197473-2026
+Notice type: can-standard
+Publication date: 2026-03-23+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – Krankenhaus St. Elisabeth, Neubau ZNA, Erweiterter Rohbau
+Notice title [ENG]: Germany – Construction work for buildings relating to health – Krankenhaus St. Elisabeth, Neubau ZNA, Erweiterter Rohbau
+Procedure title [DEU]: Krankenhaus St. Elisabeth, Neubau ZNA, Erweiterter Rohbau
+Buyer [DEU]: Krankenhaus St. Elisabeth gGmbH
+Winner [DEU]: Albert Schlarmann Bauunternehmen GmbH&Co.KG
+CPV: 45215100, 45000000
+Place of performance (NUTS): DE94F
+Procedure type: open
+Contract nature: works
+Procedure identifier: 234f289a-fff4-4eca-9fc3-3c5c8e6cde22
+Official language: DEU
+
+Procedure description [DEU]:
+Erweiterte Rohbauarbeiten mit Baustelleneinrichtung, Gerüstbau, Erdbau, Stahlbetonbau, Klinkerfassade in 2 Losen für den Neubau der Zentralen Notaufnahme am Krankenhaus St. Elisabeth in Damme Leistung Los 1: Erweiterte Rohbauarbeiten mit Baustelleneinrichtung, Gerüstbau, Erdbau, Stahlbetonbau, Klinkerfassade für 2 Geschosse Leistung Los 2: Erweiterte Rohbauarbeiten mit Verlängerung Baustelleneinrichtung, Gerüstbau, Ergänzung Stahlbetonbau, Klinkerfassade für die 3 oberen Geschosse Zusatzinformation zu den Ausführungszeiten: Fertigstellung Rohbau zum 30.11.2027, Baustelleneinrichtung verbleibt bis 30.06.2029
+Lot title [DEU]: Los 1 - Sockelgeschoss und Erdgeschoss
+
+Lot description [DEU]:
+Erweiterte Rohbauarbeiten mit Baustelleneinrichtung, Gerüstbau, Erdbau, Stahlbetonbau, Klinkerfassade für 2 Geschosse Leitmassen: Turmdrehkran 45 m Ausleger, HDI-Verfahren für 125 m, Gründung: Fundamente 440 m³, Fundamentdämmung XPS 10cm 930 m², Dämmung Sohlplatte 840 m², Betonbodenplatte d= 25 990 ², Schalung Wände: 2850 m²; STB-Wände d=24cm 825 m², d=30 cm 355 m²; STB-Stützen 27 m³ inkl. Schalung, Ortbetondecke d= 29 cm : 2.400 m², STB-Fertigteil Treppen 2 Geschosse, Verblendmauerwerk mit Fertigteilen 784 m² hellgrau, Fertigteilstürze, Fassadenstatik

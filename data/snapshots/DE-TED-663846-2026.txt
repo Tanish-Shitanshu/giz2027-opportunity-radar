@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 663846-2026
+Notice type: pin-only
+Publication date: 2026-09-28+02:00
+Notice title [DEU]: Deutschland – Einbau von Fenstern – Fenster Fassaden Alu KGE
+Notice title [ENG]: Germany – Installation of windows – Fenster Fassaden Alu KGE
+Procedure title [DEU]: Fenster Fassaden Alu KGE
+Buyer [DEU]: Stiftung Katholische Universität Eichstätt-Ingolstadt
+CPV: 45421132
+Place of performance (NUTS): DE219
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+- Ausbau und Entsorgung von vorhandenen Alu-Glas Fensterelementen - Neuerstellung von Alu-Fensterelementen (PASK-Elemente, DK-Elemente) - Überarbeitung von Alu-Fensterelementen (PASK-Elemente, DK-Elemente) - Erneuerung Sonnenschutz mit Motoren incl. Lamellenblenden

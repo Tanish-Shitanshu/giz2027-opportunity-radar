@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 346984-2026
+Notice type: cn-standard
+Publication date: 2026-05-21+02:00
+Notice title [DEU]: Deutschland – Zimmer- und Tischlerarbeiten – HD, Uni, UB Geb. 2130, San. Dachgeschoss mit Fassade sowie TA (2. Teil) (6.BA) Zimmer- und Holzbauarbeiten Ost
+Notice title [ENG]: Germany – Carpentry installation work – HD, Uni, UB Geb. 2130, San. Dachgeschoss mit Fassade sowie TA (2. Teil) (6.BA) Zimmer- und Holzbauarbeiten Ost
+Procedure title [DEU]: HD, Uni, UB Geb. 2130, San. Dachgeschoss mit Fassade sowie TA (2. Teil) (6.BA) Zimmer- und Holzbauarbeiten Ost
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Mannheim und Heidelberg Dienstsitz Heidelberg
+CPV: 45422000
+Place of performance (NUTS): DE125
+Procedure type: open
+Contract nature: works
+Total value: 294117.65 EUR
+Estimated value: 294117.65 EUR
+Tender deadline: 2026-06-01+02:00
+Procedure identifier: 3a4ee89e-7905-4edd-8a5d-3cea1e2bea82
+Official language: DEU
+
+Procedure description [DEU]:
+Zimmer- und Holzbauarbeiten Ost
+Lot title [DEU]: Zimmer- und Holzbauarbeiten Ost
+
+Lot description [DEU]:
+- 1000m²Aufbau hinterlüftete Schalung, Montage von Sandwichpaneelen, Dämmen, Abdichten und Vordecken der Dachflächen auf bestehender Stahl-, Beton- und Holzdachkonstruktion

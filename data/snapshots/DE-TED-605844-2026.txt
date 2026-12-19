@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 605844-2026
+Notice type: cn-standard
+Publication date: 2026-09-02+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – BLB NRW Münster / Justizzentrum Münster - Sanierung Geb. 3 / Rohbau / 060-26-00253
+Notice title [ENG]: Germany – Structural shell work – BLB NRW Münster / Justizzentrum Münster - Sanierung Geb. 3 / Rohbau / 060-26-00253
+Procedure title [DEU]: BLB NRW Münster / Justizzentrum Münster - Sanierung Geb. 3 / Rohbau / 060-26-00253
+Buyer [DEU]: Bau- und Liegenschaftsbetrieb NRW Münster
+CPV: 45223220, 45111000, 45112500
+Place of performance (NUTS): DEA33
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-10-05+02:00
+Procedure identifier: b3f6d977-8c08-447e-b75d-ce9f2367ccaf
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbau / Abbruch / Erdarbeiten / Abdichtung / Betonsanierung
+Lot title [DEU]: BLB NRW Münster / Justizzentrum Münster - Sanierung Geb. 3 / Rohbau / 060-26-00253
+
+Lot description [DEU]:
+Abbrucharbeiten: Abbruch Bestandssonnenschutz (Metall) ca. 390 m Rückbau Klinkerflächen ca. 2067 m2 Rückbau Sandsteinlisenen ca. 3385 m Rückbau Klinkerfläche Dachgesims ca. 322 m2 Rückbau Mauerwerk Dachauflager 66 m3 Rückbau Außentreppen 4 St Rückbau Kellerlichtschächte 29 st Entsorgung der Abbruchmaterialien Mauerarbeiten: Wandpfeiler aufmauern ca. 74 m Öffnungen ausmauern ca. 62 m2 Stahlbetonarbeiten: Ortbetonbalken als Brüstungsverstärkung 13,5 m3 Außentreppen: Erstellen 4 St Außentreppen in Ortbeton Lichtschächte: Lichtschächte als Betonfertigteil 29 St Streifenfundamente ca. 16 m3 Dachkonstruktion: Ortbeton Ringanker ca. 303 m Auflagerwände Porenbeton-Planstein ca. 549 m2 inkl. Ringbalken und Öffnungen Elementierte Dachkonstruktion Porenbeton-Deckenplatten ca. 1254 m2 Erd- und Verbauarbeiten: Auffüllungen lösen, laden, entsorgen mittels Saugbagger ca. 610 m3 Boden liefern und einbauen ca. 610 m3 Trägerbohlwand ca. 20 m2 inkl. Vorhaltun Abdichtungsarbeiten: Abdichtung Wand im Sockelbereich ca. 250 m2 Perimeterdämmung im Sockelbereich ca. 191 m2 Betonerhaltungsmaßnahmen: Außenseite Außenstützen ca. 2906 m Außenseite Geschossdecken ca. 2229 m

@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 769423-2026
+Notice type: cn-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Holzarbeiten – Kulturbürgerhaus Pasing_Holzarbeiten_DFr
+Notice title [ENG]: Germany – Woodwork – Kulturbürgerhaus Pasing_Holzarbeiten_DFr
+Procedure title [DEU]: Kulturbürgerhaus Pasing_Holzarbeiten_DFr
+Buyer [DEU]: Münchner Wohnen GmbH
+CPV: 45422100
+Place of performance (NUTS): DE212
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-04+01:00
+Procedure identifier: 5d2fd8ca-ec0a-4a87-8173-09563544eb93
+Official language: DEU
+
+Procedure description [DEU]:
+Dachtragwerk bestehend aus 9 Stück BSH-Binder mit aufliegender verlorener Schalung, zur bauseitigen Erstellung einer geneigten Stahlbeton-Dachplatte. Das Dachtragwerk befindet sich über einem Saal mit der Grundfläche ca. 170m2. Die BSH-Binder sind bis zu 215cm hoch und bis zu 13m lang.
+Lot title [DEU]: Kulturbürgerhaus Pasing_Holzarbeiten_DFr
+
+Lot description [DEU]:
+Dachtragwerk bestehend aus 9 Stück BSH-Binder mit aufliegender verlorener Schalung, zur bauseitigen Erstellung einer geneigten Stahlbeton-Dachplatte. Das Dachtragwerk befindet sich über einem Saal mit der Grundfläche ca. 170m2. Die BSH-Binder sind bis zu 215cm hoch und bis zu 13m lang.

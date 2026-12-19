@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 382449-2026
+Notice type: can-standard
+Publication date: 2026-06-04+02:00
+Notice title [DEU]: Deutschland – Baufertigstellung – Mobile Trennwände-28 GS Buggingen
+Notice title [ENG]: Germany – Building completion work – Mobile Trennwände-28 GS Buggingen
+Procedure title [DEU]: Mobile Trennwände-28 GS Buggingen
+Buyer [DEU]: Gemeinde Buggingen
+Winner [DEU]: DORMA Hüppe Raumtrennsysteme GmbH + Co.KG
+CPV: 45400000
+Place of performance (NUTS): DE132
+Procedure type: open
+Contract nature: works
+Procedure identifier: c5e0dc4e-56cb-45f3-932d-f2b380d7204e
+Official language: DEU
+
+Procedure description [DEU]:
+Liefern und fachgerecht fix-fertige Montage von beweglicher Trennwand aus unabhängig voneinander verfahrbaren Einzelelementen mit einer Rahmenkonstruktion aus verwindungssteifen Aluminium- und Stahlprofilen.
+Lot title [DEU]: Mobile Trennwände-28 GS Buggingen
+
+Lot description [DEU]:
+Bei dem Bauvorhaben handelt es sich um die Sanierung und Erweiterung der Grundschule in der Gemeinde Buggingen. Der Bestand ist ein Massivbau mit einem Satteldach und hat 3 Geschosse. Der Neubau wird direkt am Bestand angeschlossen sodass sich ein U-förmiger Baukörper ergibt. Der Neubau wird als zweigeschossiger Bau errichtet ohne Untergeschoss und das Dach wird als begrüntes Flachdach ausgeführt. Als erster Bauabschnitt wird der Neubau errichtet, der zweite Bauabschnitt ist die Sanierung des Bestandsbaus. Bei diesem Leistungsverzeichnis handelt es sich um mobile Trennwände. Der Neubau wird als Massivbauweise mit Kalksandstein errichtet. Die Geschossdecken werden in Stahlbeton ausgeführt. Vorwände werden in Trockenbauweise errichtet. Liefern und fachgerecht fix-fertige Montage von Beweglicher Trennwand aus unabhängig voneinander verfahrbaren Einzelelementen mit einer Rahmenkonstruktion aus verwindungssteifen Aluminium- und Stahlprofilen.

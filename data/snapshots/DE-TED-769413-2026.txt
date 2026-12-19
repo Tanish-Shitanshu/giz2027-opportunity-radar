@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 769413-2026
+Notice type: cn-standard
+Publication date: 2026-11-05+01:00
+Notice title [DEU]: Deutschland – Wärmedämmarbeiten – Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg - Los 3.09-1 Wärmedämmverbundsystem
+Notice title [ENG]: Germany – Thermal insulation work – Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg - Los 3.09-1 Wärmedämmverbundsystem
+Procedure title [DEU]: Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg - Los 3.09-1 Wärmedämmverbundsystem
+Buyer [DEU]: Landeshauptstadt Magdeburg, Die Oberbürgermeisterin
+CPV: 45321000
+Place of performance (NUTS): DEE03
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-08+01:00
+Procedure identifier: 738fc170-2410-4ed0-9280-5088b7e466d8
+Official language: DEU
+
+Procedure description [DEU]:
+Die Landeshauptstadt Magdeburg beabsichtigt am Standort Klinikum Olvenstedt den Neubau einer Rettungswache. Vorgesehen ist ein eingeschossiges Gebäude, ohne Unterkellerung. wesentliche Leistungen: Rettungswache - Dämmsystem Sockel mit Perimeterdämmung auf Beton/Mauerwerk bis 33 m2 - Dämmsystem für Wandflächen 40 mm bis 140 mm Dämmdicke bis 400 m2 Wohngruppe - Dämmsystem Sockel mit Perimeterdämmung auf Stahlbeton bis 40 m2 - Dämmsystem für Wandflächen 40 mm bis 100 mm Dämmdicke bis 200 m2
+Lot title [DEU]: Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg - Los 3.09-1 Wärmedämmverbundsystem
+
+Lot description [DEU]:
+wesentliche Leistung: Rettungswache - Dämmsystem Sockel mit Perimeterdämmung auf Beton/Mauerwerk bis 33 m2 - Dämmsystem für Wandflächen 40 mm bis 140 mm Dämmdicke bis 400 m2 Wohngruppe - Dämmsystem Sockel mit Perimeterdämmung auf Stahlbeton bis 40 m2 - Dämmsystem für Wandflächen 40 mm bis 100 mm Dämmdicke bis 200 m2

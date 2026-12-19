@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 777531-2026
+Notice type: can-standard
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Anstricharbeiten in Gebäuden – Malerarbeiten Haus 7
+Notice title [ENG]: Germany – Painting work of buildings – Malerarbeiten Haus 7
+Procedure title [DEU]: Malerarbeiten Haus 7
+Buyer [DEU]: Handwerkskammer Dortmund
+Winner [DEU]: Malerfachbetrieb Heuten GmbH
+CPV: 45442110, 45442100
+Place of performance (NUTS): DEA52
+Procedure type: open
+Contract nature: works
+Procedure identifier: 8b44dbeb-9646-40e0-81d7-dfda77479899
+Official language: DEU
+
+Procedure description [DEU]:
+Die Handwerkskammer Dortmund beabsichtigt an ihrem Standort Barbarastraße 7 in Dortmund einen freistehenden Neubau zu errichten. Die erdgeschossige, als Massivbau in Stahlbeton, bauseits, errichtete Halle dient dem Schulungsbetrieb für die Verarbeitung von Kunststoffbauteilen. Der Neubau erhält eine vorgehängte Fassade aus Verblendmauerwerk. Diese Leistungsbeschreibung erfasst die notwendigen Arbeiten für die Malerarbeiten.
+Lot title [DEU]: Malerarbeiten Haus 7
+
+Lot description [DEU]:
+Malerarbeiten: ca. 207 m2 Anstrich GK-Wände incl. Sonderverspachtelung Q3 ca. 154 m2 Anstrich Kalksandstein-Sichtmauerwerk innen ca. 112 m2 Anstrich Stahlbetonwände innen ca. 328 m2 Betonlasur farblos innen ca. 40 m2 Anstrich Deckenfriese GK glatt bzw. GK-Akustikdecke ca. 29 m2 Anstrich Außendecke zementgeb. Trockenbauplatte ca. 96 m2 Wandanstrich Technikräume ca. 23 m2 Bodenbeschichtung staubbindend Technikräume ca. 19 St Lackierarbeiten Umfassungszargen ca. 1 St Lackierabeiten 2-flg Metalltüren

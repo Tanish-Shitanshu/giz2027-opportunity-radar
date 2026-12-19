@@ -1,0 +1,15 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 775594-2026
+Notice type: pin-only
+Publication date: 2026-11-09+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten für Gebäude im Gesundheitswesen – VKH-1750-2.TA-Neubau und Umbau Pflege, Sanierung Funktionstrakt
+Notice title [ENG]: Germany – Construction work for buildings relating to health – VKH-1750-2.TA-Neubau und Umbau Pflege, Sanierung Funktionstrakt
+Procedure title [DEU]: VKH-1750-2.TA-Neubau und Umbau Pflege, Sanierung Funktionstrakt
+Buyer [DEU]: Vinzenzkrankenhaus Hannover GmbH
+CPV: 45215100, 45262800
+Place of performance (NUTS): DE929
+Contract nature: works
+Official language: DEU
+
+Procedure description [DEU]:
+Bau- und Ausbauarbeiten für Gebäude im Gesundheitswesen

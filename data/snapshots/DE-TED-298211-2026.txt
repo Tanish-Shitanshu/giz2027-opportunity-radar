@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 298211-2026
+Notice type: cn-standard
+Publication date: 2026-04-30+02:00
+Notice title [DEU]: Deutschland – Dachabdichtungs- und -dämmarbeiten – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 04 - Dachabdichtungsarbeiten
+Notice title [ENG]: Germany – Roof insulation work – Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 04 - Dachabdichtungsarbeiten
+Procedure title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 04 - Dachabdichtungsarbeiten
+Buyer [DEU]: Landkreis Oberhavel
+CPV: 45261410
+Place of performance (NUTS): DE40A
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-06-01+02:00
+Procedure identifier: dcf3963b-0d14-4e36-a44a-02a853167ce8
+Official language: DEU
+
+Procedure description [DEU]:
+Bei dem Bauvorhaben handelt es sich um den Erweiterungsneubau des Marie-Curie-Gymnasiums in 16540 Hohen Neuendorf. Das Gebäude grenzt direkt an das Bestandsgebäude an, ist teilunterkellert und oberirdisch dreigeschossig (EG - 2. OG). Die Nettogrundfläche beträgt rd. 1.670 m², der Bruttorauminhalt rd. 7.000 m³. Der Erweiterungsneubau wird in Stahlbetonbauweise (Mischbauweise: Fertig-, Halbfertigteile und Ortbeton) mit WDVS-Fassade errichtet. Im Rahmen der Rohbauarbeiten gibt es geringfügige Eingriffe in die Cafeteria des Bestandsgebäudes. Während der gesamten Bauarbeiten muss der Schulbetrieb ohne Einschränkungen weitergeführt werden können.
+Lot title [DEU]: Marie-Curie-Gymnasium Hohen Neuendorf - Erweiterung Gymnasium und Cafeteria: Los 04 - Dachabdichtungsarbeiten
+
+Lot description [DEU]:
+Kurzbeschreibung/Grobmengen der ausgeschriebenen Leistungen dieses Loses: Ausführung von ca. 480 m² Flachdachabdichtung inklusive Gefälledämmung, Entwässerung und Absturzsicherung. Leistungsumfang: - Werk- und Montageplanung - ca. 480 m² Flachdachabdichtung mit Gefälledämmung - Einbau Flachdachfenster als RA - ca. 100 m Alu-Attikaabdeckung - Haupt- und Notentwässerung (inkl. Fall-/Standrohren) - ca. 60 m überfahrbares Seilsicherungssystem

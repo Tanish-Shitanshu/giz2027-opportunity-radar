@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 290140-2026
+Notice type: cn-standard
+Publication date: 2026-04-28+02:00
+Notice title [DEU]: Deutschland – Hochwasserschutzarbeiten – Freiberger Mulde, HWS Döbeln, Los 6 – Altstadt (Abschnitte I/1.5 a+b und I/1.6a)
+Notice title [ENG]: Germany – Flood-prevention works – Freiberger Mulde, HWS Döbeln, Los 6 – Altstadt (Abschnitte I/1.5 a+b und I/1.6a)
+Procedure title [DEU]: Freiberger Mulde, HWS Döbeln, Los 6 – Altstadt (Abschnitte I/1.5 a+b und I/1.6a)
+Buyer [DEU]: Landestalsperrenverwaltung des Freistaates Sachsen, Betrieb Elbaue/Mulde/Untere Weiße Elster
+CPV: 45246400
+Place of performance (NUTS): DED43
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-05-28+02:00
+Procedure identifier: 019dce07-c03f-438b-bbf3-60f1a3b03289
+Official language: DEU
+
+Procedure description [DEU]:
+Freiberger Mulde, HWS Döbeln, Los 6 – Altstadt (Abschnitte I/1.5 a+b und I/1.6a)
+Lot title [DEU]: Freiberger Mulde, HWS Döbeln, Los 6 – Altstadt (Abschnitte I/1.5 a+b und I/1.6a)
+
+Lot description [DEU]:
+Errichtung einer Hochwasserschutzanlage zwischen Oberbrücke und Breitscheidsteg. Die Hochwasserschutzwand wird auf Großbohrpfählen aus Stahlbeton gegründet und mit Natursteinen verkleidet.

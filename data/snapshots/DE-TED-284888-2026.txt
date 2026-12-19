@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 284888-2026
+Notice type: can-standard
+Publication date: 2026-04-27+02:00
+Notice title [DEU]: Deutschland – Arbeiten für Druckluftleitungen für die Postverteilung – Schüchtermann-Klinik, Neubau Kardiologie, Rohrpostanlagen
+Notice title [ENG]: Germany – Compressed-air pipeline work for mailing system – Schüchtermann-Klinik, Neubau Kardiologie, Rohrpostanlagen
+Procedure title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Rohrpostanlagen
+Buyer [DEU]: Schüchtermann`schillersche Kliniken Bad Rothenfelde GmbH & Co. KG
+Winner [DEU]: Einberger GmbH
+CPV: 45231510, 51511400
+Place of performance (NUTS): DE935
+Procedure type: open
+Contract nature: works
+Total value: 130045.79 EUR
+Result value: 130045.79 EUR
+Procedure identifier: 475c8d1d-6f1d-4b4f-b655-9f395bb9b430
+Official language: DEU
+
+Procedure description [DEU]:
+Die Ausführung des fünften Bauabschnittes zum Neubau der Kardiologie der Schüchtermann-Klinik beinhaltet den Neubau des Gebäudeteils H als Erweiterung zum vorhandenen Gebäude. Die Schüchtermann-Klinik verbleibt während der gesamten Neubaumaßnahme in Betrieb, sodass hier erhöhte Anforderungen an den Emissionsschutz gestellt werden. Bei großflächiger Öffnung des vorhandenen Gebäudes sind ebenfalls die hauseigenen Hygienestandards zu beachten. Allgemeine Baubeschreibung: Bauteil H besteht aus einem L-förmigen Gebäudeflügel, der unmittelbar an ein in Funktion befindliches Krankenhausgebäude angrenzt. Der Gebäudeflügel besteht aus 2 Vollgeschossen (EG, 1. OG) und einem zurückgesetzten Staffelgeschoss (2. OG) sowie einem Untergeschoss. Baukonstruktion: Die tragenden und aussteifenden Bauteile einschließlich der Treppenhäuser und Aufzugsschächte werden aus Stahlbeton hergestellt. Die Deckenkonstruktion erfolgt in Massivbauweise. Tragende Wände bestehen aus Stahlbeton oder Kalksandstein. Nicht tragende Wände bestehen aus Trockenbau oder Kalksandstein. Zur Fassadengestaltung werden Einzelfenster aus Leichtmetallprofilen mit einer Verschattungsanlage verbaut. Zwischen den Fenstern sowie an den restlichen Fassadenflächen erfolgt eine Verkleidung aus Faserzementplatten. Auf den jeweiligen Etagen sind neben Akustikdecken, Gipsdecken, Metalldecken auch Putzflächen zur Ausführung vorgesehen. Bodenbeläge im Bereich der Treppenhäuser sollen aus Feinsteinzeug und in den übrigen Bereichen aus Polyvinylchlorid oder synthetischem Kautschuk bestehen.
+Lot title [DEU]: Schüchtermann-Klinik, Neubau Kardiologie, Rohrpostanlagen
+
+Lot description [DEU]:
+Im Rahmen der Maßnahme wird eine Rohrpostfahrstrecke mit einem Fahrrohrdurchmesser von NW160 errichtet, einschließlich der erforderlichen Steuerleitungs-Verkabelung. Die Installation umfasst drei neue Stationen im Neubau Gebäude H sowie eine Laborstation mit einem 3-fachen Sendespeicher. Zusätzlich erfolgt die Einbindung von zwei bestehenden Stationen aus der ersten Teilmaßnahme zur Aufstockung des Gebäudes G. Die Rohrpostanlage dient dem sicheren und schnellen Transport von Laborproben, Gewebeproben, Blutprodukten und Arzneimitteln. Zur technischen Ausstattung gehören weiter ein Verdichter, drei Weichen sowie insgesamt 280 m Fahrrohr aus Hart-PVC. Ergänzend wird die Lieferung von zwölf Rohrbüchsen vorgesehen.

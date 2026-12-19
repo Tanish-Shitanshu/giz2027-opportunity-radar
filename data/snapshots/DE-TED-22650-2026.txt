@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 22650-2026
+Notice type: can-standard
+Publication date: 2026-01-14+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – Anna-Seghers-Straße - Neubau ambulant betreutes Wohnen + Kita_Rohbauarbeiten
+Notice title [ENG]: Germany – Construction work – Anna-Seghers-Straße - Neubau ambulant betreutes Wohnen + Kita_Rohbauarbeiten
+Procedure title [DEU]: Anna-Seghers-Straße - Neubau ambulant betreutes Wohnen + Kita_Rohbauarbeiten
+Buyer [DEU]: Stadt Brühl - Der Bürgermeister
+Winner [DEU]: Hans Blatzheim Bauunternehmung GmbH & Co. KG
+CPV: 45000000, 45223220
+Place of performance (NUTS): DEA27
+Procedure type: open
+Contract nature: works
+Total value: 1500000 EUR
+Result value: 1500000 EUR
+Procedure identifier: cdf0ae64-135e-4632-93b4-d9f2c86f0ba5
+Official language: DEU
+
+Procedure description [DEU]:
+Neubau von gefördertem Wohnraum für ambulant betreutes und betreutes Wohnen und einer Kindertagesstätte mit sechs Gruppen, Anna-Seghers-Straße 2-6, 50321 Brühl Rohbauarbeiten
+Lot title [DEU]: Anna-Seghers-Straße - Neubau ambulant betreutes Wohnen + Kita_Rohbauarbeiten
+
+Lot description [DEU]:
+Ausführung von Rohbauarbeiten im Zusammenhang mit dem Neubau von gefördertem Wohnraum für ambulant betreutes und betreutes Wohnen und einer Kindertagesstätte mit sechs Gruppen. Die Bruttogrundfläche beträgt 5.024 m². Als grobe Einschätzung des Ausschreibungsinhaltes wird folgender Leistungsumfang angeführt: - ca. 150 m3 Erdarbeiten / ca. 100 m Grundleitungen - ca. 1.120 m2 Sauberkeitsschicht - ca. 415 m3 WU-Ortbeton - ca. 340 qm WU-HFT-Wand - ca. 3.300 m2 HFT-Wand - ca. 3.500 m2 Elementdeckenplatten - ca. 950 m3 Aufbeton - ca. 65 Stk. StB-Fertigteile (div.) - ca. 450 m2 KS-Mauerwerk - ca. 950 m2 Dämmarbeiten

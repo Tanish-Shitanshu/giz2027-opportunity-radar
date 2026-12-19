@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 736479-2026
+Notice type: cn-standard
+Publication date: 2026-10-23+02:00
+Notice title [DEU]: Deutschland – Stahlbetonarbeiten – Betonarbeiten
+Notice title [ENG]: Germany – Reinforced-concrete work – Betonarbeiten
+Procedure title [DEU]: Betonarbeiten
+Buyer [DEU]: Stiftung Kaiser-Wilhelm-Gedächtnis-Kirche
+CPV: 45262310
+Place of performance (NUTS): DE300
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-11-24+01:00
+Procedure identifier: cdbe2599-a099-41de-8d7b-bc50b053e727
+Official language: DEU
+
+Procedure description [DEU]:
+KAISER-WILHELM-GEDÄCHTNIS-KIRCHE Teilprojekt B - Glockenturm Der Glockenturm ist Teil des Gebäudeensembles der Kaiser-Wilhelm-Gedächtnis-Kirche am Breitscheidplatz in Berlin. Gegenstand der Ausschreibung ist ausschließlich der Glockenturm, der als freistehendes Gebäude keinen baulichen Anschluss an die Kirche hat.
+Lot title [DEU]: Betonarbeiten
+
+Lot description [DEU]:
+Demontage, Neuherstellung und Remontage von Betonfertigteilen aus Stahlbeton ("Betonwaben") an der Fassade des denkmalgeschützten Glockenturms der Kaiser-Wilhelm-Gedächtnis-Kirche: - insgesamt 204 Stück, davon werden 192 neu hergestellt - heller Beton mit weißen Quarzzuschlägen, Oberfläche gewaschen - filigrane Geometrie in zwei unterschiedlichen Ausführungen - Bewehrung aus Edelstahl, geschweißt - Abmessungen jeweils ca. 2,70m x 2,70m, Gewicht ca. 2,15 to - Neuherstellung nach vorheriger Bemusterung und Durchführung von Eignungstests mit und ohne Recyclinganteil einschl. Abstimmung mit den Denkmalbehörden - Einschließlich Demontage, Transporte und Remontage - Bereitstellen einer Werkhalle für Arbeiten durch Fremdgewerke Verglasung und Betoninstandsetzung (ca. 400qm), max. 50 km von der Baustelle (Breitscheidplatz) entfernt

@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 6763-2026
+Notice type: can-standard
+Publication date: 2026-01-07+01:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Landkreis Göttingen, Sanierung Schwimmhalle Adelebsen - Rohbauarbeiten
+Notice title [ENG]: Germany – Structural shell work – Landkreis Göttingen, Sanierung Schwimmhalle Adelebsen - Rohbauarbeiten
+Procedure title [DEU]: Landkreis Göttingen, Sanierung Schwimmhalle Adelebsen - Rohbauarbeiten
+Buyer [DEU]: Landkreis Göttingen
+Winner [DEU]: HMN Gewerbe- und Industriebau GmbH & Co. KG
+CPV: 45223220
+Place of performance (NUTS): DE91C
+Procedure type: open
+Contract nature: works
+Total value: 314704.46 EUR
+Result value: 314704.46 EUR
+Procedure identifier: 23ea2339-1508-4e66-8326-08393ae38901
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten
+Lot title [DEU]: Landkreis Göttingen, Sanierung Schwimmhalle Adelebsen - Rohbauarbeiten
+
+Lot description [DEU]:
+Sanierung einer Schwimm- Turnhalle mit 7.500m3 BRI, Baustelleneinrichtung, 350 m3 Erdarbeiten, 80 m3 Stahlbeton, 250 m2 KS-Mauerwerk, Entwässerungskanäle unter dem Gebäude

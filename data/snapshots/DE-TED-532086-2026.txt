@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 532086-2026
+Notice type: cn-standard
+Publication date: 2026-07-31+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Sanierung und Erweiterung Oberschule Schmiedeberg Los 8.2 - Rohbau
+Notice title [ENG]: Germany – Structural shell work – Sanierung und Erweiterung Oberschule Schmiedeberg Los 8.2 - Rohbau
+Procedure title [DEU]: Sanierung und Erweiterung Oberschule Schmiedeberg Los 8.2 - Rohbau
+Buyer [DEU]: Große Kreisstadt Dippoldiswalde
+CPV: 45223220, 45000000
+Place of performance (NUTS): DED2F
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-09-01+02:00
+Procedure identifier: 647ad010-0858-4e73-b87a-5d1eacb731eb
+Official language: DEU
+
+Procedure description [DEU]:
+Die Große Kreisstadt Dippoldiswalde, im Landkreis Sächsische Schweiz - Osterzgebirge, schreibt im Rahmen der Sanierung und Erweiterung der Oberschule Schmiedeberg die Rohbauarbeiten aus. Gegenstand der Ausschreibung ist die Errichtung eines Erweiterungsbaus einschließlich Verbindungsbau mit Aufzug. Die zu errichtende NGF beträgt ca. 2.100 m2. Ausgeschrieben werden Erd-, Gründungs-, Stahlbeton-, Mauerwerks-, Putz-, Abdichtungs- und Erschließungsarbeiten. Die Ausführung erfolgt bei laufendem Schulbetrieb. Während der Unterrichtszeiten sind erhöhte Anforderungen an die Baustellenorganisation sowie an die Begrenzung von Lärm- und Erschütterungseinwirkungen einzuhalten. Ausführungsort: Oberschule Schmiedeberg / 01744 Dippoldiswalde OT Schmiedeberg
+Lot title [DEU]: Sanierung und Erweiterung Oberschule Schmiedeberg Los 8.2 - Rohbau
+
+Lot description [DEU]:
+Bauleistung

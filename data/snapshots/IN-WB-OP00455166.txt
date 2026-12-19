@@ -1,0 +1,36 @@
+Source: World Bank procurement notices
+Notice: OP00455166
+Notice type: Contract Award
+Notice date: 07-Jul-2026
+Country: India
+Project: P510002 - Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Bid reference: IN-PWRD, ASSAM-496957-CW-RFB
+Bid description: Upgradation and 4-year maintenance of Corridor-1: From Km 57+000 Purana Hajong to Km 71+738 at Bashabari under the Assam Disaster Resilient Hill Area Road Development Project (ADRHARDP) (Total Length: 14.738 km). Pkg No.8
+Procurement group: CW
+Procurement method: RFB - Request for Bids
+
+Notice text:
+Contract Award
+Project:P510002-Assam Disaster Resilient Hill Roads Development Project (ADRHRDP)
+Loan/Credit/TF Info:-
+Bid/Contract Reference No:IN-PWRD, ASSAM-496957-CW-RFB
+Procurement Method:RFB-Request for Bids
+Scope of Contract:Upgradation and 4-year maintenance of Corridor-1 From Km 57+000 Purana Hajong to Km 71+738 at Bashabari under ADRHARDP (Total Length: 14.738 km). Package No. CE/EAP/ADRHARDP/Pkg. 1C
+Notice Version No:0
+Date Notification of Award Issued
+(YYYY/MM/DD)
+2026/07/02
+Duration of Contract
+30 Month(s)
+Awarded Bidder(s):
+M/S ANUSHA PROJECTS PRIVATE LIMITED (505946)
+[REDACTED]
+Country: India
+Evaluation Scores
+Bid Price at Opening
+INR
+Evaluated Bid Price
+INR 649351214.10
+Signed Contract price
+INR 689676617.11
+[REDACTED]

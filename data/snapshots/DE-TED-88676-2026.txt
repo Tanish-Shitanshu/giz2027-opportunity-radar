@@ -1,0 +1,25 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 88676-2026
+Notice type: can-standard
+Publication date: 2026-02-06+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – KiTA Beindersheim - Los 08 - Lüftungsbauarbeiten
+Notice title [ENG]: Germany – Construction work – KiTA Beindersheim - Los 08 - Lüftungsbauarbeiten
+Procedure title [DEU]: KiTA Beindersheim - Los 08 - Lüftungsbauarbeiten
+Buyer [DEU]: Verbandsgemeindeverwaltung Lambsheim-Heßheim Verwaltungsstelle Heßheim
+Winner [DEU]: HI.TEQ Kälte- und Klimatechnik GmbH
+CPV: 45000000, 45331200, 45331210
+Place of performance (NUTS): DEB3I
+Procedure type: open
+Contract nature: works
+Total value: 226406.67 EUR
+Result value: 226406.67 EUR
+Estimated value: 288931.1 EUR
+Procedure identifier: 2817c20e-21c3-4aca-97c2-53bfc0624d12
+Official language: DEU
+
+Procedure description [DEU]:
+Am Pfalzweg 2 in Beindersheim soll eine 6 - gruppige Kindertagesstätte (ein- und zweigeschossig, nicht unterkellert) für insgesamt 150 Kinder entstehen. Das komplette Gebäude ist als Holzkonstruktion mit Gründach geplant.Tragende Innenwände werden in Holzständerbauweise ausgeführt, nicht tragende Wände in Trockenbauweise. Die Zwischendecke wird als Brettstapeldecke ausgebildet, ebenso die Dachdecke. Die Bodenplatte mit 30 cm- Sockelaufkantung ist aus Stahlbeton. Auf eine Frostschürze kann mittels ausreichend hoher und drainierter Schotterschicht verzichtet werden. Der Laubengang, eine verzinkte - Stahlkonstruktion, wird von der Dachdecke abgehängt und ist zudem an der Zwischendecke befestigt. Jedem Gruppenraum ist ein Intensivraum sowie ein eigener Sanitärbereich zugeordnet. Über ein zentrales Treppenhaus erfolgt der Zugang zum Obergeschoss. Ein Plattformlift gewährleistet hier den barrierefreien Zugang. Über vorgeschaltete Schmutzschleusen bzw. direkte Ausgänge kann jede OG -Gruppe via Laubengang und zwei Außentreppen in das Außengelände gelangen. Auftraggeber ist die Ortsgemeinde Beindersheim.
+Lot title [DEU]: KiTA Beindersheim - Los 08 - Lüftungsbauarbeiten
+
+Lot description [DEU]:
+Neubau einer sechsgruppigen KITA in Beindersheim Los 08 - Lüftungsbauarbeiten - Kompaktlüftungsgerät, Bewegungsraum, 700m³/h, 1 Stück - Kompaktlüftungsgerät, Mensa, 1200m³/h, 1 Stück - Kompaktlüftungsgerät, Mehrzweckraum, 550m³/h, 1 Stück - Flaches Lüftungsgerät zur Deckenmontage,Sozialraum,300m³/h, 1 Stück - Komfortlüftungsgerät RA,Sanitär 01-06 im Einbauschrank,540m³/h, 4 Stück - Komfortlüftungsgerät LA,Sanitär 01-06 im Einbauschrank,540m³/h, 2 Stück - Kombiniertes Zu- und Abluftgerät nach VDI 6022 Küche mit Klima-Split, 1 Stück - Luftleitungen und Zubehör

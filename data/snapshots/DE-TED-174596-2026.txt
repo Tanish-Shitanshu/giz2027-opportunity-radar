@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 174596-2026
+Notice type: cn-standard
+Publication date: 2026-03-13+01:00
+Notice title [DEU]: Deutschland – Bauarbeiten – MZH - Dachabdichtung Klempner Dachbegrünung
+Notice title [ENG]: Germany – Construction work – MZH - Dachabdichtung Klempner Dachbegrünung
+Procedure title [DEU]: MZH - Dachabdichtung Klempner Dachbegrünung
+Buyer [DEU]: Stadt Baunach
+CPV: 45000000
+Place of performance (NUTS): DE245
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-04-30+02:00
+Procedure identifier: 7ad9f108-0f61-416b-87ca-d23d5f3c1cca
+Official language: DEU
+
+Procedure description [DEU]:
+Gegenstand des Beschriebs sind die Abdichtungsarbeiten auf den Dächern, Trapezblechdachdeckung inkl. der RWA-Dachfenster sowie der Dachbegrünung und die Abdichtung der Betondecken für den geplanten Neubau der Mehrzweckhalle Baunach, mit allen dazugehörigen Maßnahmen.Das Grundstück liegt am östlichen Ortsrand von Baunach.Es wird über die Bahnhofstraße angefahren.Eingegrenzt wird das Gelände im Norden vom Bahnhof Baunach, im Nordwesten von der Bahnhofstraße, im Osten von der Bahnlinie und im Süden vom Sportplatz.Adresse: Bamberger Str. 1, 96148 BaunachGrundstück: Flur Nr. 2240Grundstücksfläche: 7653 m²Grundfläche geplantes Gebäude: 2394 m²Grundfläche geplantes Gebäude + befestigte Außenanlagen: 5096 m²BGF: 3045 m²BRI: 19.400 m³Hallendeckenkonstruktion und Konstruktion über dem Foyer Bereich als Stahltragwerk auf Betonstützen,Deckung auf der Stahlkonstruktion, Trapezblech mit Aufbau für extensive Begrünung.Die restlichen Decken Stahlbeton.
+Lot title [DEU]: MZH Dachabdichtung Klempner Dachbegrünung
+
+Lot description [DEU]:
+Gegenstand des Beschriebs sind die Abdichtungsarbeiten auf den Dächern, Trapezblechdachdeckung inkl. der RWA-Dachfenster sowie der Dachbegrünung und die Abdichtung der Betondecken für den geplanten Neubau der Mehrzweckhalle Baunach, mit allen dazugehörigen Maßnahmen.Das Grundstück liegt am östlichen Ortsrand von Baunach.Es wird über die Bahnhofstraße angefahren.Eingegrenzt wird das Gelände im Norden vom Bahnhof Baunach, im Nordwesten von der Bahnhofstraße, im Osten von der Bahnlinie und im Süden vom Sportplatz.Adresse: Bamberger Str. 1, 96148 BaunachGrundstück: Flur Nr. 2240Grundstücksfläche: 7653 m²Grundfläche geplantes Gebäude: 2394 m²Grundfläche geplantes Gebäude + befestigte Außenanlagen: 5096 m²BGF: 3045 m²BRI: 19.400 m³Hallendeckenkonstruktion und Konstruktion über dem Foyer Bereich als Stahltragwerk auf Betonstützen,Deckung auf der Stahlkonstruktion, Trapezblech mit Aufbau für extensive Begrünung.Die restlichen Decken Stahlbeton.

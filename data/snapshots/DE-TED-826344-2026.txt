@@ -1,0 +1,22 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 826344-2026
+Notice type: cn-standard
+Publication date: 2026-11-27+01:00
+Notice title [DEU]: Deutschland – Komplett- oder Teilbauleistungen im Hochbau sowie Tiefbauarbeiten – Baumeisterarbeiten
+Notice title [ENG]: Germany – Works for complete or part construction and civil engineering work – Baumeisterarbeiten
+Procedure title [DEU]: Baumeisterarbeiten
+Buyer [DEU]: Staatliches Bauamt Freising
+CPV: 45200000
+Place of performance (NUTS): DE21C
+Procedure type: open
+Contract nature: works
+Tender deadline: 2026-12-03+01:00
+Procedure identifier: 638ab4b4-73f7-440d-b9c1-34b65a2fa136
+Official language: DEU
+
+Procedure description [DEU]:
+B11HE070020002, Eich-/Beschussamt FFB, Neubau - Baumeisterarbeiten
+Lot title [DEU]: Baumeisterarbeiten
+
+Lot description [DEU]:
+- Baustelleneinrichtung für die eigenen Leistung - Erdarbeiten ca. 4.800 m3 - Betonarbeiten ca. 14.000 m3 - Schalungen ca. 24.300 m2 - Bewehrungsstahl ca. 990 t - Mauerwerksarbeiten ca. 100 m2 - Innenputzarbeiten ca. 3500 m2 - Abdichtungsarbeiten ca. 1200 m2 - Dämmarbeiten ca. 7600 m2 - Erdung 400 m - Einlegearbeiten ELT ca. 7900 m - Abwasserarbeiten ca. 545 m

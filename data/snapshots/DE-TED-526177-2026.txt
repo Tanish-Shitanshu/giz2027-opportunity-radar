@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 526177-2026
+Notice type: cn-standard
+Publication date: 2026-07-29+02:00
+Notice title [DEU]: Deutschland – Rohbauarbeiten – Pforzheim, Amtsgericht, Erweiterungsbau für Konsolidierung Rohbauarbeiten, DIN 18300, 18308, 18330, 18331, 18336
+Notice title [ENG]: Germany – Structural shell work – Pforzheim, Amtsgericht, Erweiterungsbau für Konsolidierung Rohbauarbeiten, DIN 18300, 18308, 18330, 18331, 18336
+Procedure title [DEU]: Pforzheim, Amtsgericht, Erweiterungsbau für Konsolidierung Rohbauarbeiten, DIN 18300, 18308, 18330, 18331, 18336
+Buyer [DEU]: Vermögen und Bau Baden-Württemberg, Amt Pforzheim
+CPV: 45223220, 45262300, 45262522
+Place of performance (NUTS): DE129
+Procedure type: open
+Contract nature: works
+Total value: 3400000 EUR
+Estimated value: 3400000 EUR
+Tender deadline: 2026-08-27+02:00
+Procedure identifier: 845acc02-c9ff-4fdb-84d4-3a6057ae5de3
+Official language: DEU
+
+Procedure description [DEU]:
+Rohbauarbeiten, DIN 18300, 18308, 18330, 18331, 18336
+Lot title [DEU]: Rohbauarbeiten, DIN 18300, 18308, 18330, 18331, 18336
+
+Lot description [DEU]:
+Neubau Verwaltungsgebäude, Neubau unterirdischer Saal, Umbaumaßnahmen im Bestand, teilweise denkmalgeschützt. Neubau Kubatur ca. 8.400 m3, unterirdischer Saal Kubatur ca. 880 m3 Stahlbetondecken in Ortbeton ca. 530 m3, Stahlbetonaußenwände in Ortbeton ca. 250 m3, Stahlbetoninnenwände in Ortbeton ca. 300 m3, Außenwände Leichthochlochziegel Plan-Verfüllziegel d= 49 cm ca. 750 m2, d= 36,5 cm ca. 325 m2, Betonfertigteile Vordach Fenster ca. 200 lfm, Treppenläufe 18 Stk Neubau Aufzugschaft in Ortbeton im denkmalgeschützen Bestand, Durchbrüche in Ortbetonwänden Bestand Zur Ausführung der Leistungen darf nur Personal eingesetzt werden, welches zuvor zuverlässigkeitsüberprüft wurde und keine negativen Anhaltspunkte vorliegen.

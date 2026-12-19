@@ -1,0 +1,24 @@
+Source: Tenders Electronic Daily (TED)
+Notice: 20134-2026
+Notice type: can-standard
+Publication date: 2026-01-13+01:00
+Notice title [DEU]: Deutschland – Bau von geothermischen Kraftwerken – Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdsondenwärmefeld (Geothermie)
+Notice title [ENG]: Germany – Geothermal power station construction work – Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdsondenwärmefeld (Geothermie)
+Procedure title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdsondenwärmefeld (Geothermie)
+Buyer [DEU]: Stadt Garbsen Zentrale Vergabestelle 30
+Winner [DEU]: Fendesack Geotechnik GmbH & Co, KG
+CPV: 45251141
+Place of performance (NUTS): DE929
+Procedure type: open
+Contract nature: works
+Total value: 352698.71 EUR
+Result value: 352698.71 EUR
+Procedure identifier: ef23e344-e5d8-414c-9ad7-02ae600733f1
+Official language: DEU
+
+Procedure description [DEU]:
+Die Stadt Garbsen plant die Erweiterung des Geschwister-Scholl-Gymnasiums mittels Anbau auf der ehemaligen Sportplatzfläche des TSV Berenbostel, welche sich nördlich des Bestandsgebäudes des Geschwister-Scholl-Gymnasiums befindet. Das Gebäude wird in der Bauweise eines Holzhybrid-Skelettbaus ausgebildet. Das bedeutet, dass vornehmlich Stahlverbundstützen an den Fassaden und Holzstützen im Innenraum den Lastabtrag übernehmen, wodurch eine größere Grundrissflexibilität erreicht wird. In Teilbereichen übernehmen Stahlbetonkerne die Aussteifung des Gebäudes. Auf der Gebäudelänge ist eine Brandwand nach 60 m über alle Geschosse mit einzuziehen. Die Bodensohle ist aus Stahlbeton, Decken und Dachkonstruktionen werden aus Stahlbetondecken in den Kernen und an den Innenhöfen sowie Holzhybridelementen erstellt, die über holzverkleidete Stahlverbundträgern abgetragen werden. Im Zuge dieser Maßnahme wird die Herstellung eines Erdsondenwärmefeldes (Geothermie) ausgeschrieben.
+Lot title [DEU]: Geschwister-Scholl-Gymnasium Erweiterungsbau - Erdsondenwärmefeld (Geothermie)
+
+Lot description [DEU]:
+Herstellung eines Erdsondenwärmefeldes (Geothermie), u.a.: Baustelleneinrichtung, Räumen der Baustelle, Herstellung Erdwärmesonden, Bohrungen, Erdwärmesonden, Erdarbeiten/Sammel- und Verteilerschacht/Leitungsverlegung, Erdarbeiten, Sammel- und Verteilerschacht, Horizontalanbindung, Hauptleitungen Vor- und Rücklauf, Spülen, Mischen, Befüllen, Inbetriebnahme, Spülen und Befüllen der Anlage, Inbetriebnahme, Dokumentation, Temperaturmessstelle,Temperaturmessstelle gem. wasserrechtlicher Erlaubnis
