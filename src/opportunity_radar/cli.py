@@ -114,6 +114,14 @@ def validate() -> None:
 
 
 @app.command()
+def docs() -> None:
+    """Build the technical report, slides and demo script from reports/ and data/ (needs Playwright Chromium)."""
+    from opportunity_radar.docs_build import build_all
+
+    typer.echo(json.dumps(build_all(), indent=2))
+
+
+@app.command()
 def serve(
     port: int = typer.Option(8000, help="Port to listen on"),
     host: str = typer.Option("127.0.0.1", help="Interface to bind (local only by default)"),

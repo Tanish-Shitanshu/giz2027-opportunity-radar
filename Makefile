@@ -7,7 +7,7 @@ install:
 	$(PY) -m pip install -e ".[dev]"
 
 test:
-	$(PY) -m pytest
+	$(PY) -m pytest --junitxml=reports/tests/unit.xml --html=reports/tests/unit.html --self-contained-html
 
 lint:
 	$(PY) -m ruff check src tests
@@ -17,4 +17,4 @@ web:
 	cd web && npm ci && npm run build
 
 e2e:
-	$(PY) -m pytest -m e2e tests/e2e
+	$(PY) -m pytest -m e2e tests/e2e --junitxml=reports/tests/e2e.xml --html=reports/tests/e2e.html --self-contained-html
