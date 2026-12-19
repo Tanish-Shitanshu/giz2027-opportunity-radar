@@ -1,0 +1,83 @@
+/* Design tokens. Every colour, size and duration in the interface comes from this file. */
+:root {
+  /* Surfaces */
+  --ink-900: #0e1417;
+  --ink-800: #172026;
+  --ink-700: #222d34;
+  --ink-600: #33414a;
+  --concrete-50: #f4f5f3;
+  --concrete-100: #e9ebe7;
+  --concrete-300: #c9cdc6;
+  --paper: #fcfcfb;
+  --line: #d5d9d2;
+  --line-soft: #e4e7e1;
+
+  /* Text on light surfaces (all at least 4.5:1 on --paper and --concrete-50) */
+  --text: #0e1417;
+  --text-2: #33414a;
+  --text-3: #56636a;
+
+  /* Text on dark surfaces */
+  --on-dark: #e9ebe7;
+  --on-dark-2: #aab4b7;
+  --on-dark-line: rgba(233, 235, 231, 0.14);
+
+  /* Signal: the one accent */
+  --signal-500: #f2b705;
+  --signal-700: #8a6400;
+  --signal-tint: #fbefc6;
+
+  /* Semantics: fact = solid, model = dashed + hatch, rule = deterministic */
+  --fact: #1f7a4d;
+  --fact-tint: #e5f1ea;
+  --model: #9a6a12;
+  --model-tint: #f7eedb;
+  --rule: #0f5c6e;
+  --rule-tint: #e1eef1;
+  --reject: #b42318;
+  --reject-tint: #fbe8e6;
+  --hatch: repeating-linear-gradient(135deg, rgba(154, 106, 18, 0.13) 0 1px, transparent 1px 6px);
+
+  /* Markets (always paired with a text label) */
+  --de: #2b5c8a;
+  --in: #b35c1e;
+  /* Lighter steps of the same market hues, used only on the dark scope so blips keep contrast */
+  --de-blip: #5f93c8;
+  --in-blip: #e08a4b;
+  --model-on-dark: #d9a441;
+
+  /* Confidence bands */
+  --band-high: var(--fact);
+  --band-medium: #b7891c;
+  --band-low: var(--reject);
+
+  /* Type */
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Geometry: 8 px grid, 4 px radii, 1 px hairlines */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --radius: 4px;
+  --header-h: 56px;
+  --row: 44px;
+
+  /* Blueprint grids */
+  --grid-light: linear-gradient(rgba(14, 20, 23, 0.035) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgba(14, 20, 23, 0.035) 1px, transparent 1px) 0 0 / 24px 24px;
+  --grid-dark: linear-gradient(rgba(233, 235, 231, 0.045) 1px, transparent 1px) 0 0 / 16px 16px,
+    linear-gradient(90deg, rgba(233, 235, 231, 0.045) 1px, transparent 1px) 0 0 / 16px 16px,
+    linear-gradient(rgba(233, 235, 231, 0.05) 1px, transparent 1px) 0 0 / 80px 80px,
+    linear-gradient(90deg, rgba(233, 235, 231, 0.05) 1px, transparent 1px) 0 0 / 80px 80px;
+
+  /* Motion */
+  --t-fast: 160ms;
+  --t-mid: 240ms;
+  --t-enter: 400ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -140,3 +140,84 @@ def test_audit_csv_and_meta(client):
 def test_unknown_api_path_is_json_404(client):
     r = client.get("/api/does-not-exist")
     assert r.status_code == 404 and "detail" in r.json()
+
+
+def test_overview_funnel_adds_up_and_matches_shipped_files(client, repo):
+    o = client.get("/api/overview").json()
+    f = {b["key"]: b for b in o["funnel"]}
+    assert f["fetched"]["count"] == len(repo.candidates) + len(repo.excluded)
+    assert f["fetched"]["count"] + f["privacy"]["count"] == f["candidates"]["count"] == len(repo.candidates)
+    assert f["candidates"]["count"] + f["gate"]["count"] == f["gate_passed"]["count"]
+    assert f["gate_passed"]["count"] + f["relevance"]["count"] == f["eligible"]["count"]
+    assert f["eligible"]["count"] + f["ranked_out"]["count"] == f["selected"]["count"] == 50
+    assert f["selected"]["by_market"] == {"DE": 25, "IN": 25}
+    assert sum(f["fetched"]["by_market"].values()) == f["fetched"]["count"]
+    assert o["verified"]["offline"] == o["verified"]["live"] == o["verified"]["total"] == 50
+    assert sorted(o["markets"]["DE"]["opportunity"]) == sorted(
+        r["assessment"]["opportunity"] for r in repo.records.values() if r["market"] == "DE"
+    )
+    assert o["redteam"]["mutations"] == o["redteam"]["rejected"]
+
+
+def test_curves_are_the_scoring_functions(client, repo):
+    from opportunity_radar.scoring.opportunity import size_fit, timing
+
+    c = client.get("/api/curves").json()
+    opp = repo.scoring["opportunity"]
+    assert c["config_version"] == str(repo.scoring["version"])
+    for stage, pts in c["timing"].items():
+        for p in pts[::10]:
+            assert p["value"] == round(timing(stage, p["age_days"], opp["timing"]), 5)
+    for p in c["size_fit"][::7]:
+        assert p["value"] == round(size_fit(p["value_eur"], opp["size_fit"]), 5)
+    # the receipts of the shipped records lie on these curves
+    for r in list(repo.records.values())[:10]:
+        b, d = r["assessment"]["breakdown"], r["derived"]
+        assert abs(b["factors"]["timing"] - timing(d["stage"], d["age_days"], opp["timing"])) < 1e-3
+
+
+def test_read_only_endpoints_change_no_stored_file(client):
+    import hashlib
+
+    from opportunity_radar.settings import DATA_DIR, REPORTS_DIR
+
+    files = [DATA_DIR / "records_50.json", DATA_DIR / "candidates.jsonl", REPORTS_DIR / "redteam.json"]
+    before = [hashlib.sha256(p.read_bytes()).hexdigest() for p in files]
+    for path in ("/api/overview", "/api/curves", "/api/overview"):
+        assert client.get(path).status_code == 200
+    assert [hashlib.sha256(p.read_bytes()).hexdigest() for p in files] == before
+
+
+def test_normalized_snapshot_matches_quote_offsets(client, repo):
+    rid = repo.deliverable_order[0]
+    q = repo.records[rid]["facts"]["fact_quote"]
+    text = client.get(f"/api/records/{rid}/snapshot", params={"normalized": True}).text
+    assert text[q["char_start"] : q["char_end"]] == q["text"]
+    raw = client.get(f"/api/records/{rid}/snapshot").text
+    assert raw == repo.snapshot(repo.records[rid])
+
+
+def test_comparison_detail_agrees_with_comparison_report(client):
+    from opportunity_radar.settings import REPORTS_DIR
+
+    report = json.loads((REPORTS_DIR / "config_comparison.json").read_text(encoding="utf-8"))
+    d = client.get("/api/config/comparison-detail").json()
+    assert d["candidates"] == report["candidates_compared"]
+    assert sum(d["histogram"]["base"]) == sum(d["histogram"]["new"]) == d["candidates"]
+    for version, key in (("base", "base"), ("new", "new")):
+        counts, edges, half = d["histogram"][version], d["bin_edges"], d["candidates"] / 2
+        cum = 0
+        for i, n in enumerate(counts):
+            cum += n
+            if cum >= half:
+                assert edges[i] - 1e-9 <= report["semantic_witness"][key]["median"] <= edges[i + 1] + 1e-3
+                break
+    kept = [p for p in d["ranks"] if p["rank_base"] and p["rank_new"]]
+    assert len(kept) == report["rank_shift_of_kept"]["kept"]
+    moved = {m["id"]: m for m in report["rank_shift_of_kept"]["biggest"]}
+    for p in kept:
+        if p["id"] in moved:
+            assert (p["rank_base"], p["rank_new"]) == (
+                moved[p["id"]]["rank_v1_0"],
+                moved[p["id"]]["rank_v1_1"],
+            )

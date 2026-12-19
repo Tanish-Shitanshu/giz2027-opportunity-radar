@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { api } from "./api";
-import type { Meta } from "./types";
+import type { Meta, Overview } from "./types";
 
 interface Toast {
   id: number;
@@ -12,6 +12,9 @@ interface Toast {
 
 interface AppState {
   meta: Meta | null;
+  overview: Overview | null;
+  reduceMotion: boolean;
+  setReduceMotion: (v: boolean) => void;
   metaError: string | null;
   reloadMeta: () => void;
   reviewer: string;
@@ -26,6 +29,15 @@ interface AppState {
 
 const Ctx = createContext<AppState | null>(null);
 const KEY = "radar.reviewer";
+const MOTION_KEY = "radar.reduceMotion";
+
+function readMotion(): boolean {
+  try {
+    return window.localStorage.getItem(MOTION_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
 
 function readReviewer(): string {
   try {
@@ -37,6 +49,8 @@ function readReviewer(): string {
 
 export function AppProvider({ children }: { children: ReactNode }) {
   const [meta, setMeta] = useState<Meta | null>(null);
+  const [overview, setOverview] = useState<Overview | null>(null);
+  const [reduceMotion, setReduceMotionState] = useState<boolean>(readMotion);
   const [metaError, setMetaError] = useState<string | null>(null);
   const [reviewer, setReviewerState] = useState<string>(readReviewer);
   const [askReviewer, setAskReviewer] = useState<boolean>(() => readReviewer() === "");
@@ -46,6 +60,16 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const reloadMeta = useCallback(() => {
     setMetaError(null);
     api<Meta>("/api/meta").then(setMeta).catch((e: Error) => setMetaError(e.message));
+    api<Overview>("/api/overview").then(setOverview).catch(() => setOverview(null));
+  }, []);
+
+  const setReduceMotion = useCallback((v: boolean) => {
+    setReduceMotionState(v);
+    try {
+      window.localStorage.setItem(MOTION_KEY, v ? "1" : "0");
+    } catch {
+      /* storage unavailable: the toggle still applies for this session */
+    }
   }, []);
   useEffect(reloadMeta, [reloadMeta]);
 
@@ -71,6 +95,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const value = useMemo<AppState>(
     () => ({
       meta,
+      overview,
+      reduceMotion,
+      setReduceMotion,
       metaError,
       reloadMeta,
       reviewer,
@@ -82,7 +109,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       toasts,
       dismiss,
     }),
-    [meta, metaError, reloadMeta, reviewer, setReviewer, askReviewer, toast, toasts, dismiss],
+    [meta, overview, reduceMotion, setReduceMotion, metaError, reloadMeta, reviewer, setReviewer, askReviewer, toast, toasts, dismiss],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

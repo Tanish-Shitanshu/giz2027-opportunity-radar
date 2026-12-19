@@ -177,3 +177,33 @@ export interface Meta {
   stages: string[];
   check_codes: string[];
 }
+
+export interface FunnelBand {
+  key: string;
+  label: string;
+  count: number;
+  removed?: boolean;
+  by_market?: Record<string, number>;
+  parts?: Record<string, number>;
+}
+
+export interface Overview {
+  funnel: FunnelBand[];
+  top_record: string | null;
+  scored: number;
+  verified: { offline: number; live: number; total: number; last_live_check: string | null };
+  redteam: { mutations: number; rejected: number; fuzzy_accepted: number; fuzzy_acceptance_rate: number; genuine: number; false_rejections: number } | null;
+  sensitivity: { runs: number; kendall_tau: { mean: number; p5: number; p50: number; p95: number } } | null;
+  tests: Record<string, { tests: number; failures: number; errors: number; skipped: number }> | null;
+  markets: Record<string, { count: number; opportunity: number[]; stages: Record<string, number>; segments: Record<string, number>; bands: Record<string, number>; with_cpv: number; without_value: number }>;
+  exclusions: { reason: string; count: number }[];
+}
+
+export interface Curves {
+  config_version: string;
+  timing: Record<string, { age_days: number; value: number }[]>;
+  timing_params: Record<string, { weight: number; half_life: number }>;
+  size_fit: { value_eur: number; value: number }[];
+  size_fit_params: { unknown: number; breakpoints_eur: number[]; low: number; high_tail: number };
+  exponents: Record<string, number>;
+}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from functools import cached_property
 from pathlib import Path
@@ -22,6 +23,10 @@ from opportunity_radar.export import to_csv
 from opportunity_radar.gate import CHECK_CODES, run_gate
 from opportunity_radar.normalize import normalize
 from opportunity_radar.scoring.config import load_scoring
+from opportunity_radar.scoring.embed import load_scores
+from opportunity_radar.scoring.opportunity import size_fit as size_fit_fn
+from opportunity_radar.scoring.opportunity import timing as timing_fn
+from opportunity_radar.scoring.relevance import semantic_witness
 from opportunity_radar.settings import DATA_DIR, REPORTS_DIR, ROOT, sources_config
 from opportunity_radar.store import STATUSES, Store
 from opportunity_radar.validation import redteam
@@ -186,6 +191,144 @@ def quote_context(record: dict[str, Any], snapshot: str, start: int, end: int) -
     }
 
 
+def _junit_totals() -> dict[str, dict[str, int]] | None:
+    """Test counts from the JUnit reports written by 'make test' and 'make e2e', if present."""
+    out: dict[str, dict[str, int]] = {}
+    for name in ("unit", "e2e"):
+        path = REPORTS_DIR / "tests" / f"{name}.xml"
+        if not path.exists():
+            continue
+        suite = ET.parse(path).getroot()
+        suite = suite if suite.tag == "testsuite" else suite.find("testsuite")
+        if suite is None:
+            continue
+        out[name] = {k: int(suite.get(k, 0)) for k in ("tests", "failures", "errors", "skipped")}
+    return out or None
+
+
+def overview_payload(repo: Repository) -> dict[str, Any]:
+    market_of = {name: s["market"] for name, s in sources_config()["sources"].items()}
+    fetched: Counter = Counter()
+    for c in repo.candidates.values():
+        fetched[c["market"]] += 1
+    excluded = Counter(e["reason"] for e in repo.excluded)
+    for e in repo.excluded:
+        fetched[market_of.get(e["source"], "?")] += 1
+    codes = Counter(
+        "SELECTED" if rid in repo.records else (c.get("selection") or {}).get("code")
+        for rid, c in repo.candidates.items()
+    )
+    gate_rejected = sum(1 for c in repo.candidates.values() if not c["gate"]["passed"])
+    gate_passed = len(repo.candidates) - gate_rejected
+    eligible = codes["SELECTED"] + codes["BELOW_TOP_25"] + codes["BUYER_CAP"]
+    funnel = [
+        {"key": "fetched", "label": "Notices fetched", "count": sum(fetched.values()), "by_market": dict(fetched)},
+        {"key": "privacy", "label": "Excluded for privacy (awards to individuals)", "count": -sum(excluded.values()), "removed": True},
+        {"key": "candidates", "label": "Candidates through the gate", "count": len(repo.candidates)},
+        {"key": "gate", "label": "Rejected by the citation gate", "count": -gate_rejected, "removed": True},
+        {"key": "gate_passed", "label": "Gate passed", "count": gate_passed},
+        {"key": "relevance", "label": "Relevance below 40 or superseded by a later notice", "count": -(codes["LOW_RELEVANCE"] + codes["SUPERSEDED"]), "removed": True,
+         "parts": {"low_relevance": codes["LOW_RELEVANCE"], "superseded": codes["SUPERSEDED"]}},
+        {"key": "eligible", "label": "Eligible pool", "count": eligible},
+        {"key": "ranked_out", "label": "Ranked below the top 25 or over the buyer cap", "count": -(codes["BELOW_TOP_25"] + codes["BUYER_CAP"]), "removed": True,
+         "parts": {"below_top_25": codes["BELOW_TOP_25"], "buyer_cap": codes["BUYER_CAP"]}},
+        {"key": "selected", "label": "Selected", "count": codes["SELECTED"], "by_market": dict(Counter(r["market"] for r in repo.records.values()))},
+    ]  # fmt: skip
+    records = list(repo.records.values())
+    live_checks = [r["source"].get("url_check") or {} for r in records]
+    markets: dict[str, Any] = {}
+    for m in ("DE", "IN"):
+        rs = [r for r in records if r["market"] == m]
+        markets[m] = {
+            "count": len(rs),
+            "opportunity": [r["assessment"]["opportunity"] for r in rs],
+            "stages": dict(Counter(r["derived"]["stage"] for r in rs)),
+            "segments": dict(Counter(r["derived"]["segment"]["label"] for r in rs)),
+            "bands": dict(Counter(r["assessment"]["confidence_band"] for r in rs)),
+            "with_cpv": sum(1 for r in rs if r["facts"]["cpv_codes"]),
+            "without_value": sum(1 for r in rs if r["derived"]["value_eur"] is None),
+        }
+    reports = {}
+    for name in ("redteam", "sensitivity"):
+        path = REPORTS_DIR / f"{name}.json"
+        reports[name] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    rt, sens = reports["redteam"], reports["sensitivity"]
+    return {
+        "funnel": funnel,
+        "top_record": repo.deliverable_order[0] if repo.deliverable_order else None,
+        "scored": sum(1 for c in repo.candidates.values() if c.get("assessment")),
+        "verified": {
+            "offline": sum(1 for r in records if r["gate"]["passed"]),
+            "live": sum(1 for u in live_checks if u.get("content_confirmed") and 200 <= (u.get("status") or 0) < 300),
+            "total": len(records),
+            "last_live_check": max((u.get("checked_at") or "" for u in live_checks), default=None) or None,
+        },
+        "redteam": rt and {k: rt["totals"][k] for k in ("mutations", "rejected", "fuzzy_accepted", "fuzzy_acceptance_rate", "genuine", "false_rejections")},
+        "sensitivity": sens and {"runs": sens["runs"], "kendall_tau": sens["kendall_tau"]},
+        "tests": _junit_totals(),
+        "markets": markets,
+        "exclusions": [{"reason": k, "count": v} for k, v in excluded.items()],
+    }  # fmt: skip
+
+
+def curve_payload(scoring: dict[str, Any]) -> dict[str, Any]:
+    opp = scoring["opportunity"]
+    ages = list(range(0, scoring["window_days"] + 1, 5))
+    values = [round(10 ** (4 + i * 0.05), 2) for i in range(0, 101)]  # EUR 10k to 1bn, log-spaced
+    return {
+        "config_version": str(scoring["version"]),
+        "timing": {
+            stage: [{"age_days": a, "value": round(timing_fn(stage, a, opp["timing"]), 5)} for a in ages]
+            for stage in opp["timing"]["stages"]
+        },
+        "timing_params": opp["timing"]["stages"],
+        "size_fit": [{"value_eur": v, "value": round(size_fit_fn(v, opp["size_fit"]), 5)} for v in values],
+        "size_fit_params": opp["size_fit"],
+        "exponents": opp["exponents"],
+    }
+
+
+def comparison_detail_payload(repo: Repository, base_version: str = "1.0.0") -> dict[str, Any]:
+    new = repo.scoring
+    base = load_scoring(base_version)
+    similarity = load_scores(new["relevance"]["witness_semantic"])
+    pool = [c for c in repo.candidates.values() if c.get("assessment") and c["gate"]["passed"]]
+    cap = new["relevance"]["witness_semantic"]["cap"]
+    edges = [round(i * cap / 20, 4) for i in range(21)]
+
+    def hist(cfg: dict[str, Any]) -> list[int]:
+        counts = [0] * 20
+        for c in pool:
+            w, _ = semantic_witness(similarity.get(c["id"]), cfg["relevance"]["witness_semantic"])
+            counts[min(int(w / cap * 20), 19)] += 1
+        return counts
+
+    archive = DATA_DIR / "archive" / f"v{base_version}" / "records_50.json"
+    old = json.loads(archive.read_text(encoding="utf-8"))["records"] if archive.exists() else []
+    cur = [repo.records[i] for i in repo.deliverable_order]
+
+    def ranks(rs: list[dict[str, Any]]) -> dict[str, int]:
+        out: dict[str, int] = {}
+        for m in ("DE", "IN"):
+            out.update({r["id"]: n + 1 for n, r in enumerate(r for r in rs if r["market"] == m)})
+        return out
+
+    r_old, r_new = ranks(old), ranks(cur)
+    titles = {r["id"]: r["facts"]["title_original"] for r in old + cur}
+    pairs = [
+        {"id": i, "market": i[:2], "title": titles[i], "rank_base": r_old.get(i), "rank_new": r_new.get(i)}
+        for i in sorted(set(r_old) | set(r_new))
+    ]
+    return {
+        "base_version": base_version,
+        "new_version": str(new["version"]),
+        "candidates": len(pool),
+        "bin_edges": edges,
+        "histogram": {"base": hist(base), "new": hist(new)},
+        "ranks": pairs,
+    }
+
+
 class StatusChange(BaseModel):
     status: str
     reviewer: str | None = Field(default=None, max_length=80)
@@ -275,9 +418,11 @@ def create_app(repo: Repository | None = None, store: Store | None = None) -> Fa
         }
 
     @app.get("/api/records/{record_id}/snapshot", response_class=PlainTextResponse)
-    def get_snapshot(record_id: str) -> str:
+    def get_snapshot(record_id: str, normalized: bool = False) -> str:
+        """The shipped snapshot. With normalized=true, the text that quote offsets refer to."""
         repo = R()
-        return repo.snapshot(repo.get(record_id))
+        text = repo.snapshot(repo.get(record_id))
+        return normalize(text) if normalized else text
 
     @app.patch("/api/records/{record_id}/status")
     def change_status(record_id: str, body: StatusChange) -> dict[str, Any]:
@@ -414,6 +559,21 @@ def create_app(repo: Repository | None = None, store: Store | None = None) -> Fa
             path = REPORTS_DIR / f"{name}.json"
             out[name] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
         return out
+
+    @app.get("/api/overview")
+    def overview() -> dict[str, Any]:
+        """Read-only aggregates for the landing page. Every value is counted from shipped files."""
+        return overview_payload(R())
+
+    @app.get("/api/curves")
+    def curves() -> dict[str, Any]:
+        """Samples of the configured timing and size-fit functions (the same code that scored the records)."""
+        return curve_payload(R().scoring)
+
+    @app.get("/api/config/comparison-detail")
+    def comparison_detail() -> dict[str, Any]:
+        """AI-witness histograms under both versions and within-market ranks of every selected record."""
+        return comparison_detail_payload(R())
 
     @app.get("/api/assumptions")
     def assumptions() -> dict[str, Any]:

@@ -64,7 +64,7 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
   const close = useCallback(() => {
     const state = location.state as { fromList?: boolean } | null;
     if (state?.fromList) navigate(-1);
-    else navigate({ pathname: "/", search: location.search });
+    else navigate({ pathname: "/radar", search: location.search });
   }, [navigate, location]);
 
   const index = ids.indexOf(id);

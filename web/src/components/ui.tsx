@@ -1,36 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { NavLink } from "react-router-dom";
 import { CHECK_LABEL } from "../format";
 import { useApp } from "../state";
 import type { GateCheck } from "../types";
-
-export function Header() {
-  const { reviewer, openReviewerDialog } = useApp();
-  return (
-    <header className="topbar">
-      <div className="brand">
-        <NavLink to="/" className="brand-title">Global Business Opportunity Radar</NavLink>
-        <span className="brand-sub">Verifiable Fact-vs-AI Opportunity Radar · Construction/Formwork SME</span>
-      </div>
-      <nav className="nav" aria-label="Main">
-        <NavLink to="/" end className={({ isActive }) => (isActive || window.location.pathname.startsWith("/records/") ? "active" : "")}>
-          Radar
-        </NavLink>
-        <NavLink to="/gate-lab">Gate Lab</NavLink>
-        <NavLink to="/method">Method</NavLink>
-        <NavLink to="/audit">Data &amp; audit</NavLink>
-      </nav>
-      <div className="topbar-right">
-        <span className="reviewer">
-          Reviewer: <strong data-testid="reviewer-name">{reviewer || "not set"}</strong>
-        </span>
-        <button type="button" className="linklike" onClick={openReviewerDialog}>
-          change
-        </button>
-      </div>
-    </header>
-  );
-}
 
 export function Dialog({ title, children, onClose, labelledBy }: { title: string; children: ReactNode; onClose?: () => void; labelledBy?: string }) {
   const ref = useRef<HTMLDivElement>(null);
