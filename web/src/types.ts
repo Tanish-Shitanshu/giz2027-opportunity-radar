@@ -191,7 +191,7 @@ export interface Overview {
   funnel: FunnelBand[];
   top_record: string | null;
   scored: number;
-  verified: { offline: number; live: number; total: number; last_live_check: string | null };
+  verified: { offline: number; live: number; total: number; last_live_check: string | null; by_market: Record<string, { live: number; total: number; last_live_check: string | null }> };
   redteam: { mutations: number; rejected: number; fuzzy_accepted: number; fuzzy_acceptance_rate: number; genuine: number; false_rejections: number } | null;
   sensitivity: { runs: number; kendall_tau: { mean: number; p5: number; p50: number; p95: number } } | null;
   tests: Record<string, { tests: number; failures: number; errors: number; skipped: number }> | null;

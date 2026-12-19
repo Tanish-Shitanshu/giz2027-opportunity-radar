@@ -439,7 +439,7 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
                           </button>
                         ))}
                       </div>
-                      <ul className="history" aria-label="Status history">
+                      <ul className="history" aria-label="Status history" tabIndex={0}>
                         {detail.history.length === 0 && <li>No status changes yet.</li>}
                         {detail.history.map((h, i) => (
                           <li key={i}>

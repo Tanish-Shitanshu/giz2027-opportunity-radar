@@ -1,7 +1,15 @@
+import { ArrowLeftRight, Ban, Brackets, Copy, Hash, Languages, MinusCircle, PenLine, Repeat, Scissors, Type } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { api } from "../api";
-import { Checklist, ErrorState } from "../components/ui";
+import CharDiff from "../components/CharDiff";
+import { PageHead } from "../components/Shell";
+import SourceViewer from "../components/SourceViewer";
+import { Gauge } from "../components/charts/Small";
+import { ErrorState } from "../components/ui";
+import { CHECK_LABEL } from "../format";
+import { useMotionOK } from "../hooks/motion";
 import { useApp, useDebounced, useTitle } from "../state";
 import type { GateCheck, GateResult, RecordDetail, Summary } from "../types";
 
@@ -24,41 +32,50 @@ interface RedteamReport {
   fuzzy_threshold: number;
 }
 
-function diffWords(original: string, edited: string) {
-  const a = original.split(" ");
-  const b = edited.split(" ");
-  let start = 0;
-  while (start < a.length && start < b.length && a[start] === b[start]) start++;
-  let endA = a.length - 1;
-  let endB = b.length - 1;
-  while (endA >= start && endB >= start && a[endA] === b[endB]) {
-    endA--;
-    endB--;
-  }
-  return {
-    head: a.slice(0, start).join(" "),
-    removed: a.slice(start, endA + 1).join(" "),
-    added: b.slice(start, endB + 1).join(" "),
-    tail: a.slice(endA + 1).join(" "),
-  };
-}
+const PRESET: Record<string, { icon: typeof Type; text: string }> = {
+  invented_sentence: { icon: PenLine, text: "Appends a plausible sentence the notice never contained" },
+  char_substitution: { icon: Type, text: "Changes one letter, the smallest possible hallucination" },
+  number_alteration: { icon: Hash, text: "Alters a quantity, a date or an amount" },
+  word_swap: { icon: ArrowLeftRight, text: "Swaps two adjacent words" },
+  negation: { icon: MinusCircle, text: "Inserts a negation that flips the meaning" },
+  entity_substitution: { icon: Repeat, text: "Replaces a place or organisation name" },
+  splice: { icon: Scissors, text: "Joins two real sentences that are not adjacent" },
+  borrowed: { icon: Copy, text: "Takes a real quote from a different notice" },
+  ellipsis_join: { icon: Brackets, text: "Shortens the quote with an ellipsis" },
+  translation: { icon: Languages, text: "Translates the quote, so the words no longer match" },
+};
+
+/** Plain-words reason for each failing check. */
+const WHY: Record<string, string> = {
+  G3_QUOTE_PRESENT: "the text is not an exact substring of the source",
+  G4_QUOTE_LENGTH: "the quote must be 8 to 60 words",
+  G5_QUOTE_UNEDITED: "ellipses and square brackets mark an edited quote",
+  G6_QUOTE_NO_PII: "the quote looks like it contains personal data",
+  G9_EVIDENCE_BINDING: "an evidence span no longer matches",
+  G8_FIELD_GROUNDING: "a fact value was not found in the source",
+};
 
 export default function GateLabPage() {
   useTitle("Gate Lab");
   const { meta, toast } = useApp();
+  const ok = useMotionOK();
   const [sp, setSp] = useSearchParams();
   const [records, setRecords] = useState<Summary[] | null>(null);
   const [operators, setOperators] = useState<{ code: string; label: string }[]>([]);
   const [listError, setListError] = useState<string | null>(null);
   const [detail, setDetail] = useState<RecordDetail | null>(null);
+  const [snapshot, setSnapshot] = useState<string | null>(null);
   const [quote, setQuote] = useState("");
+  const [typing, setTyping] = useState(false);
   const [result, setResult] = useState<CheckResponse | null>(null);
   const [checkError, setCheckError] = useState<string | null>(null);
   const [checking, setChecking] = useState(false);
   const [applied, setApplied] = useState<string | null>(null);
   const [redteam, setRedteam] = useState<RedteamReport | null | undefined>(undefined);
-  const debounced = useDebounced(quote, 300);
+  const debounced = useDebounced(quote, 150);
   const reqId = useRef(0);
+  const typeTimer = useRef(0);
+  const autoAttack = useRef<string | null>(sp.get("attack"));
   const recordId = sp.get("record") || records?.[0]?.id || "";
 
   const loadLists = useCallback(() => {
@@ -73,21 +90,68 @@ export default function GateLabPage() {
   }, []);
   useEffect(loadLists, [loadLists]);
 
+  const typeOut = useCallback(
+    (text: string) => {
+      window.clearInterval(typeTimer.current);
+      if (!ok) {
+        setQuote(text);
+        setTyping(false);
+        return;
+      }
+      setTyping(true);
+      const steps = 24;
+      let k = 0;
+      typeTimer.current = window.setInterval(() => {
+        k++;
+        setQuote(text.slice(0, Math.ceil((text.length * k) / steps)));
+        if (k >= steps) {
+          window.clearInterval(typeTimer.current);
+          setTyping(false);
+        }
+      }, 22);
+    },
+    [ok],
+  );
+  useEffect(() => () => window.clearInterval(typeTimer.current), []);
+
+  const applyPreset = useCallback(
+    async (code: string, d: RecordDetail | null = detail) => {
+      if (!d) return;
+      try {
+        const res = await api<{ mutated: string }>("/api/gate/mutate", { method: "POST", body: JSON.stringify({ record_id: d.record.id, operator: code }) });
+        setApplied(code);
+        typeOut(res.mutated);
+      } catch (e) {
+        toast({ message: (e as Error).message, tone: "error" }, 5000);
+      }
+    },
+    [detail, toast, typeOut],
+  );
+
   useEffect(() => {
     if (!recordId) return;
     setDetail(null);
+    setSnapshot(null);
     setResult(null);
     setApplied(null);
     api<RecordDetail>(`/api/records/${encodeURIComponent(recordId)}`)
       .then((d) => {
         setDetail(d);
         setQuote(d.record.facts.fact_quote?.text ?? "");
+        if (autoAttack.current) {
+          const code = autoAttack.current;
+          autoAttack.current = null;
+          window.setTimeout(() => void applyPreset(code, d), ok ? 500 : 0);
+        }
+        return fetch(`/api/records/${encodeURIComponent(recordId)}/snapshot?normalized=true`).then((r) => (r.ok ? r.text() : ""));
       })
+      .then((t) => setSnapshot(t ?? ""))
       .catch((e: Error) => setListError(e.message));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [recordId]);
 
   useEffect(() => {
-    if (!detail || !debounced) return;
+    if (!detail || !debounced || typing) return;
     const mine = ++reqId.current;
     setChecking(true);
     setCheckError(null);
@@ -96,53 +160,33 @@ export default function GateLabPage() {
         if (mine === reqId.current) setResult(res);
       })
       .catch((e: Error) => mine === reqId.current && setCheckError(e.message))
-      .finally(() => mine === reqId.current && window.setTimeout(() => setChecking(false), 180));
-  }, [debounced, detail]);
+      .finally(() => mine === reqId.current && setChecking(false));
+  }, [debounced, detail, typing]);
 
   const original = detail?.record.facts.fact_quote?.text ?? "";
-  const pending = checking || quote !== debounced;
+  const pending = checking || typing || quote !== debounced;
   const checks: GateCheck[] = useMemo(() => {
     if (result) return result.checks;
     return (meta?.check_codes ?? []).map((code) => ({ code, passed: false, detail: "" }));
   }, [result, meta]);
-
-  const applyPreset = async (code: string) => {
-    if (!detail) return;
-    try {
-      const res = await api<{ mutated: string }>("/api/gate/mutate", { method: "POST", body: JSON.stringify({ record_id: detail.record.id, operator: code }) });
-      setQuote(res.mutated);
-      setApplied(code);
-    } catch (e) {
-      toast({ message: (e as Error).message, tone: "error" }, 5000);
-    }
-  };
-
-  const diff = quote !== original ? diffWords(original, quote) : null;
-  const verdict = pending ? "pending" : result?.passed ? "pass" : "fail";
+  const verdict = pending || !result ? "pending" : result.passed ? "pass" : "fail";
+  const failed = result?.checks.filter((c) => !c.passed && !c.skipped) ?? [];
+  const passedN = result?.checks.filter((c) => c.passed || c.skipped).length ?? 0;
+  const q = detail?.record.facts.fact_quote;
 
   return (
     <div className="page">
-      <div className="page-head">
-        <h2>Gate Lab</h2>
-        <p>Edit a fact quote or apply a hallucination preset and watch the deterministic citation gate decide. Nothing here changes the stored records.</p>
-      </div>
+      <PageHead title="Gate Lab" kicker="Inspection bench · nothing here changes the stored records">
+        Edit a fact quote or launch an attack and watch the deterministic citation gate decide, next to what a close-enough matcher would do.
+      </PageHead>
       {listError && <ErrorState message={listError} onRetry={loadLists} />}
       {!listError && (
-        <div className="lab">
-          <div className="stack">
-            <section className="panel">
-              <div className="panel-head">
-                <h3>Record</h3>
-                <span className="right">
-                  {detail && (
-                    <Link to={`/records/${encodeURIComponent(detail.record.id)}`} className="btn small">
-                      Open record
-                    </Link>
-                  )}
-                </span>
-              </div>
-              <div className="panel-body">
-                <select className="select" style={{ width: "100%" }} value={recordId} onChange={(e) => setSp({ record: e.target.value })} aria-label="Record to test" disabled={!records}>
+        <>
+          <div className="panel" style={{ marginBottom: 16 }}>
+            <div className="panel-body" style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
+              <label className="field" style={{ flex: 1, minWidth: 320 }}>
+                <span>Record on the bench</span>
+                <select className="select" value={recordId} onChange={(e) => setSp({ record: e.target.value })} aria-label="Record to test" disabled={!records}>
                   {!records && <option>Loading records…</option>}
                   {records?.map((r) => (
                     <option key={r.id} value={r.id}>
@@ -150,105 +194,236 @@ export default function GateLabPage() {
                     </option>
                   ))}
                 </select>
-              </div>
-            </section>
-
-            <section className="panel">
-              <div className="panel-head">
-                <h3>Fact quote under test</h3>
-                <span className="right">
-                  <button type="button" className="btn small" onClick={() => { setQuote(original); setApplied(null); }} disabled={!detail || quote === original}>
-                    Reset to genuine quote
-                  </button>
-                </span>
-              </div>
-              <div className="panel-body">
-                <textarea value={quote} onChange={(e) => { setQuote(e.target.value); setApplied(null); }} aria-label="Fact quote under test" disabled={!detail} spellCheck={false} />
-                {diff && (
-                  <div className="help diff" style={{ marginTop: 6 }} data-testid="quote-diff">
-                    Change against the genuine quote: {diff.head.slice(-40)} {diff.removed && <del>{diff.removed}</del>} {diff.added && <ins>{diff.added}</ins>} {diff.tail.slice(0, 40)}
-                  </div>
-                )}
-                <div className="subhead">Hallucination presets</div>
-                <div className="presets">
-                  {operators.map((op) => (
-                    <button key={op.code} type="button" className="btn small" aria-pressed={applied === op.code} onClick={() => void applyPreset(op.code)} disabled={!detail} data-operator={op.code}>
-                      {op.label}
-                    </button>
-                  ))}
-                </div>
-                <p className="help">Each preset applies one of the ten red-team mutation operators used in the automated evaluation.</p>
-              </div>
-            </section>
-          </div>
-
-          <section className="panel">
-            <div className="panel-head">
-              <h3>Gate result</h3>
-              <span className="right help">Re-runs 300 ms after you stop typing</span>
-            </div>
-            <div className="panel-body">
-              <div className={`verdict ${verdict}`} data-testid="gate-verdict" data-verdict={verdict}>
-                {verdict === "pending" ? "Checking…" : verdict === "pass" ? "Accepted: the quote is verifiable in the source" : `Rejected: ${result?.checks.filter((c) => !c.passed).map((c) => c.code).join(", ")}`}
-              </div>
-              {checkError && <div className="banner error">{checkError}</div>}
-              <Checklist checks={checks} pending={pending || !result} />
-              {result && !pending && (
-                <div className="baseline" data-testid="fuzzy-baseline">
-                  Baseline for comparison: a fuzzy matcher (partial ratio, threshold {result.fuzzy_baseline.threshold}) scores this quote {result.fuzzy_baseline.score} and would {result.fuzzy_baseline.would_accept ? <strong>accept</strong> : "reject"} it.
-                  {result.fuzzy_baseline.would_accept && !result.passed ? " This is exactly the kind of altered quote that close-enough matching lets through." : ""}
-                </div>
+              </label>
+              {detail && (
+                <Link to={`/records/${encodeURIComponent(detail.record.id)}`} className="btn" style={{ alignSelf: "flex-end" }}>
+                  Open record
+                </Link>
               )}
             </div>
-          </section>
-        </div>
+          </div>
+
+          <div className="bench">
+            <section className="panel fact-panel" aria-label="Source">
+              <div className="panel-head">
+                <h3>Source snapshot · verified</h3>
+                {q && (
+                  <span className="right mono help">
+                    genuine quote at {q.char_start}-{q.char_end}
+                  </span>
+                )}
+              </div>
+              <div className="panel-body">
+                {snapshot === null ? (
+                  <div className="source-viewer" aria-busy="true">
+                    <div className="skeleton" style={{ width: "90%", marginBottom: 8 }} />
+                    <div className="skeleton" style={{ width: "70%" }} />
+                  </div>
+                ) : (
+                  <SourceViewer text={snapshot} quote={q ?? null} spans={[]} lit={null} />
+                )}
+                <div className="subhead">Character diff against the source window</div>
+                {detail && <CharDiff source={original} quote={quote} range={q ? `${q.char_start}-${q.char_end}` : undefined} />}
+                <div className="subhead">Close enough vs exact</div>
+                <div className="meters" data-testid="meters">
+                  <div className="meter fuzzy" data-testid="fuzzy-baseline">
+                    <h4>Fuzzy similarity (partial ratio)</h4>
+                    {result && !pending ? (
+                      <>
+                        <Gauge value={result.fuzzy_baseline.score} label="Fuzzy similarity" size={150} color="var(--model)" />
+                        <span className={`verdict-word ${result.fuzzy_baseline.would_accept ? "accept" : "reject"}`}>
+                          {result.fuzzy_baseline.score.toFixed(1)}% → would {result.fuzzy_baseline.would_accept ? "ACCEPT" : "REJECT"}
+                        </span>
+                        <span className="help">threshold {result.fuzzy_baseline.threshold}, as in the red-team baseline</span>
+                      </>
+                    ) : (
+                      <div className="skeleton" style={{ width: 140, height: 80 }} />
+                    )}
+                  </div>
+                  <div className="meter">
+                    <h4>Citation gate (exact)</h4>
+                    {result && !pending ? (
+                      <>
+                        <Gauge value={passedN * (100 / result.checks.length)} display={`${passedN}/${result.checks.length}`} label="Checks passed" size={150} color={result.passed ? "var(--fact)" : "var(--reject)"} />
+                        <span className={`verdict-word ${result.passed ? "pass" : "reject"}`}>
+                          {result.passed ? "ACCEPT" : `REJECT (${failed.map((c) => c.code.split("_")[0]).join(", ")})`}
+                        </span>
+                        <span className="help">
+                          {passedN} of {result.checks.length} checks · any failure rejects
+                        </span>
+                      </>
+                    ) : (
+                      <div className="skeleton" style={{ width: 140, height: 80 }} />
+                    )}
+                  </div>
+                </div>
+                {result && !pending && result.fuzzy_baseline.would_accept && !result.passed && <p className="help" style={{ marginBottom: 0 }}>This is exactly the kind of altered quote that close-enough matching lets through.</p>}
+              </div>
+            </section>
+
+            <div className="stack">
+              <section className="panel model-panel" aria-label="Quote under test">
+                <div className="panel-head">
+                  <h3>Fact quote under test</h3>
+                  <span className="right">
+                    <button
+                      type="button"
+                      className="btn small"
+                      onClick={() => {
+                        window.clearInterval(typeTimer.current);
+                        setTyping(false);
+                        setQuote(original);
+                        setApplied(null);
+                      }}
+                      disabled={!detail || quote === original}
+                    >
+                      Reset to genuine quote
+                    </button>
+                  </span>
+                </div>
+                <div className="panel-body">
+                  <textarea
+                    value={quote}
+                    onChange={(e) => {
+                      window.clearInterval(typeTimer.current);
+                      setTyping(false);
+                      setQuote(e.target.value);
+                      setApplied(null);
+                    }}
+                    aria-label="Fact quote under test"
+                    disabled={!detail}
+                    spellCheck={false}
+                  />
+                  <div className={`verdict ${verdict}`} data-testid="gate-verdict" data-verdict={verdict} aria-live="polite">
+                    {verdict === "pending" ? "Checking…" : verdict === "pass" ? "Accepted: the quote is verifiable in the source" : `Rejected: ${failed.map((c) => c.code).join(", ")}`}
+                  </div>
+                  {checkError && <div className="banner error">{checkError}</div>}
+                  <ul className="gate-rows" data-testid="gate-checklist">
+                    {checks.map((c) => {
+                      const state = pending || !result ? "pending" : c.skipped ? "skip" : c.passed ? "pass" : "fail";
+                      return (
+                        <motion.li key={c.code} className={state} data-code={c.code} data-state={state} layout={false} animate={state === "fail" && ok ? { x: [0, -3, 3, -2, 2, 0] } : { x: 0 }} transition={{ duration: 0.3 }}>
+                          <span className="icon" aria-hidden="true">
+                            {state === "pass" ? "✓" : state === "fail" ? "✗" : state === "skip" ? "–" : "·"}
+                          </span>
+                          <span className="code">{c.code.split("_")[0]}</span>
+                          <span>{CHECK_LABEL[c.code] ?? c.code}</span>
+                          <span className="detail">
+                            {state === "pending" ? "checking…" : c.detail}
+                            {state === "fail" && <span className="why">{c.code}: {WHY[c.code] ?? "this check failed"}</span>}
+                            {state !== "pending" && c.warning && <span style={{ color: "var(--signal-700)", display: "block" }}>{c.warning}</span>}
+                          </span>
+                        </motion.li>
+                      );
+                    })}
+                  </ul>
+                  <p className="help" style={{ marginBottom: 0 }}>Re-runs 150 ms after you stop typing, against the real gate endpoint.</p>
+                </div>
+              </section>
+
+              <section className="panel" aria-label="Attack presets">
+                <div className="panel-head">
+                  <h3>Attack presets</h3>
+                  <span className="right help">the ten red-team mutation operators</span>
+                </div>
+                <div className="panel-body">
+                  <div className="presets-grid">
+                    {operators.map((op) => {
+                      const P = PRESET[op.code] ?? { icon: Ban, text: "" };
+                      return (
+                        <button key={op.code} type="button" className="preset" aria-pressed={applied === op.code} onClick={() => void applyPreset(op.code)} disabled={!detail} data-operator={op.code}>
+                          <P.icon size={16} aria-hidden="true" />
+                          <b>{op.label}</b>
+                          <span>{P.text}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </>
       )}
 
       <section className="panel" style={{ marginTop: 16 }}>
         <div className="panel-head">
-          <h3>Red-team summary (all 50 records)</h3>
-          <span className="right help">Generated by 'radar redteam'</span>
+          <h3>Red-team results · all 50 shipped quotes</h3>
+          <span className="right help mono">reports/redteam.json · generated by 'radar redteam'</span>
         </div>
         <div className="panel-body">
           {redteam === undefined && <div className="skeleton" style={{ width: "40%" }} />}
           {redteam === null && <div className="help">No red-team report yet. Run 'radar redteam' to generate reports/redteam.json.</div>}
           {redteam && (
-            <table className="kv" data-testid="redteam-table">
-              <thead>
-                <tr>
-                  <th>Mutation operator</th>
-                  <th className="num">Applicable</th>
-                  <th className="num">Rejected by gate</th>
-                  <th className="num">Rejection rate</th>
-                  <th className="num">Accepted by fuzzy baseline</th>
-                </tr>
-              </thead>
-              <tbody>
-                {redteam.operators.map((o) => (
-                  <tr key={o.code}>
-                    <td>{o.label}</td>
-                    <td className="num">{o.applicable}</td>
-                    <td className="num">{o.rejected}</td>
-                    <td className="num">{o.rejection_rate === null ? "-" : `${(o.rejection_rate * 100).toFixed(1)}%`}</td>
-                    <td className="num">{o.fuzzy_accepted}</td>
+            <div className="cols-2">
+              <div>
+                <div className="subhead" style={{ marginTop: 0 }}>
+                  Accepted by the fuzzy baseline, per attack (gate: none accepted)
+                </div>
+                <div className="op-bars" data-testid="fuzzy-bars">
+                  <AnimatePresence>
+                    {redteam.operators.map((o, i) => (
+                      <div className="op-bar" key={o.code}>
+                        <span>{o.label}</span>
+                        <span className="track" title={`${o.fuzzy_accepted} of ${o.applicable} accepted by fuzzy matching`}>
+                          <motion.i className="fz" style={{ width: `${o.applicable ? (o.fuzzy_accepted / o.applicable) * 100 : 0}%` }} initial={ok ? { scaleX: 0 } : false} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: ok ? i * 0.05 : 0 }} />
+                        </span>
+                        <span className="v">
+                          {o.fuzzy_accepted}/{o.applicable} fuzzy
+                        </span>
+                      </div>
+                    ))}
+                  </AnimatePresence>
+                </div>
+                <p className="help">Dashed bars: share a close-enough matcher (partial ratio ≥ {redteam.fuzzy_threshold}) would accept. The gate rejected every one.</p>
+              </div>
+              <table className="kv" data-testid="redteam-table">
+                <thead>
+                  <tr>
+                    <th>Attack</th>
+                    <th className="num">Applicable</th>
+                    <th className="num">Rejected by gate</th>
+                    <th className="num">Rate</th>
+                    <th className="num">Fuzzy accepts</th>
                   </tr>
-                ))}
-                <tr>
-                  <td><strong>All mutations</strong></td>
-                  <td className="num"><strong>{redteam.totals.mutations}</strong></td>
-                  <td className="num"><strong>{redteam.totals.rejected}</strong></td>
-                  <td className="num"><strong>{(redteam.totals.rejection_rate * 100).toFixed(1)}%</strong></td>
-                  <td className="num"><strong>{redteam.totals.fuzzy_accepted}</strong></td>
-                </tr>
-                <tr>
-                  <td>Genuine quotes (false rejections)</td>
-                  <td className="num">{redteam.totals.genuine}</td>
-                  <td className="num">{redteam.totals.false_rejections}</td>
-                  <td className="num">{(redteam.totals.false_rejection_rate * 100).toFixed(1)}%</td>
-                  <td className="num">-</td>
-                </tr>
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {redteam.operators.map((o) => (
+                    <tr key={o.code}>
+                      <td>{o.label}</td>
+                      <td className="num">{o.applicable}</td>
+                      <td className="num">{o.rejected}</td>
+                      <td className="num">{o.rejection_rate === null ? "-" : `${(o.rejection_rate * 100).toFixed(1)}%`}</td>
+                      <td className="num">{o.fuzzy_accepted}</td>
+                    </tr>
+                  ))}
+                  <tr>
+                    <td>
+                      <strong>All attacks</strong>
+                    </td>
+                    <td className="num">
+                      <strong>{redteam.totals.mutations}</strong>
+                    </td>
+                    <td className="num">
+                      <strong>{redteam.totals.rejected}</strong>
+                    </td>
+                    <td className="num">
+                      <strong>{(redteam.totals.rejection_rate * 100).toFixed(1)}%</strong>
+                    </td>
+                    <td className="num">
+                      <strong>{redteam.totals.fuzzy_accepted}</strong>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Genuine quotes (false rejections)</td>
+                    <td className="num">{redteam.totals.genuine}</td>
+                    <td className="num">{redteam.totals.false_rejections}</td>
+                    <td className="num">{(redteam.totals.false_rejection_rate * 100).toFixed(1)}%</td>
+                    <td className="num">-</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           )}
         </div>
       </section>

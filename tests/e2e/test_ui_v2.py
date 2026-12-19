@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from pathlib import Path
 
 import pytest
 from playwright.sync_api import Page, expect
@@ -140,3 +141,134 @@ def test_keyboard_j_k_and_status_cycle(app_page: Page, base):
     expect(page.locator(".toast").filter(has_text=f"{rid} marked reviewed")).to_be_visible()
     page.keyboard.press("k")
     expect(page.locator(ROWS).first).to_be_focused()
+
+
+TOP = "DE-TED-872708-2026"
+
+
+def test_gate_lab_one_character_attack_fails_g3_with_one_changed_character(app_page: Page, base):
+    page = app_page
+    page.goto(f"{base}/gate-lab?record={TOP}")
+    verdict = page.get_by_test_id("gate-verdict")
+    expect(verdict).to_have_attribute("data-verdict", "pass")
+    page.locator("[data-operator=char_substitution]").click()
+    expect(page.get_by_label("Fact quote under test")).to_have_value(re.compile("WU-Eeton"))
+    expect(verdict).to_have_attribute("data-verdict", "fail")
+    rows = page.get_by_test_id("gate-checklist")
+    expect(rows.locator("li[data-code=G3_QUOTE_PRESENT]")).to_have_attribute("data-state", "fail")
+    assert rows.locator("li[data-state=fail]").count() == 1
+    diff = page.get_by_test_id("chardiff")
+    expect(diff).to_have_attribute("data-changed", "1")
+    expect(diff.locator("[data-diff=changed]")).to_have_text("E")
+    expect(page.get_by_test_id("fuzzy-baseline")).to_contain_text("would ACCEPT")
+
+
+def test_gate_lab_genuine_quote_passes_all_ten_checks(app_page: Page, base):
+    page = app_page
+    page.goto(f"{base}/gate-lab?record={TOP}&attack=char_substitution")
+    verdict = page.get_by_test_id("gate-verdict")
+    expect(verdict).to_have_attribute("data-verdict", "fail")
+    page.get_by_role("button", name="Reset to genuine quote").click()
+    expect(verdict).to_have_attribute("data-verdict", "pass")
+    expect(page.get_by_test_id("gate-checklist").locator("li[data-state=pass]")).to_have_count(10)
+    expect(page.get_by_test_id("chardiff")).to_have_attribute("data-changed", "0")
+
+
+def test_command_palette_finds_record_by_buyer(app_page: Page, base):
+    page = app_page
+    page.goto(base)
+    page.locator("[data-testid=scope] .blip").first.wait_for()
+    page.keyboard.press("Control+k")
+    dialog = page.get_by_role("dialog", name="Command palette")
+    expect(dialog).to_be_visible()
+    dialog.get_by_label("Search records and pages").fill("Staatliches Bauamt Bayreuth")
+    first = dialog.get_by_role("option").filter(has_text="Bayreuth").first
+    expect(first).to_be_visible()
+    page.keyboard.press("Enter")
+    expect(page).to_have_url(re.compile(f"/records/{TOP}$"))
+    expect(page.get_by_role("dialog", name="Record details")).to_contain_text("Staatliches Bauamt Bayreuth")
+    page.keyboard.press("Control+k")
+    page.keyboard.press("Escape")
+    expect(page.get_by_role("dialog", name="Command palette")).to_have_count(0)
+
+
+def test_method_whatif_slider_reorders_and_reset_restores(app_page: Page, base):
+    page = app_page
+    page.goto(f"{base}/method")
+    lst = page.get_by_test_id("whatif-DE")
+    expect(lst.locator("li")).to_have_count(25)
+    order = lambda: lst.locator("li").evaluate_all("els => els.map(e => e.dataset.id)")  # noqa: E731
+    original = order()
+    page.get_by_label("timing").fill("0.6")
+    page.get_by_label("size fit").fill("0.05")
+    expect(page.get_by_test_id("whatif-changed")).not_to_have_text(
+        "0 of 50 records change rank within their market"
+    )
+    assert order() != original
+    page.get_by_role("button", name="Reset to v1.1.0").click()
+    expect(page.get_by_test_id("whatif-changed")).to_have_text(
+        "0 of 50 records change rank within their market"
+    )
+    assert order() == original
+    expect(page.get_by_test_id("noisy-or-r")).to_have_text("95.2")
+
+
+def test_audit_verification_grid_fills_to_fifty(app_page: Page, base):
+    page = app_page
+    page.goto(f"{base}/audit?band=privacy")
+    expect(page.get_by_test_id("band-detail")).to_contain_text("1,273")
+    page.get_by_role("button", name="Run verification now").click()
+    expect(page.get_by_test_id("verify-summary")).to_contain_text("50 of 50 records passed")
+    expect(page.get_by_test_id("verify-grid").locator("span.pass")).to_have_count(50)
+
+
+def test_tour_runs_through_seven_stops_and_escape_closes(app_page: Page, base):
+    page = app_page
+    page.goto(base)
+    page.get_by_role("button", name="Start the guided tour").click()
+    tour = page.get_by_test_id("tour")
+    for stop in range(1, 8):
+        card = tour.locator(".tour-card")
+        expect(card).to_have_attribute("data-stop", str(stop))
+        expect(tour.locator(".tour-hole")).to_have_css("width", re.compile(r"^[1-9]\d*(\.\d+)?px$"))
+        if stop < 7:
+            page.keyboard.press("ArrowRight")
+    expect(page).to_have_url(re.compile("/method$"))
+    page.keyboard.press("ArrowLeft")
+    expect(tour.locator(".tour-card")).to_have_attribute("data-stop", "6")
+    page.keyboard.press("Escape")
+    expect(page.get_by_test_id("tour")).to_have_count(0)
+
+
+AXE = Path(__file__).resolve().parents[2] / "web" / "node_modules" / "axe-core" / "axe.min.js"
+
+
+@pytest.mark.skipif(not AXE.exists(), reason="axe-core not installed (run npm ci in web/)")
+def test_axe_finds_no_serious_or_critical_violations(app_page: Page, base):
+    page = app_page
+    routes = [
+        "/",
+        "/radar",
+        f"/records/{TOP}",
+        "/radar?view=scope",
+        "/radar?view=compare",
+        f"/gate-lab?record={TOP}",
+        "/method",
+        "/audit",
+        "/no/such/page",
+    ]
+    problems = []
+    for route in routes:
+        page.goto(base + route)
+        page.wait_for_load_state("networkidle")
+        page.wait_for_timeout(900)
+        page.add_script_tag(path=str(AXE))
+        result = page.evaluate(
+            "async () => (await axe.run(document, {resultTypes: ['violations']})).violations"
+        )
+        for v in result:
+            if v["impact"] in ("serious", "critical"):
+                problems.append(
+                    f"{route}: {v['id']} ({v['impact']}) x{len(v['nodes'])}: {v['nodes'][0]['target']}"
+                )
+    assert not problems, "\n".join(problems)

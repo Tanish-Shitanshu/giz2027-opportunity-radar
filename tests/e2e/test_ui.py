@@ -297,7 +297,7 @@ def test_method_page_formula_config_and_whatif(app_page, base):
     expect(page.get_by_test_id("whatif-changed")).not_to_have_text(
         "0 of 50 records change rank within their market"
     )
-    page.get_by_role("button", name="Reset to config").click()
+    page.get_by_role("button", name="Reset to v1.1.0").click()
     expect(page.get_by_test_id("whatif-changed")).to_have_text(
         "0 of 50 records change rank within their market"
     )

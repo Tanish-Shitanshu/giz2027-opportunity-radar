@@ -95,7 +95,7 @@ export function StackBar({ counts, total }: { counts: Record<string, number>; to
 }
 
 /** Semicircular gauge for a 0-100 score. */
-export function Gauge({ value, label, size = 160, play = true, color = "var(--model)" }: { value: number; label: string; size?: number; play?: boolean; color?: string }) {
+export function Gauge({ value, label, size = 160, play = true, color = "var(--model)", display }: { value: number; label: string; size?: number; play?: boolean; color?: string; display?: string }) {
   const ok = useMotionOK();
   const r = size / 2 - 10;
   const cx = size / 2;
@@ -103,7 +103,7 @@ export function Gauge({ value, label, size = 160, play = true, color = "var(--mo
   const arc = `M${cx - r},${cy} A${r},${r} 0 0 1 ${cx + r},${cy}`;
   const len = Math.PI * r;
   return (
-    <svg className="gauge" width={size} height={size / 2 + 24} viewBox={`0 0 ${size} ${size / 2 + 24}`} role="img" aria-label={`${label} ${value.toFixed(1)} of 100`}>
+    <svg className="gauge" width={size} height={size / 2 + 24} viewBox={`0 0 ${size} ${size / 2 + 24}`} role="img" aria-label={`${label} ${display ?? `${value.toFixed(1)} of 100`}`}>
       <path d={arc} className="gauge-track" />
       <motion.path
         d={arc}
@@ -123,7 +123,7 @@ export function Gauge({ value, label, size = 160, play = true, color = "var(--mo
         );
       })}
       <text x={cx} y={cy - 6} textAnchor="middle" className="gauge-value">
-        {value.toFixed(1)}
+        {display ?? value.toFixed(1)}
       </text>
     </svg>
   );

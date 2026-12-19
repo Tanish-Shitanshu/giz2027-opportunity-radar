@@ -31,7 +31,8 @@ h3 { font-size: 13px; }
 .skip-link { position: absolute; left: 8px; top: -40px; z-index: 100; background: var(--signal-500); color: var(--ink-900); padding: 6px 10px; border-radius: var(--radius); font-weight: 600; }
 .skip-link:focus { top: 8px; }
 abbr[title] { text-decoration: underline dotted var(--text-3); text-underline-offset: 2px; cursor: help; }
-kbd { font-family: var(--mono); font-size: 10.5px; border: 1px solid currentColor; border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; opacity: 0.8; }
+kbd { font-family: var(--mono); font-size: 10.5px; border: 1px solid currentColor; border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; color: var(--text-2); }
+.topbar kbd, .tour-card kbd { color: var(--on-dark-2); }
 
 /* ---------- Shell ---------- */
 .app { min-height: 100vh; display: flex; flex-direction: column; }
@@ -131,7 +132,7 @@ main { flex: 1; }
 .toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; font-size: 13px; color: var(--text-2); }
 .toggle input { width: 16px; height: 16px; accent-color: var(--ink-900); }
 .tag { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; padding: 1px 6px; border-radius: 3px; border: 1px solid var(--line); color: var(--text-2); background: var(--paper); white-space: nowrap; }
-.tag.model { color: var(--model); border: 1px dashed var(--model); background: var(--model-tint); }
+.tag.model { color: var(--model-ink); border: 1px dashed var(--model); background: var(--model-tint); }
 .tag.fact { color: var(--fact); border-color: var(--fact); background: var(--fact-tint); }
 .tag.rule { color: var(--rule); border-color: #9cc3cc; background: var(--rule-tint); }
 .tag.reject { color: var(--reject); border-color: #efc2bd; background: var(--reject-tint); }
@@ -609,7 +610,7 @@ pre.yaml { margin: 0; padding: 12px; background: var(--concrete-50); border: 1px
 .slider-row { display: grid; grid-template-columns: 120px 1fr 52px; gap: 10px; align-items: center; font-size: 13px; padding: 2px 0; }
 .slider-row input[type="range"] { accent-color: var(--ink-900); width: 100%; }
 .slider-row .num { text-align: right; font-family: var(--mono); font-size: 12px; }
-.whatif-note { color: var(--model); font-size: 11px; font-weight: 600; border: 1px dashed var(--model); padding: 1px 6px; border-radius: 3px; background: var(--model-tint); font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.05em; }
+.whatif-note { color: var(--model-ink); font-size: 11px; font-weight: 600; border: 1px dashed var(--model); padding: 1px 6px; border-radius: 3px; background: var(--model-tint); font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.05em; }
 .collapsible > button.coll-head { width: 100%; display: flex; align-items: center; gap: 8px; padding: 9px 12px; background: none; border: 0; border-top: 1px solid var(--line-soft); cursor: pointer; text-align: left; font-size: 13px; color: var(--text-2); }
 .collapsible > button.coll-head:hover { background: var(--concrete-50); color: var(--text); }
 .collapsible > button.coll-head svg { transition: transform var(--t-fast); flex: none; }

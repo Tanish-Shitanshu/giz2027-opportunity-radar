@@ -262,6 +262,14 @@ def overview_payload(repo: Repository) -> dict[str, Any]:
             "live": sum(1 for u in live_checks if u.get("content_confirmed") and 200 <= (u.get("status") or 0) < 300),
             "total": len(records),
             "last_live_check": max((u.get("checked_at") or "" for u in live_checks), default=None) or None,
+            "by_market": {
+                m: {
+                    "live": sum(1 for r in records if r["market"] == m and (r["source"].get("url_check") or {}).get("content_confirmed")),
+                    "total": sum(1 for r in records if r["market"] == m),
+                    "last_live_check": max(((r["source"].get("url_check") or {}).get("checked_at") or "" for r in records if r["market"] == m), default="") or None,
+                }
+                for m in ("DE", "IN")
+            },
         },
         "redteam": rt and {k: rt["totals"][k] for k in ("mutations", "rejected", "fuzzy_accepted", "fuzzy_acceptance_rate", "genuine", "false_rejections")},
         "sensitivity": sens and {"runs": sens["runs"], "kendall_tau": sens["kendall_tau"]},

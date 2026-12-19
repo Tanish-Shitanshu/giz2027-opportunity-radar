@@ -32,6 +32,7 @@
   --fact-tint: #e5f1ea;
   --model: #9a6a12;
   --model-tint: #f7eedb;
+  --model-ink: #7a530c; /* model colour for small text on the model tint, AA */
   --rule: #0f5c6e;
   --rule-tint: #e1eef1;
   --reject: #b42318;
