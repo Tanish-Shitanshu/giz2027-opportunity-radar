@@ -1,0 +1,32 @@
+# Local AI-assistant settings: kept on this machine only, never committed or submitted
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+_handoff/
+
+# Secrets and local data
+.env
+data/raw/
+data/cache/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+
+# Node / frontend
+node_modules/
+web/node_modules/
+
+# Build outputs and model caches
+dist/
+.cache/
+models/
+*.safetensors
+*.bin
+.DS_Store

@@ -1,0 +1,21 @@
+version: 1
+user_agent: "opportunity-radar/1.0 (GIZ AI Innovation Challenge pilot; public procurement research)"
+rate_limit_per_second: 2
+max_retries: 5
+sources:
+  TED:
+    market: DE
+    api: https://api.ted.europa.eu/v3/notices/search
+    allowed_hosts: [ted.europa.eu, api.ted.europa.eu]
+    notice_url: "https://ted.europa.eu/en/notice/-/detail/{notice_id}"
+    licence: "European Commission reuse notice (Commission Decision 2011/833/EU)"
+    licence_url: "http://data.europa.eu/eli/dec/2011/833/oj"
+    attribution: "Source: Tenders Electronic Daily (TED), Publications Office of the European Union"
+  WB:
+    market: IN
+    api: https://search.worldbank.org/api/v2/procnotices
+    allowed_hosts: [projects.worldbank.org, search.worldbank.org]
+    notice_url: "https://projects.worldbank.org/en/projects-operations/procurement-detail/{notice_id}"
+    licence: "CC BY 4.0 (World Bank Terms of Use for Datasets, default licence)"
+    licence_url: "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    attribution: "The World Bank: Procurement Notices: World Bank procurement notices API"
