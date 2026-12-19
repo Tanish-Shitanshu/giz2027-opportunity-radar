@@ -110,7 +110,10 @@ export default function Tour({ onClose }: { onClose: () => void }) {
     <div className="tour-layer" data-testid="tour">
       {hole ? <div className="tour-hole" style={hole} /> : <div className="tour-hole" style={{ left: vw / 2, top: vh / 2, width: 0, height: 0 }} />}
       <div className="tour-card" role="dialog" aria-modal="false" aria-labelledby="tour-title" style={card} data-stop={i + 1}>
-        <div className="kicker on-dark">
+        <div className="tour-progress" aria-hidden="true">
+          <i style={{ transform: `scaleX(${(i + 1) / stops.length})` }} />
+        </div>
+        <div className="label-xs">
           Tour · {i + 1} / {stops.length}
         </div>
         <h2 id="tour-title">{stop.title}</h2>

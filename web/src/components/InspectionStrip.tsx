@@ -22,7 +22,7 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
       n++;
       setShown(n);
       if (n >= checks.length) window.clearInterval(t);
-    }, 60);
+    }, 90);
     return () => window.clearInterval(t);
   }, [replay, checks, ok]);
 
@@ -38,6 +38,8 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
 
   return (
     <section className="inspection" aria-label="Citation gate inspection" data-testid="inspection" data-tour="inspection">
+      <div className="insp-track">
+      {ok && !done && <span className="laser" style={{ left: `${(shown / checks.length) * 100}%` }} aria-hidden="true" />}
       <ol style={{ gridTemplateColumns: `repeat(${checks.length}, minmax(0, 1fr))` }}>
         {checks.map((c, i) => {
           const revealed = i < shown;
@@ -60,6 +62,7 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
           );
         })}
       </ol>
+      </div>
       <motion.div
         className={`insp-stamp ${passed ? "" : "fail"}`}
         initial={false}

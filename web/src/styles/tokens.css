@@ -1,0 +1,141 @@
+/* Design tokens. Two themes on <html data-theme>: "console" (default, dark) and "drawing" (paper).
+   Components use only these variables. */
+:root,
+:root[data-theme="console"],
+[data-theme="console"] {
+  color-scheme: dark;
+  --bg: #0a0e11;
+  --s1: #0f1418;
+  --s2: #141b20;
+  --s3: #1a2329;
+  --s4: #212c33;
+  --hair: rgba(255, 255, 255, 0.07);
+  --hair-strong: rgba(255, 255, 255, 0.14);
+  --t1: #e9edeb;
+  --t2: #a9b3b0;
+  --t3: #858f8c; /* lightened from #6E7A77 so 12 px labels pass AA on every surface */
+  --signal: #f5c518;
+  --signal-text: #f5c518;
+  --signal-ink: #0a0e11; /* text on a signal fill */
+  --signal-wash: rgba(245, 197, 24, 0.1);
+  --fact: #3fb27f;
+  --fact-wash: rgba(63, 178, 127, 0.12);
+  --model: #e0a040;
+  --model-wash: rgba(224, 160, 64, 0.1);
+  --rule: #4fb3c8;
+  --rule-wash: rgba(79, 179, 200, 0.1);
+  --reject: #f0605a;
+  --reject-wash: rgba(240, 96, 90, 0.12);
+  --de: #6fa3d6;
+  --in: #e08a4f;
+  --band-high: var(--fact);
+  --band-medium: #d6a53a;
+  --band-low: var(--reject);
+  --grid: rgba(255, 255, 255, 0.035);
+  --grid-major: rgba(255, 255, 255, 0.05);
+  --scope-bg: #0d1317;
+  --overlay: rgba(4, 6, 8, 0.66);
+  --hatch: repeating-linear-gradient(135deg, rgba(224, 160, 64, 0.16) 0 1px, transparent 1px 6px);
+  --shadow-pop: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="drawing"],
+[data-theme="drawing"] {
+  color-scheme: light;
+  --bg: #f2f1ec;
+  --s1: #ffffff;
+  --s2: #f7f6f2;
+  --s3: #efeee8;
+  --s4: #e6e4dc;
+  --hair: #d9d7cf;
+  --hair-strong: #bdbab0;
+  --t1: #14191c;
+  --t2: #4b5559;
+  --t3: #5f696d;
+  --signal: #f5c518;
+  --signal-text: #8a6400;
+  --signal-ink: #14191c;
+  --signal-wash: rgba(245, 197, 24, 0.18);
+  --fact: #1e7548;
+  --fact-wash: rgba(30, 117, 72, 0.08);
+  --model: #8f5e10;
+  --model-wash: rgba(143, 94, 16, 0.08);
+  --rule: #0e5e70;
+  --rule-wash: rgba(14, 94, 112, 0.08);
+  --reject: #b42318;
+  --reject-wash: rgba(180, 35, 24, 0.08);
+  --de: #2b5c8a;
+  --in: #a3531a;
+  --band-medium: #8a6400;
+  --grid: rgba(20, 25, 28, 0.05);
+  --grid-major: rgba(20, 25, 28, 0.07);
+  --scope-bg: #14191c;
+  --overlay: rgba(20, 25, 28, 0.45);
+  --hatch: repeating-linear-gradient(135deg, rgba(143, 94, 16, 0.14) 0 1px, transparent 1px 6px);
+  --shadow-pop: 0 12px 32px rgba(20, 25, 28, 0.18);
+}
+
+:root {
+  /* Type */
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --cond: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-28: 28px;
+  --fs-40: 40px;
+  --fs-64: 64px;
+
+  /* Geometry */
+  --radius: 4px;
+  --radius-s: 2px;
+  --gutter: 24px;
+  --maxw: 1440px;
+  --header-h: 56px;
+  --row: 44px;
+
+  /* Motion */
+  --t-micro: 150ms;
+  --t-ui: 240ms;
+  --t-enter: 420ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* The scope is always a dark instrument, in both themes */
+  --scope-line: rgba(233, 237, 235, 0.13);
+  --scope-line-strong: rgba(233, 237, 235, 0.3);
+  --scope-text: #a9b3b0;
+  --scope-de: #6fa3d6;
+  --scope-in: #e08a4f;
+  --scope-model: #e0a040;
+
+  /* Legacy names from v2, mapped onto the v3 tokens */
+  --paper: var(--s1);
+  --concrete-50: var(--bg);
+  --concrete-100: var(--s3);
+  --concrete-300: var(--hair-strong);
+  --line: var(--hair);
+  --line-soft: var(--hair);
+  --text: var(--t1);
+  --text-2: var(--t2);
+  --text-3: var(--t3);
+  --signal-500: var(--signal);
+  --signal-700: var(--signal-text);
+  --signal-tint: var(--signal-wash);
+  --fact-tint: var(--fact-wash);
+  --model-tint: var(--model-wash);
+  --model-ink: var(--model);
+  --rule-tint: var(--rule-wash);
+  --reject-tint: var(--reject-wash);
+  --ink-900: var(--s1);
+  --ink-700: var(--s4);
+  --ink-600: var(--t2);
+  --de-blip: var(--scope-de);
+  --in-blip: var(--scope-in);
+  --model-on-dark: var(--scope-model);
+  --on-dark: #e9edeb;
+  --on-dark-2: #a9b3b0;
+  --on-dark-line: rgba(233, 237, 235, 0.14);
+}

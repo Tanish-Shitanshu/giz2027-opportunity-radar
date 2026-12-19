@@ -270,3 +270,47 @@ def test_gate_passed_is_one_figure_everywhere(client, repo):
         assert not repo.candidates[x["id"]]["gate"]["passed"] and repo.candidates[x["id"]]["assessment"]
     report = (ROOT / "docs" / "templates" / "technical_report.html").read_text(encoding="utf-8")
     assert "candidates scored" not in report and "${gate_passed}" in report
+
+
+def test_sensitivity_distribution_reproduces_the_published_summary(client):
+    from opportunity_radar.scoring.config import load_scoring
+    from opportunity_radar.settings import REPORTS_DIR
+    from opportunity_radar.validation.sensitivity_distribution import run_distribution
+
+    report = json.loads((REPORTS_DIR / "sensitivity.json").read_text(encoding="utf-8"))
+    d = client.get("/api/sensitivity/distribution").json()
+    assert d["summary"] == report["kendall_tau"]  # mean 0.938, p5 0.891, p95 0.9681
+    assert d["runs"] == report["runs"] == 1000 and d["seed"] == report["seed"] == 42
+    for m in ("DE", "IN"):
+        assert len(d["kendall_tau"][m]) == 1000
+        assert round(sum(d["kendall_tau"][m]) / 1000, 4) == report["per_market"][m]["kendall_tau_mean"]
+    fresh = run_distribution(load_scoring())
+    assert fresh["summary"] == d["summary"]
+    assert [round(t, 6) for t in fresh["kendall_tau"]["DE"][:50]] == d["kendall_tau"]["DE"][:50]
+
+
+def test_per_record_redteam_sums_to_the_published_report(client, repo):
+    from opportunity_radar.settings import REPORTS_DIR
+    from opportunity_radar.validation.redteam_record import record_attacks
+
+    report = json.loads((REPORTS_DIR / "redteam.json").read_text(encoding="utf-8"))
+    quotes = [r["facts"]["fact_quote"]["text"] for r in repo.records.values()]
+    totals = {op["code"]: {"applicable": 0, "rejected": 0, "fuzzy_accepted": 0} for op in report["operators"]}
+    for r in repo.records.values():
+        q = r["facts"]["fact_quote"]["text"]
+        for a in record_attacks(r, repo.snapshot(r), repo.scoring, [x for x in quotes if x != q]):
+            if a["status"] != "attacked":
+                continue
+            t = totals[a["code"]]
+            t["applicable"] += 1
+            t["rejected"] += int(not a["gate_passed"])
+            t["fuzzy_accepted"] += int(a["fuzzy_accepts"])
+    for op in report["operators"]:
+        assert totals[op["code"]] == {k: op[k] for k in ("applicable", "rejected", "fuzzy_accepted")}, op[
+            "code"
+        ]
+    top = repo.deliverable_order[0]
+    d = client.get(f"/api/redteam/record/{top}").json()
+    assert d["gate_caught"] == d["attacked"]
+    assert d["fuzzy_accepted"] == sum(1 for a in d["attacks"] if a.get("fuzzy_accepts"))
+    assert client.get("/api/redteam/record/IN-WB-NOPE").status_code == 404

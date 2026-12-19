@@ -3,8 +3,8 @@ import { motion } from "motion/react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { api, download } from "../api";
-import Funnel from "../components/Funnel";
-import { PageHead } from "../components/Shell";
+import PipelineDiagram from "../components/PipelineDiagram";
+import { Button, SheetHead } from "../components/kit";
 import { ConfirmDialog, EmptyState, ErrorState } from "../components/ui";
 import { CHECK_LABEL, dateShort, dateTime } from "../format";
 import { useMotionOK } from "../hooks/motion";
@@ -144,9 +144,7 @@ export default function AuditPage() {
 
   return (
     <div className="page">
-      <PageHead title="Data & audit" kicker={`sources · pipeline · gate decisions · review log`}>
-        Everything here is counted from the shipped files and the local review database.
-      </PageHead>
+      <SheetHead no="06 / OPERATIONS" title="Data & audit" purpose="Source health, the pipeline with exact counts, a record-by-record verification run, gate decisions on real notices, and the review log. Everything is counted from the shipped files and the local review database." />
       {error && <ErrorState message={error} onRetry={load} />}
 
       <section className="health" aria-label="Source health" data-testid="source-health">
@@ -205,9 +203,9 @@ export default function AuditPage() {
         </div>
         <div className="panel-body">
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
-            <button type="button" className="btn primary" onClick={() => void runVerify()} disabled={verifying || ids.length === 0}>
+            <Button variant="primary" onClick={() => void runVerify()} disabled={ids.length === 0} loading={verifying}>
               <ShieldCheck size={14} aria-hidden="true" /> {verifying ? `Verifying ${done} of ${ids.length}…` : "Run verification now"}
-            </button>
+            </Button>
             <button type="button" className="btn" onClick={() => void downloadLog()} disabled={downloading}>
               <Download size={14} aria-hidden="true" /> {downloading ? "Preparing…" : "Download audit log (CSV)"}
             </button>
@@ -245,12 +243,13 @@ export default function AuditPage() {
         </div>
       </section>
 
-      <section className="block" id="pipeline" aria-labelledby="pipe-title" style={{ marginTop: 24 }}>
-        <div className="block-head">
+      <section className="section" id="pipeline" aria-labelledby="pipe-title" style={{ marginTop: 32 }}>
+        <div className="section-head">
+          <span className="sec-no">06.1</span>
           <h2 id="pipe-title">Pipeline</h2>
-          <span className="block-note">click a band to expand it · bar height on a log scale</span>
+          <span className="sec-note">select a stage or sink for details</span>
         </div>
-        {overview ? <Funnel bands={overview.funnel} selected={band} onSelect={(key) => navigate(`/audit?band=${key === band ? "" : key}#pipeline`, { replace: true })} /> : <div className="skeleton-block" style={{ height: 230 }} />}
+        {overview ? <PipelineDiagram bands={overview.funnel} selected={band} onSelect={(key) => navigate(`/audit?band=${key === band ? "" : key}#pipeline`, { replace: true })} /> : <div className="skeleton-block" style={{ height: 230 }} />}
         {selBand && (
           <motion.div className="band-detail" data-testid="band-detail" initial={ok ? { opacity: 0, y: -4 } : false} animate={{ opacity: 1, y: 0 }} key={selBand.key}>
             <b className="mono">
@@ -393,6 +392,9 @@ export default function AuditPage() {
                   {log.map((h, i) => (
                     <motion.li key={`${h.at}-${i}`} className={`to-${h.to_status}`} initial={ok ? { opacity: 0, x: -6 } : false} animate={{ opacity: 1, x: 0 }} transition={{ delay: ok ? Math.min(0.4, i * 0.03) : 0 }}>
                       <div className="when">
+                        <span className="avatar" aria-hidden="true">
+                          {(h.reviewer ?? "?").split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase()}
+                        </span>
                         {dateTime(h.at)} · {h.reviewer ?? "-"}
                       </div>
                       <div className="change">

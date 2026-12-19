@@ -1,9 +1,10 @@
 import { MotionConfig, motion } from "motion/react";
-import { Suspense, lazy, useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import CommandPalette from "./components/CommandPalette";
 import { Footer, Header } from "./components/Shell";
 import Tour from "./components/Tour";
+import { TipProvider } from "./components/kit";
 import { ReviewerDialog, Toasts } from "./components/ui";
 import { useMotionOK } from "./hooks/motion";
 import AuditPage from "./pages/AuditPage";
@@ -14,6 +15,34 @@ import { useApp } from "./state";
 
 const GateLabPage = lazy(() => import("./pages/GateLabPage"));
 const MethodPage = lazy(() => import("./pages/MethodPage"));
+// Dev-only component gallery; the constant is false in production, so Vite drops the chunk entirely.
+const StyleguidePage = import.meta.env.DEV ? lazy(() => import("./pages/StyleguidePage")) : null;
+
+/** The "scanline wipe": a 1 px signal line sweeps the content area on every section change. Never blocks input. */
+function RouteWipe({ k }: { k: string }) {
+  const ok = useMotionOK();
+  const [run, setRun] = useState(0);
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    if (ok) setRun((r) => r + 1);
+  }, [k, ok]);
+  if (!run) return null;
+  return (
+    <motion.div
+      key={run}
+      className="route-wipe"
+      aria-hidden="true"
+      initial={{ top: 56, opacity: 1 }}
+      animate={{ top: "100vh", opacity: 0.2 }}
+      transition={{ duration: 0.28, ease: [0.2, 0.8, 0.2, 1] }}
+      onAnimationComplete={() => setRun(0)}
+    />
+  );
+}
 
 const FILTER_KEYS = ["market", "segment", "stage", "status", "demand", "conf", "min_r", "min_o", "q", "sort", "dir", "scope", "page", "view"];
 
@@ -44,6 +73,11 @@ export default function App() {
   const ok = useMotionOK();
   const location = useLocation();
   const [palette, setPalette] = useState(false);
+  const paletteRef = useRef(false);
+  useEffect(() => {
+    paletteRef.current = palette;
+    document.documentElement.dataset.palette = palette ? "open" : "";
+  }, [palette]);
   const [tour, setTour] = useState(false);
 
   useEffect(() => {
@@ -54,16 +88,23 @@ export default function App() {
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        setPalette((p) => !p);
+        paletteRef.current = !paletteRef.current;
+        document.documentElement.dataset.palette = paletteRef.current ? "open" : "";
+        setPalette(paletteRef.current);
+      } else if (e.key === "Escape" && paletteRef.current) {
+        // closes the palette even before its own dialog listeners are attached
+        paletteRef.current = false;
+        setPalette(false);
       }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
   }, []);
 
   const key = section(location.pathname);
   return (
     <MotionConfig reducedMotion={ok ? "never" : "always"} transition={ok ? undefined : { duration: 0 }}>
+      <TipProvider>
       <div className="app">
         <a className="skip-link" href="#main">
           Skip to content
@@ -89,6 +130,7 @@ export default function App() {
                 <Route path="/gate-lab" element={<GateLabPage />} />
                 <Route path="/method" element={<MethodPage />} />
                 <Route path="/audit" element={<AuditPage />} />
+                {StyleguidePage && <Route path="/styleguide" element={<StyleguidePage />} />}
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </Suspense>
@@ -98,9 +140,9 @@ export default function App() {
             <motion.main
               id="main"
               key={key}
-              initial={ok ? { opacity: 0, ...(key === "radar" ? {} : { y: 6 }) } : false}
+              initial={ok ? { opacity: 0, ...(key === "radar" ? {} : { y: 8 }) } : false}
               animate={key === "radar" ? { opacity: 1 } : { opacity: 1, y: 0 }}
-              transition={{ duration: 0.18, ease: "easeOut" }}
+              transition={{ duration: 0.28, ease: [0.2, 0.8, 0.2, 1] }}
             >
               {routes}
             </motion.main>
@@ -109,9 +151,11 @@ export default function App() {
         <Footer />
         <ReviewerDialog />
         <Toasts />
-        {palette && <CommandPalette onClose={() => setPalette(false)} />}
+        {palette && <CommandPalette onClose={() => setPalette(false)} onTour={() => setTour(true)} />}
         {tour && <Tour onClose={() => setTour(false)} />}
+        <RouteWipe k={key} />
       </div>
+      </TipProvider>
     </MotionConfig>
   );
 }

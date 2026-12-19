@@ -18,6 +18,21 @@ def count(page: Page) -> int:
     return int(page.get_by_test_id("result-count").locator("strong").inner_text())
 
 
+def pick(page: Page, label: str, option: str | None = None, index: int | None = None) -> None:
+    """Choose an option in a Radix select (the v3 replacement for native <select>)."""
+    page.get_by_role("combobox", name=label, exact=True).click()
+    listbox = page.get_by_role("listbox")
+    if index is not None:
+        listbox.get_by_role("option").nth(index).click()
+    else:
+        listbox.get_by_role("option", name=re.compile("^" + re.escape(option) + r"\s*\d*$")).first.click()
+    expect(page.get_by_role("listbox")).to_have_count(0)
+
+
+def value_of(page: Page, label: str):
+    return page.get_by_role("combobox", name=label, exact=True)
+
+
 def open_radar(page: Page, base: str, query: str = "") -> None:
     page.goto(f"{base}/radar{query}")
     page.wait_for_selector(ROWS)
@@ -70,7 +85,7 @@ def test_market_segment_search_live_in_url_and_history(app_page, base):
     page.get_by_role("group", name="Market").get_by_role("button", name="DE").click()
     expect(page).to_have_url(re.compile("market=DE"))
     assert count(page) == 25
-    page.get_by_label("Segment").select_option("Bridges & tunnels")
+    pick(page, "Segment", "Bridges & tunnels")
     expect(page).to_have_url(re.compile("segment=Bridges"))
     n_seg = count(page)
     assert 0 < n_seg < 25
@@ -79,7 +94,7 @@ def test_market_segment_search_live_in_url_and_history(app_page, base):
     expect(page.locator(f"{ROWS} mark").first).to_be_visible()
     page.reload()
     page.wait_for_selector(ROWS)
-    expect(page.get_by_label("Segment")).to_have_value("Bridges & tunnels")
+    expect(value_of(page, "Segment")).to_have_attribute("data-value", "Bridges & tunnels")
     page.go_back()
     expect(page).not_to_have_url(re.compile("segment="))
     assert count(page) == 25
@@ -92,14 +107,14 @@ def test_market_segment_search_live_in_url_and_history(app_page, base):
 def test_remaining_filters_and_empty_state(app_page, base):
     page = app_page
     open_radar(page, base)
-    page.get_by_label("Stage").select_option("award")
+    pick(page, "Stage", "Contract award")
     n_award = count(page)
     assert 0 < n_award < 50
-    page.get_by_label("Demand type").select_option("indirect")
+    pick(page, "Demand type", "Indirect")
     assert count(page) == n_award
-    page.get_by_label("Confidence band").select_option("high")
+    pick(page, "Confidence band", "High")
     n_high = count(page)
-    page.get_by_label("Status filter").select_option("new")
+    pick(page, "Status filter", "New")
     assert count(page) == n_high
     page.get_by_label("Minimum relevance").fill("80")
     page.get_by_label("Minimum opportunity").fill("85")
@@ -108,7 +123,7 @@ def test_remaining_filters_and_empty_state(app_page, base):
     expect(page.get_by_text("No records match these filters.")).to_be_visible()
     page.get_by_role("button", name="Clear filters", exact=True).click()
     assert count(page) == 50
-    page.get_by_label("Demand type").select_option("direct")
+    pick(page, "Demand type", "Direct")
     expect(page.get_by_text("No records match these filters.")).to_be_visible()
 
 
@@ -125,11 +140,11 @@ def test_sorting_by_column_headers(app_page, base):
 
     page.get_by_role("button", name="Relevance").click()
     expect(page).to_have_url(re.compile("sort=relevance"))
-    values = col(2)
+    values = col(4)
     assert values == sorted(values, reverse=True)
     page.get_by_role("button", name="Relevance").click()
     expect(page).to_have_url(re.compile("dir=asc"))
-    values = col(2)
+    values = col(4)
     assert values == sorted(values)
     for name in (
         "Confidence",
@@ -178,18 +193,18 @@ def test_inline_status_with_undo_and_persistence(app_page, base):
     page = app_page
     open_radar(page, base)
     rid = page.locator(ROWS).first.get_attribute("data-row")
-    select = page.get_by_label(f"Status of {rid}")
-    select.select_option("reviewed")
+    select = value_of(page, f"Status of {rid}")
+    pick(page, f"Status of {rid}", "Reviewed")
     toast = page.locator(".toast").filter(has_text=f"{rid} marked reviewed")
     expect(toast).to_be_visible()
     toast.get_by_role("button", name="Undo").click()
-    expect(select).to_have_value("new")
-    select.select_option("discarded")
+    expect(select).to_have_attribute("data-value", "new")
+    pick(page, f"Status of {rid}", "Discarded")
     expect(page.locator(".toast").filter(has_text="marked discarded")).to_be_visible()
     page.reload()
     page.wait_for_selector(ROWS)
-    expect(page.get_by_label(f"Status of {rid}")).to_have_value("discarded")
-    page.get_by_label("Status filter").select_option("discarded")
+    expect(value_of(page, f"Status of {rid}")).to_have_attribute("data-value", "discarded")
+    pick(page, "Status filter", "Discarded")
     assert count(page) == 1
 
 
@@ -275,7 +290,7 @@ def test_gate_lab_typing_presets_and_reset(app_page, base):
             continue
         expect(verdict).to_have_attribute("data-verdict", "fail")
     expect(page.get_by_test_id("fuzzy-baseline")).to_be_visible()
-    page.get_by_label("Record to test").select_option(index=30)
+    pick(page, "Record to test", index=30)
     expect(page).to_have_url(re.compile("record=IN-"))
     expect(verdict).to_have_attribute("data-verdict", "pass")
     page.get_by_role("link", name="Open record").click()
@@ -293,7 +308,8 @@ def test_method_page_formula_config_and_whatif(app_page, base):
     expect(page.locator("pre.yaml").first).to_contain_text("version: 1.1.0")
     page.get_by_text("Show the configuration changelog").click()
     expect(page.locator("pre.yaml").nth(1)).to_contain_text("1.1.0 (2026-12-19)")
-    page.get_by_label("timing").fill("0.6")
+    page.get_by_role("slider", name="timing").focus()
+    page.keyboard.press("End")
     expect(page.get_by_test_id("whatif-changed")).not_to_have_text(
         "0 of 50 records change rank within their market"
     )
@@ -314,7 +330,7 @@ def test_audit_actions(app_page, base):
     page = app_page
     open_radar(page, base)
     rid = page.locator(ROWS).first.get_attribute("data-row")
-    page.get_by_label(f"Status of {rid}").select_option("reviewed")
+    pick(page, f"Status of {rid}", "Reviewed")
     expect(page.locator(".toast").filter(has_text="marked reviewed")).to_be_visible()
     page.get_by_role("navigation").get_by_role("link", name="Data & audit").click()
     expect(page.get_by_test_id("audit-log")).to_contain_text(rid)

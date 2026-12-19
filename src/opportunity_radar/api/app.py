@@ -574,6 +574,40 @@ def create_app(repo: Repository | None = None, store: Store | None = None) -> Fa
         """AI-witness histograms under both versions and within-market ranks of every selected record."""
         return comparison_detail_payload(R())
 
+    @app.get("/api/sensitivity/distribution")
+    def sensitivity_distribution() -> dict[str, Any]:
+        """Every per-run Kendall tau of the sensitivity analysis (generated artifact, summary equals the report)."""
+        path = REPORTS_DIR / "sensitivity_distribution.json"
+        if not path.exists():
+            raise HTTPException(
+                status_code=404,
+                detail="No sensitivity distribution; run python -m opportunity_radar.validation.sensitivity_distribution",
+            )
+        return json.loads(path.read_text(encoding="utf-8"))
+
+    @app.get("/api/redteam/record/{record_id}")
+    def redteam_record(record_id: str) -> dict[str, Any]:
+        """The red-team attacks on one shipped record, computed exactly as in the red-team run."""
+        from opportunity_radar.validation.redteam_record import record_attacks
+
+        repo = R()
+        if record_id not in repo.records:
+            raise HTTPException(status_code=404, detail=f"{record_id} is not one of the 50 shipped records")
+        record = repo.records[record_id]
+        quote = record["facts"]["fact_quote"]["text"]
+        others = [r["facts"]["fact_quote"]["text"] for r in repo.records.values()]
+        attacks = record_attacks(
+            record, repo.snapshot(record), repo.scoring, [q for q in others if q != quote]
+        )
+        hit = [a for a in attacks if a["status"] == "attacked"]
+        return {
+            "record_id": record_id,
+            "attacks": attacks,
+            "attacked": len(hit),
+            "gate_caught": sum(1 for a in hit if not a["gate_passed"]),
+            "fuzzy_accepted": sum(1 for a in hit if a["fuzzy_accepts"]),
+        }
+
     @app.get("/api/assumptions")
     def assumptions() -> dict[str, Any]:
         text = (ROOT / "docs" / "assumptions.md").read_text(encoding="utf-8")

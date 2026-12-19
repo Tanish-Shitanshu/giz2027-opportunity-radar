@@ -137,7 +137,9 @@ def test_keyboard_j_k_and_status_cycle(app_page: Page, base):
     expect(second).to_be_focused()
     rid = second.get_attribute("data-row")
     page.keyboard.press("s")
-    expect(page.get_by_label(f"Status of {rid}")).to_have_value("reviewed")
+    expect(page.get_by_role("combobox", name=f"Status of {rid}", exact=True)).to_have_attribute(
+        "data-value", "reviewed"
+    )
     expect(page.locator(".toast").filter(has_text=f"{rid} marked reviewed")).to_be_visible()
     page.keyboard.press("k")
     expect(page.locator(ROWS).first).to_be_focused()
@@ -181,7 +183,7 @@ def test_command_palette_finds_record_by_buyer(app_page: Page, base):
     page.keyboard.press("Control+k")
     dialog = page.get_by_role("dialog", name="Command palette")
     expect(dialog).to_be_visible()
-    dialog.get_by_label("Search records and pages").fill("Staatliches Bauamt Bayreuth")
+    dialog.get_by_role("combobox").fill("Staatliches Bauamt Bayreuth")
     first = dialog.get_by_role("option").filter(has_text="Bayreuth").first
     expect(first).to_be_visible()
     page.keyboard.press("Enter")
@@ -199,8 +201,10 @@ def test_method_whatif_slider_reorders_and_reset_restores(app_page: Page, base):
     expect(lst.locator("li")).to_have_count(25)
     order = lambda: lst.locator("li").evaluate_all("els => els.map(e => e.dataset.id)")  # noqa: E731
     original = order()
-    page.get_by_label("timing").fill("0.6")
-    page.get_by_label("size fit").fill("0.05")
+    page.get_by_role("slider", name="timing").focus()
+    page.keyboard.press("End")
+    page.get_by_role("slider", name="size fit").focus()
+    page.keyboard.press("Home")
     expect(page.get_by_test_id("whatif-changed")).not_to_have_text(
         "0 of 50 records change rank within their market"
     )

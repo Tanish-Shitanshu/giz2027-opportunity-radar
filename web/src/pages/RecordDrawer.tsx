@@ -7,8 +7,9 @@ import InspectionStrip from "../components/InspectionStrip";
 import ScoreAssembly from "../components/ScoreAssembly";
 import { Breadcrumbs } from "../components/Shell";
 import SourceViewer from "../components/SourceViewer";
+import { Abbr, Button, Trunc } from "../components/kit";
 import { ErrorState, Tick } from "../components/ui";
-import { STAGE_LABEL, amount, dateShort, dateTime, fullEur, short } from "../format";
+import { STAGE_LABEL, amount, dateCompact, dateShort, dateTime, eur, fullEur, score, short } from "../format";
 import { useMotionOK } from "../hooks/motion";
 import { useApp } from "../state";
 import type { Curves, GateResult, RecordDetail, Status } from "../types";
@@ -85,10 +86,16 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
   }, [navigate, location]);
 
   const index = ids.indexOf(id);
+  const [dir, setDir] = useState(0);
   const go = (delta: number) => {
     const next = ids[index + delta];
-    if (next) navigate({ pathname: `/records/${next}`, search: location.search }, { replace: true, state: location.state });
+    if (next) {
+      setDir(delta);
+      navigate({ pathname: `/records/${next}`, search: location.search }, { replace: true, state: location.state });
+    }
   };
+  const goRef = useRef(go);
+  goRef.current = go;
 
   useEffect(() => {
     const prev = document.activeElement as HTMLElement | null;
@@ -98,14 +105,19 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (document.querySelector(".dialog-scrim, .palette-scrim, .tour-layer")) return;
+      if (document.documentElement.dataset.palette === "open" || document.querySelector(".dialog-scrim, .palette-scrim, .tour-layer, .side-sheet, [role=listbox]")) return;
+      const tag = (e.target as HTMLElement).tagName;
       if (e.key === "Escape") {
         e.preventDefault();
         close();
+      } else if ((e.key === "j" || e.key === "k") && !["INPUT", "TEXTAREA", "SELECT"].includes(tag) && !e.metaKey && !e.ctrlKey) {
+        e.preventDefault();
+        goRef.current(e.key === "j" ? 1 : -1);
       }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    // capture phase: runs before Radix closes an overlay, so an Esc meant for the palette never closes the dossier
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
   }, [close]);
 
   const setStatus = async (status: Status, note?: string) => {
@@ -192,21 +204,31 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
           <span className="spacer" />
           {index >= 0 && (
             <span className="pos">
-              {index + 1} / {ids.length}
+              {index + 1} / {ids.length} · <kbd>j</kbd> <kbd>k</kbd>
             </span>
           )}
           <button type="button" className="btn" onClick={() => go(-1)} disabled={index <= 0} aria-label="Previous record">
-            <ChevronLeft size={14} aria-hidden="true" /> Previous
+            <ChevronLeft size={14} aria-hidden="true" />
           </button>
           <button type="button" className="btn" onClick={() => go(1)} disabled={index < 0 || index >= ids.length - 1} aria-label="Next record">
-            Next <ChevronRight size={14} aria-hidden="true" />
+            <ChevronRight size={14} aria-hidden="true" />
           </button>
+          <span className="head-sep" aria-hidden="true" />
           {r && (
             <a className="btn" href={r.source.url} target="_blank" rel="noreferrer">
               <ExternalLink size={14} aria-hidden="true" /> Open source notice
             </a>
           )}
-          <button type="button" className="btn" onClick={close} aria-label="Close">
+          <Button onClick={() => void reverify("offline")} disabled={!r || verifying !== null} loading={verifying === "offline"}>
+            <RotateCw size={14} aria-hidden="true" /> Re-verify offline
+          </Button>
+          <Button onClick={() => void reverify("live")} disabled={!r || verifying !== null} loading={verifying === "live"}>
+            <RotateCw size={14} aria-hidden="true" /> Re-verify live
+          </Button>
+          <Button onClick={copyCitation} disabled={!r}>
+            <Copy size={14} aria-hidden="true" /> Copy citation
+          </Button>
+          <button type="button" className="btn ghost" onClick={close} aria-label="Close">
             <X size={14} aria-hidden="true" />
           </button>
         </div>
@@ -227,8 +249,9 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
           )}
 
           {r && detail && gate && (
-            <>
+            <motion.div key={r.id} initial={ok && dir ? { x: dir * 48, opacity: 0 } : false} animate={{ x: 0, opacity: 1 }} transition={{ duration: 0.28, ease: [0.2, 0.8, 0.2, 1] }}>
               <div className="record-head">
+                <div className="tb-no mono">03 / DOSSIER</div>
                 <div className="record-chips">
                   <span className={`mk ${r.market}`}>{r.market}</span>
                   <span className="tag">{r.source.name}</span>
@@ -240,33 +263,46 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
                 </div>
                 <h2>{r.facts.title_original}</h2>
                 {r.facts.title_en && <div className="sub">{r.facts.title_en.text}</div>}
-                <dl className="record-meta">
-                  <div>
-                    <dt>Buyer</dt>
-                    <dd title={r.facts.buyer ?? ""}>{r.facts.buyer ?? "not published"}</dd>
-                  </div>
-                  <div>
-                    <dt>Winner</dt>
-                    <dd title={r.facts.winners.join("; ")}>{r.facts.winners.join("; ") || "none named"}</dd>
+                <dl className="facts-row">
+                  <div className="wide">
+                    <dt>Buyer → winner</dt>
+                    <dd>
+                      <Trunc text={`${r.facts.buyer ?? "buyer not published"} → ${r.facts.winners.join("; ") || "no winner named"}`}>
+                        {r.facts.buyer ?? "buyer not published"} <span className="muted">→</span> {r.facts.winners.join("; ") || "no winner named"}
+                      </Trunc>
+                    </dd>
                   </div>
                   <div>
                     <dt>Value</dt>
-                    <dd className="mono">{d?.value_eur != null ? fullEur(d.value_eur) : "not published"}</dd>
+                    <dd className="big">{d?.value_eur != null ? eur(d.value_eur) : "n/p"}</dd>
                   </div>
                   <div>
                     <dt>Published</dt>
-                    <dd className="mono">{dateShort(r.facts.publication_date)}</dd>
+                    <dd className="big">{dateCompact(r.facts.publication_date)}</dd>
                   </div>
                   {d && (
                     <div>
                       <dt>Age</dt>
-                      <dd className="mono">{d.age_days} days</dd>
+                      <dd className="big">
+                        {d.age_days}
+                        <small> d</small>
+                      </dd>
                     </div>
                   )}
                   {r.facts.deadline && (
                     <div>
                       <dt>Deadline</dt>
-                      <dd className="mono">{dateShort(r.facts.deadline)}</dd>
+                      <dd className="big">{dateCompact(r.facts.deadline)}</dd>
+                    </div>
+                  )}
+                  {a && (
+                    <div className="model-fig">
+                      <dt>
+                        <Abbr k="O" /> · <Abbr k="R" /> · <Abbr k="C" />
+                      </dt>
+                      <dd className="big">
+                        {score(a.opportunity)} <small>· {score(a.relevance)} · {a.confidence.toFixed(2)}</small>
+                      </dd>
                     </div>
                   )}
                 </dl>
@@ -449,15 +485,6 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
                         ))}
                       </ul>
                       <div style={{ display: "flex", gap: 8, marginTop: 12, flexWrap: "wrap" }}>
-                        <button type="button" className="btn" onClick={() => void reverify("offline")} disabled={verifying !== null}>
-                          <RotateCw size={14} aria-hidden="true" /> {verifying === "offline" ? "Verifying…" : "Re-verify offline"}
-                        </button>
-                        <button type="button" className="btn" onClick={() => void reverify("live")} disabled={verifying !== null}>
-                          <RotateCw size={14} aria-hidden="true" /> {verifying === "live" ? "Fetching source…" : "Re-verify live"}
-                        </button>
-                        <button type="button" className="btn" onClick={copyCitation}>
-                          <Copy size={14} aria-hidden="true" /> Copy citation
-                        </button>
                         <Link className="btn" to={`/gate-lab?record=${encodeURIComponent(r.id)}`}>
                           <FlaskConical size={14} aria-hidden="true" /> Test in Gate Lab
                         </Link>
@@ -481,7 +508,7 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
                   </section>
                 </div>
               </div>
-            </>
+            </motion.div>
           )}
         </div>
       </motion.aside>

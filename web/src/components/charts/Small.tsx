@@ -57,11 +57,11 @@ export function DotStrip({ values, color, label, unit = "opportunity" }: { value
 
 const STAGE_ORDER = ["award", "direct_open", "tender_open", "tender_expired", "planning"];
 const STAGE_SHADE: Record<string, string> = {
-  award: "var(--ink-700)",
+  award: "var(--t2)",
   direct_open: "var(--rule)",
-  tender_open: "#4b8798",
-  tender_expired: "var(--concrete-300)",
-  planning: "var(--line)",
+  tender_open: "color-mix(in srgb, var(--rule) 60%, var(--t3))",
+  tender_expired: "var(--s4)",
+  planning: "var(--hair-strong)",
 };
 
 export function StackBar({ counts, total }: { counts: Record<string, number>; total: number }) {

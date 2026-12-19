@@ -1,5 +1,5 @@
-import { useMemo, useRef, useState } from "react";
-import { STAGE_LABEL, score } from "../format";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { STAGE_SHORT, score } from "../format";
 import { useMotionOK, useOnScreen } from "../hooks/motion";
 import type { Summary } from "../types";
 
@@ -10,7 +10,7 @@ const H = 660;
 const CX = W / 2;
 const CY = H / 2;
 const R = 290;
-const PERIOD = 8; // seconds per revolution
+const PERIOD = 6; // seconds per revolution
 const GAMMA = 0.5; // radius = R * sqrt((100 - O) / 60), so the strong German cluster is not crushed into the centre
 const PAD = 7; // degrees kept clear on each side of the market divider
 const RINGS = [90, 80, 70, 60, 50, 40];
@@ -91,67 +91,123 @@ export function layout(rows: Summary[], segments: string[]): { placed: Placed[];
   return { placed, sectors };
 }
 
-export default function Scope({ rows, segments, dimmed, onOpen, label = "Radar scope of the 50 verified records" }: { rows: Summary[]; segments: string[]; dimmed?: Set<string>; onOpen: (id: string) => void; label?: string }) {
+export default function Scope({ rows, segments, dimmed, onOpen, onCross, label = "Radar scope of the 50 verified records" }: { rows: Summary[]; segments: string[]; dimmed?: Set<string>; onOpen: (id: string) => void; onCross?: (row: Summary) => void; label?: string }) {
   const ok = useMotionOK();
   const wrap = useRef<HTMLDivElement>(null);
+  const sweepRef = useRef<SVGGElement>(null);
+  const pingRefs = useRef<Map<string, SVGCircleElement>>(new Map());
   const onScreen = useOnScreen(wrap);
   const [hover, setHover] = useState<Placed | null>(null);
   const { placed, sectors } = useMemo(() => layout(rows, segments), [rows, segments]);
   const running = ok && onScreen;
+  const crossRef = useRef(onCross);
+  crossRef.current = onCross;
+  const angle = useRef(0);
+
+  // One rAF loop drives the sweep, the ping ripples and the scan-log callback, so they can never drift apart.
+  useEffect(() => {
+    if (!running) return;
+    let raf = 0;
+    let last = performance.now();
+    const order = [...placed].map((p) => ({ p, theta: ((p.theta % 360) + 360) % 360 }));
+    const tick = (now: number) => {
+      const prev = angle.current;
+      const next = (prev + ((now - last) / 1000) * (360 / PERIOD)) % 360;
+      last = now;
+      angle.current = next;
+      sweepRef.current?.setAttribute("transform", `rotate(${next} ${CX} ${CY})`);
+      for (const { p, theta } of order) {
+        const crossed = prev <= next ? theta > prev && theta <= next : theta > prev || theta <= next;
+        if (!crossed || dimmed?.has(p.row.id)) continue;
+        const el = pingRefs.current.get(p.row.id);
+        if (el) {
+          el.classList.remove("ping");
+          void el.getBBox();
+          el.classList.add("ping");
+        }
+        crossRef.current?.(p.row);
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [running, placed, dimmed]);
+
+  const card = hover
+    ? (() => {
+        const left = hover.row.market === "DE";
+        const cw = 232;
+        const ch = 112;
+        const cx = left ? 8 : W - cw - 8;
+        const cy = Math.min(H - ch - 30, Math.max(36, hover.y - ch / 2));
+        const ax = left ? cx + cw : cx;
+        const ay = cy + 22;
+        const elbow = left ? Math.max(ax + 16, hover.x - 40) : Math.min(ax - 16, hover.x + 40);
+        return { cx, cy, cw, ch, path: `M${hover.x},${hover.y} L${elbow},${ay} L${ax},${ay}` };
+      })()
+    : null;
 
   return (
     <div className="scope" ref={wrap} data-testid="scope">
       <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={label} className={running ? "running" : "paused"} data-animating={running ? "true" : "false"}>
-        <defs>
-          <radialGradient id="scope-glass" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#1d2a31" />
-            <stop offset="100%" stopColor="#111a1e" />
-          </radialGradient>
-        </defs>
-        <circle cx={CX} cy={CY} r={R} fill="url(#scope-glass)" stroke="var(--on-dark-line)" />
+        <circle cx={CX} cy={CY} r={R} className="scope-disc" />
         {sectors.map((s) => (
           <path key={`${s.market}-${s.segment}`} d={wedge(s.from, s.to, R)} className="sector" />
         ))}
         {RINGS.map((o) => (
           <circle key={o} cx={CX} cy={CY} r={radiusFor(o)} className={o === 40 ? "ring edge" : "ring"} />
         ))}
+        {Array.from({ length: 72 }).map((_, i) => {
+          const a = i * 5;
+          const [x0, y0] = point(a, R);
+          const [x1, y1] = point(a, R + (i % 6 === 0 ? 8 : 4));
+          return <line key={`tk${i}`} x1={x0} y1={y0} x2={x1} y2={y1} className="tick-mark" />;
+        })}
         <line x1={CX} y1={CY - R - 14} x2={CX} y2={CY + R + 14} className="divider" />
         {RINGS.map((o) => (
-          <text key={`l${o}`} x={CX + 4} y={CY - radiusFor(o) - 3} className="ring-label">
-            {o}
-          </text>
+          <g key={`l${o}`}>
+            <line x1={CX - 3} x2={CX + 3} y1={CY - radiusFor(o)} y2={CY - radiusFor(o)} className="divider" />
+            <text x={CX + 6} y={CY - radiusFor(o) + 3} className="ring-label">
+              O {o}
+            </text>
+          </g>
         ))}
-        <text x={CX + 4} y={CY - 4} className="ring-label">100</text>
-        <text x={CX - 12} y={22} className="market-label" textAnchor="end">DE · TED</text>
-        <text x={CX + 12} y={22} className="market-label">IN · World Bank</text>
-        <text x={CX} y={H - 6} className="axis-note" textAnchor="middle">radius: opportunity, 100 at the centre to 40 at the edge (square-root scale)</text>
-        {sectors
-          .filter((s) => s.market === "IN" || s.market === "DE")
-          .map((s) => {
-            const mid = (s.from + s.to) / 2;
-            const [x, y] = point(mid, R + 14);
-            const anchor = s.market === "IN" ? "start" : "end";
-            return (
-              <text key={`t-${s.market}-${s.segment}`} x={x} y={y + 4} textAnchor={anchor} className="sector-label">
-                {SHORT[s.segment] ?? s.segment}
-              </text>
-            );
-          })}
-        <g className="sweep" style={{ animationDuration: `${PERIOD}s` }} aria-hidden="true">
-          {Array.from({ length: 14 }).map((_, i) => (
-            <path key={i} d={wedge(-(i + 1) * 2.4, -i * 2.4, R)} fill="var(--signal-500)" fillOpacity={0.2 * (1 - i / 14)} />
+        <text x={CX + 6} y={CY - 6} className="ring-label">
+          100
+        </text>
+        <text x={CX - 12} y={22} className="market-label" textAnchor="end">
+          DE · TED
+        </text>
+        <text x={CX + 12} y={22} className="market-label">
+          IN · World Bank
+        </text>
+        <text x={CX} y={H - 6} className="axis-note" textAnchor="middle">
+          radius: opportunity, 100 at the centre to 40 at the edge (square-root scale)
+        </text>
+        {sectors.map((s) => {
+          const mid = (s.from + s.to) / 2;
+          const [x, y] = point(mid, R + 18);
+          return (
+            <text key={`t-${s.market}-${s.segment}`} x={x} y={y + 4} textAnchor={s.market === "IN" ? "start" : "end"} className="sector-label">
+              {SHORT[s.segment] ?? s.segment}
+            </text>
+          );
+        })}
+        <g ref={sweepRef} className="sweep" aria-hidden="true">
+          {Array.from({ length: 16 }).map((_, i) => (
+            <path key={i} d={wedge(-(i + 1) * 2.2, -i * 2.2, R)} className="sweep-trail" fillOpacity={0.2 * (1 - i / 16)} />
           ))}
-          <line x1={CX} y1={CY} x2={CX} y2={CY - R} stroke="var(--signal-500)" strokeWidth="1.5" />
+          <line x1={CX} y1={CY} x2={CX} y2={CY - R} className="sweep-line" />
         </g>
-        <circle cx={CX} cy={CY} r={2.5} fill="var(--signal-500)" />
+        <circle cx={CX} cy={CY} r={2.5} className="scope-hub" />
         {placed.map((p, i) => {
           const dim = dimmed?.has(p.row.id);
           const band = p.row.confidence_band ?? "low";
-          const color = p.row.market === "DE" ? "var(--de-blip)" : "var(--in-blip)";
+          const color = p.row.market === "DE" ? "var(--scope-de)" : "var(--scope-in)";
           return (
             <g
               key={p.row.id}
-              className={`blip ${dim ? "dim" : ""}`}
+              className={`blip ${dim ? "dim" : ""} ${hover?.row.id === p.row.id ? "hot" : ""}`}
               role="link"
               tabIndex={dim ? -1 : 0}
               aria-label={`${p.row.market} rank ${i + 1}: ${p.row.title_original}. Opportunity ${score(p.row.opportunity)}, relevance ${score(p.row.relevance)}, confidence ${band}`}
@@ -170,60 +226,70 @@ export default function Scope({ rows, segments, dimmed, onOpen, label = "Radar s
             >
               <circle cx={p.x} cy={p.y} r={p.hit} fill="transparent" />
               <circle
-                className="flare"
+                className="ping-ring"
                 cx={p.x}
                 cy={p.y}
-                r={p.size + 3}
-                style={{ animationDuration: `${PERIOD}s`, animationDelay: `${(((p.theta % 360) + 360) % 360) / 360 * PERIOD}s`, transformOrigin: `${p.x}px ${p.y}px` }}
+                r={p.size + 2}
+                style={{ transformOrigin: `${p.x}px ${p.y}px` }}
+                ref={(el) => {
+                  if (el) pingRefs.current.set(p.row.id, el);
+                  else pingRefs.current.delete(p.row.id);
+                }}
               />
               <circle className="score-ring" cx={p.x} cy={p.y} r={p.size + 2.5} />
               <circle className={`core ${band}`} cx={p.x} cy={p.y} r={p.size} style={{ ["--c" as string]: color }} />
             </g>
           );
         })}
+        {hover && card && (
+          <g className="callout" aria-hidden="true" pointerEvents="none">
+            <path d={card.path} className="leader" />
+            <circle cx={hover.x} cy={hover.y} r={hover.size + 5} className="leader-ring" />
+            <foreignObject x={card.cx} y={card.cy} width={card.cw} height={card.ch}>
+              <div className="callout-card">
+                <div className="tip-head">
+                  <span className={`mk ${hover.row.market}`}>{hover.row.market}</span>
+                  <span className="mono">{hover.row.id}</span>
+                </div>
+                <div className="tip-title">{hover.row.title_original}</div>
+                <div className="tip-buyer">{hover.row.buyer ?? "buyer not published"}</div>
+                <div className="tip-scores mono">
+                  <span>R {score(hover.row.relevance)}</span>
+                  <span>O {score(hover.row.opportunity)}</span>
+                  <span>C {score(hover.row.confidence, 2)}</span>
+                  <span>{hover.row.stage ? STAGE_SHORT[hover.row.stage] ?? hover.row.stage : ""}</span>
+                </div>
+              </div>
+            </foreignObject>
+          </g>
+        )}
       </svg>
-      {hover && (
-        <div className="scope-tip" role="tooltip" style={{ left: `${(hover.x / W) * 100}%`, top: `${(hover.y / H) * 100}%` }}>
-          <div className="tip-head">
-            <span className={`mk ${hover.row.market}`}>{hover.row.market}</span>
-            <span className="mono">{hover.row.id}</span>
-          </div>
-          <div className="tip-title">{hover.row.title_original}</div>
-          <div className="tip-buyer">{hover.row.buyer ?? "buyer not published"}</div>
-          <div className="tip-scores mono">
-            <span>R {score(hover.row.relevance)}</span>
-            <span>O {score(hover.row.opportunity)}</span>
-            <span>C {score(hover.row.confidence, 2)}</span>
-            <span>{hover.row.stage ? STAGE_LABEL[hover.row.stage] : ""}</span>
-          </div>
-        </div>
-      )}
       <div className="sr-only">
-      <table>
-        <caption>Records on the radar, by opportunity</caption>
-        <thead>
-          <tr>
-            <th>Rank</th>
-            <th>Market</th>
-            <th>Title</th>
-            <th>Opportunity</th>
-            <th>Relevance</th>
-            <th>Confidence</th>
-          </tr>
-        </thead>
-        <tbody>
-          {placed.map((p, i) => (
-            <tr key={p.row.id}>
-              <td>{i + 1}</td>
-              <td>{p.row.market}</td>
-              <td>{p.row.title_original}</td>
-              <td>{score(p.row.opportunity)}</td>
-              <td>{score(p.row.relevance)}</td>
-              <td>{p.row.confidence_band}</td>
+        <table>
+          <caption>Records on the radar, by opportunity</caption>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Market</th>
+              <th>Title</th>
+              <th>Opportunity</th>
+              <th>Relevance</th>
+              <th>Confidence</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {placed.map((p, i) => (
+              <tr key={p.row.id}>
+                <td>{i + 1}</td>
+                <td>{p.row.market}</td>
+                <td>{p.row.title_original}</td>
+                <td>{score(p.row.opportunity)}</td>
+                <td>{score(p.row.relevance)}</td>
+                <td>{p.row.confidence_band}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
     </div>
   );
@@ -234,22 +300,22 @@ export function ScopeLegend() {
     <ul className="scope-legend" aria-label="How to read the scope">
       <li>
         <svg width="18" height="12" aria-hidden="true">
-          <circle cx="5" cy="6" r="2.5" fill="var(--de-blip)" />
-          <circle cx="13" cy="6" r="4.5" fill="var(--de-blip)" />
+          <circle cx="5" cy="6" r="2.5" fill="var(--scope-de)" />
+          <circle cx="13" cy="6" r="4.5" fill="var(--scope-de)" />
         </svg>
         size = relevance
       </li>
       <li>
         <svg width="34" height="12" aria-hidden="true">
-          <circle cx="5" cy="6" r="4" fill="var(--in-blip)" />
-          <circle cx="17" cy="6" r="4" fill="var(--in-blip)" fillOpacity="0.45" />
-          <circle cx="29" cy="6" r="3.5" fill="none" stroke="var(--in-blip)" strokeWidth="1.5" />
+          <circle cx="5" cy="6" r="4" fill="var(--scope-in)" />
+          <circle cx="17" cy="6" r="4" fill="var(--scope-in)" fillOpacity="0.45" />
+          <circle cx="29" cy="6" r="3.5" fill="none" stroke="var(--scope-in)" strokeWidth="1.5" />
         </svg>
         fill = confidence high / medium / low
       </li>
       <li>
         <svg width="14" height="12" aria-hidden="true">
-          <circle cx="7" cy="6" r="5" fill="none" stroke="var(--model-on-dark)" strokeDasharray="2 2" />
+          <circle cx="7" cy="6" r="5" fill="none" stroke="var(--scope-model)" strokeDasharray="2 2" />
         </svg>
         dashed ring = model score
       </li>

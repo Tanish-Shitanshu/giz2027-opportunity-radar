@@ -1,3 +1,4 @@
+import * as RToast from "@radix-ui/react-toast";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CHECK_LABEL } from "../format";
 import { useApp } from "../state";
@@ -88,27 +89,26 @@ export function ConfirmDialog({ title, body, confirmLabel, onConfirm, onCancel, 
 export function Toasts() {
   const { toasts, dismiss } = useApp();
   return (
-    <div className="toasts" role="status" aria-live="polite">
+    <RToast.Provider swipeDirection="down" duration={60000}>
       {toasts.map((t) => (
-        <div key={t.id} className={`toast ${t.tone ?? ""}`}>
-          <span className="grow">{t.message}</span>
+        <RToast.Root key={t.id} className={`toast ${t.tone ?? ""}`} open onOpenChange={(open) => !open && dismiss(t.id)} type={t.tone === "error" ? "foreground" : "background"}>
+          <RToast.Description className="grow">{t.message}</RToast.Description>
           {t.actionLabel && t.onAction && (
-            <button
-              type="button"
+            <RToast.Action
+              altText={t.actionLabel}
               onClick={() => {
                 t.onAction?.();
                 dismiss(t.id);
               }}
             >
               {t.actionLabel}
-            </button>
+            </RToast.Action>
           )}
-          <button type="button" aria-label="Dismiss" onClick={() => dismiss(t.id)}>
-            Close
-          </button>
-        </div>
+          <RToast.Close aria-label="Dismiss">Close</RToast.Close>
+        </RToast.Root>
       ))}
-    </div>
+      <RToast.Viewport className="toasts" label="Notifications ({hotkey})" />
+    </RToast.Provider>
   );
 }
 

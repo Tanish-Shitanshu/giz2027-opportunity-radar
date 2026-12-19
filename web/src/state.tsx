@@ -15,6 +15,8 @@ interface AppState {
   overview: Overview | null;
   reduceMotion: boolean;
   setReduceMotion: (v: boolean) => void;
+  theme: Theme;
+  setTheme: (t: Theme) => void;
   metaError: string | null;
   reloadMeta: () => void;
   reviewer: string;
@@ -30,6 +32,16 @@ interface AppState {
 const Ctx = createContext<AppState | null>(null);
 const KEY = "radar.reviewer";
 const MOTION_KEY = "radar.reduceMotion";
+const THEME_KEY = "radar.theme";
+export type Theme = "console" | "drawing";
+
+function readTheme(): Theme {
+  try {
+    return window.localStorage.getItem(THEME_KEY) === "drawing" ? "drawing" : "console";
+  } catch {
+    return "console";
+  }
+}
 
 function readMotion(): boolean {
   try {
@@ -51,6 +63,18 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [meta, setMeta] = useState<Meta | null>(null);
   const [overview, setOverview] = useState<Overview | null>(null);
   const [reduceMotion, setReduceMotionState] = useState<boolean>(readMotion);
+  const [theme, setThemeState] = useState<Theme>(readTheme);
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
+  const setTheme = useCallback((t: Theme) => {
+    setThemeState(t);
+    try {
+      window.localStorage.setItem(THEME_KEY, t);
+    } catch {
+      /* storage unavailable: the theme still applies for this session */
+    }
+  }, []);
   const [metaError, setMetaError] = useState<string | null>(null);
   const [reviewer, setReviewerState] = useState<string>(readReviewer);
   const [askReviewer, setAskReviewer] = useState<boolean>(() => readReviewer() === "");
@@ -98,6 +122,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       overview,
       reduceMotion,
       setReduceMotion,
+      theme,
+      setTheme,
       metaError,
       reloadMeta,
       reviewer,
@@ -109,7 +135,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       toasts,
       dismiss,
     }),
-    [meta, overview, reduceMotion, setReduceMotion, metaError, reloadMeta, reviewer, setReviewer, askReviewer, toast, toasts, dismiss],
+    [meta, overview, reduceMotion, setReduceMotion, theme, setTheme, metaError, reloadMeta, reviewer, setReviewer, askReviewer, toast, toasts, dismiss],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

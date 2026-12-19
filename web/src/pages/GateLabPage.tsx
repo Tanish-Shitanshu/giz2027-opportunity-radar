@@ -1,12 +1,12 @@
-import { ArrowLeftRight, Ban, Brackets, Copy, Hash, Languages, MinusCircle, PenLine, Repeat, Scissors, Type } from "lucide-react";
+import { ArrowLeftRight, Ban, Brackets, Check, Copy, Hash, Languages, MinusCircle, PenLine, Play, Repeat, Scissors, SkipForward, Type, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import CharDiff from "../components/CharDiff";
-import { PageHead } from "../components/Shell";
+import NeedleMeter from "../components/NeedleMeter";
+import { Button, Select, SheetHead } from "../components/kit";
 import SourceViewer from "../components/SourceViewer";
-import { Gauge } from "../components/charts/Small";
 import { ErrorState } from "../components/ui";
 import { CHECK_LABEL } from "../format";
 import { useMotionOK } from "../hooks/motion";
@@ -31,6 +31,17 @@ interface RedteamReport {
   totals: { mutations: number; rejected: number; rejection_rate: number; genuine: number; false_rejections: number; false_rejection_rate: number; fuzzy_accepted: number; fuzzy_acceptance_rate: number };
   fuzzy_threshold: number;
 }
+
+interface ArenaRow {
+  code: string;
+  label: string;
+  status: "pending" | "running" | "caught" | "genuine" | "na";
+  failed?: string[];
+  fuzzy?: number;
+  fuzzyAccepts?: boolean;
+}
+
+const sleep = (ms: number) => new Promise((r) => window.setTimeout(r, ms));
 
 const PRESET: Record<string, { icon: typeof Type; text: string }> = {
   invented_sentence: { icon: PenLine, text: "Appends a plausible sentence the notice never contained" },
@@ -77,6 +88,10 @@ export default function GateLabPage() {
   const typeTimer = useRef(0);
   const autoAttack = useRef<string | null>(sp.get("attack"));
   const recordId = sp.get("record") || records?.[0]?.id || "";
+  const [scanKey, setScanKey] = useState(0);
+  const [arena, setArena] = useState<ArenaRow[] | null>(null);
+  const [arenaRunning, setArenaRunning] = useState(false);
+  const skipRef = useRef(false);
 
   const loadLists = useCallback(() => {
     setListError(null);
@@ -128,12 +143,64 @@ export default function GateLabPage() {
     [detail, toast, typeOut],
   );
 
+  const typeAsync = (text: string) =>
+    new Promise<void>((resolve) => {
+      window.clearInterval(typeTimer.current);
+      const steps = 18;
+      let k = 0;
+      typeTimer.current = window.setInterval(() => {
+        k++;
+        setQuote(text.slice(0, Math.ceil((text.length * k) / steps)));
+        if (k >= steps || skipRef.current) {
+          window.clearInterval(typeTimer.current);
+          setQuote(text);
+          resolve();
+        }
+      }, 18);
+    });
+
+  const runArena = async () => {
+    if (!detail || arenaRunning) return;
+    skipRef.current = false;
+    setArenaRunning(true);
+    setTyping(true);
+    setApplied(null);
+    setArena(operators.map((o) => ({ code: o.code, label: o.label, status: "pending" })));
+    const patch = (i: number, p: Partial<ArenaRow>) => setArena((rs) => rs?.map((r, k) => (k === i ? { ...r, ...p } : r)) ?? rs);
+    try {
+      for (let i = 0; i < operators.length; i++) {
+        const op = operators[i];
+        patch(i, { status: "running" });
+        let mutated: string;
+        try {
+          mutated = (await api<{ mutated: string }>("/api/gate/mutate", { method: "POST", body: JSON.stringify({ record_id: detail.record.id, operator: op.code }) })).mutated;
+        } catch {
+          patch(i, { status: "na" });
+          continue;
+        }
+        if (ok && !skipRef.current) await typeAsync(mutated);
+        else setQuote(mutated);
+        setScanKey((k) => k + 1);
+        const res = await api<CheckResponse>("/api/gate/check", { method: "POST", body: JSON.stringify({ record_id: detail.record.id, quote: mutated }) });
+        setResult(res);
+        patch(i, { status: res.passed ? "genuine" : "caught", failed: res.checks.filter((c) => !c.passed && !c.skipped).map((c) => c.code), fuzzy: res.fuzzy_baseline.score, fuzzyAccepts: res.fuzzy_baseline.would_accept });
+        if (ok && !skipRef.current) await sleep(260);
+      }
+    } catch (e) {
+      toast({ message: `Arena stopped: ${(e as Error).message}`, tone: "error" }, 6000);
+    } finally {
+      setArenaRunning(false);
+      setTyping(false);
+    }
+  };
+
   useEffect(() => {
     if (!recordId) return;
     setDetail(null);
     setSnapshot(null);
     setResult(null);
     setApplied(null);
+    setArena(null);
     api<RecordDetail>(`/api/records/${encodeURIComponent(recordId)}`)
       .then((d) => {
         setDetail(d);
@@ -153,6 +220,7 @@ export default function GateLabPage() {
   useEffect(() => {
     if (!detail || !debounced || typing) return;
     const mine = ++reqId.current;
+    setScanKey((k) => k + 1);
     setChecking(true);
     setCheckError(null);
     api<CheckResponse>("/api/gate/check", { method: "POST", body: JSON.stringify({ record_id: detail.record.id, quote: debounced }) })
@@ -176,25 +244,21 @@ export default function GateLabPage() {
 
   return (
     <div className="page">
-      <PageHead title="Gate Lab" kicker="Inspection bench · nothing here changes the stored records">
-        Edit a fact quote or launch an attack and watch the deterministic citation gate decide, next to what a close-enough matcher would do.
-      </PageHead>
+      <SheetHead no="04 / INSPECTION BENCH" title="Gate Lab" purpose="Edit a fact quote or launch an attack and watch the deterministic citation gate decide, next to what a close-enough matcher would do. Nothing here changes the stored records." />
       {listError && <ErrorState message={listError} onRetry={loadLists} />}
       {!listError && (
         <>
           <div className="panel" style={{ marginBottom: 16 }}>
             <div className="panel-body" style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
-              <label className="field" style={{ flex: 1, minWidth: 320 }}>
-                <span>Record on the bench</span>
-                <select className="select" value={recordId} onChange={(e) => setSp({ record: e.target.value })} aria-label="Record to test" disabled={!records}>
-                  {!records && <option>Loading records…</option>}
-                  {records?.map((r) => (
-                    <option key={r.id} value={r.id}>
-                      {r.market} · {r.id} · {r.title_original.slice(0, 70)}
-                    </option>
-                  ))}
-                </select>
-              </label>
+              <div style={{ flex: 1, minWidth: 320 }} className="bench-picker">
+                <Select
+                  label="Record to test"
+                  value={recordId}
+                  onChange={(v) => setSp({ record: v })}
+                  disabled={!records}
+                  options={(records ?? []).map((r) => ({ value: r.id, label: `${r.market} · ${r.id} · ${r.title_original.slice(0, 60)}` }))}
+                />
+              </div>
               {detail && (
                 <Link to={`/records/${encodeURIComponent(detail.record.id)}`} className="btn" style={{ alignSelf: "flex-end" }}>
                   Open record
@@ -227,33 +291,27 @@ export default function GateLabPage() {
                 <div className="subhead">Close enough vs exact</div>
                 <div className="meters" data-testid="meters">
                   <div className="meter fuzzy" data-testid="fuzzy-baseline">
-                    <h4>Fuzzy similarity (partial ratio)</h4>
+                    <h4>Fuzzy similarity · partial ratio</h4>
                     {result && !pending ? (
                       <>
-                        <Gauge value={result.fuzzy_baseline.score} label="Fuzzy similarity" size={150} color="var(--model)" />
-                        <span className={`verdict-word ${result.fuzzy_baseline.would_accept ? "accept" : "reject"}`}>
-                          {result.fuzzy_baseline.score.toFixed(1)}% → would {result.fuzzy_baseline.would_accept ? "ACCEPT" : "REJECT"}
-                        </span>
+                        <NeedleMeter value={result.fuzzy_baseline.score} threshold={result.fuzzy_baseline.threshold} label="Fuzzy similarity" display={`${result.fuzzy_baseline.score.toFixed(1)}%`} tone="model" />
+                        <span className={`verdict-word ${result.fuzzy_baseline.would_accept ? "accept" : "reject"}`}>would {result.fuzzy_baseline.would_accept ? "ACCEPT" : "REJECT"}</span>
                         <span className="help">threshold {result.fuzzy_baseline.threshold}, as in the red-team baseline</span>
                       </>
                     ) : (
-                      <div className="skeleton" style={{ width: 140, height: 80 }} />
+                      <div className="skeleton" style={{ width: 160, height: 96 }} />
                     )}
                   </div>
-                  <div className="meter">
-                    <h4>Citation gate (exact)</h4>
+                  <div className="meter gate">
+                    <h4>Citation gate · exact</h4>
                     {result && !pending ? (
                       <>
-                        <Gauge value={passedN * (100 / result.checks.length)} display={`${passedN}/${result.checks.length}`} label="Checks passed" size={150} color={result.passed ? "var(--fact)" : "var(--reject)"} />
-                        <span className={`verdict-word ${result.passed ? "pass" : "reject"}`}>
-                          {result.passed ? "ACCEPT" : `REJECT (${failed.map((c) => c.code.split("_")[0]).join(", ")})`}
-                        </span>
-                        <span className="help">
-                          {passedN} of {result.checks.length} checks · any failure rejects
-                        </span>
+                        <NeedleMeter value={passedN} max={result.checks.length} threshold={result.checks.length} label="Checks passed" display={`${passedN}/${result.checks.length}`} tone={result.passed ? "fact" : "reject"} />
+                        <span className={`verdict-word ${result.passed ? "pass" : "reject"}`}>{result.passed ? "ACCEPT" : `REJECT (${failed.map((c) => c.code.split("_")[0]).join(", ")})`}</span>
+                        <span className="help">any single failure rejects</span>
                       </>
                     ) : (
-                      <div className="skeleton" style={{ width: 140, height: 80 }} />
+                      <div className="skeleton" style={{ width: 160, height: 96 }} />
                     )}
                   </div>
                 </div>
@@ -282,6 +340,8 @@ export default function GateLabPage() {
                   </span>
                 </div>
                 <div className="panel-body">
+                  <div className="quote-box">
+                    {ok && <span key={scanKey} className="quote-scan" aria-hidden="true" />}
                   <textarea
                     value={quote}
                     onChange={(e) => {
@@ -291,9 +351,10 @@ export default function GateLabPage() {
                       setApplied(null);
                     }}
                     aria-label="Fact quote under test"
-                    disabled={!detail}
+                    disabled={!detail || arenaRunning}
                     spellCheck={false}
                   />
+                  </div>
                   <div className={`verdict ${verdict}`} data-testid="gate-verdict" data-verdict={verdict} aria-live="polite">
                     {verdict === "pending" ? "Checking…" : verdict === "pass" ? "Accepted: the quote is verifiable in the source" : `Rejected: ${failed.map((c) => c.code).join(", ")}`}
                   </div>
@@ -344,6 +405,78 @@ export default function GateLabPage() {
             </div>
           </div>
         </>
+      )}
+
+      {!listError && (
+        <section className="arena" aria-label="Run all attacks" data-testid="arena">
+          <div className="arena-head">
+            <div>
+              <div className="label-xs">04.1 · Arena</div>
+              <h2>Run all ten attacks on this record</h2>
+              <p className="help">Each attack types itself into the quote and is checked by the real gate endpoint; the fuzzy column is the same baseline as the red-team report.</p>
+            </div>
+            <div className="arena-actions">
+              {arenaRunning ? (
+                <Button onClick={() => (skipRef.current = true)}>
+                  <SkipForward size={14} aria-hidden="true" /> Skip
+                </Button>
+              ) : (
+                <Button variant="primary" size="l" onClick={() => void runArena()} disabled={!detail || operators.length === 0}>
+                  <Play size={14} aria-hidden="true" /> Run all attacks
+                </Button>
+              )}
+            </div>
+          </div>
+          {arena && (() => {
+            const attacked = arena.filter((r) => r.status === "caught" || r.status === "genuine");
+            const caught = arena.filter((r) => r.status === "caught").length;
+            const fuzzy = attacked.filter((r) => r.fuzzyAccepts).length;
+            const done = !arenaRunning;
+            return (
+              <>
+                <div className={`arena-score ${done ? "done" : ""}`} data-testid="arena-score" data-attacked={attacked.length} data-caught={caught} data-fuzzy={fuzzy} data-done={done}>
+                  <span>
+                    Gate caught <b className="fact-num">{caught}/{attacked.length}</b>
+                  </span>
+                  <span className="sep" aria-hidden="true" />
+                  <span>
+                    Fuzzy would have accepted <b className="model-num">{fuzzy}/{attacked.length}</b>
+                  </span>
+                  {!done && <span className="mono muted">running…</span>}
+                </div>
+                <ol className="arena-rows">
+                  {arena.map((r) => {
+                    const P = PRESET[r.code] ?? { icon: Ban, text: "" };
+                    return (
+                      <motion.li key={r.code} className={r.status} layout={false} initial={false} animate={r.status === "caught" && ok ? { x: [0, -2, 2, 0] } : { x: 0 }} transition={{ duration: 0.25 }}>
+                        <P.icon size={14} aria-hidden="true" />
+                        <span className="a-label">{r.label}</span>
+                        <span className="a-gate">
+                          {r.status === "caught" ? (
+                            <>
+                              <X size={13} aria-hidden="true" /> caught · {r.failed?.map((c) => c.split("_")[0]).join(", ")}
+                            </>
+                          ) : r.status === "genuine" ? (
+                            <>
+                              <Check size={13} aria-hidden="true" /> genuine text, not counted
+                            </>
+                          ) : r.status === "na" ? (
+                            "does not apply to this quote"
+                          ) : r.status === "running" ? (
+                            "checking…"
+                          ) : (
+                            "queued"
+                          )}
+                        </span>
+                        <span className={`a-fuzzy ${r.fuzzyAccepts ? "acc" : ""}`}>{r.fuzzy !== undefined ? `${r.fuzzy.toFixed(1)} · ${r.fuzzyAccepts ? "would accept" : "would reject"}` : ""}</span>
+                      </motion.li>
+                    );
+                  })}
+                </ol>
+              </>
+            );
+          })()}
+        </section>
       )}
 
       <section className="panel" style={{ marginTop: 16 }}>

@@ -1,20 +1,64 @@
-import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight, Pause, Play, ShieldCheck } from "lucide-react";
 import { motion } from "motion/react";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { api } from "../api";
-import { CountUp } from "../components/CountUp";
-import Funnel from "../components/Funnel";
+import Beeswarm from "../components/Beeswarm";
+import FlowFunnel from "../components/FlowFunnel";
 import HowItWorks from "../components/HowItWorks";
 import Scope, { ScopeLegend } from "../components/Scope";
-import { DotStrip, StackBar } from "../components/charts/Small";
+import Story from "../components/Story";
+import { StackBar } from "../components/charts/Small";
+import { Abbr, Stat, Tip } from "../components/kit";
 import { ErrorState } from "../components/ui";
-import { dateShort } from "../format";
+import { dateShort, score } from "../format";
 import { useMotionOK } from "../hooks/motion";
 import { useApp, useTitle } from "../state";
 import type { RecordDetail, Summary } from "../types";
 
 const int = (v: number) => new Intl.NumberFormat("en-GB").format(Math.round(v));
+
+interface LogLine {
+  key: number;
+  row: Summary;
+}
+
+function ScanLog({ lines, paused, onToggle, staticRows, checks }: { lines: LogLine[]; paused: boolean; onToggle: () => void; staticRows: Summary[] | null; checks: number }) {
+  const ok = useMotionOK();
+  const fmt = (r: Summary) => `${r.id.replace(/-20\d\d$/, "")} · ${r.stage?.replace("_", " ") ?? "-"} · O ${score(r.opportunity)} · verified ${checks - r.gate_failed.length}/${checks}`;
+  const shown = ok ? lines : (staticRows ?? []).slice(0, 8).map((row, i) => ({ key: i, row }));
+  return (
+    <section className="scanlog" aria-label="Live scan log" data-testid="scan-log">
+      <header>
+        <span className="label-xs">
+          <span className={`live-dot ${ok && !paused ? "ok" : ""}`} aria-hidden="true" /> Scan log
+        </span>
+        {ok ? (
+          <button type="button" className="tool" onClick={onToggle} aria-pressed={paused} aria-label={paused ? "Resume the scan log" : "Pause the scan log"}>
+            {paused ? <Play size={12} aria-hidden="true" /> : <Pause size={12} aria-hidden="true" />}
+          </button>
+        ) : (
+          <span className="mono muted">motion reduced: top 8 by O</span>
+        )}
+      </header>
+      <ol aria-live="off">
+          {shown.map((l, i) => (
+            <motion.li key={l.key} data-id={l.row.id} className={i >= 3 ? "old" : ""} initial={ok ? { y: -8, clipPath: "inset(0 100% 0 0)" } : false} animate={{ y: 0, clipPath: "inset(0 0% 0 0)" }} transition={{ duration: 0.24 }}>
+              <Link to={`/records/${encodeURIComponent(l.row.id)}`} state={{ fromList: true }}>
+                <span className="caret-mark" aria-hidden="true">
+                  ▸
+                </span>{" "}
+                <span className={`mk-dot ${l.row.market}`} aria-hidden="true" />
+                {fmt(l.row)}
+              </Link>
+            </motion.li>
+          ))}
+        {ok && shown.length === 0 && <li className="muted">waiting for the sweep…</li>}
+      </ol>
+      <footer className="mono muted">one line each time the sweep crosses a real record</footer>
+    </section>
+  );
+}
 
 export default function OverviewPage() {
   useTitle("Overview");
@@ -24,6 +68,11 @@ export default function OverviewPage() {
   const [rows, setRows] = useState<Summary[] | null>(null);
   const [top, setTop] = useState<RecordDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [lines, setLines] = useState<LogLine[]>([]);
+  const [paused, setPaused] = useState(false);
+  const pausedRef = useRef(false);
+  pausedRef.current = paused;
+  const seq = useRef(0);
 
   const load = useCallback(() => {
     setError(null);
@@ -37,167 +86,205 @@ export default function OverviewPage() {
   }, []);
   useEffect(load, [load]);
 
+  const onCross = useCallback((row: Summary) => {
+    if (pausedRef.current) return;
+    setLines((ls) => [{ key: ++seq.current, row }, ...ls].slice(0, 8));
+  }, []);
+
   const segments = useMemo(() => Array.from(new Set((rows ?? []).map((r) => r.segment ?? "Unclassified"))).sort(), [rows]);
   const open = (id: string) => navigate(`/records/${encodeURIComponent(id)}`, { state: { fromList: true } });
+  const checks = meta?.check_codes.length ?? 10;
 
   const o = overview;
   const tests = o?.tests.available ? o.tests.total : null;
   const testsFailing = o?.tests.failed ?? 0;
   const sbr = o?.scored_but_rejected ?? [];
-  const scoredNote = o
-    ? `${int(o.scored)} notices received scores: the formula runs on every candidate with a quotable sentence. ${sbr.length ? `${sbr.map((x) => `${x.id} (${x.failed.map((c) => c.split("_")[0]).join(", ")})`).join(", ")} was scored and then rejected by the gate, so it never entered selection. ` : ""}${int(o.gate_passed)} passed the gate.`
-    : "";
-  const kpis = o
-    ? [
-        { id: "cand", value: o.funnel.find((b) => b.key === "candidates")?.count ?? 0, fmt: int, label: "notices through the gate", hint: `${int(o.gate_passed)} passed · ${int(-(o.funnel.find((b) => b.key === "gate")?.count ?? 0))} rejected`, title: scoredNote, to: "/audit" },
-        { id: "ver", value: o.verified.offline, fmt: (v: number) => `${Math.round(v)}/${o.verified.total}`, label: "verified, offline + live", hint: `live ${o.verified.live}/${o.verified.total} · checked ${dateShort(o.verified.last_live_check)}`, to: "/audit" },
-        ...(o.redteam
-          ? [
-              { id: "rt", value: o.redteam.rejected, fmt: (v: number) => `${Math.round(v)}/${o.redteam!.mutations}`, label: "fake quotes rejected", hint: `10 attack types · ${o.redteam.false_rejections} of ${o.redteam.genuine} genuine rejected`, to: "/gate-lab" },
-              { id: "fz", value: o.redteam.fuzzy_acceptance_rate * 100, fmt: (v: number) => `${v.toFixed(1)}%`, label: "accepted by fuzzy matching", hint: "partial ratio ≥ 90, the usual shortcut", to: "/gate-lab" },
-            ]
-          : []),
-        ...(o.sensitivity ? [{ id: "tau", value: o.sensitivity.kendall_tau.mean, fmt: (v: number) => `τ ${v.toFixed(3)}`, label: "ranking stability", hint: `${int(o.sensitivity.runs)} runs, every weight ±20%`, to: "/method" }] : []),
-        ...(tests !== null ? [{ id: "tests", value: tests, fmt: int, label: testsFailing ? `tests, ${testsFailing} failing` : "tests passing", hint: Object.values(o.tests.suites).map((t) => `${t.counted} ${t.label}`).join(" · "), title: "From the JUnit reports in reports/tests, the same source as the report and slides", to: "/audit" }] : []),
-      ]
-    : [];
+  const scoredNote = o ? `${int(o.scored)} notices received scores: the formula runs on every candidate with a quotable sentence. ${sbr.length ? `${sbr.map((x) => `${x.id} (${x.failed.map((c) => c.split("_")[0]).join(", ")})`).join(", ")} was scored and then rejected by the gate, so it never entered selection. ` : ""}${int(o.gate_passed)} passed the gate.` : "";
 
-  if (error) return <div className="page"><ErrorState message={error} onRetry={load} /></div>;
+  if (error)
+    return (
+      <div className="page">
+        <ErrorState message={error} onRetry={load} />
+      </div>
+    );
 
   return (
     <div className="overview">
       <section className="hero" aria-labelledby="hero-title">
-        <div className="hero-scope" data-tour="scope">
-          <div className="scope-caption" aria-hidden="true">
-            <span>
-              Scope · <b>{rows?.length ?? "…"}</b> verified records
-            </span>
-            <span>sweep 8 s · click a blip to open it</span>
-          </div>
-          {rows ? <Scope rows={rows} segments={segments} onOpen={open} /> : <div className="scope-skeleton" aria-busy="true" />}
-          <ScopeLegend />
-        </div>
-        <div className="hero-copy">
-          <div className="kicker on-dark">
-            <span className="live-dot ok" aria-hidden="true" /> {meta ? `${meta.records} leads · ${meta.per_market.DE ?? 0} DE · ${meta.per_market.IN ?? 0} IN · last ${meta.window_days} days` : "loading"}
-          </div>
-          <h1 id="hero-title">
-            <motion.span initial={ok ? { opacity: 0, y: 8 } : false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
-              Public construction notices from Germany and India.
-            </motion.span>
-            <motion.span initial={ok ? { opacity: 0, y: 8 } : false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: ok ? 0.12 : 0 }}>
-              Every fact proven word for word against the source.
-            </motion.span>
-            <motion.span initial={ok ? { opacity: 0, y: 8 } : false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: ok ? 0.24 : 0 }}>
-              Scored by a versioned formula, not by a chatbot.
-            </motion.span>
-          </h1>
-          <div className="hero-actions">
-            <Link className="btn signal" to="/radar">
-              Open the radar <ArrowRight size={16} aria-hidden="true" />
-            </Link>
-            <Link className="btn on-dark" to={`/gate-lab?record=${encodeURIComponent(rows?.[0]?.id ?? "")}&attack=char_substitution`}>
-              <ShieldCheck size={16} aria-hidden="true" /> Watch the gate work
-            </Link>
-          </div>
-          <dl className="hero-facts">
+        <div className="hero-inner">
+          <div className="hero-top">
             <div>
-              <dt>Sources</dt>
-              <dd>TED (EU) · World Bank procurement API</dd>
+              <div className="tb-no mono">01 / SCAN</div>
+              <h1 id="hero-title" className="hero-title">
+                Opportunity scan
+              </h1>
             </div>
-            <div>
-              <dt>Scoring</dt>
-              <dd className="mono">config v{meta?.config_version} · sha {meta?.config_sha256.slice(0, 8)}</dd>
+            <dl className="tb-prov" aria-label="Provenance">
+              <div>
+                <dt>config</dt>
+                <dd>v{meta?.config_version ?? "…"}</dd>
+              </div>
+              <div>
+                <dt>sha</dt>
+                <dd>{meta?.config_sha256.slice(0, 8) ?? "…"}</dd>
+              </div>
+              <div>
+                <dt>as of</dt>
+                <dd>{meta ? dateShort(meta.as_of) : "…"}</dd>
+              </div>
+              <div>
+                <dt>verified</dt>
+                <dd className="ok">{o ? `${o.verified.offline}/${o.verified.total}` : "…"}</dd>
+              </div>
+            </dl>
+          </div>
+          <div className="hero-grid">
+            <div className="hero-scope" data-tour="scope">
+              <div className="scope-caption" aria-hidden="true">
+                <span>
+                  Scope · <b>{rows?.length ?? "…"}</b> verified records
+                </span>
+                <span>sweep 6 s · hover a blip · click to open</span>
+              </div>
+              {rows ? <Scope rows={rows} segments={segments} onOpen={open} onCross={onCross} /> : <div className="scope-skeleton" aria-busy="true" />}
+              <ScopeLegend />
             </div>
-            <div>
-              <dt>AI role</dt>
-              <dd>one witness, capped at 0.40 of relevance</dd>
+            <div className="hero-side">
+              <p className="hero-lede">
+                <span>Public construction notices from Germany and India.</span> <span className="em">Every fact proven word for word against the source.</span> <span>Scored by a versioned formula, not by a chatbot.</span>
+              </p>
+              <div className="hero-actions">
+                <Link className="btn signal size-l" to="/radar">
+                  Open the radar <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+                <Link className="btn size-l" to={`/gate-lab?record=${encodeURIComponent(rows?.[0]?.id ?? "")}&attack=char_substitution`}>
+                  <ShieldCheck size={16} aria-hidden="true" /> Watch the gate work
+                </Link>
+              </div>
+              <ScanLog lines={lines} paused={paused} onToggle={() => setPaused((p) => !p)} staticRows={rows} checks={checks} />
             </div>
-          </dl>
+          </div>
         </div>
       </section>
 
       <div className="page">
-        <section className="kpi-strip" aria-label="Headline numbers">
-          {o
-            ? kpis.map((k) => (
-                <Link key={k.id} to={k.to} className="kpi-cell" data-testid={`kpi-${k.id}`} title={"title" in k ? (k as { title?: string }).title : undefined}>
-                  <span className="kpi-big">
-                    <CountUp id={`overview-${k.id}`} value={k.value} format={k.fmt} />
-                  </span>
-                  <span className="kpi-label">{k.label}</span>
-                  <span className="kpi-hint">
-                    {k.hint}
-                    {"title" in k && k.id === "cand" && <span className="info-dot" aria-hidden="true">i</span>}
-                  </span>
-                  {"title" in k && k.id === "cand" && <span className="sr-only">{(k as { title?: string }).title}</span>}
-                </Link>
-              ))
-            : Array.from({ length: 6 }).map((_, i) => (
-                <div key={i} className="kpi-cell" aria-busy="true">
-                  <div className="skeleton" style={{ width: "60%", height: 26 }} />
-                  <div className="skeleton" style={{ width: "80%", marginTop: 8 }} />
-                </div>
-              ))}
+        <section className="kpi-band" aria-label="Headline numbers">
+          {o ? (
+            <>
+              <Stat
+                id="cand"
+                testid="kpi-cand"
+                value={int(o.funnel.find((b) => b.key === "candidates")?.count ?? 0)}
+                label="notices through the gate"
+                hint={
+                  <>
+                    {int(o.gate_passed)} passed · {int(-(o.funnel.find((b) => b.key === "gate")?.count ?? 0))} rejected
+                    <span className="info-dot" aria-hidden="true">
+                      i
+                    </span>
+                    <span className="sr-only">{scoredNote}</span>
+                  </>
+                }
+                title={scoredNote}
+                to="/audit"
+                proof="pipeline"
+              />
+              <Stat id="ver" testid="kpi-ver" value={`${o.verified.offline}/${o.verified.total}`} label="verified, offline + live" hint={`live ${o.verified.live}/${o.verified.total} · checked ${dateShort(o.verified.last_live_check)}`} to="/audit" proof="verification" />
+              {o.redteam && <Stat id="rt" testid="kpi-rt" value={`${o.redteam.rejected}/${o.redteam.mutations}`} label="fake quotes rejected" hint={`10 attack types · ${o.redteam.false_rejections} of ${o.redteam.genuine} genuine rejected`} to="/gate-lab" proof="red-team" />}
+              {o.redteam && <Stat id="fz" testid="kpi-fz" value={`${(o.redteam.fuzzy_acceptance_rate * 100).toFixed(1)}%`} label="accepted by fuzzy matching" hint="partial ratio ≥ 90, the usual shortcut" to="/gate-lab" proof="baseline" />}
+              {o.sensitivity && <Stat id="tau" testid="kpi-tau" value={`τ ${o.sensitivity.kendall_tau.mean.toFixed(3)}`} label="ranking stability" hint={`${int(o.sensitivity.runs)} runs, every weight ±20%`} to="/method" proof="sensitivity" />}
+              {tests !== null && <Stat id="tests" testid="kpi-tests" value={int(tests)} label={testsFailing ? `tests, ${testsFailing} failing` : "tests passing"} hint={Object.values(o.tests.suites).map((t) => `${t.counted} ${t.label}`).join(" · ")} title="From the JUnit reports in reports/tests, the same source as the report and slides" to="/audit" proof="test reports" />}
+            </>
+          ) : (
+            Array.from({ length: 6 }).map((_, i) => (
+              <div key={i} className="stat" aria-busy="true">
+                <div className="skeleton" style={{ width: "60%", height: 34 }} />
+                <div className="skeleton" style={{ width: "80%", marginTop: 10 }} />
+              </div>
+            ))
+          )}
         </section>
 
-        <section className="block" aria-labelledby="how-title" data-tour="how">
-          <div className="block-head">
+        <section className="section" aria-labelledby="how-title" data-tour="how">
+          <div className="section-head">
+            <span className="sec-no">01.1</span>
             <h2 id="how-title">How a lead earns its place</h2>
-            <span className="block-note">Real record, real numbers: the top-ranked notice</span>
+            <span className="sec-note">real record, real numbers: the top-ranked notice</span>
           </div>
-          {top ? <HowItWorks detail={top} /> : <div className="how skeleton-block" aria-busy="true" />}
+          {top ? ok ? <Story detail={top} /> : <HowItWorks detail={top} /> : <div className="skeleton-block" style={{ height: 320 }} />}
         </section>
 
-        <section className="block" aria-labelledby="funnel-title" data-tour="funnel">
-          <div className="block-head">
+        <section className="section" aria-labelledby="funnel-title" data-tour="funnel">
+          <div className="section-head">
+            <span className="sec-no">01.2</span>
             <h2 id="funnel-title">From thousands of notices to 50 leads</h2>
-            <span className="block-note">Counted from the shipped files · bar height on a log scale · click a band for details</span>
+            <span className="sec-note">counted from the shipped candidate and exclusion files</span>
           </div>
-          {o ? <Funnel bands={o.funnel} onSelect={(key) => navigate(`/audit?band=${key}#pipeline`)} /> : <div className="skeleton-block" style={{ height: 230 }} />}
+          {o ? <FlowFunnel bands={o.funnel} /> : <div className="skeleton-block" style={{ height: 300 }} />}
         </section>
 
-        <section className="markets" aria-label="Markets">
-          {o &&
-            (["DE", "IN"] as const).map((m) => {
-              const d = o.markets[m];
-              if (!d) return null;
-              const topSeg = Object.entries(d.segments).filter(([s]) => s !== "Unclassified").sort((a, b) => b[1] - a[1])[0];
-              const line =
-                m === "IN"
-                  ? `${d.with_cpv === 0 ? "No CPV codes" : `CPV codes on ${d.with_cpv} of ${d.count}`} and ${d.without_value} of ${d.count} without a published value → lower relevance and confidence, reported as found.`
-                  : `CPV codes on ${d.with_cpv} of ${d.count} and a published value on ${d.count - d.without_value} of ${d.count}: every input of the formula is present.`;
-              return (
-                <article key={m} className={`market-card ${m}`} aria-labelledby={`mk-${m}`}>
-                  <header>
-                    <span className={`mk ${m}`}>{m}</span>
-                    <h2 id={`mk-${m}`}>{m === "DE" ? "Germany · TED" : "India · World Bank"}</h2>
-                    <span className="mono muted">{d.count} records · {d.bands.high ?? 0} high confidence</span>
-                  </header>
-                  <div className="market-grid">
-                    <div>
-                      <div className="mini-label">Opportunity of the {d.count} records</div>
-                      <DotStrip values={d.opportunity} color={m === "DE" ? "var(--de)" : "var(--in)"} label={`${m} opportunity scores`} />
+        <section className="section" aria-labelledby="markets-title">
+          <div className="section-head">
+            <span className="sec-no">01.3</span>
+            <h2 id="markets-title">Two markets, reported as found</h2>
+          </div>
+          <div className="markets">
+            {o &&
+              rows &&
+              (["DE", "IN"] as const).map((m) => {
+                const d = o.markets[m];
+                if (!d) return null;
+                const topSeg = Object.entries(d.segments)
+                  .filter(([s]) => s !== "Unclassified")
+                  .sort((a, b) => b[1] - a[1])[0];
+                const line =
+                  m === "IN"
+                    ? `${d.with_cpv === 0 ? "No CPV codes" : `CPV codes on ${d.with_cpv} of ${d.count}`} and ${d.without_value} of ${d.count} without a published value → lower relevance and confidence, reported as found.`
+                    : `CPV codes on ${d.with_cpv} of ${d.count} and a published value on ${d.count - d.without_value} of ${d.count}: every input of the formula is present.`;
+                const med = [...d.opportunity].sort((a, b) => a - b)[Math.floor((d.opportunity.length - 1) / 2)];
+                return (
+                  <article key={m} className={`market-card ${m}`} aria-labelledby={`mk-${m}`}>
+                    <header>
+                      <span className={`mk ${m}`}>{m}</span>
+                      <h3 id={`mk-${m}`}>{m === "DE" ? "Germany · TED" : "India · World Bank"}</h3>
+                      <span className="mono muted">
+                        {d.count} records · {d.bands.high ?? 0} high <Abbr k="C">confidence</Abbr>
+                      </span>
+                    </header>
+                    <div className="market-big">
+                      <span className="cond">{med.toFixed(1)}</span>
+                      <span className="label-xs">
+                        median <Abbr k="O" />
+                      </span>
                     </div>
-                    <div>
-                      <div className="mini-label">Stage mix</div>
-                      <StackBar counts={d.stages} total={d.count} />
-                      <div className="mini-label" style={{ marginTop: 12 }}>Top segment</div>
-                      <div className="top-seg">
-                        {topSeg ? (
-                          <>
-                            {topSeg[0]} <b className="num">{topSeg[1]}</b>
-                          </>
-                        ) : (
-                          "-"
-                        )}
+                    <Beeswarm rows={rows} market={m} height={70} label={`${m}: opportunity of the ${d.count} records, median ${med.toFixed(1)}`} onOpen={open} />
+                    <div className="market-meta">
+                      <div>
+                        <div className="label-xs">Stage mix</div>
+                        <StackBar counts={d.stages} total={d.count} />
+                      </div>
+                      <div>
+                        <div className="label-xs">Top segment</div>
+                        <div className="top-seg">
+                          {topSeg ? (
+                            <>
+                              {topSeg[0]} <b className="num">{topSeg[1]}</b>
+                            </>
+                          ) : (
+                            "-"
+                          )}
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <p className="market-line">{line}</p>
-                </article>
-              );
-            })}
+                    <p className="market-line">
+                      <Tip content="Counted from the 25 shipped records of this market">
+                        <span tabIndex={0}>{line}</span>
+                      </Tip>
+                    </p>
+                  </article>
+                );
+              })}
+          </div>
         </section>
       </div>
     </div>

@@ -1,4 +1,5 @@
-import { Command, Pause, Play, UserRound } from "lucide-react";
+import { Command, Moon, Pause, Play, Sun, WifiOff } from "lucide-react";
+import { Tip } from "./kit";
 import { motion } from "motion/react";
 import { Fragment, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
@@ -28,91 +29,94 @@ export function LogoMark({ size = 30 }: { size?: number }) {
 }
 
 const NAV = [
-  { to: "/", label: "Overview", match: (p: string) => p === "/" },
-  { to: "/radar", label: "Radar", match: (p: string) => p.startsWith("/radar") || p.startsWith("/records/") },
-  { to: "/gate-lab", label: "Gate Lab", match: (p: string) => p.startsWith("/gate-lab") },
-  { to: "/method", label: "Method", match: (p: string) => p.startsWith("/method") },
-  { to: "/audit", label: "Data & audit", match: (p: string) => p.startsWith("/audit") },
+  { to: "/", no: "01", label: "Overview", match: (p: string) => p === "/" },
+  { to: "/radar", no: "02", label: "Radar", match: (p: string) => p.startsWith("/radar") || p.startsWith("/records/") },
+  { to: "/gate-lab", no: "04", label: "Gate Lab", match: (p: string) => p.startsWith("/gate-lab") },
+  { to: "/method", no: "05", label: "Method", match: (p: string) => p.startsWith("/method") },
+  { to: "/audit", no: "06", label: "Data & audit", match: (p: string) => p.startsWith("/audit") },
 ];
 
 export function Header({ onPalette, onTour }: { onPalette: () => void; onTour: () => void }) {
-  const { reviewer, openReviewerDialog, meta, overview, reduceMotion, setReduceMotion } = useApp();
+  const { reviewer, openReviewerDialog, meta, overview, reduceMotion, setReduceMotion, theme, setTheme } = useApp();
   const { pathname } = useLocation();
   const ok = useMotionOK();
   const v = overview?.verified;
   const allVerified = v && v.offline === v.total && v.live === v.total;
+  const initials = (reviewer || "?")
+    .split(/\s+/)
+    .map((w) => w[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
   return (
     <header className="topbar">
-      <div className="topbar-row">
-        <Link to="/" className="brand" aria-label="Global Business Opportunity Radar">
-          <LogoMark />
-          <span className="brand-text">
-            <span className="brand-title">Global Business Opportunity Radar</span>
-            <span className="brand-sub">Verifiable Fact-vs-AI Opportunity Radar · Construction/Formwork SME</span>
+      <Link to="/" className="brand" aria-label="Global Business Opportunity Radar">
+        <LogoMark />
+        <span className="brand-text">
+          <span className="brand-title">Global Business Opportunity Radar</span>
+          <span className="brand-sub">Verifiable Fact-vs-AI Opportunity Radar · Construction/Formwork SME</span>
+        </span>
+      </Link>
+      <nav className="nav" aria-label="Main">
+        {NAV.map((n) => {
+          const active = n.match(pathname);
+          return (
+            <NavLink key={n.to} to={n.to} end={n.to === "/"} className={active ? "active" : ""} aria-current={active ? "page" : undefined}>
+              <span className="nav-no" aria-hidden="true">
+                {n.no}
+              </span>
+              {n.label}
+              {active && (ok ? <motion.span layoutId="nav-underline" className="nav-underline" transition={{ type: "spring", stiffness: 380, damping: 34 }} /> : <span className="nav-underline" />)}
+            </NavLink>
+          );
+        })}
+      </nav>
+      <div className="topbar-tools">
+        <Tip content={v ? `Verified ${v.offline}/${v.total} offline and ${v.live}/${v.total} live · config v${meta?.config_version} · sha ${meta?.config_sha256.slice(0, 8)} · as of ${meta?.as_of}` : "Loading verification status"}>
+          <span className="status-pill" data-testid="status-strip" tabIndex={0}>
+            <span className={`live-dot ${allVerified ? "ok" : ""}`} aria-hidden="true" />
+            <span>
+              verified <b className="num">{v ? `${v.offline}/${v.total}` : "…"}</b>
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>
+              v<b>{meta?.config_version ?? "…"}</b>
+            </span>
+            <span className="sr-only">as of {meta ? dateShort(meta.as_of) : ""}</span>
           </span>
-        </Link>
-        <div className="status-strip" data-testid="status-strip" aria-label="Data status">
-          <span className={`live-dot ${allVerified ? "ok" : ""}`} aria-hidden="true" />
-          <span>
-            {v ? (
-              <>
-                Verified <b className="num">{v.offline}/{v.total}</b>
-                <span className="dim"> offline · {v.live}/{v.total} live</span>
-              </>
-            ) : (
-              "Verification status loading"
-            )}
-          </span>
-          <span className="sep" aria-hidden="true" />
-          <span title={meta?.config_sha256}>
-            config <b>v{meta?.config_version ?? "…"}</b> <span className="dim mono">{meta?.config_sha256.slice(0, 8)}</span>
-          </span>
-          <span className="sep" aria-hidden="true" />
-          <span>as of <b>{meta ? dateShort(meta.as_of) : "…"}</b></span>
-        </div>
-      </div>
-      <div className="topbar-row tabs-row">
-        <nav className="nav" aria-label="Main">
-          {NAV.map((n) => {
-            const active = n.match(pathname);
-            return (
-              <NavLink key={n.to} to={n.to} end={n.to === "/"} className={active ? "active" : ""} aria-current={active ? "page" : undefined}>
-                {n.label}
-                {active && (ok ? <motion.span layoutId="nav-underline" className="nav-underline" transition={{ type: "spring", stiffness: 520, damping: 40 }} /> : <span className="nav-underline" />)}
-              </NavLink>
-            );
-          })}
-        </nav>
-        <div className="topbar-tools">
+        </Tip>
+        <Tip content="Search records and pages (Ctrl K or ⌘K)">
           <button type="button" className="tool" onClick={onPalette} aria-label="Open command palette (Ctrl+K)" data-tour="palette">
             <Command size={14} aria-hidden="true" />
-            <span>Search</span>
-            <kbd>Ctrl K</kbd>
+            <kbd>K</kbd>
           </button>
+        </Tip>
+        <Tip content="Seven-stop guided tour of the demo">
           <button type="button" className="tool" onClick={onTour} aria-label="Start the guided tour">
             <Play size={14} aria-hidden="true" />
             <span>Tour</span>
           </button>
-          <button
-            type="button"
-            className="tool"
-            aria-pressed={reduceMotion}
-            onClick={() => setReduceMotion(!reduceMotion)}
-            aria-label="Reduce motion"
-            title="Turns every animation into an instant state change and freezes the radar sweep"
-          >
-            <Pause size={14} aria-hidden="true" />
-            <span>Reduce motion</span>
+        </Tip>
+        <Tip content={theme === "console" ? "Switch to the Drawing theme (paper, for bright projectors and print)" : "Switch to the Console theme (dark)"}>
+          <button type="button" className="tool" onClick={() => setTheme(theme === "console" ? "drawing" : "console")} aria-label="Drawing theme" aria-pressed={theme === "drawing"} data-testid="theme-toggle">
+            {theme === "console" ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
           </button>
-          <span className="reviewer">
-            <UserRound size={14} aria-hidden="true" />
-            <span className="sr-only">Reviewer:</span>
-            <strong data-testid="reviewer-name">{reviewer || "not set"}</strong>
-            <button type="button" className="linklike on-dark" onClick={openReviewerDialog}>
-              change
-            </button>
+        </Tip>
+        <Tip content="Turn every animation into an instant change and freeze the radar sweep">
+          <button type="button" className="tool" aria-pressed={reduceMotion} onClick={() => setReduceMotion(!reduceMotion)} aria-label="Reduce motion">
+            <Pause size={14} aria-hidden="true" />
+          </button>
+        </Tip>
+        <span className="reviewer">
+          <span className="avatar" aria-hidden="true">
+            {initials}
           </span>
-        </div>
+          <span className="sr-only">Reviewer:</span>
+          <strong data-testid="reviewer-name">{reviewer || "not set"}</strong>
+          <button type="button" className="linklike" onClick={openReviewerDialog}>
+            change
+          </button>
+        </span>
       </div>
     </header>
   );
@@ -126,7 +130,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <span>
-        TED, Tenders Electronic Daily, Publications Office of the EU ·{" "}
+        TED, Publications Office of the EU ·{" "}
         <a href={ted?.licence_url ?? "#"} target="_blank" rel="noreferrer">
           Commission Decision 2011/833/EU
         </a>
@@ -139,7 +143,10 @@ export function Footer() {
       </span>
       <span className="mono">snapshot {snapshot ? dateShort(snapshot) : "…"}</span>
       <span className="mono">
-        config v{meta?.config_version ?? "…"} · as of {meta?.as_of ?? "…"}
+        config v{meta?.config_version ?? "…"} · sha {meta?.config_sha256.slice(0, 8) ?? "…"}
+      </span>
+      <span className="offline">
+        <WifiOff size={12} aria-hidden="true" /> runs offline
       </span>
     </footer>
   );
