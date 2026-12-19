@@ -55,32 +55,33 @@ function RetentionChart({ histogram, runs }: { histogram: Record<string, number>
   const keys = Array.from({ length: 11 }, (_, i) => String(i));
   const max = Math.max(1, ...keys.map((k) => histogram[k] ?? 0));
   const w = 440;
-  const h = 170;
+  const h = 190;
+  const base = h - 40;
   const bw = (w - 40) / keys.length;
   return (
     <svg className="chart" viewBox={`0 0 ${w} ${h}`} role="img" aria-label="Distribution of how many of the baseline top-10 records stay in the top 10 under weight perturbation">
-      <line className="axis" x1={30} y1={h - 24} x2={w - 6} y2={h - 24} />
+      <line className="axis" x1={30} y1={base} x2={w - 6} y2={base} />
       {keys.map((k, i) => {
         const v = histogram[k] ?? 0;
-        const bh = ((h - 44) * v) / max;
+        const bh = ((base - 24) * v) / max;
         const x = 32 + i * bw;
         return (
           <g key={k}>
-            <rect className="bar" x={x + 3} y={h - 24 - bh} width={bw - 6} height={bh} rx={2}>
+            <rect className="bar" x={x + 3} y={base - bh} width={bw - 6} height={bh} rx={2}>
               <title>{`${k} of 10 retained in ${v} of ${runs} runs`}</title>
             </rect>
             {v > 0 && (
-              <text x={x + bw / 2} y={h - 28 - bh} textAnchor="middle">
+              <text x={x + bw / 2} y={base - 4 - bh} textAnchor="middle">
                 {v}
               </text>
             )}
-            <text x={x + bw / 2} y={h - 10} textAnchor="middle">
+            <text x={x + bw / 2} y={base + 14} textAnchor="middle">
               {k}
             </text>
           </g>
         );
       })}
-      <text x={w / 2} y={h - 0} textAnchor="middle">baseline top-10 records still in the top 10 (per market)</text>
+      <text x={w / 2} y={h - 4} textAnchor="middle">baseline top-10 records still in the top 10 (per market and run)</text>
     </svg>
   );
 }

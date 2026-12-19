@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Global Business Opportunity Radar: technical report</title>
+<style>
+@font-face { font-family: "Plex"; src: local("IBM Plex Sans"), url("../web/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Plex"; src: local("IBM Plex Sans Medium"), url("../web/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Plex"; src: local("IBM Plex Sans SemiBold"), url("../web/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "PlexMono"; src: local("IBM Plex Mono"), url("../web/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@page { size: A4; margin: 15mm 16mm 15mm 16mm; @bottom-right { content: counter(page); } }
+html { font-family: "Plex", "Helvetica Neue", Arial, sans-serif; font-size: 10pt; line-height: 1.38; color: #1c2430; }
+body { margin: 0; }
+h1 { font-size: 17pt; font-weight: 600; margin: 0 0 2pt; letter-spacing: -0.2pt; }
+.subtitle { color: #5f6b7a; font-size: 10pt; margin-bottom: 8pt; }
+.meta { font-size: 8.5pt; color: #5f6b7a; border-top: 1px solid #d9dee5; border-bottom: 1px solid #d9dee5; padding: 4pt 0; margin-bottom: 8pt; display: flex; justify-content: space-between; }
+h2 { font-size: 11.5pt; font-weight: 600; margin: 9pt 0 3pt; color: #0f5c6e; break-after: avoid; }
+p { margin: 0 0 5pt; text-align: left; }
+ul, ol { margin: 0 0 5pt; padding-left: 14pt; }
+li { margin-bottom: 1.5pt; }
+table { border-collapse: collapse; width: 100%; margin: 3pt 0 6pt; font-size: 8.8pt; break-inside: avoid; }
+th { text-align: left; font-weight: 500; color: #5f6b7a; border-bottom: 1px solid #c8ced6; padding: 2.5pt 4pt; }
+td { border-bottom: 1px solid #e7eaef; padding: 2.5pt 4pt; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.mono, code { font-family: "PlexMono", Menlo, monospace; font-size: 8.3pt; }
+.formula { font-family: "PlexMono", Menlo, monospace; font-size: 8.1pt; background: #f1f3f6; border-left: 2px solid #0f5c6e; padding: 4pt 6pt; margin: 3pt 0 5pt; white-space: pre-wrap; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin: 4pt 0 6pt; }
+.kpi { border: 1px solid #d9dee5; border-radius: 3pt; padding: 4pt 6pt; }
+.kpi b { display: block; font-size: 13pt; font-weight: 600; }
+.kpi span { font-size: 8pt; color: #5f6b7a; }
+figure { margin: 4pt 0 6pt; break-inside: avoid; }
+figcaption { font-size: 8pt; color: #5f6b7a; margin-top: 2pt; }
+figure img { width: 100%; border: 1px solid #d9dee5; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+.note { font-size: 8.3pt; color: #5f6b7a; }
+.refs { font-size: 7.8pt; color: #5f6b7a; }
+.refs li { margin-bottom: 1pt; }
+svg text { font-family: "Plex", Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Global Business Opportunity Radar</h1>
+<div class="subtitle">Verifiable Fact-vs-AI Opportunity Radar for a construction and formwork SME, Germany and India. Technical report, GIZ AI Innovation Challenge 2027, Ch II.</div>
+<div class="meta"><span>Tanish Shitanshu</span><span>As-of date ${as_of} · scoring config v${config_version} (sha256 ${config_sha})</span></div>
+
+<h2>1. Problem and client assumptions</h2>
+<p>A German formwork SME that sells and rents formwork and falsework systems has a small sales team and needs a short, trustworthy list of projects that will need formwork soon, in its home market and in one growth market. Official procurement notices are the best open signal of that demand, but they are long, multilingual and noisy. Language models can sift them, but they also invent plausible details. This pilot therefore separates two things strictly: <b>facts</b>, which must be proven word for word against the official source, and <b>scores</b>, which are computed from those facts and labelled as model output. No company brief was supplied, so the assumptions are stated in section 8 and in the app.</p>
+
+<h2>2. Market selection</h2>
+<p><b>Germany (home market).</b> It is the SME's own legal and language environment, and EU-threshold notices are fully open through TED. Destatis reports ${cite_germany_orders_value} of ${cite_germany_orders_claim} [1]. Overall construction investment changed by ${cite_germany_investment_value} in real terms, the fifth decline in a row, but ${cite_germany_investment_note} [2]. Concrete-intensive infrastructure is exactly where formwork demand sits.</p>
+<p><b>India (growth market).</b> India has ${cite_india_capex_value} of ${cite_india_capex_claim} [3]. It is a GIZ programme country, and engineered and aluminium formwork is replacing timber on high-rise and infrastructure sites. Works financed by the World Bank use procedures open to foreign firms and are published under an open licence. <b>Rejected alternatives:</b> Germany plus Austria or Poland (same data source, no global angle); UAE or Saudi Arabia (strong demand, but no openly licensed tender data); Vietnam or Indonesia (weaker open-data access).</p>
+
+<h2>3. Sources and terms compliance</h2>
+<table>
+<tr><th>Source</th><th>Market</th><th>Access</th><th>Licence (verified at build time)</th><th class=n>Notices fetched</th></tr>
+<tr><td>TED, Tenders Electronic Daily</td><td>DE</td><td>Search API v3, anonymous</td><td>European Commission reuse notice (Decision 2011/833/EU), listed on data.europa.eu</td><td class=n>${DE_candidates}</td></tr>
+<tr><td>World Bank procurement notices</td><td>IN</td><td>procnotices API, civil works</td><td>CC BY 4.0 (World Bank dataset terms, default licence)</td><td class=n>${fetched_in}</td></tr>
+</table>
+<p class="note">Official APIs only, at most 2 requests per second per host, backoff and caching. The TED website answers automated clients with a browser challenge, which the radar does not bypass: text and live re-checks use the official API. Contact fields are dropped at ingestion. ${excluded_privacy} Indian awards whose winner is an individual (sole proprietor) were excluded and their text was never stored. Emails, phone numbers and named contact persons are redacted from every shipped snapshot.</p>
+
+<h2>4. Architecture: fact layer, rule layer, model layer</h2>
+<figure>
+<svg viewBox="0 0 760 150" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pipeline">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5f6b7a"/></marker></defs>
+<g font-size="10" fill="#1c2430">
+<rect x="4" y="44" width="92" height="46" rx="4" fill="#f1f3f6" stroke="#c8ced6"/><text x="50" y="63" text-anchor="middle">Official APIs</text><text x="50" y="77" text-anchor="middle" font-size="8.5" fill="#5f6b7a">TED · World Bank</text>
+<rect x="118" y="44" width="104" height="46" rx="4" fill="#f1f3f6" stroke="#c8ced6"/><text x="170" y="63" text-anchor="middle">Snapshot + hash</text><text x="170" y="77" text-anchor="middle" font-size="8.5" fill="#5f6b7a">PII redacted</text>
+<rect x="244" y="44" width="104" height="46" rx="4" fill="#fff" stroke="#9a6a12" stroke-dasharray="4 3"/><text x="296" y="63" text-anchor="middle">Proposer</text><text x="296" y="77" text-anchor="middle" font-size="8.5" fill="#9a6a12">quote + evidence</text>
+<rect x="370" y="34" width="124" height="66" rx="4" fill="#e6f2ea" stroke="#2f7d4f" stroke-width="1.5"/><text x="432" y="58" text-anchor="middle" font-weight="600">Citation gate</text><text x="432" y="72" text-anchor="middle" font-size="8.5" fill="#2f7d4f">10 deterministic checks</text><text x="432" y="85" text-anchor="middle" font-size="8.5" fill="#2f7d4f">no model inside</text>
+<rect x="516" y="10" width="116" height="38" rx="4" fill="#fff" stroke="#4a5668"/><text x="574" y="33" text-anchor="middle">Facts (verified)</text>
+<rect x="516" y="56" width="116" height="38" rx="4" fill="#fff" stroke="#c8ced6"/><text x="574" y="79" text-anchor="middle">Rules (derived)</text>
+<rect x="516" y="102" width="116" height="38" rx="4" fill="#fffdf8" stroke="#9a6a12" stroke-dasharray="4 3"/><text x="574" y="119" text-anchor="middle">Scores R, O, C</text><text x="574" y="132" text-anchor="middle" font-size="8" fill="#9a6a12">config v${config_version} · AI capped</text>
+<rect x="654" y="44" width="100" height="46" rx="4" fill="#e3eff2" stroke="#0f5c6e"/><text x="704" y="63" text-anchor="middle">Radar app</text><text x="704" y="77" text-anchor="middle" font-size="8.5" fill="#0f5c6e">review · export</text>
+<text x="432" y="122" text-anchor="middle" font-size="8.5" fill="#b42318">fail → rejected with reason code</text>
+</g>
+<g stroke="#5f6b7a" stroke-width="1.2" fill="none" marker-end="url(#a)">
+<path d="M96 67H116"/><path d="M222 67H242"/><path d="M348 67H368"/><path d="M494 52L514 29"/><path d="M494 67H514"/><path d="M494 84L514 121"/><path d="M632 67H652"/><path d="M432 100V110"/>
+</g>
+</svg>
+<figcaption>Figure 1. AI proposes, the gate verifies, the formula decides. Every record keeps three separate objects: <i>facts</i> (each value found in the source by check G8), <i>derived</i> (deterministic rules: stage, demand type, segment, EUR value) and <i>assessment</i> (scores with a full receipt).</figcaption>
+</figure>
+<p>The <b>citation gate</b> runs ten named checks with reason codes. G1 checks that the source host is allowlisted. G2 recomputes the snapshot hash to detect tampering. G3 requires the fact quote to be an exact substring of the snapshot after a fixed normalisation (Unicode NFKC, quote and dash variants, whitespace), case-sensitive, with no fuzzy matching. G4 limits quotes to 8 to 60 words. G5 rejects ellipsis or bracket edits. G6 rejects personal data. G7 checks that the date is inside the window and present in the source. G8 requires every fact value (title, buyer, winner, value, currency, CPV, dates) to appear in the source. G9 binds every evidence span to the keyword it claims. G10 confirms that the canonical URL is reachable and the notice exists in the official API. <code>radar verify</code> re-runs the gate offline against the shipped snapshots; <code>--live</code> re-fetches the sources. Quote selection prefers sentences that occur in only one notice, so boilerplate cannot serve as proof.</p>
+
+<h2>5. Scoring model (configuration v${config_version}, versioned and hash-locked)</h2>
+<div class="formula">R = 100 · [1 − (1 − w_cat)(1 − w_kw)(1 − w_sem)] · (1 − p),   w_sem = 0.40 · clip((s − 0.20) / 0.40, 0, 1)
+O = 100 · r^${exp_relevance} · S^${exp_size_fit} · T^${exp_timing} · A^${exp_actionability},   T = stage weight · 0.5^(age / half-life)
+C = coverage of inputs × agreement of witnesses</div>
+<p><b>Relevance</b> answers "does this project need formwork?". Three independent witnesses are combined with a noisy-OR. The category witness uses official CPV codes, verified against the EU vocabulary, where there is no formwork code. The keyword witness uses German and English terms, but only inside gate-verified spans. The semantic witness is the AI part: embedding similarity (${model}, revision ${model_rev}) to fixed formwork prototype texts. Within each family only the strongest signal counts, so repeated mentions do not stack. The AI witness is capped at 0.40, so a model alone can never lift relevance above 40. A penalty applies for design-only, maintenance-only or renovation work. <b>Opportunity</b> answers "is it worth chasing now?". It is a weighted product of relevance, size fit (EUR 1M to 50M is the SME sweet spot), timing (contract awards decay with a 60-day half-life, because FIDIC contracts start within 42 days of acceptance) and actionability (a named contact and access for foreign bidders). The product form means one weak factor pulls the score down, which matches sales reality. Values are converted with ECB reference rates of ${fx_date} (1 EUR = ${fx_usd} USD = ${fx_inr} INR). All weights live in <code>config/scoring/v1.0.0.yaml</code>. Its SHA-256 is pinned in a lock file, and the loader refuses an edited copy, so changing a weight requires a new version. Every record stores the config version and hash.</p>
+
+<h2>6. Results</h2>
+<div class="kpis">
+<div class="kpi"><b>${DE_records} + ${IN_records}</b><span>records, all gate-passed, all URLs live-checked</span></div>
+<div class="kpi"><b>${candidates}</b><span>candidates scored (${rejected_total} rejected by the gate)</span></div>
+<div class="kpi"><b>${rt_rate}</b><span>of ${rt_mutations} hallucinated quotes rejected</span></div>
+<div class="kpi"><b>${tests_total}</b><span>automated tests (${tests_unit} unit and API, ${tests_e2e} browser)</span></div>
+</div>
+<p><b>Dataset.</b> Germany: ${DE_stages}, published ${DE_date_min} to ${DE_date_max}. Opportunity scores range from ${DE_o_min} to ${DE_o_max} (median ${DE_o_med}), with ${DE_high} high-confidence records and a median value of ${DE_value_med}. India: ${IN_stages}, published ${IN_date_min} to ${IN_date_max}. Opportunity scores range from ${IN_o_min} to ${IN_o_max} (median ${IN_o_med}), with ${IN_high} high-confidence records; ${IN_no_value} Indian records publish no value. India scores lower because World Bank works in the window are smaller and older. This is reported as it is, not tuned away. Demand is indirect in all ${records} records (${direct_total} direct). Formwork is procured inside shell and concrete works lots, so the winning contractor is the customer. Gate rejections among real candidates: ${rejections}.</p>
+<div class="two">
+<div>
+<p><b>Red-team.</b> Ten mutation operators were applied to all ${rt_genuine} genuine quotes. The gate rejected ${rt_rejected} of ${rt_mutations} hallucinated quotes (${rt_rate}) and falsely rejected ${rt_false} genuine quotes (${rt_false_rate}). As a baseline, a fuzzy matcher (partial ratio of at least ${rt_fuzzy_threshold}) would have accepted ${rt_fuzzy} of them (${rt_fuzzy_rate}). These include ${rt_number_alteration_fuzzy} of ${rt_number_alteration_n} altered numbers and ${rt_char_substitution_fuzzy} of ${rt_char_substitution_n} one-character edits. This is why the gate uses exact matching after normalisation.</p>
+<table><tr><th>Operator</th><th class=n>Applied</th><th class=n>Gate rejected</th><th class=n>Fuzzy accepted</th></tr>
+${rt_table_rows}
+</table>
+</div>
+<div>
+<p><b>Weight sensitivity.</b> In ${sens_runs} Monte Carlo runs (seed ${sens_seed}), every weight and exponent was perturbed by ±20 %. The mean Kendall tau against the baseline ranking is ${sens_tau} (5th to 95th percentile ${sens_tau_p5} to ${sens_tau_p95}). On average ${sens_ret} of the top 10 per market stay in the top 10, and in ${sens_ret_8plus} of runs at least 8 do. Of the selected records, ${sens_sel_de} (DE) and ${sens_sel_in} (IN) stay in the top 25. The ranking is therefore not an artefact of exact weights.</p>
+<p><b>Ablation</b> (pool of ${abl_pool} eligible candidates).</p>
+<table><tr><th>Variant</th><th class=n>Kendall tau</th><th class=n>Selection kept</th></tr>
+<tr><td>Without the AI semantic witness</td><td class=n>${abl_no_semantic_tau}</td><td class=n>${abl_no_semantic_sel}</td></tr>
+<tr><td>Without size fit</td><td class=n>${abl_no_size_fit_tau}</td><td class=n>${abl_no_size_fit_sel}</td></tr>
+<tr><td>Without timing</td><td class=n>${abl_no_timing_tau}</td><td class=n>${abl_no_timing_sel}</td></tr>
+</table>
+<p>Timing drives the ranking most; the AI witness changes it least. Embedding similarity is high for almost any construction text (median cosine ${sem_med}; 10th to 90th percentile ${sem_p10} to ${sem_p90}), so the capped witness adds breadth rather than discrimination. Removing it would push ${abl_no_semantic_below} pool candidates below the relevance threshold.</p>
+</div>
+</div>
+<figure>
+<img src="screenshots/02_record_1440.png" alt="Record view with source facts and model assessment">
+<figcaption>Figure 2. Record view: verified source facts with the quote highlighted inside the stored source text (offsets and snapshot hash), and the visually separate model assessment with its score receipt.</figcaption>
+</figure>
+
+<h2>7. Limitations and next steps</h2>
+<ul>
+<li>Public procurement is a proxy: private projects, and below-threshold German notices from the national service, are not yet covered. The national open-data API (oeffentlichevergabe.de) and further multilateral sources are the next ingestion targets.</li>
+<li>The semantic witness discriminates weakly. A domain-tuned embedding model, or a gated LLM proposer whose rejection rate is reported, is the next model step; the gate and the cap stay in place.</li>
+<li>This is a single-user local pilot with no login by design. A reviewer name is recorded in the audit log. A multi-user sales team needs SSO, roles and a scheduled ingest with alerts.</li>
+</ul>
+
+<h2>8. Assumptions</h2>
+<ol>
+<li>Client: a German formwork SME selling and renting formwork and falsework, with a small sales team.</li>
+<li>Opportunity: a public notice signalling near-term formwork demand, either direct (formwork supply or hire) or indirect (works whose contractor needs formwork).</li>
+<li>As-of date ${as_of}; the window is the preceding 365 days. SME sweet spot: EUR 1M to 50M. Values converted at fixed ECB rates (${fx_date}).</li>
+<li>World Bank-financed works stand in for the Indian public market, because their notices are openly licensed. Awards won by individuals are excluded for privacy.</li>
+</ol>
+<ol class="refs">
+<li>${cite_germany_orders_source}. ${cite_germany_orders_url}</li>
+<li>${cite_germany_investment_source}. ${cite_germany_investment_url}</li>
+<li>${cite_india_capex_source}. ${cite_india_capex_url}</li>
+</ol>
+</body>
+</html>

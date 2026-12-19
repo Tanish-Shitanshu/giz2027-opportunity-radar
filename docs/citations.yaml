@@ -1,0 +1,17 @@
+# External figures used in the technical report and slides. Each was read from the cited page on 2026-12-19.
+india_capex:
+  value: "INR 12.2 lakh crore"
+  claim: "public capital expenditure budgeted for FY 2026-27 to sustain infrastructure creation"
+  source: "Invest India (Government of India), India's Union Budget FY 2026-27: key highlights, 1 February 2026"
+  url: "https://www.investindia.gov.in/team-india-blogs/indias-union-budget-fy-2026-27-key-highlights"
+germany_orders:
+  value: "EUR 113.0 billion"
+  claim: "order intake in the German main construction trade (Bauhauptgewerbe) in 2025, +6.8 % real and +9.2 % nominal on 2024; civil engineering orders reached a new record"
+  source: "Destatis, press release no. 061, 25 February 2026"
+  url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_061_441.html"
+germany_investment:
+  value: "-0.9 %"
+  claim: "real change in German construction investment in 2025, the fifth decline in a row"
+  note: "investment in non-residential structures such as roads, bridges, factories and offices rose"
+  source: "Destatis, press release no. 017, 15 January 2026"
+  url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_017_811.html"

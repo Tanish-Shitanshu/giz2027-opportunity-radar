@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Global Business Opportunity Radar: slides</title>
+<style>
+@font-face { font-family: "Plex"; src: url("../web/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Plex"; src: url("../web/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Plex"; src: url("../web/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "PlexMono"; src: url("../web/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@page { size: 13.333in 7.5in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; font-family: "Plex", Arial, sans-serif; color: #1c2430; }
+.slide { width: 13.333in; height: 7.5in; padding: 0.55in 0.7in 0.5in; position: relative; page-break-after: always; overflow: hidden; background: #fff; }
+.slide:last-child { page-break-after: auto; }
+.kicker { font-size: 13pt; color: #0f5c6e; font-weight: 600; letter-spacing: 0.3pt; margin-bottom: 6pt; }
+h1 { font-size: 30pt; font-weight: 600; margin: 0 0 14pt; letter-spacing: -0.4pt; line-height: 1.15; }
+h2 { font-size: 16pt; font-weight: 600; margin: 0 0 8pt; }
+p, li { font-size: 15pt; line-height: 1.4; }
+ul { margin: 0; padding-left: 20pt; }
+li { margin-bottom: 7pt; }
+.foot { position: absolute; left: 0.7in; right: 0.7in; bottom: 0.28in; display: flex; justify-content: space-between; font-size: 10pt; color: #8a94a3; border-top: 1px solid #e7eaef; padding-top: 6pt; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4in; align-items: start; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.25in; }
+.card { border: 1px solid #d9dee5; border-radius: 6pt; padding: 12pt 14pt; }
+.card.fact { border-left: 4px solid #4a5668; }
+.card.model { border: 1.5px dashed #c9a75e; background: #fffdf8; }
+.card.gate { background: #e6f2ea; border-color: #b9dbc6; }
+.big { font-size: 34pt; font-weight: 600; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.big.ok { color: #2f7d4f; }
+.big.warn { color: #b42318; }
+.label { font-size: 12pt; color: #5f6b7a; margin-top: 4pt; }
+.shot { width: 100%; border: 1px solid #d9dee5; border-radius: 6pt; }
+table { border-collapse: collapse; width: 100%; font-size: 13pt; }
+th { text-align: left; color: #5f6b7a; font-weight: 500; border-bottom: 1px solid #c8ced6; padding: 5pt 6pt; }
+td { border-bottom: 1px solid #e7eaef; padding: 5pt 6pt; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.mono { font-family: "PlexMono", monospace; }
+.formula { font-family: "PlexMono", monospace; font-size: 13pt; background: #f1f3f6; border-left: 3px solid #0f5c6e; padding: 8pt 12pt; margin: 6pt 0 10pt; }
+.muted { color: #5f6b7a; }
+.tag { display: inline-block; font-size: 10pt; font-weight: 700; letter-spacing: 0.8pt; text-transform: uppercase; padding: 2pt 7pt; border-radius: 4pt; }
+.tag.v { color: #2f7d4f; background: #e6f2ea; }
+.tag.m { color: #9a6a12; background: #f8f0df; }
+.flow { display: flex; align-items: center; gap: 10pt; margin: 10pt 0 18pt; }
+.flow .step { flex: 1; border: 1px solid #c8ced6; border-radius: 6pt; padding: 12pt; text-align: center; font-size: 14pt; }
+.flow .arrow { color: #8a94a3; font-size: 20pt; }
+.flow .step small { display: block; font-size: 11pt; color: #5f6b7a; margin-top: 3pt; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">GIZ AI Innovation Challenge 2027 · Ch II · Verifiable Fact-vs-AI Opportunity Radar</div>
+  <h1>Which construction projects will need formwork next, and can we prove every fact?</h1>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li>Client: a German formwork SME with a small sales team, looking for a ranked lead list.</li>
+        <li><b>Germany</b>, the home market: ${cite_germany_orders_value} of construction orders in 2025, with civil engineering at a record high (Destatis).</li>
+        <li><b>India</b>, the growth market: ${cite_india_capex_value} of public capex budgeted for FY27 (Government of India). Openly licensed World Bank works.</li>
+        <li>Official, terms-compliant APIs only: TED and the World Bank.</li>
+      </ul>
+    </div>
+    <div class="grid2" style="gap:0.2in">
+      <div class="card"><div class="big">${DE_records}</div><div class="label">German records from ${DE_candidates} TED candidates</div></div>
+      <div class="card"><div class="big">${IN_records}</div><div class="label">Indian records from ${fetched_in} World Bank notices</div></div>
+      <div class="card"><div class="big">${high_total}</div><div class="label">records with high confidence</div></div>
+      <div class="card"><div class="big">${tests_total}</div><div class="label">automated tests, all passing</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Tanish Shitanshu</span><span>As of ${as_of} · config v${config_version}</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Architecture</div>
+  <h1>AI proposes, the gate verifies, the formula decides</h1>
+  <div class="flow">
+    <div class="step">Official APIs<small>TED · World Bank</small></div><div class="arrow">&#8594;</div>
+    <div class="step">Snapshot + SHA-256<small>personal data redacted</small></div><div class="arrow">&#8594;</div>
+    <div class="step">Proposer<small>quote and evidence spans</small></div><div class="arrow">&#8594;</div>
+    <div class="step" style="background:#e6f2ea;border-color:#2f7d4f"><b>Citation gate</b><small>10 rules, no model</small></div><div class="arrow">&#8594;</div>
+    <div class="step">Formula<small>config v${config_version}, hash-locked</small></div>
+  </div>
+  <div class="grid3">
+    <div class="card fact"><span class="tag v">Facts</span><p>Only values found word for word in the official notice: title, buyer, winner, value, CPV codes, dates, the quote. Every one is checked by the gate.</p></div>
+    <div class="card"><span class="tag" style="color:#3d4756;background:#f1f3f6">Rules</span><p>Deterministic derivations: stage, demand type, segment, EUR value. Each one shows the rule that produced it.</p></div>
+    <div class="card model"><span class="tag m">Model</span><p>Relevance, opportunity and confidence, each with a full receipt. The AI witness is capped, so it can never decide a lead alone.</p></div>
+  </div>
+  <div class="foot"><span>Global Business Opportunity Radar</span><span>2 / 6</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Citation gate and red-team</div>
+  <h1>${rt_rejected} of ${rt_mutations} hallucinated quotes rejected; ${rt_false} genuine quotes lost</h1>
+  <div class="grid2">
+    <div>
+      <div class="grid2" style="gap:0.2in;margin-bottom:14pt">
+        <div class="card gate"><div class="big ok">${rt_rate}</div><div class="label">gate rejection of ${rt_operators} hallucination types</div></div>
+        <div class="card"><div class="big warn">${rt_fuzzy_rate}</div><div class="label">would pass a "close enough" fuzzy matcher (score of at least ${rt_fuzzy_threshold})</div></div>
+      </div>
+      <ul>
+        <li>Exact substring match after a fixed normalisation; case-sensitive; no fuzzy matching.</li>
+        <li>Every fact value must also be present in the source (check G8), and every evidence span must contain its keyword (G9).</li>
+        <li>A fuzzy matcher accepts ${rt_number_alteration_fuzzy} of ${rt_number_alteration_n} altered numbers. The gate accepts none.</li>
+      </ul>
+    </div>
+    <img class="shot" src="screenshots/04_gatelab_1440.png" alt="Gate Lab">
+  </div>
+  <div class="foot"><span>Global Business Opportunity Radar</span><span>3 / 6</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Scoring model</div>
+  <h1>Four questions, one transparent formula</h1>
+  <div class="grid2">
+    <div>
+      <div class="formula">R = 100·[1−(1−w_cat)(1−w_kw)(1−w_sem)]·(1−p)<br>O = 100·r^${exp_relevance}·S^${exp_size_fit}·T^${exp_timing}·A^${exp_actionability}</div>
+      <table>
+        <tr><th>Question</th><th>Factor</th></tr>
+        <tr><td>Does it need formwork?</td><td>Relevance: CPV, verified keywords, AI (capped at 0.40)</td></tr>
+        <tr><td>Is it our size?</td><td>Size fit: EUR 1M to 50M sweet spot</td></tr>
+        <tr><td>Is it happening now?</td><td>Timing: stage weight and half-life</td></tr>
+        <tr><td>Can we act on it?</td><td>Actionability: named contact, access</td></tr>
+      </table>
+    </div>
+    <div>
+      <ul>
+        <li>Noisy-OR: independent evidence adds up, but a repeated signal does not stack.</li>
+        <li>Weighted product: one weak factor sinks the score, as it does in sales.</li>
+        <li>Confidence = how much evidence is present × whether the witnesses agree.</li>
+        <li>All weights live in versioned YAML. The SHA-256 is pinned, and an edited file is refused.</li>
+      </ul>
+      <div class="card model" style="margin-top:14pt">
+        <span class="tag m">Score receipt · top German lead</span>
+        <p style="font-size:13pt;margin:6pt 0 0">${top_DE_title} (${top_DE_value})<br>
+        Witnesses: category ${top_DE_w1}, keyword ${top_DE_w2} ("${top_DE_kw}"), AI ${top_DE_w3}<br>
+        <b>R ${top_DE_r} · O ${top_DE_o} · C ${top_DE_c}</b></p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Global Business Opportunity Radar</span><span>4 / 6</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Results and validation</div>
+  <h1>The ranking is robust; timing drives it, AI only nudges it</h1>
+  <div class="grid2">
+    <div>
+      <table>
+        <tr><th>Check</th><th class=n>Result</th></tr>
+        <tr><td>Weight perturbation ±20 %, ${sens_runs} runs: Kendall tau</td><td class=n>${sens_tau}</td></tr>
+        <tr><td>Top 10 retained under perturbation</td><td class=n>${sens_ret} of 10</td></tr>
+        <tr><td>Without the AI witness: selection kept</td><td class=n>${abl_no_semantic_sel}</td></tr>
+        <tr><td>Without size fit: selection kept</td><td class=n>${abl_no_size_fit_sel}</td></tr>
+        <tr><td>Without timing: selection kept</td><td class=n>${abl_no_timing_sel}</td></tr>
+      </table>
+      <p class="muted" style="font-size:13pt">Germany: median opportunity ${DE_o_med}, all fresh awards. India: median ${IN_o_med}; the works are smaller and older and ${IN_no_value} records publish no value. Reported as found.</p>
+    </div>
+    <img class="shot" src="screenshots/01_radar_1440.png" alt="Radar">
+  </div>
+  <div class="foot"><span>Global Business Opportunity Radar</span><span>5 / 6</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Business value and next steps</div>
+  <h1>A lead list a sales team can trust, and an auditor can re-check</h1>
+  <div class="grid2">
+    <div>
+      <h2>Value now</h2>
+      <ul>
+        <li>${records} ranked, source-proven leads across two markets, exportable to CSV and JSON for the CRM.</li>
+        <li>Each lead shows why it ranks where it does, and where in the notice the evidence sits.</li>
+        <li>Runs offline; <span class="mono">radar verify</span> re-proves every fact in seconds.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Next</h2>
+      <ul>
+        <li>Add the German national notice service (below EU threshold) and further development banks.</li>
+        <li>A domain-tuned model and a gated LLM proposer, keeping the gate and the cap.</li>
+        <li>Multi-user SSO, roles, and a scheduled ingest with alerts for the sales team.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Global Business Opportunity Radar</span><span>6 / 6</span></div>
+</section>
+</body>
+</html>
