@@ -191,6 +191,46 @@ def numbers() -> dict[str, Any]:
         n[f"abl_{key}_below"] = v["falls_below_min_relevance"]
     n["abl_pool"] = abl["pool_size"]
 
+    sem_cfg = scoring["relevance"]["witness_semantic"]
+    n["s_low"], n["s_high"], n["sem_cap"] = sem_cfg["s_low"], sem_cfg["s_high"], f"{sem_cfg['cap']:.2f}"
+    n["s_span"] = f"{sem_cfg['s_high'] - sem_cfg['s_low']:.4f}"
+    cmp = json.loads((REPORTS_DIR / "config_comparison.json").read_text(encoding="utf-8"))
+    base_cfg = load_scoring(cmp["base_version"])
+    n["cmp_base"], n["cmp_new"] = cmp["base_version"], cmp["new_version"]
+    n["cmp_base_sha"] = cmp["base_sha256"][:12]
+    n["base_s_low"] = base_cfg["relevance"]["witness_semantic"]["s_low"]
+    n["base_s_high"] = base_cfg["relevance"]["witness_semantic"]["s_high"]
+    for side in ("base", "new"):
+        w = cmp["semantic_witness"][side]
+        n[f"cmp_{side}_w_med"], n[f"cmp_{side}_w_iqr"] = w["median"], w["iqr"]
+        n[f"cmp_{side}_w_p10"], n[f"cmp_{side}_w_p90"] = w["p10"], w["p90"]
+        n[f"cmp_{side}_w_zero"] = _pct(w["share_near_zero"])
+        ab = cmp["ai_ablation"][side]
+        n[f"cmp_{side}_abl_sel"] = _pct(ab["selection_overlap"], 0)
+        n[f"cmp_{side}_abl_tau"] = f"{ab['kendall_tau']:.3f}"
+        n[f"cmp_{side}_abl_shift"] = f"{ab['mean_abs_rank_shift']:.1f}"
+        n[f"cmp_{side}_abl_below"] = ab["falls_below_min_relevance"]
+    n["cmp_rank_agree"] = cmp["semantic_rank_agreement"]
+    n["cmp_r_mean"] = cmp["relevance"]["mean_change"]
+    n["cmp_fell"], n["cmp_rose"] = (
+        cmp["relevance"]["fell_below_threshold"],
+        cmp["relevance"]["rose_above_threshold"],
+    )
+    n["cmp_tau_de"], n["cmp_tau_in"] = (
+        cmp["opportunity_kendall_tau"]["DE"],
+        cmp["opportunity_kendall_tau"]["IN"],
+    )
+    for m in ("DE", "IN"):
+        sel = cmp["selection"][m]
+        n[f"cmp_{m}_kept"], n[f"cmp_{m}_entered"], n[f"cmp_{m}_left"] = (
+            sel["kept"],
+            len(sel["entered"]),
+            len(sel["left"]),
+        )
+    n["cmp_kept_total"] = cmp["selection"]["DE"]["kept"] + cmp["selection"]["IN"]["kept"]
+    n["cmp_shift_mean"] = cmp["rank_shift_of_kept"]["mean_abs"]
+    n["cmp_unchanged"] = cmp["rank_shift_of_kept"]["unchanged"]
+
     unit, unit_fail, _ = _junit("unit")
     e2e, e2e_fail, _ = _junit("e2e")
     n["tests_unit"], n["tests_e2e"], n["tests_total"] = unit, e2e, unit + e2e

@@ -42,9 +42,11 @@ Test reports are written to `reports/tests/`.
 | `data/candidates.jsonl` | Every candidate notice with its gate result, scores and the reason it was or was not selected |
 | `data/snapshots/` | Redacted source text of every candidate, hashed; the evidence behind every quote |
 | `data/excluded_notices.jsonl` | Notice ids excluded before the gate for privacy (awards to individuals); no text is stored |
-| `config/scoring/v1.0.0.yaml` | The frozen scoring configuration; `LOCK.json` pins its SHA-256, `CHANGELOG.md` records versions |
+| `config/scoring/v1.1.0.yaml` | The active scoring configuration (semantic witness recalibrated to corpus percentiles) |
+| `config/scoring/v1.0.0.yaml` | The first release, kept unchanged; `LOCK.json` pins the SHA-256 of both, and `CHANGELOG.md` explains the change |
+| `data/archive/v1.0.0/`, `reports/archive/v1.0.0/` | Records and validation reports produced under v1.0.0, for comparison |
 | `config/sources.yaml` | Allowlisted hosts, rate limits, licences and attribution |
-| `reports/` | Red-team, sensitivity and ablation results (JSON and Markdown) and test reports |
+| `reports/` | Red-team, sensitivity, ablation and config comparison results (JSON and Markdown), and test reports |
 | `docs/` | Technical report, slides, demo script, methodology, sources, assumptions, data dictionary, JSON schema, screenshots |
 | `src/opportunity_radar/` | Python package: ingestion, normalisation, redaction, extraction, gate, scoring, selection, API |
 | `web/` | React interface (source in `web/src`, built files in `web/dist`) |
@@ -61,6 +63,7 @@ Test reports are written to `reports/tests/`.
 | `radar redteam` | Measure gate rejection of ten hallucination types, with a fuzzy-matching baseline |
 | `radar sensitivity` | Monte Carlo weight sensitivity (1,000 runs, seed 42) |
 | `radar ablation` | Ranking changes without the AI witness, size fit or timing |
+| `radar compare` | v1.0.0 vs v1.1.0 on the same candidates: AI witness spread, rank shifts, selection changes, AI ablation |
 | `radar docs` | Rebuild the report, slides and demo script from `reports/` and `data/` |
 
 Rebuilding the dataset from scratch (`radar ingest` then `radar build`) needs network access. Re-computing the semantic witness needs the optional embedding model: `.venv/bin/python -m pip install -e ".[embed]"`. Precomputed semantic scores ship in `data/semantic_scores.json`, together with the model id and revision.

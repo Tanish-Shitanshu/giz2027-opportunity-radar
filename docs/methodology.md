@@ -84,7 +84,15 @@ These choices are documented here and in the configuration comments. No frozen w
 - **Sensitivity** (`radar sensitivity`). 1,000 Monte Carlo runs with seed 42. Every weight, exponent and constant is multiplied by U(0.8, 1.2) and capped at 1, and the exponents are renormalised. The ranking is recomputed on the deduplicated eligible pool. The report gives Kendall tau against the baseline, top-10 retention and selection overlap.
 - **Ablation** (`radar ablation`). The pool is re-scored without the semantic witness, without size fit, and without timing.
 
-## 7. Reproducibility
+- **Config comparison** (`radar compare`). Every gate-passed candidate is re-scored under two versions from identical facts and stored similarities. The report gives the spread of the semantic witness, relevance-threshold crossings, opportunity rank agreement, selection changes, rank shifts of the kept records, and the AI ablation under each version.
+
+## 7. Configuration versions
+
+- **v1.0.0** implemented the frozen specification. Its semantic mapping anchors (0.20 and 0.60) were set before any data existed.
+- **v1.1.0** changes only those two anchors, to the 10th and 90th percentiles of cosine similarity over all candidates (0.3602 and 0.5908). The aim is for the AI witness to use its full 0 to 0.40 range instead of lifting almost every construction notice by a similar amount. Being a monotone rescaling, it changes how much the AI witness weighs, not which notices it prefers.
+- The worked-example test still runs on v1.0.0. Both versions stay locked, and the v1.0.0 outputs are archived.
+
+## 8. Reproducibility
 
 - The configuration is pinned by hash and the embedding model by revision.
 - The as-of date is fixed, and `scored_at` is fixed to it.

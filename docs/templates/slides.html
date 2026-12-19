@@ -153,8 +153,10 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
         <tr><td>Without the AI witness: selection kept</td><td class=n>${abl_no_semantic_sel}</td></tr>
         <tr><td>Without size fit: selection kept</td><td class=n>${abl_no_size_fit_sel}</td></tr>
         <tr><td>Without timing: selection kept</td><td class=n>${abl_no_timing_sel}</td></tr>
+        <tr><td>Config v${cmp_new} vs v${cmp_base}: same records selected</td><td class=n>${cmp_kept_total} of 50</td></tr>
+        <tr><td>Candidates that need AI to qualify (v${cmp_base} to v${cmp_new})</td><td class=n>${cmp_base_abl_below} to ${cmp_new_abl_below}</td></tr>
       </table>
-      <p class="muted" style="font-size:13pt">Germany: median opportunity ${DE_o_med}, all fresh awards. India: median ${IN_o_med}; the works are smaller and older and ${IN_no_value} records publish no value. Reported as found.</p>
+      <p class="muted" style="font-size:13pt">v${cmp_new} anchors the AI mapping at the corpus 10th and 90th percentiles, with the cap unchanged. Germany: median opportunity ${DE_o_med}, all fresh awards. India: median ${IN_o_med}; the works are smaller and older and ${IN_no_value} records publish no value. Reported as found.</p>
     </div>
     <img class="shot" src="screenshots/01_radar_1440.png" alt="Radar">
   </div>
