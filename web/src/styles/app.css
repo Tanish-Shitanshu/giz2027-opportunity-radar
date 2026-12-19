@@ -83,11 +83,11 @@ main { flex: 1; position: relative; }
 .crumbs [aria-current] { color: var(--t1); font-family: var(--mono); }
 
 /* Title block (drawing sheet) */
-.titleblock { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; padding: 8px 0 20px; margin-bottom: 24px; border-bottom: 1px solid var(--hair-strong); position: relative; }
+.titleblock { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; padding: 4px 0 16px; margin-bottom: 20px; border-bottom: 1px solid var(--hair-strong); position: relative; }
 .titleblock::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 72px; height: 2px; background: var(--signal); }
 .tb-no { color: var(--signal-text); letter-spacing: 0.12em; font-size: 12px; margin-bottom: 4px; }
 .tb-title { font-family: var(--cond); font-size: var(--fs-40); font-weight: 600; line-height: 1.05; letter-spacing: -0.01em; }
-.tb-purpose { color: var(--t2); margin: 8px 0 0; max-width: 720px; font-size: 14px; }
+.tb-purpose { color: var(--t2); margin: 6px 0 0; max-width: 1000px; font-size: 14px; }
 .tb-prov { display: grid; grid-template-columns: repeat(4, auto); margin: 0; border: 1px solid var(--hair); border-radius: var(--radius); background: var(--s1); }
 .tb-prov div { padding: 6px 12px; border-right: 1px solid var(--hair); }
 .tb-prov div:last-child { border-right: 0; }
@@ -308,3 +308,5 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 @media (max-width: 1500px) { .tool span { display: none; } .reviewer .linklike { font-size: 12px; } .nav a { padding: 0 9px; } }
 @media (max-width: 1400px) { .reviewer strong { max-width: 72px; } .brand-title { font-size: 15px; } .status-pill .sv { display: none; } }
 @media (max-width: 1300px) { .brand-text { display: none; } }
+
+@media (max-height: 820px) { .tb-title, .hero-title { font-size: 34px; } .page { padding-top: 16px; } }

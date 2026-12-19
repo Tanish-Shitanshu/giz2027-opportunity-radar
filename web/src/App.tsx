@@ -1,19 +1,19 @@
 import { MotionConfig, motion } from "motion/react";
 import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
-import CommandPalette from "./components/CommandPalette";
 import { Footer, Header } from "./components/Shell";
-import Tour from "./components/Tour";
 import { TipProvider } from "./components/kit";
 import { ReviewerDialog, Toasts } from "./components/ui";
 import { useMotionOK } from "./hooks/motion";
-import AuditPage from "./pages/AuditPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import OverviewPage from "./pages/OverviewPage";
 import RadarPage from "./pages/RadarPage";
 import { useApp } from "./state";
 
 const GateLabPage = lazy(() => import("./pages/GateLabPage"));
+const CommandPalette = lazy(() => import("./components/CommandPalette"));
+const Tour = lazy(() => import("./components/Tour"));
+const AuditPage = lazy(() => import("./pages/AuditPage"));
 const MethodPage = lazy(() => import("./pages/MethodPage"));
 // Dev-only component gallery; the constant is false in production, so Vite drops the chunk entirely.
 const StyleguidePage = import.meta.env.DEV ? lazy(() => import("./pages/StyleguidePage")) : null;
@@ -151,8 +151,10 @@ export default function App() {
         <Footer />
         <ReviewerDialog />
         <Toasts />
-        {palette && <CommandPalette onClose={() => setPalette(false)} onTour={() => setTour(true)} />}
-        {tour && <Tour onClose={() => setTour(false)} />}
+        <Suspense fallback={null}>
+          {palette && <CommandPalette onClose={() => setPalette(false)} onTour={() => setTour(true)} />}
+          {tour && <Tour onClose={() => setTour(false)} />}
+        </Suspense>
         <RouteWipe k={key} />
       </div>
       </TipProvider>

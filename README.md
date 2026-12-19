@@ -17,18 +17,18 @@ Then open http://127.0.0.1:8000. The commands call the virtual environment's pro
 
 ## Using the interface
 
-The app opens on the **Overview**: a radar scope where every blip is one of the 50 verified records, the headline numbers, a three-step replay of how the top record earned its place, and the pipeline funnel from every fetched notice to the 25 + 25 selected. From there:
+The interface is one continuous console with two themes: **Console** (dark, the default) and **Drawing** (warm paper, for bright projectors and print), switched with the sun/moon button in the header and remembered per browser. Every page opens with a drawing-sheet title block (section number, purpose, config version, hash, as-of date and verification status).
 
 | Page | What it shows |
 |---|---|
-| Overview | Radar scope, headline numbers with links to their evidence, the gate story on the top record, the pipeline funnel, one card per market |
-| Radar | The 50 records as a sortable, filterable table (or as a scope, or DE and IN side by side), with CSV and JSON export of exactly what is on screen |
-| Record view | The ten gate checks replayed in sequence, the source text with the quote and evidence spans marked at their offsets, and the score assembled step by step from its receipt |
-| Gate Lab | Edit a quote or launch one of the ten red-team attacks and watch the gate decide, next to a fuzzy matcher |
-| Method | Formulas with the live constants, noisy-OR and product-vs-sum playgrounds, v1.0.0 vs v1.1.0, sensitivity, ablation and a preview-only what-if |
-| Data & audit | Source health, a record-by-record verification run, gate rejections by reason code, privacy exclusions and the review log |
+| 01 Overview | The radar scope (every blip is one of the 50 records; hovering draws a callout), a live scan log that adds a line each time the sweep crosses a real record, headline numbers with proof links, a scroll-driven replay of how the top record earned its place, the pipeline from every fetched notice to the 25 + 25 selected, and one card per market |
+| 02 Radar | Market pulse (both markets on one 0-100 axis, re-flowing with every filter), filters with live counts and saved views, a sortable grid with expandable evidence rows, row selection with bulk status changes, and Table, Scope and Compare views; CSV and JSON export of exactly what is on screen |
+| 03 Dossier (record view) | Ten gate checks replayed by a scanning line, the source text with the quote and evidence spans marked at their offsets plus a minimap, the relevance waterfall, the opportunity gauge with its timing and size-fit curves, and the formula with this record's numbers |
+| 04 Gate Lab | Edit a quote or launch one of the ten red-team attacks and watch the gate decide next to a fuzzy matcher; **Run all attacks** fires all ten on the selected record and keeps score against the same fuzzy baseline as the red-team report |
+| 05 Method | A short technical paper: noisy-OR and product-vs-sum playgrounds, the v1.0.0 to v1.1.0 histogram that morphs between versions, every one of the 1,000-run sensitivity values, ablation, a preview-only what-if, and the highlighted configuration |
+| 06 Data & audit | Source health, the pipeline with exact counts on every stage, a record-by-record verification run, gate rejections by reason code, privacy exclusions and the review log |
 
-Verified facts are drawn with solid lines and model output with dashed lines and a hatch, everywhere. Press **Ctrl K** (or **⌘K**) to search records and pages, **Tour** for a seven-stop walkthrough that follows `docs/demo_script.md`, and **Reduce motion** to turn every animation into an instant change (the operating system's reduced-motion setting is respected too). On the Radar, `/` focuses search, `j` and `k` move between rows, `Enter` opens a record and `s` cycles its status. Old links such as `/?market=DE` redirect to `/radar?market=DE`.
+Verified facts are drawn with solid green lines, model output with dashed amber lines and a hatch, deterministic rules in teal, everywhere. Press **Ctrl K** (or **⌘K**) for the command palette (records, pages and actions), **Tour** for a seven-stop walkthrough that follows `docs/demo_script.md`, and **Reduce motion** to turn every animation into an instant change (the operating system's reduced-motion setting is respected too). On the Radar, `/` focuses search, `j` and `k` move between rows, `Space` expands the evidence preview, `x` selects a row, `Enter` opens it, `s` cycles its status and `?` lists every shortcut; in the dossier `j` and `k` move to the next or previous record. Old links such as `/?market=DE` redirect to `/radar?market=DE`.
 
 ## Verify the data yourself
 

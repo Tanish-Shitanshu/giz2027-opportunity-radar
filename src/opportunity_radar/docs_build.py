@@ -12,7 +12,7 @@ import yaml
 
 from opportunity_radar.pipeline import CANDIDATES_PATH, RECORDS_JSON
 from opportunity_radar.scoring.config import load_scoring
-from opportunity_radar.settings import DATA_DIR, DOCS_DIR, REPORTS_DIR
+from opportunity_radar.settings import DATA_DIR, DOCS_DIR, REPORTS_DIR, ROOT
 from opportunity_radar.testcounts import junit_counts
 
 TEMPLATES = DOCS_DIR / "templates"
@@ -219,6 +219,23 @@ def numbers() -> dict[str, Any]:
     n["cmp_kept_total"] = cmp["selection"]["DE"]["kept"] + cmp["selection"]["IN"]["kept"]
     n["cmp_shift_mean"] = cmp["rank_shift_of_kept"]["mean_abs"]
     n["cmp_unchanged"] = cmp["rank_shift_of_kept"]["unchanged"]
+
+    # Gate Lab arena on the top record: the same per-record computation the interface shows (sums to the report)
+    from opportunity_radar.validation.redteam_record import record_attacks
+
+    top = records[0]
+    quotes = [r["facts"]["fact_quote"]["text"] for r in records]
+    snapshot = (ROOT / top["source"]["snapshot_path"]).read_text(encoding="utf-8")
+    hits = [
+        a
+        for a in record_attacks(
+            top, snapshot, scoring, [q for q in quotes if q != top["facts"]["fact_quote"]["text"]]
+        )
+        if a["status"] == "attacked"
+    ]
+    n["arena_attacked"] = len(hits)
+    n["arena_caught"] = sum(1 for a in hits if not a["gate_passed"])
+    n["arena_fuzzy"] = sum(1 for a in hits if a["fuzzy_accepts"])
 
     tc = junit_counts()
     n["tests_unit"] = tc["suites"].get("unit", {}).get("counted", 0)

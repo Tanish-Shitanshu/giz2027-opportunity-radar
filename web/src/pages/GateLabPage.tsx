@@ -278,15 +278,7 @@ export default function GateLabPage() {
                 )}
               </div>
               <div className="panel-body">
-                {snapshot === null ? (
-                  <div className="source-viewer" aria-busy="true">
-                    <div className="skeleton" style={{ width: "90%", marginBottom: 8 }} />
-                    <div className="skeleton" style={{ width: "70%" }} />
-                  </div>
-                ) : (
-                  <SourceViewer text={snapshot} quote={q ?? null} spans={[]} lit={null} />
-                )}
-                <div className="subhead">Character diff against the source window</div>
+                <div className="subhead" style={{ marginTop: 0 }}>Character diff against the source window</div>
                 {detail && <CharDiff source={original} quote={quote} range={q ? `${q.char_start}-${q.char_end}` : undefined} />}
                 <div className="subhead">Close enough vs exact</div>
                 <div className="meters" data-testid="meters">
@@ -316,6 +308,16 @@ export default function GateLabPage() {
                   </div>
                 </div>
                 {result && !pending && result.fuzzy_baseline.would_accept && !result.passed && <p className="help" style={{ marginBottom: 0 }}>This is exactly the kind of altered quote that close-enough matching lets through.</p>}
+                <div className="subhead">Source snapshot · genuine quote highlighted</div>
+                {snapshot === null ? (
+                  <div className="source-viewer" aria-busy="true">
+                    <div className="skeleton" style={{ width: "90%", marginBottom: 8 }} />
+                    <div className="skeleton" style={{ width: "70%" }} />
+                  </div>
+                ) : (
+                  <SourceViewer text={snapshot} quote={q ?? null} spans={[]} lit={null} maxHeight={260} />
+                )}
+
               </div>
             </section>
 

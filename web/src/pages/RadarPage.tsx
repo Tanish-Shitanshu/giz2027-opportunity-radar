@@ -442,7 +442,7 @@ export default function RadarPage() {
             {(["DE", "IN"] as const).map((m) => (
               <div className="pulse-row" key={m}>
                 <span className={`mk ${m}`}>{m}</span>
-                <Beeswarm rows={deliverable} market={m} hidden={hiddenPulse} height={m === "DE" ? 40 : 58} axis={m === "IN"} onOpen={openRecord} />
+                <Beeswarm rows={deliverable} market={m} hidden={hiddenPulse} height={m === "DE" ? 34 : 52} axis={m === "IN"} onOpen={openRecord} />
               </div>
             ))}
           </div>

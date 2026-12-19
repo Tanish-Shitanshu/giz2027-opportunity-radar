@@ -69,6 +69,8 @@ def test_radix_controls_are_keyboard_operable(app_page: Page, base):
     page.keyboard.press("Space")
     expect(page).to_have_url(re.compile("scope=all"))
     expect(switch).to_have_attribute("aria-checked", "true")
+    page.wait_for_selector(ROWS)
+    switch.focus()
     page.keyboard.press("Space")
     expect(page).not_to_have_url(re.compile("scope=all"))
     page.goto(f"{base}/method")

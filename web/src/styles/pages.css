@@ -804,3 +804,4 @@ html[data-motion="off"] .tour-hole { transition: none; }
 .scanlog li.old a { color: var(--t2); }
 .facts-row .model-fig dd.big small { color: var(--t2); }
 .tick-grid li { color: var(--t2); }
+.pulse { padding: 8px 16px 4px; margin-bottom: 12px; }
