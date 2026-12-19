@@ -54,6 +54,65 @@ def verify(
     raise typer.Exit(code=0 if summary["passed"] == summary["total"] else 1)
 
 
+def _write_report(name: str, payload: dict, markdown: str) -> None:
+    from opportunity_radar.settings import REPORTS_DIR
+
+    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+    (REPORTS_DIR / f"{name}.json").write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    (REPORTS_DIR / f"{name}.md").write_text(markdown, encoding="utf-8")
+    typer.echo(f"wrote reports/{name}.json and reports/{name}.md")
+
+
+@app.command()
+def redteam() -> None:
+    """Apply ten hallucination operators to every shipped quote and measure gate rejection (plus a fuzzy baseline)."""
+    from opportunity_radar.scoring.config import load_scoring
+    from opportunity_radar.validation.redteam import redteam_markdown, run_redteam
+    from opportunity_radar.verify import load_records
+
+    rep = run_redteam(load_records(), load_scoring())
+    _write_report("redteam", rep, redteam_markdown(rep))
+    t = rep["totals"]
+    typer.echo(
+        f"rejected {t['rejected']}/{t['mutations']} hallucinated quotes; false rejections {t['false_rejections']}/{t['genuine']}"
+    )
+
+
+@app.command()
+def sensitivity(runs: int = typer.Option(1000), seed: int = typer.Option(42)) -> None:
+    """Monte Carlo weight sensitivity of the opportunity ranking."""
+    from opportunity_radar.scoring.config import load_scoring
+    from opportunity_radar.validation.sensitivity import run_sensitivity, sensitivity_markdown
+
+    rep = run_sensitivity(load_scoring(), runs=runs, seed=seed)
+    _write_report("sensitivity", rep, sensitivity_markdown(rep))
+    typer.echo(
+        f"mean Kendall tau {rep['kendall_tau']['mean']}, mean top-10 retention {rep['top10_retention']['mean']}"
+    )
+
+
+@app.command()
+def ablation() -> None:
+    """Ranking changes when the semantic witness, size fit or timing is switched off."""
+    from opportunity_radar.scoring.config import load_scoring
+    from opportunity_radar.scoring.embed import load_scores
+    from opportunity_radar.validation.sensitivity import ablation_markdown, run_ablation
+
+    scoring = load_scoring()
+    rep = run_ablation(scoring, load_scores(scoring["relevance"]["witness_semantic"]))
+    _write_report("ablation", rep, ablation_markdown(rep))
+
+
+@app.command()
+def validate() -> None:
+    """Run red-team, sensitivity and ablation."""
+    redteam()
+    sensitivity(runs=1000, seed=42)
+    ablation()
+
+
 @app.command()
 def serve(
     port: int = typer.Option(8000, help="Port to listen on"),
