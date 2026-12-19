@@ -3,7 +3,7 @@ from __future__ import annotations
 import copy
 from datetime import timedelta
 
-from conftest import NOW, with_quote
+from gate_helpers import NOW, with_quote
 
 from opportunity_radar.gate import run_gate
 
