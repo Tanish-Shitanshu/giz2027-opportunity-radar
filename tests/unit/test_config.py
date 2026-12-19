@@ -1,0 +1,93 @@
+from __future__ import annotations
+
+import copy
+import json
+import shutil
+
+import pytest
+import yaml
+
+from opportunity_radar.scoring import config as cfgmod
+from opportunity_radar.scoring.config import ConfigError, load_scoring, validate
+from opportunity_radar.settings import CONFIG_DIR
+
+
+def raw_config() -> dict:
+    return yaml.safe_load((CONFIG_DIR / "scoring" / "v1.0.0.yaml").read_text(encoding="utf-8"))
+
+
+def test_released_config_loads_and_is_locked():
+    cfg = load_scoring()
+    assert cfg["version"] == "1.0.0" and len(cfg["_sha256"]) == 64
+
+
+def test_missing_section_rejected():
+    cfg = raw_config()
+    del cfg["confidence"]
+    with pytest.raises(ConfigError, match="missing"):
+        validate(cfg)
+
+
+def test_exponents_must_sum_to_one():
+    cfg = raw_config()
+    assert sum(cfg["opportunity"]["exponents"].values()) == pytest.approx(1.0)
+    cfg["opportunity"]["exponents"]["timing"] = 0.40
+    with pytest.raises(ConfigError, match="exponents"):
+        validate(cfg)
+
+
+def test_coverage_weights_must_sum_to_one():
+    cfg = raw_config()
+    assert sum(cfg["confidence"]["coverage_weights"].values()) == pytest.approx(1.0)
+    cfg["confidence"]["coverage_weights"]["value"] = 0.30
+    with pytest.raises(ConfigError, match="coverage"):
+        validate(cfg)
+
+
+def test_weights_must_be_in_unit_interval():
+    cfg = copy.deepcopy(raw_config())
+    cfg["relevance"]["witness_keyword"]["families"]["formwork"]["weight"] = 1.2
+    with pytest.raises(ConfigError, match="outside"):
+        validate(cfg)
+
+
+def test_edited_config_gets_new_hash_and_is_refused(tmp_path, monkeypatch):
+    scoring_dir = tmp_path / "scoring"
+    shutil.copytree(CONFIG_DIR / "scoring", scoring_dir)
+    monkeypatch.setattr(cfgmod, "SCORING_DIR", scoring_dir)
+    monkeypatch.setattr(cfgmod, "LOCK_PATH", scoring_dir / "LOCK.json")
+    original = load_scoring()["_sha256"]
+    path = scoring_dir / "v1.0.0.yaml"
+    path.write_text(
+        path.read_text(encoding="utf-8").replace("min_relevance: 40", "min_relevance: 35"), encoding="utf-8"
+    )
+    assert cfgmod.file_sha256(path) != original
+    with pytest.raises(ConfigError, match="does not match locked hash"):
+        load_scoring()
+
+
+def test_version_must_match_file_name(tmp_path, monkeypatch):
+    scoring_dir = tmp_path / "scoring"
+    scoring_dir.mkdir()
+    text = (
+        (CONFIG_DIR / "scoring" / "v1.0.0.yaml")
+        .read_text(encoding="utf-8")
+        .replace("version: 1.0.0", "version: 1.0.1")
+    )
+    (scoring_dir / "v1.0.0.yaml").write_text(text, encoding="utf-8")
+    monkeypatch.setattr(cfgmod, "SCORING_DIR", scoring_dir)
+    with pytest.raises(ConfigError, match="does not match file name"):
+        load_scoring(enforce_lock=False)
+
+
+def test_every_configured_cpv_prefix_exists_in_official_vocabulary():
+    reference = json.loads((CONFIG_DIR / "cpv_2008_reference.json").read_text(encoding="utf-8"))["labels_en"]
+    cfg = raw_config()
+    prefixes = [
+        p for row in cfg["relevance"]["witness_category"]["cpv_weights"].values() for p in row["prefixes"]
+    ]
+    prefixes += [
+        p for row in cfg["relevance"]["penalties"].values() for p in row["cpv_prefixes"] if p.startswith("45")
+    ]
+    for prefix in prefixes:
+        assert any(code.startswith(prefix) for code in reference), prefix
