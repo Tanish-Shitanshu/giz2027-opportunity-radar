@@ -248,7 +248,7 @@ def test_csv_and_json_export_match_current_view(app_page, base):
         page.get_by_role("button", name="Export JSON").click()
     payload = json.loads(Path(dl.value.path()).read_text(encoding="utf-8"))
     assert [r["id"] for r in payload["records"]] == visible
-    assert payload["meta"]["config_version"] == "1.0.0"
+    assert payload["meta"]["config_version"] == "1.1.0"
 
 
 def test_gate_lab_typing_presets_and_reset(app_page, base):
@@ -290,9 +290,9 @@ def test_method_page_formula_config_and_whatif(app_page, base):
         "0 of 50 records change rank within their market"
     )
     page.get_by_text("Show the YAML file").click()
-    expect(page.locator("pre.yaml").first).to_contain_text("version: 1.0.0")
+    expect(page.locator("pre.yaml").first).to_contain_text("version: 1.1.0")
     page.get_by_text("Show the configuration changelog").click()
-    expect(page.locator("pre.yaml").nth(1)).to_contain_text("1.0.0")
+    expect(page.locator("pre.yaml").nth(1)).to_contain_text("1.1.0 (2026-12-19)")
     page.get_by_label("timing").fill("0.6")
     expect(page.get_by_test_id("whatif-changed")).not_to_have_text(
         "0 of 50 records change rank within their market"

@@ -12,7 +12,11 @@ from opportunity_radar.scoring import relevance as rel
 from opportunity_radar.scoring.score import score
 
 
-def test_worked_example_reproduces_plan(scoring):
+def test_worked_example_reproduces_plan():
+    from opportunity_radar.scoring.config import load_scoring
+
+    scoring = load_scoring("1.0.0")
+    assert scoring["version"] == "1.0.0"
     r = rel.relevance(0.6, 0.6, 0.32, 0.0)
     assert round(r, 1) == 89.1
     factors = {"relevance": r / 100, "size_fit": 1.0, "timing": 0.556, "actionability": 0.6}
@@ -66,8 +70,10 @@ def test_ai_witness_alone_is_capped_at_40(scoring):
 
 def test_semantic_mapping_is_clipped(scoring):
     cfg = scoring["relevance"]["witness_semantic"]
-    assert rel.semantic_witness(0.10, cfg)[0] == 0.0
-    assert rel.semantic_witness(0.40, cfg)[0] == pytest.approx(0.20)
+    mid = (cfg["s_low"] + cfg["s_high"]) / 2
+    assert rel.semantic_witness(cfg["s_low"] - 0.05, cfg)[0] == 0.0
+    assert rel.semantic_witness(mid, cfg)[0] == pytest.approx(cfg["cap"] / 2)
+    assert rel.semantic_witness(cfg["s_high"] + 0.05, cfg)[0] == pytest.approx(cfg["cap"])
     assert rel.semantic_witness(None, cfg) == (0.0, None)
 
 

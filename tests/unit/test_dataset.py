@@ -36,7 +36,7 @@ def test_records_in_window_gated_and_complete(scoring):
         assert r["facts"]["fact_quote"]["text"] and r["derived"]["segment"]["label"]
         assert 0 <= r["assessment"]["relevance"] <= 100 and 0 <= r["assessment"]["opportunity"] <= 100
         assert 0 <= r["assessment"]["confidence"] <= 1
-        assert r["assessment"]["config_version"] == "1.0.0"
+        assert r["assessment"]["config_version"] == scoring["version"]
         assert r["assessment"]["config_sha256"] == scoring["_sha256"]
 
 
@@ -58,10 +58,10 @@ def test_csv_matches_json():
 
 def test_export_carries_config_version_and_hash(scoring):
     payload = json.loads(RECORDS_JSON.read_text(encoding="utf-8"))
-    assert payload["meta"]["config_version"] == "1.0.0"
+    assert payload["meta"]["config_version"] == scoring["version"]
     assert payload["meta"]["config_sha256"] == scoring["_sha256"]
     rows = list(csv.DictReader(io.StringIO(RECORDS_CSV.read_text(encoding="utf-8"))))
-    assert {r["config_version"] for r in rows} == {"1.0.0"}
+    assert {r["config_version"] for r in rows} == {scoring["version"]}
 
 
 def test_json_records_validate_against_published_schema():
@@ -97,3 +97,23 @@ def test_no_emails_or_phones_in_any_shipped_snapshot_or_candidate():
     for text in texts:
         for pattern in (EMAIL, PHONE_LABELLED, PHONE_INTL, PHONE_IN_MOBILE):
             assert not pattern.search(text), pattern.pattern
+
+
+def test_archived_v1_0_records_are_reproducible_v1_0_output():
+    from opportunity_radar.pipeline import scored_at
+    from opportunity_radar.scoring.config import load_scoring
+    from opportunity_radar.scoring.embed import load_scores
+    from opportunity_radar.scoring.score import score
+
+    base = load_scoring("1.0.0")
+    semantic = load_scores(base["relevance"]["witness_semantic"])
+    archived = json.loads(
+        (ROOT / "data" / "archive" / "v1.0.0" / "records_50.json").read_text(encoding="utf-8")
+    )
+    assert (
+        archived["meta"]["config_version"] == "1.0.0" and archived["meta"]["config_sha256"] == base["_sha256"]
+    )
+    for r in archived["records"]:
+        assert (
+            score(r["facts"], r["derived"], semantic.get(r["id"]), base, scored_at(base)) == r["assessment"]
+        ), r["id"]

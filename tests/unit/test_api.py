@@ -85,7 +85,7 @@ def test_json_export_carries_config_and_filters(client, scoring):
     r = client.get("/api/export", params={"format": "json", "market": "DE"})
     payload = json.loads(r.text)
     assert (
-        payload["meta"]["config_version"] == "1.0.0"
+        payload["meta"]["config_version"] == scoring["version"]
         and payload["meta"]["config_sha256"] == scoring["_sha256"]
     )
     assert payload["meta"]["filters"]["market"] == "DE" and len(payload["records"]) == 25

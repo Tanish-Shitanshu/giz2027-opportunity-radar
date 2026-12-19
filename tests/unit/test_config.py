@@ -16,9 +16,37 @@ def raw_config() -> dict:
     return yaml.safe_load((CONFIG_DIR / "scoring" / "v1.0.0.yaml").read_text(encoding="utf-8"))
 
 
-def test_released_config_loads_and_is_locked():
-    cfg = load_scoring()
-    assert cfg["version"] == "1.0.0" and len(cfg["_sha256"]) == 64
+def test_released_configs_load_and_are_locked():
+    old, new = load_scoring("1.0.0"), load_scoring()
+    assert old["version"] == "1.0.0" and new["version"] == cfgmod.DEFAULT_VERSION == "1.1.0"
+    assert len({old["_sha256"], new["_sha256"]}) == 2
+
+
+def test_v1_1_changes_only_the_semantic_mapping():
+    from opportunity_radar.validation.compare import config_diff
+
+    keys = {d["key"] for d in config_diff(load_scoring("1.0.0"), load_scoring("1.1.0"))}
+    assert keys == {"version", "relevance.witness_semantic.s_low", "relevance.witness_semantic.s_high"}
+
+
+def test_v1_1_anchors_are_corpus_percentiles():
+    import numpy as np
+
+    scores = json.loads((CONFIG_DIR.parent / "data" / "semantic_scores.json").read_text(encoding="utf-8"))[
+        "scores"
+    ]
+    values = np.array(list(scores.values()))
+    sem = load_scoring("1.1.0")["relevance"]["witness_semantic"]
+    assert sem["s_low"] == round(float(np.percentile(values, 10)), 4)
+    assert sem["s_high"] == round(float(np.percentile(values, 90)), 4)
+    assert sem["cap"] == load_scoring("1.0.0")["relevance"]["witness_semantic"]["cap"] == 0.40
+
+
+def test_inverted_semantic_mapping_rejected():
+    cfg = raw_config()
+    cfg["relevance"]["witness_semantic"]["s_low"] = 0.7
+    with pytest.raises(ConfigError, match="s_low < s_high"):
+        validate(cfg)
 
 
 def test_missing_section_rejected():
@@ -56,14 +84,14 @@ def test_edited_config_gets_new_hash_and_is_refused(tmp_path, monkeypatch):
     shutil.copytree(CONFIG_DIR / "scoring", scoring_dir)
     monkeypatch.setattr(cfgmod, "SCORING_DIR", scoring_dir)
     monkeypatch.setattr(cfgmod, "LOCK_PATH", scoring_dir / "LOCK.json")
-    original = load_scoring()["_sha256"]
+    original = load_scoring("1.0.0")["_sha256"]
     path = scoring_dir / "v1.0.0.yaml"
     path.write_text(
         path.read_text(encoding="utf-8").replace("min_relevance: 40", "min_relevance: 35"), encoding="utf-8"
     )
     assert cfgmod.file_sha256(path) != original
     with pytest.raises(ConfigError, match="does not match locked hash"):
-        load_scoring()
+        load_scoring("1.0.0")
 
 
 def test_version_must_match_file_name(tmp_path, monkeypatch):
@@ -77,7 +105,7 @@ def test_version_must_match_file_name(tmp_path, monkeypatch):
     (scoring_dir / "v1.0.0.yaml").write_text(text, encoding="utf-8")
     monkeypatch.setattr(cfgmod, "SCORING_DIR", scoring_dir)
     with pytest.raises(ConfigError, match="does not match file name"):
-        load_scoring(enforce_lock=False)
+        load_scoring("1.0.0", enforce_lock=False)
 
 
 def test_every_configured_cpv_prefix_exists_in_official_vocabulary():
