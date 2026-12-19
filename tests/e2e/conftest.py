@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import importlib.util
 import socket
 import threading
 import time
@@ -12,6 +13,9 @@ from opportunity_radar.api.app import WEB_DIST, create_app
 from opportunity_radar.store import Store
 
 REVIEWER = "E2E Reviewer"
+
+if importlib.util.find_spec("playwright") is None:
+    collect_ignore_glob = ["test_*.py"]
 
 
 def _free_port() -> int:
