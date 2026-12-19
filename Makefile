@@ -11,3 +11,10 @@ test:
 
 lint:
 	$(PY) -m ruff check src tests
+
+.PHONY: e2e web
+web:
+	cd web && npm ci && npm run build
+
+e2e:
+	$(PY) -m pytest -m e2e tests/e2e
