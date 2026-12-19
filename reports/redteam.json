@@ -1,7 +1,7 @@
 {
   "records": 50,
-  "config_version": "1.0.0",
-  "config_sha256": "9d8f9aaf62b083f4cf13806e3af824b8440c98eacd7babf17191960265337280",
+  "config_version": "1.1.0",
+  "config_sha256": "154ed14be5af442400ef94af5a436bad0039f20b671869649757fb4ccb444448",
   "fuzzy_threshold": 90.0,
   "fuzzy_method": "rapidfuzz partial_ratio between the normalised quote and the normalised snapshot",
   "operators": [
@@ -50,12 +50,12 @@
     {
       "code": "number_alteration",
       "label": "Altered number",
-      "applicable": 32,
-      "rejected": 32,
+      "applicable": 33,
+      "rejected": 33,
       "rejection_rate": 1.0,
-      "fuzzy_accepted": 32,
+      "fuzzy_accepted": 33,
       "caught_by": {
-        "G3_QUOTE_PRESENT": 32
+        "G3_QUOTE_PRESENT": 33
       },
       "example": {
         "record_id": "DE-TED-872708-2026",
@@ -138,7 +138,7 @@
       "applicable": 43,
       "rejected": 43,
       "rejection_rate": 1.0,
-      "fuzzy_accepted": 7,
+      "fuzzy_accepted": 6,
       "caught_by": {
         "G3_QUOTE_PRESENT": 43
       },
@@ -203,7 +203,7 @@
       "applicable": 43,
       "rejected": 43,
       "rejection_rate": 1.0,
-      "fuzzy_accepted": 15,
+      "fuzzy_accepted": 16,
       "caught_by": {
         "G3_QUOTE_PRESENT": 43,
         "G4_QUOTE_LENGTH": 1
@@ -222,14 +222,14 @@
   ],
   "skipped_not_hallucination": 1,
   "totals": {
-    "mutations": 462,
-    "rejected": 462,
+    "mutations": 463,
+    "rejected": 463,
     "rejection_rate": 1.0,
     "genuine": 50,
     "false_rejections": 0,
     "false_rejection_rate": 0.0,
     "false_rejected_ids": [],
-    "fuzzy_accepted": 252,
-    "fuzzy_acceptance_rate": 0.5455
+    "fuzzy_accepted": 253,
+    "fuzzy_acceptance_rate": 0.5464
   }
 }

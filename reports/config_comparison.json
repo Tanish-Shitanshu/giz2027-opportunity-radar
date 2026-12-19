@@ -1,0 +1,150 @@
+{
+  "base_version": "1.0.0",
+  "new_version": "1.1.0",
+  "base_sha256": "9d8f9aaf62b083f4cf13806e3af824b8440c98eacd7babf17191960265337280",
+  "new_sha256": "154ed14be5af442400ef94af5a436bad0039f20b671869649757fb4ccb444448",
+  "config_changes": [
+    {
+      "key": "relevance.witness_semantic.s_high",
+      "from": 0.6,
+      "to": 0.5908
+    },
+    {
+      "key": "relevance.witness_semantic.s_low",
+      "from": 0.2,
+      "to": 0.3602
+    },
+    {
+      "key": "version",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    }
+  ],
+  "candidates_compared": 4602,
+  "semantic_witness": {
+    "base": {
+      "median": 0.275,
+      "p10": 0.16,
+      "p90": 0.391,
+      "iqr": 0.121,
+      "share_near_cap": 0.124,
+      "share_near_zero": 0.004
+    },
+    "new": {
+      "median": 0.198,
+      "p10": 0.0,
+      "p90": 0.4,
+      "iqr": 0.21,
+      "share_near_cap": 0.126,
+      "share_near_zero": 0.127
+    }
+  },
+  "semantic_rank_agreement": 0.9993,
+  "semantic_vs_keyword_spearman": {
+    "base": 0.1302,
+    "new": 0.1267
+  },
+  "relevance": {
+    "mean_change": -1.57,
+    "median_change": -1.0,
+    "fell_below_threshold": 60,
+    "rose_above_threshold": 1
+  },
+  "opportunity_kendall_tau": {
+    "DE": 0.9787,
+    "IN": 0.9582
+  },
+  "selection": {
+    "DE": {
+      "kept": 25,
+      "entered": [],
+      "left": []
+    },
+    "IN": {
+      "kept": 23,
+      "entered": [
+        {
+          "id": "IN-WB-OP00469451",
+          "title": "Dam Rehabilitation and Basic Facilities Civil Works-Package -1 of Perch Dam, District SAS Nagar, Punjab under DRIP-II.",
+          "rank": 11
+        },
+        {
+          "id": "IN-WB-OP00485911",
+          "title": "ACTIVITY 143 (JAWALI)",
+          "rank": 25
+        }
+      ],
+      "left": [
+        {
+          "id": "IN-WB-OP00479206",
+          "title": "Rehabilitation of Approach Road and Improvement of Basic Facilities at Janauri Dam (Package -2), District Hoshiarpur, Punjab under Dam Rehabilitation and Improvement Project (DRIP-II).",
+          "rank_v1_0": 14
+        },
+        {
+          "id": "IN-WB-OP00463649",
+          "title": "comprehensive Restoration and Conservation of Pallikaranai Marshland by Removal of impediments, clearing waterways, Eradicating aquatic and Terrestrial weeds, forming protection bunds, construction of walkpaths and cross bridges for ecological health",
+          "rank_v1_0": 24
+        }
+      ]
+    }
+  },
+  "rank_shift_of_kept": {
+    "kept": 48,
+    "mean_abs": 1.08,
+    "unchanged": 21,
+    "biggest": [
+      {
+        "id": "IN-WB-OP00468665",
+        "title": "Package 8 - Construction of additional 5 classrooms in 2 secondary schools each and 7 classrooms in 2 elementary schools each with labs and additional facilities under Dhemaji (ST) District Territorial Building Division, Dhemaji",
+        "rank_v1_0": 9,
+        "rank_v1_1": 14
+      },
+      {
+        "id": "DE-TED-883086-2026",
+        "title": "Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121",
+        "rank_v1_0": 3,
+        "rank_v1_1": 7
+      },
+      {
+        "id": "DE-TED-859074-2026",
+        "title": "HWSM Schwarze Pockau in Pockau - Los 5, Los 7.1 u. Lückenschluss Los 8.3; Erstellung HWS-Wände und Großbohrpfahlarbeiten",
+        "rank_v1_0": 21,
+        "rank_v1_1": 25
+      },
+      {
+        "id": "IN-WB-OP00463279",
+        "title": "Package 34- Construction of additional 5 Nos. of classrooms with labs and additional facilities in 5 Nos of secondary schools each under Karbi Anglong District Territorial Building Division, Diphu, Karbi Anglong District",
+        "rank_v1_0": 17,
+        "rank_v1_1": 20
+      },
+      {
+        "id": "DE-TED-868113-2026",
+        "title": "Ertüchtigung / Erweiterung Kläranlage, Bauliche Anlagen",
+        "rank_v1_0": 6,
+        "rank_v1_1": 3
+      },
+      {
+        "id": "IN-WB-OP00487586",
+        "title": "Construction of Fire Fighting Tank for RRF",
+        "rank_v1_0": 11,
+        "rank_v1_1": 13
+      }
+    ]
+  },
+  "ai_ablation": {
+    "base": {
+      "kendall_tau": 0.9383,
+      "top10_overlap": 9.0,
+      "selection_overlap": 0.8,
+      "mean_abs_rank_shift": 3.92,
+      "falls_below_min_relevance": 107
+    },
+    "new": {
+      "kendall_tau": 0.9353,
+      "top10_overlap": 9.0,
+      "selection_overlap": 0.8,
+      "mean_abs_rank_shift": 5.18,
+      "falls_below_min_relevance": 57
+    }
+  }
+}

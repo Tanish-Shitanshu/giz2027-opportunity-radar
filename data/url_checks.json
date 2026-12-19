@@ -230,6 +230,13 @@
   "note": "",
   "status": 200
  },
+ "IN-WB-OP00469451": {
+  "checked_at": "2026-12-19T10:36:25+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
  "IN-WB-OP00469793": {
   "checked_at": "2026-12-19T09:31:45+00:00",
   "content_confirmed": true,
@@ -337,6 +344,13 @@
  },
  "IN-WB-OP00485591": {
   "checked_at": "2026-12-19T09:33:34+00:00",
+  "content_confirmed": true,
+  "method": "GET canonical URL + official API lookup by notice id",
+  "note": "",
+  "status": 200
+ },
+ "IN-WB-OP00485911": {
+  "checked_at": "2026-12-19T10:36:26+00:00",
   "content_confirmed": true,
   "method": "GET canonical URL + official API lookup by notice id",
   "note": "",
