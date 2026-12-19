@@ -1,0 +1,60 @@
+{
+ "id": "IN-WB-OP00475067",
+ "market": "IN",
+ "source": {
+  "attribution": "The World Bank: Procurement Notices: World Bank procurement notices API",
+  "licence": "CC BY 4.0 (World Bank Terms of Use for Datasets, default licence)",
+  "licence_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+  "name": "WB",
+  "notice_id": "OP00475067",
+  "retrieved_at": "2026-12-19T09:23:36+00:00",
+  "snapshot_path": "tests/fixtures/real/IN-WB-OP00475067.txt",
+  "snapshot_sha256_raw": "4e2d03f2b05e27c7a523c886e1b09fbea0bb312cf837f61e439dcfc0b64a607b",
+  "snapshot_sha256_redacted": "670cdb2d9e1041a759703011c240b2cd6e7fb81353e9556b504ca4d1ace6e387",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475067",
+  "url_check": {}
+ },
+ "facts": {
+  "buyer": null,
+  "contract_nature": null,
+  "cpv_codes": [],
+  "deadline": null,
+  "evidence_spans": [
+   {
+    "id": 1,
+    "supports": "keyword:structures:bridge",
+    "text": "Construction of 60m steel Motor Bridge in Almora- Sainar-Chan Motor Road."
+   },
+   {
+    "id": 2,
+    "supports": "keyword:general:construction of",
+    "text": "Construction of 60m steel Motor Bridge in Almora- Sainar-Chan Motor Road."
+   }
+  ],
+  "fact_quote": {
+   "lang": "en",
+   "text": "Construction of 60m steel Motor Bridge in Almora- Sainar-Chan Motor Road."
+  },
+  "location": {
+   "country": "IN",
+   "region": null
+  },
+  "notice_type": "Contract Award",
+  "procurement_group": "CW",
+  "procurement_method": "Request for Bids",
+  "project": "P179749 - Uttarakhand Disaster Preparedness and Resilience Project",
+  "publication_date": "2026-10-14",
+  "reference": "28/BR/RFB-IR/U-PREPARE/2025",
+  "related_notices": [],
+  "title_en": null,
+  "title_original": "Construction of 60m steel Motor Bridge in Almora- Sainar-Chan Motor Road.",
+  "value": {
+   "amount": 43832534.37,
+   "basis": "signed contract price",
+   "currency": "INR"
+  },
+  "winners": [
+   "ARKS UNIVERSAL PVT. LTD."
+  ]
+ }
+}

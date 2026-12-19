@@ -1,0 +1,7 @@
+SYNTHETIC TEST FIXTURE - not a real notice.
+Notice text:
+The Executive Engineer, Public Works Division, invites bids for the construction of a reinforced concrete overhead tank of 500 kilolitre capacity at Ward 12.
+For clarifications contact Mr. Rakesh Kumar Verma, Tel: +91 98765 43210, email works.division@example.org before the pre-bid meeting.
+Bidders may also call 9876543210 or the office line 0711 2345678 during working hours.
+The contractor shall provide steel formwork for all exposed concrete surfaces of the tank and staging.
+Dr. Fink-Stauf GmbH & Co. KG is named here only to test that company names are kept.

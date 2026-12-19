@@ -1,0 +1,65 @@
+{
+ "id": "DE-TED-882704-2026",
+ "market": "DE",
+ "source": {
+  "attribution": "Source: Tenders Electronic Daily (TED), Publications Office of the European Union",
+  "licence": "European Commission reuse notice (Commission Decision 2011/833/EU)",
+  "licence_url": "http://data.europa.eu/eli/dec/2011/833/oj",
+  "name": "TED",
+  "notice_id": "882704-2026",
+  "retrieved_at": "2026-12-19T09:23:35+00:00",
+  "snapshot_path": "tests/fixtures/real/DE-TED-882704-2026.txt",
+  "snapshot_sha256_raw": "9a27a0fdd667f7b480543f611f43854bd432ec77d1bf03a2bbd826901ea93d8d",
+  "snapshot_sha256_redacted": "9a27a0fdd667f7b480543f611f43854bd432ec77d1bf03a2bbd826901ea93d8d",
+  "url": "https://ted.europa.eu/en/notice/-/detail/882704-2026",
+  "url_check": {}
+ },
+ "facts": {
+  "buyer": "Stadt Gaggenau",
+  "contract_nature": "works",
+  "cpv_codes": [
+   "45223220"
+  ],
+  "deadline": null,
+  "evidence_spans": [
+   {
+    "id": 1,
+    "supports": "keyword:formwork:Schalung",
+    "text": "WU 380 m3 Ortbeton 110 m3 Ortbeton Decken 127 m2 Betonfertigteilwände 1 Stück Aufzugsunterfahrt Fertigteilelement 1.050 m2 Schalung 40 to."
+   },
+   {
+    "id": 2,
+    "supports": "keyword:insitu:Rohbau",
+    "text": "Deutschland - Rohbauarbeiten - H 2026-20 Sanierung und Erweiterung der Realschule Gaggenau, Rohbauarbeiten"
+   }
+  ],
+  "fact_quote": {
+   "lang": "de",
+   "text": "WU 380 m3 Ortbeton 110 m3 Ortbeton Decken 127 m2 Betonfertigteilwände 1 Stück Aufzugsunterfahrt Fertigteilelement 1.050 m2 Schalung 40 to."
+  },
+  "location": {
+   "country": "DE",
+   "region": "DE124"
+  },
+  "notice_type": "can-standard",
+  "procurement_group": null,
+  "procurement_method": "open",
+  "project": null,
+  "publication_date": "2026-12-18",
+  "reference": "0732f0cd-1ac9-493e-8404-2116ef1a1684",
+  "related_notices": [],
+  "title_en": {
+   "provenance": "TED-provided multilingual notice title",
+   "text": "Germany – Structural shell work – H 2026-20 Sanierung und Erweiterung der Realschule Gaggenau, Rohbauarbeiten"
+  },
+  "title_original": "H 2026-20 Sanierung und Erweiterung der Realschule Gaggenau, Rohbauarbeiten",
+  "value": {
+   "amount": 947190.0,
+   "basis": "awarded",
+   "currency": "EUR"
+  },
+  "winners": [
+   "Fa. Wackerbau GmbH & Co. KG"
+  ]
+ }
+}
