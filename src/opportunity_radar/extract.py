@@ -74,6 +74,7 @@ ABBREVIATIONS = (
 )
 SENTENCE_END = re.compile(r"(?<=[.!?;])\s+(?=[\"(A-ZÄÖÜ0-9])")
 BULLET = re.compile(r"\s(?:-|\*|•|·)\s")
+LEADING_MARKER = re.compile(r"^(?:[-*•·;:,]\s*)+")
 BANNED = re.compile(r"\.\.\.|…|\[|\]")
 
 
@@ -152,7 +153,7 @@ def segment(snapshot_text: str) -> list[Unit]:
                 continue
         for sentence in _sentences(line):
             for piece in _windows(sentence):
-                piece = piece.strip()
+                piece = LEADING_MARKER.sub("", piece).strip()
                 if piece:
                     units.append(Unit(piece, len(units), field))
     return units

@@ -415,6 +415,11 @@ def create_app(repo: Repository | None = None, store: Store | None = None) -> Fa
             out[name] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
         return out
 
+    @app.get("/api/assumptions")
+    def assumptions() -> dict[str, Any]:
+        text = (ROOT / "docs" / "assumptions.md").read_text(encoding="utf-8")
+        return {"items": [line[2:].strip() for line in text.splitlines() if line.startswith("- ")]}
+
     @app.get("/api/meta")
     def meta() -> dict[str, Any]:
         repo = R()
