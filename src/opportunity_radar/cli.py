@@ -27,5 +27,32 @@ def ingest(source: list[str] = typer.Option(["TED", "WB"], help="Sources to fetc
     typer.echo(json.dumps(summary, indent=2, default=str))
 
 
+@app.command()
+def build(offline: bool = typer.Option(False, help="Reuse recorded URL checks only; no network")) -> None:
+    """Score all candidates, select 25 records per market (live G10 on the shortlist) and export."""
+    from opportunity_radar.pipeline import run_build
+
+    typer.echo(json.dumps(run_build(live=not offline), indent=2, default=str))
+
+
+@app.command()
+def verify(
+    live: bool = typer.Option(False, help="Re-fetch every source and re-check quotes in fresh text"),
+) -> None:
+    """Re-run the citation gate on all 50 records against the shipped snapshots (or live sources)."""
+    from opportunity_radar.verify import run_verify
+
+    summary = run_verify(live=live)
+    for row in summary["failures"]:
+        typer.echo(f"FAIL {row['id']}: {', '.join(row['failed'])}")
+    for row in summary["warnings"]:
+        typer.echo(f"WARN {row['id']}: {row['warning']}")
+    typer.echo(
+        f"{summary['passed']}/{summary['total']} records passed the gate ({summary['mode']} mode); "
+        f"config v{summary['config_version']} {summary['config_sha256'][:12]}"
+    )
+    raise typer.Exit(code=0 if summary["passed"] == summary["total"] else 1)
+
+
 if __name__ == "__main__":
     app()
