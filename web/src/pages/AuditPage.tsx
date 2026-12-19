@@ -239,7 +239,7 @@ export default function AuditPage() {
                 <EmptyState
                   title={logFilter ? "No log entries match this filter." : "No status changes yet."}
                   body={logFilter ? undefined : "Change a record's status on the radar to start the review log."}
-                  action={logFilter ? <button type="button" className="btn" onClick={() => setLogFilter("")}>Clear filter</button> : <Link className="btn" to="/">Go to the radar</Link>}
+                  action={logFilter ? <button type="button" className="btn" onClick={() => setLogFilter("")}>Clear filter</button> : <Link className="btn" to="/radar">Go to the radar</Link>}
                 />
               ) : (
                 <table className="kv">

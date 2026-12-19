@@ -90,7 +90,7 @@ main { flex: 1; }
 .page { padding: var(--s5) var(--s5) var(--s7); max-width: 1600px; width: 100%; margin: 0 auto; }
 .page-head { display: flex; align-items: flex-end; gap: var(--s4); margin-bottom: var(--s4); flex-wrap: wrap; }
 .page-head h1 { font-size: 20px; }
-.page-head-note { color: var(--text-3); font-size: 13px; max-width: 760px; }
+.page-head-note { color: var(--text-3); font-size: 13px; max-width: 640px; margin-left: auto; text-align: right; }
 .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
 .kicker.on-dark { color: var(--on-dark-2); }
 
@@ -228,6 +228,7 @@ table.kv tr:last-child td { border-bottom: 0; }
 .scope-legend { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 20px; margin: 4px 0 0; padding: 0; font-size: 11.5px; color: var(--on-dark-2); font-family: var(--mono); }
 .scope-legend li { display: inline-flex; align-items: center; gap: 6px; }
 .scope-skeleton { aspect-ratio: 760 / 660; border-radius: 50%; max-width: 640px; margin: 0 auto; border: 1px solid var(--on-dark-line); background: rgba(233, 235, 231, 0.03); }
+.scope-panel .scope, .scope-panel .scope-legend { max-width: 700px; margin-left: auto; margin-right: auto; }
 .scope-panel { background: var(--ink-900); background-image: var(--grid-dark); border-radius: var(--radius); padding: var(--s4); border: 1px solid #000; }
 
 /* ---------- Overview: KPIs, blocks ---------- */
@@ -405,6 +406,8 @@ mark { background: var(--signal-tint); color: inherit; padding: 0 1px; border-ra
 .minibar { width: 48px; height: 6px; background: var(--concrete-100); border-radius: 1px; overflow: hidden; outline: 1px dashed rgba(154, 106, 18, 0.55); outline-offset: -1px; }
 .minibar i { display: block; height: 100%; background: var(--hatch), #c99a3c; transform-origin: left; }
 .minibar.o i { background: var(--hatch), var(--model); }
+.grow-in { animation: grow 600ms var(--ease-out) both; transform-origin: left; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .conf-pill { display: inline-flex; align-items: center; gap: 6px; }
 .conf-pill .segs { display: inline-flex; gap: 2px; }
 .conf-pill .segs i { width: 8px; height: 10px; border-radius: 1px; background: var(--concrete-100); border: 1px solid var(--line); }
@@ -518,7 +521,7 @@ dl.facts-list dd .tick { color: var(--fact); flex: none; display: inline-flex; }
 .assembly { display: flex; flex-direction: column; gap: 8px; }
 .assembly-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: end; }
 .risk-steps { display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
-.risk-step { display: grid; grid-template-columns: 150px minmax(0, 1fr) 54px; gap: 8px; align-items: center; font-size: 12px; }
+.risk-step { display: grid; grid-template-columns: 200px minmax(0, 1fr) 54px; gap: 8px; align-items: center; font-size: 12px; }
 .risk-step .lbl { color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .risk-step .track { height: 10px; background: var(--concrete-100); border-radius: 1px; overflow: hidden; }
 .risk-step .track i { display: block; height: 100%; background: var(--reject); opacity: 0.75; transform-origin: left; }

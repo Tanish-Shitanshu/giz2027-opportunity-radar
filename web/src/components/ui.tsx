@@ -128,9 +128,10 @@ export function ErrorState({ message, onRetry }: { message: string; onRetry?: ()
   );
 }
 
-export function EmptyState({ title, body, action }: { title: string; body?: string; action?: ReactNode }) {
+export function EmptyState({ title, body, action, icon }: { title: string; body?: string; action?: ReactNode; icon?: ReactNode }) {
   return (
     <div className="state">
+      {icon && <div className="state-icon">{icon}</div>}
       <h3>{title}</h3>
       {body && <div>{body}</div>}
       {action && <div className="actions">{action}</div>}

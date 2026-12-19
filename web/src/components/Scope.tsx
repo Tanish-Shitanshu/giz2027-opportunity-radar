@@ -50,6 +50,7 @@ interface Placed {
   x: number;
   y: number;
   size: number;
+  hit: number;
 }
 
 export function layout(rows: Summary[], segments: string[]): { placed: Placed[]; sectors: { market: string; segment: string; from: number; to: number }[] } {
@@ -76,9 +77,15 @@ export function layout(rows: Summary[], segments: string[]): { placed: Placed[];
         const r = radiusFor(row.opportunity ?? 40);
         const [x, y] = point(theta, r);
         const rel = Math.min(100, Math.max(40, row.relevance ?? 40));
-        placed.push({ row, theta, r, x, y, size: 2.5 + (3.5 * (rel - 40)) / 60 });
+        placed.push({ row, theta, r, x, y, size: 2.5 + (3.5 * (rel - 40)) / 60, hit: 0 });
       });
     });
+  }
+  // hit areas never overlap: at most half the distance to the nearest neighbour
+  for (const p of placed) {
+    let nn = Infinity;
+    for (const q of placed) if (q !== p) nn = Math.min(nn, Math.hypot(p.x - q.x, p.y - q.y));
+    p.hit = Math.max(p.size, Math.min(p.size + 6, nn / 2));
   }
   placed.sort((a, b) => (b.row.opportunity ?? 0) - (a.row.opportunity ?? 0) || (a.row.id < b.row.id ? -1 : 1));
   return { placed, sectors };
@@ -161,7 +168,7 @@ export default function Scope({ rows, segments, dimmed, onOpen, label = "Radar s
                 }
               }}
             >
-              <circle cx={p.x} cy={p.y} r={p.size + 9} fill="transparent" />
+              <circle cx={p.x} cy={p.y} r={p.hit} fill="transparent" />
               <circle
                 className="flare"
                 cx={p.x}

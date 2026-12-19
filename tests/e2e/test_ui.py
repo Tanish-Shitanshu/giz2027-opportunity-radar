@@ -19,7 +19,7 @@ def count(page: Page) -> int:
 
 
 def open_radar(page: Page, base: str, query: str = "") -> None:
-    page.goto(f"{base}/{query}")
+    page.goto(f"{base}/radar{query}")
     page.wait_for_selector(ROWS)
 
 
@@ -160,7 +160,7 @@ def test_drawer_deep_link_prev_next_and_closing(app_page, base):
     page.get_by_role("button", name="Previous record").click()
     expect(page).to_have_url(re.compile(f"/records/{first}"))
     page.keyboard.press("Escape")
-    expect(page).to_have_url(re.compile(r"/\?market=IN$"))
+    expect(page).to_have_url(re.compile(r"/radar\?market=IN$"))
     page.locator(ROWS).first.click()
     page.get_by_role("button", name="Back to radar").click()
     expect(page.get_by_role("dialog", name="Record details")).to_have_count(0)
@@ -171,7 +171,7 @@ def test_drawer_deep_link_prev_next_and_closing(app_page, base):
     page.goto(f"{base}/records/{second}")
     expect(page.get_by_role("dialog", name="Record details")).to_be_visible()
     page.get_by_role("button", name="Close", exact=True).click()
-    expect(page).to_have_url(base + "/")
+    expect(page).to_have_url(base + "/radar")
 
 
 def test_inline_status_with_undo_and_persistence(app_page, base):
@@ -335,7 +335,7 @@ def test_audit_actions(app_page, base):
     expect(page.locator(".toast").filter(has_text="Reset 1 statuses")).to_be_visible()
     expect(page.get_by_text("No status changes yet.")).to_be_visible()
     page.get_by_role("link", name="Go to the radar").click()
-    expect(page).to_have_url(base + "/")
+    expect(page).to_have_url(base + "/radar")
     page.goto(f"{base}/audit")
     page.get_by_test_id("gate-stats").locator("summary").filter(has_text="G3").click()
     expect(page.get_by_test_id("gate-stats").locator("details[open] a").first).to_be_visible()
@@ -384,9 +384,12 @@ def test_keyboard_shortcuts(app_page, base):
 def test_not_found_page_and_unknown_record(app_page, base):
     page = app_page
     page.goto(f"{base}/no/such/page")
-    expect(page.get_by_role("heading", name="This page does not exist")).to_be_visible()
+    expect(page.get_by_role("heading", name="This page isn't on the plan.")).to_be_visible()
     expect(page).to_have_title(re.compile("^Page not found"))
-    page.get_by_role("link", name="Back to the radar").click()
+    page.get_by_role("link", name="Open the radar").click()
+    expect(page).to_have_url(base + "/radar")
+    page.go_back()
+    page.get_by_role("link", name="Go to the Overview").click()
     expect(page).to_have_url(base + "/")
     page.goto(f"{base}/records/DE-TED-000000-2026")
     expect(page.get_by_role("alert")).to_contain_text("No record or candidate with id")
@@ -397,7 +400,7 @@ def test_not_found_page_and_unknown_record(app_page, base):
 def test_api_unreachable_shows_message_and_retry(app_page, base):
     page = app_page
     page.route("**/api/records?*", lambda route: route.abort())
-    page.goto(base)
+    page.goto(f"{base}/radar")
     expect(page.get_by_role("alert")).to_contain_text("not reachable")
     page.unroute("**/api/records?*")
     page.get_by_role("button", name="Retry").click()

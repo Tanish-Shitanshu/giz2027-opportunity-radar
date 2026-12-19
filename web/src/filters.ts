@@ -14,6 +14,7 @@ export interface FilterState {
   sort: string;
   dir: "asc" | "desc";
   page: number;
+  view: "table" | "scope" | "compare";
 }
 
 export const DEFAULTS: FilterState = {
@@ -30,6 +31,7 @@ export const DEFAULTS: FilterState = {
   sort: "opportunity",
   dir: "desc",
   page: 1,
+  view: "table",
 };
 
 export function readFilters(sp: URLSearchParams): FilterState {
@@ -48,6 +50,7 @@ export function readFilters(sp: URLSearchParams): FilterState {
     sort: get("sort") || DEFAULTS.sort,
     dir: get("dir") === "asc" ? "asc" : "desc",
     page: Math.max(1, Number(get("page")) || 1),
+    view: get("view") === "scope" ? "scope" : get("view") === "compare" ? "compare" : "table",
   };
 }
 
@@ -66,6 +69,7 @@ export function writeFilters(f: FilterState): URLSearchParams {
   if (f.sort !== DEFAULTS.sort) sp.set("sort", f.sort);
   if (f.dir !== DEFAULTS.dir) sp.set("dir", f.dir);
   if (f.page > 1) sp.set("page", String(f.page));
+  if (f.view !== "table") sp.set("view", f.view);
   return sp;
 }
 
@@ -73,12 +77,11 @@ export function activeFilterCount(f: FilterState): number {
   return [f.market, f.segment, f.stage, f.status, f.demand_type, f.confidence, f.min_r, f.min_o, f.q].filter(Boolean).length;
 }
 
-/** Same semantics as the server's apply_filters, so the table and the export always agree. */
-export function applyFilters(rows: Summary[], f: FilterState): Summary[] {
+export function matcher(f: FilterState): (s: Summary) => boolean {
   const needle = f.q.trim().toLowerCase();
   const minR = f.min_r === "" ? null : Number(f.min_r);
   const minO = f.min_o === "" ? null : Number(f.min_o);
-  const out = rows.filter((s) => {
+  return (s) => {
     if (f.market && s.market !== f.market) return false;
     if (f.segment && s.segment !== f.segment) return false;
     if (f.stage && s.stage !== f.stage) return false;
@@ -92,7 +95,20 @@ export function applyFilters(rows: Summary[], f: FilterState): Summary[] {
       if (!hay.includes(needle)) return false;
     }
     return true;
-  });
+  };
+}
+
+/** Live count for one facet value given every other active filter. */
+export function facetCount(rows: Summary[], f: FilterState, key: keyof FilterState, value: string): number {
+  const m = matcher({ ...f, [key]: value });
+  let n = 0;
+  for (const r of rows) if (m(r)) n++;
+  return n;
+}
+
+/** Same semantics as the server's apply_filters, so the table and the export always agree. */
+export function applyFilters(rows: Summary[], f: FilterState): Summary[] {
+  const out = rows.filter(matcher(f));
   const key = f.sort as keyof Summary;
   const present = out.filter((r) => r[key] !== null && r[key] !== undefined);
   const missing = out.filter((r) => r[key] === null || r[key] === undefined);
