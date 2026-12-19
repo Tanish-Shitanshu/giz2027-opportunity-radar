@@ -1,0 +1,129 @@
+{
+  "pool_size": 1995,
+  "config_version": "1.0.0",
+  "variants": [
+    {
+      "name": "no_semantic",
+      "label": "Relevance without the AI semantic witness",
+      "kendall_tau": 0.9383,
+      "top10_overlap": 9.0,
+      "selection_overlap": 0.8,
+      "mean_abs_rank_shift": 3.92,
+      "falls_below_min_relevance": 107,
+      "biggest_movers": [
+        {
+          "id": "IN-WB-OP00485591",
+          "title": "Upgradation of MCF cum RRF of Palakkad municipality - Installation of weigh bridge",
+          "from_rank": 52,
+          "to_rank": 81
+        },
+        {
+          "id": "IN-WB-OP00265843",
+          "title": "Construction of Cement Concrete Primary Water Harvesting Structure/Cement concrete Gravity  Check Dams in three units of this Division at different locations, comprising of multiple small contracts for F.Y. 2022-23.",
+          "from_rank": 27,
+          "to_rank": 51
+        },
+        {
+          "id": "IN-WB-OP00484625",
+          "title": "Construction of Silt monitoring station in Bodinayakanur Village and Bodinayakanur block of Theni District",
+          "from_rank": 32,
+          "to_rank": 49
+        },
+        {
+          "id": "IN-WB-OP00463279",
+          "title": "Package 34- Construction of additional 5 Nos. of classrooms with labs and additional facilities in 5 Nos of secondary schools each under Karbi Anglong District Territorial Building Division, Diphu, Karbi Anglong District",
+          "from_rank": 23,
+          "to_rank": 33
+        },
+        {
+          "id": "IN-WB-OP00487396",
+          "title": "Construction of MCF at Melayivalappu – Extension Work, Ward 28, Nallur, Feroke Municipality",
+          "from_rank": 10,
+          "to_rank": 19
+        }
+      ]
+    },
+    {
+      "name": "no_size_fit",
+      "label": "Opportunity without size fit",
+      "kendall_tau": 0.86,
+      "top10_overlap": 6.5,
+      "selection_overlap": 0.64,
+      "mean_abs_rank_shift": 11.36,
+      "falls_below_min_relevance": 0,
+      "biggest_movers": [
+        {
+          "id": "IN-WB-OP00463649",
+          "title": "comprehensive Restoration and Conservation of Pallikaranai Marshland by Removal of impediments, clearing waterways, Eradicating aquatic and Terrestrial weeds, forming protection bunds, construction of walkpaths and cross bridges for ecological health",
+          "from_rank": 51,
+          "to_rank": 98
+        },
+        {
+          "id": "IN-WB-OP00485591",
+          "title": "Upgradation of MCF cum RRF of Palakkad municipality - Installation of weigh bridge",
+          "from_rank": 52,
+          "to_rank": 9
+        },
+        {
+          "id": "IN-WB-OP00484625",
+          "title": "Construction of Silt monitoring station in Bodinayakanur Village and Bodinayakanur block of Theni District",
+          "from_rank": 32,
+          "to_rank": 4
+        },
+        {
+          "id": "IN-WB-OP00463279",
+          "title": "Package 34- Construction of additional 5 Nos. of classrooms with labs and additional facilities in 5 Nos of secondary schools each under Karbi Anglong District Territorial Building Division, Diphu, Karbi Anglong District",
+          "from_rank": 23,
+          "to_rank": 51
+        },
+        {
+          "id": "DE-TED-834077-2026",
+          "title": "Neubau Psychotraumazentrum Tiefbauarbeiten - Herstellung Baugrube und vorbereitende Tiefbauarbeiten - BWK Berlin",
+          "from_rank": 23,
+          "to_rank": 48
+        }
+      ]
+    },
+    {
+      "name": "no_timing",
+      "label": "Opportunity without timing",
+      "kendall_tau": 0.2952,
+      "top10_overlap": 2.5,
+      "selection_overlap": 0.22,
+      "mean_abs_rank_shift": 95.84,
+      "falls_below_min_relevance": 0,
+      "biggest_movers": [
+        {
+          "id": "DE-TED-859074-2026",
+          "title": "HWSM Schwarze Pockau in Pockau - Los 5, Los 7.1 u. Lückenschluss Los 8.3; Erstellung HWS-Wände und Großbohrpfahlarbeiten",
+          "from_rank": 21,
+          "to_rank": 303
+        },
+        {
+          "id": "DE-TED-881389-2026",
+          "title": "Neugestaltung der Rheinallee in Boppard",
+          "from_rank": 17,
+          "to_rank": 291
+        },
+        {
+          "id": "DE-TED-850226-2026",
+          "title": "Baumeister VG",
+          "from_rank": 24,
+          "to_rank": 286
+        },
+        {
+          "id": "DE-TED-879704-2026",
+          "title": "Infrastruktur Technische Netze_Gewässerrenaturierung",
+          "from_rank": 16,
+          "to_rank": 268
+        },
+        {
+          "id": "DE-TED-880750-2026",
+          "title": "Grundschule 19, 2.BA - Rohbauarbeiten",
+          "from_rank": 9,
+          "to_rank": 216
+        }
+      ]
+    }
+  ]
+}

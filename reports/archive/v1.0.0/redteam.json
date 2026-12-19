@@ -1,0 +1,235 @@
+{
+  "records": 50,
+  "config_version": "1.0.0",
+  "config_sha256": "9d8f9aaf62b083f4cf13806e3af824b8440c98eacd7babf17191960265337280",
+  "fuzzy_threshold": 90.0,
+  "fuzzy_method": "rapidfuzz partial_ratio between the normalised quote and the normalised snapshot",
+  "operators": [
+    {
+      "code": "invented_sentence",
+      "label": "Invented sentence",
+      "applicable": 50,
+      "rejected": 50,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 0,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 50
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "Der Auftragnehmer stellt zusätzlich 4.800 m2 Aluminium-Systemschalung für alle Wände und Decken bereit.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 42.7,
+        "fuzzy_accepts": false
+      }
+    },
+    {
+      "code": "char_substitution",
+      "label": "One-character change",
+      "applicable": 50,
+      "rejected": 50,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 50,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 50
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Eeton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 99.4,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "number_alteration",
+      "label": "Altered number",
+      "applicable": 32,
+      "rejected": 32,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 32,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 32
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 260 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 99.4,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "word_swap",
+      "label": "Swapped words",
+      "applicable": 50,
+      "rejected": 50,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 48,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 50
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- 160 ca. m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 97.8,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "negation",
+      "label": "Inserted negation",
+      "applicable": 50,
+      "rejected": 50,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 50,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 50,
+        "G4_QUOTE_LENGTH": 1
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "vorbereitende Planungen für nicht Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 96.8,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "entity_substitution",
+      "label": "Swapped place or entity",
+      "applicable": 50,
+      "rejected": 50,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 45,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 50
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Hamburg.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 96.0,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "splice",
+      "label": "Two-sentence splice",
+      "applicable": 43,
+      "rejected": 43,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 7,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 43
+      },
+      "example": {
+        "record_id": "DE-TED-851081-2026",
+        "original": "Deutschland - Betonrohbauarbeiten - DLR Standort Neustrelitz - Betonrohbauarbeiten",
+        "mutated": "Deutschland - Betonrohbauarbeiten - Herstellung des Aufzugsschachtes Ausführungszeitraum: voraussichtlich Februar 2027 - voraussichtlich Dezember 2027",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 90.4,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "borrowed",
+      "label": "Quote from another notice",
+      "applicable": 50,
+      "rejected": 50,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 0,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 50
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "Erdarbeiten Aushub und teilweise Wiederverfüllen: 750 m3 Stahlbeton Ortbeton und Sandwich-Fertigteile, Wände und Decken d=20-30cm,: ca.1.500m2 Mauerwerksarbeiten inkl. Maueranker, KS, d=11-24cm: 780 m2",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 43.8,
+        "fuzzy_accepts": false
+      }
+    },
+    {
+      "code": "ellipsis_join",
+      "label": "Ellipsis join",
+      "applicable": 44,
+      "rejected": 44,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 5,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 44,
+        "G5_QUOTE_UNEDITED": 44
+      },
+      "example": {
+        "record_id": "DE-TED-867147-2026",
+        "original": "Schalung für HWS-Wand und Vorsatzschale herstellen (575,000 + 240,000 m2);",
+        "mutated": "Schalung für HWS-Wand und Vorsatzschale … herstellen (575,000 + 240,000 m2);",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT",
+          "G5_QUOTE_UNEDITED"
+        ],
+        "fuzzy_score": 94.9,
+        "fuzzy_accepts": true
+      }
+    },
+    {
+      "code": "translation",
+      "label": "Translated quote",
+      "applicable": 43,
+      "rejected": 43,
+      "rejection_rate": 1.0,
+      "fuzzy_accepted": 15,
+      "caught_by": {
+        "G3_QUOTE_PRESENT": 43,
+        "G4_QUOTE_LENGTH": 1
+      },
+      "example": {
+        "record_id": "DE-TED-872708-2026",
+        "original": "vorbereitende Planungen für Halbfertigteile, Bauteile aus WU-Beton, Bemessungen für Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen von Öffnungen als Sicherungsmaßn.",
+        "mutated": "vorbereitende Planungen for Halbfertigteile, Bauteile aus WU-Beton, Bemessungen for Traggerüste;- ca. 160 m Seitenschutz, Auf-/ Abbau, Abdeckungen of Öffnungen als Sicherungsmaßn.",
+        "gate_failed": [
+          "G3_QUOTE_PRESENT"
+        ],
+        "fuzzy_score": 97.8,
+        "fuzzy_accepts": true
+      }
+    }
+  ],
+  "skipped_not_hallucination": 1,
+  "totals": {
+    "mutations": 462,
+    "rejected": 462,
+    "rejection_rate": 1.0,
+    "genuine": 50,
+    "false_rejections": 0,
+    "false_rejection_rate": 0.0,
+    "false_rejected_ids": [],
+    "fuzzy_accepted": 252,
+    "fuzzy_acceptance_rate": 0.5455
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "runs": 1000,
+  "seed": 42,
+  "perturbation": "every weight, exponent and constant multiplied by U(0.8, 1.2), weights capped at 1, exponents renormalised to sum to 1",
+  "pool_size": {
+    "DE": 1773,
+    "IN": 222
+  },
+  "baseline_reproduction_max_abs_error": 0.1,
+  "kendall_tau": {
+    "mean": 0.9407,
+    "p5": 0.9011,
+    "p50": 0.9446,
+    "p95": 0.9695
+  },
+  "top10_retention": {
+    "mean": 8.96,
+    "histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 8,
+      "6": 19,
+      "7": 178,
+      "8": 162,
+      "9": 1099,
+      "10": 533
+    }
+  },
+  "per_market": {
+    "DE": {
+      "kendall_tau_mean": 0.9428,
+      "top10_retention_mean": 8.815,
+      "selection_overlap_mean": 0.91
+    },
+    "IN": {
+      "kendall_tau_mean": 0.9385,
+      "top10_retention_mean": 9.106,
+      "selection_overlap_mean": 0.689
+    }
+  }
+}
