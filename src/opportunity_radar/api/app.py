@@ -404,7 +404,7 @@ def create_app(repo: Repository | None = None, store: Store | None = None) -> Fa
             "yaml": text,
             "parsed": parsed,
             "changelog": changelog,
-            "path": "config/scoring/v1.0.0.yaml",
+            "path": str(Path(sc["_path"]).relative_to(ROOT)),
         }
 
     @app.get("/api/validation")

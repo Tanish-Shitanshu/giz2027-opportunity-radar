@@ -18,7 +18,7 @@ from opportunity_radar.settings import CONFIG_DIR
 
 SCORING_DIR = CONFIG_DIR / "scoring"
 LOCK_PATH = SCORING_DIR / "LOCK.json"
-DEFAULT_VERSION = "1.0.0"
+DEFAULT_VERSION = "1.1.0"
 
 
 class ConfigError(ValueError):
@@ -62,6 +62,11 @@ def validate(cfg: dict[str, Any], version_from_name: str | None = None) -> None:
     exps = cfg["opportunity"]["exponents"]
     if not math.isclose(sum(exps.values()), 1.0, abs_tol=1e-9):
         raise ConfigError(f"opportunity exponents sum to {sum(exps.values())}, expected 1")
+    sem = cfg["relevance"]["witness_semantic"]
+    if not 0.0 <= sem["s_low"] < sem["s_high"] <= 1.0:
+        raise ConfigError(
+            f"semantic mapping needs 0 <= s_low < s_high <= 1, got {sem['s_low']} and {sem['s_high']}"
+        )
     cov = cfg["confidence"]["coverage_weights"]
     if not math.isclose(sum(cov.values()), 1.0, abs_tol=1e-9):
         raise ConfigError(f"coverage weights sum to {sum(cov.values())}, expected 1")
