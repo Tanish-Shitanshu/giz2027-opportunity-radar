@@ -31,3 +31,10 @@ models/
 *.bin
 .DS_Store
 data/radar.db
+
+# Generated documents and reports (shipped in the ZIP by `radar package`)
+docs/technical_report.html
+docs/slides.html
+docs/*.pdf
+reports/tests/
+web/tsconfig.tsbuildinfo
