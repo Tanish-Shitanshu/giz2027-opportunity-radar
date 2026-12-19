@@ -8,20 +8,18 @@ The radar finds near-term formwork demand in official procurement notices (TED f
 Requires Python 3.11 or newer. No API keys, no Node.js and no network access are needed to run the app: the dataset, the snapshots and the built interface are included.
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install -e .
-radar serve
+python3 -m venv .venv
+.venv/bin/python -m pip install -e .
+.venv/bin/radar serve
 ```
 
-Then open http://127.0.0.1:8000. On first launch the app asks for a reviewer name, which is recorded in the audit log. There is no login: this is a single-user local pilot with public data only. Use `radar serve --port 8080` to choose another port.
-
-On Windows, activate with `.venv\Scripts\activate` instead.
+Then open http://127.0.0.1:8000. The commands call the virtual environment's programs directly, so they work even if your shell aliases `python` or `pip` to another installation. On Windows use `py -m venv .venv`, `.venv\Scripts\python -m pip install -e .` and `.venv\Scripts\radar serve`. On first launch the app asks for a reviewer name, which is recorded in the audit log. There is no login: this is a single-user local pilot with public data only. Use `radar serve --port 8080` to choose another port.
 
 ## Verify the data yourself
 
 ```bash
-radar verify          # re-runs all ten gate checks on the 50 records against the shipped snapshots (offline)
-radar verify --live   # re-fetches every notice from the official APIs and re-checks each quote (needs network)
+.venv/bin/radar verify          # re-runs all ten gate checks on the 50 records against the shipped snapshots (offline)
+.venv/bin/radar verify --live   # re-fetches every notice from the official APIs and re-checks each quote (needs network)
 ```
 
 The live URL checks are dated. If more than 72 hours have passed since the last live check, offline verification still passes but prints a warning suggesting `--live`.
@@ -29,11 +27,11 @@ The live URL checks are dated. If more than 72 hours have passed since the last 
 ## Run the tests
 
 ```bash
-pip install -e ".[dev]"
+.venv/bin/python -m pip install -e ".[dev]"
 make test             # unit, scoring, config, privacy, dataset and API tests (offline)
 ```
 
-The browser end-to-end suite needs Playwright: `pip install -e ".[e2e]" && playwright install chromium && make e2e`.
+The browser end-to-end suite needs Playwright: `.venv/bin/python -m pip install -e ".[e2e]"`, then `.venv/bin/playwright install chromium` and `make e2e`.
 Test reports are written to `reports/tests/`.
 
 ## What is inside
@@ -65,7 +63,7 @@ Test reports are written to `reports/tests/`.
 | `radar ablation` | Ranking changes without the AI witness, size fit or timing |
 | `radar docs` | Rebuild the report, slides and demo script from `reports/` and `data/` |
 
-Rebuilding the dataset from scratch (`radar ingest` then `radar build`) needs network access. Re-computing the semantic witness needs the optional embedding model: `pip install -e ".[embed]"`. Precomputed semantic scores ship in `data/semantic_scores.json`, together with the model id and revision.
+Rebuilding the dataset from scratch (`radar ingest` then `radar build`) needs network access. Re-computing the semantic witness needs the optional embedding model: `.venv/bin/python -m pip install -e ".[embed]"`. Precomputed semantic scores ship in `data/semantic_scores.json`, together with the model id and revision.
 
 ## Data sources, licences and attribution
 
