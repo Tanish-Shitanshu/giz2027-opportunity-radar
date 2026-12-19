@@ -122,6 +122,20 @@ def docs() -> None:
 
 
 @app.command()
+def package(out_dir: str = typer.Option("dist", help="Output directory")) -> None:
+    """Build GIZ2027_Tanish_Shitanshu_ChII.zip from HEAD plus built artifacts, after secret, PII and size checks."""
+    from pathlib import Path
+
+    from opportunity_radar.package import PackageError, build
+
+    try:
+        typer.echo(json.dumps(build(Path(out_dir)), indent=2))
+    except PackageError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(code=1) from exc
+
+
+@app.command()
 def serve(
     port: int = typer.Option(8000, help="Port to listen on"),
     host: str = typer.Option("127.0.0.1", help="Interface to bind (local only by default)"),
