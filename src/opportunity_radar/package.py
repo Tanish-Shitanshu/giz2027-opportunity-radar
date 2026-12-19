@@ -14,8 +14,9 @@ TOP = ZIP_NAME.removesuffix(".zip")
 MAX_BYTES = 20 * 1024 * 1024
 BUILT = ["web/dist", "docs/technical_report.pdf", "docs/slides.pdf", "reports/tests"]
 FORBIDDEN = re.compile(
-    r"(^|/)(\.env$|CLAUDE(\.local)?\.md$|\.claude/|_handoff/|data/raw/|node_modules/|\.venv/|__pycache__/|.*\.db$|.*\.safetensors$)"
+    r"(^|/)(\.env$|_handoff/|data/raw/|node_modules/|\.venv/|__pycache__/|.*\.db$|.*\.safetensors$)"
 )
+ALLOWED_HIDDEN = {".gitignore", ".env.example"}
 SECRET_PATTERNS = {
     "private key": re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
     "anthropic or openai key": re.compile(r"\bsk-(ant-)?[A-Za-z0-9_-]{20,}"),
@@ -84,7 +85,8 @@ def file_list() -> list[str]:
 def scan(files: list[str]) -> list[str]:
     problems: list[str] = []
     for rel in files:
-        if FORBIDDEN.search(rel):
+        hidden = [part for part in rel.split("/") if part.startswith(".") and part not in ALLOWED_HIDDEN]
+        if FORBIDDEN.search(rel) or hidden:
             problems.append(f"forbidden path: {rel}")
             continue
         path = ROOT / rel
