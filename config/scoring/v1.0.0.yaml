@@ -1,0 +1,119 @@
+version: 1.0.0
+as_of: "2026-12-19"
+window_days: 365
+
+fx:
+  date: "2026-12-18"
+  source: "ECB euro foreign exchange reference rates (data-api.ecb.europa.eu, series EXR.D.<CUR>.EUR.SP00.A)"
+  units_per_eur:
+    EUR: 1.0
+    USD: 1.0704
+    INR: 98.813
+
+matching:
+  de_terms: case-insensitive substring (catches compounds such as Schalungsarbeiten)
+  en_terms: case-insensitive whole word or phrase
+  exclude_overlaps: [verschalung, holzverschalung, fassadenverschalung, wandverschalung]
+
+relevance:
+  combine: noisy_or
+  witness_category:
+    # Longest matching CPV prefix decides the weight of one code; the witness takes the maximum over codes.
+    # CPV 2008 has no formwork, shuttering or falsework code (verified against EU Vocabularies), so the
+    # direct row has no codes. Scaffolding codes are deliberately not mapped to it.
+    cpv_weights:
+      direct_formwork: {weight: 0.90, prefixes: []}
+      concrete_shell: {weight: 0.60, prefixes: ["452623", "452235", "4522322"]}
+      formwork_heavy_structures: {weight: 0.50, prefixes: ["45221", "45247", "45252", "45262620", "45223310", "45234124", "45234120"]}
+      multi_storey_buildings: {weight: 0.40, prefixes: ["45211", "45212", "45213", "45214", "45215", "45216", "452233"]}
+      general_building: {weight: 0.30, prefixes: ["4521", "45223", "45234", "45240", "452", "45000000"]}
+      road_new: {weight: 0.20, prefixes: ["452331", "45233"]}
+      resurfacing_maintenance: {weight: 0.05, prefixes: ["4523313", "452332", "45453", "45454", "45262330"]}
+    wb_works_weight: 0.30
+    non_construction_weight: 0.0
+
+  witness_keyword:
+    families:
+      formwork:
+        weight: 0.80
+        terms:
+          de: [Schalung, Schalarbeit, Lehrgerüst, Traggerüst]
+          en: [formwork, shuttering, falsework, centering, centring]
+      insitu:
+        weight: 0.60
+        terms:
+          de: [Stahlbeton, Ortbeton, Spannbeton, Betonarbeiten, Betonbau, Rohbau]
+          en: [reinforced concrete, RCC, R.C.C., cast-in-place, cast in situ, cast-in-situ, in-situ concrete, in situ concrete, prestressed concrete, concrete structure, concrete structures, concrete works]
+      structures:
+        weight: 0.40
+        terms:
+          de: [Brücke, Tunnel, Talsperre, Stützwand, Stützmauer, Kläranlage, Tiefgarage, Hochbehälter, Wasserbehälter, Regenrückhaltebecken, Unterführung, Überführung, Widerlager, Schleuse, Kaimauer, Parkhaus, Hochhaus]
+          en: [bridge, bridges, flyover, viaduct, tunnel, dam, barrage, check dam, retaining wall, sewage treatment plant, water treatment plant, overhead tank, elevated storage reservoir, intake well, culvert, underpass, basement, multi-storey, multi-storeyed, multi-storied, high-rise, metro]
+      general:
+        weight: 0.20
+        terms:
+          de: [Neubau, Ersatzneubau, Erweiterungsbau, Errichtung]
+          en: [new construction, construction of, building works, building construction]
+
+  witness_semantic:
+    model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+    revision: pending-pin
+    cap: 0.40
+    s_low: 0.20
+    s_high: 0.60
+    prototypes:
+      - "Rohbauarbeiten in Stahlbeton mit Schalung und Bewehrung für einen mehrgeschossigen Neubau"
+      - "Neubau einer Stahlbetonbrücke mit Ortbeton, Lehrgerüst und Schalarbeiten"
+      - "Betonarbeiten für Kläranlage, Becken und Stützwände in Ortbeton"
+      - "Construction of a reinforced concrete bridge with cast-in-place deck and falsework"
+      - "RCC structural works for a multi-storey hospital building including formwork and reinforcement"
+      - "Construction of a water treatment plant with reinforced concrete tanks, intake well and overhead reservoir"
+
+  penalties:
+    # Matched only in the notice title (source-grounded via G8) or derived from the main CPV code,
+    # so that one passing mention in a long description cannot sink a genuine new-build lead.
+    exclude:
+      weight: 0.80
+      # "-only" semantics: a title term triggers this penalty only if the title has no keyword-family match.
+      only_if_no_positive_title_signal: true
+      terms:
+        de: [Planungsleistungen, Objektplanung, Tragwerksplanung, Projektsteuerung, Ingenieurleistungen, Beratung, Software, Gebäudereinigung, Reinigung, Malerarbeiten, Wartung, Gebäudeautomation, Elektroinstallation, Elektroarbeiten, Abbrucharbeiten, Gerüstarbeiten, Winterdienst, Grünpflege]
+        en: [consultancy, consulting, consultant, supervision, design services, software, cleaning, painting, maintenance, electrification, electrical works, demolition]
+      cpv_prefixes: ["4531", "4532", "4533", "4534", "4535", "4541", "4542", "4543", "4544", "4545", "45111", "71", "72", "79", "90"]
+    renovation:
+      weight: 0.30
+      terms:
+        de: [Sanierung, Instandsetzung, Reparatur, Renovierung, Modernisierung, Umbau]
+        en: [repair, repairs, repairing, rehabilitation, renovation, refurbishment, renewal, resurfacing, restoration, upgradation]
+      cpv_prefixes: ["45453", "45454"]
+
+opportunity:
+  exponents: {relevance: 0.35, size_fit: 0.20, timing: 0.30, actionability: 0.15}
+  floor: 0.01
+  size_fit:
+    unknown: 0.50
+    breakpoints_eur: [100000, 1000000, 50000000, 500000000]
+    low: 0.20
+    high_tail: 0.40
+  timing:
+    # Precedence when several apply: award > direct_open > tender_open > tender_expired > planning.
+    # age_days = as_of - publication_date.
+    stages:
+      direct_open: {weight: 1.00, half_life: 90}
+      award: {weight: 0.90, half_life: 60}
+      tender_open: {weight: 0.70, half_life: 90}
+      tender_expired: {weight: 0.35, half_life: 90}
+      planning: {weight: 0.40, half_life: 180}
+  actionability:
+    contact: {winner: 1.00, buyer: 0.60, none: 0.30}
+    access: {open: 1.00, unknown: 0.80, domestic: 0.50}
+
+confidence:
+  coverage_weights: {category: 0.15, keyword: 0.25, semantic: 0.15, value: 0.15, stage_date: 0.20, contact: 0.10}
+  vote_threshold: 0.25
+  bands: {high: 0.75, medium: 0.50}
+
+selection:
+  per_market: 25
+  min_relevance: 40
+  max_per_buyer: 3
