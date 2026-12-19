@@ -15,6 +15,21 @@ python3 -m venv .venv
 
 Then open http://127.0.0.1:8000. The commands call the virtual environment's programs directly, so they work even if your shell aliases `python` or `pip` to another installation. On Windows use `py -m venv .venv`, `.venv\Scripts\python -m pip install -e .` and `.venv\Scripts\radar serve`. On first launch the app asks for a reviewer name, which is recorded in the audit log. There is no login: this is a single-user local pilot with public data only. Use `radar serve --port 8080` to choose another port.
 
+## Using the interface
+
+The app opens on the **Overview**: a radar scope where every blip is one of the 50 verified records, the headline numbers, a three-step replay of how the top record earned its place, and the pipeline funnel from every fetched notice to the 25 + 25 selected. From there:
+
+| Page | What it shows |
+|---|---|
+| Overview | Radar scope, headline numbers with links to their evidence, the gate story on the top record, the pipeline funnel, one card per market |
+| Radar | The 50 records as a sortable, filterable table (or as a scope, or DE and IN side by side), with CSV and JSON export of exactly what is on screen |
+| Record view | The ten gate checks replayed in sequence, the source text with the quote and evidence spans marked at their offsets, and the score assembled step by step from its receipt |
+| Gate Lab | Edit a quote or launch one of the ten red-team attacks and watch the gate decide, next to a fuzzy matcher |
+| Method | Formulas with the live constants, noisy-OR and product-vs-sum playgrounds, v1.0.0 vs v1.1.0, sensitivity, ablation and a preview-only what-if |
+| Data & audit | Source health, a record-by-record verification run, gate rejections by reason code, privacy exclusions and the review log |
+
+Verified facts are drawn with solid lines and model output with dashed lines and a hatch, everywhere. Press **Ctrl K** (or **⌘K**) to search records and pages, **Tour** for a seven-stop walkthrough that follows `docs/demo_script.md`, and **Reduce motion** to turn every animation into an instant change (the operating system's reduced-motion setting is respected too). On the Radar, `/` focuses search, `j` and `k` move between rows, `Enter` opens a record and `s` cycles its status. Old links such as `/?market=DE` redirect to `/radar?market=DE`.
+
 ## Verify the data yourself
 
 ```bash
@@ -31,7 +46,7 @@ The live URL checks are dated. If more than 72 hours have passed since the last 
 make test             # unit, scoring, config, privacy, dataset and API tests (offline)
 ```
 
-The browser end-to-end suite needs Playwright: `.venv/bin/python -m pip install -e ".[e2e]"`, then `.venv/bin/playwright install chromium` and `make e2e`.
+The browser end-to-end suite needs Playwright: `.venv/bin/python -m pip install -e ".[e2e]"`, then `.venv/bin/playwright install chromium` and `make e2e`. Its accessibility check runs axe-core from `web/node_modules` (installed by `make web`) and is skipped when that folder is absent.
 Test reports are written to `reports/tests/`.
 
 ## What is inside
