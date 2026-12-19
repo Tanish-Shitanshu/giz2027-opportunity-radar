@@ -410,7 +410,7 @@ def create_app(repo: Repository | None = None, store: Store | None = None) -> Fa
     @app.get("/api/validation")
     def validation() -> dict[str, Any]:
         out: dict[str, Any] = {}
-        for name in ("redteam", "sensitivity", "ablation"):
+        for name in ("redteam", "sensitivity", "ablation", "config_comparison"):
             path = REPORTS_DIR / f"{name}.json"
             out[name] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
         return out

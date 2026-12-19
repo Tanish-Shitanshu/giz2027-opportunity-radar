@@ -42,6 +42,39 @@ interface Sensitivity {
   per_market: Record<string, { kendall_tau_mean: number; top10_retention_mean: number }>;
 }
 
+interface Witness {
+  median: number;
+  p10: number;
+  p90: number;
+  iqr: number;
+  share_near_cap: number;
+  share_near_zero: number;
+}
+
+interface AblationRow {
+  kendall_tau: number;
+  top10_overlap: number;
+  selection_overlap: number;
+  mean_abs_rank_shift: number;
+  falls_below_min_relevance: number;
+}
+
+interface Comparison {
+  base_version: string;
+  new_version: string;
+  base_sha256: string;
+  new_sha256: string;
+  config_changes: { key: string; from: unknown; to: unknown }[];
+  candidates_compared: number;
+  semantic_witness: { base: Witness; new: Witness };
+  semantic_rank_agreement: number;
+  relevance: { mean_change: number; median_change: number; fell_below_threshold: number; rose_above_threshold: number };
+  opportunity_kendall_tau: Record<string, number>;
+  selection: Record<string, { kept: number; entered: { id: string; title: string; rank: number }[]; left: { id: string; title: string; rank_v1_0: number }[] }>;
+  rank_shift_of_kept: { kept: number; mean_abs: number; unchanged: number; biggest: { id: string; title: string; rank_v1_0: number; rank_v1_1: number }[] };
+  ai_ablation: { base: AblationRow | null; new: AblationRow | null };
+}
+
 interface Ablation {
   variants: { name: string; label: string; kendall_tau: number; top10_overlap: number; selection_overlap: number; mean_abs_rank_shift: number; biggest_movers: { id: string; title: string; from_rank: number; to_rank: number }[] }[];
 }
@@ -49,6 +82,100 @@ interface Ablation {
 function Tex({ expr }: { expr: string }) {
   const html = useMemo(() => katex.renderToString(expr, { displayMode: true, throwOnError: false }), [expr]);
   return <div dangerouslySetInnerHTML={{ __html: html }} />;
+}
+
+function relevanceTex(cfg: ConfigResponse | null): string {
+  const sem = cfg?.parsed.relevance.witness_semantic;
+  const map = sem
+    ? String.raw`${sem.cap.toFixed(2)} \cdot \operatorname{clip}\!\left(\tfrac{s - ${sem.s_low}}{${(sem.s_high - sem.s_low).toFixed(4)}}, 0, 1\right)`
+    : String.raw`\text{cap} \cdot \operatorname{clip}\!\left(\tfrac{s - s_{\text{low}}}{s_{\text{high}} - s_{\text{low}}}, 0, 1\right)`;
+  return String.raw`R = 100 \cdot \left[1 - (1 - w_{\text{cat}})(1 - w_{\text{kw}})(1 - w_{\text{sem}})\right] \cdot (1 - p), \qquad w_{\text{sem}} = ${map}`;
+}
+
+const pct = (x: number, d = 1) => `${(x * 100).toFixed(d)}%`;
+
+function ComparisonPanel({ c }: { c: Comparison }) {
+  const sw = c.semantic_witness;
+  const changes = c.config_changes.filter((d) => d.key !== "version").sort((a, b) => (a.key.endsWith("s_low") ? -1 : b.key.endsWith("s_low") ? 1 : 0));
+  return (
+    <section className="panel" data-testid="config-comparison">
+      <div className="panel-head">
+        <h3>Config v{c.base_version} vs v{c.new_version}</h3>
+        <span className="right mono help" title={`${c.base_sha256} / ${c.new_sha256}`}>
+          {c.base_sha256.slice(0, 8)} / {c.new_sha256.slice(0, 8)}
+        </span>
+      </div>
+      <div className="panel-body">
+        <p className="help" style={{ marginTop: 0 }}>
+          Same facts, same {c.candidates_compared} gate-passed candidates, same stored similarities. Only these values changed:{" "}
+          {changes.map((d) => (
+            <span key={d.key} className="mono">
+              {d.key.split(".").pop()} {String(d.from)} {"\u2192"} {String(d.to)}{" "}
+            </span>
+          ))}
+          (10th and 90th percentile of similarity across the corpus). The 0.40 cap and every other weight are unchanged.
+        </p>
+        <table className="kv">
+          <thead>
+            <tr><th>Semantic (AI) witness</th><th className="num">v{c.base_version}</th><th className="num">v{c.new_version}</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Median</td><td className="num">{sw.base.median}</td><td className="num">{sw.new.median}</td></tr>
+            <tr><td>10th to 90th percentile</td><td className="num">{sw.base.p10} to {sw.base.p90}</td><td className="num">{sw.new.p10} to {sw.new.p90}</td></tr>
+            <tr><td>Interquartile range (spread)</td><td className="num">{sw.base.iqr}</td><td className="num">{sw.new.iqr}</td></tr>
+            <tr><td>Share at 5% of the cap or less</td><td className="num">{pct(sw.base.share_near_zero)}</td><td className="num">{pct(sw.new.share_near_zero)}</td></tr>
+          </tbody>
+        </table>
+        <div className="subhead">Effect on scores and selection</div>
+        <table className="kv">
+          <tbody>
+            <tr><td>Mean change in relevance</td><td className="num">{c.relevance.mean_change} points</td></tr>
+            <tr><td>Candidates crossing relevance 40 (down / up)</td><td className="num">{c.relevance.fell_below_threshold} / {c.relevance.rose_above_threshold}</td></tr>
+            <tr><td>Opportunity rank agreement, Kendall tau (DE / IN)</td><td className="num">{c.opportunity_kendall_tau.DE} / {c.opportunity_kendall_tau.IN}</td></tr>
+            {Object.entries(c.selection).map(([m, s]) => (
+              <tr key={m}><td>{m}: selected records kept / entered / left</td><td className="num">{s.kept} / {s.entered.length} / {s.left.length}</td></tr>
+            ))}
+            <tr><td>Rank shift of the {c.rank_shift_of_kept.kept} kept records (mean, unchanged)</td><td className="num">{c.rank_shift_of_kept.mean_abs}, {c.rank_shift_of_kept.unchanged}</td></tr>
+          </tbody>
+        </table>
+        {c.rank_shift_of_kept.biggest.length > 0 && (
+          <table className="kv" style={{ marginTop: 6 }}>
+            <thead><tr><th>Biggest rank moves</th><th className="num">v{c.base_version}</th><th className="num">v{c.new_version}</th></tr></thead>
+            <tbody>
+              {c.rank_shift_of_kept.biggest.map((m) => (
+                <tr key={m.id}><td>{m.id.slice(0, 2)} · {m.title.slice(0, 50)}</td><td className="num">{m.rank_v1_0}</td><td className="num">{m.rank_v1_1}</td></tr>
+              ))}
+              {Object.values(c.selection).flatMap((s) => [
+                ...s.entered.map((e) => (
+                  <tr key={`in-${e.id}`}><td>{e.id.slice(0, 2)} · {e.title.slice(0, 50)}</td><td className="num">not selected</td><td className="num">{e.rank}</td></tr>
+                )),
+                ...s.left.map((e) => (
+                  <tr key={`out-${e.id}`}><td>{e.id.slice(0, 2)} · {e.title.slice(0, 50)}</td><td className="num">{e.rank_v1_0}</td><td className="num">not selected</td></tr>
+                )),
+              ])}
+            </tbody>
+          </table>
+        )}
+        {c.ai_ablation.base && c.ai_ablation.new && (
+          <>
+            <div className="subhead">AI ablation under each version</div>
+            <table className="kv">
+              <thead><tr><th>Relevance without the AI witness</th><th className="num">v{c.base_version}</th><th className="num">v{c.new_version}</th></tr></thead>
+              <tbody>
+                <tr><td>Kendall tau vs full model</td><td className="num">{c.ai_ablation.base.kendall_tau.toFixed(3)}</td><td className="num">{c.ai_ablation.new.kendall_tau.toFixed(3)}</td></tr>
+                <tr><td>Selected 25 still in top 25</td><td className="num">{pct(c.ai_ablation.base.selection_overlap, 0)}</td><td className="num">{pct(c.ai_ablation.new.selection_overlap, 0)}</td></tr>
+                <tr><td>Mean rank shift of the 50</td><td className="num">{c.ai_ablation.base.mean_abs_rank_shift.toFixed(1)}</td><td className="num">{c.ai_ablation.new.mean_abs_rank_shift.toFixed(1)}</td></tr>
+                <tr><td>Candidates that need the AI witness to reach relevance 40</td><td className="num">{c.ai_ablation.base.falls_below_min_relevance}</td><td className="num">{c.ai_ablation.new.falls_below_min_relevance}</td></tr>
+              </tbody>
+            </table>
+          </>
+        )}
+        <p className="help">
+          The recalibration is a monotone rescaling (rank agreement {c.semantic_rank_agreement}): the model prefers the same notices, but its influence is now spread across the full range instead of lifting almost every notice by a similar amount.
+        </p>
+      </div>
+    </section>
+  );
 }
 
 function RetentionChart({ histogram, runs }: { histogram: Record<string, number>; runs: number }) {
@@ -90,7 +217,7 @@ export default function MethodPage() {
   useTitle("Method");
   const { meta } = useApp();
   const [cfg, setCfg] = useState<ConfigResponse | null>(null);
-  const [validation, setValidation] = useState<{ sensitivity: Sensitivity | null; ablation: Ablation | null } | null>(null);
+  const [validation, setValidation] = useState<{ sensitivity: Sensitivity | null; ablation: Ablation | null; config_comparison: Comparison | null } | null>(null);
   const [assumptions, setAssumptions] = useState<string[] | null>(null);
   const [records, setRecords] = useState<RecordFull[] | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -100,7 +227,7 @@ export default function MethodPage() {
     setError(null);
     Promise.all([
       api<ConfigResponse>("/api/config"),
-      api<{ sensitivity: Sensitivity | null; ablation: Ablation | null }>("/api/validation"),
+      api<{ sensitivity: Sensitivity | null; ablation: Ablation | null; config_comparison: Comparison | null }>("/api/validation"),
       api<{ items: string[] }>("/api/assumptions"),
       api<{ records: RecordFull[] }>("/api/export?format=json&scope=deliverable"),
     ])
@@ -162,7 +289,7 @@ export default function MethodPage() {
             <div className="panel-head"><h3>Scoring formulas</h3><span className="right mono help">config v{cfg?.version ?? "…"}</span></div>
             <div className="formula" data-testid="formula">
               <div className="help">Relevance: does this project need formwork? Noisy-OR of three witnesses, maximum within each family, AI witness capped at 0.40.</div>
-              <Tex expr={String.raw`R = 100 \cdot \left[1 - (1 - w_{\text{cat}})(1 - w_{\text{kw}})(1 - w_{\text{sem}})\right] \cdot (1 - p), \qquad w_{\text{sem}} = 0.40 \cdot \operatorname{clip}\!\left(\tfrac{s - 0.20}{0.40}, 0, 1\right)`} />
+              <Tex expr={relevanceTex(cfg)} />
               <div className="help">Opportunity: is it worth chasing now? Weighted product, so one weak factor pulls the score down.</div>
               <Tex expr={String.raw`O = 100 \cdot r^{0.35} \cdot S^{0.20} \cdot T^{0.30} \cdot A^{0.15}, \qquad T = w_{\text{stage}} \cdot 0.5^{\,\text{age}/h_{\text{stage}}}`} />
               <div className="help">Confidence: how much of the evidence is there, and do the witnesses agree?</div>
@@ -239,6 +366,7 @@ export default function MethodPage() {
         </div>
 
         <div className="stack">
+          {validation?.config_comparison && <ComparisonPanel c={validation.config_comparison} />}
           <section className="panel">
             <div className="panel-head"><h3>Weight sensitivity</h3><span className="right help">Monte Carlo</span></div>
             <div className="panel-body" data-testid="sensitivity">

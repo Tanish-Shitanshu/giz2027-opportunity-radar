@@ -303,6 +303,11 @@ def test_method_page_formula_config_and_whatif(app_page, base):
     )
     expect(page.get_by_test_id("sensitivity")).to_be_visible()
     expect(page.get_by_test_id("ablation")).to_be_visible()
+    panel = page.get_by_test_id("config-comparison")
+    expect(panel).to_contain_text("Config v1.0.0 vs v1.1.0")
+    expect(panel).to_contain_text("s_low 0.2")
+    expect(panel).to_contain_text("AI ablation under each version")
+    expect(page.get_by_test_id("formula")).to_contain_text("0.3602")
 
 
 def test_audit_actions(app_page, base):
