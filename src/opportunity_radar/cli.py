@@ -54,5 +54,19 @@ def verify(
     raise typer.Exit(code=0 if summary["passed"] == summary["total"] else 1)
 
 
+@app.command()
+def serve(
+    port: int = typer.Option(8000, help="Port to listen on"),
+    host: str = typer.Option("127.0.0.1", help="Interface to bind (local only by default)"),
+) -> None:
+    """Start the radar web app and API."""
+    import uvicorn
+
+    from opportunity_radar.api.app import create_app
+
+    typer.echo(f"Global Business Opportunity Radar: http://{host}:{port}")
+    uvicorn.run(create_app(), host=host, port=port, log_level="warning")
+
+
 if __name__ == "__main__":
     app()

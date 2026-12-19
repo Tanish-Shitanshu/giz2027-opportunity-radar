@@ -30,3 +30,4 @@ models/
 *.safetensors
 *.bin
 .DS_Store
+data/radar.db

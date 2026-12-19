@@ -17,7 +17,22 @@ CSV_COLUMNS = [
 
 
 def flatten(r: dict[str, Any]) -> dict[str, Any]:
-    f, d, a, s = r["facts"], r["derived"], r["assessment"], r["source"]
+    f, s = r["facts"], r["source"]
+    d = r.get("derived") or {
+        "stage": "",
+        "demand_type": "",
+        "segment": {"label": ""},
+        "procurement_access": "",
+    }
+    a = r.get("assessment") or {
+        "relevance": "",
+        "opportunity": "",
+        "confidence": "",
+        "confidence_band": "",
+        "config_version": "",
+        "config_sha256": "",
+        "models": {},
+    }
     q = f.get("fact_quote") or {}
     return {
         "id": r["id"],
