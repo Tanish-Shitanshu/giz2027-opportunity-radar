@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import statistics
-import xml.etree.ElementTree as ET
 from collections import Counter
 from string import Template
 from typing import Any
@@ -14,6 +13,7 @@ import yaml
 from opportunity_radar.pipeline import CANDIDATES_PATH, RECORDS_JSON
 from opportunity_radar.scoring.config import load_scoring
 from opportunity_radar.settings import DATA_DIR, DOCS_DIR, REPORTS_DIR
+from opportunity_radar.testcounts import junit_counts
 
 TEMPLATES = DOCS_DIR / "templates"
 STAGE_NAMES = {
@@ -27,18 +27,6 @@ STAGE_NAMES = {
 
 def _pct(x: float, digits: int = 1) -> str:
     return f"{x * 100:.{digits}f}%"
-
-
-def _junit(name: str) -> tuple[int, int, int]:
-    path = REPORTS_DIR / "tests" / f"{name}.xml"
-    if not path.exists():
-        return 0, 0, 0
-    root = ET.parse(path).getroot()
-    suite = root if root.tag == "testsuite" else root.find("testsuite")
-    tests, failures, errors, skipped = (
-        int(suite.get(k, 0)) for k in ("tests", "failures", "errors", "skipped")
-    )
-    return tests - skipped, failures + errors, skipped
 
 
 def numbers() -> dict[str, Any]:
@@ -119,6 +107,7 @@ def numbers() -> dict[str, Any]:
         or "none"
     )
     n["rejected_total"] = sum(not c["gate"]["passed"] for c in candidates)
+    n["gate_passed"] = n["candidates"] - n["rejected_total"]
 
     sims = [
         c["assessment"]["breakdown"]["semantic_similarity"]
@@ -231,10 +220,10 @@ def numbers() -> dict[str, Any]:
     n["cmp_shift_mean"] = cmp["rank_shift_of_kept"]["mean_abs"]
     n["cmp_unchanged"] = cmp["rank_shift_of_kept"]["unchanged"]
 
-    unit, unit_fail, _ = _junit("unit")
-    e2e, e2e_fail, _ = _junit("e2e")
-    n["tests_unit"], n["tests_e2e"], n["tests_total"] = unit, e2e, unit + e2e
-    n["tests_failed"] = unit_fail + e2e_fail
+    tc = junit_counts()
+    n["tests_unit"] = tc["suites"].get("unit", {}).get("counted", 0)
+    n["tests_e2e"] = tc["suites"].get("e2e", {}).get("counted", 0)
+    n["tests_total"], n["tests_failed"] = tc["total"], tc["failed"]
 
     for key, c in cites.items():
         n[f"cite_{key}_value"] = c["value"]

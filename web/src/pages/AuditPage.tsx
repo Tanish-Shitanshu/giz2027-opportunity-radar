@@ -136,6 +136,8 @@ export default function AuditPage() {
     return n ? rows.filter((h) => [h.record_id, h.reviewer ?? "", h.from_status, h.to_status, h.note ?? ""].join(" ").toLowerCase().includes(n)) : rows;
   }, [audit, logFilter]);
 
+  // a reset that cleared nothing is noise in the run log (older databases may still contain such lines)
+  const runs = (audit?.runs ?? []).filter((r) => !(r.kind === "reset-status" && Number(r.summary.cleared ?? 0) === 0));
   const maxRej = Math.max(1, ...(audit?.gate_rejections.map((g) => g.count) ?? [1]));
   const selBand = overview?.funnel.find((b) => b.key === band);
   const done = Object.values(cells).filter((c) => c !== "run").length;
@@ -410,14 +412,14 @@ export default function AuditPage() {
             </div>
           </section>
 
-          {audit && audit.runs.length > 0 && (
+          {runs.length > 0 && (
             <section className="panel" aria-label="Recent runs">
               <div className="panel-head">
                 <h2>Recent runs</h2>
               </div>
               <div className="panel-body">
                 <ul className="history" style={{ maxHeight: 200 }} tabIndex={0} aria-label="Recent runs list">
-                  {audit.runs.map((r, i) => (
+                  {runs.map((r, i) => (
                     <li key={i}>
                       <span className="mono">{dateShort(r.at)}</span> {r.kind}{" "}
                       {Object.entries(r.summary)

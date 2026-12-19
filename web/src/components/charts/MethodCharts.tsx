@@ -48,70 +48,88 @@ export function OverlapHistogram({ edges, base, next, labels }: { edges: number[
   );
 }
 
-/** Slope chart of within-market rank under two versions. */
+/** Slope chart of within-market rank under two versions: every line runs from its old rank to its real new rank. */
 export function SlopeChart({ pairs, labels }: { pairs: { id: string; market: string; title: string; rank_base: number | null; rank_new: number | null }[]; labels: [string, string] }) {
   const ref = useRef<HTMLDivElement>(null);
   const width = useElementWidth(ref, 520);
   const ok = useMotionOK();
-  const H = 340;
-  const M = { l: 70, r: 70, t: 24, b: 16 };
-  const maxRank = 26;
-  const y = scaleLinear().domain([1, maxRank]).range([M.t, H - M.b]);
-  const markets = ["DE", "IN"];
-  const colW = (width - 20) / 2;
+  const H = 360;
+  const top = 34;
+  const bottom = 18;
+  const pad = 44; // room for rank labels outside each axis
+  const OUT = 27; // "not selected" row below rank 25
+  const y = scaleLinear().domain([1, OUT]).range([top, H - bottom]);
+  const gap = 24;
+  const colW = (width - gap) / 2;
+  const ticks = [1, 5, 10, 15, 20, 25];
   return (
     <div ref={ref}>
-      <svg className="chart slope" viewBox={`0 0 ${width} ${H}`} height={H} role="img" aria-label={`Within-market rank of each selected record under ${labels[0]} and ${labels[1]}`}>
-        {markets.map((m, mi) => {
-          const x0 = mi * (colW + 20) + M.l * 0.6;
-          const x1 = mi * (colW + 20) + colW - M.r * 0.6;
+      <svg className="chart slope" viewBox={`0 0 ${width} ${H}`} height={H} role="img" aria-label={`Within-market rank of each selected record under ${labels[0]} (left axis) and ${labels[1]} (right axis)`} data-testid="slope-chart">
+        {(["DE", "IN"] as const).map((m, mi) => {
+          const left = mi * (colW + gap);
+          const x0 = left + pad;
+          const x1 = left + colW - pad;
           const list = pairs.filter((p) => p.market === m);
           return (
-            <g key={m}>
-              <text x={x0} y={12} textAnchor="middle" className="tick">
-                {labels[0]}
-              </text>
-              <text x={x1} y={12} textAnchor="middle" className="tick">
-                {labels[1]}
-              </text>
+            <g key={m} data-market={m}>
               <text x={(x0 + x1) / 2} y={12} textAnchor="middle" style={{ fontWeight: 600, fill: m === "DE" ? "var(--de)" : "var(--in)" }}>
                 {m}
               </text>
-              <line x1={x0} x2={x0} y1={M.t} y2={H - M.b} className="grid-line" />
-              <line x1={x1} x2={x1} y1={M.t} y2={H - M.b} className="grid-line" />
+              <text x={x0} y={26} textAnchor="middle" className="tick axis-title">
+                {labels[0]}
+              </text>
+              <text x={x1} y={26} textAnchor="middle" className="tick axis-title" data-axis="right">
+                {labels[1]}
+              </text>
+              <line x1={x0} x2={x0} y1={top} y2={y(25)} className="axis" />
+              <line x1={x1} x2={x1} y1={top} y2={y(25)} className="axis" />
+              {ticks.map((t) => (
+                <g key={t}>
+                  <text x={x0 - 6} y={y(t) + 3} textAnchor="end" className="tick">
+                    {t}
+                  </text>
+                  <text x={x1 + 6} y={y(t) + 3} textAnchor="start" className="tick" data-rank={t}>
+                    {t}
+                  </text>
+                </g>
+              ))}
+              <text x={x0 - 6} y={y(OUT) + 3} textAnchor="end" className="tick">
+                out
+              </text>
+              <text x={x1 + 6} y={y(OUT) + 3} textAnchor="start" className="tick">
+                out
+              </text>
               {list.map((p, i) => {
-                const a = p.rank_base ?? maxRank;
-                const b = p.rank_new ?? maxRank;
-                const moved = a !== b;
+                const a = y(p.rank_base ?? OUT);
+                const b = y(p.rank_new ?? OUT);
+                const moved = p.rank_base !== p.rank_new;
                 const color = !p.rank_base ? "var(--fact)" : !p.rank_new ? "var(--reject)" : moved ? (m === "DE" ? "var(--de)" : "var(--in)") : "var(--concrete-300)";
+                const len = Math.hypot(x1 - x0, b - a);
                 return (
                   <g key={p.id}>
                     <motion.line
                       className={`slope-line ${moved ? "moved" : ""}`}
                       stroke={color}
                       x1={x0}
+                      y1={a}
                       x2={x1}
-                      y1={y(a)}
-                      initial={ok ? { y2: y(a), opacity: 0 } : false}
-                      whileInView={{ y2: y(b), opacity: 1 }}
+                      y2={b}
+                      data-id={p.id}
+                      data-rank-base={p.rank_base ?? ""}
+                      data-rank-new={p.rank_new ?? ""}
+                      strokeDasharray={`${len} ${len}`}
+                      initial={ok ? { strokeDashoffset: len } : false}
+                      whileInView={{ strokeDashoffset: 0 }}
                       viewport={{ once: true }}
-                      transition={{ duration: 0.8, delay: ok ? 0.2 + i * 0.02 : 0, ease: [0.16, 1, 0.3, 1] }}
+                      transition={{ duration: 0.7, delay: ok ? 0.15 + i * 0.02 : 0, ease: [0.16, 1, 0.3, 1] }}
                     >
                       <title>{`${p.title}: ${p.rank_base ?? "not selected"} → ${p.rank_new ?? "not selected"}`}</title>
                     </motion.line>
-                    <circle cx={x0} cy={y(a)} r={2.2} fill={color} />
-                    <circle cx={x1} cy={y(b)} r={2.2} fill={color} />
+                    <circle cx={x0} cy={a} r={2.4} fill={color} />
+                    <circle cx={x1} cy={b} r={2.4} fill={color} />
                   </g>
                 );
               })}
-              {[1, 5, 10, 15, 20, 25].map((t) => (
-                <text key={t} x={x0 - 8} y={y(t) + 3} textAnchor="end" className="tick">
-                  {t}
-                </text>
-              ))}
-              <text x={x0 - 8} y={y(maxRank) + 3} textAnchor="end" className="tick">
-                out
-              </text>
             </g>
           );
         })}

@@ -221,3 +221,52 @@ def test_comparison_detail_agrees_with_comparison_report(client):
                 moved[p["id"]]["rank_v1_0"],
                 moved[p["id"]]["rank_v1_1"],
             )
+
+
+def test_junit_counts_reads_reports_and_excludes_skipped(tmp_path):
+    from opportunity_radar.testcounts import junit_counts
+
+    (tmp_path / "tests").mkdir()
+    (tmp_path / "tests" / "unit.xml").write_text(
+        '<testsuites><testsuite tests="10" failures="1" errors="0" skipped="2"/></testsuites>',
+        encoding="utf-8",
+    )
+    (tmp_path / "tests" / "e2e.xml").write_text(
+        '<testsuite tests="5" failures="0" errors="0" skipped="1"/>', encoding="utf-8"
+    )
+    c = junit_counts(tmp_path)
+    assert c["suites"]["unit"]["counted"] == 8 and c["suites"]["unit"]["passed"] == 7
+    assert c["suites"]["e2e"]["counted"] == 4
+    assert (c["total"], c["failed"], c["available"]) == (12, 1, True)
+    assert junit_counts(tmp_path / "missing") == {"suites": {}, "total": 0, "failed": 0, "available": False}
+
+
+def test_overview_and_report_use_the_same_test_count(client):
+    from opportunity_radar.docs_build import numbers
+    from opportunity_radar.testcounts import junit_counts
+
+    tests = client.get("/api/overview").json()["tests"]
+    assert tests == junit_counts()
+    n = numbers()
+    assert n["tests_total"] == tests["total"]
+    assert n["tests_unit"] == tests["suites"].get("unit", {}).get("counted", 0)
+    assert n["tests_e2e"] == tests["suites"].get("e2e", {}).get("counted", 0)
+
+
+def test_gate_passed_is_one_figure_everywhere(client, repo):
+    from opportunity_radar.docs_build import numbers
+    from opportunity_radar.settings import ROOT
+
+    o = client.get("/api/overview").json()
+    f = {b["key"]: b["count"] for b in o["funnel"]}
+    passed = sum(1 for c in repo.candidates.values() if c["gate"]["passed"])
+    assert o["gate_passed"] == f["gate_passed"] == passed == numbers()["gate_passed"]
+    assert passed == len(repo.candidates) - sum(
+        1 for c in repo.candidates.values() if not c["gate"]["passed"]
+    )
+    # 'scored' is a different, real number: candidates with an assessment, including ones the gate rejected
+    assert o["scored"] == o["gate_passed"] + len(o["scored_but_rejected"])
+    for x in o["scored_but_rejected"]:
+        assert not repo.candidates[x["id"]]["gate"]["passed"] and repo.candidates[x["id"]]["assessment"]
+    report = (ROOT / "docs" / "templates" / "technical_report.html").read_text(encoding="utf-8")
+    assert "candidates scored" not in report and "${gate_passed}" in report

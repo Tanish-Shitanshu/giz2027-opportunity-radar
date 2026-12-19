@@ -194,7 +194,9 @@ export interface Overview {
   verified: { offline: number; live: number; total: number; last_live_check: string | null; by_market: Record<string, { live: number; total: number; last_live_check: string | null }> };
   redteam: { mutations: number; rejected: number; fuzzy_accepted: number; fuzzy_acceptance_rate: number; genuine: number; false_rejections: number } | null;
   sensitivity: { runs: number; kendall_tau: { mean: number; p5: number; p50: number; p95: number } } | null;
-  tests: Record<string, { tests: number; failures: number; errors: number; skipped: number }> | null;
+  gate_passed: number;
+  scored_but_rejected: { id: string; failed: string[] }[];
+  tests: { suites: Record<string, { counted: number; failed: number; skipped: number; passed: number; label: string }>; total: number; failed: number; available: boolean };
   markets: Record<string, { count: number; opportunity: number[]; stages: Record<string, number>; segments: Record<string, number>; bands: Record<string, number>; with_cpv: number; without_value: number }>;
   exclusions: { reason: string; count: number }[];
 }

@@ -5,7 +5,6 @@ from __future__ import annotations
 import csv
 import io
 import json
-import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from functools import cached_property
 from pathlib import Path
@@ -29,6 +28,7 @@ from opportunity_radar.scoring.opportunity import timing as timing_fn
 from opportunity_radar.scoring.relevance import semantic_witness
 from opportunity_radar.settings import DATA_DIR, REPORTS_DIR, ROOT, sources_config
 from opportunity_radar.store import STATUSES, Store
+from opportunity_radar.testcounts import junit_counts
 from opportunity_radar.validation import redteam
 from opportunity_radar.verify import run_verify, verify_record
 
@@ -191,21 +191,6 @@ def quote_context(record: dict[str, Any], snapshot: str, start: int, end: int) -
     }
 
 
-def _junit_totals() -> dict[str, dict[str, int]] | None:
-    """Test counts from the JUnit reports written by 'make test' and 'make e2e', if present."""
-    out: dict[str, dict[str, int]] = {}
-    for name in ("unit", "e2e"):
-        path = REPORTS_DIR / "tests" / f"{name}.xml"
-        if not path.exists():
-            continue
-        suite = ET.parse(path).getroot()
-        suite = suite if suite.tag == "testsuite" else suite.find("testsuite")
-        if suite is None:
-            continue
-        out[name] = {k: int(suite.get(k, 0)) for k in ("tests", "failures", "errors", "skipped")}
-    return out or None
-
-
 def overview_payload(repo: Repository) -> dict[str, Any]:
     market_of = {name: s["market"] for name, s in sources_config()["sources"].items()}
     fetched: Counter = Counter()
@@ -257,6 +242,12 @@ def overview_payload(repo: Repository) -> dict[str, Any]:
         "funnel": funnel,
         "top_record": repo.deliverable_order[0] if repo.deliverable_order else None,
         "scored": sum(1 for c in repo.candidates.values() if c.get("assessment")),
+        "gate_passed": gate_passed,
+        "scored_but_rejected": [
+            {"id": c["id"], "failed": [k["code"] for k in c["gate"]["checks"] if not k["passed"]]}
+            for c in repo.candidates.values()
+            if c.get("assessment") and not c["gate"]["passed"]
+        ],
         "verified": {
             "offline": sum(1 for r in records if r["gate"]["passed"]),
             "live": sum(1 for u in live_checks if u.get("content_confirmed") and 200 <= (u.get("status") or 0) < 300),
@@ -273,7 +264,7 @@ def overview_payload(repo: Repository) -> dict[str, Any]:
         },
         "redteam": rt and {k: rt["totals"][k] for k in ("mutations", "rejected", "fuzzy_accepted", "fuzzy_acceptance_rate", "genuine", "false_rejections")},
         "sensitivity": sens and {"runs": sens["runs"], "kendall_tau": sens["kendall_tau"]},
-        "tests": _junit_totals(),
+        "tests": junit_counts(),
         "markets": markets,
         "exclusions": [{"reason": k, "count": v} for k, v in excluded.items()],
     }  # fmt: skip

@@ -272,3 +272,73 @@ def test_axe_finds_no_serious_or_critical_violations(app_page: Page, base):
                     f"{route}: {v['id']} ({v['impact']}) x{len(v['nodes'])}: {v['nodes'][0]['target']}"
                 )
     assert not problems, "\n".join(problems)
+
+
+def test_overview_test_kpi_matches_the_junit_reports(app_page: Page, base):
+    from opportunity_radar.testcounts import junit_counts
+
+    page = app_page
+    page.goto(base)
+    expected = junit_counts()
+    kpi = page.get_by_test_id("kpi-tests")
+    expect(kpi.locator(".sr-only").first).to_have_text(f"{expected['total']:,}")
+    for suite in expected["suites"].values():
+        expect(kpi).to_contain_text(f"{suite['counted']} {suite['label']}")
+
+
+def test_overview_gate_kpi_matches_the_funnel_and_explains_scored(app_page: Page, base):
+    import httpx
+
+    page = app_page
+    o = httpx.get(f"{base}/api/overview").json()
+    page.goto(base)
+    kpi = page.get_by_test_id("kpi-cand")
+    expect(kpi).to_contain_text(f"{o['gate_passed']:,} passed")
+    expect(page.get_by_test_id("funnel")).to_contain_text(f"{o['gate_passed']:,}")
+    title = kpi.get_attribute("title")
+    assert (
+        f"{o['scored']:,} notices received scores" in title
+        and f"{o['gate_passed']:,} passed the gate" in title
+    )
+
+
+def test_method_slope_chart_lines_end_at_their_real_new_rank(app_page: Page, base):
+    import json
+
+    page = app_page
+    page.goto(f"{base}/method")
+    chart = page.get_by_test_id("slope-chart")
+    chart.scroll_into_view_if_needed()
+    info = chart.evaluate(
+        """s => ({
+            width: s.viewBox.baseVal.width,
+            right: [...s.querySelectorAll('[data-axis=right]')].map(t => { const b = t.getBBox(); return [b.x, b.x + b.width]; }),
+            lines: [...s.querySelectorAll('line.slope-line')].map(l => ({
+                id: l.dataset.id, market: l.closest('[data-market]').dataset.market,
+                base: l.dataset.rankBase, next: l.dataset.rankNew,
+                y1: +l.getAttribute('y1'), y2: +l.getAttribute('y2') })),
+        })"""
+    )
+    assert len(info["right"]) == 2 and all(a >= 0 and b <= info["width"] for a, b in info["right"])
+    for market in ("DE", "IN"):
+        lines = [x for x in info["lines"] if x["market"] == market and x["next"]]
+        by_rank = sorted(lines, key=lambda x: int(x["next"]))
+        ys = [x["y2"] for x in by_rank]
+        assert ys == sorted(ys) and len(set(ys)) == len(ys), "end points must follow the new ranks"
+    report = json.loads(
+        (Path(__file__).resolve().parents[2] / "reports" / "config_comparison.json").read_text()
+    )
+    for m in report["rank_shift_of_kept"]["biggest"]:
+        line = next(x for x in info["lines"] if x["id"] == m["id"])
+        assert (int(line["base"]), int(line["next"])) == (m["rank_v1_0"], m["rank_v1_1"])
+        assert line["y1"] != line["y2"]
+
+
+def test_audit_hides_no_op_reset_runs(app_page: Page, base):
+    import httpx
+
+    httpx.post(f"{base}/api/admin/reset-status", params={"confirm": True})  # clears nothing: a no-op run
+    page = app_page
+    page.goto(f"{base}/audit")
+    expect(page.get_by_test_id("audit-log")).to_be_visible()
+    expect(page.get_by_text("reset-status cleared 0")).to_have_count(0)

@@ -41,11 +41,15 @@ export default function OverviewPage() {
   const open = (id: string) => navigate(`/records/${encodeURIComponent(id)}`, { state: { fromList: true } });
 
   const o = overview;
-  const tests = o?.tests ? Object.values(o.tests).reduce((s, t) => s + t.tests, 0) : null;
-  const testsFailing = o?.tests ? Object.values(o.tests).reduce((s, t) => s + t.failures + t.errors, 0) : 0;
+  const tests = o?.tests.available ? o.tests.total : null;
+  const testsFailing = o?.tests.failed ?? 0;
+  const sbr = o?.scored_but_rejected ?? [];
+  const scoredNote = o
+    ? `${int(o.scored)} notices received scores: the formula runs on every candidate with a quotable sentence. ${sbr.length ? `${sbr.map((x) => `${x.id} (${x.failed.map((c) => c.split("_")[0]).join(", ")})`).join(", ")} was scored and then rejected by the gate, so it never entered selection. ` : ""}${int(o.gate_passed)} passed the gate.`
+    : "";
   const kpis = o
     ? [
-        { id: "cand", value: o.funnel.find((b) => b.key === "candidates")?.count ?? 0, fmt: int, label: "notices through the gate", hint: `${int(o.scored)} scored · ${int(-(o.funnel.find((b) => b.key === "gate")?.count ?? 0))} rejected`, to: "/audit" },
+        { id: "cand", value: o.funnel.find((b) => b.key === "candidates")?.count ?? 0, fmt: int, label: "notices through the gate", hint: `${int(o.gate_passed)} passed · ${int(-(o.funnel.find((b) => b.key === "gate")?.count ?? 0))} rejected`, title: scoredNote, to: "/audit" },
         { id: "ver", value: o.verified.offline, fmt: (v: number) => `${Math.round(v)}/${o.verified.total}`, label: "verified, offline + live", hint: `live ${o.verified.live}/${o.verified.total} · checked ${dateShort(o.verified.last_live_check)}`, to: "/audit" },
         ...(o.redteam
           ? [
@@ -54,7 +58,7 @@ export default function OverviewPage() {
             ]
           : []),
         ...(o.sensitivity ? [{ id: "tau", value: o.sensitivity.kendall_tau.mean, fmt: (v: number) => `τ ${v.toFixed(3)}`, label: "ranking stability", hint: `${int(o.sensitivity.runs)} runs, every weight ±20%`, to: "/method" }] : []),
-        ...(tests !== null ? [{ id: "tests", value: tests, fmt: int, label: testsFailing ? `tests, ${testsFailing} failing` : "tests passing", hint: Object.entries(o.tests!).map(([k, t]) => `${t.tests} ${k === "e2e" ? "browser" : "unit/API"}`).join(" · "), to: "/audit" }] : []),
+        ...(tests !== null ? [{ id: "tests", value: tests, fmt: int, label: testsFailing ? `tests, ${testsFailing} failing` : "tests passing", hint: Object.values(o.tests.suites).map((t) => `${t.counted} ${t.label}`).join(" · "), title: "From the JUnit reports in reports/tests, the same source as the report and slides", to: "/audit" }] : []),
       ]
     : [];
 
@@ -117,12 +121,16 @@ export default function OverviewPage() {
         <section className="kpi-strip" aria-label="Headline numbers">
           {o
             ? kpis.map((k) => (
-                <Link key={k.id} to={k.to} className="kpi-cell" data-testid={`kpi-${k.id}`}>
+                <Link key={k.id} to={k.to} className="kpi-cell" data-testid={`kpi-${k.id}`} title={"title" in k ? (k as { title?: string }).title : undefined}>
                   <span className="kpi-big">
                     <CountUp id={`overview-${k.id}`} value={k.value} format={k.fmt} />
                   </span>
                   <span className="kpi-label">{k.label}</span>
-                  <span className="kpi-hint">{k.hint}</span>
+                  <span className="kpi-hint">
+                    {k.hint}
+                    {"title" in k && k.id === "cand" && <span className="info-dot" aria-hidden="true">i</span>}
+                  </span>
+                  {"title" in k && k.id === "cand" && <span className="sr-only">{(k as { title?: string }).title}</span>}
                 </Link>
               ))
             : Array.from({ length: 6 }).map((_, i) => (
