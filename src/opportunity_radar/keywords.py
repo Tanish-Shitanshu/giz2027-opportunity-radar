@@ -49,9 +49,10 @@ def find_terms(
                 break
             idx = lowered.find(t, idx + 1)
     for term in terms.get("en", []):
-        m = _en_pattern(term).search(text)
-        if m:
-            found.append(Match(family, term, m.start(), m.end()))
+        for m in _en_pattern(term).finditer(text):
+            if not _excluded(lowered, m.start(), m.end(), exclusions):
+                found.append(Match(family, term, m.start(), m.end()))
+                break
     return sorted(found, key=lambda m: m.start)
 
 

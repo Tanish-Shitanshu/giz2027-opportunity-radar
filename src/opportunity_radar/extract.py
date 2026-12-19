@@ -210,7 +210,30 @@ def extract(
         spans.append({"id": len(spans) + 1, "text": best.text, "supports": f"keyword:{family}:{term}"})
         if len(spans) == 3:
             break
+    segment_span = _segment_span(candidates, quote, spans, freq)
+    if segment_span:
+        spans.append({"id": len(spans) + 1, **segment_span})
     return {
         "fact_quote": {"text": quote.text, "lang": lang} if quote else None,
         "evidence_spans": spans,
     }
+
+
+def _segment_span(
+    candidates: list[Unit], quote: Unit | None, spans: list[dict], freq: Counter[str]
+) -> dict | None:
+    """One verified span naming the project type, used for the segment when title and quote do not name it."""
+    from opportunity_radar.derive import SEGMENT_TERMS
+
+    known = [quote.text] if quote else []
+    known += [s["text"] for s in spans]
+    for label, terms in SEGMENT_TERMS:
+        if any(find_terms(t, label, terms) for t in known):
+            return None
+    for label, terms in SEGMENT_TERMS:
+        hits = [(u, find_terms(u.text, label, terms)) for u in candidates]
+        hits = [(u, h) for u, h in hits if h]
+        if hits:
+            unit, matches = min(hits, key=lambda x: (freq.get(x[0].text, 1) > 1, x[0].order))
+            return {"text": unit.text, "supports": f"segment:{label}:{matches[0].term}"}
+    return None

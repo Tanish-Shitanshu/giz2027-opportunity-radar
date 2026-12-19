@@ -13,7 +13,7 @@ fx:
 matching:
   de_terms: case-insensitive substring (catches compounds such as Schalungsarbeiten)
   en_terms: case-insensitive whole word or phrase
-  exclude_overlaps: [verschalung, holzverschalung, fassadenverschalung, wandverschalung]
+  exclude_overlaps: [verschalung, holzverschalung, fassadenverschalung, wandverschalung, weigh bridge, weighbridge]
 
 relevance:
   combine: noisy_or
@@ -57,7 +57,7 @@ relevance:
 
   witness_semantic:
     model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
-    revision: pending-pin
+    revision: e8f8c211226b894fcb81acc59f3b34ba3efd5f42
     cap: 0.40
     s_low: 0.20
     s_high: 0.60
@@ -74,17 +74,19 @@ relevance:
     # so that one passing mention in a long description cannot sink a genuine new-build lead.
     exclude:
       weight: 0.80
-      # "-only" semantics: a title term triggers this penalty only if the title has no keyword-family match.
+      # "-only" semantics: a title term triggers this penalty only if the title has no construction-activity
+      # match. Structure nouns (dam, bridge) are not counted because titles often use them to name a location.
       only_if_no_positive_title_signal: true
+      positive_title_families: [formwork, insitu, general]
       terms:
-        de: [Planungsleistungen, Objektplanung, Tragwerksplanung, Projektsteuerung, Ingenieurleistungen, Beratung, Software, Gebäudereinigung, Reinigung, Malerarbeiten, Wartung, Gebäudeautomation, Elektroinstallation, Elektroarbeiten, Abbrucharbeiten, Gerüstarbeiten, Winterdienst, Grünpflege]
-        en: [consultancy, consulting, consultant, supervision, design services, software, cleaning, painting, maintenance, electrification, electrical works, demolition]
+        de: [Planungsleistungen, Objektplanung, Tragwerksplanung, Projektsteuerung, Ingenieurleistungen, Beratung, Software, Gebäudereinigung, Reinigung, Malerarbeiten, Wartung, Gebäudeautomation, Elektroinstallation, Elektroarbeiten, Abbrucharbeiten, Gerüstarbeiten, Winterdienst, Grünpflege, Erdarbeiten, Baumfällarbeiten, Landschaftsbauarbeiten]
+        en: [consultancy, consulting, consultant, supervision, design services, software, cleaning, painting, maintenance, electrification, electrical works, demolition, excavation, earthwork, earthworks, desilting, de-silting, plantation]
       cpv_prefixes: ["4531", "4532", "4533", "4534", "4535", "4541", "4542", "4543", "4544", "4545", "45111", "71", "72", "79", "90"]
     renovation:
       weight: 0.30
       terms:
         de: [Sanierung, Instandsetzung, Reparatur, Renovierung, Modernisierung, Umbau]
-        en: [repair, repairs, repairing, rehabilitation, renovation, refurbishment, renewal, resurfacing, restoration, upgradation]
+        en: [repair, repairs, repairing, rehabilitation, renovation, refurbishment, renewal, resurfacing, restoration, upgradation, maintenance, bituminous, premix carpet]
       cpv_prefixes: ["45453", "45454"]
 
 opportunity:
