@@ -106,11 +106,21 @@ def ablation() -> None:
 
 
 @app.command()
+def compare(base: str = typer.Option("1.0.0"), new: str = typer.Option("1.1.0")) -> None:
+    """Compare two scoring config versions on the same candidates (rank shifts, selection, AI ablation)."""
+    from opportunity_radar.validation.compare import compare_markdown, run_compare
+
+    rep = run_compare(base, new)
+    _write_report("config_comparison", rep, compare_markdown(rep))
+
+
+@app.command()
 def validate() -> None:
-    """Run red-team, sensitivity and ablation."""
+    """Run red-team, sensitivity, ablation and the config comparison."""
     redteam()
     sensitivity(runs=1000, seed=42)
     ablation()
+    compare(base="1.0.0", new="1.1.0")
 
 
 @app.command()
