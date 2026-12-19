@@ -108,8 +108,16 @@ def numbers() -> dict[str, Any]:
     ).most_common(1)[0][0]
     n["url_checked"] = sum(bool(r["source"]["url_check"].get("content_confirmed")) for r in records)
     rejections = Counter(ch["code"] for c in candidates for ch in c["gate"]["checks"] if not ch["passed"])
-    reasons = {"G3_QUOTE_PRESENT": "no sentence in the notice could serve as a verifiable quote", "G8_FIELD_GROUNDING": "a fact value was not found in the source after redaction"}
-    n["rejections"] = "; ".join(f"{v} failed {k.split('_')[0]} ({reasons.get(k, k)})" for k, v in sorted(rejections.items())) or "none"
+    reasons = {
+        "G3_QUOTE_PRESENT": "no sentence in the notice could serve as a verifiable quote",
+        "G8_FIELD_GROUNDING": "a fact value was not found in the source after redaction",
+    }
+    n["rejections"] = (
+        "; ".join(
+            f"{v} failed {k.split('_')[0]} ({reasons.get(k, k)})" for k, v in sorted(rejections.items())
+        )
+        or "none"
+    )
     n["rejected_total"] = sum(not c["gate"]["passed"] for c in candidates)
 
     sims = [
