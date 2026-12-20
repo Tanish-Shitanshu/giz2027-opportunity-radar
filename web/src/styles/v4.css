@@ -1,0 +1,55 @@
+/* ================= v4 · depth, type, colour ================= */
+:root,
+:root[data-theme="console"],
+[data-theme="console"] {
+  --bg: #080b0d;
+  --s1: #10161a;
+  --s2: #182127;
+  --s3: #182127;
+  --s4: #202b32;
+  --cyan: #5ab4d6;
+  --cyan-faint: rgba(90, 180, 214, 0.1);
+  --sheet-hi: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+:root[data-theme="drawing"],
+[data-theme="drawing"] {
+  --cyan: #1d6f8f;
+  --cyan-faint: rgba(29, 111, 143, 0.1);
+  --sheet-hi: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+body {
+  font-size: 15px;
+  background-image: linear-gradient(var(--cyan-faint) 1px, transparent 1px), linear-gradient(90deg, var(--cyan-faint) 1px, transparent 1px), linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+/* physical sheets: a 1 px top highlight on every panel */
+.sheet, .panel, .kpi-band, .pulse, .filters, .resultbar, .table-wrap, .health-card, .market-card, .story-act, .flow, .pipeline, .arena, .scanlog, .compare-col, .meter, .tb-prov, .rail, .facts-row, .curve-card, .morph, .hero-scope, .scope-panel { box-shadow: var(--sheet-hi); }
+/* blueprint cyan: grid accents, dimension and axis lines only */
+.chart .axis, .swarm-axis line, .dotstrip .axis, .needle-arc, .pl-edge, .flow-band { stroke: color-mix(in srgb, var(--cyan) 55%, transparent); }
+.titleblock { border-bottom-color: color-mix(in srgb, var(--cyan) 40%, transparent); }
+.hero-top { border-bottom-color: color-mix(in srgb, var(--cyan) 40%, transparent); }
+.chapter-head { border-bottom-color: color-mix(in srgb, var(--cyan) 35%, transparent); }
+.scope .tick-mark { stroke: color-mix(in srgb, var(--cyan) 70%, transparent); }
+/* display type */
+.hero-title { font-size: 76px; line-height: 0.98; letter-spacing: -0.015em; }
+.tb-title { font-size: 46px; line-height: 1; letter-spacing: -0.012em; }
+.section-head h2, .chapter-head h2 { font-size: 28px; }
+.stat-num, .odo-col { height: 58px; }
+.stat-num { font-size: 56px; letter-spacing: -0.02em; }
+.odo-strip span { height: 58px; line-height: 58px; }
+.market-big .cond { font-size: 64px; }
+.arena-score b { font-size: 44px; }
+.facts-row dd.big { font-size: 30px; }
+.record-head h2 { font-size: 34px; }
+.tb-purpose, .chapter-lede, .hero-lede { font-size: 15.5px; }
+.hero-lede { font-size: 22px; }
+/* monospace only for ids, codes, hashes and table numbers */
+.label-xs, .field > span, .field-label, .sheet-label, .sec-note, .section-head .sec-note, .scope-caption, .tb-prov dt, .stat-proof, .kicker, .flow-note, .tag, .grid th, table.kv th, .subhead, .facts-row dt, .record-meta dt, .mini-label, .scanlog footer, .story-hint, .health-nums span, .chardiff .cd-label, .meter h4, .whatif-note, .block-note, .dotstrip-note, .pulse-head .muted, .status-pill, .tool kbd, .rail-head .label-xs {
+  font-family: var(--sans);
+  letter-spacing: 0.06em;
+}
+.grid th { font-size: 11.5px; }
+.status-pill b { font-family: var(--mono); }
+@media (max-height: 820px) { .tb-title { font-size: 40px; } .hero-title { font-size: 60px; } }
+@media (max-width: 1400px) { .hero-title { font-size: 64px; } }
+.grid tbody tr.selected .t2, .grid tbody tr.picked .t2, .grid tbody tr[data-row]:focus .t2 { color: var(--t2); }

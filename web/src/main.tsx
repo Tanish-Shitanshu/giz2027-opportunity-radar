@@ -12,6 +12,7 @@ import App from "./App";
 import { AppProvider } from "./state";
 import "./styles/app.css";
 import "./styles/pages.css";
+import "./styles/v4.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
