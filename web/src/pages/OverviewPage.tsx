@@ -282,12 +282,12 @@ export default function OverviewPage() {
                       </span>
                     </div>
                     <Beeswarm rows={rows} market={m} height={84} encode label={`${m}: opportunity of the ${d.count} records, median ${med.toFixed(1)}; dot size is relevance, a ring marks high confidence`} onOpen={open} />
-                    <div className="swarm-key" aria-hidden="true">
+                    <div className="swarm-key">
                       <span>
-                        <i className="k-dot s" /> <i className="k-dot l" /> dot size = <Abbr k="R" />
+                        <i className="k-dot s" aria-hidden="true" /> <i className="k-dot l" aria-hidden="true" /> dot size = <Abbr k="R" />
                       </span>
                       <span>
-                        <i className="k-dot ring" /> ring = high <Abbr k="C" />, dashed = medium
+                        <i className="k-dot ring" aria-hidden="true" /> ring = high <Abbr k="C" />, dashed = medium
                       </span>
                     </div>
                     <div className="market-meta">
