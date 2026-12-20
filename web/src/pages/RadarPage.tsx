@@ -1,10 +1,11 @@
 import * as RDialog from "@radix-ui/react-dialog";
-import { Award, Check, ChevronRight, Columns2, Download, FileText, Hammer, Keyboard, Minus, PanelLeftClose, PanelLeftOpen, Radar as RadarIcon, Ruler, Search, SearchX, Table2, TimerOff, X } from "lucide-react";
+import { Award, Check, ChevronRight, Columns2, Download, FileText, Hammer, Keyboard, Minus, PanelLeftClose, PanelLeftOpen, Radar as RadarIcon, Ruler, Search, Table2, TimerOff, X } from "lucide-react";
 import { AnimatePresence, LayoutGroup, motion } from "motion/react";
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { api, download } from "../api";
 import Beeswarm from "../components/Beeswarm";
+import { FormworkPanel, SegmentGlyph } from "../components/LineArt";
 import Scope, { ScopeLegend } from "../components/Scope";
 import { Abbr, Button, Segmented, Select, SheetHead, Switch, Tip, Trunc } from "../components/kit";
 import { EmptyState, ErrorState, Highlight, SkeletonRows } from "../components/ui";
@@ -605,7 +606,7 @@ export default function RadarPage() {
                           <tr>
                             <td colSpan={columns.length + 3}>
                               <EmptyState
-                                icon={<SearchX size={28} aria-hidden="true" />}
+                                icon={<FormworkPanel size={30} />}
                                 title="No records match these filters."
                                 body="Try a lower minimum score, another segment or a shorter search."
                                 action={
@@ -675,7 +676,7 @@ export default function RadarPage() {
                                     <td>
                                       <span className={`mk ${r.market}`}>{r.market}</span>
                                     </td>
-                                    <td className="ellipsis">{r.segment ? <Trunc text={r.segment} /> : "-"}</td>
+                                    <td className="ellipsis">{r.segment ? (<span className="seg-cell"><SegmentGlyph segment={r.segment} size={14} /><Trunc text={r.segment} /></span>) : "-"}</td>
                                     <td className="ellipsis">
                                       {r.stage && StageIcon ? (
                                         <Tip content={STAGE_LABEL[r.stage] ?? r.stage}>

@@ -6,6 +6,7 @@ import { api } from "../api";
 import Beeswarm from "../components/Beeswarm";
 import FlowFunnel from "../components/FlowFunnel";
 import HowItWorks from "../components/HowItWorks";
+import { HeroScene, SegmentGlyph } from "../components/LineArt";
 import Scope, { ScopeLegend } from "../components/Scope";
 import Story from "../components/Story";
 import { StackBar } from "../components/charts/Small";
@@ -112,6 +113,7 @@ export default function OverviewPage() {
     <div className="overview">
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-inner">
+          <HeroScene className="hero-art" />
           <div className="hero-top">
             <div>
               <div className="tb-no mono">01 / SCAN</div>
@@ -268,7 +270,7 @@ export default function OverviewPage() {
                         <div className="top-seg">
                           {topSeg ? (
                             <>
-                              {topSeg[0]} <b className="num">{topSeg[1]}</b>
+                              <SegmentGlyph segment={topSeg[0]} /> {topSeg[0]} <b className="num">{topSeg[1]}</b>
                             </>
                           ) : (
                             "-"

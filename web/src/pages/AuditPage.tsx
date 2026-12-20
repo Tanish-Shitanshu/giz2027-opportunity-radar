@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { api, download } from "../api";
 import PipelineDiagram from "../components/PipelineDiagram";
+import { FormworkPanel } from "../components/LineArt";
 import { Button, SheetHead } from "../components/kit";
 import { ConfirmDialog, EmptyState, ErrorState } from "../components/ui";
 import { CHECK_LABEL, dateShort, dateTime } from "../format";
@@ -373,6 +374,7 @@ export default function AuditPage() {
                 <div className="skeleton" style={{ width: "60%" }} />
               ) : log.length === 0 ? (
                 <EmptyState
+                  icon={<FormworkPanel size={30} />}
                   title={logFilter ? "No log entries match this filter." : "No status changes yet."}
                   body={logFilter ? undefined : "Change a record's status on the radar to start the review log."}
                   action={

@@ -5,6 +5,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import CharDiff from "../components/CharDiff";
 import NeedleMeter from "../components/NeedleMeter";
+import { StampGlyph } from "../components/LineArt";
 import { Button, Select, SheetHead } from "../components/kit";
 import SourceViewer from "../components/SourceViewer";
 import { ErrorState } from "../components/ui";
@@ -358,6 +359,7 @@ export default function GateLabPage() {
                   />
                   </div>
                   <div className={`verdict ${verdict}`} data-testid="gate-verdict" data-verdict={verdict} aria-live="polite">
+                    {verdict !== "pending" && <StampGlyph size={18} />}
                     {verdict === "pending" ? "Checking…" : verdict === "pass" ? "Accepted: the quote is verifiable in the source" : `Rejected: ${failed.map((c) => c.code).join(", ")}`}
                   </div>
                   {checkError && <div className="banner error">{checkError}</div>}

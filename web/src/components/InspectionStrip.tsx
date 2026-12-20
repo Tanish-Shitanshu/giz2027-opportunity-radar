@@ -2,6 +2,7 @@ import { Check, Minus, X } from "lucide-react";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { CHECK_LABEL, dateTime } from "../format";
+import { StampGlyph } from "./LineArt";
 import { useMotionOK } from "../hooks/motion";
 import type { GateCheck } from "../types";
 
@@ -70,7 +71,10 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
         transition={ok ? { type: "spring", stiffness: 420, damping: 18 } : { duration: 0 }}
         data-testid="inspection-stamp"
       >
-        {passed ? "Verified" : `Rejected · ${failed.map((c) => c.code.split("_")[0]).join(", ")}`}
+        <span className="stamp-row">
+          <StampGlyph size={16} />
+          {passed ? "Verified" : `Rejected · ${failed.map((c) => c.code.split("_")[0]).join(", ")}`}
+        </span>
         <small>
           {mode === "ingest" ? "at build" : mode} · {dateTime(verifiedAt)}
         </small>
