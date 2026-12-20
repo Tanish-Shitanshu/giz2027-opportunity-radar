@@ -306,17 +306,18 @@ def html_to_pdf(
 
 
 def build_all() -> dict[str, Any]:
+    """Regenerate the demo script from reports/ and data/.
+
+    docs/technical_report.pdf and docs/slides.pdf are the final hand-made versions: they are tracked in git and
+    are never rebuilt or overwritten here. This only reports their page counts.
+    """
+    from pypdf import PdfReader
+
     n = numbers()
-    (DOCS_DIR / "technical_report.html").write_text(render("technical_report.html", n), encoding="utf-8")
-    (DOCS_DIR / "slides.html").write_text(render("slides.html", n), encoding="utf-8")
     (DOCS_DIR / "demo_script.md").write_text(render("demo_script.md", n), encoding="utf-8")
-    report_pages = html_to_pdf(DOCS_DIR / "technical_report.html", DOCS_DIR / "technical_report.pdf")
-    slide_pages = html_to_pdf(
-        DOCS_DIR / "slides.html", DOCS_DIR / "slides.pdf", page_format=None, width="13.333in", height="7.5in"
-    )
     return {
-        "report_pages": report_pages,
-        "slides": slide_pages,
+        "report_pages": len(PdfReader(str(DOCS_DIR / "technical_report.pdf")).pages),
+        "slides": len(PdfReader(str(DOCS_DIR / "slides.pdf")).pages),
         "tests_total": n["tests_total"],
         "tests_failed": n["tests_failed"],
     }

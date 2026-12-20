@@ -12,16 +12,17 @@ GIZ AI Innovation Challenge 2027 · Challenge II · Tanish Shitanshu
 1. [Results at a glance](#results-at-a-glance)
 2. [Quick start](#quick-start)
 3. [Deliverables map](#deliverables-map)
-4. [App tour](#app-tour)
-5. [How it works](#how-it-works)
-6. [The citation gate](#the-citation-gate)
-7. [Scoring](#scoring)
-8. [Validation](#validation)
-9. [Markets and data sources](#markets-and-data-sources)
-10. [Repository structure](#repository-structure)
-11. [Testing and reproducibility](#testing-and-reproducibility)
-12. [Design decisions and limitations](#design-decisions-and-limitations)
-13. [Licences and attribution](#licences-and-attribution)
+4. [Report and slides](#report-and-slides)
+5. [App tour](#app-tour)
+6. [How it works](#how-it-works)
+7. [The citation gate](#the-citation-gate)
+8. [Scoring](#scoring)
+9. [Validation](#validation)
+10. [Markets and data sources](#markets-and-data-sources)
+11. [Repository structure](#repository-structure)
+12. [Testing and reproducibility](#testing-and-reproducibility)
+13. [Design decisions and limitations](#design-decisions-and-limitations)
+14. [Licences and attribution](#licences-and-attribution)
 
 ## Results at a glance
 
@@ -32,7 +33,7 @@ GIZ AI Innovation Challenge 2027 · Challenge II · Tanish Shitanshu
 | Same quotes accepted by a fuzzy baseline | **54.6%** (253 of 463; rapidfuzz partial ratio ≥ 90) | `reports/redteam.md` |
 | Genuine quotes wrongly rejected | **0 of 50** | `reports/redteam.md` |
 | Ranking stability under ±20% weight noise | Kendall τ **0.938** (5th–95th percentile 0.891–0.968), 1,000 runs | `reports/sensitivity.md` |
-| Tests | **194 passing**: 133 unit/API, 61 browser end-to-end | `reports/tests/` |
+| Tests | **195 passing**: 134 unit/API, 61 browser end-to-end | `reports/tests/` |
 | Candidates through the gate | **4,633**, of which **4,602** passed and 31 were rejected | pipeline counts, Data & audit page |
 
 ## Quick start
@@ -65,9 +66,25 @@ Offline verification never fails because time has passed: if the recorded live U
 | Status workflow and export | Status per record in the Dossier and in bulk on the Radar; CSV and JSON export of exactly the rows on screen; every change in the audit log (Data & audit) |
 | Versioned, frozen scoring configuration | `config/scoring/` (`v1.0.0.yaml`, `v1.1.0.yaml`, `LOCK.json`, `CHANGELOG.md`) |
 | Tests, including hallucination rejection | `tests/` (unit, API, dataset, privacy, browser) and `reports/redteam.md` |
-| Technical report | `docs/technical_report.pdf` (4 pages) |
-| Slides | `docs/slides.pdf` (6 slides) |
+| Technical report | [`docs/technical_report.pdf`](docs/technical_report.pdf) (4 pages, final version) |
+| Slides | [`docs/slides.pdf`](docs/slides.pdf) (7 slides, final version) |
 | Demo | `docs/demo_script.md` (10 minutes; the in-app Tour follows it) |
+
+## Report and slides
+
+The technical report and the deck are the final hand-made versions; `radar docs` and `radar package` never rebuild or overwrite them.
+
+- **[Technical report](docs/technical_report.pdf)**, 4 pages: executive summary and key results, context and the brief, markets and data, architecture, the citation gate, scoring, validation, limitations and assumptions.
+- **[Slides](docs/slides.pdf)**, 7 slides: title; the problem (in formwork the order goes to whoever hears about a contract first); markets and data; system architecture; scoring, with the top lead's working; proof (463 fake quotes, every one caught); and the outcome, a radar a sales team can pilot today.
+
+| Slide 1: title | Slide 4: architecture |
+|---|---|
+| ![Slide 1: title slide with the radar scope](docs/screenshots/deck_01_title.png) | ![Slide 4: AI proposes, a deterministic gate verifies, a versioned formula decides](docs/screenshots/deck_04_architecture.png) |
+| *Title: the radar, the author and the headline result.* | *Architecture: sources, ingestion, AI proposer, gate G1-G10, formula, delivery.* |
+
+<img src="docs/screenshots/report_p1.png" alt="Technical report, page 1: executive summary, key results and the brief" width="480">
+
+*Report page 1: executive summary, key results and how each GIZ requirement was delivered.*
 
 ## App tour
 
@@ -83,7 +100,10 @@ The interface has two themes, **Console** (dark, default) and **Drawing** (paper
 ![Overview, first screen: radar scope, scan log and pitch](docs/screenshots/00_overview_1440.png)
 *The radar scope plots all 50 records by segment and opportunity; the scan log adds a line each time the sweep crosses a real record.*
 
-Scroll down (see the hero above, from `09_overview_full_1440.png`) for the headline numbers, the dot-matrix globe with German state markers and the India pulse, one card per market (median opportunity, encoded beeswarm, stage mix, top three records), and a step-by-step replay of how the top record earned its place. Try: click a G-cell in "The gate verifies it" to open its check card.
+![Overview, full page: scope, headline numbers, the globe and both market cards, the gate replay and the pipeline](docs/screenshots/09_overview_full_1440.png)
+*The full Overview page, including the dot-matrix globe beside the market cards.*
+
+Scrolling down shows the headline numbers, the dot-matrix globe with German state markers and the India pulse, one card per market (median opportunity, encoded beeswarm, stage mix, top three records), and a step-by-step replay of how the top record earned its place. Try: click a G-cell in "The gate verifies it" to open its check card.
 
 ### Radar
 
@@ -316,7 +336,7 @@ tests/                    unit, API, dataset, privacy and browser tests (real an
 
 ```bash
 .venv/bin/python -m pip install -e ".[dev]"
-make test        # 133 unit, scoring, config, privacy, dataset and API tests (offline)
+make test        # 134 unit, scoring, config, privacy, dataset and API tests (offline)
 
 .venv/bin/python -m pip install -e ".[e2e]"
 .venv/bin/playwright install chromium
@@ -333,7 +353,7 @@ Everything that could drift is pinned:
 - **Embedding model** `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` at revision `e8f8c211226b894fcb81acc59f3b34ba3efd5f42`; its similarities ship in `data/semantic_scores.json`, so scoring is reproducible without downloading it (`pip install -e ".[embed]"` to recompute).
 - **FX**: ECB reference rates of 2026-12-18.
 
-Rebuilding the dataset from scratch (`radar ingest`, then `radar build`) needs network access; `radar docs` regenerates the report and slides from `reports/` and `data/`.
+Rebuilding the dataset from scratch (`radar ingest`, then `radar build`) needs network access; `radar docs` regenerates the demo script from `reports/` and `data/` and reports the page counts of the final report and slides, which it never overwrites.
 
 ## Design decisions and limitations
 

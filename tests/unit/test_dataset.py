@@ -117,3 +117,31 @@ def test_archived_v1_0_records_are_reproducible_v1_0_output():
         assert (
             score(r["facts"], r["derived"], semantic.get(r["id"]), base, scored_at(base)) == r["assessment"]
         ), r["id"]
+
+
+
+def test_final_report_and_slides_are_in_place_and_never_rebuilt(tmp_path, monkeypatch):
+    """The hand-made final PDFs ship as is (4-page report, 7-slide deck by the author); `radar docs` never rewrites them."""
+    import hashlib
+
+    from pypdf import PdfReader
+
+    from opportunity_radar import docs_build
+
+    report = ROOT / "docs" / "technical_report.pdf"
+    slides = ROOT / "docs" / "slides.pdf"
+    assert report.is_file() and slides.is_file()
+    assert len(PdfReader(str(report)).pages) == 4
+    deck = PdfReader(str(slides))
+    assert len(deck.pages) == 7
+    assert "Tanish Shitanshu" in " ".join((p.extract_text() or "") for p in deck.pages)
+
+    before = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (report, slides)}
+    for p in (report, slides):
+        (tmp_path / p.name).write_bytes(p.read_bytes())
+    monkeypatch.setattr(docs_build, "DOCS_DIR", tmp_path)
+    monkeypatch.setattr(docs_build, "render", lambda name, n: "demo")
+    monkeypatch.setattr(docs_build, "numbers", lambda: {"tests_total": 0, "tests_failed": 0})
+    out = docs_build.build_all()
+    assert (out["report_pages"], out["slides"]) == (4, 7)
+    assert {n: hashlib.sha256((tmp_path / n).read_bytes()).hexdigest() for n in before} == before

@@ -12,7 +12,7 @@ from opportunity_radar.settings import ROOT
 ZIP_NAME = "GIZ2027_Tanish_Shitanshu_ChII.zip"
 TOP = ZIP_NAME.removesuffix(".zip")
 MAX_BYTES = 20 * 1024 * 1024
-BUILT = ["web/dist", "docs/technical_report.pdf", "docs/slides.pdf", "reports/tests"]
+BUILT = ["web/dist", "reports/tests"]
 FORBIDDEN = re.compile(
     r"(^|/)(\.env$|_handoff/|data/raw/|node_modules/|\.venv/|__pycache__/|.*\.db$|.*\.safetensors$)"
 )
@@ -72,7 +72,7 @@ def file_list() -> list[str]:
         path = ROOT / item
         if not path.exists():
             raise PackageError(
-                f"missing build artifact {item}; run 'make web', 'radar docs' and 'make test' first"
+                f"missing build artifact {item}; run 'make web' and 'make test' first"
             )
         files += [
             str(p.relative_to(ROOT))
