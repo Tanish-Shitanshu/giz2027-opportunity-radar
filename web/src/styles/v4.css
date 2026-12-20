@@ -86,3 +86,16 @@ body {
 @keyframes sweepon { from { opacity: 0; } to { opacity: 1; } }
 .intro-run .line-art.draw path[pathLength] { animation-delay: 850ms; }
 .intro-run .odo-strip { transition-delay: 1500ms !important; transition-duration: 900ms; }
+/* ================= v4 · globe ================= */
+.two-markets { display: grid; grid-template-columns: 440px minmax(0, 1fr); gap: var(--gutter); align-items: start; }
+.two-markets.no-globe { grid-template-columns: minmax(0, 1fr); }
+.two-markets .markets { grid-template-columns: minmax(0, 1fr); }
+.two-markets.no-globe .markets { grid-template-columns: 1fr 1fr; }
+.globe-col { background: var(--s1); border: 1px solid var(--hair); border-radius: var(--radius); box-shadow: var(--sheet-hi); padding: 10px; }
+.globe { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.globe canvas { touch-action: none; max-width: 100%; height: auto !important; aspect-ratio: 1; }
+.globe-skeleton { width: 420px; max-width: 100%; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--hair); background: radial-gradient(circle at 40% 40%, var(--s2), var(--s1)); }
+.globe-legend { list-style: none; margin: 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--t2); }
+.g-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--signal); margin-right: 6px; vertical-align: 0; }
+.g-dot.g-pulse { box-shadow: 0 0 0 3px var(--signal-wash); }
+@media (max-width: 1250px) { .two-markets { grid-template-columns: minmax(0, 1fr); } }

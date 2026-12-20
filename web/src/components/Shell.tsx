@@ -145,6 +145,7 @@ export function Footer() {
       <span className="mono">
         config v{meta?.config_version ?? "…"} · sha {meta?.config_sha256.slice(0, 8) ?? "…"}
       </span>
+      <span>Globe: cobe (MIT)</span>
       <span className="offline">
         <WifiOff size={12} aria-hidden="true" /> runs offline
       </span>

@@ -51,3 +51,46 @@ def test_no_intro_under_reduced_motion_and_line_art_is_static(app_page: Page, ba
     art = page.locator(".hero-art")
     expect(art).to_have_attribute("aria-hidden", "true")
     assert "draw" not in (art.get_attribute("class") or "")
+
+
+def _expected_states(base: str) -> dict[str, int]:
+    import httpx
+
+    recs = httpx.get(f"{base}/api/export", params={"format": "json", "scope": "deliverable"}).json()[
+        "records"
+    ]
+    out: dict[str, int] = {}
+    for r in recs:
+        if r["market"] == "DE" and (r["facts"]["location"].get("region") or ""):
+            code = r["facts"]["location"]["region"][:3]
+            out[code] = out.get(code, 0) + 1
+    return out
+
+
+def test_globe_has_state_level_de_markers_and_one_india_pulse(app_page: Page, base):
+    page = app_page
+    page.add_init_script("sessionStorage.setItem('radar.intro', '1')")
+    page.goto(base)
+    section = page.get_by_test_id("two-markets")
+    section.scroll_into_view_if_needed()
+    markers = page.get_by_test_id("globe-markers")
+    expected = _expected_states(base)
+    expect(markers.locator("[data-kind=DE-state]")).to_have_count(len(expected))
+    got = markers.locator("[data-kind=DE-state]").evaluate_all(
+        "els => Object.fromEntries(els.map(e => [e.dataset.code, +e.dataset.count]))"
+    )
+    assert got == expected and sum(got.values()) == 25
+    expect(markers.locator("[data-kind=IN-country]")).to_have_count(1)
+    expect(markers).to_contain_text("approximate, state level")
+    expect(markers).to_contain_text("25 records · region not published")
+    expect(page.locator("footer.footer")).to_contain_text("Globe: cobe (MIT)")
+
+
+def test_globe_is_a_still_frame_under_reduced_motion(app_page: Page, base):
+    page = app_page
+    page.emulate_media(reduced_motion="reduce")
+    page.goto(base)
+    globe = page.get_by_test_id("globe")
+    globe.scroll_into_view_if_needed()
+    expect(globe).to_have_attribute("data-motion", "still")
+    expect(globe).to_have_attribute("data-ready", "true")

@@ -10,6 +10,11 @@ import { HeroScene, SegmentGlyph } from "../components/LineArt";
 import Scope, { ScopeLegend } from "../components/Scope";
 import Story from "../components/Story";
 import Intro, { shouldPlayIntro } from "../components/Intro";
+import { lazy, Suspense } from "react";
+import type { StateMarker } from "../components/Globe";
+import type { RecordFull } from "../types";
+
+const Globe = lazy(() => import("../components/Globe"));
 import { StackBar } from "../components/charts/Small";
 import { Abbr, Stat, Tip } from "../components/kit";
 import { ErrorState } from "../components/ui";
@@ -74,6 +79,23 @@ export default function OverviewPage() {
   const [intro, setIntro] = useState(() => shouldPlayIntro(ok));
   const [introRun] = useState(intro);
   const endIntro = useCallback(() => setIntro(false), []);
+  const [regions, setRegions] = useState<{ states: StateMarker[]; unplaced: number; india: number } | null>(null);
+  const [globeOff, setGlobeOff] = useState(false);
+  const hideGlobe = useCallback(() => setGlobeOff(true), []);
+  useEffect(() => {
+    api<{ records: RecordFull[] }>("/api/export?format=json&scope=deliverable")
+      .then((d) => {
+        const by: Record<string, number> = {};
+        let unplaced = 0;
+        for (const r of d.records.filter((x) => x.market === "DE")) {
+          const code = (r.facts.location.region ?? "").slice(0, 3);
+          if (code.length === 3) by[code] = (by[code] ?? 0) + 1;
+          else unplaced++;
+        }
+        setRegions({ states: Object.entries(by).map(([code, count]) => ({ code, count })).sort((a, b) => b.count - a.count), unplaced, india: d.records.filter((x) => x.market === "IN").length });
+      })
+      .catch(() => setGlobeOff(true));
+  }, []);
   const [paused, setPaused] = useState(false);
   const pausedRef = useRef(false);
   pausedRef.current = paused;
@@ -212,29 +234,24 @@ export default function OverviewPage() {
           )}
         </section>
 
-        <section className="section" aria-labelledby="how-title" data-tour="how">
+        <section className="section" aria-labelledby="markets-title" data-testid="two-markets">
           <div className="section-head">
             <span className="sec-no">01.1</span>
-            <h2 id="how-title">How a lead earns its place</h2>
-            <span className="sec-note">real record, real numbers: the top-ranked notice</span>
+            <h2 id="markets-title">Two markets, one radar</h2>
+            <span className="sec-note">German markers at state level; India has no published regions</span>
           </div>
-          {top ? ok ? <Story detail={top} /> : <HowItWorks detail={top} /> : <div className="skeleton-block" style={{ height: 320 }} />}
-        </section>
-
-        <section className="section" aria-labelledby="funnel-title" data-tour="funnel">
-          <div className="section-head">
-            <span className="sec-no">01.2</span>
-            <h2 id="funnel-title">From thousands of notices to 50 leads</h2>
-            <span className="sec-note">counted from the shipped candidate and exclusion files</span>
-          </div>
-          {o ? <FlowFunnel bands={o.funnel} /> : <div className="skeleton-block" style={{ height: 300 }} />}
-        </section>
-
-        <section className="section" aria-labelledby="markets-title">
-          <div className="section-head">
-            <span className="sec-no">01.3</span>
-            <h2 id="markets-title">Two markets, reported as found</h2>
-          </div>
+          <div className={`two-markets ${globeOff ? "no-globe" : ""}`}>
+            {!globeOff && (
+              <div className="globe-col">
+                {regions ? (
+                  <Suspense fallback={<div className="globe-skeleton" aria-busy="true" />}>
+                    <Globe states={regions.states} unplacedDE={regions.unplaced} india={regions.india} onUnavailable={hideGlobe} />
+                  </Suspense>
+                ) : (
+                  <div className="globe-skeleton" aria-busy="true" />
+                )}
+              </div>
+            )}
           <div className="markets">
             {o &&
               rows &&
@@ -292,7 +309,26 @@ export default function OverviewPage() {
                 );
               })}
           </div>
+          </div>
         </section>
+        <section className="section" aria-labelledby="how-title" data-tour="how">
+          <div className="section-head">
+            <span className="sec-no">01.2</span>
+            <h2 id="how-title">How a lead earns its place</h2>
+            <span className="sec-note">real record, real numbers: the top-ranked notice</span>
+          </div>
+          {top ? ok ? <Story detail={top} /> : <HowItWorks detail={top} /> : <div className="skeleton-block" style={{ height: 320 }} />}
+        </section>
+
+        <section className="section" aria-labelledby="funnel-title" data-tour="funnel">
+          <div className="section-head">
+            <span className="sec-no">01.3</span>
+            <h2 id="funnel-title">From thousands of notices to 50 leads</h2>
+            <span className="sec-note">counted from the shipped candidate and exclusion files</span>
+          </div>
+          {o ? <FlowFunnel bands={o.funnel} /> : <div className="skeleton-block" style={{ height: 300 }} />}
+        </section>
+
       </div>
     </div>
   );
