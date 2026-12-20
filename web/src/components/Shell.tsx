@@ -1,4 +1,4 @@
-import { Command, Moon, Pause, Play, Sun, WifiOff } from "lucide-react";
+import { Command, Moon, Pause, Play, Presentation, Sun, WifiOff } from "lucide-react";
 import { Tip } from "./kit";
 import { motion } from "motion/react";
 import { Fragment, type ReactNode } from "react";
@@ -36,7 +36,7 @@ const NAV = [
   { to: "/audit", no: "06", label: "Data & audit", match: (p: string) => p.startsWith("/audit") },
 ];
 
-export function Header({ onPalette, onTour }: { onPalette: () => void; onTour: () => void }) {
+export function Header({ onPalette, onTour, present = false, onPresent }: { onPalette: () => void; onTour: () => void; present?: boolean; onPresent?: () => void }) {
   const { reviewer, openReviewerDialog, meta, overview, reduceMotion, setReduceMotion, theme, setTheme } = useApp();
   const { pathname } = useLocation();
   const ok = useMotionOK();
@@ -91,6 +91,14 @@ export function Header({ onPalette, onTour }: { onPalette: () => void; onTour: (
             <kbd>K</kbd>
           </button>
         </Tip>
+        {onPresent && (
+          <Tip content="Present mode (P): larger type, no secondary chrome; ← → step through the tour">
+            <button type="button" className="tool" onClick={onPresent} aria-pressed={present} aria-label="Present mode" data-testid="present-toggle">
+              <Presentation size={14} aria-hidden="true" />
+              <span>Present</span>
+            </button>
+          </Tip>
+        )}
         <Tip content="Seven-stop guided tour of the demo">
           <button type="button" className="tool" onClick={onTour} aria-label="Start the guided tour">
             <Play size={14} aria-hidden="true" />

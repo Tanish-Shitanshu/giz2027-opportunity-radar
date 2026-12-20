@@ -46,7 +46,10 @@ export default function Tour({ onClose }: { onClose: () => void }) {
   const measure = useCallback(() => {
     const el = document.querySelector<HTMLElement>(`[data-tour="${stop.target}"]`);
     if (!el) return false;
-    setRect(el.getBoundingClientRect());
+    // Present mode zooms the body; the tour layer lives inside it, so convert to unzoomed CSS pixels
+    const z = Number(getComputedStyle(document.body).zoom) || 1;
+    const r = el.getBoundingClientRect();
+    setRect(new DOMRect(r.left / z, r.top / z, r.width / z, r.height / z));
     return true;
   }, [stop.target]);
 
@@ -92,8 +95,9 @@ export default function Tour({ onClose }: { onClose: () => void }) {
     return () => window.removeEventListener("keydown", onKey, true);
   }, [onClose, stops.length]);
 
-  const vw = window.innerWidth;
-  const vh = window.innerHeight;
+  const zoom = Number(getComputedStyle(document.body).zoom) || 1;
+  const vw = window.innerWidth / zoom;
+  const vh = window.innerHeight / zoom;
   const pad = 6;
   const hole = rect ? { left: Math.max(4, rect.left - pad), top: Math.max(4, rect.top - pad), width: Math.min(vw - 8, rect.width + 2 * pad), height: Math.min(vh - 8, rect.height + 2 * pad) } : null;
   let card = { left: vw / 2 - 170, top: vh / 2 - 80 };

@@ -125,3 +125,9 @@ body {
 .a-stamp .glyph { color: var(--reject); }
 .chardiff { font-size: 13.5px; }
 .needle { width: 230px; height: auto; }
+/* ================= v4 · present mode ================= */
+html[data-present="on"] body { zoom: 1.25; }
+html[data-present="on"] .tb-prov, html[data-present="on"] .footer, html[data-present="on"] kbd, html[data-present="on"] .radar-help, html[data-present="on"] .sec-note, html[data-present="on"] .scope-caption, html[data-present="on"] .flow-note, html[data-present="on"] .reviewer, html[data-present="on"] .status-pill, html[data-present="on"] .brand-text { display: none !important; }
+html[data-present="on"] .tb-no { font-size: 18px; letter-spacing: 0.16em; }
+html[data-present="on"] .hero-top .tb-no { font-size: 18px; }
+html[data-present="on"] .topbar .tool[data-testid="present-toggle"] { color: var(--signal-ink); background: var(--signal); border-color: var(--signal); }

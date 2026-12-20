@@ -110,3 +110,24 @@ def test_arena_summary_matches_the_red_team_values(app_page: Page, base):
         f"{exp['gate_caught']} of {exp['attacked']} caught. Close-enough matching would have let {exp['fuzzy_accepted']} through."
     )
     expect(page.locator(".a-stamp")).to_have_count(exp["gate_caught"])
+
+
+def test_p_toggles_present_mode_and_arrows_step_the_tour(app_page: Page, base):
+    page = app_page
+    page.add_init_script("sessionStorage.setItem('radar.intro', '1')")
+    page.goto(f"{base}/radar")
+    page.wait_for_selector("tr[data-row]")
+    page.locator("body").click(position={"x": 5, "y": 400})
+    page.keyboard.press("p")
+    expect(page.locator("html")).to_have_attribute("data-present", "on")
+    expect(page.get_by_test_id("present-toggle")).to_have_attribute("aria-pressed", "true")
+    expect(page.locator(".tb-prov").first).to_be_hidden()
+    page.keyboard.press("ArrowRight")
+    expect(page.get_by_test_id("tour").locator(".tour-card")).to_have_attribute("data-stop", "1")
+    page.keyboard.press("ArrowRight")
+    expect(page.get_by_test_id("tour").locator(".tour-card")).to_have_attribute("data-stop", "2")
+    page.keyboard.press("Escape")
+    expect(page.get_by_test_id("tour")).to_have_count(0)
+    page.keyboard.press("p")
+    expect(page.locator("html")).not_to_have_attribute("data-present", "on")
+    assert not page.evaluate("document.documentElement.scrollWidth > window.innerWidth")

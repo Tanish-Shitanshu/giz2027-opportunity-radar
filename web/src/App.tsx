@@ -79,6 +79,12 @@ export default function App() {
     document.documentElement.dataset.palette = palette ? "open" : "";
   }, [palette]);
   const [tour, setTour] = useState(false);
+  const [present, setPresent] = useState(false);
+  const tourRef = useRef(false);
+  tourRef.current = tour;
+  useEffect(() => {
+    document.documentElement.dataset.present = present ? "on" : "";
+  }, [present]);
 
   useEffect(() => {
     document.documentElement.dataset.motion = ok ? "on" : "off";
@@ -91,6 +97,17 @@ export default function App() {
         paletteRef.current = !paletteRef.current;
         document.documentElement.dataset.palette = paletteRef.current ? "open" : "";
         setPalette(paletteRef.current);
+      } else if (!e.metaKey && !e.ctrlKey && !e.altKey && (e.key === "p" || e.key === "P" || e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+        const t = e.target as HTMLElement;
+        const typing = ["INPUT", "TEXTAREA", "SELECT"].includes(t.tagName) || t.isContentEditable || ["slider", "combobox", "option", "listbox"].includes(t.getAttribute("role") ?? "");
+        if (typing || paletteRef.current) return;
+        if (e.key === "p" || e.key === "P") {
+          setPresent((v) => !v);
+        } else if (document.documentElement.dataset.present === "on" && !tourRef.current && e.key === "ArrowRight") {
+          // in Present mode the arrow keys step through the seven tour stops
+          e.preventDefault();
+          setTour(true);
+        }
       } else if (e.key === "Escape" && paletteRef.current) {
         // closes the palette even before its own dialog listeners are attached
         paletteRef.current = false;
@@ -109,7 +126,7 @@ export default function App() {
         <a className="skip-link" href="#main">
           Skip to content
         </a>
-        <Header onPalette={() => setPalette(true)} onTour={() => setTour(true)} />
+        <Header onPalette={() => setPalette(true)} onTour={() => setTour(true)} present={present} onPresent={() => setPresent((v) => !v)} />
         {metaError && (
           <div className="page" style={{ paddingBottom: 0 }}>
             <div className="banner error" role="alert">
