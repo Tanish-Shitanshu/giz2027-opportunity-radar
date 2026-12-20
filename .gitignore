@@ -38,3 +38,11 @@ docs/technical_report.html
 docs/slides.html
 reports/tests/
 web/tsconfig.tsbuildinfo
+
+# Working notes, prompts and video scripts: kept locally, not part of the product
+*_PROMPT.md
+*demo_script*
+*video_script*
+*Video_Script*
+scratch/
+notes/

@@ -91,7 +91,7 @@ The technical report and the deck are the final hand-made versions; `radar docs`
 The interface has two themes, **Console** (dark, default) and **Drawing** (paper, for bright projectors), toggled with the sun/moon button. Across the app, verified facts are drawn in solid green, model output in dashed amber with a hatch, and deterministic rules in teal. Useful controls:
 
 - **Ctrl K / ⌘K**: command palette (records, pages, actions).
-- **Tour**: a seven-stop walkthrough that follows the demo script.
+- **Tour**: a seven-stop walkthrough that follows the 10-minute demo video, submitted with the package.
 - **P**: Present mode (larger type; arrow keys step through the tour).
 - **Reduce motion**: every animation becomes an instant change (the operating-system setting is respected too).
 
@@ -328,7 +328,7 @@ data/
   snapshots/              redacted, hashed source text behind every quote
   semantic_scores.json    precomputed AI similarities with model id and revision
 reports/                  red-team, sensitivity, ablation, config comparison, test reports
-docs/                     technical report, slides, demo script, methodology, sources, screenshots
+docs/                     technical report, slides, methodology, sources, screenshots
 tests/                    unit, API, dataset, privacy and browser tests (real and labelled synthetic fixtures)
 ```
 
@@ -353,7 +353,7 @@ Everything that could drift is pinned:
 - **Embedding model** `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` at revision `e8f8c211226b894fcb81acc59f3b34ba3efd5f42`; its similarities ship in `data/semantic_scores.json`, so scoring is reproducible without downloading it (`pip install -e ".[embed]"` to recompute).
 - **FX**: ECB reference rates of 2026-12-18.
 
-Rebuilding the dataset from scratch (`radar ingest`, then `radar build`) needs network access; `radar docs` regenerates the demo script from `reports/` and `data/` and reports the page counts of the final report and slides, which it never overwrites.
+Rebuilding the dataset from scratch (`radar ingest`, then `radar build`) needs network access; `radar docs` reports the page counts of the final report and slides, which it never overwrites.
 
 ## Design decisions and limitations
 
