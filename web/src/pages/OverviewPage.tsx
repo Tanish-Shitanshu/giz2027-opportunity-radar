@@ -9,6 +9,7 @@ import HowItWorks from "../components/HowItWorks";
 import { HeroScene, SegmentGlyph } from "../components/LineArt";
 import Scope, { ScopeLegend } from "../components/Scope";
 import Story from "../components/Story";
+import Intro, { shouldPlayIntro } from "../components/Intro";
 import { StackBar } from "../components/charts/Small";
 import { Abbr, Stat, Tip } from "../components/kit";
 import { ErrorState } from "../components/ui";
@@ -70,6 +71,9 @@ export default function OverviewPage() {
   const [top, setTop] = useState<RecordDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [lines, setLines] = useState<LogLine[]>([]);
+  const [intro, setIntro] = useState(() => shouldPlayIntro(ok));
+  const [introRun] = useState(intro);
+  const endIntro = useCallback(() => setIntro(false), []);
   const [paused, setPaused] = useState(false);
   const pausedRef = useRef(false);
   pausedRef.current = paused;
@@ -110,7 +114,8 @@ export default function OverviewPage() {
     );
 
   return (
-    <div className="overview">
+    <div className={`overview ${introRun ? "intro-run" : ""}`}>
+      {intro && <Intro onDone={endIntro} />}
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-inner">
           <HeroScene className="hero-art" />

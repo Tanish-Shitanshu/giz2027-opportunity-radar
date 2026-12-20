@@ -71,3 +71,18 @@ body {
 .top-seg { display: inline-flex; align-items: center; gap: 6px; }
 .stamp-row { display: inline-flex; align-items: center; gap: 6px; }
 .state .state-icon .glyph { color: var(--cyan); }
+/* ================= v4 · first-load intro ================= */
+.intro { position: fixed; inset: var(--header-h) 0 0 0; z-index: 45; background: var(--bg); display: grid; place-items: center; cursor: pointer; transition: opacity 400ms var(--ease-out); }
+.intro.leaving { opacity: 0; pointer-events: none; }
+.intro-grid { position: absolute; inset: 0; background-image: linear-gradient(color-mix(in srgb, var(--cyan) 35%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--cyan) 35%, transparent) 1px, transparent 1px); background-size: 24px 24px; clip-path: circle(0% at 50% 45%); animation: gridin 700ms var(--ease-out) forwards; }
+@keyframes gridin { to { clip-path: circle(75% at 50% 45%); } }
+.intro-mark { position: relative; font-family: var(--mono); color: var(--signal-text); letter-spacing: 0.2em; font-size: 14px; }
+.intro-skip { position: absolute; right: 24px; top: 16px; background: none; border: 1px solid var(--hair-strong); color: var(--t1); border-radius: var(--radius); padding: 4px 10px; cursor: pointer; font-size: 13px; }
+.intro-skip:hover { border-color: var(--signal); }
+/* the page behind the intro: radar powers on, line art sketches, KPIs roll and lock */
+.intro-run .scope .ring, .intro-run .scope .ring.edge { transform-box: view-box; transform-origin: 380px 330px; animation: ringon 650ms var(--ease-out) 800ms both; }
+@keyframes ringon { from { transform: scale(0); opacity: 0; } to { transform: none; opacity: 1; } }
+.intro-run .scope .sweep { animation: sweepon 1ms linear 1450ms both; }
+@keyframes sweepon { from { opacity: 0; } to { opacity: 1; } }
+.intro-run .line-art.draw path[pathLength] { animation-delay: 850ms; }
+.intro-run .odo-strip { transition-delay: 1500ms !important; transition-duration: 900ms; }
