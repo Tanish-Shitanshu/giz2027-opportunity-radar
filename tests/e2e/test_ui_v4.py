@@ -94,3 +94,19 @@ def test_globe_is_a_still_frame_under_reduced_motion(app_page: Page, base):
     globe.scroll_into_view_if_needed()
     expect(globe).to_have_attribute("data-motion", "still")
     expect(globe).to_have_attribute("data-ready", "true")
+
+
+def test_arena_summary_matches_the_red_team_values(app_page: Page, base):
+    import httpx
+
+    page = app_page
+    top = "DE-TED-872708-2026"
+    exp = httpx.get(f"{base}/api/redteam/record/{top}").json()
+    page.goto(f"{base}/gate-lab?record={top}")
+    expect(page.get_by_test_id("gate-verdict")).to_have_attribute("data-verdict", "pass")
+    page.get_by_role("button", name="Run all attacks").click()
+    expect(page.get_by_test_id("arena-score")).to_have_attribute("data-done", "true", timeout=25000)
+    expect(page.get_by_test_id("arena-summary")).to_have_text(
+        f"{exp['gate_caught']} of {exp['attacked']} caught. Close-enough matching would have let {exp['fuzzy_accepted']} through."
+    )
+    expect(page.locator(".a-stamp")).to_have_count(exp["gate_caught"])

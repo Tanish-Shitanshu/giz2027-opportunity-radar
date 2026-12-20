@@ -99,3 +99,29 @@ body {
 .g-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--signal); margin-right: 6px; vertical-align: 0; }
 .g-dot.g-pulse { box-shadow: 0 0 0 3px var(--signal-wash); }
 @media (max-width: 1250px) { .two-markets { grid-template-columns: minmax(0, 1fr); } }
+/* ================= v4 · arena showpiece ================= */
+.arena { padding: 20px 22px; }
+.arena-head h2 { font-size: 32px; }
+.arena-score { display: grid; grid-template-columns: 1fr 1fr auto; gap: 0; padding: 0; margin: 16px 0 12px; overflow: hidden; border-color: var(--hair-strong); }
+.board { display: flex; flex-direction: column; gap: 2px; padding: 14px 20px; }
+.board + .board { border-left: 1px solid var(--hair-strong); }
+.board.fact { background: var(--fact-wash); }
+.board.model { background: var(--hatch), var(--model-wash); }
+.board-label { font-size: 13px; color: var(--t2); letter-spacing: 0.04em; text-transform: uppercase; }
+.board-num { font-family: var(--cond); font-size: 72px; font-weight: 600; line-height: 1; display: inline-flex; align-items: baseline; }
+.board.fact .board-num { color: var(--fact); }
+.board.model .board-num { color: var(--model); }
+.board-of { font-size: 34px; color: var(--t3); margin-left: 4px; }
+.board-run { align-self: center; padding: 0 16px; color: var(--t3); font-size: 13px; }
+.roll { display: inline-block; overflow: hidden; height: 1em; line-height: 1; position: relative; }
+.roll > span { display: inline-block; }
+.arena-summary { font-family: var(--cond); font-size: 30px; font-weight: 600; margin: 4px 0 14px; color: var(--t1); }
+.arena-rows { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.arena-rows li { grid-template-columns: 22px minmax(0, 1fr) 180px 190px; padding: 8px 10px; border: 1px solid var(--hair); background: var(--s2); color: var(--t1); }
+.a-main { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.a-label { font-weight: 600; font-size: 13px; }
+.a-text { font-size: 12px; color: var(--t3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.a-stamp { display: inline-flex; align-items: center; gap: 5px; border: 1.5px solid var(--reject); color: var(--reject); padding: 2px 8px; border-radius: 3px; font-family: var(--cond); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px; background: var(--reject-wash); }
+.a-stamp .glyph { color: var(--reject); }
+.chardiff { font-size: 13.5px; }
+.needle { width: 230px; height: auto; }

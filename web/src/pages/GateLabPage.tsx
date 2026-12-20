@@ -1,4 +1,4 @@
-import { ArrowLeftRight, Ban, Brackets, Check, Copy, Hash, Languages, MinusCircle, PenLine, Play, Repeat, Scissors, SkipForward, Type, X } from "lucide-react";
+import { ArrowLeftRight, Ban, Brackets, Check, Copy, Hash, Languages, MinusCircle, PenLine, Play, Repeat, Scissors, SkipForward, Type } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -40,6 +40,21 @@ interface ArenaRow {
   failed?: string[];
   fuzzy?: number;
   fuzzyAccepts?: boolean;
+  text?: string;
+}
+
+/** A number that rolls up from below whenever it changes. */
+function Roll({ value }: { value: number }) {
+  const ok = useMotionOK();
+  return (
+    <span className="roll">
+      <AnimatePresence initial={false} mode="popLayout">
+        <motion.span key={value} initial={ok ? { y: "100%", opacity: 0 } : false} animate={{ y: 0, opacity: 1 }} exit={ok ? { y: "-100%", opacity: 0 } : { opacity: 0 }} transition={{ type: "spring", stiffness: 380, damping: 30 }}>
+          {value}
+        </motion.span>
+      </AnimatePresence>
+    </span>
+  );
 }
 
 const sleep = (ms: number) => new Promise((r) => window.setTimeout(r, ms));
@@ -184,7 +199,7 @@ export default function GateLabPage() {
         setScanKey((k) => k + 1);
         const res = await api<CheckResponse>("/api/gate/check", { method: "POST", body: JSON.stringify({ record_id: detail.record.id, quote: mutated }) });
         setResult(res);
-        patch(i, { status: res.passed ? "genuine" : "caught", failed: res.checks.filter((c) => !c.passed && !c.skipped).map((c) => c.code), fuzzy: res.fuzzy_baseline.score, fuzzyAccepts: res.fuzzy_baseline.would_accept });
+        patch(i, { text: mutated, status: res.passed ? "genuine" : "caught", failed: res.checks.filter((c) => !c.passed && !c.skipped).map((c) => c.code), fuzzy: res.fuzzy_baseline.score, fuzzyAccepts: res.fuzzy_baseline.would_accept });
         if (ok && !skipRef.current) await sleep(260);
       }
     } catch (e) {
@@ -439,43 +454,61 @@ export default function GateLabPage() {
             return (
               <>
                 <div className={`arena-score ${done ? "done" : ""}`} data-testid="arena-score" data-attacked={attacked.length} data-caught={caught} data-fuzzy={fuzzy} data-done={done}>
-                  <span>
-                    Gate caught <b className="fact-num">{caught}/{attacked.length}</b>
+                  <div className="board fact">
+                    <span className="board-label">Gate caught</span>
+                    <span className="board-num">
+                      <Roll value={caught} />
+                      <span className="board-of">/{attacked.length}</span>
+                    </span>
+                  </div>
+                  <div className="board model">
+                    <span className="board-label">Fuzzy would accept</span>
+                    <span className="board-num">
+                      <Roll value={fuzzy} />
+                      <span className="board-of">/{attacked.length}</span>
+                    </span>
+                  </div>
+                  <span className="sr-only">
+                    Gate caught {caught}/{attacked.length} · Fuzzy would have accepted {fuzzy}/{attacked.length}
                   </span>
-                  <span className="sep" aria-hidden="true" />
-                  <span>
-                    Fuzzy would have accepted <b className="model-num">{fuzzy}/{attacked.length}</b>
-                  </span>
-                  {!done && <span className="mono muted">running…</span>}
+                  {!done && <span className="board-run">running…</span>}
                 </div>
+                {done && attacked.length > 0 && (
+                  <p className="arena-summary" data-testid="arena-summary">
+                    {caught} of {attacked.length} caught. Close-enough matching would have let {fuzzy} through.
+                  </p>
+                )}
                 <ol className="arena-rows">
-                  {arena.map((r) => {
-                    const P = PRESET[r.code] ?? { icon: Ban, text: "" };
-                    return (
-                      <motion.li key={r.code} className={r.status} layout={false} initial={false} animate={r.status === "caught" && ok ? { x: [0, -2, 2, 0] } : { x: 0 }} transition={{ duration: 0.25 }}>
-                        <P.icon size={14} aria-hidden="true" />
-                        <span className="a-label">{r.label}</span>
-                        <span className="a-gate">
-                          {r.status === "caught" ? (
-                            <>
-                              <X size={13} aria-hidden="true" /> caught · {r.failed?.map((c) => c.split("_")[0]).join(", ")}
-                            </>
-                          ) : r.status === "genuine" ? (
-                            <>
-                              <Check size={13} aria-hidden="true" /> genuine text, not counted
-                            </>
-                          ) : r.status === "na" ? (
-                            "does not apply to this quote"
-                          ) : r.status === "running" ? (
-                            "checking…"
-                          ) : (
-                            "queued"
-                          )}
-                        </span>
-                        <span className={`a-fuzzy ${r.fuzzyAccepts ? "acc" : ""}`}>{r.fuzzy !== undefined ? `${r.fuzzy.toFixed(1)} · ${r.fuzzyAccepts ? "would accept" : "would reject"}` : ""}</span>
-                      </motion.li>
-                    );
-                  })}
+                  {arena
+                    .filter((r) => r.status !== "pending")
+                    .map((r) => {
+                      const P = PRESET[r.code] ?? { icon: Ban, text: "" };
+                      return (
+                        <motion.li key={r.code} className={r.status} initial={ok ? { opacity: 0, x: -12 } : false} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.22 }}>
+                          <P.icon size={16} aria-hidden="true" />
+                          <span className="a-main">
+                            <span className="a-label">{r.label}</span>
+                            {r.text && <span className="a-text">“{r.text.length > 110 ? r.text.slice(0, 110) + "…" : r.text}”</span>}
+                          </span>
+                          <span className="a-gate">
+                            {r.status === "caught" ? (
+                              <motion.span className="a-stamp" initial={ok ? { scale: 1.6, rotate: -14, opacity: 0 } : false} animate={{ scale: 1, rotate: -4, opacity: 1 }} transition={{ type: "spring", stiffness: 420, damping: 18 }}>
+                                <StampGlyph size={14} /> Caught · {r.failed?.map((c) => c.split("_")[0]).join(", ")}
+                              </motion.span>
+                            ) : r.status === "genuine" ? (
+                              <>
+                                <Check size={13} aria-hidden="true" /> genuine text, not counted
+                              </>
+                            ) : r.status === "na" ? (
+                              "does not apply to this quote"
+                            ) : (
+                              "checking…"
+                            )}
+                          </span>
+                          <span className={`a-fuzzy ${r.fuzzyAccepts ? "acc" : ""}`}>{r.fuzzy !== undefined ? `fuzzy ${r.fuzzy.toFixed(1)} · ${r.fuzzyAccepts ? "would accept" : "would reject"}` : ""}</span>
+                        </motion.li>
+                      );
+                    })}
                 </ol>
               </>
             );
