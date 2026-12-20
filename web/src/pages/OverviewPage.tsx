@@ -281,7 +281,15 @@ export default function OverviewPage() {
                         median <Abbr k="O" />
                       </span>
                     </div>
-                    <Beeswarm rows={rows} market={m} height={70} label={`${m}: opportunity of the ${d.count} records, median ${med.toFixed(1)}`} onOpen={open} />
+                    <Beeswarm rows={rows} market={m} height={84} encode label={`${m}: opportunity of the ${d.count} records, median ${med.toFixed(1)}; dot size is relevance, a ring marks high confidence`} onOpen={open} />
+                    <div className="swarm-key" aria-hidden="true">
+                      <span>
+                        <i className="k-dot s" /> <i className="k-dot l" /> dot size = <Abbr k="R" />
+                      </span>
+                      <span>
+                        <i className="k-dot ring" /> ring = high <Abbr k="C" />, dashed = medium
+                      </span>
+                    </div>
                     <div className="market-meta">
                       <div>
                         <div className="label-xs">Stage mix</div>
@@ -300,6 +308,22 @@ export default function OverviewPage() {
                         </div>
                       </div>
                     </div>
+                    <div className="label-xs">Top 3 by <Abbr k="O" /></div>
+                    <ol className="market-top" data-testid={`market-top-${m}`}>
+                      {rows
+                        .filter((x) => x.market === m && x.opportunity !== null)
+                        .sort((a, b) => (b.opportunity ?? 0) - (a.opportunity ?? 0))
+                        .slice(0, 3)
+                        .map((x) => (
+                          <li key={x.id}>
+                            <button type="button" onClick={() => open(x.id)} data-id={x.id}>
+                              <span className="mt-title">{x.title_original}</span>
+                              <span className="mt-buyer">{x.buyer ?? "buyer not published"}</span>
+                              <span className="mt-o num">{score(x.opportunity)}</span>
+                            </button>
+                          </li>
+                        ))}
+                    </ol>
                     <p className="market-line">
                       <Tip content="Counted from the 25 shipped records of this market">
                         <span tabIndex={0}>{line}</span>

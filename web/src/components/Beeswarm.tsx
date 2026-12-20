@@ -5,11 +5,13 @@ import { useElementWidth, useMotionOK } from "../hooks/motion";
 import type { Summary } from "../types";
 
 /** Real opportunity scores as dots on a 0-100 axis, dodged vertically so none overlap. Hidden ids fade out. */
-export default function Beeswarm({ rows, market, hidden, height = 56, onOpen, axis = true, label }: { rows: Summary[]; market: "DE" | "IN"; hidden?: Set<string>; height?: number; onOpen?: (id: string) => void; axis?: boolean; label?: string }) {
+/** `encode`: dot radius from relevance and a ring for high confidence (a dashed ring for medium). */
+export default function Beeswarm({ rows, market, hidden, height = 56, onOpen, axis = true, label, encode = false }: { rows: Summary[]; market: "DE" | "IN"; hidden?: Set<string>; height?: number; onOpen?: (id: string) => void; axis?: boolean; label?: string; encode?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   const width = useElementWidth(ref, 600);
   const ok = useMotionOK();
-  const r = 3.6;
+  const r = encode ? 5.6 : 3.6;
+  const rad = (d: Summary) => (encode ? 2.2 + ((d.relevance ?? 0) / 100) * 3.4 : 3.6);
   const x = scaleLinear().domain([0, 100]).range([10, width - 10]);
   const mid = (height - (axis ? 18 : 0)) / 2;
   const pts = useMemo(() => {
@@ -30,7 +32,7 @@ export default function Beeswarm({ rows, market, hidden, height = 56, onOpen, ax
       placed.push({ d, cx, cy });
     }
     return placed;
-  }, [rows, market, width, height]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [rows, market, width, height, encode]); // eslint-disable-line react-hooks/exhaustive-deps
   const color = market === "DE" ? "var(--de)" : "var(--in)";
   const shown = pts.filter((p) => !hidden?.has(p.d.id));
   const med = shown.length ? [...shown].sort((a, b) => (a.d.opportunity ?? 0) - (b.d.opportunity ?? 0))[Math.floor((shown.length - 1) / 2)].d.opportunity ?? 0 : null;
@@ -51,20 +53,21 @@ export default function Beeswarm({ rows, market, hidden, height = 56, onOpen, ax
           </g>
         )}
         {med !== null && <line className="swarm-median" x1={x(med)} x2={x(med)} y1={2} y2={height - (axis ? 16 : 0)} />}
-        {pts.map((p) => {
+        {pts.map((p, i) => {
           const off = hidden?.has(p.d.id);
           return (
             <circle
               key={p.d.id}
-              className={`swarm-dot ${off ? "off" : ""} ${ok ? "" : "static"}`}
+              className={`swarm-dot ${off ? "off" : ""} ${ok ? "" : "static"} ${encode ? `enc ${p.d.confidence_band ?? ""}` : ""}`}
               cx={p.cx}
               cy={p.cy}
-              r={r}
+              r={rad(p.d)}
+              data-band={encode ? p.d.confidence_band ?? "" : undefined}
               fill={color}
-              style={{ transformOrigin: `${p.cx}px ${p.cy}px` }}
+              style={{ transformOrigin: `${p.cx}px ${p.cy}px`, ...(encode ? { animationDelay: `${Math.min(i, 30) * 18}ms` } : {}) }}
               onClick={onOpen && !off ? () => onOpen(p.d.id) : undefined}
             >
-              <title>{`${p.d.id} · O ${score(p.d.opportunity)} · ${p.d.title_original}`}</title>
+              <title>{`${p.d.id} · O ${score(p.d.opportunity)}${encode ? ` · R ${score(p.d.relevance)} · C ${p.d.confidence_band ?? "-"}` : ""} · ${p.d.title_original}`}</title>
             </circle>
           );
         })}

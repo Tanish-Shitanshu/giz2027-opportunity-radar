@@ -60,3 +60,29 @@
 .gate-code-btn { font: inherit; font-family: var(--mono); font-weight: 600; color: inherit; background: transparent; border: 1px solid var(--hair); border-radius: 3px; padding: 0 4px; cursor: pointer; text-align: left; }
 .gate-code-btn:hover:not(:disabled) { border-color: var(--cyan); }
 .gate-code-btn:disabled { cursor: default; opacity: 0.7; }
+
+/* Market cards (v5 item 3): encoded beeswarm, key and top-3 rows. */
+.swarm-dot.enc { stroke: var(--bg); stroke-width: 1; }
+.swarm-dot.enc.high { stroke: var(--t1); stroke-width: 1.3; }
+.swarm-dot.enc.medium { stroke: var(--t2); stroke-width: 1; stroke-dasharray: 2 1.5; }
+.swarm-dot.enc:not(.static) { animation: swarm-in 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes swarm-in { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
+.swarm-key { display: flex; gap: 16px; flex-wrap: wrap; font-size: 11px; color: var(--t3); margin: 2px 0 10px; }
+.swarm-key span { display: inline-flex; align-items: center; gap: 4px; }
+.k-dot { display: inline-block; border-radius: 50%; background: var(--t3); }
+.k-dot.s { width: 5px; height: 5px; }
+.k-dot.l { width: 10px; height: 10px; }
+.k-dot.ring { width: 9px; height: 9px; background: transparent; border: 1.3px solid var(--t1); }
+.market-top { list-style: none; margin: 4px 0 10px; padding: 0; display: grid; gap: 4px; }
+.market-top button { all: unset; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 6px 10px; border: 1px solid var(--hair); border-radius: 3px; background: var(--s2); cursor: pointer; font-size: 12.5px; transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 160ms; }
+.market-top button:hover { transform: translateX(4px); border-color: var(--cyan); }
+.market-top button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.market-top .mt-title { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.market-top .mt-buyer { color: var(--t2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.market-top .mt-o { font-family: var(--mono); font-weight: 600; }
+.market-card.DE .market-top .mt-o { color: var(--de); }
+.market-card.IN .market-top .mt-o { color: var(--in); }
+.two-markets { align-items: start; }
+.two-markets .globe-col { position: sticky; top: 72px; }
+.market-card .market-top { margin-top: 4px; }
+.market-card .market-meta + .label-xs { margin-top: 12px; }

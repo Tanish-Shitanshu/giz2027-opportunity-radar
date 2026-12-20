@@ -137,3 +137,22 @@ def test_axe_clean_with_a_card_open(app_page: Page, base, theme):
     result = page.evaluate("async () => (await axe.run(document, {resultTypes: ['violations']})).violations")
     problems = [f"{v['id']} ({v['impact']}) x{len(v['nodes'])}: {v['nodes'][0]['target']}" for v in result if v["impact"] in ("serious", "critical")]
     assert not problems, "\n".join(problems)
+
+
+def test_market_cards_list_the_real_top_three_and_open_them(app_page: Page, base):
+    page = app_page
+    page.add_init_script("localStorage.setItem('radar.reduceMotion', '1'); sessionStorage.setItem('radar.intro', '1')")
+    items = page.request.get(f"{base}/api/records").json()["items"]
+    page.goto(base)
+    for m in ("DE", "IN"):
+        top = sorted([r for r in items if r["market"] == m and r["opportunity"] is not None], key=lambda r: -r["opportunity"])[:3]
+        rows = page.get_by_test_id(f"market-top-{m}").locator("button")
+        expect(rows).to_have_count(3)
+        for i, r in enumerate(top):
+            expect(rows.nth(i)).to_have_attribute("data-id", r["id"])
+            expect(rows.nth(i).locator(".mt-o")).to_have_text(f"{r['opportunity']:.1f}")
+        expect(page.get_by_test_id(f"swarm-{m}").locator("circle.swarm-dot.enc")).to_have_count(25)
+    first = page.get_by_test_id("market-top-DE").locator("button").first
+    rid = first.get_attribute("data-id")
+    first.click()
+    expect(page).to_have_url(re.compile(rf"/records/{rid}$"))
