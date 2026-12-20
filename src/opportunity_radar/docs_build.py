@@ -1,4 +1,4 @@
-"""Build the technical report, slides and demo script. Every number is computed here from reports/ and data/."""
+"""Report on the technical report and slides. Every number is computed here from reports/ and data/."""
 
 from __future__ import annotations
 
@@ -306,7 +306,7 @@ def html_to_pdf(
 
 
 def build_all() -> dict[str, Any]:
-    """Regenerate the demo script from reports/ and data/.
+    """Check the final report and slides PDFs.
 
     docs/technical_report.pdf and docs/slides.pdf are the final hand-made versions: they are tracked in git and
     are never rebuilt or overwritten here. This only reports their page counts.
@@ -314,7 +314,6 @@ def build_all() -> dict[str, Any]:
     from pypdf import PdfReader
 
     n = numbers()
-    (DOCS_DIR / "demo_script.md").write_text(render("demo_script.md", n), encoding="utf-8")
     return {
         "report_pages": len(PdfReader(str(DOCS_DIR / "technical_report.pdf")).pages),
         "slides": len(PdfReader(str(DOCS_DIR / "slides.pdf")).pages),

@@ -68,7 +68,7 @@ Offline verification never fails because time has passed: if the recorded live U
 | Tests, including hallucination rejection | `tests/` (unit, API, dataset, privacy, browser) and `reports/redteam.md` |
 | Technical report | [`docs/technical_report.pdf`](docs/technical_report.pdf) (4 pages, final version) |
 | Slides | [`docs/slides.pdf`](docs/slides.pdf) (7 slides, final version) |
-| Demo | `docs/demo_script.md` (10 minutes; the in-app Tour follows it) |
+| Demo | 10-minute demo video, submitted with the package |
 
 ## Report and slides
 

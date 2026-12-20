@@ -125,7 +125,7 @@ def validate() -> None:
 
 @app.command()
 def docs() -> None:
-    """Regenerate the demo script from reports/ and data/; the report and slides PDFs are final and never rebuilt."""
+    """Check the final report and slides PDFs; they are final and never rebuilt."""
     from opportunity_radar.docs_build import build_all
 
     typer.echo(json.dumps(build_all(), indent=2))
