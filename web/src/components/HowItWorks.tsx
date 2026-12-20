@@ -1,7 +1,8 @@
 import { motion } from "motion/react";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-import { score } from "../format";
+import { CHECK_LABEL, score } from "../format";
+import { CheckCardPopover, useCheckCards } from "./CheckCard";
 import { useMotionOK, useSeen } from "../hooks/motion";
 import type { RecordDetail } from "../types";
 import { FactorBar } from "./charts/Small";
@@ -19,6 +20,7 @@ export default function HowItWorks({ detail }: { detail: RecordDetail }) {
   const seen = useSeen(ref);
   const play = !ok || seen;
   const r = detail.record;
+  const cards = useCheckCards();
   const a = r.assessment!;
   const b = a.breakdown;
   const ctx = detail.quote_context;
@@ -66,19 +68,20 @@ export default function HowItWorks({ detail }: { detail: RecordDetail }) {
             <motion.li
               key={c.code}
               className={c.passed ? "pass" : "fail"}
-              title={c.detail}
               initial={ok ? { opacity: 0.25, scale: 0.85 } : false}
               animate={play ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.18, delay: t(0.9 + i * 0.09) }}
             >
-              <span className="mono">{c.code.split("_")[0]}</span>
-              <svg viewBox="0 0 16 16" aria-hidden="true">
-                <path d="M3 8.5l3.2 3L13 4.5" />
-              </svg>
-              <span className="sr-only">{c.passed ? "passed" : "failed"}</span>
+              <button type="button" className="tick-cell" {...cards.cellProps(c.code)} aria-label={`${c.code.split("_")[0]} ${CHECK_LABEL[c.code] ?? c.code}: ${c.passed ? "passed" : "failed"}. Open the check card`}>
+                <span className="mono">{c.code.split("_")[0]}</span>
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M3 8.5l3.2 3L13 4.5" />
+                </svg>
+              </button>
             </motion.li>
           ))}
         </ol>
+        <CheckCardPopover checks={r.gate.checks} detail={detail} quote={r.facts.fact_quote?.text ?? ""} state={cards} />
         <motion.div
           className="stamp"
           initial={ok ? { opacity: 0, scale: 1.6, rotate: -14 } : false}

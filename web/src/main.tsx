@@ -13,6 +13,7 @@ import { AppProvider } from "./state";
 import "./styles/app.css";
 import "./styles/pages.css";
 import "./styles/v4.css";
+import "./styles/checkcard.css";
 
 // Remember where the session started, so the Overview intro never plays after a deep link.
 (window as unknown as { __radarFirstPath?: string }).__radarFirstPath = window.location.pathname;

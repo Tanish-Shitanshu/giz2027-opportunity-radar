@@ -9,6 +9,7 @@ import { StampGlyph } from "../components/LineArt";
 import { Button, Select, SheetHead } from "../components/kit";
 import SourceViewer from "../components/SourceViewer";
 import { ErrorState } from "../components/ui";
+import { CheckCardPopover, useCheckCards } from "../components/CheckCard";
 import { CHECK_LABEL } from "../format";
 import { useMotionOK } from "../hooks/motion";
 import { useApp, useDebounced, useTitle } from "../state";
@@ -257,6 +258,7 @@ export default function GateLabPage() {
   const failed = result?.checks.filter((c) => !c.passed && !c.skipped) ?? [];
   const passedN = result?.checks.filter((c) => c.passed || c.skipped).length ?? 0;
   const q = detail?.record.facts.fact_quote;
+  const cards = useCheckCards();
 
   return (
     <div className="page">
@@ -386,7 +388,9 @@ export default function GateLabPage() {
                           <span className="icon" aria-hidden="true">
                             {state === "pass" ? "✓" : state === "fail" ? "✗" : state === "skip" ? "–" : "·"}
                           </span>
-                          <span className="code">{c.code.split("_")[0]}</span>
+                          <button type="button" className="code gate-code-btn" {...cards.cellProps(c.code)} disabled={state === "pending"} aria-label={`${c.code.split("_")[0]} ${CHECK_LABEL[c.code] ?? c.code}: ${state}. Open the check card`}>
+                            {c.code.split("_")[0]}
+                          </button>
                           <span>{CHECK_LABEL[c.code] ?? c.code}</span>
                           <span className="detail">
                             {state === "pending" ? "checking…" : c.detail}
@@ -397,6 +401,7 @@ export default function GateLabPage() {
                       );
                     })}
                   </ul>
+                  {detail && result && !pending && <CheckCardPopover checks={result.checks} detail={detail} quote={debounced} state={cards} />}
                   <p className="help" style={{ marginBottom: 0 }}>Re-runs 150 ms after you stop typing, against the real gate endpoint.</p>
                 </div>
               </section>

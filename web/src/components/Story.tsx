@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { score } from "../format";
+import { CHECK_LABEL, score } from "../format";
+import { CheckCardPopover, useCheckCards } from "./CheckCard";
 import type { RecordDetail } from "../types";
 import { Gauge } from "./charts/Small";
 
@@ -46,6 +47,7 @@ export default function Story({ detail }: { detail: RecordDetail }) {
   const pb = clamp((p - 0.34) / 0.3);
   const pc = clamp((p - 0.67) / 0.3);
   const checks = r.gate.checks;
+  const cards = useCheckCards();
   const lit = Math.floor(pb * (checks.length + 1));
   const stamped = pb > 0.92;
   const w = b.witnesses;
@@ -109,16 +111,18 @@ export default function Story({ detail }: { detail: RecordDetail }) {
               {checks.map((c, i) => {
                 const on = i < lit;
                 return (
-                  <li key={c.code} className={on ? (c.passed ? "pass" : "fail") : ""} title={c.detail}>
-                    <span className="mono">{c.code.split("_")[0]}</span>
-                    <svg viewBox="0 0 16 16" aria-hidden="true">
-                      <path d="M3 8.5l3.2 3L13 4.5" />
-                    </svg>
-                    <span className="sr-only">{c.passed ? "passed" : "failed"}</span>
+                  <li key={c.code} className={on ? (c.passed ? "pass" : "fail") : ""}>
+                    <button type="button" className="tick-cell" {...cards.cellProps(c.code)} aria-label={`${c.code.split("_")[0]} ${CHECK_LABEL[c.code] ?? c.code}: ${c.passed ? "passed" : "failed"}. Open the check card`}>
+                      <span className="mono">{c.code.split("_")[0]}</span>
+                      <svg viewBox="0 0 16 16" aria-hidden="true">
+                        <path d="M3 8.5l3.2 3L13 4.5" />
+                      </svg>
+                    </button>
                   </li>
                 );
               })}
             </ol>
+            <CheckCardPopover checks={checks} detail={detail} quote={r.facts.fact_quote?.text ?? ""} state={cards} />
             <div className={`stamp ${stamped ? "landed" : ""}`} style={{ opacity: stamped ? 1 : 0 }}>
               {r.gate.passed ? "Verified" : "Rejected"}
               <small className="mono">

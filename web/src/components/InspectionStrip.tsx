@@ -1,16 +1,18 @@
 import { Check, Minus, X } from "lucide-react";
 import { motion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { CheckCardPopover, useCheckCards } from "./CheckCard";
 import { CHECK_LABEL, dateTime } from "../format";
 import { StampGlyph } from "./LineArt";
 import { useMotionOK } from "../hooks/motion";
-import type { GateCheck } from "../types";
+import type { GateCheck, RecordDetail } from "../types";
 
 /** G1-G10 as compact cells that tick in sequence, ending with a stamp. `replay` restarts the sequence. */
-export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { checks: GateCheck[]; mode: string; verifiedAt?: string | null; replay: number }) {
+export default function InspectionStrip({ checks, mode, verifiedAt, replay, detail }: { checks: GateCheck[]; mode: string; verifiedAt?: string | null; replay: number; detail: RecordDetail }) {
   const ok = useMotionOK();
   const [shown, setShown] = useState(ok ? 0 : checks.length);
-  const [open, setOpen] = useState<string | null>(null);
+  const cards = useCheckCards();
+  const section = useRef<HTMLElement>(null);
 
   useEffect(() => {
     if (!ok) {
@@ -27,18 +29,12 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
     return () => window.clearInterval(t);
   }, [replay, checks, ok]);
 
-  useEffect(() => {
-    const firstFail = checks.find((c) => !c.passed && !c.skipped);
-    setOpen(firstFail ? firstFail.code : null);
-  }, [checks]);
-
   const done = shown >= checks.length;
   const passed = checks.every((c) => c.passed || c.skipped);
   const failed = checks.filter((c) => !c.passed && !c.skipped);
-  const sel = checks.find((c) => c.code === open);
 
   return (
-    <section className="inspection" aria-label="Citation gate inspection" data-testid="inspection" data-tour="inspection">
+    <section ref={section} className="inspection" aria-label="Citation gate inspection" data-testid="inspection" data-tour="inspection">
       <div className="insp-track">
       {ok && !done && <span className="laser" style={{ left: `${(shown / checks.length) * 100}%` }} aria-hidden="true" />}
       <ol style={{ gridTemplateColumns: `repeat(${checks.length}, minmax(0, 1fr))` }}>
@@ -49,11 +45,10 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
             <li key={c.code}>
               <button
                 type="button"
+                {...cards.cellProps(c.code)}
                 className={`insp-cell ${state} ${revealed && c.warning ? "warn" : ""} ${state === "fail" && ok ? "shake" : ""}`}
-                aria-expanded={open === c.code}
                 aria-label={`${c.code.split("_")[0]} ${CHECK_LABEL[c.code] ?? c.code}: ${revealed ? state : "checking"}`}
                 title={`${CHECK_LABEL[c.code] ?? c.code}: ${c.detail}`}
-                onClick={() => setOpen((o) => (o === c.code ? null : c.code))}
                 data-state={state}
               >
                 <span className="code">{c.code.split("_")[0]}</span>
@@ -79,24 +74,7 @@ export default function InspectionStrip({ checks, mode, verifiedAt, replay }: { 
           {mode === "ingest" ? "at build" : mode} · {dateTime(verifiedAt)}
         </small>
       </motion.div>
-      {sel && (
-        <dl className="insp-detail" aria-live="polite">
-          <dt>Check</dt>
-          <dd>
-            <span className="mono">{sel.code}</span> · {CHECK_LABEL[sel.code] ?? sel.code}
-          </dd>
-          <dt>Result</dt>
-          <dd style={{ color: sel.skipped ? "var(--text-3)" : sel.passed ? "var(--fact)" : "var(--reject)", fontWeight: 600 }}>{sel.skipped ? "skipped" : sel.passed ? "passed" : `failed · reason code ${sel.code}`}</dd>
-          <dt>What it compared</dt>
-          <dd>{sel.detail || "-"}</dd>
-          {sel.warning && (
-            <>
-              <dt>Warning</dt>
-              <dd style={{ color: "var(--signal-700)" }}>{sel.warning}</dd>
-            </>
-          )}
-        </dl>
-      )}
+      <CheckCardPopover checks={checks} detail={detail} quote={detail.record.facts.fact_quote?.text ?? ""} state={cards} container={section.current} className="insp-detail" />
     </section>
   );
 }

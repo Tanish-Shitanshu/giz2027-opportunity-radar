@@ -105,7 +105,7 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (document.documentElement.dataset.palette === "open" || document.querySelector(".dialog-scrim, .palette-scrim, .tour-layer, .side-sheet, [role=listbox]")) return;
+      if (document.documentElement.dataset.palette === "open" || document.querySelector(".dialog-scrim, .palette-scrim, .tour-layer, .side-sheet, [role=listbox], .ccard")) return;
       const tag = (e.target as HTMLElement).tagName;
       if (e.key === "Escape") {
         e.preventDefault();
@@ -308,7 +308,7 @@ export default function RecordDrawer({ id, ids, onStatusChanged }: { id: string;
                 </dl>
               </div>
 
-              <InspectionStrip checks={gate.checks} mode={gate.mode} verifiedAt={gate.verified_at ?? r.source.url_check.checked_at} replay={replay} />
+              <InspectionStrip checks={gate.checks} mode={gate.mode} verifiedAt={gate.verified_at ?? r.source.url_check.checked_at} replay={replay} detail={detail} />
 
               <div className="record-body">
                 <div className="stack">
