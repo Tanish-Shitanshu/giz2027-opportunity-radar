@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib.util
+import os
 import socket
 import threading
 import time
@@ -13,6 +14,9 @@ from opportunity_radar.api.app import WEB_DIST, create_app
 from opportunity_radar.store import Store
 
 REVIEWER = "E2E Reviewer"
+# Run the browser suite against an already running deployment (the Docker image or the hosted demo) instead of
+# an in-process server, e.g. RADAR_E2E_BASE_URL=http://127.0.0.1:8100 pytest -m e2e tests/e2e
+EXTERNAL = os.environ.get("RADAR_E2E_BASE_URL", "").rstrip("/")
 
 if importlib.util.find_spec("playwright") is None:
     collect_ignore_glob = ["test_*.py"]
@@ -26,6 +30,10 @@ def _free_port() -> int:
 
 @pytest.fixture(scope="session")
 def server(tmp_path_factory):
+    if EXTERNAL:
+        httpx.get(f"{EXTERNAL}/api/health", timeout=90).raise_for_status()  # also wakes a sleeping free instance
+        yield EXTERNAL
+        return
     if not (WEB_DIST / "index.html").exists():
         pytest.skip("web/dist is not built; run 'make web'")
     store = Store(tmp_path_factory.mktemp("db") / "e2e.db")

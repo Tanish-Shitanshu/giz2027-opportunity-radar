@@ -51,11 +51,15 @@ function readMotion(): boolean {
   }
 }
 
+/** Reviewer used when none is saved. Empty locally (the first visit asks for a name); the hosted demo build sets
+ * VITE_DEFAULT_REVIEWER (e.g. "Visitor") so visitors never meet a blocking dialog and can change it from the header. */
+const DEFAULT_REVIEWER = (import.meta.env.VITE_DEFAULT_REVIEWER ?? "").trim();
+
 function readReviewer(): string {
   try {
-    return window.localStorage.getItem(KEY) || "";
+    return window.localStorage.getItem(KEY) || DEFAULT_REVIEWER;
   } catch {
-    return "";
+    return DEFAULT_REVIEWER;
   }
 }
 

@@ -36,7 +36,10 @@ data/radar.db
 # docs/technical_report.pdf and docs/slides.pdf are the final hand-made versions and are tracked.
 docs/technical_report.html
 docs/slides.html
-reports/tests/
+reports/tests/*
+# the JUnit results behind the test count shown in the app (also read by the hosted demo)
+!reports/tests/unit.xml
+!reports/tests/e2e.xml
 web/tsconfig.tsbuildinfo
 
 # Working notes, prompts and video scripts: kept locally, not part of the product

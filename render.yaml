@@ -1,0 +1,13 @@
+# Render Blueprint: one free Docker web service for the hosted demo.
+services:
+  - type: web
+    name: giz2027-opportunity-radar
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"

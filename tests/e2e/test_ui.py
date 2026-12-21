@@ -40,6 +40,11 @@ def open_radar(page: Page, base: str, query: str = "") -> None:
 
 def test_reviewer_dialog_on_first_launch_and_change_link(page, base, console_errors):
     page.goto(base)
+    if page.get_by_test_id("reviewer-name").inner_text() == "Visitor":
+        # hosted demo build (VITE_DEFAULT_REVIEWER=Visitor): no blocking dialog, the name can still be changed
+        expect(page.get_by_role("dialog")).to_have_count(0)
+        page.get_by_role("button", name="change").click()
+        page.get_by_label("Reviewer name").fill("")
     dialog = page.get_by_role("dialog", name="Your name (for the review log)")
     expect(dialog).to_be_visible()
     expect(dialog.get_by_role("button", name="Save name")).to_be_disabled()

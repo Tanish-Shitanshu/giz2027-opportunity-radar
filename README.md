@@ -57,6 +57,18 @@ Verify the data yourself:
 
 Offline verification never fails because time has passed: if the recorded live URL check is older than 72 hours it passes with a warning that suggests `--live`.
 
+### Run with Docker
+
+The `Dockerfile` builds the interface with Node, installs the package and serves the interface and the API from one FastAPI process on `$PORT`. It needs no secrets and loads no model at runtime: the AI similarities ship precomputed in `data/semantic_scores.json`.
+
+```bash
+docker build -t opportunity-radar .
+docker run --rm -p 8000:8000 opportunity-radar      # then open http://127.0.0.1:8000
+docker exec <container> radar verify                # 50/50 inside the container
+```
+
+The image starts with an empty review log. Its reviewer name defaults to "Visitor" (`VITE_DEFAULT_REVIEWER` build argument), so there is no first-visit dialog, and the name can be changed from the header. `render.yaml` deploys the same image as a free Render web service.
+
 ## Deliverables map
 
 | Assignment requirement | Where it lives |
