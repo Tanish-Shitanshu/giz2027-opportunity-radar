@@ -4,6 +4,8 @@ AI proposes, a deterministic gate verifies, a versioned formula decides.
 
 GIZ AI Innovation Challenge 2027 · Challenge II · Tanish Shitanshu
 
+**Live demo: [giz2027-opportunity-radar.onrender.com](https://giz2027-opportunity-radar.onrender.com)**. Every feature works there, including status changes, exports, re-verification and the Gate Lab arena; no login is needed. It runs on Render's free tier, so the first visit after a quiet spell can take about a minute while the instance wakes up.
+
 ![Overview: the radar scope with the 50 verified records, headline numbers and the two market cards](docs/screenshots/09_overview_hero_1440.png)
 *Overview at 1440 px: every blip is one verified record; the headline numbers link to their proof.*
 
@@ -69,12 +71,21 @@ docker exec <container> radar verify                # 50/50 inside the container
 
 The image starts with an empty review log. Its reviewer name defaults to "Visitor" (`VITE_DEFAULT_REVIEWER` build argument), so there is no first-visit dialog, and the name can be changed from the header. `render.yaml` deploys the same image as a free Render web service.
 
+### Hosted demo
+
+[giz2027-opportunity-radar.onrender.com](https://giz2027-opportunity-radar.onrender.com) is this image on Render (Blueprint from `render.yaml`, built from commit `2578627`). Checked on 22 Dec 2026 from outside, against the live URL:
+
+- the full browser suite, `RADAR_E2E_BASE_URL=https://giz2027-opportunity-radar.onrender.com pytest -m e2e tests/e2e`: 61 of 61 passed;
+- a strict click-through of every page (any console error, page error or HTTP error fails it): 0 errors. It covered the Overview (no dialog, KPIs 4,633 · 50/50 · 463/463 · 195); Radar filter, search, sort, status with Undo, and CSV and JSON export (50 rows each); dossier re-verify offline and live (both passed); Gate Lab with the one-character attack rejected at G3 and Run all attacks catching 10/10; the Method timing slider and reset; and Data & audit "Run verification now" (50 of 50).
+
+Statuses and the audit log live only as long as the instance: a restart or redeploy starts them empty again, while the records, snapshots and scores never change.
+
 ## Deliverables map
 
 | Assignment requirement | Where it lives |
 |---|---|
 | 50 opportunity records (25 per market) | `data/records_50.json`, `data/records_50.csv`; schema in `docs/schema.json`, fields in `docs/data_dictionary.md` |
-| Working application | `radar serve` (FastAPI + React, fully offline) |
+| Working application | `radar serve` (FastAPI + React, fully offline); hosted demo at [giz2027-opportunity-radar.onrender.com](https://giz2027-opportunity-radar.onrender.com) |
 | Status workflow and export | Status per record in the Dossier and in bulk on the Radar; CSV and JSON export of exactly the rows on screen; every change in the audit log (Data & audit) |
 | Versioned, frozen scoring configuration | `config/scoring/` (`v1.0.0.yaml`, `v1.1.0.yaml`, `LOCK.json`, `CHANGELOG.md`) |
 | Tests, including hallucination rejection | `tests/` (unit, API, dataset, privacy, browser) and `reports/redteam.md` |
