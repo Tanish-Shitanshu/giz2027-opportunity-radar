@@ -46,3 +46,11 @@ web/tsconfig.tsbuildinfo
 *Video_Script*
 scratch/
 notes/
+
+# Videos and recording material: submitted separately, never committed
+*.mp4
+*.mov
+*.webm
+*.mkv
+.env.*
+!.env.example

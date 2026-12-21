@@ -68,7 +68,9 @@ Offline verification never fails because time has passed: if the recorded live U
 | Tests, including hallucination rejection | `tests/` (unit, API, dataset, privacy, browser) and `reports/redteam.md` |
 | Technical report | [`docs/technical_report.pdf`](docs/technical_report.pdf) (4 pages, final version) |
 | Slides | [`docs/slides.pdf`](docs/slides.pdf) (7 slides, final version) |
-| Demo | 10-minute demo video, submitted with the package |
+| Mathematical basis | [`docs/mathematical_basis.pdf`](docs/mathematical_basis.pdf) (3 pages: the methods behind relevance, opportunity and confidence) |
+| Demo video | 10-minute demo video: [Google Drive link](DRIVE_LINK_PLACEHOLDER) |
+| GitHub repository | Public: [github.com/Tanish-Shitanshu/giz2027-opportunity-radar](https://github.com/Tanish-Shitanshu/giz2027-opportunity-radar) |
 
 ## Report and slides
 
@@ -328,7 +330,7 @@ data/
   snapshots/              redacted, hashed source text behind every quote
   semantic_scores.json    precomputed AI similarities with model id and revision
 reports/                  red-team, sensitivity, ablation, config comparison, test reports
-docs/                     technical report, slides, methodology, sources, screenshots
+docs/                     technical report, slides, mathematical basis, methodology, sources, screenshots
 tests/                    unit, API, dataset, privacy and browser tests (real and labelled synthetic fixtures)
 ```
 
