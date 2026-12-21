@@ -92,7 +92,7 @@ Statuses and the audit log live only as long as the instance: a restart or redep
 | Technical report | [`docs/technical_report.pdf`](docs/technical_report.pdf) (4 pages, final version) |
 | Slides | [`docs/slides.pdf`](docs/slides.pdf) (7 slides, final version) |
 | Mathematical basis | [`docs/mathematical_basis.pdf`](docs/mathematical_basis.pdf) (3 pages: the methods behind relevance, opportunity and confidence) |
-| Demo video | 10-minute demo video: [Google Drive link](DRIVE_LINK_PLACEHOLDER) |
+| Demo video | 10-minute demo video: [Google Drive link](https://drive.google.com/file/d/1qbJb75bUpKGLkke8LtFROjyyen_Xluei/view?usp=sharing) |
 | GitHub repository | Public: [github.com/Tanish-Shitanshu/giz2027-opportunity-radar](https://github.com/Tanish-Shitanshu/giz2027-opportunity-radar) |
 
 ## Report and slides
